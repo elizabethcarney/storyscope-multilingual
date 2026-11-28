@@ -42,6 +42,6 @@ pipeline:
     model: gpt-5.4-2026-03-05
     max_tokens: 128000
   feature_application:
-    provider: vertex
-    model: gemini-3-flash-preview
+    provider: openai #vertex
+    model: gpt-5.4-2026-03-05 #gemini-3-flash-preview
     max_tokens: 65536
