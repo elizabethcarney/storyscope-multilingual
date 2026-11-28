@@ -52,7 +52,7 @@ To run on a directory of generated stories (`<id>_<title>/story.txt`) and only s
 python -m storyscope.feature_application.apply_features \
     --stories-dir data/stories_kannada --taxonomy data/taxonomy.json \
     --output-dir outputs/features_kannada --config config/models.yaml \
-    --feature-ids STY_ALL_017 PLT_STR_003 REV_DIS_003 AGENT_EMO_009 SIT_MET_002 PLT_MOR_002 SET_LOC_011 PER_DIA_001
+    --feature-ids STY_ALL_017 PLT_STR_003 TMP_ORD_010 AGENT_EMO_009 SIT_MET_002 PLT_MOR_002 SET_LOC_011 PER_DIA_001
 ```
 
 Add `--evidence` to also get verbatim supporting quotes and reasoning for each feature (each feature becomes `{"value", "evidence", "reasoning"}`). Use a separate `--output-dir` for evidence runs.
