@@ -12,6 +12,10 @@ from storyscope.providers.base import LLMProvider
 logger = logging.getLogger(__name__)
 
 
+class IncompleteResponse(RuntimeError):
+    """The model hit max_tokens or refused, so the text must not be saved as complete."""
+
+
 class AnthropicProvider(LLMProvider):
     """Provider using the Anthropic API (Claude models)."""
 
@@ -37,12 +41,26 @@ class AnthropicProvider(LLMProvider):
                 if system:
                     call_kwargs["system"] = system
 
-                response = self.client.messages.create(**call_kwargs)
-                text = response.content[0].text
-                if not text or not text.strip():
+                # Always stream: the SDK rejects long non-streaming requests
+                stream_file = kwargs.get("stream_file")
+                with self.client.messages.stream(**call_kwargs) as stream:
+                    if stream_file:
+                        # Write chunks to disk as they arrive (restarts the file on retry)
+                        with open(stream_file, "w", encoding="utf-8") as f:
+                            for chunk in stream.text_stream:
+                                f.write(chunk)
+                                f.flush()
+                    response = stream.get_final_message()
+
+                if response.stop_reason in ("max_tokens", "refusal"):
+                    raise IncompleteResponse(f"Anthropic response stopped early: {response.stop_reason}")
+                text = "".join(b.text for b in response.content if b.type == "text")
+                if not text.strip():
                     raise ValueError("Empty response from Anthropic")
                 return text.strip()
 
+            except IncompleteResponse:
+                raise  # retrying would hit the same limit or refusal
             except Exception as e:
                 last_error = e
                 err_str = str(e)

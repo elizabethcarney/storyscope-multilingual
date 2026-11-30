@@ -20,7 +20,7 @@ from dotenv import load_dotenv
 
 import yaml
 
-load_dotenv()  # loads OPENAI_API_KEY from .env
+load_dotenv()  # loads API keys from .env
 
 
 class LLMProvider(ABC):

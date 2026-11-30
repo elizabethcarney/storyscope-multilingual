@@ -220,7 +220,9 @@ def normalize_features(features: Dict[str, Any], taxonomy: Taxonomy) -> Dict[str
 # Per-dimension prompt building
 # ---------------------------------------------------------------------------
 
-def build_dimension_prompt(dimension: Dimension, story_text: str, evidence: bool = False) -> str:
+def build_dimension_prompt(
+    dimension: Dimension, story_text: str, evidence: bool = False, reasoning: bool = False,
+) -> str:
     """Build a prompt for extracting features from one dimension."""
     feature_specs = []
     for f in dimension.features:
@@ -244,6 +246,10 @@ def build_dimension_prompt(dimension: Dimension, story_text: str, evidence: bool
 - "value": the feature value, following the response format rules above
 - "evidence": a JSON array of ALL passages from the story that support your chosen value. Copy each passage verbatim, in the story's original language (do not translate or paraphrase). Use an empty array only when the value is "n/a" or the feature is supported by the absence of anything in the text.
 - "reasoning": a brief explanation (in English) of how the evidence leads to your chosen value rather than the alternatives."""
+    elif reasoning:
+        output_block = """Return a single JSON object with feature IDs as keys. Each value must be an object with two keys:
+- "value": the feature value, following the response format rules above
+- "reasoning": a brief explanation (in English) of why the story supports your chosen value rather than the alternatives."""
     else:
         output_block = "Return a single JSON object with feature IDs as keys."
 
@@ -313,6 +319,7 @@ def extract_story_features(
     story_text: str,
     dim_workers: int = 5,
     evidence: bool = False,
+    reasoning: bool = False,
 ) -> Tuple[Dict[str, Any], Dict]:
     """Extract all features for a single story across all dimensions."""
     all_features = {}
@@ -321,7 +328,7 @@ def extract_story_features(
     dim_stats = {}
 
     def process_dimension(dim: Dimension):
-        prompt = build_dimension_prompt(dim, story_text, evidence=evidence)
+        prompt = build_dimension_prompt(dim, story_text, evidence=evidence, reasoning=reasoning)
         result = generate_dimension_json(provider, prompt, dim.key)
         return dim.key, result
 
@@ -332,7 +339,7 @@ def extract_story_features(
             try:
                 dim_key, result = future.result()
                 dim_features = {k: v for k, v in result.items() if not k.startswith("_")}
-                if evidence:
+                if evidence or reasoning:
                     for k, v in list(dim_features.items()):
                         if isinstance(v, dict):
                             ev = v.get("evidence", [])
@@ -346,11 +353,11 @@ def extract_story_features(
                 dim_stats[dim.key] = {"error": str(e)}
 
     normalized = normalize_features(all_features, taxonomy)
-    if evidence:
+    if evidence or reasoning:
         normalized = {
             fid: {
                 "value": val,
-                "evidence": all_evidence.get(fid, []),
+                **({"evidence": all_evidence.get(fid, [])} if evidence else {}),
                 "reasoning": all_reasoning.get(fid, ""),
             }
             for fid, val in normalized.items()
@@ -366,8 +373,11 @@ def main():
     parser.add_argument("--source", default="gpt", help="Source label for --stories-dir stories")
     parser.add_argument("--feature-ids", nargs="+", default=None,
                         help="Only extract these feature IDs")
-    parser.add_argument("--evidence", action="store_true",
-                        help="Also extract verbatim supporting evidence for each feature")
+    detail = parser.add_mutually_exclusive_group()
+    detail.add_argument("--evidence", action="store_true",
+                        help="Also extract verbatim supporting evidence and reasoning for each feature")
+    detail.add_argument("--reasoning", action="store_true",
+                        help="Also extract reasoning (without evidence quotes) for each feature")
     parser.add_argument("--taxonomy", required=True, help="Path to taxonomy JSON")
     parser.add_argument("--output-dir", required=True, help="Output directory for features")
     parser.add_argument("--config", default="config/models.yaml", help="Path to models.yaml")
@@ -467,6 +477,7 @@ def main():
         features, dim_stats = extract_story_features(
             provider, taxonomy, task["story_text"],
             dim_workers=args.dim_workers, evidence=args.evidence,
+            reasoning=args.reasoning,
         )
 
         result = {
