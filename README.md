@@ -87,6 +87,27 @@ python -m storyscope.feature_application.apply_features \
 
 Results are written to `<output-dir>/<source>/`, so GPT and Claude stories can share an output folder. Omitting `--source claude` writes to `gpt/` and can overwrite GPT results.
 
+### Flag prompt-driven features (post-hoc)
+
+Some feature values come from the writing prompt rather than the writer's choices, for example an allusion to Brer Rabbit in a story whose prompt asks for a Brer Rabbit tale. After a feature application run (best with `--reasoning`), create a second set of feature JSONs with these flagged:
+
+```bash
+python -m storyscope.feature_application.flag_prompt_driven \
+    --features-dir outputs/features_english_reasoning --stories-dir data/stories_english \
+    --taxonomy data/taxonomy.json --output-dir outputs/features_english_reasoning_promptflag \
+    --config config/models.yaml
+```
+
+Run it once per language, pointing `--features-dir` at that run's output and `--stories-dir` at the stories it was run on (e.g. `outputs/features_kannada_reasoning` with `data/stories_kannada`). `--output-dir` must differ from `--features-dir`.
+
+For each story, the model gets the writing prompt and, for all of the story's features at once, the feature's definition (name, question, allowed values), the assigned value and its reasoning. It does not see the story. Every feature in the new files keeps its existing fields and gains:
+
+- `prompt_driven`: true if the value is mainly a direct consequence of something the prompt explicitly specifies, false if it reflects the writer's own choices
+- `prompt_basis`: the prompt's own words behind the value (empty when false)
+- `prompt_reasoning`: a short explanation of the decision
+
+The input files are not changed: results go to `--output-dir` with the same layout (`<source>/prompt_<id>__<title>.features.json`), and `metadata.prompt_flag` records how many features were flagged. Writing prompts are read from `metadata.json` in `--stories-dir`, or from a `prompt` column via `--csv`. The model is the `feature_application` one in the config. Use `--resume` to skip stories already done. The annotation viewer does not display these fields yet.
+
 ## Annotation viewer
 
 Build a standalone HTML page that highlights each feature's evidence in the story, shows the model's value and reasoning, and lets humans record their own values:
