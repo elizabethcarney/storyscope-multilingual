@@ -1,0 +1,96 @@
+{
+  "story_title": "青春之泉",
+  "prompt_id": 1088,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses the reader multiple times, e.g. '别笑。你这种人总会先笑。' and '别拿那副看不起人的嘴脸看我,' explicitly invoking an audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a cynical, unidentified narrator's perspective, but it does not require direct address to the reader or fourth-wall breaking. That is a stylistic choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct locales—Alpha Port lower district, Old Yano City’s dome slums, a renewal clinic, launch port, spacecraft, Sequinn orbital station, its medical wing, library, and then back home—but all remain within one Earth-orbit regional world rather than spanning multiple countries or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "他曾是个骗子，如今身处一个由生物工程穹顶和太空轨道居住站构成的未来世界；他踏上最后一次、近乎绝望的旅程，去寻找达莉亚，并夺回一块能够触摸的过去。由于一只机器人狗意外毁掉了他珍视的戒指——戒指里藏着她的一缕头发和一个吻——他接受了昂贵的焕新，以前往专属的塞奎恩轨道居住站；",
+      "prompt_reasoning": "The prompt directly requires a future world made of bioengineered domes and orbital habitats, and a journey to the exclusive Sequinn orbital habitat to find Dalia. That setup strongly entails multiple meaningful locations within one broader setting region."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit external-cultural references, mainly brand/institution-like names such as Sequinn and a few techno-bureaucratic artifacts, but it does not rely on dense literary, mythic, or historical allusion. Most of its texture comes from original metaphor rather than reference-heavy intertext.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt provides original setting elements and names, but it does not call for explicit allusions to outside texts, myths, history, brands, or cultural artifacts. The low allusion density is therefore not directly determined by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by first-person narration, reflection, and description, with multiple dialogue scenes embedded throughout. Quoted speech is clearly present and important, especially in the clinic, station, and reunion scenes, but it occupies a minority of the total text rather than balancing or dominating the narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story from a specific narrator's perspective, but it does not prescribe how much direct dialogue versus narration should appear. A narration-heavy balance is a compositional choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the narrator's journey to see Dalia after the ring is destroyed. Secondary material exists but remains subordinate: the robot dog/neighbor thread and the backstory of the failed con/romance with Dalia. These enrich theme and motivation, but the narrative is not built as an ensemble or with many equally weighted interwoven arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "他踏上最后一次、近乎绝望的旅程，去寻找达莉亚，并夺回一块能够触摸的过去。由于一只机器人狗意外毁掉了他珍视的戒指——戒指里藏着她的一缕头发和一个吻——他接受了昂贵的焕新，以前往专属的塞奎恩轨道居住站；在那里，D治疗承诺延长寿命，却无法带来真正的青春，而他痴迷了数十年的对象，如今正以一个被榨干、心不甘情不愿的科学奇观而居于此。",
+      "prompt_reasoning": "The prompt clearly defines one central plotline: the narrator's final journey to find Dalia after the ring is destroyed and after undergoing renewal to reach the orbital station. It does not ask for multiple side arcs, so a story with only one or two minor subplots is mainly driven by that tightly specified main quest."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist is a self-described swindler and fraud, and the story does not excuse that history. However, it also grants him emotional depth, remorse, and genuine growth. The ending treats him neither as a heroic figure nor as purely condemned, but as morally compromised and partially redeemed in self-understanding.",
+      "prompt_driven": true,
+      "prompt_basis": "请从那位愤世嫉俗、身份不明的叙述者的视角写一篇短篇故事。他曾是个骗子，……他踏上最后一次、近乎绝望的旅程……而他痴迷了数十年的对象",
+      "prompt_reasoning": "The prompt explicitly makes the narrator a former con man and describes him as cynical, desperate, and obsessed over decades. Those cues directly push the protagonist away from heroic polarity and toward a morally mixed presentation."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ feelings are conveyed mostly through actions, gestures, tone, pauses, bodily reactions, and dialogue behavior—e.g., laughter, shutting doors, gripping blankets, trembling hands, being pushed back, sitting silently with a book—rather than frequent direct emotion labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt establishes some emotional circumstances and tone, but it does not require emotions to be conveyed primarily through behavioral cues and action rather than explicit labels or metaphors. That is a writing-style decision."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is broadly anchored in a present-time quest, but it repeatedly makes strong temporal jumps: the opening frames life events as multiple 'deaths,' then moves across decades to the lost identity, the breakup with Dalia, the 47-year-old kiss, and the 19-year knowledge of her orbiting existence. It also includes extended flashbacks to their first meeting and the greenhouse scene. These shifts substantially disrupt strict chronology, though the story still retains a recoverable main present-line, so it is high but not maximal.",
+      "prompt_driven": true,
+      "prompt_basis": "他曾是个骗子，……他踏上最后一次、近乎绝望的旅程，去寻找达莉亚，并夺回一块能够触摸的过去。由于一只机器人狗意外毁掉了他珍视的戒指——戒指里藏着她的一缕头发和一个吻——……而他痴迷了数十年的对象",
+      "prompt_reasoning": "The prompt includes decades-long obsession, a hidden past embodied in the ring, a former life as a swindler, and a final journey to reclaim the past. Those elements strongly invite flashbacks and time-jumping between present quest and long history, making high chronological discontinuity substantially prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

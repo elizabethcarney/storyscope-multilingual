@@ -1,0 +1,96 @@
+{
+  "story_title": "《国家驾驶的怪癖》",
+  "prompt_id": 1089,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is predominantly reflective first-person narration and description, with intermittent quoted exchanges between the narrator and her father. Dialogue is important for characterization but occupies a relatively small portion of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies scenario, setting, and tensions, but it does not require a low-dialogue or narration-heavy proportion. The amount of quoted speech versus narration is a stylistic choice by the writer."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit cultural and geographic references—Squirrel Hill, Pittsburgh streets, Carnegie Mellon, Office Depot, Subaru, bagels, and Kansas—which create social texture and situate the narrative. However, these references are mostly realist setting markers rather than dense literary or mythic allusions, so allusion is present but not dominant.",
+      "prompt_driven": true,
+      "prompt_basis": "在匹兹堡松鼠山熟悉的街道上，忍受着她那位控制欲极强的移民父亲每天的驾驶课；与此同时，他又若隐若现地为可能搬去堪萨斯做准备，在考验她的驾驶技术——以及她的忠诚——的同时，周旋于家庭焦虑、他在 Office Depot 的秘密求职",
+      "prompt_reasoning": "The assigned allusion density is mainly driven by the prompt because the prompt explicitly requires several real-world place and brand/cultural references: Squirrel Hill, Pittsburgh, Kansas, and Office Depot. Those supplied references directly create at least several explicit external references in the story."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered mainly in Squirrel Hill, Pittsburgh, with recurring movement through nearby streets and adjacent areas like Shadyside/Greenfield; Kansas appears only as a prospective destination, not a fully inhabited setting. Thus the narrative meaningfully occupies a small set of real locales rather than one single room/place or many regions.",
+      "prompt_driven": true,
+      "prompt_basis": "在匹兹堡松鼠山熟悉的街道上，忍受着她那位控制欲极强的移民父亲每天的驾驶课；与此同时，他又若隐若现地为可能搬去堪萨斯做准备",
+      "prompt_reasoning": "The prompt directly anchors the story in Squirrel Hill, Pittsburgh, and also introduces Kansas as a possible move, which strongly determines a small set of meaningful locales rather than a wide geographic spread."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator never addresses the reader as 'you' in the sense of an audience, and no character speaks outward to readers. Uses of 'you' occur only within dialogue between characters, especially the father addressing the narrator.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or metafictional narration. The absence of fourth-wall breaking is not a direct consequence of the prompt; it is simply an unrequired stylistic choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on the daughter's driving lessons as a site of control and emerging autonomy. Secondary material includes the father's covert Kansas job search/possible relocation and the mother's partial involvement, but these function as limited supporting arcs rather than a densely interwoven ensemble structure.",
+      "prompt_driven": true,
+      "prompt_basis": "忍受着她那位控制欲极强的移民父亲每天的驾驶课；与此同时，他又若隐若现地为可能搬去堪萨斯做准备，在考验她的驾驶技术——以及她的忠诚——的同时，周旋于家庭焦虑、他在 Office Depot 的秘密求职，以及她自己对独立的复杂渴望之间",
+      "prompt_reasoning": "The prompt explicitly builds in a main plot plus additional tensions: daily driving lessons, possible move to Kansas, family anxiety, secret Office Depot job search, and the narrator's desire for independence. That naturally yields one or two minor subplots around the central driving-lesson arc."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist is presented sympathetically, especially in her frustration and desire for agency, but the narrative also acknowledges the father's perspective and the complex family obligations shaping her reactions. The story does not frame her as purely heroic or antiheroic; instead it sustains moral ambiguity around resistance, duty, and independence.",
+      "prompt_driven": true,
+      "prompt_basis": "她那位控制欲极强的移民父亲每天的驾驶课；与此同时，他又若隐若现地为可能搬去堪萨斯做准备，在考验她的驾驶技术——以及她的忠诚——的同时，周旋于家庭焦虑、他在 Office Depot 的秘密求职，以及她自己对独立的复杂渴望之间",
+      "prompt_reasoning": "The prompt frames the situation in terms of competing loyalties, control, family anxiety, immigration, and a complex desire for independence. That setup directly encourages an ambivalent or morally mixed stance rather than a straightforward heroic or villainous one."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narration is broadly retrospective and mostly coherent, but it frequently moves between repeated summer driving lessons, later realizations, and specific scenes (e.g., Office Depot, family dinner, road test, late-night resume scene). These shifts reshape chronology somewhat, though they do not create a highly fragmented or sharply disorienting timeline.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify a non-linear timeline or temporal jumping. Although repeated lessons and preparations could invite time shifts, the degree of chronological discontinuity is a structural choice made by the writer."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are conveyed mostly through actions, tone, pauses, gestures, and physical behavior—e.g., the father gripping keys, correcting driving, smoothing his shirt, pausing before answers, and the narrator noticing her own silence, tight grip, and withdrawal—rather than through direct emotion labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies emotional conflicts and relationships but not the technique for expressing emotion. Conveying emotion primarily through behavior and action rather than direct labels is a stylistic choice, not something explicitly required."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

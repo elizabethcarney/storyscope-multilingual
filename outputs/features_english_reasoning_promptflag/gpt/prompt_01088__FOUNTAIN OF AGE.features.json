@@ -1,0 +1,96 @@
+{
+  "story_title": "FOUNTAIN OF AGE",
+  "prompt_id": 1088,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The passage is overwhelmingly first-person narration, description, and reflection. There are some brief quoted exchanges with Daria, clinic staff, the jeweler, and Rell, but direct speech occupies a small minority of the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies first-person perspective, a cynical unnamed narrator, setting, backstory, and major plot events, but it does not require little dialogue. A story from this prompt could still contain a lot of quoted conversation, so this value reflects the writer's execution rather than a direct prompt constraint."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear explicit allusions to external texts, myths, historical events, brands, or recognizable cultural artifacts outside its own fictional world. Names like Sequene and Meridian Mercy are internal worldbuilding rather than external references.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for references to external texts, myths, history, brands, or other cultural artifacts. The absence of allusions is therefore not directly dictated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several meaningful locales—Dome Nine apartment, renewal clinic, cemetery, tea cellar, shuttleport, shuttle, and approach to Sequene—but these are largely within one broad future Earth-to-orbital setting rather than multiple distinct world regions fully inhabited.",
+      "prompt_driven": true,
+      "prompt_basis": "in a futuristic world of bio-engineered domes and space orbitals, as he embarks on a final, desperate quest to find Daria and reclaim a tangible piece of his past. After a robo-dog accidentally destroys his treasured ring containing her hair and kiss, he undergoes a costly renewal to travel to the exclusive Sequene Orbital, where D-treatment promises extended life but not true youth, and where the object of his decades-long obsession now resides",
+      "prompt_reasoning": "The prompt directly builds in movement across multiple meaningful locales: a futuristic world of domes and orbitals, the robo-dog incident, a costly renewal, travel to the exclusive Sequene Orbital, and Daria's residence there. This strongly drives a story with several distinct locations rather than a single static setting."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the narrator's mission to reach Daria on Sequene Orbital after the ring is destroyed. Secondary material includes the renewal/debt ordeal and the backstory of the narrator's criminal life and breakup with Daria, but these support rather than rival the central arc.",
+      "prompt_driven": true,
+      "prompt_basis": "a former crook in a futuristic world of bio-engineered domes and space orbitals, as he embarks on a final, desperate quest to find Daria and reclaim a tangible piece of his past. After a robo-dog accidentally destroys his treasured ring containing her hair and kiss, he undergoes a costly renewal to travel to the exclusive Sequene Orbital, where D-treatment promises extended life but not true youth, and where the object of his decades-long obsession now resides",
+      "prompt_reasoning": "The prompt gives a central quest plus required backstory elements: former crook, destroyed ring, costly renewal, travel to Sequene Orbital, and Daria as a decades-long obsession. Those ingredients naturally create at least one or two minor supporting arcs around the main mission, such as criminal past and renewal ordeal."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist is presented sympathetically but also as obsessive, criminal, self-aware, and morally compromised. The narrative neither fully glorifies him as heroic nor condemns him chiefly through a tragic flaw; it sustains a mixed, noir-like stance.",
+      "prompt_driven": true,
+      "prompt_basis": "from the perspective of the cynical, unnamed narrator, a former crook in a futuristic world of bio-engineered domes and space orbitals, as he embarks on a final, desperate quest to find Daria ... where the object of his decades-long obsession now resides as a drained, unwilling marvel of science",
+      "prompt_reasoning": "The prompt's characterization of the narrator as a cynical former crook on a desperate, obsessive quest strongly cues a morally mixed protagonist rather than a straightforward hero. That evaluative stance follows directly from the prompt's supplied character framing."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses the audience with lines like “You should know something about obsession if we’re going to do this honestly” and “You might think, hearing all this...,” explicitly invoking the reader/listener.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires the story to be told 'from the perspective of' the narrator, but it does not require direct address to the reader or audience. Fourth-wall breaking is a stylistic choice beyond the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narrator frequently names emotions directly—grief, rage, bitterness, obsession, pity, desperation—rather than leaving them only implied through action or bodily metaphor, even though some embodied description is also present.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a cynical narrator, desperation, obsession, and an unwilling Daria, which imply strong emotion, but it does not require that emotions be expressed mainly through explicit labels rather than action, metaphor, or ambiguity. That is a writerly choice."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly told in a forward-moving present of the narrator deciding to travel, but it includes several extended retrospective passages about Daria, their relationship, and her later public history. These flashbacks interrupt chronology somewhat, yet they are clearly signposted and not sharply disorienting.",
+      "prompt_driven": true,
+      "prompt_basis": "a former crook ... as he embarks on a final, desperate quest to find Daria and reclaim a tangible piece of his past. After a robo-dog accidentally destroys his treasured ring containing her hair and kiss ... where the object of his decades-long obsession now resides",
+      "prompt_reasoning": "The prompt explicitly combines a present-tense quest with substantial past-oriented material: reclaiming a tangible piece of his past, the destroyed treasured ring, being a former crook, and a decades-long obsession. This directly encourages some flashback structure but not extreme fragmentation, matching a modest level of chronological discontinuity."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

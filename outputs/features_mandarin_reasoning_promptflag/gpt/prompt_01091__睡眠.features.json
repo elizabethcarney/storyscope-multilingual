@@ -1,0 +1,96 @@
+{
+  "story_title": "睡眠",
+  "prompt_id": 1091,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear explicit allusions to external texts, myths, historical events, brands, or named cultural artifacts. Its imagery and comparisons are internally generated rather than reference-based.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify or imply any external references, named cultural artifacts, myths, brands, or intertextual material. A lack of allusions is therefore not directly required by the prompt; it is simply a writerly choice consistent with it."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The passage is dominated by narration, description, and Louis's reflective focalization, while direct quoted speech appears only intermittently in short exchanges between Louis and his wife.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for description of Louis's fatigue, resignation, repeated ritual, and his wife's weakening grip on reality, which strongly steers the story toward narration and interior description rather than heavy dialogue. However, it does not explicitly require only rare dialogue, so this proportion is not directly specified."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and does not directly address the reader or audience; all address is between characters within the story world.",
+      "prompt_driven": true,
+      "prompt_basis": "写一个关于路易的短篇故事。",
+      "prompt_reasoning": "Nothing in the prompt calls for direct address to the reader or any metafictional device. The requested setup is a conventional short story premise centered on Louis and his wife, so the absence of fourth-wall breaking follows directly from the prompt's framing."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the nighttime false alarm and Louis checking the house, while minor secondary arcs include his memories of hardship in youth and the wife's cognitive decline, both enriching but not overtaking the central thread.",
+      "prompt_driven": true,
+      "prompt_basis": "他宁愿继续漂浮在支离破碎的梦境和关于过去与严寒艰苦搏斗的鲜明记忆之间。请描写他深沉的疲惫与沉默的认命：他一遍又一遍地重复着查看空荡房间的仪式，用手电筒照亮寂静，然后回到妻子身边，而在这栋年久失修的老房子静止的空气里，她对现实的把握似乎正变得越来越脆弱。",
+      "prompt_reasoning": "The prompt explicitly gives the main situation and also introduces two secondary threads: Louis's memories of past struggles with cold and the wife's increasingly fragile grasp on reality. Those prompt elements naturally generate one or two minor subplots rather than no subplot at all or a large ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative clearly honors Louis's quiet endurance, tenderness, and repeated caretaking, presenting him as morally admirable rather than flawed, mixed, or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "请描写他深沉的疲惫与沉默的认命：他一遍又一遍地重复着查看空荡房间的仪式，用手电筒照亮寂静，然后回到妻子身边",
+      "prompt_reasoning": "The prompt frames Louis through deep fatigue, silent resignation, fear of the cold, and repeated caretaking toward his wife. That setup strongly cues a sympathetic, admiring treatment of his endurance, making an affirmative stance toward him mainly prompt-driven."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of connected locales within one house: the bedroom, upstairs hallway/staircase, downstairs rooms like the kitchen and living room, and the basement threshold. Other places mentioned are only memories, not active settings.",
+      "prompt_driven": true,
+      "prompt_basis": "因为她听见楼下有幻影般的声响。路易害怕离开电热毯的温暖，害怕把自己沉入冰冷的屋子里；他宁愿继续漂浮在支离破碎的梦境和关于过去与严寒艰苦搏斗的鲜明记忆之间。请描写他深沉的疲惫与沉默的认命：他一遍又一遍地重复着查看空荡房间的仪式，用手电筒照亮寂静，然后回到妻子身边，而在这栋年久失修的老房子静止的空气里",
+      "prompt_reasoning": "The prompt explicitly situates the action in an old, dilapidated house, with Louis being awakened upstairs and going to check downstairs rooms repeatedly. It also includes memories of the past. That directly supports a story inhabiting a small number of house-based locations rather than a single unmoving spot or a wide geographic range."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mainly conveyed through bodily feeling and metaphorical imagery: fatigue as weight, fear as tension, cold entering the body, and the wife as a frightened bird. While some emotions are named, the dominant pattern is physicalized and metaphor-rich expression rather than simple labels or action-only cues.",
+      "prompt_driven": true,
+      "prompt_basis": "路易害怕离开电热毯的温暖，害怕把自己沉入冰冷的屋子里；他宁愿继续漂浮在支离破碎的梦境和关于过去与严寒艰苦搏斗的鲜明记忆之间。请描写他深沉的疲惫与沉默的认命",
+      "prompt_reasoning": "The prompt strongly emphasizes bodily states and atmospheric feeling—warmth of the electric blanket, immersion in a cold house, floating in broken dreams, vivid memories of battling severe cold, stagnant air. This directly encourages emotional expression through embodied sensations and metaphor rather than abstract labeling."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot unfolds mostly in a continuous single night, but it is repeatedly interrupted by memories of childhood, youth, earlier marriage, and anticipations of future repetitions. These shifts are clear and reflective rather than radically disorienting, so temporal disruption is moderate rather than minimal or extreme.",
+      "prompt_driven": true,
+      "prompt_basis": "路易总是在半夜被妻子叫醒，因为她听见楼下有幻影般的声响。路易害怕离开电热毯的温暖，害怕把自己沉入冰冷的屋子里；他宁愿继续漂浮在支离破碎的梦境和关于过去与严寒艰苦搏斗的鲜明记忆之间。",
+      "prompt_reasoning": "The prompt explicitly anchors the present action in repeated nighttime house-checking while also requiring movement into broken dreams and vivid memories of the past. That directly creates a moderately discontinuous temporal structure rather than a strictly continuous present-tense sequence."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 6,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

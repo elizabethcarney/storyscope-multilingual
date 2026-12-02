@@ -1,0 +1,96 @@
+{
+  "story_title": "Redfish",
+  "prompt_id": 1073,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural or external references—e.g., revival preachers, Cuba libres, BMW, and a scriptural comparison—but these are minor and do not create a strongly allusive framework for the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly names a few cultural/brand elements such as Cuba libres and a BMW, which helps produce at least some allusive content, but the assigned low-density value depends mostly on how many additional references the writer chose to include or not include. The prompt does not require a specific allusion density."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains many stretches of quoted conversation between the narrator and Kirby, plus the BMW driver scene, but the majority of the text still consists of descriptive narration, reflection, and scene-setting. Dialogue is substantial but does not dominate.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt specifies how much direct dialogue versus narration the story should contain. The balance between quoted speech and descriptive prose is a matter of execution, not a direct requirement of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered on a small cluster of distinct but closely related places: the truck on the sand access road, the beach/surf-fishing area, and the lifeguard tower. There are not many widely separated settings or regions; instead, the action meaningfully inhabits a few connected locales within the same Galveston beachfront area.",
+      "prompt_driven": true,
+      "prompt_basis": "spend a wild, windswept night on a Galveston beach, attempting to fish for the elusive redfish. Describe their escalating escapades fueled by Cuba libres, from a roaring driftwood fire and a couch in the sand to a BMW stuck trying to pull down a lifeguard tower",
+      "prompt_reasoning": "The prompt confines the action to a Galveston beach at night and also explicitly requires a lifeguard tower and a BMW stuck in that beachside situation. That strongly constrains the story to a small number of closely connected locales rather than many distinct settings."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the night fishing expedition, while secondary arcs include the BMW rescue/tower fiasco and the narrator/Kirby’s background tensions with adult responsibilities. These support the main arc but do not form a large ensemble or multiple fully independent plotlines.",
+      "prompt_driven": true,
+      "prompt_basis": "Describe their escalating escapades fueled by Cuba libres, from a roaring driftwood fire and a couch in the sand to a BMW stuck trying to pull down a lifeguard tower, all while grappling with the absurdities of their friendship and the looming responsibilities they've fled. Explore their desperate pursuit of an idealized, almost mythical, fishing experience.",
+      "prompt_reasoning": "The prompt itself builds in a main fishing pursuit plus at least one or two secondary incident clusters: the escalating beach escapades, the BMW/lifeguard tower episode, and the looming responsibilities they have fled. That structure naturally yields minor subplots around the central fishing night."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Kirby is portrayed with affection and admiration, but also as reckless, evasive, and immature. The narrative neither fully celebrates him as heroic nor condemns him as tragically flawed; it presents him as vivid, flawed, and human.",
+      "prompt_driven": true,
+      "prompt_basis": "all while grappling with the absurdities of their friendship and the looming responsibilities they've fled. Explore their desperate pursuit of an idealized, almost mythical, fishing experience.",
+      "prompt_reasoning": "The prompt asks the story to explore absurd friendship, fleeing responsibilities, and a desperate pursuit of an idealized experience. Those elements push the protagonist away from straightforward heroism or villainy and toward a mixed, ambivalent presentation."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator tells the story in first person but never speaks to a reader or audience as 'you' in a direct, audience-addressing way; all second-person uses are internal dialogue or generalized reflection, not direct reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for direct address to the reader or any metafictional device. The absence of fourth-wall breaking is therefore not something explicitly supplied by the prompt; it is simply the writer's chosen default mode."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told mostly in continuous chronological order over a single night into dawn. There are a few brief backward-looking summaries and recollections (e.g., Kirby’s three-year obsession, past jobs, a previous lost fish), but these do not strongly disrupt the main linear flow.",
+      "prompt_driven": true,
+      "prompt_basis": "spend a wild, windswept night on a Galveston beach",
+      "prompt_reasoning": "The prompt specifies that the narrator and Kirby spend a single wild night on a Galveston beach, which strongly encourages a mostly continuous chronological progression through one night's events. That setup directly supports a low level of chronological discontinuity."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story usually conveys emotion through what characters do, how they speak, and how they physically react—Kirby grins, lunges, laughs, goes quiet, translates disappointment into motion—rather than by directly labeling feelings. There are some interpretive descriptions, but explicit named emotions are not the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore friendship, responsibilities, and desperate pursuit, but it does not specify the technique by which emotions must be conveyed. Whether emotion appears through action, explicit labels, or metaphor is a stylistic choice beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

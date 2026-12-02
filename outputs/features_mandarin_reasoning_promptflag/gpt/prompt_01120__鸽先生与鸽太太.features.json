@@ -1,0 +1,96 @@
+{
+  "story_title": "鸽先生与鸽太太",
+  "prompt_id": 1120,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and never addresses the reader as 'you' or as an audience; dialogue is between characters only.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, characters, themes, and length, but it does not require or forbid direct address to the reader. The absence of fourth-wall breaking is therefore a writerly choice, not a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains several extended stretches of quoted speech, especially in the garden proposal scene and the farewell at the door, but it is also heavily driven by descriptive and reflective narration. Dialogue is important and substantial, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about Reginald's last day, his failed proposal, his inner torment, Anne's laughter, and the symbolic pigeons, but it does not specify how much direct dialogue versus narration should appear. A balanced dialogue/narration ratio is not directly required."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: Reginald's Bloomsbury apartment, Anne's aunt's house and garden in Chelsea, Euston Station/train departure, and the journey south toward Dover through the English countryside. These are more than a single setting, but not numerous enough to count as many locales or multi-regional movement.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt establishes England as the setting and requires following Reginald through his last day, which naturally constrains location somewhat, but it does not directly require two to four distinct locales. That degree of location variety comes from the author's staging choices."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural-geographic references such as London, Bloomsbury, Chelsea, Cambridge, Euston, Dover, and the Thames, plus a brief mention of a French novel. These are present but not heavily allusive or structurally dominant, so the texture fits one_or_two_minor_allusions better than a denser allusive mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names England, Reginald, Anne, and the two pigeons, but it does not call for allusions to external texts, myths, history, or cultural artifacts. A low allusion density is thus not directly dictated by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is primarily a single emotional arc: Reginald's final day and failed proposal before departure. Secondary material exists—his impending emigration/career departure and the recurring pigeon motif tied to Annie's views on marriage and freedom—but these function as minor supporting arcs rather than multiple fully interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "写一篇短篇故事，跟随雷金纳德度过他在英格兰的最后一天，讲述他如何向安妮提出一场绝望而注定失败的求婚。探讨他内心的煎熬，以及尽管他明知自己并不适合她，却依然怀着无望的忠诚；同时描写安妮那莫名其妙的笑声，以及她的两只鸽子——鸽先生与鸽太太——所具有的象征意义，最终如何界定他们的未来。",
+      "prompt_reasoning": "The prompt strongly centers a main plot: Reginald's final day in England and his desperate, doomed proposal, while also explicitly asking to explore his inner struggle and the symbolic role of Anne's pigeons in defining their future. That setup directly supports a primary arc with one or two minor supporting arcs rather than no subplot material at all."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Reginald with deep sympathy and respect for his sincerity and loyalty, yet it also reveals the suffocating potential of his love and his inability to recognize boundaries. He is neither condemned as tragic-flawed in a harsh evaluative sense nor elevated as purely heroic; the final stance is compassionate but mixed.",
+      "prompt_driven": true,
+      "prompt_basis": "探讨他内心的煎熬，以及尽管他明知自己并不适合她，却依然怀着无望的忠诚",
+      "prompt_reasoning": "The prompt frames Reginald as inwardly tormented, hopelessly loyal, and aware he is not right for Anne, which directly encourages a sympathetic yet not simply heroic treatment. This makes an ambivalent or morally mixed stance substantially prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often rendered through bodily feeling and figurative imagery: his heart is 'gripped,' chest struck, pain in the palm from the ring box, and the dove imagery and metaphors of light, doors, roofs, and distance carry inner states. While some feelings are named, the dominant mode is sensory-metaphoric rather than direct labeling or action-only cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires exploration of Reginald's inner torment and the symbolic significance of Anne's laughter and the pigeons, which invites emotional and symbolic rendering, but it does not specifically require emotions to be conveyed through embodied sensations and metaphors rather than labels or actions. That dominant expressive mode remains a stylistic choice."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The main plot follows the protagonist's final day in fairly clear sequence, but the narration repeatedly interrupts chronology with substantial backward looks (how he met Annie, earlier conversations, buying the ring) and forward projections about possible futures. These shifts are frequent and meaningful, though not so fragmented or disorienting as to make chronology hard to reconstruct.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt says to follow Reginald through his last day in England, which points toward a chronological frame, but it does not require frequent flashbacks or forward projections. The high degree of temporal interruption is therefore not directly specified by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

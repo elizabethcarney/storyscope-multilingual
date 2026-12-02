@@ -1,0 +1,96 @@
+{
+  "story_title": "曼先生有些肉",
+  "prompt_id": 1107,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is framed as a conversation between the child narrator and Uncle Remus, but neither the narrator nor any character directly addresses an external reader or audience as 'reader' or equivalent.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a first-person boy narrator and an Uncle Remus storytelling frame, but it does not require directly addressing the reader or audience. The absence of fourth-wall breaking is therefore a writer choice, not a direct prompt consequence."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage does not rely on explicit references to external texts, myths, historical events, brands, or broader cultural artifacts. Its imagery and meaning are generated internally through the narrated folktale frame rather than through allusive texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt invokes Uncle Remus and Rabbit Brother/Fox Brother, the assigned low allusion density concerns how much the passage explicitly alludes beyond its own given setup. The prompt does not require avoiding or using external allusions densely, so this value is not directly determined by it."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits two main physical locales: the framed evening scene in the yard/house area with Uncle Remus, and the embedded tale set along the woodland edge path and nearby bushes/forest. These are distinct but limited in number, so it fits two to four locales rather than a single location or many regions.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者是一个好奇的小男孩，他听雷穆斯叔叔讲述一个关于兔子哥哥又一次狡黠伎俩的故事。这个故事应探讨生存与机智那种奇特的伦理：雷穆斯叔叔讲到兔子哥哥和狐狸哥哥如何合谋，用一根竹线和一块巧妙替换的石头欺骗曼先生，从而弄到他的肉，留下小男孩去思索在野外“偷窃”的定义。",
+      "prompt_reasoning": "The prompt requires two meaningful spatial frames: the boy listening to Uncle Remus, and the embedded tale in which Rabbit Brother and Fox Brother trick Mr. Man in the wild. That setup directly supports a story spanning more than one locale but only a small number of them."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "A large share of the text is made up of quoted speech between the child narrator and Uncle Remus, plus quoted speech inside the embedded animal tale. However, there is still substantial narrative framing, scene-setting, and reflective exposition, so dialogue is frequent rather than fully dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt establishes a storytelling situation with Uncle Remus telling a story to a curious boy, which makes dialogue likely, but it does not require a high proportion of quoted speech. The exact dialogue-to-narration balance is a stylistic choice by the writer."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly chronological within a framed storytelling setup: an evening conversation leads into a past tale ('from long ago'), then returns to the present and extends into that night. These are clear but limited temporal shifts, and they do not strongly disrupt comprehension or flow.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者是一个好奇的小男孩，他听雷穆斯叔叔讲述一个关于兔子哥哥又一次狡黠伎俩的故事。这个故事应探讨生存与机智那种奇特的伦理：雷穆斯叔叔讲到兔子哥哥和狐狸哥哥如何合谋，用一根竹线和一块巧妙替换的石头欺骗曼先生，从而弄到他的肉，留下小男孩去思索在野外“偷窃”的定义。",
+      "prompt_reasoning": "The prompt explicitly creates a frame narrative in the present, an embedded recounted past event, and then the boy's later reflection. That naturally yields a mostly chronological story with a limited temporal shift into the told tale rather than heavy discontinuity."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the trick by Rabbit Brother and Fox Brother to steal meat from Mr. Man. A minor secondary arc frames this action: the child's conversation with Uncle Remus and the child's moral reflection afterward. There are not multiple fully interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者是一个好奇的小男孩，他听雷穆斯叔叔讲述一个关于兔子哥哥又一次狡黠伎俩的故事。这个故事应探讨生存与机智那种奇特的伦理：雷穆斯叔叔讲到兔子哥哥和狐狸哥哥如何合谋，用一根竹线和一块巧妙替换的石头欺骗曼先生，从而弄到他的肉，留下小男孩去思索在野外“偷窃”的定义。",
+      "prompt_reasoning": "The prompt directly requires a main embedded trick plot plus a framing reflective arc for the boy, which supports one main plot with a minor secondary subplot-like frame rather than multiple interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative admires the protagonist's cleverness and survival instinct, but explicitly questions whether the act is theft and refuses to fully excuse it. The closing reflection keeps the moral judgment unresolved rather than purely heroic or condemnatory.",
+      "prompt_driven": true,
+      "prompt_basis": "这个故事应探讨生存与机智那种奇特的伦理：雷穆斯叔叔讲到兔子哥哥和狐狸哥哥如何合谋，用一根竹线和一块巧妙替换的石头欺骗曼先生，从而弄到他的肉，留下小男孩去思索在野外“偷窃”的定义。",
+      "prompt_reasoning": "The prompt explicitly says the story should explore the strange ethics of survival and cleverness and leave the boy reflecting on the definition of 'theft' in the wild. That directly calls for morally mixed treatment rather than clear approval or condemnation."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story most often names emotions directly, e.g., hunger, panic, laughter, and the narrator feeling 'a little something else' and moral unease. Although actions and imagery also appear, the dominant mode is explicit labeling of characters' emotional states.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions must be expressed stylistically. It asks for ethical reflection and a curious boy narrator, but whether emotions are named explicitly versus implied through behavior is up to the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

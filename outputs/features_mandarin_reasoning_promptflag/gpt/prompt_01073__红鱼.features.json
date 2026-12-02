@@ -1,0 +1,96 @@
+{
+  "story_title": "红鱼",
+  "prompt_id": 1073,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator reflects on events and themes, but neither narrator nor characters directly address a reader or audience with a second-person appeal such as 'reader' or equivalent.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, setting, characters, and themes, but it does not require or forbid direct address to the reader. The absence of fourth-wall breaking is therefore a writer choice rather than a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly driven by first-person narration, description, reflection, and interior commentary, while direct quoted speech appears regularly but in short bursts. Dialogue matters for characterization, yet it occupies a clearly smaller share of the text than narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about a wild night on the beach and themes of friendship, irresponsibility, and mythic pursuit, but it does not specify how much direct dialogue versus narration should be used. A low-dialogue, narration-heavy balance is not directly mandated."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits the drive out from Galveston and then the beach/surf-fishing area, with the lifeguard tower and parked car functioning within that same beach locale rather than as fully separate settings. It is more than a single fixed spot, but not many locations across a wider region.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者没有名字，他和朋友柯比在加尔维斯顿海滩上度过一个狂野、狂风呼啸的夜晚，试图钓到那种难以捉摸的红鱼。描写他们在古巴自由鸡尾酒的催动下不断升级的胡闹：从熊熊燃烧的漂流木篝火、沙滩上的一张沙发，到一辆BMW卡住了，正试图把一座救生员塔拽倒",
+      "prompt_reasoning": "The assigned value follows mainly from the prompt's explicit setting constraints: the narrator and Kirby spend the night on Galveston Beach, with required beach-specific elements like a lifeguard tower, driftwood bonfire, couch on the sand, and a BMW stuck there. Those details naturally limit the story to a small number of closely related locales."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains one or two minor cultural/historical allusions rather than a dense allusive network: BMW, the Gulf of Mexico, Cuba Libre, and a faint mythic texture around 'throne' and 'myth,' but these do not require external knowledge or structurally govern the prose.",
+      "prompt_driven": true,
+      "prompt_basis": "在古巴自由鸡尾酒的催动下不断升级的胡闹：从熊熊燃烧的漂流木篝火、沙滩上的一张沙发，到一辆BMW卡住了，正试图把一座救生员塔拽倒——同时还要写出他们如何面对这段友情中荒诞的一面，以及他们逃避而来的、迫在眉睫的责任。探索他们对一种理想化、近乎神话般的钓鱼体验的绝望追逐。",
+      "prompt_reasoning": "The prompt itself explicitly supplies a few external cultural references and brands—Cuba Libre and BMW—and invokes a near-mythic idealized fishing experience. That directly supports a low-but-present level of allusion rather than none or a highly dense allusive texture."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the night fishing trip, while one or two secondary arcs run alongside it: the narrator's unresolved divorce/family obligations and Kirby's debt/job instability. These deepen the story but do not form a large ensemble or many interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "同时还要写出他们如何面对这段友情中荒诞的一面，以及他们逃避而来的、迫在眉睫的责任。探索他们对一种理想化、近乎神话般的钓鱼体验的绝望追逐。",
+      "prompt_reasoning": "The prompt explicitly requires not just the fishing-night plot but also confrontation with the absurdity of the friendship and the pressing responsibilities they are avoiding. That directly builds in one or two secondary arcs alongside the main action."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist is portrayed sympathetically yet critically: he is avoidant, irresponsible, and complicit in reckless behavior, but the narrative also grants him self-awareness, emotional depth, and a modest turn toward accountability at the end.",
+      "prompt_driven": true,
+      "prompt_basis": "描写他们在古巴自由鸡尾酒的催动下不断升级的胡闹：从熊熊燃烧的漂流木篝火、沙滩上的一张沙发，到一辆BMW卡住了，正试图把一座救生员塔拽倒——同时还要写出他们如何面对这段友情中荒诞的一面，以及他们逃避而来的、迫在眉睫的责任。探索他们对一种理想化、近乎神话般的钓鱼体验的绝望追逐。",
+      "prompt_reasoning": "The prompt calls for reckless drunken antics, absurd friendship, avoided responsibilities, and a desperate pursuit of an idealized experience. Those ingredients strongly cue a morally mixed treatment rather than straightforward heroism, making the ambivalent stance substantially prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly told in a continuous chronological sequence over one night into dawn. There are a few brief reflective references to earlier events and habitual background ('my phone had missed calls,' 'Kirby’s father used to say'), but these do not strongly disrupt the forward temporal flow.",
+      "prompt_driven": true,
+      "prompt_basis": "他和朋友柯比在加尔维斯顿海滩上度过一个狂野、狂风呼啸的夜晚",
+      "prompt_reasoning": "The prompt frames the story as one wild, windy night on Galveston Beach, which naturally favors a mostly continuous chronological sequence. While not absolutely requiring linear narration, the low discontinuity value is mainly supported by that explicit one-night temporal setup."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and inner states directly—e.g., fear of making divorce 'real,' Kirby's near-reverent seriousness, fatigue, clarity, and the sense that the fish made them feel something 'real.' Although actions and imagery also matter, explicit labeling of feelings is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires exploration of friendship's absurd side, looming responsibilities, and a desperate pursuit of an idealized fishing experience, but it does not specify that emotions must be expressed through explicit labels rather than action, imagery, or ambiguity. That mode of emotional expression is a writerly choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

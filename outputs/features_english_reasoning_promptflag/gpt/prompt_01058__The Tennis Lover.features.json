@@ -1,0 +1,96 @@
+{
+  "story_title": "The Tennis Lover",
+  "prompt_id": 1058,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear explicit allusions to external texts, myths, historical events, brands, or major cultural artifacts. Place names and tennis-tour references situate the setting, but they do not function as allusive texture shaping the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a tennis story, relationship dynamics, hotel-room exchanges, and a coach named Alexei, but it does not require or supply any external cultural, historical, mythic, or brand allusions. A low allusion density is therefore not directly caused by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits Mara’s tournament hotel room in Linz, with meaningful reference to the indoor match court that immediately precedes the scene. Rabat and other tour locations are mentioned in backstory, but not inhabited as active present settings, so the story centers on two meaningful locales rather than many.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore their verbal spars in hotel rooms after matches, as he critiques her performance and future ambitions, all while she strives to prove her worth on the court.",
+      "prompt_reasoning": "The prompt explicitly anchors key action in hotel rooms after matches and on the tennis court through the protagonist's effort to prove her worth there. That directly supports a story meaningfully inhabiting a small number of locales rather than many."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains sustained back-and-forth quoted speech between Mara and Adrian across most of the scene, but it is still regularly interwoven with narration, description, and interior commentary rather than being almost all dialogue.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore their verbal spars in hotel rooms after matches, as he critiques her performance and future ambitions",
+      "prompt_reasoning": "The prompt explicitly asks for 'verbal spars' and for the relationship to be explored through them, which strongly calls for substantial direct dialogue. While it does not fix an exact proportion, the assigned high-dialogue value is mainly driven by that instruction."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and does not address 'the reader' or 'you' as an audience; dialog is only between characters.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt specifies direct address to the reader or any metafictional technique. The absence of fourth-wall breaking is therefore a writerly choice rather than a direct consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Mara’s post-match reckoning and evolving self-conception. Secondary arcs include her romantic/intellectual dynamic with Adrian and the coaching/scheduling conflict involving Alexei, but these remain tightly subordinate rather than forming a broad ensemble structure.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore their verbal spars in hotel rooms after matches, as he critiques her performance and future ambitions, all while she strives to prove her worth on the court. The narrative should delve into the subtle power dynamics and the unique blend of \"fondness\" and challenge that defines their bond, especially as her coach, Alexei, becomes a point of contention.",
+      "prompt_reasoning": "The prompt defines a main relational and athletic conflict and also explicitly introduces Alexei as a point of contention, which naturally creates one secondary arc alongside the main one. That supports a limited number of minor subplots rather than none or many."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Mara is treated sympathetically and as a developing talent, but the narrative does not present her as purely heroic. It highlights her insecurity, dependence on external validation, and indecision while still affirming her growth, producing a mixed but ultimately respectful stance.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for complex relationship dynamics, subtle power dynamics, and a blend of fondness and challenge, which encourages nuance. But it does not explicitly require the narrative's moral stance toward the protagonist to be ambivalent rather than affirmative or critical, so this value is not directly specified."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main scene unfolds mostly linearly in a single evening after the match, but the narration includes several clear backward jumps: general lessons learned by this stage, meeting Adrian the year before in Rabat, and summary movement through summer and autumn. These shifts interrupt strict chronology somewhat, though they are controlled and not radically disorienting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require flashbacks, time jumps, or any particular chronology beyond being about a rising player and post-match interactions. The moderate discontinuity comes from how the writer chose to organize the material, not from explicit prompt instructions."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often conveys emotion through bodily feelings and figurative language: Mara feels a pulse in her throat, legs buzzing, tightening in her chest, and a charged atmosphere between her and Adrian. While some emotions are named directly, the dominant pattern is embodied and metaphorical rendering rather than simple labels or action-only cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt calls for exploration of subtle power dynamics and a blend of fondness and challenge, it does not specify that emotions must be conveyed through bodily sensations and metaphors. That expressive mode is a stylistic choice beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

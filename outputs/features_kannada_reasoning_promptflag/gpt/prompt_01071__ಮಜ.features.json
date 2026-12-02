@@ -1,0 +1,96 @@
+{
+  "story_title": "ಮಂಜು",
+  "prompt_id": 1071,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial direct quoted speech across many scenes, but narration and descriptive exposition still occupy a large share of the text. Dialogue is important and recurring, yet it does not dominate the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies plot, mood, and revelations, but it does not require any particular dialogue-to-narration ratio. A balanced mix of dialogue and narration is a stylistic execution choice by the writer."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit cultural/scientific allusions and external-reference markers—especially to Venus, Cold War-era signal research, government observatories, and institutional jargon—but these references support the sci-fi horror frame rather than creating a densely allusive texture dependent on outside texts or myths.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly introduces an alien/Venus-related premise, so references to Venus are prompted. However, the assigned value concerns the density of allusions overall, and that density is not specified by the prompt; it reflects how the writer chose to elaborate the setup."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the central office/case-file departure point, the town of Harrow-Vale (including station, streets, police HQ, homes, and industrial zone as one primary urban locale), the riverside old station facility, and the hospital/rooftop aftermath. It does not range across many regions or worlds as active settings, despite references to Venus.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a city afflicted by mysterious fog and implies at least some encounter context with the superior and the alien presence, but it does not determine that the story must inhabit exactly two to four meaningful locales. The specific location scope is a storytelling choice."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and does not speak to the reader as 'you' in an audience-addressing sense; dialogue uses 'you' only between characters.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or metafictional framing. The absence of fourth-wall breaking is therefore not a direct consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is driven mainly by Kurt's investigation and revelation about the Venus presence. Secondary material exists—such as the local survival cases, the Inspector/Doctor investigative thread, and Helwer's buried past—but these support the main arc rather than forming multiple equally weighted interwoven storylines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out one main narrative line: Kurt is sent to a city, manipulated by his superior, confronts an alien presence, questions loyalties, and discovers the terrifying truth. It does not specify any subplots, so having one or two minor subplots is not directly prompt-determined."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Although Kurt is manipulated and morally troubled, the narrative ultimately validates his climactic choice to preserve human autonomy against enforced transformation. The ending frames him as a defender of flawed but rightful human freedom, not as a condemned or morally compromised protagonist.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires Kurt to struggle with his loyalties and uncover a horrific truth, but it does not explicitly require the narrative to frame him heroically in the end. The affirmative heroic stance is an interpretive and tonal choice beyond the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly told in forward chronological order, but it includes several meaningful temporal disruptions: retrospective exposition about the previous three weeks, references to training-era files, Helver's account of events thirty-two years earlier, Kurt's childhood memory gap, dream/vision sequences, and a brief skip to the aftermath days and weeks later. These shifts are clear and important but not so frequent or fragmented as to make the chronology highly disorienting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes backstory-like elements such as the superior's hidden agenda and Earth's planned fate, which may invite exposition, but it does not require a moderate level of chronological disruption. The degree of time-jumping is a structural choice by the writer."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly for agents and key characters—e.g., fear, trust, curiosity, regret, calm, disgust, and mixed emotional states—rather than relying primarily on bodily metaphor, action-only cues, or sustained suppression/ambiguity.",
+      "prompt_driven": true,
+      "prompt_basis": "ಮಂಜಿನ ಅಶಾಂತಿಗೊಳಿಸುವ ಸ್ವಭಾವವನ್ನು, ಅನ್ಯಗ್ರಹಿಯ ಸೂಕ್ಷ್ಮ ಚಿಂತನಾ-ನಿಯಂತ್ರಣವನ್ನು, ಮತ್ತು ಕರ್ಟ್ ತನ್ನ ನಿಷ್ಠೆಗಳನ್ನೇ ಪ್ರಶ್ನಿಸುತ್ತಾ ಹೇಗೆ ಹೋರಾಡುತ್ತಾನೆ ಎಂಬುದನ್ನು ಅನ್ವೇಷಿಸಿ",
+      "prompt_reasoning": "The prompt asks the story to explore the unsettling fog, subtle mind control, and Kurt's struggle as he questions his loyalties, which directly calls for emotional and psychological states to be foregrounded. That supports a mode where emotions are explicitly named."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

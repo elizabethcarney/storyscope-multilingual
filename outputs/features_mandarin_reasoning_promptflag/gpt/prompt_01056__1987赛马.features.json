@@ -1,0 +1,96 @@
+{
+  "story_title": "1987，赛马",
+  "prompt_id": 1056,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and reflective, but it never directly addresses the reader as 'you,' 'dear reader,' or an audience. It remains internal to the narrator's recollection and the story world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies Andrew's point of view, but it does not say anything about addressing the reader or breaking the fourth wall. The absence of direct address is therefore a writerly choice, not directly required by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by retrospective narration, description, and interpretation by the first-person narrator. Direct speech appears regularly at key scenes, but it occupies a clearly smaller proportion of the total text than the surrounding narrative exposition.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story from Andrew's perspective and describes thematic content, but it does not require any particular proportion of dialogue to narration. A low-dialogue, reflective balance is plausible from the prompt but not dictated by it."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of connected places: mainly Oaklawn racetrack (parking lot, stands, corridors, vendor area), plus the drive/home context and later the family kitchen/supermarket memory. These are more than one place, but not a wide regional network.",
+      "prompt_driven": true,
+      "prompt_basis": "1987年，他陪同父亲戴维每两个月前往一次奥克隆赛马场，观察父亲的一举一动。",
+      "prompt_reasoning": "The prompt explicitly anchors the story in recurring trips to Oaklawn racetrack and mentions Andrew accompanying his father there, which directly constrains the story to a small number of related locales rather than a wide geographical range."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural and historical references—e.g., Oaklawn racetrack, Buick, Dallas, church Easter, Houston, and a newspaper title—used mainly for period-setting and social texture rather than as a dense allusive framework. External references are present but clearly minor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt provides some concrete referents like 1987, Oaklawn racetrack, and named characters, which may naturally produce a few external references, but it does not require any particular density of allusion. The assigned low allusion level is not directly specified."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on the father-son confrontation at the racetrack, while secondary arcs include the father's pursuit of Therese and his recurring obsession with finding persimmons. These support and deepen the main conflict but do not form a large ensemble or multiple equally weighted plotlines.",
+      "prompt_driven": true,
+      "prompt_basis": "探讨他们之间微妙的紧张关系：戴维试图给一位前模特特蕾丝留下深刻印象，同时又拼命寻找柿子，借此揭示他隐藏的焦虑，以及他们这段关系中表演性的本质。",
+      "prompt_reasoning": "The prompt explicitly builds in a main father-son relationship arc plus at least two secondary strands: David trying to impress Therese and desperately searching for persimmons. That directly supports a structure with one or two minor subplots rather than no subplot at all."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The father is shown as vain, performative, and deceptive, yet also vulnerable, human, and capable of partial self-recognition. The narrative critiques his flaws without condemning him outright, ending in nuanced understanding rather than heroic affirmation or antiheroic subversion.",
+      "prompt_driven": true,
+      "prompt_basis": "探讨他们之间微妙的紧张关系：戴维试图给一位前模特特蕾丝留下深刻印象，同时又拼命寻找柿子，借此揭示他隐藏的焦虑，以及他们这段关系中表演性的本质。",
+      "prompt_reasoning": "The prompt frames David as both performative and anxious, and asks the story to reveal hidden anxiety and the performative nature of the relationship, which encourages a mixed rather than purely heroic or purely villainous treatment. This moral ambivalence is substantially guided by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story most often conveys emotion through gestures, posture, voice shifts, searching behavior, pauses, and actions—such as the father smoothing his hair, tightening his grip, forcing smiles, and repeatedly hunting for persimmons—rather than through direct emotion labels. While the narrator occasionally names feelings, the dominant method is inferred from behavior.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt asks to reveal hidden anxiety and subtle tension, it does not prescribe the dominant technique of emotional expression. Conveying emotion mainly through behavioral cues rather than explicit labels is a stylistic choice by the writer."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot largely unfolds in chronological order during a single day at the racetrack, but it includes several retrospective temporal shifts: habitual visits, the father's earlier persimmon memories, the mother's remarks, and later reflections from adulthood plus a later episode when persimmons are finally found. These jumps are clear and meaningful, but not so frequent or disorienting as to dominate the narrative.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes recurring visits ('every two months') and a climactic act of quiet rebellion, which could support some temporal movement, but it does not require the specific degree of chronological discontinuity assigned here. The exact use of flashbacks and later reflection is up to the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "WARRIOR",
+  "prompt_id": 1083,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial direct speech between Ava and Mike, but most of the text is still devoted to narrated description, interior reflection, and scene-setting rather than quoted dialogue alone.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story centered on Ava seeking physical and emotional connection with Mike, which makes some interaction likely, but it does not specify how much of the text must be rendered as direct quoted dialogue versus narration."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places within the same military base/war setting: the blast site/road in Afghanistan, the aid station, Mike’s quarters, and the shower trailer. These are more than a single setting, but they do not expand into many locales across a broader region.",
+      "prompt_driven": true,
+      "prompt_basis": "Lieutenant Ava, having barely survived an IED explosion that incinerated her armored vehicle, seeks a desperate, physical and emotional connection with Captain Mike. The narrative should delve into the raw aftermath of combat trauma, exploring how the stark intimacy within the military base's shower and sleeping quarters becomes a profound affirmation of life and feeling amidst the ever-present shadow of death and destruction.",
+      "prompt_reasoning": "The assigned value follows mainly from the prompt's explicit settings and events: the aftermath of an IED explosion, the military base shower, and sleeping quarters. These instructions naturally constrain the story to a small number of locales."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear explicit allusions to outside texts, myths, brands, or cultural artifacts beyond ordinary military-context terms and place references; its style relies on immediate sensory and emotional description rather than external reference.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not mention any external texts, myths, brands, or cultural artifacts that the story must reference. A lack of allusions is therefore a stylistic choice rather than something directly specified."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is in close third person and never directly addresses the reader or audience with second-person framing such as 'reader' or 'you' in an extradiegetic sense.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or any metafictional device. The absence of fourth-wall breaking is not directly determined by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed primarily through physical sensations and vivid metaphoric embodiment: fear 'lived deepest,' silence 'felt holy,' grief emerges as shaking, crying, pressure in her chest, and feeling unreal. While some explicit labels appear, the dominant mode is bodily and metaphorical rendering of inner states.",
+      "prompt_driven": true,
+      "prompt_basis": "seeks a desperate, physical and emotional connection with Captain Mike. The narrative should delve into the raw aftermath of combat trauma, exploring how the stark intimacy within the military base's shower and sleeping quarters becomes a profound affirmation of life and feeling amidst the ever-present shadow of death and destruction.",
+      "prompt_reasoning": "The prompt explicitly asks the story to 'delve into the raw aftermath of combat trauma' and to make intimacy an affirmation of life and feeling, which strongly drives an embodied, physical mode of emotional expression."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Ava’s immediate post-blast psychological crisis and search for grounding. A secondary arc involves the long-simmering relationship with Mike becoming explicit, and there is a minor thread of command guilt over her soldiers’ deaths, but these do not expand into multiple separate ensemble storylines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a central traumatic event and a central intimate connection, which could support minor secondary threads, but it does not require any particular number of subplots. The density of subplots remains the writer's choice."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is deeply sympathetic toward Ava and treats her trauma with compassion, but it does not frame her as straightforwardly heroic. It also acknowledges her guilt, compromised judgment, and morally complicated turn toward intimacy in the aftermath of catastrophe, yielding a mixed rather than purely affirmative stance.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames Ava as traumatized and desperate after surviving an explosion, which encourages sympathy and complexity, but it does not explicitly require an ambivalent or morally mixed stance rather than heroic or otherwise."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly organized around a short present-time sequence after the blast, but it includes several temporal shifts: retrospective framing ('Later, when the battalion surgeon asked...'), compressed summary of the explosion, references to the two days after, the third night, and brief look-backs to prior interactions with Mike over the previous months. These jumps are noticeable but not radically disorienting, since the chronology remains recoverable.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt refers to an explosion and its aftermath, it does not prescribe flashbacks, retrospective framing, or any particular degree of chronological jumping. The moderate discontinuity is a narrative structuring choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

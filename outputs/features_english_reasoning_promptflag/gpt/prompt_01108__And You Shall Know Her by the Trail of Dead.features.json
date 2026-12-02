@@ -1,0 +1,96 @@
+{
+  "story_title": "And You Shall Know Her by the Trail of Dead",
+  "prompt_id": 1108,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains sustained, frequent direct speech across many scenes, especially in exchanges between Rhye and Juno, Mercer, Rack, and Sar. However, it is still heavily supported by substantial narration, description, action, and interior framing, so dialogue does not dominate completely.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, conflict, and themes, but it does not require any particular dialogue-to-narration ratio. Frequent dialogue is a stylistic choice by the writer rather than a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage is rich in invented imagery and world-specific proper nouns, but it contains only a small number of clear external-style allusions rather than a dense network of references to real myths, texts, brands, or history. Terms like 'cathedral,' 'saints,' 'Reliquary,' and 'confession' evoke broader religious/cultural frames, yet explicit outside-reference density remains low.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a cyborg mercenary entering a virtual reality system and confronting a past self, but it does not call for references to external texts, myths, brands, or history. The low allusion density is therefore not directly specified by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story inhabits many distinct locales—the alley, server farm, undercity room under Sable Row, dive clinic beneath the aquarium, Saint Vitrum’s multiple internal districts, safehouses, and the weather-control annex—but they all remain within one broader urban/port-city region rather than spanning multiple countries or worlds in equal physical terms.",
+      "prompt_driven": true,
+      "prompt_basis": "must enter a dangerous virtual reality system to retrieve her partner, Rack, after his physical body is destroyed by a mob boss",
+      "prompt_reasoning": "The prompt directly requires movement between at least the physical world and a 'dangerous virtual reality system,' and also mentions Rack's physical body being destroyed, which implies both physical and virtual locales. That setup naturally drives a broader-than-single-location scope, though not the exact details of each place."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Rhye’s mission to enter Saint Vitrum, recover Rack, and decide the fate of the ledger. Secondary arcs exist—especially Rhye’s confrontation with her past/self and the later dissemination of the ledger—but they primarily support the central rescue-heist line rather than forming multiple equally weighted ensemble threads.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives one central mission plus thematic elements to explore, but it does not determine how many subplots the story should contain. Having only one or two minor subplots is a structural choice beyond the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative ultimately respects Rhye’s courage and loyalty, but it does not present her as purely heroic. It foregrounds her violent mercenary past, moral compromise, guilt, and ongoing damage, while still affirming her meaningful ethical choice in the present.",
+      "prompt_driven": true,
+      "prompt_basis": "Rhye, a cynical cyborg mercenary ... fighting a past, more ruthless version of herself, and grappling with her unexpected loyalty and the cost of rescuing Rack and the data",
+      "prompt_reasoning": "The prompt explicitly defines Rhye as 'a cynical cyborg mercenary' and requires her to grapple with loyalty and cost while confronting a more ruthless past self. Those elements directly push the protagonist toward a morally mixed presentation rather than a simple heroic one."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is in third person and never directly addresses the reader or audience as 'you' in a rhetorical sense; second-person forms appear only inside dialogue between characters or within in-world system prompts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify direct address or any metafictional device. The absence of fourth-wall breaking is simply a non-use of an optional technique, not something directly required by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through physical sensations and figurative description—e.g., pressure changing in Rhye’s chest, nausea at seeing Rack, memory gaps as lights going out, and the city/vault imagery mirroring fear, grief, and anger—rather than mainly explicit labels or purely action-only cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt asks the story to 'Explore Rhye's journey' and her grappling with loyalty and cost, it does not specify how emotions must be rendered stylistically. Conveying emotion through embodied sensations and metaphors is a writerly choice, not a direct prompt consequence."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot mostly advances forward in chronological order, but it includes several clear temporal shifts: an opening flashback to Rhye at fourteen, a jump to 'years later,' recollections of prior jobs and relationships, and memory-based intrusions inside Saint Vitrum. These disrupt linearity noticeably, though not so constantly or radically that chronology becomes hard to follow.",
+      "prompt_driven": true,
+      "prompt_basis": "fighting a past, more ruthless version of herself",
+      "prompt_reasoning": "The prompt requires Rhye to fight 'a past, more ruthless version of herself,' which strongly encourages some engagement with earlier phases of her life or identity and makes temporal shifts likely. That said, it does not mandate a heavily nonlinear form; the moderate discontinuity follows mainly from the prompt's required past-self confrontation."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

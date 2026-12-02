@@ -1,0 +1,96 @@
+{
+  "story_title": "Kilroy Was Here",
+  "prompt_id": 1079,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by first-person narration, description, reflection, and extended exposition, with direct quoted speech appearing regularly but occupying a clearly smaller share of the total text than the narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, conflict, setting, and approximate length, but it does not require a low-dialogue narration-heavy balance. The proportion of dialogue versus narration is a stylistic choice by the writer."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered primarily in Ward C of a V.A. hospital, but it also meaningfully inhabits a few adjacent locales: the hallway/day room/nurses’ station area, the solarium corridor/tunnel junction, and the old park/Heritage Garden outside. These are distinct physical settings, but all remain within one institutional complex rather than expanding into many regions.",
+      "prompt_driven": true,
+      "prompt_basis": "the unnamed narrator, a veteran in the geriatric ward of a V.A. hospital ... especially as embodied in Nurse Johnson and the forgotten Victorian park",
+      "prompt_reasoning": "The prompt explicitly anchors the story in a V.A. hospital geriatric ward and also specifically mentions Nurse Johnson and 'the forgotten Victorian park,' which directly supports a small set of meaningful locations rather than a broad geographic spread."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit allusions to wars and military history (Civil War, Army Air Forces, Korea, Chosin, Normandy, Khe Sanh, Basra), institutional history (V.A., Victorian soldiers’ home), religious/cultural references (rosary, Hail Marys, exorcist, Taps), and period artifacts. These references strongly shape the prose and atmosphere, though understanding the passage does not fully depend on outside knowledge, so it is not maximally allusive.",
+      "prompt_driven": true,
+      "prompt_basis": "the unnamed narrator, a veteran in the geriatric ward of a V.A. hospital ... starting with Corporal Harvey. The narrator and his fellow aging veterans, including the boisterous Burnside ... protect not just their own remaining lives, but the very memory and spirit of history itself",
+      "prompt_reasoning": "The prompt requires aging veterans in a V.A. geriatric ward, names military ranks and veterans, and frames the stakes as protecting 'history itself,' which naturally drives frequent military and historical references. The exact density and range of allusions are still partly stylistic, but this value is mainly rooted in the prompt's subject matter."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses the audience multiple times with phrases like “I ought to tell you this,” “You may think,” “Let me tell you,” and “if you should ever visit,” which explicitly positions a reader/listener.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt requires direct address to the reader. First-person narration is implied by 'unnamed narrator,' but breaking the fourth wall with 'you' is an additional rhetorical choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the ward’s struggle against the darkness threatening Harvey. Secondary material exists—such as the gradual restoration of the park and the emotional mini-arcs of Burnside and Harvey—but these support the central line rather than forming multiple equally weighted interwoven plots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out one central conflict and names a few important figures and thematic stakes, but it does not require the presence or limited number of subplots. The degree of subplotting is a structural choice beyond the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrator and the ward’s central human figures are ultimately treated as dignified, courageous defenders of memory and care. Their flaws and frailty remain visible, but the narrative clearly honors their stand as morally admirable rather than tragic, mixed, or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "must leverage their unique connection to the hospital's ghosts and their own grim humor to make a final stand. The goal is to protect not just their own remaining lives, but the very memory and spirit of history itself",
+      "prompt_reasoning": "The prompt frames the narrator and fellow veterans as making 'a final stand' to 'protect' vulnerable residents, memory, and history, which strongly cues an admiring, heroic treatment of the protagonists."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are most often shown through visible reactions and behavior—Harvey gripping the blanket, going pale, whispering; Mullen crying; Burnside joking, shouting, and laughing into the darkness; Johnson’s composure cracking only in action. While there are some metaphorical sensations, the dominant mode is reading emotion from what characters do, how they move, and how they speak.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions should be conveyed—whether through explicit labels, bodily metaphor, behavior, or ambiguity. That dominant expressive mode is a writerly execution choice."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly linear over the course of one night and its aftermath. It includes backstory, memories, and brief references to earlier periods (the war, the hospital’s history, 1969, later outcomes), but these are embedded as exposition rather than frequent disruptive chronology shifts. Time jumps exist, yet they do not strongly fracture the main chronological flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not prescribe a mostly linear chronology or any particular amount of flashback. Although references to veterans and history may invite backstory, the degree of chronological discontinuity is not directly set by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

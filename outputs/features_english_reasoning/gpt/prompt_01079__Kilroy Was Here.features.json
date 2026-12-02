@@ -1,0 +1,67 @@
+{
+  "story_title": "Kilroy Was Here",
+  "prompt_id": 1079,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by first-person narration, description, reflection, and extended exposition, with direct quoted speech appearing regularly but occupying a clearly smaller share of the total text than the narration."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered primarily in Ward C of a V.A. hospital, but it also meaningfully inhabits a few adjacent locales: the hallway/day room/nurses’ station area, the solarium corridor/tunnel junction, and the old park/Heritage Garden outside. These are distinct physical settings, but all remain within one institutional complex rather than expanding into many regions."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit allusions to wars and military history (Civil War, Army Air Forces, Korea, Chosin, Normandy, Khe Sanh, Basra), institutional history (V.A., Victorian soldiers’ home), religious/cultural references (rosary, Hail Marys, exorcist, Taps), and period artifacts. These references strongly shape the prose and atmosphere, though understanding the passage does not fully depend on outside knowledge, so it is not maximally allusive."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses the audience multiple times with phrases like “I ought to tell you this,” “You may think,” “Let me tell you,” and “if you should ever visit,” which explicitly positions a reader/listener."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the ward’s struggle against the darkness threatening Harvey. Secondary material exists—such as the gradual restoration of the park and the emotional mini-arcs of Burnside and Harvey—but these support the central line rather than forming multiple equally weighted interwoven plots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrator and the ward’s central human figures are ultimately treated as dignified, courageous defenders of memory and care. Their flaws and frailty remain visible, but the narrative clearly honors their stand as morally admirable rather than tragic, mixed, or antiheroic."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are most often shown through visible reactions and behavior—Harvey gripping the blanket, going pale, whispering; Mullen crying; Burnside joking, shouting, and laughing into the darkness; Johnson’s composure cracking only in action. While there are some metaphorical sensations, the dominant mode is reading emotion from what characters do, how they move, and how they speak."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly linear over the course of one night and its aftermath. It includes backstory, memories, and brief references to earlier periods (the war, the hospital’s history, 1969, later outcomes), but these are embedded as exposition rather than frequent disruptive chronology shifts. Time jumps exist, yet they do not strongly fracture the main chronological flow."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

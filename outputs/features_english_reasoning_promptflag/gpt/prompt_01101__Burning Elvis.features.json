@@ -1,0 +1,96 @@
+{
+  "story_title": "Burning Elvis",
+  "prompt_id": 1101,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly retrospective narration and descriptive interior reflection, with direct quoted speech appearing regularly but in relatively short stretches. Dialogue matters to characterization, yet it occupies a clearly smaller proportion of the total text than narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies first-person perspective, emotional fixation, and major events, but it does not require a low-dialogue narration-heavy ratio. The assigned proportion reflects the author's execution rather than an explicit prompt constraint."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage repeatedly invokes external cultural artifacts and figures—Greta Garbo, Joan Crawford, Montgomery Clift, Jean Harlow, Barbara Stanwyck, Billie Holiday, Edith Piaf, Elvis, Dietrich, Peter Lorre, Queen Christina, Joan Bennett, plus saints, martyrdom, ancient rites, and old Hollywood ephemera. These references are frequent and integral to the prose texture and characterization, though the story remains intelligible without specialist knowledge, so it is not fully reliant on allusion.",
+      "prompt_driven": true,
+      "prompt_basis": "Lindy next door. Follow the narrator's deepening, unrequited fascination with Lindy, a girl obsessed with old Hollywood, obscure knowledge, and the concept of \"burning\" to achieve redemption, culminating in their bizarre ritual of setting an Elvis effigy ablaze",
+      "prompt_reasoning": "The prompt explicitly says Lindy is 'obsessed with old Hollywood' and requires an 'Elvis effigy,' which directly encourages frequent cultural allusions, especially to old film figures and related pop-cultural references. A high allusion density is therefore substantially prompt-based."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story meaningfully inhabits several distinct locales within the same suburban area: the narrator’s house, Lindy’s house and bedroom, the shared street/neighborhood, school, the convenience store/library/festival grounds, the derelict nurseries, and later the rebuilt neighborhood landscape. These are multiple recurring physical settings, but all remain within one local region rather than spanning separate regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "from the perspective of the unnamed narrator, an observant adolescent in a quiet suburb, whose world becomes irrevocably altered by the arrival of Lindy next door ... culminating in their bizarre ritual of setting an Elvis effigy ablaze in the derelict nurseries",
+      "prompt_reasoning": "The prompt fixes a quiet suburb, the next-door neighbor relationship, and the derelict nurseries, which already implies multiple local settings within one area rather than a single room or a global journey. The assigned many-locales-within-one-region scope follows mainly from those specified setting elements."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator reflects retrospectively in first person and occasionally comments on memory and narration, but never directly addresses a reader as 'you' in the sense of audience address. Second-person moments are generic or figurative, not explicit reader-directed apostrophe.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct audience address or metafictional apostrophe. The absence of fourth-wall breaking is not a specific consequence of the prompt; it is simply a non-chosen stylistic option."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on the narrator's fascination with Lindy, their escalating bond, the fire ritual, and the later arson. Secondary material exists—such as the parents' marriage tensions, Lindy's father's departure, and neighborhood/social dynamics—but these function as minor supporting arcs rather than multiple fully interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a strong central arc: the narrator's fascination with Lindy, the ritual, and the aftermath of a devastating act. But it does not determine how many subplots the writer includes; minor side arcs versus many interwoven subplots remains an authorial choice."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Lindy is rendered with attraction, charisma, tenderness, and mystery, but also as dangerous, destructive, and morally culpable in a deadly arson. The narrative neither celebrates her as heroic nor frames her solely through tragic-flaw condemnation; instead it sustains fascination alongside moral revulsion and uncertainty.",
+      "prompt_driven": true,
+      "prompt_basis": "Follow the narrator's deepening, unrequited fascination with Lindy ... Explore the lingering emotional aftermath as the narrator struggles with the elusive nature of memory and the shock of a devastating, senseless act.",
+      "prompt_reasoning": "The prompt requires fascination, unrequited desire, emotional aftermath, and 'the shock of a devastating, senseless act,' which strongly pushes the story toward a mixed stance of attraction and horror rather than simple heroization or approval. That ambivalence is substantially built into the requested material."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narration is mostly chronological, but it is strongly mediated by retrospective memory and includes frequent temporal layering: summaries of the neighborhood before Lindy, iterative seasonal passages, jumps forward ('Years later...'), and reflective returns that cast later knowledge backward onto earlier scenes. These shifts noticeably disrupt straight chronology, though not to the extreme fragmentation of a fully non-linear structure.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the lingering emotional aftermath as the narrator struggles with the elusive nature of memory",
+      "prompt_reasoning": "The prompt explicitly asks for lingering aftermath and a struggle with memory, which naturally invites retrospective temporal movement and jumps between past events and later reflection. While not forcing a specific degree-4 structure, the assigned discontinuity is mainly prompted by that memory-and-aftermath framing."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story usually conveys emotion through what characters do, how they look, and how they speak rather than through direct naming of feelings: Lindy’s eye-rolling, silences, ceremonial handling of objects, the narrator’s flushing, pacing, watching, and altered behavior all signal emotion indirectly. While some feelings are occasionally named, the dominant mode is behavioral cue and action.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for fascination, aftermath, and memory, but it does not require emotions to be conveyed primarily through behavior rather than explicit naming or metaphor. That dominant expressive mode is a stylistic choice by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "正如你将我们造成的",
+  "prompt_id": 1092,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never directly addresses the reader as 'you' in an audience-facing way. Second-person forms appear only within dialogue between characters, not as narration speaking to the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, setting, conflict, and approximate length, but it does not require or forbid direct address to the reader or any fourth-wall-breaking technique. So this value reflects a narrative choice beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains one or two minor cultural-religious allusions, chiefly to Christian church imagery and terms such as chapel, altar, saintly halo, pastor, priest, anointing, angels, and redemption. These references shape the symbolic frame, but the prose does not rely on dense external references to specific texts, myths, or historical/cultural artifacts.",
+      "prompt_driven": true,
+      "prompt_basis": "在午夜时分，残缺者们聚集在一座被掏空的加油站小教堂里，在他们畸形的传教士瑞安的引导下寻求慰藉",
+      "prompt_reasoning": "The prompt explicitly places the story in a 'little chapel' and centers it on a preacher figure seeking comfort, which naturally supplies some Christian/religious imagery and terminology. That directly supports a low level of religious allusion, though not dense external referencing."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "A large portion of the story consists of direct quoted speech, especially in the long exchange between Ben and Ryan and the later responses from others. However, the text still contains substantial narrative framing, scene description, and character exposition, so dialogue is frequent but does not fully dominate.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires Ben to try to break Ryan's spirit and Ryan's wisdom to challenge Ben, which implies some confrontation, but it does not specify how much of the story must be rendered as direct quoted dialogue versus narration. The high dialogue proportion is therefore a stylistic choice by the writer."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is anchored primarily in the abandoned gas station and especially its inner 'little chapel,' with the interstate roadside and surrounding wasteland also meaningfully inhabited as adjacent physical space. Other places like daytime streets, hospitals, or churches are mentioned mostly in backstory rather than as fully inhabited present locales.",
+      "prompt_driven": true,
+      "prompt_basis": "在午夜时分，残缺者们聚集在一座被掏空的加油站小教堂里",
+      "prompt_reasoning": "The prompt explicitly anchors the action in a hollowed-out gas station chapel at midnight and does not call for travel across many places. That directly drives a narrow location scope centered on one main setting with only limited adjacent space."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main scene unfolds mostly in linear real time over a single night, from after midnight toward dawn. There are some backward-looking summaries and character backstories, plus habitual phrases like 'every midnight,' but these do not sharply disrupt chronology or create frequent temporal jumps.",
+      "prompt_driven": true,
+      "prompt_basis": "在午夜时分，残缺者们聚集在一座被掏空的加油站小教堂里……一个新的残缺者到来了……描写本如何绝望地试图击碎瑞安的精神……以及瑞安的静默智慧如何挑战本",
+      "prompt_reasoning": "The prompt frames the story around a single midnight gathering, Ben's arrival, and the ensuing confrontation and revelation. This setup directly favors mostly linear progression over one continuous scene, with little need for major time jumps."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is primarily a single central confrontation between Ryan and Ben within the midnight gathering. Secondary material exists in the brief arcs of Mara, Gide, and Eli, but these function as minor supporting threads rather than multiple fully interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "写一个短篇故事，讲述在午夜时分，残缺者们聚集在一座被掏空的加油站小教堂里，在他们畸形的传教士瑞安的引导下寻求慰藉。一个新的残缺者到来了，本，一个扭曲的、脸上布满孔洞、坐在破旧轮椅里的男人，他声称自己是一个折磨人的“主人”的爪牙，被派来腐蚀瑞安。描写本如何绝望地试图击碎瑞安的精神，揭露他们生命中所谓徒劳无望的本质，以及瑞安的静默智慧如何挑战本自我施加的折磨，并揭示他们痛苦的真正本质以及他们周围这个世界的真相。",
+      "prompt_reasoning": "The prompt specifies one central dramatic arc: the midnight gathering, Ben's arrival, his attempt to corrupt Ryan, and Ryan's response revealing truth. It does not ask for multiple parallel storylines, so a main plot with only minor secondary threads follows directly from the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative clearly validates Ryan’s role and outlook: he resists despair, speaks truth with compassion, helps transform the room, and guides Ben toward a first step of release. The ending confirms his moral authority rather than critiquing or undermining him.",
+      "prompt_driven": true,
+      "prompt_basis": "在他们畸形的传教士瑞安的引导下寻求慰藉……以及瑞安的静默智慧如何挑战本自我施加的折磨，并揭示他们痛苦的真正本质以及他们周围这个世界的真相",
+      "prompt_reasoning": "The prompt presents Ryan as a guiding preacher whose 'silent wisdom' challenges Ben's self-torment and reveals deeper truth. That framing directly cues an ultimately validating, morally affirmative treatment of Ryan rather than a critical or antiheroic one."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—e.g., despair, shame, anger, fear, pity, exhaustion, and hope—rather than relying primarily on bodily metaphor, pure behavior, or sustained ambiguity.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt demands emotional and philosophical conflict, but it does not specify that emotions must be conveyed through explicit labels rather than bodily sensation, metaphor, or behavior. That mode of expression is a prose-level choice by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

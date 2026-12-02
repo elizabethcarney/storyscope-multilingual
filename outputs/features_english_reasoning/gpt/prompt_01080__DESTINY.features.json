@@ -1,0 +1,67 @@
+{
+  "story_title": "DESTINY",
+  "prompt_id": 1080,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains extensive direct quoted speech across many scenes, but it is still heavily supported by first-person narration, description, memory, and reflection. Dialogue is frequent rather than dominant."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered primarily on Gran’s house and especially the garden/playhouse, but it also meaningfully includes the doctor’s office/hospital context and Clara’s home life via Don’s remote environment and references to their apartment. These are a small set of distinct locales rather than a single place or a large regional spread."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only one or two minor explicit cultural/literary references, such as Treasure Island and Bara Brith. Most of its texture is built from original imagery and thematic motifs rather than a dense network of external allusions."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is narrated in first person and includes dialogue, but neither narrator nor characters directly address the reader or audience as reader/audience."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot proceeds mostly linearly, but it is repeatedly interrupted by memories, summaries of prior events, and background recollections about the grandfather, childhood, marriage, and recent decline. These shifts are noticeable and meaningful, yet they do not radically fragment chronology or make the timeline hard to follow."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are conveyed most often through what they do, how they speak, pauses, gestures, and interactions—e.g., Clara holding the wrench, standing still in the garden, Don looking away or hesitating, Gran stiffening or patting a seat—rather than through direct labels like 'she felt sad.'"
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Clara, Gran, and the decision over care versus honoring Gran’s imaginative worldview. A substantive secondary arc concerns Clara’s strained marriage with Don and his immersion in virtual worlds, which parallels the story’s main concerns about grief, reality, and constructed consolations. Other elements support the main line but do not form multiple fully interwoven ensemble subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Clara with sympathy and emotional legitimacy, but not as purely heroic. Her choices are complicated, imperfect, and ethically fraught; the story emphasizes uncertainty rather than endorsing her as unequivocally right. It validates her refusal of institutional simulation while also acknowledging risks, guilt, and the limits of everyone’s coping methods."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    }
+  }
+}

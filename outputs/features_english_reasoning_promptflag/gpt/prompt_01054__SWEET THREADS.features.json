@@ -1,0 +1,96 @@
+{
+  "story_title": "SWEET THREADS",
+  "prompt_id": 1054,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many stretches of direct quoted speech throughout scenes, but narration and descriptive exposition remain substantial and often frame, interrupt, or interpret the dialogue. Dialogue is frequent rather than merely occasional, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, conflict, and plot situation, but it does not require a dialogue-heavy presentation or any particular dialogue-to-narration ratio. Frequent dialogue is a stylistic choice the writer made in realizing the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits Scoter village and a few closely connected sub-locations within it and its immediate outskirts: the inn/common room, the green/maypole, the north meadow/ditch, and Nan Prigg’s hives. It does not range across many regions during the narrated present action.",
+      "prompt_driven": true,
+      "prompt_basis": "arrive in a seemingly peaceful village like Scoter. When the townsfolk, and even the two friends, inexplicably turn surly and quarrelsome, Olgrun notices strange purple flowers that bees avoid. Explore how their unique, complementary talents are tested as they work to uncover the source of the strange affliction—a spreading magical \"plague\"—and restore harmony",
+      "prompt_reasoning": "The prompt anchors the story in a peaceful village like Scoter and in the process of uncovering a local spreading affliction, which strongly constrains the action to the village and nearby areas rather than many far-flung places. That supports a small number of locales."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural or historical references, such as 'household gods,' 'a duchess,' and 'the quarrels of Baron Leth.' These are minor in frequency and do not structurally organize the prose, which relies far more on original fantasy-world description than on dense allusion.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for references to external texts, myths, history, brands, or cultural artifacts. Low allusion density is therefore not directly caused by the prompt, even if an original fantasy setup may make few allusions likely."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is narrated in third person and never addresses the reader or audience as 'you' in a direct rhetorical sense. Dialogue is only between characters, not aimed at the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt requires direct address to the reader or forbids it. The absence of fourth-wall breaking is a narrative choice, not something explicitly specified by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is primarily a single mystery-and-cure arc about the village affliction, but it includes a meaningful secondary relational arc: the strain and reaffirmation of Olgrun and Therbin’s friendship under the plague’s influence. Village interpersonal flare-ups function more as texture than fully separate subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore how their unique, complementary talents are tested as they work to uncover the source of the strange affliction—a spreading magical \"plague\"—and restore harmony, all while their own friendship is strained by the very magic they seek to defeat.",
+      "prompt_reasoning": "The prompt explicitly requires both the main mystery/plague-restoration plot and a secondary friendship-strain arc. That directly supports having one or two minor subplots rather than no subplot at all or a large ensemble of many subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative clearly esteems the central protagonists, especially the paired protagonists Olgrun and Therbin, as capable, generous problem-solvers who save the village. Their flaws and conflicts are acknowledged, but the ending validates their courage, cooperation, and moral purpose rather than condemning or subverting them.",
+      "prompt_driven": true,
+      "prompt_basis": "Olgrun, a jovial honeywalker who speaks to bees, and his fastidious companion Therbin, a master weaver of magical threads... Explore how their unique, complementary talents are tested as they work to uncover the source of the strange affliction—a spreading magical \"plague\"—and restore harmony",
+      "prompt_reasoning": "The prompt frames Olgrun and Therbin as complementary problem-solvers working to uncover the source of an affliction and restore harmony. That setup directly encourages an ultimately affirmative, heroic stance toward them."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told mostly in straightforward chronological order from arrival in Scoter through the next day’s investigation and resolution. There are a few brief backward references (e.g., twelve years of travel together, prior journeys, past village events), but these are explanatory rather than disruptive, so time-jumping is limited and mild.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a straightforward sequence of arrival, affliction, investigation, and restoration, but it does not explicitly require linear chronology. The low level of time-jumping is more a structural execution choice than a directly specified constraint."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are conveyed mainly through actions, tone, expressions, and physical reactions—e.g., smiles faltering, staring, snapping, tightening jaws, glances, and quarrels—rather than through direct emotion labels or sustained sensory-metaphoric interiority.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires that friendship be strained and that townsfolk turn surly and quarrelsome, but it does not dictate how emotions must be represented on the sentence level. Conveying emotion mainly through behavior rather than labels or metaphor is a stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

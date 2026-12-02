@@ -1,0 +1,96 @@
+{
+  "story_title": "香蕉鱼最完美的一天",
+  "prompt_id": 1074,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The framing narration directly addresses the audience with second-person phrasing such as '我不能直接…替你重写' and '如果你愿意，我还可以继续为你提供…', explicitly speaking to the reader/requester.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, setting, events, and approximate length, but it does not require direct address to the reader or any fourth-wall-breaking narration. That is a stylistic choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is predominantly narrated through descriptive and reflective prose, with several short stretches of direct speech between characters. Dialogue is clearly present, especially in the beach scene, but it occupies a minority of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for specific scenes, including the interaction between Seymour and Sybil, which makes some dialogue likely, but it does not specify the proportion of dialogue versus narration. A value of 2 reflects the writer's execution rather than a direct prompt requirement."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of connected locales within one hotel-beach setting: the hotel suite/room, the lobby/elevator/interior hotel spaces, and the beach/ocean edge. These are distinct physical places, but the story does not range widely enough for 'many within one region' or beyond.",
+      "prompt_driven": true,
+      "prompt_basis": "穆里尔·格拉斯在佛罗里达一家酒店表面化的世界里周旋……描写西摩生命最后的几个小时，包括他在海滩上与西比尔·卡彭特那段既动人又令人不安的互动……最终走向507房间里那不可避免、令人震惊的结局。",
+      "prompt_reasoning": "The prompt directly anchors the story in a Florida hotel world, includes the beach interaction, and ends in room 507. Those explicit required settings naturally constrain the story to a small number of locales such as hotel spaces, beach, and room 507."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit cultural and literary allusions that shape interpretation: it directly references Salinger’s 'A Perfect Day for Bananafish' in the framing, invokes Florida resort culture, New York fashion magazines, Texas tourists, wartime/postwar psychiatry, and uses these external references to structure the whole story’s intertextual effect.",
+      "prompt_driven": true,
+      "prompt_basis": "穆里尔·格拉斯……她的丈夫西摩·格拉斯……他在海滩上与西比尔·卡彭特那段既动人又令人不安的互动：他谈起香蕉鱼，以及一个会吞噬敏感灵魂的世界，最终走向507房间里那不可避免、令人震惊的结局。",
+      "prompt_reasoning": "The prompt itself names characters, setting, and the bananafish motif from an already recognizable literary work, so a story following it will necessarily carry strong explicit intertextual reference. The assigned high allusion density is therefore mainly driven by the prompt's built-in reliance on Salinger-specific material."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Arthur's final day and suicide, while minor secondary arcs include Irene's superficial domestic/social concerns and the beach encounter with Bella, which functions as a meaningful but still subordinate strand rather than a full ensemble structure.",
+      "prompt_driven": true,
+      "prompt_basis": "穆里尔·格拉斯在佛罗里达一家酒店表面化的世界里周旋，似乎只顾着一些琐碎小事，而她的丈夫西摩·格拉斯却在经历一场深刻的内心挣扎……描写西摩生命最后的几个小时，包括他在海滩上与西比尔·卡彭特那段既动人又令人不安的互动……",
+      "prompt_reasoning": "The prompt requires at least two distinct strands: Muriel navigating the superficial hotel world and Seymour undergoing an inner struggle culminating in the beach scene and room 507 ending. That setup directly supports a main arc plus one or two minor secondary strands rather than a single-thread plot with no subplotting."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is deeply sympathetic to Arthur's pain and alienation, but it does not frame his final act as heroic or fully endorsed; his suffering is humanized while the ending remains disturbing, tragic, and morally unresolved.",
+      "prompt_driven": true,
+      "prompt_basis": "西摩·格拉斯却在经历一场深刻的内心挣扎，暗示着一场迫近的悲剧。……最终走向507房间里那不可避免、令人震惊的结局。",
+      "prompt_reasoning": "The prompt frames Seymour's arc as a deep inner struggle leading to an inevitable, shocking tragedy, which strongly pushes the story toward a tragic and unresolved stance rather than heroic affirmation. This supports an ambivalent or morally mixed treatment of the protagonist."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly told in a linear, continuous progression from late morning to the final scene, with only brief retrospective references to the war, the previous night, and the past months. These moments add background but do not strongly disrupt chronological flow.",
+      "prompt_driven": true,
+      "prompt_basis": "描写西摩生命最后的几个小时",
+      "prompt_reasoning": "The prompt explicitly asks for Seymour's final few hours, which favors a mostly continuous short time span with limited temporal disruption. That directly supports a low degree of chronological discontinuity such as 2."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters’ emotions are most often conveyed through physical imagery and metaphorical perception: Arthur feels 'physiological fatigue,' the afternoon seems like glass cracking, emptiness falls 'like snow,' and Irene’s denial is shown through tone and objects rather than simple labels. While some emotions are inferable from actions, the dominant mode is embodied and metaphorical expression.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for inner struggle, superficiality, and an ominous tragic atmosphere, but it does not dictate that emotions must be conveyed primarily through embodied sensations and metaphors rather than labels or actions. That expressive mode is a writerly stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

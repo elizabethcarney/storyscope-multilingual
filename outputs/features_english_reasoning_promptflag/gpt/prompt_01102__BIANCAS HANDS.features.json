@@ -1,0 +1,96 @@
+{
+  "story_title": "BIANCA'S HANDS",
+  "prompt_id": 1102,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by narration, description, and Ran’s perceptions, with occasional quoted exchanges scattered throughout. Dialogue is clearly present and important, but it occupies a relatively small proportion of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, plot progression, and approximate length, but it does not require a low-dialogue mode. A story following Ran's obsession could be written with much more or much less direct speech, so this proportion is a writerly choice rather than a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only one or two minor explicit external references—e.g., Italy, the Carpathians, and vague saint/sorceress/devil folklore—but it does not build its style around dense named allusions to texts, myths, history, or cultural artifacts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for references to external texts, myths, history, brands, or other cultural artifacts. Any sparse allusions in the story are optional stylistic choices, not something explicitly supplied by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the electrical shop, the Vale house as the main later setting, and within that house the hidden room as a major climactic locale. Although the route to the hill districts and the grounds are mentioned, the narrative does not range across many separate regions.",
+      "prompt_driven": true,
+      "prompt_basis": "Ran, a simple shop assistant, becomes enthralled by the otherworldly beauty and uncanny sentience of Bianca's hands. Following Ran as he moves into the isolated house of Bianca and her mother",
+      "prompt_reasoning": "The prompt directly constrains the setting scope by centering the action on Ran moving into Bianca and her mother's isolated house, with his earlier life as a shop assistant implying at least the shop as another locale. This naturally yields a small number of meaningful locations rather than a wide-ranging setting."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story uses third-person narration and never directly addresses 'the reader' or 'audience'; dialogue is only between characters.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt calls for direct address to the reader or audience. The absence of fourth-wall breaking is therefore not directly caused by the prompt, just consistent with an ordinary way of telling the requested story."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is primarily a single escalating arc: Ran’s fascination, service, revelation, and consent to inheritance. Secondary material exists—such as the mother’s history with Bianca and the family curse/backstory—but these function as minor supporting arcs rather than multiple fully interwoven subplot lines.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where Ran, a simple shop assistant, becomes enthralled by the otherworldly beauty and uncanny sentience of Bianca's hands. Following Ran as he moves into the isolated house of Bianca and her mother, explore his escalating, single-minded devotion to these hands, which appear to live independently from Bianca's 'imbecile' body. The story should culminate in the terrifying and sublime 'possession' Ran yearns for, revealing the true nature of their strange connection and the ultimate sacrifice demanded for such a bond.",
+      "prompt_reasoning": "The prompt lays out a strongly focused central arc: enthrallment, moving into the house, escalating devotion, and a climactic possession and sacrifice. That structure directly encourages a primary plot with at most limited secondary material rather than multiple substantial subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither celebrates Ran as heroic nor frames him only as condemned by a tragic flaw. It presents his surrender as horrifying, erotic, and revelatory at once: he becomes complicit in perpetuating evil, yet the narration remains deeply aligned with his awe and longing rather than purely judging him.",
+      "prompt_driven": true,
+      "prompt_basis": "explore his escalating, single-minded devotion to these hands... The story should culminate in the terrifying and sublime 'possession' Ran yearns for, revealing the true nature of their strange connection and the ultimate sacrifice demanded for such a bond.",
+      "prompt_reasoning": "The prompt does shape the moral stance by requiring a 'terrifying and sublime' possession, Ran's 'single-minded devotion,' and an 'ultimate sacrifice,' which push the protagonist away from straightforward heroism or simple villainy toward a mixed, unsettling presentation. That said, the exact evaluative stance is still somewhat interpretive, but the assigned ambivalence is mainly rooted in the prompt's framing."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told mostly in linear chronological order, moving from first meeting to repeated visits, moving in, and the final transfer ritual. There are some moderate temporal compressions and references to earlier history ('a week later,' 'the third time,' the mother’s backstory, and the ledger’s past notes), but these do not sharply disrupt the forward flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies an overall progression from enthrallment to moving in to culmination, which favors a mostly chronological arc, but it does not directly dictate the exact degree of temporal discontinuity. The relatively linear handling is therefore a likely but not required narrative choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters’ emotions are conveyed mainly through physical sensations and figurative language: Ran’s throat tightens, a shiver passes through him, thrill borders on nausea, terror becomes inseparable from grace, and desire, devotion, and dread are rendered through tactile metaphors rather than mostly direct labels or action alone.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt asks to 'explore' devotion and calls the climax 'terrifying and sublime,' it does not prescribe that emotions be conveyed specifically through embodied sensations and metaphors rather than labels or actions. That dominant expressive mode is a stylistic choice beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

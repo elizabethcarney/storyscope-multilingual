@@ -1,0 +1,67 @@
+{
+  "story_title": "THE KNIFE",
+  "prompt_id": 1106,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by first-person narration, reflection, and descriptive interior processing. Direct speech appears regularly in key scenes, but it occupies a minority of the total text rather than balancing with or dominating the narration."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered in one house but meaningfully inhabits several distinct spaces within it: the kitchen, hallway/front room, dining room, bedroom upstairs, and scullery. These are multiple physical locales, but all remain within a single domestic setting rather than expanding to a wider region."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains virtually no explicit allusions to external texts, myths, historical events, brands, or named cultural artifacts. References such as 'policemen in films' or generic advertisements/storybooks are broad cultural touchpoints, not clear allusions that structure the prose."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is told in first person and reflects on events, but neither the narrator nor any character directly addresses a reader or audience as 'you' in the sense of speaking to the reader."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and mental states directly—fear, hatred, shame, tenderness, calm, irritation, amusement—rather than relying mainly on ambiguity or only bodily/action cues. Although embodied sensations and behavior are also present, direct labeling is the dominant mode."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the home invasion and the protagonist’s effort to protect her daughter. Secondary material exists but remains limited: the near-assault upstairs, the police/husband aftermath, and the lingering psychological aftermath. These deepen the main arc rather than forming multiple fully interwoven subplot lines."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats Harriet’s conduct as courageous and morally justified, even while acknowledging her self-doubt and compromises. Her calm, strategic compliance and brief refusal are framed as protective acts in service of her daughter, leading the story to affirm her rather than condemn or subvert her."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main action unfolds mostly in linear order over a single morning and its aftermath, but the narrator repeatedly interrupts chronology with retrospective commentary, returns to the hallway moment, and brief forward-looking reflections from later in time. These shifts are noticeable but do not radically fragment the timeline."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

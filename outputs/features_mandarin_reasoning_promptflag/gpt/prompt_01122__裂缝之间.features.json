@@ -1,0 +1,96 @@
+{
+  "story_title": "裂缝之间",
+  "prompt_id": 1122,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narration is inward and scene-focused, and no narrator or character explicitly addresses the reader or audience as 'you' in the rhetorical sense of speaking to the audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires Emma's point of view, but it does not specify whether the story should directly address the reader or break the fourth wall. The absence of direct address is therefore a writerly choice, not a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of key places: the train journey, Newcastle/Jesmond with the decaying house as the main site, and the nearby hotel. London and earlier memories of Newcastle appear but are secondary or flashback references rather than additional fully inhabited settings.",
+      "prompt_driven": true,
+      "prompt_basis": "艾玛是一名乘火车前往纽卡斯尔的女人，她勉强同意见她疏远已久的前男友普伦蒂斯……在艾玛面对普伦蒂斯日渐腐坏的身体和精神状态时，她来到他位于杰斯蒙德、破败不堪的家中",
+      "prompt_reasoning": "The prompt explicitly supplies several key physical settings: a train to Newcastle, Prentiss's house in Jesmond, and Emma's arrival there. That directly constrains the story to at least a small set of locales rather than a single location or a wide multi-regional scope, supporting the assigned value."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains place names and ordinary real-world references (York, Durham, Newcastle, Jesmond, St Andrew's church), but these function as setting details rather than explicit literary, mythic, historical, or cultural allusions shaping interpretation. The prose does not rely on external-reference density.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives place names and character names, but it does not call for literary, mythic, historical, or cultural allusions. A low allusion density reflects how the story was written, not something the prompt directly determines."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many direct speech exchanges between Emma and Prentiss, plus quoted phone dialogue, but substantial first-person narration, description, and reflection still frame and dominate the scenes between speeches. Dialogue is frequent rather than merely occasional, yet it does not overtake the text entirely.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up a meeting and confrontation between Emma and her ex, which makes dialogue likely, but it does not require any particular dialogue-to-narration ratio. The degree of dialogue is therefore not directly prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Emma returning to confront Prentice and the reality of the cracks. Secondary material exists—especially the past romance/backstory and Emma’s guilt-love conflict—but these support the central line rather than forming multiple equally developed interwoven arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt defines a central plot line—Emma travels to see Prentiss, confronts his decay, examines the cracks, and struggles between attraction and fear—but it does not specify additional subplot structure. Having only minor subplots follows from the writer's execution rather than an explicit prompt requirement."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist sympathetically but not heroically. Emma is compassionate, fearful, guilty, and hesitant; she neither cleanly triumphs nor falls through a defining moral flaw. The ending preserves uncertainty and moral complexity rather than affirming or condemning her.",
+      "prompt_driven": true,
+      "prompt_basis": "她必须在自己对他的 lingering attraction 和那种可怕的可能性之间挣扎：也许他关于某种“从裂缝里出来”的妄想，是真的。",
+      "prompt_reasoning": "The prompt explicitly requires Emma to struggle between lingering attraction and the terrifying possibility that Prentiss may be right. That built-in tension and uncertainty strongly drive an ambivalent moral stance toward her rather than a clearly heroic or condemnatory one."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through bodily sensations and figurative language: Emma's nails digging into her palm, her stomach dropping, chest tightening, blood going cold, and recurring metaphors of cracks, rot, and structural failure. While some feelings are named explicitly, the dominant mode is somatic and metaphorical.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires emotional conflict and horror, but it does not specify that emotions must be conveyed through bodily sensations and metaphors rather than explicit labels or behavior alone. That dominant expressive mode is a stylistic choice beyond the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narration is not linear: it begins on the present train journey, then repeatedly shifts to six years earlier, two years earlier, the previous week, and back to the present. These flashbacks are substantial and explanatory rather than constant fragmentation, so disruption is strong but not maximally extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt establishes present action plus a long-estranged ex and lingering attraction, which makes backstory plausible, but it does not require flashbacks or a strongly discontinuous chronology. The assigned level of time-jumping is therefore not directly determined by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

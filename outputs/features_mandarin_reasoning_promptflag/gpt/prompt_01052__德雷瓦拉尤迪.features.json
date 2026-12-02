@@ -1,0 +1,96 @@
+{
+  "story_title": "德雷·瓦拉·尤·迪",
+  "prompt_id": 1052,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is a first-person confession, but the narrator never explicitly addresses a reader or audience as 'you,' 'reader,' or equivalent; it remains inward and testimonial rather than directly audience-facing.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story from the narrator's perspective, but it does not specify whether the narrator should directly address the reader or avoid doing so. So the absence of direct address is a writer choice, not a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across numerous meaningful locales: the narrator’s mountain homeland in the Suleiman range, border routes, and multiple towns including Bannu, Kohat, Peshawar, Nowshera, Lahore, Multan, Rawalpindi, Rohat, and prison/court settings in British India. It also explicitly crosses an international/political boundary between tribal borderlands and British India, so this exceeds one-region movement.",
+      "prompt_driven": true,
+      "prompt_basis": "他踏上一段不屈不挠、艰苦卓绝的旅程，穿越西北边境并进入英属印度",
+      "prompt_reasoning": "The prompt explicitly requires a journey 'across the Northwest Frontier and into British India,' which directly implies movement across multiple meaningful locations and across a regional/political boundary rather than remaining in one place."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit cultural-historical allusions that materially shape its texture: Pashtun honor codes such as namus and badal, Pashtun tribal groups, British India, Sikh soldiers, Urdu, military bureaucracy, and Islamic references such as Allah. These are not merely incidental but structure the narrator’s worldview and the conflict, though the prose does not rely on a very dense web of literary or mythic references beyond its historical-cultural frame.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者是一位无名的普什图马贩子……穿越西北边境并进入英属印度……在这场追逐中，部族法与无处不在的英国法律正面碰撞",
+      "prompt_reasoning": "The prompt itself supplies a historically and culturally specific setting, identity, and conflict structure involving Pashtun tribal law and British colonial law. That directly motivates a high density of cultural-historical references in the story's texture."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is dominated by a single revenge arc, but it includes a substantive secondary moral arc: the protagonist’s retrospective reckoning with the wrongful killing of his wife. There are also minor institutional encounters with colonial law and imprisonment, but these support rather than rival the main plot.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly mandates the main revenge plot and also provides at least one major backstory element—the killing of the unfaithful wife—that can function as a secondary arc. However, the exact degree to which this becomes a substantive subplot rather than background is up to the writer, so this specific value is not directly required."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative treats the protagonist with sympathy but ultimately condemns the honor-and-revenge code and his fatal credulity, jealousy, and violence. His own final self-judgment centers on having killed his innocent wife, making the overall stance tragic and critical rather than heroic or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "他唯一的驱动力，是对达乌德·沙阿的复仇之欲，已吞噬了他的全部心神。他对荣誉的追逐曾使他残忍地杀死了不忠的阿巴扎伊妻子，如今则化作一场绝望的、历时多年的追猎",
+      "prompt_reasoning": "The prompt frames the protagonist through obsessive revenge, honor-driven brutality, and a desperate years-long hunt, all of which strongly cue a tragic-critical treatment rather than a straightforwardly heroic one. The specified prior murder of his wife especially drives a flaw-centered moral stance."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is largely told retrospectively from near the end of the protagonist's life, with major temporal shifts backward across decades and summary jumps such as the seven-year pursuit, prison periods, and movement from crime to trial to imminent execution. The sequence remains intelligible overall, but it significantly disrupts straightforward present-to-past chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes past actions, a present journey, and a pursuit lasting many years, which encourages temporal span and likely retrospection. But it does not explicitly require a discontinuous chronology or major time-jumping structure; that is a narrative choice."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly a first-person retrospective narration with extended reflection and description. Direct quoted speech appears at several key moments—especially in the confrontation with Daud, the trial, and a few remembered utterances—but it occupies a small minority of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a first-person short story from the narrator's perspective, but it does not specify how much dialogue should appear. A narration-heavy balance is plausible, yet not directly mandated."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and inner states directly: hatred, fear, pleading, weariness, emptiness, and uncertainty are explicitly stated rather than only implied through action or bodily sensation. While imagery and behavior also appear, direct labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies intense emotional material—revenge, obsession, honor, desperation—but it does not require that emotions be conveyed primarily through explicit labels rather than imagery, action, or ambiguity. That mode of expression is the writer's choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

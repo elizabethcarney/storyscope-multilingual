@@ -1,0 +1,96 @@
+{
+  "story_title": "《穆尔在沙斯塔山上》",
+  "prompt_id": 1109,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never addresses the reader as 'you' in the sense of an audience, nor does any character speak directly to the reader. All second-person uses are generic or internal to the story's philosophical reflection, not reader-directed.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any metafictional style, direct address, or narrator-reader interaction. A lack of fourth-wall breaking is simply a normal authorial choice, not something required by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly composed of descriptive narration, exposition, and extended access to Muir’s perceptions and visionary interiority. Direct quoted speech appears at several key moments, especially during the storm, but it occupies a relatively small portion of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about being trapped in a storm and for exploration of Muir's inner struggle and visionary experience, which tends to encourage narration over dialogue, but it does not explicitly require a low amount of dialogue. The exact dialogue-to-narration ratio remains a writerly decision."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes one clear historical/cultural reference to John Muir and Mount Shasta as real-world entities, but it does not rely on dense references to other texts, myths, brands, or broader cultural artifacts. The style is mostly self-contained rather than allusion-driven.",
+      "prompt_driven": true,
+      "prompt_basis": "约翰·穆尔和杰罗姆·比克斯比被困在沙斯塔山的山顶",
+      "prompt_reasoning": "The prompt explicitly supplies real historical names and a real location, so the presence of at least some external-reference material comes directly from the prompt. Given the assigned value of a low but present allusion density, that follows mainly from the prompt's naming of John Muir, Jerome Bixby, and Mount Shasta."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small set of connected physical settings within one mountain expedition: the upper slopes/approach to Mount Shasta, the summit storm zone with the geothermal mud pool, and later the lower sheltered slope/treeline area. The visionary sequences are temporal/geological imaginings rather than separate literal locales, so this is more than one place but not many distinct regional settings.",
+      "prompt_driven": true,
+      "prompt_basis": "被困在沙斯塔山的山顶，遭遇一场猛烈的暴风雪，被迫躲在一处火山喷气孔里翻滚的泥浆中避难",
+      "prompt_reasoning": "The prompt explicitly anchors the story in Mount Shasta's summit during a blizzard and in a volcanic steam-vent mud refuge, which directly determines a small cluster of closely related locations rather than a broad multi-location narrative."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the survival ordeal on Shasta and Muir's transformative experience. Secondary material includes the Muir–Bixby relational thread and the later reflective/writing aftermath, but these remain subordinate rather than forming multiple equally developed interwoven arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a central survival situation and an interior struggle, but it does not require any particular number of subplots. Having one or two minor secondary arcs is a storytelling choice beyond the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative deeply admires Muir's reverence, curiosity, and insight, but it also critiques his dangerous compulsion to push beyond prudence and his subtle desire to 'possess' understanding. He is neither condemned as tragic-flawed nor presented as simply heroic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore Muir's 'inner struggle' between scientific observation and transcendent experience, which encourages complexity, but it does not explicitly require an ambivalent moral stance toward him. The evaluative framing remains the writer's choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters’ emotions are conveyed mainly through physical sensation and figurative description: fear, awe, and disorientation appear via freezing, burning, shaking, slipping, breath, pain, and visionary metaphors rather than mainly direct labels or action-only cues.",
+      "prompt_driven": true,
+      "prompt_basis": "探索穆尔在科学观察与超越性体验之间的内心挣扎：当极寒与酷热交织时，最终引发一场深刻而令人迷失方向的幻视，令他看见深远的地质时间，以及人类在浩瀚自然世界中的位置。",
+      "prompt_reasoning": "The prompt emphasizes extreme cold and heat, inner struggle, and a disorienting vision of geological time, which strongly points toward emotions being rendered through bodily sensation and metaphor rather than simple labels. That assigned mode of emotional expression is therefore mainly driven by the prompt's content requirements."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The main plot is broadly anchored in one night on Shasta, but the narration repeatedly disrupts linear flow through retrospective framing ('later in many notebooks'), compressed background exposition, and especially extended visionary leaps across volcanic, glacial, and deep geological time. These shifts are frequent and sharp, though the story still returns to the immediate survival scene rather than becoming fully fragmented.",
+      "prompt_driven": true,
+      "prompt_basis": "最终引发一场深刻而令人迷失方向的幻视，令他看见深远的地质时间，以及人类在浩瀚自然世界中的位置。",
+      "prompt_reasoning": "The prompt explicitly requires a visionary experience in which Muir sees 'deep geological time' and humanity's place in nature. That directly motivates major departures from immediate chronological present into vast temporal scales, making the assigned high discontinuity largely prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

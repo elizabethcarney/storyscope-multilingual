@@ -1,0 +1,96 @@
+{
+  "story_title": "命运",
+  "prompt_id": 1080,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is narrated in first person but never directly addresses the reader as 'you' in the sense of an audience address; all second-person uses occur within character dialogue directed at other characters.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires narration from the narrator's perspective, but it does not specify whether the story should directly address the reader or break the fourth wall. The absence of direct address is therefore a stylistic choice, not mandated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of recurring real-world places: the family home/interior spaces, the yard with the shed, the doctor's office, and the care facility 'Yingju.' Other references are brief or imagined rather than fully inhabited settings.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者必须决定如何应对她的奶奶坚信一座经过改装的儿童小屋——曾经是她祖父的穿梭机——可以带她们前往另一个维度，在那里她已故的丈夫正等着她。叙述者一边权衡医生对奶奶精神状态的警告，一边面对她的丈夫唐对虚拟现实日益加深的沉迷，同时考虑把奶奶送进一家先进的全息辅助生活设施，那里的环境与她的家完全一模一样。",
+      "prompt_reasoning": "The prompt explicitly supplies several core settings or setting domains: the grandmother's home and the modified playhouse, a doctor's warning context, and a holographic assisted-living facility, while also invoking a possible other dimension. That directly pushes the story toward inhabiting multiple distinct locales rather than a single place."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many extended stretches of direct quoted speech among the narrator, doctor, grandmother, and Tang, but substantial descriptive and reflective narration still frames and connects these exchanges. Dialogue is frequent, yet it does not fully dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up several interpersonal conflicts and discussions involving the narrator, grandmother, doctor, and husband Tang, which makes dialogue likely, but it does not require any particular dialogue-to-narration ratio. A value of 4 reflects the writer's execution rather than a direct prompt constraint."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear explicit allusions to external texts, myths, historical events, brands, or named cultural artifacts. Its references to VR, holographic care, and speculative science are internal world-building rather than identifiable outside allusions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not call for references to external texts, myths, brands, or cultural artifacts. The lack of allusions is not directly specified; it is simply one possible stylistic outcome."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on the grandmother, the shuttle-house, and the decision about care versus belief. A substantive secondary arc follows Tang's immersion in VR and the couple's conflict over escapist substitutes, but the story does not expand into a large ensemble or many interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者必须决定如何应对她的奶奶坚信一座经过改装的儿童小屋——曾经是她祖父的穿梭机——可以带她们前往另一个维度，在那里她已故的丈夫正等着她。叙述者一边权衡医生对奶奶精神状态的警告，一边面对她的丈夫唐对虚拟现实日益加深的沉迷，同时考虑把奶奶送进一家先进的全息辅助生活设施，那里的环境与她的家完全一模一样。",
+      "prompt_reasoning": "The prompt explicitly includes, alongside the grandmother/shuttle-house decision, the narrator's need to deal with Tang's increasing VR obsession and the possibility of moving the grandmother into a holographic assisted-living facility. These are built-in secondary arcs, so the presence of one or two minor subplots is directly prompted."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist is treated sympathetically and ultimately shown as caring, but the narrative also emphasizes her uncertainty, compromises, and inability to fully distinguish truth from emotionally necessary illusion. It neither frames her as straightforwardly heroic nor condemns her through tragic flaw.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt establishes a difficult, ethically complicated decision space for the narrator, but it does not prescribe the narrative's evaluative stance toward her. Whether she is framed as morally mixed, heroic, tragic, or otherwise is up to the writer."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narration is largely linear in the present storyline, with only occasional backward-looking memories and explanatory flashbacks about the grandfather, childhood, and recent prior incidents. These shifts are clear and contextualized rather than sharply disruptive, so temporal discontinuity is present but mild.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mentions deceased and past relationships and a former shuttle, which may invite backstory, but it does not require any particular amount of temporal jumping. Mild chronological discontinuity is therefore not directly dictated by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are conveyed primarily through actions, gestures, sensory description, and dialogue context—e.g., pauses, tightening voices, smoking outside, gripping objects, or late-night behavior—rather than frequent direct emotion labels. While some metaphor appears, the dominant mode is observable behavior.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the situation and conflicts but not how emotions must be conveyed on the sentence level. Using behavioral cues and actions rather than explicit labels is a stylistic choice by the writer, not a direct consequence of the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

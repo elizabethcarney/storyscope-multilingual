@@ -1,0 +1,96 @@
+{
+  "story_title": "Peculiarities of the National Driving",
+  "prompt_id": 1089,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many stretches of direct quoted speech, especially during driving lessons and family conversations, but these are consistently framed and interwoven with substantial narration, reflection, and description. Dialogue is frequent rather than dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up a father-daughter situation centered on daily driving lessons and family tensions, which makes dialogue likely, but it does not explicitly require a dialogue-heavy proportion rather than a more interior or descriptive treatment. So this value reflects execution choices beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains place names, brand names, and local cultural detail (e.g., Office Depot, Costco, Squirrel Hill), but these function as realist setting markers rather than explicit literary, mythic, historical, or heavily allusive references that shape interpretation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The low allusion density is not directly required by the prompt. While the prompt names places and a brand-like employer, it does not specify anything about using or avoiding allusions as a stylistic feature."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story inhabits multiple meaningful locales—primarily Squirrel Hill streets, nearby Pittsburgh areas like Schenley Park, Frick Park, Oakland, Monroeville, East Liberty, and highway routes—but all remain within the same metropolitan region. Kansas and other places are imagined possibilities rather than fully inhabited settings.",
+      "prompt_driven": true,
+      "prompt_basis": "on the familiar streets of Squirrel Hill, Pittsburgh, as he subtly prepares for a potential move to Kansas",
+      "prompt_reasoning": "The prompt explicitly anchors the story in Squirrel Hill, Pittsburgh, and also introduces Kansas as a possible destination, which strongly constrains the setting to multiple locales within a single regional frame rather than a single room or a multiworld span. The assigned value follows from the prompt's supplied geography and scenario."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is told in first person and includes dialogue, but neither the narrator nor any character directly addresses a reader or audience as such with forms like 'reader' or 'you' meaning the audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or forbids it. First-person narration by an unnamed narrator does not by itself determine whether fourth-wall breaking occurs, so this is not prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the father-daughter driving-practice arc tied to possible relocation. Secondary material includes the father's job-search/relocation efforts and the parents' marital tension around moving, but these remain limited and subordinate rather than forming many equally weighted interwoven arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "endures daily driving lessons with her controlling immigrant father on the familiar streets of Squirrel Hill, Pittsburgh, as he subtly prepares for a potential move to Kansas, testing her driving skills—and her loyalty—while navigating family anxieties, his secret job search at Office Depot, and her own complex desires for independence",
+      "prompt_reasoning": "The prompt explicitly builds in a main arc plus a small number of secondary concerns: the driving lessons, possible move to Kansas, the father's secret job search at Office Depot, family anxieties, and the narrator's desire for independence. That setup naturally yields one main plot with one or two minor subplots rather than no subplot or a broad ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist is portrayed sympathetically in her desire for autonomy, but the narrative also shows her limitations, immaturity, and conflict with her father. The ending does not canonize or condemn her; instead it presents a mixed, mature understanding of both her resistance and her inheritance.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt describes a controlling father and the narrator's complex desires for independence, which encourages nuance, but it does not explicitly require an ambivalent moral stance toward the protagonist. The exact evaluative framing is a writerly choice."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological across one summer into fall, with only modest disruptions. It includes some background exposition and brief retrospective memories, but these do not sharply fracture the timeline or make the order difficult to follow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives an ongoing present-tense-like situation of daily driving lessons and preparation for a possible move, but it does not specify chronology, flashbacks, or time-jumping structure. A mostly chronological order is plausible, not required."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ feelings are conveyed mainly through what they do, how they speak, pauses, tone, posture, and small actions—e.g., the father’s stiff spine, hovering hand, controlled voice, shuttering face, the narrator’s laughter, tightening grip, or stopping the car—rather than frequent direct emotion labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies family anxieties, loyalty, and desires for independence, but not the mode by which emotion must be expressed. Conveying emotion mainly through behavior and action is a stylistic choice, not a direct consequence of the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

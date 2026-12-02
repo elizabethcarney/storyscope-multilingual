@@ -1,0 +1,96 @@
+{
+  "story_title": "Maggie Meriwether's Rich Experience",
+  "prompt_id": 1081,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains many stretches of quoted speech across multiple scenes, but they are interwoven with substantial descriptive narration, summary, and interior reflection. Dialogue is important and frequent, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies social interaction at a gathering with named guests and a brief connection with Serge, which makes some dialogue likely, but it does not require any particular dialogue-to-narration proportion. A balanced mix is a stylistic choice by the writer."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of major physical locales: Maggie’s life in Paris/pension world, the train journey and Chantilly approach, Magnamont estate/house/gardens as the main event setting, and the return to Paris/Gare du Nord/pension. Nashville is important in memory but not inhabited as a present physical locale in the plot.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt directly anchors the story in a main event setting at Magnamont in Chantilly and names Maggie as being from Nashville, but it does not require the story to meaningfully inhabit exactly two to four locales. That scope comes from how the writer chose to structure the movement around the event."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit cultural and geographic references—Nashville, Paris, Chantilly, Brussels, Vienna, the Volga, Protestant/Catholic contrast, and the hymn 'Come Thou Fount of Every Blessing'—plus aristocratic and cosmopolitan markers. These enrich the prose but do not dominate it or require outside knowledge to function.",
+      "prompt_driven": true,
+      "prompt_basis": "Maggie Meriwether, a young American from Nashville, attending a lavish, absurd Sunday gathering at Magnamont, M. le Baron Karl von Bubnoff's estate in Chantilly. Maggie, feeling utterly out of place and homesick, struggles with a sudden inability to speak French, making her an invisible outsider amidst the sophisticated, gossiping international guests like Mme Floquet and Mrs. Preston.",
+      "prompt_reasoning": "Several references in the story come from prompt-supplied places, identities, and social context, such as Nashville, Chantilly, and international guests. Since the assigned value is based on those explicit cultural and geographic references, the allusion density is mainly a consequence of the prompt's specified setting and cast."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and never addresses the reader as 'you' or otherwise invokes an audience directly. Dialogue is between characters, not aimed at the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify direct address or forbid it. The absence of fourth-wall breaking is simply a narrative choice, not a direct result of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is mainly a single day’s social-initiation arc for Maggie, but it includes minor secondary threads: her homesickness/identity struggle and the emerging connection with Serge. These support rather than rival the main plot, so there are not multiple equally weighted interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Maggie, feeling utterly out of place and homesick, struggles with a sudden inability to speak French, making her an invisible outsider amidst the sophisticated, gossiping international guests like Mme Floquet and Mrs. Preston. Explore Maggie's deepening social discomfort, her brief connection with the eccentric Serge, and her eventual triumph of finding her voice and cultural belonging.",
+      "prompt_reasoning": "The prompt lays out a main arc plus a couple of secondary elements: Maggie's homesickness, her struggle with French, her brief connection with Serge, and her eventual triumph. That naturally supports one or two minor subplots rather than a highly ensemble-driven structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately endorses Maggie’s sincerity, perseverance, and self-assertion. Her vulnerability is treated sympathetically, and the resolution frames her growth and reclaimed voice as admirable rather than flawed, compromised, or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "her eventual triumph of finding her voice and cultural belonging",
+      "prompt_reasoning": "The prompt explicitly calls for Maggie's eventual triumph in finding her voice and cultural belonging, which strongly guides the narrative toward a sympathetic, affirmative stance toward her growth."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely linear across a single Sunday, with a few brief backward looks to Maggie’s arrival in France, Nashville, and a short forward glance to 'weeks later.' These shifts are clear and controlled rather than strongly disruptive, so chronological flow is only mildly interrupted.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers the action on a Sunday gathering and a progression from discomfort to triumph, which encourages a mostly linear narrative over a bounded occasion. However, it does not explicitly require mild chronological discontinuity; that exact degree still depends on execution."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—Maggie is described as terrified, homesick, panicked, humiliated, relieved, sorrowful, and triumphant—more often than relying primarily on bodily metaphor, pure behavior, or suppression.",
+      "prompt_driven": true,
+      "prompt_basis": "Maggie, feeling utterly out of place and homesick, struggles with a sudden inability to speak French, making her an invisible outsider amidst the sophisticated, gossiping international guests like Mme Floquet and Mrs. Preston. Explore Maggie's deepening social discomfort, her brief connection with the eccentric Serge, and her eventual triumph of finding her voice and cultural belonging.",
+      "prompt_reasoning": "The prompt explicitly foregrounds Maggie's emotional state and development—feeling out of place, homesick, social discomfort, triumph—which pushes the story toward directly naming emotions. The assigned mode follows from that emphasis."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

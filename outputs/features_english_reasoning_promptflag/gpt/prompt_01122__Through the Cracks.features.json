@@ -1,0 +1,96 @@
+{
+  "story_title": "Through the Cracks",
+  "prompt_id": 1122,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit cultural and historical references—King’s Cross, Durham, Newcastle, Leeds, Jesmond, Peterborough, the Tyne, Piranesi prisons, medieval anchorites, and a Volvo—but these allusions are intermittent rather than the main organizing texture of the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a train to Newcastle and a Jesmond home, which can naturally lead to place-name references, but it does not require several explicit allusions or any broader allusive texture. The density of allusions reflects the writer's stylistic choices beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial stretches of narrated reflection and description, but also many extended direct-speech exchanges between Emma and Prentiss, plus shorter remembered conversations. Dialogue is frequent and important, yet it does not dominate the text over narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires Emma to meet Prentiss and confront his condition and beliefs, which makes some dialogue likely, but it does not specify how much of the story should be direct speech versus narration. A balanced mix is therefore not directly determined by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several meaningful locales—King’s Cross/train journey, Newcastle station, Jesmond streets/car ride, Prentiss’s house (especially kitchen, sitting room, bedroom), with past references to Durham, Leeds, Hexham, Gateshead, Heaton, North Shields—but these are concentrated within England’s North/East corridor rather than spanning multiple regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "from the perspective of Emma, a woman on a train to Newcastle, who reluctantly agrees to meet her estranged ex-boyfriend Prentiss ... in his dilapidated Jesmond home",
+      "prompt_reasoning": "The prompt directly supplies multiple meaningful locations: the story begins on a train to Newcastle and then moves to Prentiss's home in Jesmond. That setup strongly determines a story spanning several locales within one regional corridor rather than a single room or multiple countries."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Emma’s return to Prentiss and the escalating wall/house threat. Secondary material includes their past romantic relationship and Emma’s internal struggle over attraction, guilt, and trust, but these support rather than rival the main supernatural-confrontation arc.",
+      "prompt_driven": true,
+      "prompt_basis": "who reluctantly agrees to meet her estranged ex-boyfriend Prentiss ... As Emma confronts Prentiss's decaying physical and mental state ... she must grapple with her lingering attraction to him and the horrifying possibility that his delusions about something 'coming through the cracks' might be true",
+      "prompt_reasoning": "The prompt lays out a main plot and also embeds one clear secondary relational thread: Emma must confront Prentiss while grappling with lingering attraction to him. That structure directly supports a main arc plus one or two minor subplots rather than a purely single-thread plot or an ensemble of many subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative presents Emma sympathetically but not heroically: she is perceptive, brave, and emotionally honest, yet also drawn back by unhealthy attachment and compromised judgment. The ending does not frame her as purely triumphant or condemn her as fatally flawed, but as complex and morally mixed.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt presents Emma in a conflicted situation—reluctant, estranged, still attracted, facing horror—which encourages complexity, but it does not explicitly dictate the narrative's final moral stance toward her. The ambivalent framing is a writerly interpretation rather than a direct prompt requirement."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is narrated in first person and is highly self-aware, but it never directly addresses a reader or audience with forms like 'reader' or 'you' in that explicit audience-facing sense.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story 'from the perspective of Emma,' which specifies point of view, but it does not call for direct address to the reader. The absence of fourth-wall breaking is therefore not directly caused by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plotline proceeds mostly linearly from the train journey to the night in the house, but it is repeatedly interrupted by substantial retrospection about the relationship, the breakup, and the phone call six days earlier. These shifts are clear and controlled rather than radically disorienting, so the disruption is moderate rather than minimal or extreme.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of Emma, a woman on a train to Newcastle, who reluctantly agrees to meet her estranged ex-boyfriend Prentiss ... she must grapple with her lingering attraction to him",
+      "prompt_reasoning": "The prompt sets a present-time sequence—train journey, meeting, confrontation in the house—and also references an estranged ex-boyfriend and lingering attraction, which naturally invites some retrospective material about their past. This supports a moderately discontinuous chronology rather than a strictly linear one."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed chiefly through physical sensations and figurative language: Emma feels 'peeled away from myself,' her 'chest tightened,' 'my pulse hammering,' 'whole body flooded cold,' and recognition or dread are rendered through bodily and metaphorical experience more than simple labels alone.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires emotional conflict and horror, but it does not prescribe that emotions be expressed primarily through bodily sensations and metaphors rather than labels or actions. That dominant expressive mode is a stylistic choice beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

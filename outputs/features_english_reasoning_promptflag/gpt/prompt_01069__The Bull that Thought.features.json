@@ -1,0 +1,96 @@
+{
+  "story_title": "The Bull that Thought",
+  "prompt_id": 1069,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by descriptive and reflective narration, with intermittent quoted exchanges between Voiron, Christophe, Chisto, and others. Dialogue is clearly present and important, but it occupies a relatively small proportion of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, characters, setting, and major action, but it does not require a low-dialogue narration-heavy presentation. The proportion of dialogue versus narration is a stylistic choice by the writer."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: primarily the Camargue marsh/ranch setting, the Catalan town of Sant Romà de la Roca and its bullring, and the transport/return movement between them. This is more than a single location but not a broad many-locales or multi-regional sprawl.",
+      "prompt_driven": true,
+      "prompt_basis": "known to Monsieur Voiron and Christophe from the Camargue, as his remarkable intelligence and strategic humor challenge the traditional bullring in a small Catalan town",
+      "prompt_reasoning": "The prompt directly supplies a limited location structure: Apis is 'from the Camargue' and challenges the bullring 'in a small Catalan town.' That naturally yields a small number of distinct locales rather than a wide geographic spread."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit cultural and historical references—Apis invokes Egyptian religious resonance, there are references to Catalan/Camargue bullfighting traditions, saints, liturgical language, ancient fables, and named regional places and practices. These allusions enrich the style but do not dominate the prose or require outside knowledge to follow the story.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The allusive density is partly influenced by the name 'Apis' and by the culturally specific bullring/Camargue/Catalan material, but the degree to which the story develops these into several explicit allusions is still the writer's choice, not something the prompt requires."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Apis's journey to the ring and transformative encounter with Chisto. Secondary material exists—Voiron's remorse over selling Apis, Chisto's later retirement and revisit, and the town's aftermath—but these function as limited supporting arcs rather than multiple fully interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a central narrative arc about Apis's calculated performance and artistic encounter with Chisto, but it does not require the inclusion of one or two minor subplots. Secondary arcs like remorse, aftermath, or retirement are additional authorial construction."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately frames Apis with admiration and moral elevation: he exposes complacency, compels honesty, survives, returns home, and is remembered as a revelatory force. Though the story preserves ambiguity, its concluding language strongly endorses the protagonist's significance rather than critiquing or undercutting him.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story about the extraordinary bull Apis... as his remarkable intelligence and strategic humor challenge the traditional bullring... ultimately redefining the brutal spectacle through an animal's unforeseen intellect and will",
+      "prompt_reasoning": "The prompt frames Apis as extraordinary and emphasizes his intelligence, strategic humor, and redefinition of a brutal spectacle, which strongly pushes the story toward an admiring, heroic stance toward him."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story does not address the reader as 'you' in a direct audience-facing way. Although it includes generalized phrases like 'one says' and rhetorical commentary, these are not explicit direct addresses to the reader or audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt calls for direct address to the reader or breaking the fourth wall. The absence of direct address is therefore not mainly a consequence of the prompt but simply an unrequired stylistic choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are most often inferred from what they do—pauses, watching, gripping rails, smiling faintly, throwing aside the sword, stopping speech, or changing conduct—rather than being directly labeled. While there are occasional descriptive phrases, the dominant method is action and observable behavior.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions must be conveyed. Using behavioral cues and action rather than explicit labels is a narrative technique chosen by the writer, not dictated by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The frame begins in the present with Voiron and Christophe, then moves into an extended retrospective account covering Apis’s birth, growth, the Sant Romà event, later consequences, Chisto’s later visit, Apis’s death, and a return to the framing present. The chronology within the embedded tale is mostly coherent, but the overall structure relies on major temporal shifts and occasional forward-looking summary, making disruption substantial though not extreme or chaotic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a narrative spanning Apis's calculated performance, his profound conversation with Chisto, and the broader redefinition of the spectacle, but it does not require a frame structure or substantial time jumps. The specific discontinuous chronology is the writer's structuring choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

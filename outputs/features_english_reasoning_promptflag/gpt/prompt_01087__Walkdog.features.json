@@ -1,0 +1,96 @@
+{
+  "story_title": "Walkdog",
+  "prompt_id": 1087,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct local places—streets, homes, church basement, bakery, town hall, alley, train trestle, school, and the reservation clearing—but all remain within the same South Orange/East Orange local region rather than spanning multiple regions or worlds in a sustained way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly fixes the story in South Orange, New Jersey, which supports the 'within one region' part of the value, but it does not require many distinct locales within that region. The breadth of local settings is a writerly expansion beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit cultural and historical references—Lenape, hoodoo, psalms/Bible passages, Facebook groups, Virginia Slims, Halloween pageantry, and local civic markers—but these allusions enrich setting and texture rather than dominating the prose or requiring external knowledge to follow it.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mentions local folklore, the creature Walkdog, and Andrew's grandmother's conjure mat, which make some allusive or folkloric references likely. But the assigned density and the specific outside references listed are not required by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by descriptive and reflective narration, with several important stretches of direct quoted speech between Yolanda and Odessa. Dialogue matters structurally, but it occupies a clearly smaller proportion of the total text than narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter and approximate length, but it does not prescribe how much dialogue versus narration the story should contain."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and never addresses a reader as 'you' in the sense of the audience; dialogue is between characters, not aimed at the audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt calls for direct address to the reader or forbids it. The absence of fourth-wall breaking is therefore a stylistic choice, not a direct consequence of the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The plot is mostly told in forward chronological order from the weeks after Andrew’s disappearance through later months and years. There are some brief memories, folklore-based past recollections, dreams, and a few forward jumps ('Winter came,' 'In spring,' 'Years later'), but these do not strongly disrupt comprehension of the timeline.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a narrative about Yolanda grappling with Andrew's disappearance and her hope for a magical explanation, but it does not specify chronology or temporal structure. A mostly linear timeline is not directly required."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Yolanda’s response to Andrew’s disappearance and her confrontation with Walkdog. Secondary material exists—Odessa’s family lore and threshold practice, plus Yolanda’s later transformation into a vigilant community guardian—but these support the central arc rather than forming many separate interwoven plotlines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt establishes a central plot about Yolanda, Andrew's disappearance, Walkdog, and the conjure mat, but it does not determine whether there will be minor subplots or none. The subplot density comes from how the writer develops the premise."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats Yolanda as morally admirable: she risks herself, seeks truth, accepts uncertainty, and turns grief into protective care for others. The ending frames her vigilance and refusal to surrender as courageous rather than flawed or suspect.",
+      "prompt_driven": true,
+      "prompt_basis": "the narrative explores her desperate hope that the local folklore, including tales of Walkdog's abductions and Andrew's grandmother's conjure mat, offers a magical explanation or even a way to retrieve him, rather than facing the brutal truth of a world that hurt him",
+      "prompt_reasoning": "Because the prompt frames Yolanda as grappling with trauma and desperate hope, and contrasts magical hope with 'the brutal truth of a world that hurt him,' it strongly cues a sympathetic treatment of her. That setup directly supports an affirmative, heroic moral stance toward the protagonist."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and inner states directly: Yolanda feels desperation, shame, hunger, terror, grief, and Odessa shows humorlessness and failed certainty. Although there are also bodily cues and actions, emotions are most often conveyed through explicit labeling rather than only behavior or ambiguity.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires traumatic material and Yolanda's desperate hope, so emotion must be important, but it does not dictate that emotions be expressed mainly through explicit labels rather than action, imagery, or ambiguity."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

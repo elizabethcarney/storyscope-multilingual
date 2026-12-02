@@ -1,0 +1,96 @@
+{
+  "story_title": "第二次着陆",
+  "prompt_id": 1100,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by narration, description, exposition, and action, with direct quoted speech appearing regularly but in relatively small proportion compared with the large blocks of narrative prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story about exploration, discovery, pursuit, and revelation, but it does not require any particular dialogue-to-narration ratio. A mostly narrative presentation is a stylistic choice by the writer rather than directly dictated by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear explicit allusions to external texts, myths, brands, or historical/cultural artifacts outside its own fictional world. References such as Orestes or twin-world mythology function as internal worldbuilding rather than recognizable external allusions shaping the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The absence of explicit allusions is not something the prompt requires. The prompt provides original science-fiction setting material, but it does not instruct the writer to avoid or include external references."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through numerous distinct locales—underground ruins, a residential chamber, the surface wasteland, a fault valley, old transport tunnels, a giant station, the underground core facility, the control bridge, and later the orbital ship—yet all are concentrated within the same twin-world system/region rather than spanning many unrelated regions or worlds in equal depth.",
+      "prompt_driven": true,
+      "prompt_basis": "在据称已经死亡的行星塔拉西娅上、千年以前的废墟中，发现了一张看似人类女孩的照片，却随后发现它的双生世界阿斯帕西娅栖息着一个充满敌意、技术落后的种族，他们把他的团队误认为自己的远古敌人，迫使他们一边躲避致命的原子陷阱和不懈追踪的飞艇猎队，一边努力面对关于那个女孩以及这颗行星暴力历史的不可思议真相",
+      "prompt_reasoning": "The prompt directly requires movement across multiple meaningful locales within the same overall setting: ruins on Thalassia, the twin world Aspasia, and ongoing flight from traps and airship hunters. That setup naturally entails several distinct physical locations within one connected regional/world-system scope."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The text explicitly addresses the reader outside the story frame in the prefatory and closing notes, using second-person phrasing such as '你要求' and '如果你愿意，我可以继续', which constitutes direct audience address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Direct address to the reader comes from framing material outside the story and is not requested by the prompt. The prompt only asks for a short story of a certain content and length, not for reader-addressing narration."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—fear, hatred, anger, sadness, confusion, excitement, unease—rather than relying mainly on bodily sensations or action-only cues. While behavioral and sensory cues exist, explicit labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "How emotions are expressed—through explicit labels versus bodily cues or ambiguity—is a matter of prose technique. The prompt specifies peril, hostility, and shocking truth, but not the mode of emotional representation."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Brett discovering the photo, uncovering the truth of the 'gate,' and awakening Leona. Secondary arcs exist but remain subordinate: the survival/conflict with the Aspasia hunters and the orbit-ship crisis/ceasefire, plus brief cultural-political reconciliation threads. These enrich but do not form a large ensemble web.",
+      "prompt_driven": true,
+      "prompt_basis": "发现了一张看似人类女孩的照片，却随后发现它的双生世界阿斯帕西娅栖息着一个充满敌意、技术落后的种族，他们把他的团队误认为自己的远古敌人，迫使他们一边躲避致命的原子陷阱和不懈追踪的飞艇猎队，一边努力面对关于那个女孩以及这颗行星暴力历史的不可思议真相",
+      "prompt_reasoning": "The prompt lays out a main plot with several required elements: discovering the photo, encountering the hostile species, fleeing traps and hunters, and confronting the truth about the girl and the planet's violent history. This strongly supports a central plot with one or two subordinate arcs rather than no subplot at all."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats its central protagonist figure as morally complex rather than purely heroic or condemned. Brett is sympathetic and truth-seeking, but the story's deeper focal protagonist, Leona, is explicitly framed as both savior and condemned 'gate-closer.' The ending emphasizes tragic necessity and mixed moral legacy rather than straightforward affirmation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify a moral stance toward the protagonist. While it requires dangerous discoveries and a violent history, whether the protagonist is framed as heroic, mixed, or tragic is an interpretive choice by the writer."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main plot proceeds mostly linearly from discovery to pursuit, capture, revelation, and resolution. There are important references to events 1,200 years earlier, but these are delivered as exposition rather than frequent scene-level temporal jumps, so chronological disruption is limited.",
+      "prompt_driven": true,
+      "prompt_basis": "在据称已经死亡的行星塔拉西娅上、千年以前的废墟中，发现了一张看似人类女孩的照片……面对关于那个女孩以及这颗行星暴力历史的不可思议真相",
+      "prompt_reasoning": "The prompt includes backstory from 'a thousand years earlier' and a present-day expedition, which encourages some historical exposition but does not require heavy nonlinear structure. A mostly linear story with limited temporal disruption is therefore partly supported by the prompt's setup."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

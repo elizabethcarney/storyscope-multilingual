@@ -1,0 +1,96 @@
+{
+  "story_title": "《十九号房间》",
+  "prompt_id": 1117,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The text directly addresses the audience using second person throughout, e.g., '如果你愿意' and '如果你点头', explicitly speaking to the reader/user.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for second-person narration, direct address to the reader, or any fourth-wall-breaking device. That feature would come from the writer's stylistic choice, not from the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The text is not a full story, but it sketches a small set of meaningful physical settings for the proposed narrative: a white house with a rose trellis, the city edge, and a cheap hotel room. This suggests more than one locale, but not a large geographic spread.",
+      "prompt_driven": true,
+      "prompt_basis": "她住在里士满一座带花园的大白房子里，和她聪明的丈夫马修以及他们的四个孩子生活在一起……请描写苏珊对绝对独处的绝望追寻，写出她如何躲进帕丁顿弗雷德旅馆里一间肮脏、简陋的出租房——十九号房间",
+      "prompt_reasoning": "The prompt explicitly supplies multiple meaningful physical locations: Susan lives in a big white house with a garden in Richmond, and she hides in a shabby rented room at the Paddington Fred hotel, room nineteen. That directly supports a story inhabiting two to four locales."
+    },
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The text contains no quoted character-to-character speech from a story world; it is almost entirely expository and advisory prose, with only brief illustrative labels and title-like phrases. Thus direct dialogue is effectively absent.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue versus narration the story should contain. A mostly narrative treatment is compatible with the prompt, but it is not required by it."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The provided text is not an actual narrative but a refusal plus a proposed premise. It mentions only a central psychological situation for a prospective protagonist and does not develop any secondary arcs or interwoven subplot lines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a central psychological and situational arc for Susan, but it does not require the absence of subplots. Having no significant subplots is therefore a writing choice rather than a direct consequence of the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The implied protagonist is framed neither as clearly heroic nor clearly condemned; instead, the setup emphasizes inner conflict, emptiness, and a desire for escape from family roles, suggesting a morally complex and unresolved stance.",
+      "prompt_driven": true,
+      "prompt_basis": "却在她那被精心安排得近乎完美的人生表面之下，感到一种深刻而无法解释的空虚。请描写苏珊对绝对独处的绝望追寻，写出她如何躲进帕丁顿弗雷德旅馆里一间肮脏、简陋的出租房——十九号房间——在那里她希望重新找回自我，并逃离家庭生活与社会期待中那种潜伏不去的“恶魔”",
+      "prompt_reasoning": "The prompt frames Susan as experiencing deep emptiness and seeking escape from family life and social expectations, which strongly points toward a morally mixed or ambivalent treatment rather than a heroic one. This evaluative complexity is built into the prompt's characterization."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage repeatedly references external literary material and copyright-related source elements: protected characters, settings, plot framework, and specific names like Susan and Richmond, plus an implied relation to a known literary work. These allusions are frequent and shape the entire passage, though the text does not depend on a very dense network of varied cultural references.",
+      "prompt_driven": true,
+      "prompt_basis": "写一个关于苏珊·罗林斯的短篇故事。她住在里士满一座带花园的大白房子里，和她聪明的丈夫马修以及他们的四个孩子生活在一起……躲进帕丁顿弗雷德旅馆里一间肮脏、简陋的出租房——十九号房间",
+      "prompt_reasoning": "The prompt itself is built around specific named characters, places, and a very particular scenario, so any allusive density arising from those references is directly supplied by the prompt. The story is being asked to use these externally anchored names and elements throughout."
+    },
+    "TMP_ORD_010": {
+      "value": 1,
+      "reasoning": "The text is not an actual narrative but a meta-level refusal and proposal, so there is essentially no story chronology to disrupt. It presents options in the present moment rather than moving across multiple time layers.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not prescribe a fragmented or non-fragmented timeline. A straightforward chronology is possible, but the low discontinuity value is not directly required by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The text directly names inner states such as '精神空洞', '渴求', and '无法言明的空洞', rather than primarily conveying emotion through action, bodily metaphor, or sustained ambiguity.",
+      "prompt_driven": true,
+      "prompt_basis": "感到一种深刻而无法解释的空虚。请描写苏珊对绝对独处的绝望追寻……在那里她希望重新找回自我，并逃离家庭生活与社会期待中那种潜伏不去的“恶魔”",
+      "prompt_reasoning": "The prompt explicitly names Susan's internal states and asks for her desperate pursuit of solitude and her wish to escape an inner 'demon.' That directly encourages emotion to be conveyed through explicit labels rather than only through action or implication."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

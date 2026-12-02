@@ -1,0 +1,96 @@
+{
+  "story_title": "ನೀವು ನಮ್ಮನ್ನು ಹೇಗೆ ಮಾಡಿದ್ದೀರಿ",
+  "prompt_id": 1092,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "A large portion of the story consists of direct quoted exchanges, especially in the chapel scene between Ryan, Ben, and others. However, there is still substantial descriptive and atmospheric narration framing the dialogue, so speech is frequent but does not fully dominate.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly implies substantial conversation because it asks to explore Ben's attempts to break Ryan and how Ryan's wisdom challenges him, which is most naturally realized through exchanges in the chapel. But it does not explicitly require a dialogue-heavy proportion rather than narration, so this assigned value is not directly determined by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story overwhelmingly inhabits one main physical setting: a deserted highway service station's small chapel at deep night. The service station exterior and chapel interior are described, but they function as parts of the same primary locale rather than separate, independently inhabited settings.",
+      "prompt_driven": true,
+      "prompt_basis": "ರಾತ್ರಿಯ ಮಧ್ಯಭಾಗದಲ್ಲಿ, ಗರ್ಭಿತಗೊಂಡ ಸೇವಾ ನಿಲ್ದಾಣದ ಚಾಪೆಲ್‌ನಲ್ಲಿ ಡಿಸ್ಕಾರ್ಡ್‌ಗಳು ಒಂದೆಡೆ ಸೇರುವ",
+      "prompt_reasoning": "The prompt explicitly centers the story in a single setting: a chapel in an abandoned service station at midnight, with Ben arriving there and the confrontation occurring there. That directly supports the story mainly inhabiting one primary location."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains one or two minor cultural/religious allusive elements—most notably chapel/church/scriptural language, the cross, pastor/preacher discourse, and the term 'Discords' from music theory—but it does not build a dense network of explicit references to named external texts, myths, history, or brands.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The low allusion density is not directly required by the prompt. Although the prompt includes chapel/preacher language and 'Discords,' those are story elements, not an instruction about how densely to allude to external texts or culture. The exact allusive density remains a writerly choice."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never directly addresses the reader or audience with second-person appeals like 'reader' or equivalent framing. All address is between characters within the scene.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or a metafictional frame. However, the absence of fourth-wall breaking is not itself specifically mandated; it is simply the default way the story was written. So this value is not directly prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is centered on Ben's arrival and confrontation with Ryan, while a few secondary arcs briefly interweave through Meera, Jonas, Alma, and Ryan's backstory. These support the main conflict but do not develop into multiple fully independent ensemble plotlines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies one central conflict—Ben arrives claiming he was sent to corrupt Ryan, tries to break him, and Ryan's wisdom exposes the truth. It also introduces surrounding figures ('ಡಿಸ್ಕಾರ್ಡ್‌ಗಳು') and thematic exploration, which can naturally yield minor secondary arcs, but the exact subplot density is not explicitly required."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats Ryan as morally admirable: he faces hostility without retreat, responds with compassion and honesty, and becomes the ethical center of the story. Although he is imperfect and admits failure, the story endorses his stance rather than criticizing or undercutting it.",
+      "prompt_driven": true,
+      "prompt_basis": "ಅವರ ವಿಕೃತ ಉಪದೇಶಕ ರೈಯನ್‌ನ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ಸಾಂತ್ವನವನ್ನು ಹುಡುಕುವ ... ಮತ್ತು ರೈಯನ್‌ನ ಶಾಂತ ಜ್ಞಾನವು ಬೆನ್‌ನ ಸ್ವಯಂಸೃಷ್ಟ ಯಾತನೆಯನ್ನು ಹೇಗೆ ಪ್ರಶ್ನಿಸುತ್ತದೆ ಹಾಗೂ ಅವರ ಸಂಕಟದ ನಿಜವಾದ ಸ್ವರೂಪವನ್ನು ಮತ್ತು ಅವರ ಸುತ್ತಲಿನ ಲೋಕವನ್ನು ಹೇಗೆ ಬಹಿರಂಗಪಡಿಸುತ್ತದೆ ಎಂಬುದನ್ನೂ ತೋರಿಸಿ",
+      "prompt_reasoning": "The prompt explicitly frames Ryan as a source of comfort and 'calm wisdom' that challenges Ben's self-made torment and reveals truth. That wording strongly directs the narrative to treat Ryan as ethically admirable and central in a positive, even heroic, way."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly linear within a single night-time scene, with only occasional backward references and embedded recollections about characters’ pasts. These flashback-like insertions add context but do not strongly fracture chronological flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets the story during a single midnight gathering and centers one arrival and confrontation, which tends to support a mostly linear chronology. But it does not explicitly forbid or require flashbacks, so the specific low degree of discontinuity is not directly dictated."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are conveyed mainly through actions and physical cues—e.g., characters grip crosses, hold their breath, tremble, avert eyes, tighten fists, cry, or fall silent—rather than through direct naming of feelings. While a few emotion terms appear, the dominant mode is behavioral depiction.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires emotional and philosophical conflict—Ben's desperate attempts to break Ryan and Ryan's calm challenge—but it does not specify how emotions should be conveyed stylistically. Whether emotion appears through behavior, labels, or metaphor is a writing choice beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

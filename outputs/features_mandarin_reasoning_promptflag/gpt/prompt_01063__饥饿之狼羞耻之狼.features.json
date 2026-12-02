@@ -1,0 +1,96 @@
+{
+  "story_title": "饥饿之狼，羞耻之狼",
+  "prompt_id": 1063,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story does not directly address the reader or audience with second-person framing such as 'reader' or equivalent. Its narration remains third-person and internally focused on the wolf and the clockwork city.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, setting, and approximate length, but it does not require or forbid direct address to the reader. A lack of fourth-wall breaking is therefore a writerly choice, not a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a small number of explicit cultural-historical signals, chiefly the church bell reference and the Latinate/European-style proper names and city naming, but it does not rely on dense external references or sustained allusive frameworks.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt provides invented names and a fantasy premise, but it does not call for explicit references to external texts, myths, brands, or history. The low allusion density is not directly specified by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains several substantial stretches of quoted speech between the lone wolf and Lupo, but narration and descriptive exposition still occupy at least as much space and structure most of the text. Dialogue is clearly important, yet it does not dominate the piece.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about the wolf's journey and experiences in the city, but it does not prescribe how much direct dialogue versus narration should be used. The assigned balance is a compositional choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a few distinct places: the winter forest/snowfield, the journeying wilderness of frozen plains and mountain ridge, and the city of Vicks Tracilia with notable subspaces like the hall, alley, repair house, and clock tower. These are more than a single primary setting, but they remain a limited set rather than many locales across multiple regions.",
+      "prompt_driven": true,
+      "prompt_basis": "写一个短篇故事，讲述一只孤狼在他那覆盖着冰雪的森林中因饥饿而虚弱，跟随钟狼卢珀·基夫里安前往闪闪发光的维克斯·特拉西利亚城。",
+      "prompt_reasoning": "The prompt explicitly requires at least the snowy forest and the shining city, and also implies movement from one to the other. That directly supports a story spanning a small number of distinct locales rather than a single place."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly chronological: hunger in the forest, encounter with Clock Wolf, journey to the city, stay there, discovery, reflection, and departure. There are small compressions and summary transitions such as 'third night,' 'he began to live in the city,' and observational montage, but no major flashbacks, nonlinear loops, or sharp disruptions of temporal order.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a sequence of events—weakness in the forest, following the clock wolf to the city, exploring its customs, and questioning identity—which naturally supports chronological storytelling. However, it does not explicitly require low discontinuity or forbid flashbacks, so this value is not directly dictated by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is primarily a single central arc about the lone wolf entering the mechanical city and deciding whether to embrace its way of life. Secondary material exists—such as the revelation of the rewind house and observations of other clock-creatures—but these function as minor supporting strands rather than fully separate interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "写一个短篇故事，讲述一只孤狼在他那覆盖着冰雪的森林中因饥饿而虚弱，跟随钟狼卢珀·基夫里安前往闪闪发光的维克斯·特拉西利亚城。探索这只狼如何与这座城市奇特的习俗周旋，从以油代替猎物进食，到钟族必须秘密给自己的主发条倒回的隐秘羞耻之屋，这一切都促使他质疑他们人工完美的真正代价，以及他自身的身份。",
+      "prompt_reasoning": "The prompt centers one main arc: the lone wolf goes to the city, navigates its customs, and questions the cost of artificial perfection and his identity. It also names a couple of required elements within that arc, but does not require multiple separate subplots. The resulting light subplot density is mainly prompt-driven by this focused setup."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative ultimately validates the protagonist’s choice to remain alive in his vulnerable natural state, but it does not portray him as purely heroic or the city as purely evil. The mechanical order offers genuine safety and relief, while also demanding repression and denial, creating a morally mixed final stance toward the protagonist and his decision.",
+      "prompt_driven": true,
+      "prompt_basis": "这一切都促使他质疑他们人工完美的真正代价，以及他自身的身份。",
+      "prompt_reasoning": "The prompt explicitly asks the story to explore customs that lead the wolf to question 'the true cost' of artificial perfection and his own identity. That framing pushes the story toward a morally mixed stance rather than a simply heroic or villainous one, since it invites interrogation rather than straightforward celebration."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed mainly through bodily states and metaphorical physical imagery: hunger, weakness, warmth flowing into bones, shame as a 'crack' in the eyes, and the final sense of pain as proof of being alive. While there are some explicit terms like fear, shame, and desire, the dominant mode is embodied and metaphorical rather than direct labeling.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives emotional and physical circumstances like hunger, weakness, shame, and identity crisis, but it does not specify the mode by which emotions must be expressed in the prose. Conveying them mainly through embodied sensations and metaphors is a stylistic choice by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

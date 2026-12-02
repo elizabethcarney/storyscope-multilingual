@@ -1,0 +1,96 @@
+{
+  "story_title": "Third Day Lights",
+  "prompt_id": 1061,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story is dominated by first-person narration and description, but it contains many extended stretches of direct quoted conversation between Naeve and Israphel. Dialogue is frequent and sustained, though it does not outweigh the substantial narrative exposition.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires the arrival of Israphel, the presentation of tasks, the revelation of a cosmic mission, and a convergence of Naeve's and Israphel's philosophies, which strongly implies substantial interaction and likely dialogue. But it does not explicitly require a dialogue-heavy proportion rather than handling those exchanges mostly through narrated summary, so this value is not directly specified by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage has a richly invented mythic texture, but it does not rely on clear external allusions to specific texts, myths, historical events, brands, or recognizable cultural artifacts. References such as angels, saints, priests, and monasteries are generic rather than explicit allusions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies an original fantasy/cosmic setting and characters but does not require any explicit allusions to outside texts, myths, history, or culture. A low allusion density is therefore a writerly choice rather than a direct prompt consequence."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered primarily on the desert castle, but it meaningfully inhabits several distinct spaces within that setting: the surrounding white desert, the castle interiors (towers, halls, observatory), and especially the western crypt/root chambers. Although other worlds are evoked, they are mostly glimpsed rather than fully inhabited as stable locales.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly anchors the story in a sentient castle in a scorched desert and mentions additional elements within that setting, but it does not require exactly two to four distinct locales. The number of meaningfully inhabited physical locations is determined by how the writer develops the setting."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator never addresses a reader or audience as 'you' in the sense of directly invoking the reader; uses of 'you' are generic or directed at another character within the story.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for the story 'from the perspective of Naeve,' which specifies viewpoint, but it does not call for direct address to the reader. Avoiding fourth-wall breaking is therefore not a direct consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is mainly a single continuous arc: Israphel arrives, reveals the multiversal threat, and recruits Naeve into resisting it. Secondary material exists—Naeve’s bond with the sentient castle and the glowing maggots/breach mystery—but these function as supporting arcs within the main conflict rather than multiple fully separate interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a main arc involving Israphel's arrival, tasks, cosmic mission, and Naeve's shifting perspective, but it does not specify whether there should be one or two minor subplots versus none or many. Subplot density is a compositional choice beyond the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Naeve is presented with sympathy, competence, and even dignity, but she is also openly predatory, cruel, and morally dark. The narrative ultimately validates her resistance, discernment, and protective loyalty without recasting her as purely heroic or condemning her as chiefly tragic/flawed.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of Naeve, an ancient, shape-shifting demon living in a sentient castle in a scorched desert, where the arrival of a mysterious supplicant named Israphel disrupts her solitary existence. As Israphel presents perplexing tasks and reveals a cosmic mission to retrieve all humanity by consuming other universes, explore Naeve's shifting perspectives—from disdain to a reluctant understanding—as their profound differences in power, purpose, and philosophy converge amidst the glowing maggots and the looming threat to her world.",
+      "prompt_reasoning": "The prompt describes Naeve as 'an ancient, shape-shifting demon' and asks to explore her movement 'from disdain to a reluctant understanding' amid philosophical differences. That setup directly encourages a morally mixed treatment rather than a purely heroic one, making the ambivalent stance largely prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narrator frequently names emotions directly—e.g., annoyance, curiosity, contempt, anger, loneliness, irritation, grief, relief, respect—rather than relying mainly on bodily cues, metaphor, or suppression.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires exploration of Naeve's shifting perspectives and reluctant understanding, which makes emotional and mental change important, but it does not specify that emotions must be conveyed via explicit labels rather than metaphor, embodiment, or action. That mode of expression is a stylistic choice by the writer."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly anchored in a present-tense encounter with Israphel, but it repeatedly jumps across long spans of past time: the region’s ancient history, Naeve’s discovery of the castle, withdrawal after the Seventh Reconciliation, centuries of routine, and then returns to the present. There are also embedded references to deep time and branching-world temporalities. These shifts significantly disrupt simple chronology, though the main plotline still remains intelligible rather than maximally fractured.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt's elements—an ancient protagonist, solitary existence, cosmic mission, and shifting perspectives—make backstory and temporal scope likely, but they do not explicitly require frequent or sharply disruptive chronology jumps. The high degree of discontinuity comes from narrative structuring choices beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

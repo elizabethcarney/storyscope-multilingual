@@ -1,0 +1,96 @@
+{
+  "story_title": "女巫的教育",
+  "prompt_id": 1057,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by first-person narration, reflection, and description. There are multiple stretches of quoted speech from parents, teacher, and the protagonist, but dialogue does not approach a balanced share of the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies point of view, subject matter, and approximate length, but it does not require a low-dialogue narration-to-dialogue ratio. A first-person psychological story may encourage more narration, but that proportion is still the writer's choice rather than directly specified."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and intimate, but it never directly addresses a reader or audience as 'you' in a framing sense; any 'you' usages are generic or internal, not an explicit reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or forbids it. The absence of fourth-wall breaking is therefore not directly caused by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains one clear cultural/literary allusion cluster centered on Maleficent ('玛琳菲森') and broad fairy-tale discourse, but it does not build a dense network of external references. These allusions matter to characterization and imagery, yet they remain limited in number rather than structurally pervasive.",
+      "prompt_driven": true,
+      "prompt_basis": "紧紧抱着自己的玛琳菲森玩偶，从女巫“温柔”的声音和强大的形象中寻求慰藉与认同",
+      "prompt_reasoning": "The prompt explicitly requires Lizzie to cling to her Maleficent doll and seek comfort and identification in that witch figure, which directly introduces at least one external cultural allusion. That supports the assigned low-but-present allusion density."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of recurring physical settings: primarily the family home (living room, bedroom, nursery, kitchen), the school/classroom, and briefly the car/office area around school pickup. These are distinct locales, but the narrative does not expand into many regional settings or multiple worlds as actual physical spaces.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt establishes some contextual spheres—parents, baby sister, and kindergarten teacher—which make home and kindergarten likely, but it does not directly specify how many distinct locales the story should meaningfully inhabit. The exact scope of locations is a writing choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Lizzie's jealousy, neglect, and emerging dangerous power around Rosemary. Secondary arcs include her school conflict with Dickens and classmates, and her identification with Maleficent as an inner/imaginary guide. These deepen the main arc but do not create a large ensemble or many interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives a central situation and several required elements around it, but it does not mandate a particular subplot density. Whether these elements become minor subplots or remain integrated parts of one main arc is up to the writer."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative strongly invites sympathy for Lizzie's neglect and alienation, but it also shows her cruelty, resentment, and near-harm toward the baby. The ending emphasizes both her restraint and the ongoing danger within her, producing a morally mixed rather than purely heroic, condemnatory, or antiheroic stance.",
+      "prompt_driven": true,
+      "prompt_basis": "她越来越觉得自己被排挤在外。跟随莉齐，她紧紧抱着自己的玛琳菲森玩偶，从女巫“温柔”的声音和强大的形象中寻求慰藉与认同，尤其是在她的父母和幼儿园老师迪金斯夫人似乎都不愿理会她日渐萌发的魔法身份时。探索莉齐鲜明的幻想世界与她初现端倪、无法解释的力量之间令人不安的交汇，最终以一个行动收束，这个行动暗示她的愿望也许正在现实中显现出来。",
+      "prompt_reasoning": "The prompt asks to explore an unsettling intersection between fantasy and emerging powers, along with feelings of exclusion and a reality-bending final action. This setup strongly cues a morally mixed treatment of Lizzie rather than a purely heroic one, since she is both alienated and potentially dangerous."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly chronological, moving from post-birth domestic change through escalating incidents to a climactic near-harm scene. There are small retrospective references ('at first,' earlier examples, remembered habits before the baby), but few sharp or disruptive time jumps.",
+      "prompt_driven": true,
+      "prompt_basis": "在她的妹妹罗斯玛丽出生后，她越来越觉得自己被排挤在外。探索莉齐鲜明的幻想世界与她初现端倪、无法解释的力量之间令人不安的交汇，最终以一个行动收束",
+      "prompt_reasoning": "The prompt lays out a developmental arc from Rosemary's birth through Lizzie's growing exclusion to a final action, which encourages a mostly chronological structure. While not absolutely requiring strict chronology, it directly supplies a sequential progression that explains a low level of discontinuity."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed mainly through Lizzie’s physical sensations and rich metaphoric language: anger as 'a hot black ball of yarn' in her chest, jealousy as thorns growing under her skin, and fear/desire as standing on a boundary before a dark forest. While there are occasional explicit statements like 'I hated' or 'I cared,' the dominant mode is embodied and metaphorical rather than direct labeling or action-only cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requests exploration of Lizzie's vivid fantasy world and unsettling overlap with unexplained powers, which encourages figurative and embodied emotional rendering. Still, it does not explicitly require emotions to be conveyed mainly through bodily sensations and metaphors, so that dominance is a stylistic choice by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

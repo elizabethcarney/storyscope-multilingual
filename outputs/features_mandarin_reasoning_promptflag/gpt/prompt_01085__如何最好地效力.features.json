@@ -1,0 +1,96 @@
+{
+  "story_title": "如何最好地效力",
+  "prompt_id": 1085,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is predominantly narrated through descriptive and reflective prose, with only occasional stretches of direct quoted speech. Dialogue appears at key moments, but it clearly does not balance or dominate the narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the premise, setting, conflict, and approximate length, but it does not require a narration-heavy style or a low amount of dialogue. A dialogue-to-narration ratio of 2 is therefore a stylistic choice by the writer rather than a direct consequence of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never directly addresses the reader or audience with second-person framing like 'reader' or an explicit narratorial aside. All address remains within the diegesis between characters.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or forbids it. The absence of fourth-wall breaking is simply an unmandated narrative choice."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit cultural and historical allusions that shape the prose: Fort Sumter, Lincoln, the Union, the War of 1812, Dred Scott, Kansas, The Federalist Papers, Harper’s Weekly, Dickens, Cooper, Scott, the Bible, The Star-Spangled Banner, and the recurring literary touchstone Fanny Campbell. These references are not merely decorative; they organize the setting, themes, and character imagination. However, the text remains intelligible without deep outside knowledge, so it is not maximally dense.",
+      "prompt_driven": true,
+      "prompt_basis": "在美国内战爆发之际，于弗林特的上流社会中周旋。弗兰克在日益高涨的全国热情中挣扎，尤其是在萨姆特堡陷落之后，以及在摩尔斯上尉率领的弗林特联邦灰衣军中从军的压力不断增加之后。探讨她如何在不暴露真实身份的情况下，最“最好地效力”于联邦这一内心冲突；这一秘密她一直谨慎守护着，灵感来自她珍爱的书，《范妮·坎贝尔，女海盗船长》。",
+      "prompt_reasoning": "The prompt directly requires a Civil War setting at the outbreak of the war, mentions Fort Sumter, the Union, and explicitly cites the book that inspires the protagonist's secret. Those elements naturally force multiple historical and literary allusions, making the assigned high allusion density largely prompt-driven, even if some additional references go beyond the minimum."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits Flint, Michigan, but meaningfully moves among several distinct local places: Harper's bookstore/home, the town streets and courthouse area, elite houses such as the Upton estate, the drill ground north of town, the riverbank, and the train station. Detroit is mentioned as a destination, but the narrative does not substantially dwell there, so the setting is more than one location but not many across multiple regions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt fixes Flint as the main social setting and also requires pressures related to enlistment in Captain Morse's Flint unit, which strongly implies movement among at least a few local places in and around town. However, it does not explicitly require exactly two to four locales, so the specific scope remains a writerly realization rather than a directly specified feature."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving from the news of Fort Sumter through subsequent weeks to departure by train. There are only mild disruptions, mainly brief background retrospection about Emma inheriting the bookstore and creating the Franklin Thompson identity, rather than frequent or sharp time jumps.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a sequence tied to historical escalation—at the outbreak of the Civil War, especially after Fort Sumter falls, and amid increasing pressure to enlist—which tends to encourage a mostly chronological progression. That said, it does not explicitly require low discontinuity, so the assigned value is not directly mandated."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Emma's double identity and decision to serve the Union. Secondary arcs include her growing involvement with the volunteer regiment and the Lucy subplot, where discovery turns into alliance. These enrich the main line but do not create a large ensemble or multiple equally weighted plot threads.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a central conflict about Emma/Frank balancing disguise and service to the Union, but it does not require any particular number of subplots. Having one or two minor subplots is a structural choice beyond the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative clearly endorses Emma as courageous, principled, and morally serious. Her deception is framed as necessary resistance to unjust gender constraints, and the ending elevates her choice as honorable service rather than flaw-driven downfall or moral ambiguity.",
+      "prompt_driven": true,
+      "prompt_basis": "探讨她如何在不暴露真实身份的情况下，最“最好地效力”于联邦这一内心冲突",
+      "prompt_reasoning": "The prompt frames the protagonist's dilemma around how to 'best serve' the Union while protecting a secret identity, which encourages a sympathetic and honorable treatment of the protagonist. This supports an affirmative heroic stance as a direct outgrowth of the prompt's framing."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through physical sensations and metaphorical imagery: Emma's fingertips turn white, her throat goes dry, her chest feels bound by iron, moonlight is like a knife-edge, and the secret is figured as thin ice, a key, or a ship in wind. While some dialogue names feelings indirectly, the dominant method is embodied and metaphorical rendering rather than explicit labels or action-only cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore an inner conflict, but it does not prescribe that emotions be rendered through bodily sensation and metaphor rather than explicit labels or action cues. That mode of emotional expression is the writer's stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

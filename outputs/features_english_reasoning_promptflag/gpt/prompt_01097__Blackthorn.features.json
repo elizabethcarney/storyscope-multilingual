@@ -1,0 +1,96 @@
+{
+  "story_title": "Blackthorn",
+  "prompt_id": 1097,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered primarily on the stony ridge/hill with the blackthorn bush, but it also meaningfully includes the village of Tomai below and the road/slope area as part of the recurring spatial frame. It does not expand into many regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "from the perspective of the blackthorn bush, rooted on the rocky hill above the village of Tomai",
+      "prompt_reasoning": "The prompt explicitly fixes the main setting at the blackthorn bush on the rocky hill above the village of Tomai and also names the village itself, which directly supports a story inhabiting a small number of linked locales rather than many regions."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by first-person narration and descriptive reflection, with occasional brief stretches of direct quoted speech between the blackthorn and the snowdrop and a few quoted villager remarks. Dialogue is clearly present but occupies a relatively small proportion of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies perspective, subject matter, and tone, but it does not require any particular amount of direct dialogue. A mostly narrated story with rare dialogue is a writerly choice rather than something explicitly demanded."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only limited explicit external-cultural allusion: a church, priest, crossing themselves, magistrate, and menhirs. Most of its resonance is mythic and archetypal rather than clearly referencing specific outside texts or named traditions, so the allusive texture is present but minor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not call for references to outside texts, myths, history, or cultural artifacts. Any low allusion density comes from the author's stylistic choices, not from an explicit prompt requirement."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is mainly a single central arc about the blackthorn bush protecting the snowdrop and being misunderstood by the villagers. Secondary material exists—especially the villagers' superstition and the later accommodation with Spring—but these function as minor supporting arcs rather than multiple fully interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly supplies a main conflict and relationship arc—protecting the snowdrop from Winter and Spring, plus the villagers' misunderstanding—but it does not explicitly require secondary subplots. Having one or two minor subplots is therefore not directly specified."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Although the protagonist is feared and misjudged within the story world, the narrative clearly vindicates the bush as protective, loyal, and self-sacrificing. The ending frames its actions as noble defense of vulnerability rather than cruelty or moral ambiguity.",
+      "prompt_driven": true,
+      "prompt_basis": "detailing its painful struggle to protect the delicate snowdrop from both Winter's wrath and Spring's well-meaning, yet destructive, intervention. Explore the bush's silent suffering and its enduring, misunderstood friendship with the snowdrop",
+      "prompt_reasoning": "The prompt frames the bush's actions as protective and its friendship as enduring yet misunderstood, which strongly directs the story toward a sympathetic, vindicating stance toward the protagonist."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator recounts events to an implied audience, but nowhere directly addresses the reader or audience with forms like 'reader,' 'you' as audience, or equivalent explicit apostrophe.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or audience. The absence of fourth-wall breaking is not a direct consequence of the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is broadly chronological within the central backstory, but it spans many years, opens in a present-tense reflective frame, then moves back to 'long ago,' compresses repeated annual cycles, and returns to the present. These temporal shifts are noticeable but not extremely disruptive or fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt implies some temporal span by asking for a struggle involving both Winter and Spring and an enduring friendship, making at least some movement across time likely. But it does not explicitly require the particular level of chronological discontinuity described here."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly—e.g., the snowdrop is 'troubled,' 'frantic,' 'sorry,' and the narrator admits 'I am grieving.' Although there are also rich metaphors and actions, explicit labeling is the most common mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt asks to explore suffering, friendship, and misunderstanding, it does not specify how emotions must be expressed stylistically. Using explicit emotion labels rather than other methods is the author's choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

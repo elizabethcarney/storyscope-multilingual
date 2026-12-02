@@ -1,0 +1,96 @@
+{
+  "story_title": "基尔罗伊到此一游",
+  "prompt_id": 1079,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narration directly addresses the reader with second-person forms such as '你会开始听见别的东西' and '你若想象一支夜间出击的小队', explicitly positioning an audience being spoken to.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies an unnamed first-person narrator who is an elderly veteran in a veterans hospital, but it does not require direct address to the reader or fourth-wall breaking. That is a stylistic choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial quoted speech across many scenes, but it is still heavily driven by descriptive narration, atmosphere, backstory, and reflective commentary from the narrator. Dialogue is frequent yet does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story with certain characters, setting, and conflict, but it does not specify how much direct dialogue versus narration should appear. The assigned balance is therefore not directly dictated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits the veterans hospital geriatric ward and its connected spaces, especially the east memorial garden/park and nearby service corridors or underground access. These are multiple meaningful physical locales, but they remain within one site rather than expanding to many places across a region.",
+      "prompt_driven": true,
+      "prompt_basis": "故事中的无名叙述者是一位住在退伍军人医院老年病区的老兵……尤其是由约翰逊护士和那座被遗忘的维多利亚风格公园所体现出来的那一切",
+      "prompt_reasoning": "The prompt explicitly anchors the story in the veterans hospital geriatric ward and also specifically mentions the forgotten Victorian-style park, making a small set of connected locations a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit cultural and historical allusions that shape the texture of the narration: Korea, Ardennes, Normandy, Bay of Pigs, Psalms, the Victorian era, the Civil War, World War I, and other military-historical references. These are not merely incidental; they help construct the veterans' milieu and the story's memorial atmosphere, though the text does not rely so densely on external references that understanding depends on them entirely.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly implies memory, history, veterans, and preservation of historical spirit, which can encourage historical references, but it does not explicitly require the dense range of allusions listed in the assigned reasoning. That density is mainly a writerly elaboration."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The plot proceeds mostly in linear chronological order across several days and nights, with only occasional backward-looking exposition about the hospital, the park, wars, and past residents. These are contextual flashbacks rather than sharp disruptive time jumps, so temporal disruption is low but not absent.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not prescribe a linear or non-linear chronology. Although the focus on memory and history may invite flashbacks, the low degree of chronological discontinuity is not directly specified."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—fear, irritation, tension, greed for light, and calm—especially around Percival's fear of night and the ward's growing dread. Although bodily cues and actions also appear, explicit labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt establishes a threatening darkness and a last stand, which suggests strong emotion, but it does not specify that emotions must be conveyed primarily through explicit labels rather than action, metaphor, or suppression. This is a stylistic execution choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The central plot is the defense of the hospital/park memory-boundary against the encroaching darkness. Secondary arcs exist—especially the restoration of the memorial garden and the later recovery/recording of erased names—but they support rather than rival the main narrative, so this is more than no subplot yet less than multiple fully interwoven ensemble arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a main conflict and also includes additional elements such as the ghosts, Nurse Johnson, and the forgotten Victorian park, which naturally support at least minor secondary arcs. Still, it does not explicitly require a particular subplot density, so the assigned value is not directly determined by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats its central human defenders—especially Johnson Nurse and the veteran narrator/community—as morally admirable. Their acts of remembrance, care, and communal courage are validated by the resolution, with little suggestion of tragic moral failure or antiheroic subversion.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者和他那些同样年迈的战友，包括喧闹不休的伯恩赛德，必须利用他们与医院里的幽灵之间独特的联系，以及他们自己冷峻的幽默感，进行最后的坚守。他们的目标不仅是保护自己所剩无几的生命，更是守护历史本身的记忆与精神",
+      "prompt_reasoning": "The prompt frames the narrator and his fellow veterans as making a 'last stand' to protect their remaining lives and to safeguard history's memory and spirit. That wording directly positions them in a morally affirmative, heroic role."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "The Empress's Ring",
+  "prompt_id": 1075,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The text is overwhelmingly retrospective first-person narration and reflection, with only a few brief reported utterances from the mother and brother and no extended quoted exchanges.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story about the narrator, who decades after losing her precious \"Empress's Ring\" in the old sand pile, still finds herself haunted by its absence. Explore how this seemingly small childhood loss, a symbol of desired beauty and perfection, continues to shape her perceptions and experiences",
+      "prompt_reasoning": "The prompt asks for a reflective short story about a narrator haunted decades later by a childhood loss and focused on perceptions, experiences, longing, and quiet desperation. That strongly steers the piece toward retrospective narration rather than dialogue-heavy scenes, so the near-absence of dialogue is mainly prompt-driven."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural/historical references, such as Woolworth’s and the evocation of Arabia, plus a few class-coded domestic artifacts. These allusions are minor and not structurally dominant; the prose relies far more on memory, imagery, and reflection than on external reference.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies certain concrete objects and names, but it does not require any particular density of external allusions. A low allusion density reflects the writer's handling rather than an explicit prompt constraint."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves among several meaningful physical locales within the same social/geographic area: the narrator’s childhood house and yard, the sand pile, the Deacons’ garden and Mimi’s playhouse, the Lambeths’ house, later marital and widow’s home, and a shop window in town. These are multiple distinct places, but they remain local rather than multi-regional.",
+      "prompt_driven": true,
+      "prompt_basis": "losing her precious \"Empress's Ring\" in the old sand pile ... influencing her longing for things like Mimi's perfect playhouse or the Lambeths' silver tumblers, and contrasting with the humble reality of her \"makeshift playhouse\" and \"sorry collection\" of adult possessions",
+      "prompt_reasoning": "The prompt explicitly supplies several locales and object-centered settings the story should engage: the old sand pile, Mimi's playhouse, the Lambeths' silver tumblers, the narrator's makeshift playhouse, and her adult possessions. That directly supports a story inhabiting multiple distinct local places rather than a single setting."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks in first person and even imagines speaking to her younger self, but nowhere directly addresses the reader or audience as 'you' in a reader-facing way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt calls for direct address to the reader or breaking the fourth wall. The absence of direct address is therefore not mainly a consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The central plot is the lifelong meaning of losing the Empress’s Ring. Secondary arcs include the narrator’s envy of Mimi’s playhouse and the Lambeths’ silver tumblers, plus a brief marital/home-building arc with Arthur, but these function as supporting variations on the same core emotional plot rather than many fully separate interwoven storylines.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore how this seemingly small childhood loss, a symbol of desired beauty and perfection, continues to shape her perceptions and experiences, influencing her longing for things like Mimi's perfect playhouse or the Lambeths' silver tumblers, and contrasting with the humble reality of her \"makeshift playhouse\" and \"sorry collection\" of adult possessions",
+      "prompt_reasoning": "The prompt centers one main emotional plot—the lifelong haunting of the lost ring—and explicitly frames the other elements as examples of how that loss shapes her longing. That structure naturally yields only minor secondary arcs rather than multiple independent subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist with sympathy and deep understanding, but it also recognizes the limitations and distortions of her longing for perfection, calling it close to snobbery and showing it as both sorrowful and illuminating rather than simply heroic or wholly condemnable.",
+      "prompt_driven": true,
+      "prompt_basis": "a symbol of desired beauty and perfection ... Delve into the quiet desperation of a desire that remains unfulfilled",
+      "prompt_reasoning": "The prompt asks to explore an enduring, unfulfilled desire tied to beauty and perfection and to delve into quiet desperation. That setup encourages sympathy but also implies the desire is limiting or distorting, making an ambivalent stance toward the protagonist largely prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is anchored in a present-tense reflective frame but repeatedly moves back to childhood, then forward across later life stages and back again. These shifts are clear and thematically motivated rather than radically disorienting, so the chronology is noticeably non-linear but only moderately disruptive.",
+      "prompt_driven": true,
+      "prompt_basis": "decades after losing her precious \"Empress's Ring\" in the old sand pile, still finds herself haunted by its absence ... continues to shape her perceptions and experiences ... \"sorry collection\" of adult possessions",
+      "prompt_reasoning": "The prompt explicitly requires a decades-later narrator reflecting on a childhood loss and tracing its influence across later experiences and adult possessions. That necessarily creates movement across multiple time periods and a moderately non-linear structure."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narrator directly names emotions and feeling-states throughout: astonishment, desperation, longing, envy-like coveting, grief, weariness, tenderness, and quiet desperation. Although bodily cues and actions appear too, emotions are most often conveyed through explicit labels and reflective naming.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore how this seemingly small childhood loss, a symbol of desired beauty and perfection, continues to shape her perceptions and experiences ... Delve into the quiet desperation of a desire that remains unfulfilled",
+      "prompt_reasoning": "The prompt explicitly asks the story to explore perceptions, experiences, longing, and quiet desperation. Because it foregrounds inner feeling states, the use of explicit emotion labels is mainly a prompt consequence."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 6,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

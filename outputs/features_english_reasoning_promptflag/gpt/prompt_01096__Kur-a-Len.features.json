@@ -1,0 +1,96 @@
+{
+  "story_title": "Kur-a-Len",
+  "prompt_id": 1096,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage builds its world through original invented lore rather than explicit references to external texts, myths, history, brands, or recognizable cultural artifacts. Any echoes are generic genre influences, not direct allusions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies an original fantasy setting, characters, and conflict, but it does not require any particular level of allusion to external texts, myths, history, or cultural artifacts. A low-allusion style is therefore a writer choice, not a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The passage is primarily first-person narration, but it includes many stretches of direct quoted speech between Gorel and Enna, Lady Talorem, and the mysterious woman. Dialogue is frequent and substantial, though it does not dominate the text over narration and description.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story from Gorel's perspective about an investigation and political intrigue, which may invite some dialogue, but it does not specify how much quoted speech versus narration the story should contain. The assigned dialogue-heavy proportion is not directly required."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story meaningfully inhabits numerous distinct places—Kur-a-len broadly, the Hall of Thresholds, Weeping Court, Fourth Terrace, House Talorem conservatory, streets and markets, a disused hearing chamber, and the House of Broken Sleep—but all are within the same city/region rather than across multiple regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "recently appointed \"sheriff\" of Kur-a-len, the sprawling Garden of Statues. Gorel investigates a murder within this vast necropolis",
+      "prompt_reasoning": "The prompt directly situates the story in 'Kur-a-len, the sprawling Garden of Statues' and asks Gorel to investigate a murder 'within this vast necropolis.' That setup strongly entails multiple meaningful locales within a single larger setting or region, matching the assigned value."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narration directly addresses the audience with lines like “You might think that would cure a man” and “If you want, I can continue directly with Part II,” explicitly invoking the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or any fourth-wall-breaking narration. First-person perspective does not by itself require addressing the audience. This is a writerly choice beyond the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the murder investigation and emerging conspiracy around gods’ dust and the sluice. Secondary arcs are present but limited in number, chiefly Gorel’s addiction struggle and the mystery of the veiled 'princess,' rather than a broad ensemble of fully interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Gorel investigates a murder within this vast necropolis, uncovering a complex, ancient conflict between Seraph Gadashtill, the reanimating necromancer-king, a nameless god trapped as a \"gods' dust\" factory, and a mysterious princess. As Gorel navigates this world of restless dead and political intrigue, he must also contend with his own growing addiction to the potent dust.",
+      "prompt_reasoning": "The prompt requires not just a murder investigation but also an ancient conflict involving Seraph Gadashtill, a trapped god, a mysterious princess, and Gorel's growing addiction. That explicitly builds in secondary arcs alongside the main plot, making at least one or two subplots prompt-driven."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Gorel is framed as capable and sympathetic, but also compromised by addiction, secrecy, and unreliability. The narrative neither condemns him as chiefly tragic/flawed nor presents him as straightforwardly heroic; it treats him as morally complex.",
+      "prompt_driven": true,
+      "prompt_basis": "from the perspective of Gorel of Goliris, a hardened exile and gunslinger recently appointed \"sheriff\" of Kur-a-len... he must also contend with his own growing addiction to the potent dust",
+      "prompt_reasoning": "The prompt describes Gorel as a 'hardened exile and gunslinger' and says he must contend with 'his own growing addiction,' which strongly steers the protagonist away from straightforward heroism and toward moral complexity. The assigned ambivalent or mixed stance is therefore mainly prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are most often shown through actions and cues—shaking hands, lingering fingers, laughter, tightened grip, exchanged glances, abrupt movement—rather than primarily through direct labels or sustained bodily metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions should be expressed at the sentence or scene level. It gives character and plot premises, but whether emotion appears via behavior, explicit labels, or metaphors is a stylistic decision by the writer."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly linear in present action, moving from the murder scene to investigation to the meeting at the hospice. There are some brief backward looks and memory intrusions—Gorel’s exile, prior dust use, remembered dreams, and fragments recalled under the drug—but these are short and embedded rather than major structural disruptions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for an investigation story in first-person perspective and includes backstory-rich elements, but it does not prescribe a mostly linear or non-linear chronology. The low degree of chronological discontinuity is not directly required by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

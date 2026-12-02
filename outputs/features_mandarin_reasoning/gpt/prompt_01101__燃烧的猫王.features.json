@@ -1,0 +1,67 @@
+{
+  "story_title": "燃烧的猫王",
+  "prompt_id": 1101,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by retrospective narration, description, and reflection. Direct quoted speech appears repeatedly at key moments, but it occupies a relatively small share of the total text and does not balance or dominate the narration."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator reflects on past events and occasionally uses generalizing second-person phrasing, but neither the narrator nor any character explicitly addresses a reader or audience as such."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits the suburban street/neighborhood and the neighbor’s house, with the abandoned nursery at the town’s edge becoming another major setting; school and stores are mentioned but not meaningfully dwelt in as full scene-spaces."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit cultural and historical allusions that materially shape its style and characterization: Gloria Swanson and Sunset Boulevard, Audrey Hepburn, Peggy Lee, Rita Hayworth, Joan Crawford, the Hindenburg disaster, Elvis/\"the king,\" old Hollywood, silent-film culture, medieval rituals, religious history, and Gothic fiction. These references are sustained and central to the prose texture, though the passage does not fully rely on external knowledge to be intelligible, so 4 fits better than 5."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and inner states directly—e.g., obsession, fear, unease, love, panic, and inability to forgive—rather than relying mainly on bodily sensation or action-only cues. While imagery and behavior also appear, explicit labeling is the dominant mode."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on the narrator’s fascination with Lindy and the fire ritual at the nursery. Secondary material exists—such as the suburban observational frame and the later-life memory/reinterpretation thread—but these function as minor supporting arcs rather than multiple fully interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The central protagonist-narrator is neither celebrated as heroic nor condemned chiefly through tragic flaw. The narrative presents self-critical awareness of complicity, desire, and misjudgment, but also grants insight and emotional legitimacy, producing a morally mixed final stance."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narration is broadly retrospective and mostly follows a life-to-memory arc from adolescence to many years later, but it includes repeated temporal shifts between the remembered past, later reflection, and recurring dreams. These jumps complicate strict chronology in a noticeable yet not highly fragmented way."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

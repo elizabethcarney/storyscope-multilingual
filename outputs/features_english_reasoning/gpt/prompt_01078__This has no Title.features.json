@@ -1,0 +1,67 @@
+{
+  "story_title": "This has no Title",
+  "prompt_id": 1078,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly first-person narration, reflection, and description, with only a short late section of direct quoted exchange between the narrator and the fellow passenger. Dialogue is present and important, but it occupies a small proportion of the total text."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains little to no explicit allusion to external texts, myths, historical events, brands, or named cultural artifacts. Phrases like 'biblical' and 'actors who had forgotten their lines' work as general figurative references rather than clear, specific allusions that structure the prose."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits the bus as the primary setting, then the bus stop/street walk home, and finally the narrator’s flat. These are a small number of distinct physical locales rather than a single place or a broad multi-regional span."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and introspective, but it never addresses the reader as 'you' in the sense of speaking to an audience; second-person moments are internal thought or generalized reflection, not direct reader address."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator’s and others’ emotions are conveyed mainly through bodily states and figurative language: inability to move, heaviness, numbness, 'a mountain lying gently over every limb,' and burnout/weather/circuit metaphors. While some feelings are named, the dominant mode is physicalized and metaphorical expression."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narration is mostly linear, following a bus ride through to arrival home. It includes reflective looks back over months or years of burnout and a few memory-based anticipations, but these do not sharply fracture chronology or heavily disrupt the straightforward temporal flow."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is primarily a single internal crisis on a bus, with only minor secondary arcs: the brief observational thread about the dark-haired woman and the more substantive but still secondary interaction with the fellow passenger who helps the protagonist."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist with deep sympathy rather than condemnation, but it does not frame them as heroic; it also notes their evasions, shame, and partial dishonesty. The final stance is compassionate yet complex rather than purely affirmative or tragic-flaw driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    }
+  }
+}

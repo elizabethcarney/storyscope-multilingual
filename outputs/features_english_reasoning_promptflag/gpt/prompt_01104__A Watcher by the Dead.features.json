@@ -1,0 +1,96 @@
+{
+  "story_title": "A Watcher by the Dead",
+  "prompt_id": 1104,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly driven by narration, description, and Jarette’s mental experience. There are several quoted lines of speech, but they appear intermittently and do not approach a balanced share of the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore Jarette's isolation, psychological torment, and internal battle in a dimly lit room with a supposed corpse, which strongly steers the story toward narration and interior description rather than frequent direct conversation. However, it does not explicitly require sparse dialogue, so this proportion remains a writerly choice rather than a direct prompt consequence."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only one or two minor external references—most notably the setting details of Russian Hill, San Francisco, and broad Gothic/cultural motifs like the 'mummy' comparison—but it does not rely on dense named allusions to other texts, myths, brands, or historical artifacts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a macabre setting, character, and situation but does not call for references to external texts, myths, brands, or cultural artifacts. Any low allusion density is therefore not directly dictated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of linked physical locales: the Black Gull tavern back room, the foggy streets/Russian Hill approach, and primarily the deserted house and its rear chamber/hidden passage. These are more than one location but not many across a broad region.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story about Jarette, a man locked alone with a supposed corpse in a dimly lit room of an unoccupied San Francisco dwelling",
+      "prompt_reasoning": "The prompt explicitly centers the story on Jarette being 'locked alone' in 'a dimly lit room of an unoccupied San Francisco dwelling,' which directly anchors the narrative to a very limited spatial setup. That naturally drives a small location scope rather than many varied locales."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is dominated by Jarette’s single-night ordeal, but it includes minor secondary arcs: the social wager among friends and the buried physician-experiment backstory revealed through the notebook.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt defines a single central scenario—Jarette confined with a supposed corpse during a macabre wager—and asks for psychological escalation and horrifying events. It does not specify any secondary arcs or subplot structure, so the presence of minor subplots is not directly prompt-driven."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Jarette is treated sympathetically and not condemned, yet the narrative emphasizes his pride, vanity, and susceptibility to social pressure. He is neither fully heroic nor chiefly critiqued as tragic-flawed.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore Jarette's crumbling resolution, rational mind, primal fear, and psychological torment, but it does not prescribe an evaluative moral stance toward him. Whether he is treated ambivalently, heroically, or critically is up to the writer."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is in third person and never directly addresses the reader as 'you' or otherwise invokes an audience; all address is between characters within the story world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or any metafictional device. The absence of fourth-wall breaking is thus not a direct consequence of the prompt, only a default narrative choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration directly names emotions and mental states repeatedly—e.g., pride, fear, shame, anger, relief, terror, pity—rather than relying mainly on implication alone.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore his steadfast resolution crumbling against the oppressive silence and deepening darkness, where his rational mind battles against primal fear. The story should delve into his escalating psychological torment",
+      "prompt_reasoning": "The prompt explicitly says to 'Explore his steadfast resolution crumbling,' 'where his rational mind battles against primal fear,' and to delve into 'his escalating psychological torment.' That directly pushes the story to foreground named emotions and mental states."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The plot is mostly told in forward chronological order from the wager to the night in the house and its aftermath. There are a few backward glances and later-time jumps ('Years later'), but these are limited and do not heavily disrupt the main linear flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt describes a contained ordeal unfolding from confinement through horrifying events, which suggests a mostly linear sequence, but it does not explicitly require straightforward chronology or forbid flashbacks/jumps. The low discontinuity is therefore not directly mandated."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

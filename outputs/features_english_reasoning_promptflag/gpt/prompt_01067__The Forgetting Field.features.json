@@ -1,0 +1,96 @@
+{
+  "story_title": "The Forgetting Field",
+  "prompt_id": 1067,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated in descriptive collective first-person prose, with only a few brief instances of direct quoted speech from Thistle, Foxglove, and implied thought-sharing. Dialogue is present but clearly sparse relative to narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story from the perspective of Anemone and the other flowers and emphasizes collective consciousness, hunger, desperation, and internal dreams. That setup strongly supports narration-heavy prose, but it does not explicitly require sparse direct dialogue. The low dialogue proportion is therefore a writerly choice rather than a direct prompt consequence."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage has only a small number of explicit cultural/religious references, such as priests, saints, churchyards, and cryptstone imagery. Its texture is mainly mythic and self-contained rather than densely reliant on named external texts, histories, brands, or specific cultural artifacts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any external texts, myths, religions, historical material, or cultural references. Any minor allusions in the story come from the writer's stylistic choices, not from the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story begins in one central locale, the Forgetting Field, but by the end it spreads into multiple nearby places within the same broader region: roadsides, churchyards, wells, village walls, hedgerows, cemeteries, and the road’s edge. This is more than one or a few locales, but it does not suggest multiple distant regions or countries.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly anchors the story in 'The Forgetting Field,' which directly supports at least one primary location. But the assigned value depends on expanding into roadsides, churchyards, wells, and other nearby locales, and that expansion is not required by the prompt. So this degree of location variety is not mainly prompt-driven."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story uses a collective first-person narrator ('we') and describes events without speaking to 'you' or explicitly addressing a reader or audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks the narrator to address the reader or break the fourth wall. The absence of direct address is not specifically caused by the prompt; it is simply the default way the story was written."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by one central arc: the sentient field’s rise from beauty to predation, collapse, and moderated survival. There are no fully separate character-driven plotlines, but there are minor secondary strands within it, such as the humans’ changing relationship to the field and the internal debate among the flowers about how to survive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out one central situation and conflict: the flowers' hunger, fading, reduced human visitors, desperation, extreme actions, and the need for moderation. That naturally yields a main plot with perhaps limited secondary strands, but it does not explicitly determine the exact subplot density. The assigned value reflects execution choices beyond the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The central collective protagonist is clearly culpable for harming and hollowing out people, so the narrative is not purely heroic; however, it is not treated as wholly condemnable or antiheroic either. The ending grants self-awareness, restraint, and a qualified adaptation, producing a morally mixed final stance.",
+      "prompt_driven": true,
+      "prompt_basis": "their collective consciousness has become insatiably hungry, consuming human memories until the two-legs are left as withered husks... Explore the growing desperation and what extreme actions the flowers, dreaming of teeth and roots that stalk prey, might take to satisfy their profound hunger, knowing that moderation is their only survival.",
+      "prompt_reasoning": "The prompt itself builds in moral tension: the flowers are consuming human memories until humans become 'withered husks,' yet they are also desperate and know 'that moderation is their only survival.' This directly encourages a morally mixed stance rather than simple heroism or pure condemnation."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly told in a clear forward progression: origin, rise, excess, decline, adaptation, and aftermath. There are some compressed leaps such as 'Years passed' and 'By autumn,' plus inserted remembered fragments and dream sequences, but these do not sharply disrupt chronology.",
+      "prompt_driven": true,
+      "prompt_basis": "Their blossoms, once vibrant, have faded to dull greys from overconsumption, and fewer humans approach their field. Explore the growing desperation and what extreme actions the flowers, dreaming of teeth and roots that stalk prey, might take to satisfy their profound hunger, knowing that moderation is their only survival.",
+      "prompt_reasoning": "The prompt describes a developmental arc from overconsumption to fading blossoms to fewer humans approaching and then desperation and survival through moderation. That sequence directly encourages a mostly forward-moving chronology, even if the exact time jumps are not specified."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration directly names emotions repeatedly: the flowers feel 'ecstasies,' people enter 'trembling' and leave 'lighter,' the collective is 'starving,' Clover 'whimpered,' Thistle 'raged,' Daisy 'wept,' and the flowers woke 'thrilled and horrified.' While imagery and action are also present, direct emotion labels are the most common mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly foregrounds emotional and motivational states like hunger, desperation, and dreaming, which makes emotional content central. However, it does not require that emotions be conveyed primarily through direct labels rather than imagery, action, or ambiguity. That dominant mode of expression is a stylistic choice by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

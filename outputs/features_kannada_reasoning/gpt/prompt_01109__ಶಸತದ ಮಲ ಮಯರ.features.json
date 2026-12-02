@@ -1,0 +1,67 @@
+{
+  "story_title": "ಶಾಸ್ತಾದ ಮೇಲೆ ಮ್ಯೂರ್",
+  "prompt_id": 1109,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The passage contains substantial stretches of descriptive narration and interiorized exposition, but also frequent direct quoted exchanges between Muir and Bixby across much of the scene. Dialogue is important and recurring, yet it does not dominate the text over the descriptive and reflective narration."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits Mount Shasta’s summit area in a blizzard, then a nearby fumarole/crack used as shelter, and finally the descent slope below. These are a small number of distinct but related physical locales within the same mountain setting, not a single unmoving spot and not many locales across regions."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit cultural and historical references that shape interpretation: Mount Shasta, John Muir, Yosemite, the Sierra, Scotland, America, Bible, radio, rockets, editors, and Jerome Bixby as a named figure. These allusions are not merely incidental; they frame the temporal, intellectual, and cultural tension of the story. However, the text does not rely so densely on external references that comprehension depends primarily on them, so 5 would be too high."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person literary prose and characters speak only to each other; there is no direct address to the reader or audience such as 'dear reader' or equivalent."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is a survival-and-encounter episode on Mount Shasta. Secondary material exists but remains minor: Bixby's possible time-displacement/future vision arc and the philosophical exchange about science, reverence, and conservation. These enrich the central plot rather than creating multiple fully interwoven subplot lines."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats John Muir with clear admiration: he is competent, resilient, perceptive, morally serious, and life-preserving. Even when reflective or uncertain, he is not condemned for flaw or framed as antiheroic; the overall stance is strongly respectful and affirmative."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly linear in present progression: encounter in the storm, sheltering, night, then morning descent. There are reflective passages, geological deep-time visions, childhood memories, and the stranger’s future-oriented claims, but these function more as embedded meditation/vision than frequent hard chronological jumps. Thus temporal disruption is present but limited and not structurally dominant."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are primarily conveyed through physical sensation and metaphorical rendering: fear and awe are expressed via wind becoming 'mind,' ice cutting the skin, breath like stone dust, bodily numbness, heat and cold on the same body, and visionary imagery. While there is some dialogue and action, the dominant mode is embodied and metaphor-rich rather than explicit labeling."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

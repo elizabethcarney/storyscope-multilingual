@@ -1,0 +1,67 @@
+{
+  "story_title": "ಪಾಲ್ ಮತ್ತು ಬ್ರೇಡಿ ವೂಡೂ ಜೊತೆ ಹೂಡೂಗೆ ಸಿಲುಕುತ್ತಾರೆ",
+  "prompt_id": 1053,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "A large share of the text is direct quoted speech across multiple scenes, but substantial narration, description, scene-setting, and interior reflection remain present throughout, so dialogue is frequent rather than fully dominant."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several cultural and institutional references—campus life, zombie/vodou lore, Münster cemetery, Wisconsin places, ethics hall, psychology/cognitive science, and a ghost-bro style media joke—but these allusions do not dominate the prose or require outside knowledge to function."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story meaningfully occupies multiple distinct locales within the same broader area: the WUSS campus in general, Paul's dorm room, classrooms, cafeteria, Ethics Hall and its sublevel tunnels, the Assembly meeting room, Munster Cemetery, routes back to the hostel, and the old theology building storage corridor. It does not expand into multiple regions or countries, so this fits many locales within one region rather than multi-regional."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and characters speak only to each other; there is no direct address to the reader or audience."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot follows Paul and Brady being drawn into the People’s Assembly and learning to handle supernatural threats. Secondary material exists but stays limited: Paul’s unresolved feelings about Mary and the smaller thread of Brady proving unexpectedly useful within the group. These support the main arc rather than forming multiple fully interwoven ensemble subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats Paul sympathetically and approvingly. He is frightened and imperfect, but he grows into courage, responsibility, and moral judgment, especially when he tries to reach David compassionately and keeps showing up despite fear. The ending frames him and Brady as becoming 'partly reliable,' which confirms a positive heroic trajectory rather than a critical or antiheroic one."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration directly names characters' emotions and states—Paul is described as afraid, not okay, anxious, worried, and Brady as calm, soft, caring, or genuinely alarmed. While there are also actions and atmosphere, the most common method is explicit labeling rather than only bodily metaphor or pure behavioral inference."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological, moving from a Tuesday morning through classes, evening training, later weeks, and early December. However, it includes several backward references and compressed forward jumps ('the previous week,' memories of Mary, 'the next few weeks'), which create moderate but not highly disruptive temporal discontinuity."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

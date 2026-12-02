@@ -1,0 +1,96 @@
+{
+  "story_title": "燃烧的猫王",
+  "prompt_id": 1101,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by retrospective narration, description, and reflection. Direct quoted speech appears repeatedly at key moments, but it occupies a relatively small share of the total text and does not balance or dominate the narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies first-person perspective, subject matter, and major events, but it does not require a low-dialogue, narration-heavy balance. That proportion is a stylistic choice by the writer."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator reflects on past events and occasionally uses generalizing second-person phrasing, but neither the narrator nor any character explicitly addresses a reader or audience as such.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or forbids it. The absence of fourth-wall breaking is therefore not mainly dictated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits the suburban street/neighborhood and the neighbor’s house, with the abandoned nursery at the town’s edge becoming another major setting; school and stores are mentioned but not meaningfully dwelt in as full scene-spaces.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者是一个住在安静郊区、善于观察的青少年，他的世界因隔壁林迪的到来而发生了不可逆转的改变。……故事最终走向他们怪诞的仪式：在废弃的苗圃里点燃一个猫王稻草人。",
+      "prompt_reasoning": "The prompt directly supplies a quiet suburb as the narrator's home environment and requires the final ritual in an abandoned nursery. Those explicit setting requirements strongly constrain the story to a small number of key locales, matching two to four meaningful locations."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit cultural and historical allusions that materially shape its style and characterization: Gloria Swanson and Sunset Boulevard, Audrey Hepburn, Peggy Lee, Rita Hayworth, Joan Crawford, the Hindenburg disaster, Elvis/\"the king,\" old Hollywood, silent-film culture, medieval rituals, religious history, and Gothic fiction. These references are sustained and central to the prose texture, though the passage does not fully rely on external knowledge to be intelligible, so 4 fits better than 5.",
+      "prompt_driven": true,
+      "prompt_basis": "林迪是个痴迷于旧好莱坞、冷僻知识，以及通过“燃烧”来获得救赎这一概念的女孩。……在废弃的苗圃里点燃一个猫王稻草人。",
+      "prompt_reasoning": "The prompt explicitly defines Lindy as obsessed with old Hollywood and obscure knowledge, and it specifies an Elvis scarecrow. Those requirements naturally generate frequent cultural/historical references, making a high allusion density largely prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and inner states directly—e.g., obsession, fear, unease, love, panic, and inability to forgive—rather than relying mainly on bodily sensation or action-only cues. While imagery and behavior also appear, explicit labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires the narrator's deepening, hopeless infatuation and the lasting emotional aftereffects of the shocking event, but it does not require emotions to be expressed mainly through explicit labels rather than imagery, action, or ambiguity. That dominant mode is a writing choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on the narrator’s fascination with Lindy and the fire ritual at the nursery. Secondary material exists—such as the suburban observational frame and the later-life memory/reinterpretation thread—but these function as minor supporting arcs rather than multiple fully interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a central arc—obsession with Lindy leading to the ritual and its aftermath—but it does not specifically require one or two minor subplots. The amount of subplotting is therefore not directly determined by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The central protagonist-narrator is neither celebrated as heroic nor condemned chiefly through tragic flaw. The narrative presents self-critical awareness of complicity, desire, and misjudgment, but also grants insight and emotional legitimacy, producing a morally mixed final stance.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for unrequited obsession, emotional aftermath, memory-struggle, and confrontation with a horrifying meaningless act, which encourages complexity, but it does not explicitly require an ambivalent moral stance toward the protagonist. That evaluative framing remains the writer's choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narration is broadly retrospective and mostly follows a life-to-memory arc from adolescence to many years later, but it includes repeated temporal shifts between the remembered past, later reflection, and recurring dreams. These jumps complicate strict chronology in a noticeable yet not highly fragmented way.",
+      "prompt_driven": true,
+      "prompt_basis": "请从一位未具名叙述者的视角写一个短篇故事。……请探索这一切留下的持久情感余波，以及叙述者如何挣扎于记忆那种难以捉摸的本质，并面对一桩骇人、毫无意义的行为所带来的震惊。",
+      "prompt_reasoning": "The prompt explicitly asks the story to explore lasting emotional aftereffects and how the narrator struggles with memory, which strongly implies retrospective movement between past events and later reflection rather than purely linear narration. That makes a moderate degree of chronological discontinuity prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

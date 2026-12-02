@@ -1,0 +1,96 @@
+{
+  "story_title": "The Education of a Witch",
+  "prompt_id": 1057,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by first-person narration, description, and interior reflection, with many short quoted exchanges scattered throughout. Dialogue is clearly present and important, but it does not approach a balanced or dialogue-heavy proportion.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies first-person perspective and thematic content, but it does not require a low-dialogue narration-to-dialogue ratio. A story from Lizzy's perspective could still contain much more direct speech, so this proportion is a writerly choice rather than a direct prompt consequence."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small set of recurring real-world places: the family home, the nursery/school, and briefly references the hospital and shop in memory. It does not range across many regions or worlds; imagined spaces like castles and the Moors are part of Lizzy’s imagination rather than fully inhabited physical locales.",
+      "prompt_driven": true,
+      "prompt_basis": "after the birth of her baby sister, Rosemary. Follow Lizzy as she clings to her Maleficent puppet, finding solace and validation in the witch's \"kind\" voice and powerful image, especially as her parents and nursery school teacher, Mrs. Dickens, seem to dismiss her burgeoning magical identity. Explore the unsettling convergence of Lizzy's vivid fantasy world",
+      "prompt_reasoning": "The prompt directly anchors the story in a small set of implied real-world environments: Lizzy's home after her sister's birth and her nursery school with Mrs. Dickens. It also centers an internal fantasy world rather than requiring many external settings, which strongly drives a limited location scope."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes one or two clear cultural/literary references—especially repeated invocation of Maleficent and fairy-tale motifs such as christenings, curses, enchantresses, and Moses basket—but it does not build a dense network of external allusions beyond that dominant reference frame.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires Maleficent and repeatedly invokes witch/magical/fantasy material, so at least some external allusion is built in. However, the specific density level of only one or two minor allusions is not required; the story could have been much more allusive while still following the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and reflective, but it never explicitly addresses the reader as 'you' in the sense of speaking to an audience or calling attention to the reader directly.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt calls for direct address to the reader or fourth-wall breaking. First-person perspective does not by itself determine this feature, so the absence of direct address is not directly prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Lizzy’s alienation after her baby sister’s arrival and her escalating identification with Maleficent/magic. Secondary material exists—especially the nursery conflicts with Mrs. Dickens and the ambiguity over whether Lizzy’s power is real—but these function as minor interwoven arcs rather than a broad ensemble or many substantial subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of Lizzy, an untidy child who feels increasingly displaced after the birth of her baby sister, Rosemary. Follow Lizzy as she clings to her Maleficent puppet, finding solace and validation in the witch's \"kind\" voice and powerful image, especially as her parents and nursery school teacher, Mrs. Dickens, seem to dismiss her burgeoning magical identity. Explore the unsettling convergence of Lizzy's vivid fantasy world and her burgeoning, inexplicable powers",
+      "prompt_reasoning": "The prompt lays out a central arc and also names a couple of secondary strands: dismissal by parents and Mrs. Dickens, and the convergence of fantasy with real powers. That structure naturally produces a main plot with one or two minor subplots rather than many independent arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative deeply sympathizes with Lizzy’s neglect, jealousy, and imaginative need, but it also shows her cruelty, resentment, and frightening flirtation with harm. She is neither framed as heroic nor condemned solely through tragic flaw; the story maintains moral complexity and ambiguity around her actions and inner life.",
+      "prompt_driven": true,
+      "prompt_basis": "an untidy child who feels increasingly displaced after the birth of her baby sister, Rosemary. Follow Lizzy as she clings to her Maleficent puppet, finding solace and validation in the witch's \"kind\" voice and powerful image, especially as her parents and nursery school teacher, Mrs. Dickens, seem to dismiss her burgeoning magical identity. Explore the unsettling convergence of Lizzy's vivid fantasy world and her burgeoning, inexplicable powers, culminating in an act that suggests her wishful thinking might be manifesting in reality.",
+      "prompt_reasoning": "The prompt asks for displacement, solace in a villain figure, dismissal by adults, unsettling fantasy/reality convergence, and a culminating act suggesting wishes manifest in reality. Those elements strongly cue a morally mixed treatment of Lizzy rather than a purely heroic or purely condemnatory stance."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly told in forward progression, but it includes several noticeable temporal shifts: summary compressions ('After that there were many days'), a flashback to getting the puppet months before Rosemary, and reflective retrospective phrasing ('This is how it began, I think'). These jumps are clear but not highly disorienting, so the disruption is moderate rather than minimal or extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not prescribe any particular temporal structure beyond including before-and-after elements around Rosemary's birth and the culmination of Lizzy's powers. A moderately discontinuous chronology is therefore a narrative choice, not a direct prompt requirement."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters’ feelings are most often shown through bodily sensations and figurative description: Lizzy’s emotions appear as heat, humming, snapping release, hollowness, and images of rooms widening or cracks opening in her chest, rather than mainly through simple labels or action alone.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies emotional circumstances and an unsettling fantasy atmosphere, but it does not require emotions to be conveyed primarily through bodily sensations and metaphors. That expressive mode is a stylistic decision by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

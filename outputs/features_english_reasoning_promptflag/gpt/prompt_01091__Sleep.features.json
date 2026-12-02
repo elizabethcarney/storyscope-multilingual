@@ -1,0 +1,96 @@
+{
+  "story_title": "Sleep",
+  "prompt_id": 1091,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear explicit references to external texts, myths, historical events, brands, or cultural artifacts that function as allusions. Its texture is internally evocative rather than allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify or require any allusions to external texts, brands, myths, history, or cultural artifacts. A lack of allusion is therefore a writerly choice, not a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of connected places within one house—the bedroom, hallway/staircase, dining room, kitchen, living room, and adjacent downstairs areas—while references to past homes and Germany remain memory rather than active story locales.",
+      "prompt_driven": true,
+      "prompt_basis": "woken by his wife in the middle of the night because she hears phantom noises downstairs. Louis dreads leaving the warmth of his electric blanket and sinking into the cold house... as he performs the ritual of investigating the empty rooms, illuminating the silence with his flashlight, and returning to a wife whose grip on reality seems increasingly fragile amidst the stillness of their aging home.",
+      "prompt_reasoning": "The prompt explicitly centers the action in the couple's home at night, with Louis investigating noises downstairs and moving through the house before returning to bed. That setup directly constrains the story to a small number of connected domestic spaces rather than many distinct locales."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story contains several short stretches of quoted speech between Louis and Ellen, but the overwhelming majority of the text is narration, description, memory, and interior reflection from Louis's perspective.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt emphasizes interiority, memory, weariness, and ritual investigation, which encourages narration, but it does not directly specify how much quoted speech must appear. The low-dialogue proportion is therefore not directly required by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is told in close third person focused on Louis and never addresses 'the reader' or an audience directly through narration or dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt calls for direct address to the reader or any metafictional device. The absence of fourth-wall breaking is not directly specified; it is simply the writer's chosen mode."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Louis’s repeated nighttime search prompted by Ellen’s fear, while minor secondary arcs include his memories of lifelong cold and the implied progression of Ellen’s cognitive decline and family concern. These deepen the main action but do not form a large ensemble or multiple fully separate plotlines.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore his deep weariness and quiet resignation as he performs the ritual of investigating the empty rooms, illuminating the silence with his flashlight, and returning to a wife whose grip on reality seems increasingly fragile amidst the stillness of their aging home. ... preferring to drift into fragmented dreams and vivid memories of past struggles with extreme cold.",
+      "prompt_reasoning": "The prompt explicitly gives one central nighttime ritual and also asks the story to explore Louis's past struggles with extreme cold and his wife's increasingly fragile grip on reality. Those prompt elements naturally create the main plot plus one or two minor secondary arcs rather than multiple unrelated subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is deeply sympathetic to Louis’s patience, duty, and love, but it also foregrounds his resentment, exhaustion, and limits. He is neither presented as purely heroic nor condemned for flaw, producing a compassionate but mixed evaluative stance.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for Louis's weariness, dread, resignation, and his wife's fragility, which encourages sympathy and complexity, but it does not directly require a morally mixed stance toward him rather than heroic affirmation or tragic critique. That evaluative balance is a writerly choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration directly names emotions and mental states such as fear, certainty, irritation, shame, concern, reassurance, weariness, and exhaustion, more often than relying only on bodily cues or ambiguous suppression.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks the story to 'explore' Louis's weariness and resignation and his wife's fragility, but it does not dictate that emotions be conveyed primarily through explicit labels rather than metaphor, bodily sensation, or action. The assigned mode of emotional expression is therefore not directly prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main action unfolds mostly in a continuous present-night sequence, but it is repeatedly interrupted by memories and summaries of prior winters, earlier incidents, and past life stages. These shifts are clear rather than radically disorienting, so temporal disruption is moderate rather than minimal or extreme.",
+      "prompt_driven": true,
+      "prompt_basis": "preferring to drift into fragmented dreams and vivid memories of past struggles with extreme cold",
+      "prompt_reasoning": "The prompt explicitly calls for 'fragmented dreams' and 'vivid memories of past struggles with extreme cold' within the present-night action. That directly motivates moderate chronological disruption through flashbacks and memory interruptions."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

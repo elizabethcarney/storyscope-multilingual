@@ -1,0 +1,96 @@
+{
+  "story_title": "库尔-阿-伦",
+  "prompt_id": 1096,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator uses 'I' and occasionally generic 'you' to describe the city’s effects, but neither the narrator nor any character explicitly addresses a reader or audience as such.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies first-person perspective ('以戈雷尔·戈利里斯的视角') but does not specify whether the narrator should directly address the reader or avoid doing so. The absence of fourth-wall breaking is therefore a writer choice, not a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by first-person narration, description, and reflection, with recurring but relatively limited stretches of direct quoted speech. Dialogue is important to key scenes, yet it occupies clearly less space than the extensive narrative exposition.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story from Gorel's perspective with investigation, conflict, and addiction, but it does not prescribe how much dialogue versus narration should appear. A dialogue-light narration is not directly required by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story spans many distinct locales—tavern, gardens, residence, western necropolis, temple, factory, hospital-like chamber, burial site—but all are within the single overarching city-region of Kur-a-Lun rather than across multiple regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "最近被任命为库尔-阿-伦——那座广袤无垠的雕像花园——的“警长”。戈雷尔调查这座巨大死城中的一桩谋杀案",
+      "prompt_reasoning": "The prompt directly anchors the story in Kur-a-Lun, described as a vast statue garden and dead city, and has the protagonist investigate a murder there while dealing with other forces in that same setting. This strongly drives a story that inhabits many locations within one overarching region rather than multiple worlds or countries."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit references to invented dynasties, gods, cults, institutions, and named figures—such as Tower-like royal houses, the necromancer-king Seraph, the dust factories, and named gardens/temples—that strongly shape the reading experience. Although these are largely internal-world rather than external real-world allusions, the texture is heavily allusive and structurally important.",
+      "prompt_driven": true,
+      "prompt_basis": "库尔-阿-伦——那座广袤无垠的雕像花园——的“警长”。戈雷尔调查这座巨大死城中的一桩谋杀案，揭开了一个错综复杂、古老悠久的冲突：塞拉夫·加达什蒂尔，这位让死者复起的亡灵法王；一位被困在“诸神之尘”工厂里的无名神祇；以及一位神秘的公主。",
+      "prompt_reasoning": "The prompt itself supplies a dense fabric of named entities, factions, and mythic concepts—Kur-a-Lun, Seraph Gadashthir, the gods' dust factory, an unnamed deity, a mysterious princess—which directly pushes the story toward a heavily allusive texture in its own worldbuilding."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Beyond the murder investigation, the plot interweaves the protagonist's addiction struggle, his hidden royal lineage, the political contest among the princess/Seraph/Misade, and the larger issue of the imprisoned god and the factory. These are substantive secondary arcs that actively shape the main plot.",
+      "prompt_driven": true,
+      "prompt_basis": "戈雷尔调查这座巨大死城中的一桩谋杀案，揭开了一个错综复杂、古老悠久的冲突：塞拉夫·加达什蒂尔，这位让死者复起的亡灵法王；一位被困在“诸神之尘”工厂里的无名神祇；以及一位神秘的公主。在戈雷尔周旋于这片亡者不安与政治阴谋交织的世界时，他还必须面对自己对这种强效尘埃日益加深的成瘾。",
+      "prompt_reasoning": "The prompt explicitly requires not just a murder investigation but also an ancient conflict involving multiple powerful figures and Gorel's growing addiction. That setup directly entails several substantive interwoven plotlines beyond a single simple main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the sheriff-protagonist sympathetically and gives him a redemptive choice at the end, but it also emphasizes his addiction, violence, compromised past, and moral uncertainty. He is neither framed as purely heroic nor chiefly condemned for a tragic flaw.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt makes an ambivalent protagonist likely by describing him as a weathered exile, gunslinger, and addict in a politically tangled world, but it does not directly require the narrative's evaluative stance to be morally mixed rather than heroic, tragic, or antiheroic. That framing remains a writerly choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and inner states directly—fear, contempt, pity, exhaustion, irritation, and craving are explicitly stated rather than left only to bodily cues or action.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions should be expressed stylistically—whether through explicit labels, bodily metaphor, behavior, or suppression. This value reflects the writer's manner of narration, not a direct prompt requirement."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The main plot is mostly linear, but the narration frequently interrupts chronology with retrospective background, memories, legendary past history, drug-induced temporal distortions, and vision sequences showing earlier events across decades and centuries. These shifts significantly disrupt straightforward time flow, though not so constantly or radically as to make chronology entirely fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires uncovering an 'ancient' conflict and mentions a necromancer, deity, and addiction, which may invite backstory or visions, but it does not explicitly require frequent chronology-disrupting flashbacks or nonlinear structure. The assigned degree of temporal discontinuity is therefore not directly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "AS YOU HAVE MADE US",
+  "prompt_id": 1092,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains extensive direct speech, especially in the long exchange between Ryan and Ben and later the group meeting, but it also includes substantial descriptive and expository narration. Dialogue is frequent and important, yet it does not dominate to the exclusion of narrative framing.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a gathering, a new arrival who 'claims' something, Ben's 'attempts to break Ryan's spirit,' and Ryan's wisdom challenging him, which strongly implies substantial interaction in speech. However, it does not explicitly require a dialogue-heavy proportion rather than handling these events through narration, so this specific ratio is a writerly choice rather than directly specified."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered overwhelmingly in the ruined service-station chapel and forecourt by the bypass, but it also meaningfully invokes a few nearby town spaces such as the market quarter, canal, underpass, Merrow Street, and the world beyond the bypass. These remain within the same local region rather than forming a many-stop or multi-regional setting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly anchors the story at a specific place: the Discards gather 'at a gutted service station chapel at midnight.' But it does not require the additional nearby locales reflected in the assigned value of two to four locales. Since the exact scope of location variety beyond the main setting is not specified, this value is not mainly prompt-determined."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural or textual references, mainly to scripture, chapel language, saints, theologians, and ordinary artifacts like bus-station pamphlets or old songs. These references color the prose but do not create a densely allusive structure or require outside knowledge to follow the story.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt uses chapel/preacher language that may invite religious references, it does not explicitly require any allusions to external texts, scripture, brands, myths, or cultural artifacts. The low allusion density is therefore a stylistic choice, not a direct consequence of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and never speaks to the reader as 'you' in an audience-addressing sense; characters speak to each other, not to the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader, second-person audience appeal, or metafictional narration. The absence of fourth-wall breaking is thus not directly caused by the prompt; it is simply an unrequired narrative choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot centers overwhelmingly on Ben’s arrival, confrontation with Ryan, and partial transformation. Secondary arcs exist—such as the communal life of the Discards, Gabriel’s absence, and the group’s acceptance dynamics—but they support rather than rival the main plot.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out one central conflict: the Discards gather, Ben arrives, claims to serve a Master, tries to corrupt Ryan, and Ryan's wisdom challenges him. It does not specify secondary arcs or subplots. The presence of one or two minor subplots is therefore not directly mandated by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Ryan is ultimately validated by the narrative: his compassion, discernment, and moral framework prove redemptive rather than naive. The story presents him as a quietly heroic figure whose stance is endorsed through Ben’s change and the community’s renewed solidarity.",
+      "prompt_driven": true,
+      "prompt_basis": "under the guidance of their deformed preacher, Ryan. A new Discard arrives, Ben, a twisted, hole-faced man in a decrepit wheelchair, who claims to be a minion of a tormenting 'Master' sent to corrupt Ryan. Explore Ben's desperate attempts to break Ryan's spirit by exposing the perceived futility of their lives, and how Ryan's quiet wisdom challenges Ben's self-inflicted torment and reveals the true nature of their suffering and the world around them.",
+      "prompt_reasoning": "The prompt frames Ryan as a guiding preacher whose 'quiet wisdom' challenges Ben and 'reveals the true nature of their suffering and the world around them.' That wording strongly steers the story toward validating Ryan's perspective and portraying him positively, which directly supports an affirmative-heroic stance toward him."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly anchored in a continuous overnight scene from midnight to dawn and then the following night, but it also includes several backward looks into the station’s history, Ryan’s reputation, Gabriel’s recent absence, and Ben’s earlier life. These shifts complicate strict chronology somewhat, though not in a highly disruptive or fragmented way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a midnight gathering and a confrontation between Ben and Ryan, but it does not require flashbacks, temporal jumps, or any particular degree of chronological discontinuity. The assigned mid-level discontinuity comes from how the story was constructed, not from explicit prompt instructions."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are conveyed mainly through what characters do and how they physically react—glancing at Gabriel’s empty corner, tightening, flinching, trembling, laughing, weeping, touching shoulders, recoiling, and making room—rather than through direct naming of feelings. While some inner states are inferable, the narration mostly shows them behaviorally.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to 'Explore' Ben's attempts and Ryan's wisdom, but it does not prescribe how emotions must be rendered—whether through explicit labels, bodily metaphors, behavior, or suppression. So the predominance of behavioral cues is not directly dictated by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

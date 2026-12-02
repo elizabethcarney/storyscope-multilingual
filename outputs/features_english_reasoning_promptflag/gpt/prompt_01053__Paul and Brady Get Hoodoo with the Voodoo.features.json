@@ -1,0 +1,96 @@
+{
+  "story_title": "Paul and Brady Get Hoodoo with the Voodoo",
+  "prompt_id": 1053,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains abundant direct quoted speech across most scenes, with extended exchanges among Paul, Brady, D.D., Mary, and Vicky. However, narration, description, and interior-oriented exposition still occupy substantial space, so dialogue is frequent but does not fully dominate.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, situations, and ongoing interactions, but it does not require a particular dialogue-to-narration ratio. A story about college life and secret missions could be told with much more or much less quoted speech, so this value reflects the writer's execution rather than a direct prompt constraint."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales—Muenster Cemetery, the crematory shed, campus buildings and dorms at WUSS, the Kessler house, a rural dairy barn in Sauk County, the art annex, the music building boiler room, and a bakery safe room—but all remain within one shared regional setting: Wisconsin.",
+      "prompt_driven": true,
+      "prompt_basis": "a secret organization fighting supernatural threats in Wisconsin. Follow their attempts to balance mundane college life at WUSS with their new duties, such as learning how to properly cremate a zombie in Muenster Cemetery",
+      "prompt_reasoning": "The prompt directly requires several kinds of settings within Wisconsin: college life at WUSS, duties in Muenster Cemetery, and supernatural-fighting activity in Wisconsin. That setup naturally entails multiple locales within one region rather than a single place or multiple regions."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit cultural and historical references—zombies in relation to romantic/cinematic versions, Paradise Lost, Corbusier, Civil War engraving, labor lodges, Masonic hall, Limoges, Lucite, and Wisconsin campus/institutional culture—but these references enrich the texture rather than dominate the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for references to external texts, myths, history, brands, or cultural artifacts beyond the supernatural premise and named story elements. The density of allusion is therefore a stylistic choice by the writer, not something directly specified."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Beyond the main initiation-into-the-Assembly plot, the story interweaves several substantive secondary arcs: Paul's unresolved relationship with Mary, repeated encounters with Vicky as an ongoing antagonist, episodic campus supernatural cases (art building, boiler room, barn grievance), and the evolving team dynamic among Paul, Brady, D.D., and eventually Mary.",
+      "prompt_driven": true,
+      "prompt_basis": "Paul and Brady, after their chaotic encounter with Voodoo Vicky and his zombie dog Gigi, are now unwilling recruits into the People's Assembly, a secret organization fighting supernatural threats in Wisconsin. Follow their attempts to balance mundane college life at WUSS with their new duties, such as learning how to properly cremate a zombie in Muenster Cemetery under the guidance of the practical D.D. Carmi, all while navigating Brady's sartorial obsessions and Paul's continuing anxiety about his ex-girlfriend Mary Rockenfeffer.",
+      "prompt_reasoning": "The prompt explicitly asks the story to follow several simultaneous concerns: recruitment into the People's Assembly, balancing college life at WUSS, learning zombie cremation under D.D. Carmi, Brady's sartorial obsessions, and Paul's anxiety about Mary Rockenfeffer. That directly sets up multiple interwoven subplots or secondary arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats Paul as a decent, reluctant but growing hero. His fear, uncertainty, and emotional baggage are acknowledged, but the story validates his compassion, courage, and acceptance of responsibility rather than condemning him or framing him as morally compromised.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt presents Paul as an unwilling recruit dealing with anxiety, but it does not dictate whether the narrative should treat him heroically, critically, ambivalently, or antiheroically. The affirmative moral framing is a storytelling choice beyond the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and does not directly address the reader as 'you' in a reader-facing way. Occasional in-world uses of 'you' occur in dialogue between characters, not as audience address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt calls for direct address or fourth-wall breaking. The absence of direct address is simply the default result of the chosen narration, not a feature directly required by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological in forward movement, but it includes several retrospective jumps and compressions: opening from the cemetery scene back to 'three weeks ago,' references to the party 'a few weeks ago,' and later summary passages covering 'the weeks that followed.' These shifts are clear and manageable rather than radically disruptive, so the level is moderate rather than minimal or extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes backstory elements such as 'after their chaotic encounter' and 'continuing anxiety about his ex-girlfriend,' which make some reference to prior events likely, but it does not require any particular degree of chronological disruption. A moderate level of flashback and time compression is therefore not directly dictated by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story usually conveys emotion through reactions, gestures, tone, and conduct rather than direct labels: Paul jerks his head up, swallows, trembles, laughs brittlely, and feels physically unsettled; Brady signals feeling through quips, poise, recoils, sighs, and protective interventions; Mary’s concern or hurt appears through looks, pauses, and how she speaks. There are some explicit words, but the dominant mode is behavioral cueing.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies emotional content like Paul's anxiety and Brady's obsessions, but it does not prescribe how emotions must be represented on the page. Conveying feelings mainly through behavioral cues rather than explicit labels is a stylistic choice, not a direct consequence of the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

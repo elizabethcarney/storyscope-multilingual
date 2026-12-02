@@ -1,0 +1,96 @@
+{
+  "story_title": "遗忘之田",
+  "prompt_id": 1067,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is highly metaphorical and mythic in feel, but it does not clearly reference specific external texts, historical events, brands, or named cultural artifacts. Its resonance is archetypal rather than explicitly allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies flowers, collective consciousness, memory-devouring, desperation, and restraint, but it does not require explicit references to outside texts, myths, history, or cultural artifacts. A low allusion density is therefore not directly caused by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration uses first-person plural ('we') and occasionally quoted speech, but it never directly addresses the reader as 'you' or invokes an audience explicitly.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story from the perspective of the anemones and other flowers, but it does not instruct the narrator to address the reader directly. The absence of fourth-wall breaking is thus a writer choice rather than a prompt requirement."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated in lyrical collective exposition, with only a few short stretches of direct quoted speech near the later sections. Dialogue is clearly present, but it occupies a small minority of the text rather than balancing or dominating the narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story and specifies viewpoint and thematic content, but it says nothing about how much direct dialogue should appear. A narration-heavy story with only rare dialogue is not directly mandated."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered primarily on the Field of Forgetting, but it also meaningfully invokes the adjacent village and nearby routes/edges such as the road, river, and village boundary. These are distinct but all remain within one local area rather than expanding into many regions.",
+      "prompt_driven": true,
+      "prompt_basis": "请从银莲花和《遗忘之田》中其他花朵的视角写一个短篇故事，\\n在那里，它们的集体意识已经变得贪得无厌，吞噬人类的记忆，直到那些两条腿的生物只剩下枯萎的空壳。\\n它们的花朵曾经鲜艳夺目，如今却因过度吞食而褪成了黯淡的灰色，而且走进这片田地的人类越来越少。",
+      "prompt_reasoning": "The prompt anchors the story in the Field of Forgetting and refers to humans entering 'this field,' which strongly encourages a single local setting with perhaps a few nearby spaces. The assigned value of a small number of related locales follows mainly from that setting constraint."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly, such as greed, hunger, despair, excitement, joy, mockery, and hope. Although imagery and behavior also appear, emotions are most often conveyed through explicit labeling.",
+      "prompt_driven": true,
+      "prompt_basis": "请探究日益增长的绝望，以及这些花朵——梦见牙齿和根须像捕猎者一样追踪猎物——可能会采取什么极端行动来满足它们深不见底的饥饿，同时也明白，唯有节制才是它们生存的唯一途径。",
+      "prompt_reasoning": "The prompt explicitly asks to 'explore the growing despair' and the flowers' understanding that only restraint can ensure survival. That directly pushes the story toward naming emotional states like despair, greed, and hunger rather than keeping emotion purely implicit."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely told in chronological progression using markers like 'initially,' 'later,' and 'then,' moving from origin to excess to reform. It references long spans of time and summarizes repeated past events, but does not sharply or frequently jump back and forth in a disruptive way.",
+      "prompt_driven": true,
+      "prompt_basis": "它们的花朵曾经鲜艳夺目，如今却因过度吞食而褪成了黯淡的灰色，而且走进这片田地的人类越来越少。请探究日益增长的绝望，以及这些花朵——梦见牙齿和根须像捕猎者一样追踪猎物——可能会采取什么极端行动来满足它们深不见底的饥饿，同时也明白，唯有节制才是它们生存的唯一途径。",
+      "prompt_reasoning": "The prompt lays out a developmental arc: the flowers were once bright, have become gray from overfeeding, humans are becoming scarcer, and the flowers may take extreme action before realizing restraint is necessary. This naturally supports mostly chronological progression with limited discontinuity."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by a single collective arc: the field's evolution from benign memory-taking to predation to self-limitation. There are a few minor secondary threads, such as the internal divergence led by the silver anemones and the brief episode of the little girl, but they support rather than form fully separate interwoven plotlines.",
+      "prompt_driven": true,
+      "prompt_basis": "请从银莲花和《遗忘之田》中其他花朵的视角写一个短篇故事，在那里，它们的集体意识已经变得贪得无厌，吞噬人类的记忆，直到那些两条腿的生物只剩下枯萎的空壳。它们的花朵曾经鲜艳夺目，如今却因过度吞食而褪成了黯淡的灰色，而且走进这片田地的人类越来越少。请探究日益增长的绝望，以及这些花朵——梦见牙齿和根须像捕猎者一样追踪猎物——可能会采取什么极端行动来满足它们深不见底的饥饿，同时也明白，唯有节制才是它们生存的唯一途径。",
+      "prompt_reasoning": "The prompt chiefly mandates one central arc: greedy collective flowers consume human memories, become desperate as fewer humans arrive, consider extreme actions, and recognize restraint as necessary. It does not require multiple subplots, so the low subplot density is mainly prompt-driven."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The central protagonist is the collective 'Field of Forgetting,' which is portrayed as both harmful and capable of insight and restraint. The narrative condemns its predatory excesses but allows a partial ethical turn motivated by survival and a nascent hope, making the final stance mixed rather than purely heroic or wholly antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "它们的集体意识已经变得贪得无厌，吞噬人类的记忆，直到那些两条腿的生物只剩下枯萎的空壳。请探究日益增长的绝望，以及这些花朵——梦见牙齿和根须像捕猎者一样追踪猎物——可能会采取什么极端行动来满足它们深不见底的饥饿，同时也明白，唯有节制才是它们生存的唯一途径。",
+      "prompt_reasoning": "The prompt itself builds in moral duality: the flowers are predatory and destructive, yet they also come to understand that restraint is necessary for survival. That combination strongly drives a morally mixed stance toward the central collective protagonist."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 2
+    }
+  }
+}

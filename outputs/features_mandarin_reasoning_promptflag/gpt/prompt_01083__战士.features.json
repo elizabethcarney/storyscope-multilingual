@@ -1,0 +1,96 @@
+{
+  "story_title": "战士",
+  "prompt_id": 1083,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear explicit allusions to external texts, myths, history, brands, or cultural artifacts beyond generic military terminology and the vehicle nickname, which do not function as intertextual references.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not request any allusions, references to other texts, brands, myths, or cultural artifacts. A low allusion density is therefore a writer choice rather than something explicitly specified."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in close third person focused on Awa and never directly addresses the reader or audience with second-person appeals or explicit audience invocation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, setting, and tone, but it does not require direct address to the reader or forbid it. The absence of fourth-wall breaking is not directly determined by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Most of the text is narrated through descriptive and interior-focused prose, with only occasional direct quoted exchanges between Awa and Mike or medics. Dialogue is clearly present and meaningful, but it occupies a minority of the total word count.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt asks for deep narration of trauma and intimacy, it does not explicitly prescribe how much direct dialogue versus narration the story should contain. The assigned ratio is a compositional choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully moves across a small set of connected war-zone spaces: the roadside blast site, the field medical/forward base area, the shower area, and the sleeping quarters. These are distinct locales, but all remain within the same military setting rather than many dispersed regions.",
+      "prompt_driven": true,
+      "prompt_basis": "讲述阿娃中尉在一场简易爆炸装置袭击中侥幸生还、其装甲车辆被焚毁后，急切地寻求与迈克上尉之间一种绝望的、身体与情感上的连接。叙事应深入描写战斗创伤的赤裸余波，探讨军营淋浴间和睡眠舱室中的那种严峻亲密",
+      "prompt_reasoning": "The prompt explicitly names the attack aftermath, the military shower room, and the sleeping quarters, which directly supplies multiple distinct locales within a small shared setting. That supports a story inhabiting two to four meaningful locations."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly linear from the explosion through the night to dawn, but it includes several short backward intrusions and trauma-triggered recollections of the daytime blast. These temporal shifts disrupt chronology somewhat, though not radically or constantly.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets an aftermath situation and asks for deep exploration of combat trauma, which may encourage recollection, but it does not explicitly require flashbacks or a disrupted chronology. The moderate discontinuity is therefore not directly prompt-specified."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Awa's immediate survival and psychological recovery after the explosion. A minor secondary arc concerns her evolving intimacy and emotional reliance on Mike, but there is no broad ensemble structure or multiple substantial side plots.",
+      "prompt_driven": true,
+      "prompt_basis": "讲述阿娃中尉在一场简易爆炸装置袭击中侥幸生还、其装甲车辆被焚毁后，急切地寻求与迈克上尉之间一种绝望的、身体与情感上的连接。叙事应深入描写战斗创伤的赤裸余波",
+      "prompt_reasoning": "The prompt centers one main arc: Awa survives an IED attack and seeks desperate physical and emotional connection with Mike. That directly establishes a primary plot with at most a minor secondary relational arc rather than multiple subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Awa with deep sympathy and affirmation, but it does not frame her as heroic in a triumphant sense. It emphasizes survivor's guilt, vulnerability, dependence, and moral burden rather than simple valor or condemnation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for trauma, desperation, intimacy, and affirmation of life under death's shadow, which shapes tone, but it does not explicitly require an ambivalent or morally mixed stance toward Awa. That evaluative framing remains the writer's choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters’ emotions are conveyed primarily through physical sensations and metaphorical bodily imagery: ringing ears, trembling, constricted throat, urgent breathing, pain, and images like internal structures breaking. While some feelings are named, the dominant mode is embodied and metaphor-rich rather than direct labels or action-only cues.",
+      "prompt_driven": true,
+      "prompt_basis": "叙事应深入描写战斗创伤的赤裸余波，探讨军营淋浴间和睡眠舱室中的那种严峻亲密，如何在死亡与毁灭无处不在的阴影之下，成为对生命与感受的一种深刻肯定。",
+      "prompt_reasoning": "The prompt explicitly calls for 'deeply depicting the naked aftermath of combat trauma' and for exploring bodily and emotional connection in shower and sleeping spaces. That strongly drives emotion to be conveyed through bodily experience and sensory immediacy, matching embodied sensations as the dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

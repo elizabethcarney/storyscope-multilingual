@@ -1,0 +1,96 @@
+{
+  "story_title": "SECOND LANDING",
+  "prompt_id": 1100,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains frequent direct speech across many scenes, but long stretches of descriptive exposition, worldbuilding, and interiorized narration are at least equally prominent. Dialogue is substantial yet does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies key plot events, characters, and settings, but it does not require any particular dialogue-to-narration ratio. A balanced mix of dialogue and narration is a stylistic execution choice by the writer rather than something explicitly demanded by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains one or two minor explicit allusions, chiefly the site name 'Hecate' and a brief Earth-history reference to 'zeppelins and caravels.' Most of its texture is built from original worldbuilding rather than frequent reliance on external cultural, mythic, or historical references.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for references to external texts, myths, history, brands, or cultural artifacts. Any minor allusions such as 'Hecate' or historical comparisons are optional embellishments by the writer, not a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story meaningfully inhabits multiple major locales across two planets: Thalassia’s ruins and expedition base/orbiting ship, Aspasia’s forests, villages, city on the mesa, archive-house, ridge vaults, and repeated movement between worlds. This is more than many sites within one region and clearly spans separate planetary regions.",
+      "prompt_driven": true,
+      "prompt_basis": "Brett Carstairs, a paleotechnologist on the Thalassia-Aspasia Expedition, finds a picture of a seemingly human girl in millennia-old ruins on the supposedly dead planet Thalassia, only to discover that its twin world Aspasia harbors a hostile, technologically primitive race who mistake his team for their ancient enemies, forcing them to evade deadly atomic booby-traps and relentless airship hunts while grappling with the impossible truth of the girl and the planet's violent history.",
+      "prompt_reasoning": "The prompt explicitly requires action on two different worlds and mentions several distinct situational settings: ruins on Thalassia, the twin world Aspasia, atomic booby-traps, and airship hunts. These requirements directly support a story spanning multiple major locales across planets."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never directly addresses a reader or audience as 'you' or equivalent; dialogue is entirely between characters within the story world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not call for direct address to the reader or any metafictional device. The absence of fourth-wall breaking is therefore not directly specified by the prompt; it is simply the writer's chosen narrative mode."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Beyond the main discovery-and-contact plot, the story interweaves several substantive secondary arcs: decoding Talla’s identity, reconstructing the twin planets’ war history, the team’s internal scientific/diplomatic decision-making, the Air Marshal’s attempted weapon activation, and the gradual trust-building between expedition and Aspasian society.",
+      "prompt_driven": true,
+      "prompt_basis": "finds a picture of a seemingly human girl in millennia-old ruins on the supposedly dead planet Thalassia, only to discover that its twin world Aspasia harbors a hostile, technologically primitive race who mistake his team for their ancient enemies, forcing them to evade deadly atomic booby-traps and relentless airship hunts while grappling with the impossible truth of the girl and the planet's violent history",
+      "prompt_reasoning": "The prompt packs in several required plot elements beyond a single simple action: the girl's picture, the hostile twin world, mistaken identity as ancient enemies, atomic booby-traps, airship pursuit, and the violent planetary history. This inherently pushes the story toward multiple interwoven arcs rather than a single bare plotline."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately validates Brett Carstairs’s motives and actions: his empathy, persistence, and memory-driven curiosity help uncover truth, prevent catastrophe, and enable reconciliation. While he is fallible and emotionally entangled, the ending clearly treats him as morally constructive rather than tragic, mixed, or antiheroic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names Brett as the central protagonist and gives him difficult discoveries and survival challenges, but it does not explicitly require that the narrative affirm him as heroic rather than tragic, mixed, or antiheroic. That evaluative stance is a writerly choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—e.g., awe, pity, fear, terror, fury, wonder, suspicion, and grief—rather than relying mainly on bodily metaphor, action alone, or suppression.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt implies suspense and high stakes, but it does not prescribe how emotions must be conveyed on the sentence level. Using explicit emotion labels instead of bodily cues or ambiguity is a stylistic choice beyond the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main plot proceeds mostly in chronological order from discovery to expedition, contact, revelation, and aftermath. There are some temporal disruptions through backstory exposition, recovered archival footage, and references to ancient events, but these are embedded explanations rather than frequent sharp jumps in the live narrative timeline.",
+      "prompt_driven": true,
+      "prompt_basis": "finds a picture of a seemingly human girl in millennia-old ruins on the supposedly dead planet Thalassia, only to discover that its twin world Aspasia harbors a hostile, technologically primitive race who mistake his team for their ancient enemies, forcing them to evade deadly atomic booby-traps and relentless airship hunts while grappling with the impossible truth of the girl and the planet's violent history",
+      "prompt_reasoning": "The prompt lays out a largely sequential chain of events—discovery, revelation, pursuit, and grappling with history—which naturally supports mostly chronological storytelling with some backstory. This makes a low level of chronological discontinuity mainly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

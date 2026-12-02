@@ -1,0 +1,96 @@
+{
+  "story_title": "黑刺李",
+  "prompt_id": 1097,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator speaks intimately about itself, the flowers, and the villagers, but never directly addresses a reader or audience with second-person appeals such as 'reader' or equivalent framing.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a point of view from the blackthorn bush, but it does not say anything about addressing the reader or avoiding direct address. So the absence of fourth-wall breaking is a writerly choice, not directly required by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is overwhelmingly anchored in one main place: the rocky hillside above Tuomai Village, around the blackthorn bush and the snowdrops at its roots. The village below is mentioned, but not meaningfully inhabited as a separate locale.",
+      "prompt_driven": true,
+      "prompt_basis": "从黑刺李灌木的视角写一个短篇故事，它扎根在托迈村上方那座多石的山丘上",
+      "prompt_reasoning": "The prompt explicitly anchors the story in a single place: the blackthorn bush rooted on the rocky hill above Tuomai Village. That directly supports a single primary location as the story's main inhabited setting."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The text is overwhelmingly first-person narration and reflective description, with only a few brief quoted lines from villagers such as comments about cutting back the bush. Dialogue is present but clearly sparse, so it fits rare-but-present rather than a balanced or dialogue-heavy distribution.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story from the bush's perspective with detailed depiction and thematic exploration, but it does not require sparse dialogue. The low dialogue proportion follows from how the writer chose to realize that premise, not from an explicit prompt constraint."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only limited explicit external-cultural reference: the named place '托迈村' and the plant identity '黑刺李' / snowdrop imagery, but it does not substantially rely on myths, historical events, brands, or intertextual references. Any resonances are symbolic rather than overt allusions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt provides a setting, plants, and themes, but it does not require or forbid explicit allusions to outside texts, myths, history, or brands. Therefore the low allusion density is not directly prompt-determined."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The narrative is tightly organized around one central arc: the thorn bush's protective relationship with the snowdrops and the repeated human misreading of that relationship. There are recurring episodes across seasons, but they function as variations within the main plot rather than distinct secondary storylines.",
+      "prompt_driven": true,
+      "prompt_basis": "详细描写它为保护娇弱的雪滴花而经历的痛苦挣扎——既要抵御冬天的怒火，也要承受春天出于好意却具有毁灭性的干预。探讨这株灌木沉默的苦难，以及它与雪滴花之间持久却被误解的友谊；即便托迈村的村民把它斥为“冬天的灌木”，说它让春天流了血。",
+      "prompt_reasoning": "The prompt lays out one central relationship and conflict: the blackthorn bush protecting the snowdrops while being misunderstood by villagers across winter and spring. That strongly directs the story toward a single main arc rather than substantive subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The story ultimately frames the central protagonist—the blackthorn bush—as self-sacrificing, steadfast, and morally justified. Although misunderstood by villagers, the narration reveals its protective role and presents its endurance as noble rather than flawed, mixed, or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "详细描写它为保护娇弱的雪滴花而经历的痛苦挣扎——既要抵御冬天的怒火，也要承受春天出于好意却具有毁灭性的干预。探讨这株灌木沉默的苦难，以及它与雪滴花之间持久却被误解的友谊",
+      "prompt_reasoning": "The prompt frames the bush as enduring painful struggle to protect fragile snowdrops and highlights its silent suffering and misunderstood friendship. That wording directly predisposes an affirmative, noble treatment of the protagonist."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed primarily through physical sensation and metaphorical embodiment: the shrub describes fear, pain, endurance, and care via frost 'climbing' branches, branches breaking, trembling, tightening, shielding, and standing against wind, rather than mainly through direct emotion labels or action-only cues.",
+      "prompt_driven": true,
+      "prompt_basis": "从黑刺李灌木的视角写一个短篇故事，详细描写它为保护娇弱的雪滴花而经历的痛苦挣扎……探讨这株灌木沉默的苦难",
+      "prompt_reasoning": "The prompt demands detailed depiction of suffering and struggle from the perspective of a plant, which strongly encourages emotions to be expressed through bodily sensation and metaphor rather than ordinary human dialogue or straightforward labeling. This makes the assigned mode substantially prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narration is largely chronological in its seasonal and life-span flow, but it repeatedly moves across years and returns to illustrative past episodes (for example, first encounters with the flowers, a particularly harsh winter, and the first cutting). These shifts are noticeable yet not radically disorienting, so the disruption is moderate rather than minimal or extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt invokes winter, spring, enduring friendship, and villagers' repeated judgment, which implies movement across seasons and possibly recurring episodes over time. That supports some temporal shifting, but a moderate degree of discontinuity is still a compositional choice rather than an explicit requirement."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

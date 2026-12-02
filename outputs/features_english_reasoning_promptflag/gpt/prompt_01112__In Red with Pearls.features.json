@@ -1,0 +1,96 @@
+{
+  "story_title": "In Red, with Pearls",
+  "prompt_id": 1112,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many extended spoken exchanges between Warren, Kyle, callers, and others, but these are consistently framed by substantial descriptive and action-heavy narration rather than overtaking the text entirely.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story about a detective protecting his partner and confronting threats, but it does not require any particular dialogue-to-narration ratio. A frequent-dialogue presentation is a writerly choice rather than something explicitly mandated."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales—office, rail yard, Voss house, alleys, diner, salvage yard, warehouse district, clinic, chapel, Warren’s house—but all are within the Tri-Cities/Benton County area rather than across multiple regions.",
+      "prompt_driven": true,
+      "prompt_basis": "Warren Smith, a werewolf private detective in the Tri-Cities",
+      "prompt_reasoning": "The assigned value follows directly from the prompt's setting in the Tri-Cities. That explicitly anchors the story to many possible places within one regional area rather than multiple regions or worlds."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit cultural and geographic references—Tri-Cities, Kennewick, Richland, Pasco, Hanford, Mariners, Soviet dentist, reliquary, diocesan approval—but they are not the dominant organizing principle of the prose. The style relies more on noir-fantasy atmosphere than on dense allusive layering.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Some allusions or references may arise from the named real-world setting and supernatural premise, but the density of allusion is not specified by the prompt. The level of allusive texture is therefore a stylistic choice beyond the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never addresses a reader or audience as 'you' in a direct rhetorical sense, and no character speaks to the audience; all address remains within the story world between characters.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not instruct the story to address the reader or break the fourth wall. The absence of direct address is simply an unmarked narrative choice, not something explicitly supplied by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told mostly in linear chronological order, moving from late night to the next day and following events step by step. There are only mild temporal shifts such as brief backstory summaries and references to prior events, but these do not sharply disrupt chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a sequence of events—zombie attack, revelation of an assassin, Warren's response—which encourages a straightforward plot line, but it does not explicitly require mostly linear chronology. The low discontinuity remains a narrative-structure choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the investigation and confrontation with the Mourner. Secondary material exists—especially the Warren/Kyle relational arc and some procedural threads involving Mendez, informants, and the Voss family—but these support the central case rather than forming multiple equally weighted interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "works to protect his human partner Kyle Brooks from escalating supernatural threats. A zombie attack on Kyle reveals a dangerous magical assassin, forcing Warren to dispense a brutal, extralegal justice. The story follows Warren as he balances his predatory nature with his fierce loyalty",
+      "prompt_reasoning": "The prompt gives one main storyline with a few connected elements: protect Kyle, zombie attack, magical assassin, brutal justice, and Warren balancing loyalty with predatory nature. That setup directly supports a central plot with limited secondary arcs rather than multiple equal subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative endorses Warren's protective loyalty and effectiveness, but it also emphasizes his violent instincts, possessiveness, and willingness to kill outside the law. He is neither condemned as tragic nor framed as purely heroic; the ending presents him as constant and necessary, yet morally complicated.",
+      "prompt_driven": true,
+      "prompt_basis": "forcing Warren to dispense a brutal, extralegal justice. The story follows Warren as he balances his predatory nature with his fierce loyalty",
+      "prompt_reasoning": "The prompt explicitly frames Warren as both loyal/protective and brutal/extralegal, which directly pushes the protagonist toward a morally mixed evaluation rather than purely heroic treatment."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are most often shown through actions, posture, tone, facial movements, and reactions—e.g., Warren’s growling, clenched fists, locked jaw, Kyle going still, glances, tension, and protective behavior—rather than direct emotion labels. While there are occasional labels like fear, the dominant mode is behavioral cueing.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies character roles, conflict, and moral tension, but not the technique by which emotions are rendered. Showing emotion mainly through behavior and action is a stylistic execution choice, not an explicit prompt requirement."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

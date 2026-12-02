@@ -1,0 +1,96 @@
+{
+  "story_title": "WOLF OF HUNGER, WOLF OF SHAME",
+  "prompt_id": 1063,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage does not rely on explicit references to external texts, myths, historical events, brands, or named cultural artifacts. Although names like 'Luper' may faintly echo lupine/classical associations, these are not clear or structurally important allusions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies setting, characters, and thematic material, but it does not require explicit references to external texts, myths, history, brands, or other cultural artifacts. A low allusion density is therefore not directly caused by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a few distinct locales: the ice forest/ridge, the city of Vex Trassilia, the House of Shame within the city, and the city’s edge returning to the forest. These are multiple significant physical settings, but not enough to qualify as many locales across a broad region.",
+      "prompt_driven": true,
+      "prompt_basis": "a lone wolf, faint with hunger in his ice-covered forest, ventures into the glittering city of Vex Trassilia with the clock-wolf Luper Kyphrian. Explore how the wolf grapples with the city's strange customs, from consuming oil instead of prey, to the hidden Houses of Shame",
+      "prompt_reasoning": "The prompt directly requires several distinct locales: the ice-covered forest, the glittering city of Vex Trassilia, and the hidden Houses of Shame. That setup naturally drives a story with two to four meaningful physical locations."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial stretches of quoted conversation between the wolf and Luper, plus some speech from attendants and others, but narration and descriptive exposition clearly occupy at least as much space. Dialogue is important and recurring, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not prescribe how much direct dialogue versus narration the story should contain. The assigned balance reflects the writer's execution rather than an explicit formal requirement."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in third person and no character speaks to a reader or audience; all dialogue is addressed between characters within the story world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or audience. The absence of fourth-wall breaking is a stylistic choice, not a direct consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot follows the starving wolf entering the mechanical city and confronting its hidden logic. Secondary material exists mainly in the revelation of Vex Trassilia’s culture of concealment and Luper’s personal shame about needing rewinding, but these remain minor supporting arcs rather than multiple fully interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a main journey and names thematic elements such as oil consumption and the Houses of Shame, but it does not explicitly require subplots. The degree to which those become minor secondary arcs is up to the writer."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The central protagonist is neither framed as heroic nor condemned. The narrative treats the wolf sympathetically as vulnerable and perceptive, but his journey ends in unresolved moral complexity: he carries both wild instinct and mechanical sustenance, and the story emphasizes ambiguity rather than clear endorsement or critique.",
+      "prompt_driven": true,
+      "prompt_basis": "leading him to question the true cost of their artificial perfection and his own identity",
+      "prompt_reasoning": "The prompt explicitly asks the story to explore the 'true cost' of artificial perfection and the wolf questioning 'his own identity,' which strongly steers the narrative toward moral ambiguity rather than a simply heroic or condemnatory stance."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration directly names emotions and inner states—e.g., shame, fear, pity, relief, and hunger—rather than relying mainly on indirect behavioral cues or sustained ambiguity.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore the wolf's grappling and questioning, but it does not dictate whether emotions must be named explicitly rather than shown through behavior, sensation, or ambiguity. That mode of emotional expression is the writer's choice."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told mostly in a continuous, linear sequence: the wolf descends from the forest, enters the city, witnesses the House of Shame, and departs. There are minor backward references such as 'for three days he had found no hare' and general habitual descriptions, but these do not sharply disrupt chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames a straightforward sequence of events—a wolf in the forest ventures into the city and encounters its customs—but it does not explicitly require linear chronology. The low discontinuity is therefore not mainly prompt-specified, even if the prompt makes it natural."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

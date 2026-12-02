@@ -1,0 +1,96 @@
+{
+  "story_title": "Daughters",
+  "prompt_id": 1077,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many stretches of direct quoted speech among Dell, Charlotte, Gene, Pierce, and Nicholas, especially in the middle and later scenes. However, substantial narration, description, and interior reflection remain important, so dialogue is frequent but does not fully dominate.",
+      "prompt_driven": true,
+      "prompt_basis": "navigates a rainy afternoon with her daughter Charlotte ... her attempts to discipline are constantly interrupted by her eccentric father and the casual wit of her old friends, Pierce and Nicholas, whose gin gimlets and seemingly carefree banter obscure the underlying anxieties of their own lives",
+      "prompt_reasoning": "The prompt explicitly requires Dell to navigate the afternoon with multiple named characters, including her daughter, father, and old friends whose 'casual wit' and banter matter to the story. That setup strongly calls for frequent direct exchanges, supporting a dialogue-heavy story, though not necessarily dialogue-dominant."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage has only a small number of explicit cultural/historical allusions—e.g., 'the Hague' and 'vaudevillians'—and they are incidental rather than structurally central. Most of the style relies on original metaphor and social observation, not external references.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any external references, brands, myths, historical material, or other allusive content. Whether the story contains few allusions is a stylistic choice by the writer, not something directly set by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered primarily in Gene’s house, especially the kitchen and den/hall/stairs, but it also meaningfully moves to the car/town streets and then to the school for the money’s return. These are a small number of distinct physical locales, more than one but not many.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt fixes the main domestic situation—Dell living with her father and dealing with Charlotte during a rainy afternoon—but it does not require movement across a specific number of locales. The assigned scope of two to four locations reflects how the writer staged the events, not an explicit prompt requirement."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Charlotte’s theft and Dell’s effort to uncover and address it. Secondary arcs include the broken inherited watch and the broader post-divorce/family-realignment tensions, but these support rather than rival the central conflict.",
+      "prompt_driven": true,
+      "prompt_basis": "Dell, newly divorced and living with her father Gene ... Charlotte’s latest transgression—a broken heirloom watch and a substantial sum of stolen cash ... her attempts to discipline are constantly interrupted by her eccentric father and the casual wit of her old friends, Pierce and Nicholas, whose gin gimlets and seemingly carefree banter obscure the underlying anxieties of their own lives",
+      "prompt_reasoning": "The prompt explicitly supplies a central conflict and at least a couple of secondary concerns: Charlotte's theft, the broken heirloom watch, Dell's divorce and living arrangement, and Pierce and Nicholas's masked anxieties. That naturally yields one main plot with one or two minor subplots rather than no subplot at all."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Dell is treated sympathetically and shown as caring, perceptive, and burdened, but the narrative also shows her anger, uncertainty, and limitations. The story neither idealizes her as heroic nor condemns her as chiefly flawed; it presents her as morally complex within a difficult family situation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives Dell a difficult, sympathetic situation but does not prescribe a specific moral stance toward her. An ambivalent or morally mixed treatment is a narrative interpretation rather than a direct consequence of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to the reader as 'you' or otherwise addresses an audience directly; dialogue is only between characters within the story world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for metafiction, second-person address, or any direct appeal to the reader. The absence of fourth-wall breaking is therefore not directly specified by the prompt; it is simply the writer's conventional narrative choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly: Dell feels 'irritation,' 'strain,' 'exhausted,' 'furious,' and 'frightened'; Gene shows 'unease'; Charlotte has 'shame'; Dell experiences 'sorrow.' While behavior and imagery also appear, direct emotion words are the most common mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies emotionally charged circumstances and hidden anxieties, but it does not dictate how emotions must be expressed on the page—whether through explicit labels, metaphor, behavior, or suppression. The choice to name emotions directly is therefore not prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main action unfolds mostly linearly over a single rainy afternoon into evening, but the narration includes several backward glances and compressed temporal references: moving in after the divorce, Iris and the watch, Charlotte’s past stealing, Martin’s earlier behavior, and the sold blue house. These interrupt chronology moderately, but not in a radically disorienting or structurally fragmented way.",
+      "prompt_driven": true,
+      "prompt_basis": "Dell, newly divorced and living with her father Gene, navigates a rainy afternoon",
+      "prompt_reasoning": "The prompt anchors the story in 'a rainy afternoon' and also explicitly provides prior background facts such as Dell being newly divorced and living with Gene, which encourages some backward-looking exposition while keeping the main action in a bounded present-time frame. That supports a moderate level of chronological interruption rather than a fully linear or highly fragmented structure."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

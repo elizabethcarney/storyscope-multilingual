@@ -1,0 +1,96 @@
+{
+  "story_title": "Dray Wara Yow Dee",
+  "prompt_id": 1052,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly first-person narration and reflective exposition, with only occasional short stretches of quoted speech from traders, neighbors, police, the judge, and the narrator. Dialogue is clearly present but occupies a small proportion of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies first-person perspective, a revenge journey, and core events, but it does not require a low amount of dialogue. A mostly narrated story is a plausible authorial choice, not something explicitly set by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story ranges across many named places and regions—Kohat, Abazai, Charsadda, Jamrud, Peshawar, Nowshera, Attock, Rawalpindi, Lahore, Delhi, Agra, Jaipur, and more—spanning the frontier and the Punjab/Indian plains. This is clearly beyond a small cluster of locales within one region, but it remains within one broad geopolitical world rather than multiple worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "undertakes a relentless, arduous journey across the North-West Frontier and into British India",
+      "prompt_reasoning": "The prompt directly requires travel 'across the North-West Frontier and into British India,' which strongly implies a multi-regional story spanning more than one locale cluster."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage frequently invokes real places, colonial institutions, ethnic groups, and cultural-historical frameworks—Kohat, Peshawar, Lahore, Delhi, the Sarkar, jirga, Quran, Mughal and British rule, remount depots, cantonments, and the Taj/Agra context. These references strongly shape the prose world and its conflicts, though the story does not rely on dense literary or mythic allusion in every paragraph.",
+      "prompt_driven": true,
+      "prompt_basis": "an unnamed Pathan horse-dealer, who undertakes a relentless, arduous journey across the North-West Frontier and into British India... where tribal justice clashes with the ever-present British Law",
+      "prompt_reasoning": "The prompt explicitly supplies a culturally and historically specific setting, identity, and legal-political conflict, which naturally drives references to frontier places, tribal customs, and British colonial institutions. That said, the exact density remains a stylistic choice, but this value is mainly grounded in the prompt's required world."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks in first person and reflects on his story, but he does not directly address a reader or audience with forms like 'reader,' 'you,' or an explicit appeal to listeners.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt calls for direct address to the reader or audience. The absence of fourth-wall breaking is not an explicit consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is dominated by the revenge pursuit of Daoud Shah, with only limited secondary material: the wife’s infidelity and killing as setup, and the recurring collisions with British law/prison as supporting arcs rather than fully separate interwoven plots.",
+      "prompt_driven": true,
+      "prompt_basis": "driven solely by a consuming desire for vengeance against Daoud Shah. His pursuit of honor, which led him to brutally kill his unfaithful Abazai wife, now manifests as a desperate, years-long hunt where tribal justice clashes with the ever-present British Law.",
+      "prompt_reasoning": "The prompt centers one dominant plotline: vengeance against Daoud Shah, with the wife's killing and the clash with British law as required background/context. That setup naturally supports a main plot with at most limited secondary arcs rather than multiple ensemble subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative grants the protagonist depth and some sympathy, but ultimately frames his honor-driven vengeance as ruinous and consuming; he explicitly reflects on regret and how the oath destroyed his life, indicating a tragic-flaw stance rather than heroic affirmation.",
+      "prompt_driven": true,
+      "prompt_basis": "driven solely by a consuming desire for vengeance against Daoud Shah. His pursuit of honor, which led him to brutally kill his unfaithful Abazai wife, now manifests as a desperate, years-long hunt where tribal justice clashes with the ever-present British Law.",
+      "prompt_reasoning": "The prompt frames the protagonist through brutal violence, obsession, and a destructive honor code, which pushes the story toward a tragic-critically inflected stance rather than a straightforward heroic one."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narration is broadly retrospective but repeatedly moves across large time spans: from the opening present of hearing Daoud Shah's name, back three months to the wife’s killing, then forward through years of pursuit, including summary leaps like 'Years passed' and 'In the seventh year.' The order is not radically fragmented, but it is clearly non-linear and uses substantial temporal jumps.",
+      "prompt_driven": true,
+      "prompt_basis": "His pursuit of honor, which led him to brutally kill his unfaithful Abazai wife, now manifests as a desperate, years-long hunt",
+      "prompt_reasoning": "The prompt requires a 'years-long hunt' and includes prior causative backstory about the wife's killing, which strongly encourages temporal movement across long spans and retrospective structure rather than a tightly continuous timeline."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through bodily reactions and figurative language: 'every nerve in my body had become an ear,' 'my mouth filled with bitterness,' 'my whole body became one leap,' and rage or honor are rendered as physical weight, embers, or wounds rather than mainly named directly.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires intense motives like vengeance and honor, but it does not specify how emotion must be rendered on the page. Using embodied sensations and metaphors is a stylistic decision by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

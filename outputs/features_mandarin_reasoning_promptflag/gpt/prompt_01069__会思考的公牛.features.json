@@ -1,0 +1,96 @@
+{
+  "story_title": "会思考的公牛",
+  "prompt_id": 1069,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The text is overwhelmingly dominated by third-person narration, description, and interpretive commentary, with only occasional quoted exchanges between characters. Dialogue appears at key moments but occupies a small minority of the overall text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story focused on Apis's strategic performances and his artistic 'dialogue' with the matador, but it does not explicitly require much or little direct quoted speech. The low dialogue proportion is therefore a writerly execution choice rather than a direct prompt consequence."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never directly addresses the reader as 'you' in an audience-facing way; all narration remains within the storyworld or in reflective authorial commentary about events and tradition.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt instructs the narrator or characters to address the reader directly, nor does it specify a metafictional or audience-addressing mode. The absence of fourth-wall breaking is not directly determined by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story meaningfully spans multiple distinct regions: the Camargue salt marshes in southern France, a Catalonian coastal town and bullring in Spain, references to broader Iberian and southern French circuits, and finally a return to southern France. This exceeds a single-region setting and is best classified as multi-regional/international.",
+      "prompt_driven": true,
+      "prompt_basis": "他为维罗恩先生和来自卡马格的克里斯托夫所熟知；在加泰罗尼亚一个小镇的传统斗牛场里",
+      "prompt_reasoning": "The prompt explicitly anchors the story in more than one region: Mr. Veron and Christophe from Camargue, plus a traditional bullring in a small Catalan town. That directly supports a multi-regional/international setting scope."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit cultural and historical allusions that shape its texture: Apis is linked to the Egyptian god, and the story repeatedly invokes bullfighting traditions, Spanish places such as Seville, Pamplona, Zaragoza, Valencia, and the broader ritual-historical frame of Catalonia and Camargue. These references are not merely decorative; they help construct the story’s symbolic and cultural meaning. However, the prose does not depend overwhelmingly on a dense network of external references in every paragraph, so 5 would be too high.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Some of the allusive texture follows directly from the prompt's named cultural setting and the proper name Apis, which invite bullfighting and cultural-historical references. However, the assigned density level depends heavily on how extensively the writer chose to elaborate those references beyond what the prompt requires."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Apis's emergence in the bullring and the climactic confrontation with tradition. Secondary arcs exist—especially Chisto's personal reckoning and the town/public debate over bullfighting—but they remain subordinate rather than forming a dense ensemble structure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a central narrative arc about Apis's calculated performance, disarming opponents, and the culminating exchange with Chisto, but it does not require any particular number of secondary subplots. The presence of one or two minor subplots is an authorial structuring choice."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately frames Apis with admiration and moral vindication: he exposes cruelty, resists an imposed script, and catalyzes ethical awakening. Although not human, he is clearly treated as the central protagonist and is affirmed rather than critiqued.",
+      "prompt_driven": true,
+      "prompt_basis": "写一个关于非凡公牛阿皮斯的短篇故事，他为维罗恩先生和来自卡马格的克里斯托夫所熟知；在加泰罗尼亚一个小镇的传统斗牛场里，他非凡的智慧与富有策略的幽默挑战着这一传统。叙事聚焦于阿皮斯经过精心算计的表演：从以看似偶然的失误解除对手武装，到他与老练斗牛士奇斯托之间深刻而富有艺术性的“对话”，最终通过一只动物出人意料的智慧与意志，重新定义这场残酷的表演。",
+      "prompt_reasoning": "The prompt frames Apis as extraordinary and emphasizes that his intelligence and will 'redefine this cruel spectacle,' which strongly cues a heroic or affirmative stance toward him. This evaluative orientation is substantially built into the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly chronological overall, but it includes several notable temporal jumps: from Apis as a calf to adulthood, from early encounters to the festival, and later to aftermath and 'many years later' retrospection. These shifts are clear rather than confusing, so disruption is moderate rather than extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a sequence of events to include, but it does not require flashbacks, time jumps, or retrospective framing. A moderate degree of chronological discontinuity comes from the writer's arrangement, not directly from the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are most often inferred from actions, posture, pauses, gestures, breathing, silence, and gaze rather than directly named. Examples include Veron’s pause and unease, Cristo’s long observation, Chisto’s nod and hat salute, and Apis’s controlled movements conveying judgment or restraint.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions should be conveyed stylistically—whether via labels, bodily metaphors, behavioral cues, or suppression. This feature reflects narrative technique chosen by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "This has no Title",
+  "prompt_id": 1078,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly first-person narration, reflection, and description, with only a short late section of direct quoted exchange between the narrator and the fellow passenger. Dialogue is present and important, but it occupies a small proportion of the total text.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of the narrator, who, on a late-night bus journey home, experiences a profound, debilitating burnout that leaves them physically unable to move from their seat. Explore the narrator's fragmented internal monologue",
+      "prompt_reasoning": "The prompt asks for a story from the narrator's perspective that explores fragmented internal monologue and observation during burnout, which strongly steers the piece toward narration rather than extensive quoted conversation. Dialogue is not forbidden, but the assigned low-dialogue proportion mainly follows from the prompt's emphasis on interiority."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains little to no explicit allusion to external texts, myths, historical events, brands, or named cultural artifacts. Phrases like 'biblical' and 'actors who had forgotten their lines' work as general figurative references rather than clear, specific allusions that structure the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt specifies or supplies external texts, myths, brands, history, or cultural references. A lack of allusions is therefore a writerly choice rather than a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits the bus as the primary setting, then the bus stop/street walk home, and finally the narrator’s flat. These are a small number of distinct physical locales rather than a single place or a broad multi-regional span.",
+      "prompt_driven": true,
+      "prompt_basis": "on a late-night bus journey home",
+      "prompt_reasoning": "The prompt explicitly requires a late-night bus journey home, which directly supplies at least the bus and implies home as a destination. That naturally constrains the story to a small set of locales such as the bus, the route/stop, and home, matching the assigned limited location variety."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and introspective, but it never addresses the reader as 'you' in the sense of speaking to an audience; second-person moments are internal thought or generalized reflection, not direct reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires first-person narrator perspective and internal monologue, but it does not say anything about addressing the reader. The absence of fourth-wall breaking is not directly specified by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator’s and others’ emotions are conveyed mainly through bodily states and figurative language: inability to move, heaviness, numbness, 'a mountain lying gently over every limb,' and burnout/weather/circuit metaphors. While some feelings are named, the dominant mode is physicalized and metaphorical expression.",
+      "prompt_driven": true,
+      "prompt_basis": "experiences a profound, debilitating burnout that leaves them physically unable to move from their seat... grappling with a pervasive weariness that makes even holding one's head aloft a monumental task... when one feels utterly stranded and \"without it.\"",
+      "prompt_reasoning": "The prompt explicitly emphasizes debilitating burnout, physical inability to move, weariness, the struggle to hold one's head up, and feeling stranded and 'without it.' Those instructions directly encourage emotion to be rendered through bodily sensations and metaphorical states rather than mainly through abstract labels."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narration is mostly linear, following a bus ride through to arrival home. It includes reflective looks back over months or years of burnout and a few memory-based anticipations, but these do not sharply fracture chronology or heavily disrupt the straightforward temporal flow.",
+      "prompt_driven": true,
+      "prompt_basis": "on a late-night bus journey home, experiences a profound, debilitating burnout",
+      "prompt_reasoning": "The prompt frames a specific ongoing event—a late-night bus journey home—and asks for internal monologue during it. That setup tends to produce a mostly linear progression through the ride, though it does not strictly forbid time shifts. The low chronological discontinuity is therefore mainly prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is primarily a single internal crisis on a bus, with only minor secondary arcs: the brief observational thread about the dark-haired woman and the more substantive but still secondary interaction with the fellow passenger who helps the protagonist.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of the narrator, who, on a late-night bus journey home, experiences a profound, debilitating burnout that leaves them physically unable to move from their seat. Explore the narrator's fragmented internal monologue as they observe the woman in front with long dark hair and the plump big heavy fellow seated beside them",
+      "prompt_reasoning": "The prompt focuses tightly on one narrator, one journey, one debilitated state, and observations of two nearby passengers. That directly limits the narrative scope and makes only minor secondary threads likely, rather than multiple substantial subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist with deep sympathy rather than condemnation, but it does not frame them as heroic; it also notes their evasions, shame, and partial dishonesty. The final stance is compassionate yet complex rather than purely affirmative or tragic-flaw driven.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the protagonist's burnout, weariness, strandedness, and struggle for connection, which encourages sympathy, but it does not prescribe a moral evaluation such as heroic, critical, or mixed. The ambivalent moral stance comes from execution rather than direct prompt instruction."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "Bang-Bang You're Dead",
+  "prompt_id": 1055,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story includes recurring quoted exchanges among Sybil, Patrick, Caroline, and remembered conversations, but the dominant mode is extended narration, description, and introspective analysis. Dialogue is clearly present yet occupies a minority of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, characters, and a reflective framing device, but it does not explicitly require a low-dialogue, mostly narrative presentation. That proportion is a stylistic choice by the writer."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The primary present-day setting is Sybil’s London/English flat, while the recollected past meaningfully inhabits a colonial district with recurring sub-locales such as the Westons’ house, riverbank/shooting sites, and club. These are more than one place but not a broad multi-regional travel narrative.",
+      "prompt_driven": true,
+      "prompt_basis": "revisiting her time in a British Colony by watching old home movies with friends",
+      "prompt_reasoning": "The prompt directly sets up a present-day viewing situation and a remembered colonial past, which naturally entails at least two meaningful locales: where Sybil watches the films with friends and the British Colony she is revisiting in memory."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several clear cultural and historical allusions—especially to Empire, colonial administration, Government House, missionary schooling, civic pageant, public-school masculinity, and theatrical language—but these references support the setting and themes rather than creating a densely external-reference-dependent texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names a British Colony and social relationships, which may invite historical or cultural reference, but it does not explicitly require a particular density of allusion. The amount of allusive texture is the writer's implementation."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Beyond Sybil’s central retrospective self-reckoning, the plot interweaves the Sybil–Désirée affair, the Weston marriage dynamics, Barry’s own affair and injury, colonial social scandal, and repeated shooting episodes as parallel structural motifs.",
+      "prompt_driven": true,
+      "prompt_basis": "revisiting her time in a British Colony by watching old home movies with friends, where she recalls the forced performances of her relationships, especially with Désirée and Barry Weston, whose seemingly idyllic marriage hides a profound boredom and a series of literal and metaphorical \"shooting affairs,\" forcing Sybil to confront her own identity and the pervasive falsity around her",
+      "prompt_reasoning": "The prompt explicitly demands several distinct relationship and thematic threads: Sybil revisiting the past, the forced performances of her relationships, Désirée, Barry Weston, the Westons' bored marriage, 'shooting affairs,' and Sybil's identity crisis. Those instructions directly generate multiple interwoven subplots or secondary arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither celebrates nor condemns Sybil outright: it treats her as intelligent and perceptive but also self-deceiving, complicit, emotionally detached, and morally implicated in the colonial and interpersonal falsities she critiques.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt characterizes Sybil as 'intellectually detached' and says she is forced to confront her own identity and surrounding falsity, which encourages complexity, but it does not explicitly require an ambivalent moral stance. The final evaluative posture remains a writerly choice."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never speaks to the reader as 'you' in an audience-addressing way. It contains reflective generalizations ('There are people who were invented by light'), but these are not direct addresses to the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt calls for direct address to the reader or audience. The absence of fourth-wall breaking is therefore not mainly dictated by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story usually conveys emotion indirectly through gestures, posture, tone, and behavior—e.g., Sybil’s narrowed eyes signaling amusement, glances, pauses, touching a wrist, laughter, silence, and action around the projector—rather than primarily naming emotions explicitly.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt's emphasis on detachment and falsity may make indirect emotional presentation plausible, it does not explicitly require emotions to be conveyed chiefly through behavior and action. That is a stylistic execution choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The present-time screening frame is repeatedly interrupted by extended recollection and summary of the colonial past, so chronology is not straightforward. However, these shifts are coherent and anchored by the reels/memory prompts rather than sharply fragmented or radically disorienting, placing disruption at a moderate level.",
+      "prompt_driven": true,
+      "prompt_basis": "revisiting her time in a British Colony by watching old home movies with friends",
+      "prompt_reasoning": "The prompt explicitly requires a present-day frame in which Sybil watches old home movies and revisits her colonial past. That setup directly implies repeated movement between present viewing and past recollection, producing a moderate degree of chronological discontinuity."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

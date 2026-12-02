@@ -1,0 +1,67 @@
+{
+  "story_title": "《红衣珍珠》",
+  "prompt_id": 1112,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many extended stretches of direct quoted speech between characters, especially Varen, Kyle, and Matilda, but it still relies heavily on descriptive narration, action, and atmospheric exposition. Dialogue is frequent rather than dominant."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to the reader as 'you' in an audience-addressing way, and no character directly addresses an implied reader or audience; all dialogue is between characters within the story world."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only one or two minor external-style allusions, mainly generic references to church ritual, detective-noir conventions, and cinematic werewolf imagery rather than explicit named texts, myths, or cultural artifacts. The allusive texture is not dense and does not structurally rely on outside references."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct places—Valen's office in Grayfort, streets and car travel across the Three Cities, Saint Bride old church, Valen's attic, and the abandoned old municipal hospital—but all remain within the single shared urban region of the Three Cities rather than spanning multiple countries or worlds."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are conveyed mainly through actions, tone, posture, silence, and physiological reactions—e.g., clenched hands, pauses, low voices, protective movements, and combat behavior—rather than frequent direct naming of feelings."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The plot is mostly linear over a short span from one rainy night into the next morning/day. There are brief backward-looking summaries ('past few weeks,' 'three years as partners,' 'twenty years ago') and one dream/vision, but these do not strongly disrupt chronological flow."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the investigation and confrontation with the necromantic assassin Night Tailor. Around it, there are a small number of substantive secondary arcs: the deepening Varen–Kyle partnership/loyalty arc and the broader conspiracy hinted through the citywide disappearances and institutional corruption. These support the main action but do not form a large ensemble of equally weighted interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative strongly sympathizes with Varen and frames him as protective and loyal, but it also emphasizes his violent vigilantism, near-loss of control, and extrajudicial killings. He is neither condemned as primarily tragic/flawed nor presented as purely heroic; instead the story treats him as morally complicated but necessary within a corrupt world."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    }
+  }
+}

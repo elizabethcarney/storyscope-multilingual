@@ -1,0 +1,96 @@
+{
+  "story_title": "《比安卡的双手》",
+  "prompt_id": 1102,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is narrated in third person and never directly addresses the reader or audience with second-person appeals or explicit audience-facing commentary.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify narration addressing the reader or prohibit it. A lack of direct address is a stylistic choice by the writer rather than something explicitly required by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage does not rely on explicit references to external texts, myths, history, brands, or named cultural artifacts. Its atmosphere is built through original gothic imagery and archetypal motifs rather than clear allusions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not call for references to external texts, myths, brands, or cultural artifacts. The low allusion density reflects the writer's stylistic execution, not an explicit prompt requirement."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly driven by narration, description, and interiorized observation, with only occasional brief lines of quoted speech. Dialogue appears at key moments but does not structurally balance or dominate the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story following Lan'en's escalating obsession and climaxing in possession and sacrifice, but it does not specify how much dialogue versus narration to use. The dialogue proportion is therefore not directly prompt-determined."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of connected places: the village grocery shop, the mountain house where Bianca and her mother live, and nearby village/downhill shopping space. These are multiple distinct locales, but they remain within a limited local region rather than expanding into many settings or multiple regions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly supplies at least one major locale—the isolated house Bianca and her mother live in—and also implies movement into it from Lan'en's prior ordinary life. However, it does not require the exact number of distinct locales counted here; that scope depends on the writer's expansion of settings."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Lann's fascination with Bianca's uncanny hands and their eventual transfer to him. Secondary material exists but remains limited: Bianca's awakening into a truer self after losing the hands, and the mother's role in managing the family curse/ritual. These support rather than rival the central arc.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly defines the main arc of Lan'en's obsession, move into the house, and culminating possession/sacrifice, but it does not require any particular number of subplots. Minor secondary arcs are additions by the writer."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither celebrates Lann as heroic nor simply condemns him through a clear tragic-flaw judgment. His surrender to the hands is portrayed as disturbing, self-erasing, and morally compromised, yet also deeply desired and experienced as meaningful. The ending preserves both horror and fulfillment.",
+      "prompt_driven": true,
+      "prompt_basis": "故事应在兰恩渴望的那种可怕而崇高的“附身”中达到高潮，揭示他们这段奇异联系的真实本质，以及这种羁绊所要求的终极牺牲。",
+      "prompt_reasoning": "The prompt frames the climax as 'terrible and sublime' possession and asks for revelation of the bond's true nature and ultimate sacrifice, which encourages mixed horror and desire rather than a simple heroic or condemnatory stance. That makes the ambivalent moral posture mainly prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed mainly through bodily feelings and metaphorical imagery: Lan'en feels ice-like touch, shame, excitement, religious awe, and calm through physical sensations, while Bianca's states appear as emptiness, heaviness, lightness, and dreamlike bodily conditions rather than straightforward labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies obsession, uncanny beauty, isolated atmosphere, possession, and sacrifice, but it does not dictate that emotions must be conveyed primarily through embodied sensations and metaphors rather than explicit labels or behavior. That expressive mode is a writing choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly chronological, moving from first meeting to repeated visits, winter residence, ritual, and aftermath. It includes some temporal compression ('from then on,' 'every week,' 'days later') and one dream, but few sharp disruptive jumps or complex reordering.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks the story to follow Lan'en as his obsession escalates over time and reaches a climax, which favors a basically chronological progression. Still, it does not specify the exact degree of temporal discontinuity, so this particular value is not directly fixed by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

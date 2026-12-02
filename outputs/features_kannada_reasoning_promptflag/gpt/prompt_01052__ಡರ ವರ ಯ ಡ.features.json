@@ -1,0 +1,96 @@
+{
+  "story_title": "ಡ್ರೇ ವಾರಾ ಯೋ ಡೀ",
+  "prompt_id": 1052,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is predominantly first-person narration, reflection, and description, with only occasional short stretches of direct quoted speech. Dialogue appears at key moments but does not approach a balanced share of the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story from the narrator's point of view and specifies a revenge journey and backstory, which may encourage narration, but it does not explicitly constrain how much direct dialogue versus narration the story should contain. The assigned proportion is therefore a writerly choice, not a direct result of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator explicitly addresses an audience with phrases like 'If you are readers of British paper law' and later refers to 'those who hear my story,' which directly invokes the reader/listener rather than only narrating events.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks the narrator to address the reader or audience directly. First-person narration does not by itself require fourth-wall breaking, so this value comes from the author's execution rather than the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across numerous distinct places on both sides of a frontier: mountain valleys and villages in the borderlands, Peshawar, Jamrud, Landi Kotal, Kohat, Nowshera, Rawalpindi, Attock, Lahore, Ambala, Bannu, and Dera Ismail Khan, while explicitly contrasting tribal territory with British India. This is broader than one region and clearly cross-border, though not multiworld.",
+      "prompt_driven": true,
+      "prompt_basis": "ಉತ್ತರ-ಪಶ್ಚಿಮ ಗಡಿದಾಟಿ ಮತ್ತು ಬ್ರಿಟಿಷ್ ಭಾರತದೊಳಗೆ ನಿರಂತರ, ದುರ್ಗಮ ಪ್ರಯಾಣವನ್ನು ಕೈಗೊಳ್ಳುತ್ತಾನೆ. ... ಬುಡಕಟ್ಟು ನ್ಯಾಯವು ಸದಾ ಹಾಜರಿರುವ ಬ್ರಿಟಿಷ್ ಕಾನೂನಿನೊಂದಿಗೆ ಸಂಘರ್ಷಿಸುವ, ನಿರಾಶೆಯ ವರ್ಷಗಳ ದೀರ್ಘ ಬೇಟೆಯಾಗಿ ರೂಪುಗೊಂಡಿದೆ.",
+      "prompt_reasoning": "The prompt explicitly requires a continuous, difficult journey 'across the North-West Frontier and into British India,' and also frames the plot as a long hunt shaped by conflict between tribal justice and British law. That directly supports a multi-regional, cross-border setting scope."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit cultural-historical references that shape its texture and setting: British India, British law, police, cantonment, Peshawar, Khyber, Jamrud, Landi Kotal, Rawalpindi, Lahore, Ambala, and tribal codes of honor. These are not merely incidental; they organize the narrator’s conflict between customary vengeance and imperial legal order. However, the story does not rely on dense literary or mythic allusions, so 5 would be too high.",
+      "prompt_driven": true,
+      "prompt_basis": "ಉತ್ತರ-ಪಶ್ಚಿಮ ಗಡಿದಾಟಿ ಮತ್ತು ಬ್ರಿಟಿಷ್ ಭಾರತದೊಳಗೆ ... ಬುಡಕಟ್ಟು ನ್ಯಾಯವು ಸದಾ ಹಾಜರಿರುವ ಬ್ರಿಟಿಷ್ ಕಾನೂನಿನೊಂದಿಗೆ ಸಂಘರ್ಷಿಸುವ",
+      "prompt_reasoning": "The prompt itself supplies historical-geographical material such as the North-West Frontier, British India, tribal justice, and British law. Those prompt-given references directly account for at least a fairly allusive historical texture in the story as assigned."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the narrator's honor-driven revenge pursuit of Dawud Shah. Secondary material exists but remains minor: his movement through British India and the contrast between tribal justice and colonial law, plus his growing remorse over killing his wife. These enrich the main arc rather than forming multiple equally weighted interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "ಅವನ ಗೌರವದ ಹಂಬಲವೇ, ತನ್ನ ವಿಶ್ವಾಸಘಾತಕ ಅಬಾಜೈ ಹೆಂಡತಿಯನ್ನು ಕ್ರೂರವಾಗಿ ಕೊಲ್ಲಲು ಅವನನ್ನು ತಳ್ಳಿತ್ತು; ಈಗ ಅದು, ಬುಡಕಟ್ಟು ನ್ಯಾಯವು ಸದಾ ಹಾಜರಿರುವ ಬ್ರಿಟಿಷ್ ಕಾನೂನಿನೊಂದಿಗೆ ಸಂಘರ್ಷಿಸುವ, ನಿರಾಶೆಯ ವರ್ಷಗಳ ದೀರ್ಘ ಬೇಟೆಯಾಗಿ ರೂಪುಗೊಂಡಿದೆ.",
+      "prompt_reasoning": "The prompt directly specifies a main revenge plot plus additional built-in strands: the wife's betrayal and killing, the long pursuit, and the conflict between tribal justice and British law. That naturally yields at least one or two minor secondary arcs around the main hunt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative gives the protagonist depth and sympathy while also clearly exposing his brutality, especially in the killing of his wife and his obsession with vengeance. By the end, he is neither celebrated as heroic nor condemned in a purely tragic-flaw frame alone; instead the story stresses moral complexity, partial self-awareness, and unresolved guilt.",
+      "prompt_driven": true,
+      "prompt_basis": "ಅವನು ಡೌದ್ ಷಾಹ್ ವಿರುದ್ಧದ ತೀರದ ದ್ವೇಷದಿಂದ ಮಾತ್ರ ಪ್ರೇರಿತನಾಗಿ ... ತನ್ನ ವಿಶ್ವಾಸಘಾತಕ ಅಬಾಜೈ ಹೆಂಡತಿಯನ್ನು ಕ್ರೂರವಾಗಿ ಕೊಲ್ಲಲು ಅವನನ್ನು ತಳ್ಳಿತ್ತು",
+      "prompt_reasoning": "The prompt builds in both motive and brutality: the narrator is driven by hatred and honor, and he has cruelly killed his unfaithful wife. This strongly predisposes the protagonist toward a morally mixed presentation rather than straightforward heroism."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narrator directly names emotions and affective states such as hatred, anger, fear, bitterness, exhaustion, and doubt. Although the story also uses action and imagery, emotions are most often conveyed through explicit labeling and reflective self-description.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies intense emotions and motives such as extreme hatred, desire for honor, and despair, but it does not require that emotions be conveyed through explicit labels rather than action, metaphor, or suppression. The assigned mode of emotional expression is therefore not directly dictated by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narration is broadly retrospective and mostly follows the sequence from marriage, betrayal, killing, pursuit, and final confrontation, but it includes repeated reflective look-backs, summary leaps over months and years, and non-linear commentary on past moments. These shifts disrupt strict chronology moderately, though not in an extreme or highly fragmented way.",
+      "prompt_driven": true,
+      "prompt_basis": "ಅವನ ಗೌರವದ ಹಂಬಲವೇ, ತನ್ನ ವಿಶ್ವಾಸಘಾತಕ ಅಬಾಜೈ ಹೆಂಡತಿಯನ್ನು ಕ್ರೂರವಾಗಿ ಕೊಲ್ಲಲು ಅವನನ್ನು ತಳ್ಳಿತ್ತು; ಈಗ ಅದು, ... ನಿರಾಶೆಯ ವರ್ಷಗಳ ದೀರ್ಘ ಬೇಟೆಯಾಗಿ ರೂಪುಗೊಂಡಿದೆ.",
+      "prompt_reasoning": "The prompt implies a retrospective structure by giving past backstory (the wife killing) and a present long hunt over years, which encourages some temporal movement between earlier and later events. That makes a moderate degree of chronological discontinuity directly prompt-supported."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "砰砰，你死了",
+  "prompt_id": 1055,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader as 'you' in the sense of an audience appeal, and no character speaks to the reader/audience. Second-person forms appear only within character dialogue directed at other characters.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require or suggest direct address to the reader or audience. Whether the story breaks the fourth wall is a stylistic choice left to the writer, so the assigned absence of direct address is not prompt-driven."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains frequent stretches of quoted speech throughout the film-viewing frame and the remembered past, but these are interwoven with extensive narration, description, and reflective exposition. Dialogue is substantial, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story about Sybil watching old family films and recalling past relationships, but it does not determine how much of the text must be direct dialogue versus narration. A balanced dialogue-narration ratio is therefore a writerly choice, not a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only one or two clear explicit cultural/literary allusions, such as references to Bronte and Conrad, plus a few historical-cultural references like the British Empire/colonial setting. These are present but not dense enough to structure the prose through sustained external referencing.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes a colonial historical setting, which may encourage some historical reference, but it does not require explicit allusions to external texts, myths, brands, or cultural artifacts. The low allusion density comes from the writer's execution rather than from the prompt itself."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits two major setting clusters: the present-day living room where friends watch old film, and the remembered colonial hill-town world centered on the Westons' house and nearby club/hunting grounds. While there are smaller sub-sites (shooting range, island picnic, lookout, Paris/French afterlife references), they are not developed as separate regional worlds to the extent required for a higher category.",
+      "prompt_driven": true,
+      "prompt_basis": "她和朋友们一起观看旧家庭电影，借此回顾自己在英属殖民地时期的生活",
+      "prompt_reasoning": "The prompt directly establishes at least two meaningful setting domains: the present scene where Sybil watches old family films with friends, and the past colonial life she revisits through memory. That structure naturally yields a small set of distinct locales rather than a single location."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Sybil’s retrospective reckoning with her affair with Desiree and the corrupt social structure around it. Secondary material exists—especially the colonial-family background and the repeated gun-related incidents involving Barry, Margaret, and Desiree—but these support the main arc rather than forming many fully independent interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "在这个过程中，她回想起自己那些被迫上演的关系，尤其是她和德西蕾以及巴里·韦斯顿之间的关系；后者看似田园诗般完美的婚姻，实则掩藏着深刻的无聊，以及一连串字面意义和隐喻意义上的“枪击风流韵事”",
+      "prompt_reasoning": "The prompt requires a central retrospective arc focused on Sybil's past and especially her relationships with Desiree and Barry Weston, plus the false pastoral marriage and the shooting affairs. That setup implies a main plot with one or two supporting relational threads rather than many unrelated subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative grants Sybil intelligence, lucidity, and dignity, but it also explicitly acknowledges her coldness, vanity, complicity, and capacity to use and be used. The ending respects her hard-won self-awareness without presenting her as purely heroic or condemning her through a fatal flaw.",
+      "prompt_driven": true,
+      "prompt_basis": "西比尔是一个智性上疏离的女人……迫使西比尔直面自己的身份，以及身边无处不在的虚伪",
+      "prompt_reasoning": "The prompt characterizes Sybil as 'intellectually alienated' and requires her to confront her identity and surrounding hypocrisy. That framing strongly steers the story away from a purely heroic treatment and toward a morally mixed, ambivalent stance."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and mental states directly—e.g. boredom, irritation, fear, disgust, fatigue, calmness, loneliness, dependence, and pain—rather than relying mainly on bodily sensation or action alone. While metaphors and behavioral cues are also present, explicit labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not dictate how emotions must be represented at the sentence level. It asks for certain relationships, boredom, hypocrisy, and self-confrontation, but whether emotions are named explicitly or conveyed indirectly is a stylistic choice by the writer."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly organized around a retrospective recounting with embedded memories and commentary from the present screening scene. It moves between present, remembered past, and later outcomes, but these shifts are clearly signposted and do not create extreme disorientation. This makes the chronology moderately disrupted rather than strictly linear or highly fragmented.",
+      "prompt_driven": true,
+      "prompt_basis": "她和朋友们一起观看旧家庭电影，借此回顾自己在英属殖民地时期的生活",
+      "prompt_reasoning": "The prompt explicitly builds the story around a present-tense film-viewing situation that triggers recollection of colonial-era life. This inherently calls for movement between present and past, making a moderate degree of chronological discontinuity prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

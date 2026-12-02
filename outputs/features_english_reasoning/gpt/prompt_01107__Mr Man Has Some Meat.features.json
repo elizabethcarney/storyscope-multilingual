@@ -1,0 +1,67 @@
+{
+  "story_title": "Mr. Man Has Some Meat",
+  "prompt_id": 1107,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Most of the scene is carried by quoted exchanges between the boy and Uncle Remus, including the embedded Brer Rabbit tale and later moral discussion, while narration still provides setting, transitions, and reflection."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains one clear cultural/literary reference system—Uncle Remus and the Brer Rabbit/Brer Fox folktale tradition—but it does not layer many additional external allusions to texts, myths, history, or brands. The allusive presence is noticeable yet limited."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The framing scene meaningfully inhabits the yard by the house/woodpile at evening, while the embedded Brer Rabbit tale shifts to the area around Mr. Man’s smokehouse and nearby fence/brush. These are distinct physical locales, but the story does not expand into many regions."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Uncle Remus telling the Brer Rabbit episode, while a minor secondary arc follows the boy listener’s growing moral unease and questioning. There are not multiple fully interwoven subplots or an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Brer Rabbit is presented as clever and sympathetically resourceful, yet also dishonest and selfish. The ending explicitly frames him as both admirable for surviving and blameworthy for stealing and cheating, producing a morally mixed final stance."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is framed as a boy listening to Uncle Remus, and characters address each other within the scene, but neither the narrator nor any character speaks directly to the reader or audience as such."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The frame scene unfolds mostly linearly over one evening, with a single embedded Brer Rabbit tale and some brief retrospective/generalizing remarks ('I remember,' 'on such evenings'). These create mild temporal layering, but the chronology remains easy to follow and only slightly disrupted."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are conveyed mostly through what they do and how they act—Uncle Remus chuckles, pauses, glances sidelong, laughs tiredly; the boy leans closer, laughs uneasily, picks at a splinter, rises slowly. While there are occasional labels like 'troubled' or 'impatience,' the dominant method is behavioral cue and action."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

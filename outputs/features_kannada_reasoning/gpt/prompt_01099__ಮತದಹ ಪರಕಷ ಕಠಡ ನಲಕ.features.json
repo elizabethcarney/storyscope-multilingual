@@ -1,0 +1,67 @@
+{
+  "story_title": "ಮೃತದೇಹ ಪರೀಕ್ಷಾ ಕೊಠಡಿ ನಾಲ್ಕು",
+  "prompt_id": 1099,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of minor external references, mainly medical/technical and cultural terms such as ICU, ECG, sheriff, and snake-species names, but it does not build its style around sustained literary, mythic, historical, or brand allusion."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly first-person narration and interior description, with some direct quoted speech appearing mainly in the morgue/medical scenes. Dialogue is clearly present and important, but it occupies a relatively small proportion of the total text."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully occupies a small set of linked physical settings: Howard’s home/back porch where the snakebite occurred, the hospital/ER transfer space, the morgue/autopsy room ('room four'), and later the ICU recovery room. These are distinct locales, but not numerous enough for a broader regional spread."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The narrative is tightly focused on a single central survival ordeal: being mistaken for dead after a snakebite and nearly autopsied. Background memories, medical explanation, and aftermath reflections support the main arc rather than forming independent secondary plotlines."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Howard is treated sympathetically and as a victim, but the story does not frame him in a triumphantly heroic mode. The ending stresses trauma, systemic error, and moral complexity rather than straightforward heroic affirmation or tragic condemnation."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator recounts his experience intensely, but neither the narrator nor any character directly addresses the reader as 'you' or explicitly speaks to an audience."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration repeatedly names emotions directly—especially fear, terror, hope, anger, and isolation—using explicit statements rather than relying mainly on implication through action or purely bodily metaphor."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly anchored in a present-tense-like immediate sequence inside the body bag/autopsy setting, but it includes several disruptive backward jumps: memory recovery of the snakebite, fragmentary reconstruction of events before collapse, and later shifts forward to ICU recovery and retrospective reflection. These jumps are clear and meaningful, but not so frequent or structurally fragmented as to make chronology highly unstable."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

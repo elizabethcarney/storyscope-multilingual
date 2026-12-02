@@ -1,0 +1,96 @@
+{
+  "story_title": "验尸室四号",
+  "prompt_id": 1099,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator recounts events intensely but never directly addresses a reader or audience with second-person framing such as 'reader' or equivalent explicit audience invocation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies first-person perspective from Howard Cottrell's viewpoint, but it does not require or forbid directly addressing the reader. The absence of fourth-wall breaking is therefore a writer choice, not a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains virtually no explicit allusions to external texts, myths, historical events, brands, or shared cultural artifacts. References to hospitals, autopsy rooms, and documentaries are internal to the scenario rather than functioning as literary or cultural allusions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not call for references to external texts, myths, history, brands, or cultural artifacts. A low allusion density is not directly specified; it simply reflects how the story was written."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial quoted exchanges between the morgue workers and later emergency staff, but these are embedded within a much larger first-person stream of perception, memory, and reflection. Dialogue is clearly important, yet narration and interior description remain at least equally prominent.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires that Howard hear medical personnel discussing his presumed death and planned autopsy, which strongly implies some direct speech will appear. However, it does not specify the overall proportion of dialogue to narration, so the exact mid-level balance is not directly determined by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a few distinct places: the wetland/forest trail where the snakebite occurred, the hospital/morgue spaces including cold storage and autopsy room four, and the ICU hospital room where the narrator later wakes. These are more than a single setting but not a large regional network.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires the morgue/autopsy-room scenario and also the backstory truth of a neglected snakebite, which naturally entails at least one earlier bite location in addition to the autopsy setting. But it does not require the full counted range of locales such as later ICU recovery, so this specific value is not mainly fixed by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the protagonist's near-autopsy survival ordeal. Secondary material exists but remains minor: his recovery aftermath/trauma and the implied institutional accountability arc involving Jenny and the medical error.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives a main situation and a reveal about the snakebite, but it does not require any substantive secondary arcs or subplots. The presence of one or two minor subplots comes from the writer's expansion beyond the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats Howard sympathetically and validates his struggle to survive. He is not framed as morally flawed or antiheroic; the story positions him as a wronged victim whose endurance and consciousness under extreme helplessness command reader respect.",
+      "prompt_driven": true,
+      "prompt_basis": "以霍华德·科特雷尔的视角写一个短篇故事：他醒来时发现自己被装在裹尸袋里，躺在一辆担架车上，神志清醒却完全瘫痪，正被推进验尸室四号。故事应描写他在听到医务人员若无其事地讨论他被推定死亡、并准备进行尸检时不断加剧的恐惧，以及他拼命试图发出信号证明自己还活着的挣扎；还要写出一个骇人的真相——导致他瘫痪的并不是死亡，而是一记被彻底忽视的蛇咬伤。",
+      "prompt_reasoning": "The prompt frames Howard as conscious, terrified, paralyzed, and desperately trying to prove he is alive while a fatal medical mistake is about to occur. That setup directly encourages a sympathetic, victim-centered treatment of him, making an affirmative/heroic moral stance largely a consequence of the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion primarily through physical sensations and metaphoric embodiment: fear is described as ice water pouring down, the body as a lead-filled wax figure, hope as an electrical surge, and terror through cold, pressure, breath, and paralysis rather than mainly direct emotion labels or action-only cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires escalating fear and desperate struggle, but it does not prescribe that emotion be rendered mainly through embodied sensations and metaphors rather than labels or behavior alone. That expressive mode is a stylistic choice beyond the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot mostly unfolds in a continuous present-tense-like sequence in the morgue, but it includes several clear retrospective jumps to the earlier snakebite and later jumps to recovery in ICU. These shifts disrupt strict chronology moderately, yet not in a highly fragmented or repeatedly nonlinear way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a present ordeal in the autopsy setting plus a later-revealed truth about an earlier snakebite, which does create some need to move across time. However, the degree of chronological discontinuity—moderate rather than minimal or highly fragmented—is still a matter of execution, not directly specified."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

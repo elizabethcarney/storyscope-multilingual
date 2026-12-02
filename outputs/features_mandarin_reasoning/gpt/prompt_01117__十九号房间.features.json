@@ -1,0 +1,67 @@
+{
+  "story_title": "《十九号房间》",
+  "prompt_id": 1117,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The text directly addresses the audience using second person throughout, e.g., '如果你愿意' and '如果你点头', explicitly speaking to the reader/user."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The text is not a full story, but it sketches a small set of meaningful physical settings for the proposed narrative: a white house with a rose trellis, the city edge, and a cheap hotel room. This suggests more than one locale, but not a large geographic spread."
+    },
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The text contains no quoted character-to-character speech from a story world; it is almost entirely expository and advisory prose, with only brief illustrative labels and title-like phrases. Thus direct dialogue is effectively absent."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The provided text is not an actual narrative but a refusal plus a proposed premise. It mentions only a central psychological situation for a prospective protagonist and does not develop any secondary arcs or interwoven subplot lines."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The implied protagonist is framed neither as clearly heroic nor clearly condemned; instead, the setup emphasizes inner conflict, emptiness, and a desire for escape from family roles, suggesting a morally complex and unresolved stance."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage repeatedly references external literary material and copyright-related source elements: protected characters, settings, plot framework, and specific names like Susan and Richmond, plus an implied relation to a known literary work. These allusions are frequent and shape the entire passage, though the text does not depend on a very dense network of varied cultural references."
+    },
+    "TMP_ORD_010": {
+      "value": 1,
+      "reasoning": "The text is not an actual narrative but a meta-level refusal and proposal, so there is essentially no story chronology to disrupt. It presents options in the present moment rather than moving across multiple time layers."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The text directly names inner states such as '精神空洞', '渴求', and '无法言明的空洞', rather than primarily conveying emotion through action, bodily metaphor, or sustained ambiguity."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

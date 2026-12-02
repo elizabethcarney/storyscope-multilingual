@@ -1,0 +1,96 @@
+{
+  "story_title": "Cudgel Springs",
+  "prompt_id": 1124,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by first-person narration, reflection, and backstory, with several short stretches of quoted speech. Dialogue appears regularly enough to matter, but it occupies a clearly smaller proportion of the text than narration and description.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a first-person story from the narrator's perspective and emphasizes reflection on the narrator's past, intentions, and eerie setting, which strongly pushes the piece toward narration over dialogue. However, it does not explicitly limit dialogue or specify the amount of quoted speech, so this proportion remains a writerly choice rather than a direct requirement."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of places: the narrator’s home/kitchen-bedroom area, the car/road journey north, and the main camp environment at Camp Cudgel Springs including its woods and crater. These are distinct locales, but the story does not range across many regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "their child is sent to Camp Cudgel Springs, an abandoned, desolate place filled with towering trees, the dangerous Hatchet Trail, and a mysterious off-limits crater",
+      "prompt_reasoning": "The prompt explicitly names a small cluster of required locales: Camp Cudgel Springs, its towering trees, the dangerous Hatchet Trail, the off-limits crater, and the deep woods. It also implies at least the narrator's present situation with their child being sent there. That directly supports a story inhabiting a limited set of two to four locales."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only one or two minor external-cultural references, such as 'milk cartons' and the brochure/register of camp culture; most of its texture relies on original imagery, atmosphere, and internal motifs rather than explicit allusions to named texts, myths, brands, or historical/cultural artifacts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for references to external texts, myths, brands, or cultural artifacts. Any low allusion density comes from the author's stylistic choice, not from an explicit instruction in the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on the parent sending the child to Cudgel Springs and confronting the crater’s pull. Secondary material includes the narrator’s childhood experience at the camp and the family-inheritance backstory, but these function mainly as supporting arcs rather than a large ensemble or many fully independent subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "their child is sent to Camp Cudgel Springs... The narrator, haunted by their own dark past at the camp, including a lost finger and the troubling history of the Cudgel Spring, offers unsettling and cryptic advice. Explore the narrator's true intentions in sending their child",
+      "prompt_reasoning": "The prompt explicitly requires both the present action of sending the child to camp and the narrator's own dark past there, including the lost finger and the history of the spring. That setup naturally creates a main plot plus one or two supporting backstory arcs, matching the assigned value."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative frames the protagonist-parent as deeply compromised by fear, rationalization, and inherited obsession. They knowingly endanger their child, then ultimately seem to submit to the evil system by preparing new brochures. The stance is not heroic or affirmative; it is condemnatory through tragic weakness and moral failure.",
+      "prompt_driven": true,
+      "prompt_basis": "The narrator, haunted by their own dark past at the camp... offers unsettling and cryptic advice. Explore the narrator's true intentions in sending their child, whom they call their \"preemptive strike\" and \"pioneer,\" to this eerie site, and what fate might await the child in the deep woods where others have vanished.",
+      "prompt_reasoning": "The prompt frames the narrator in dark, troubling terms: they are haunted, cryptic, and have 'true intentions' in sending their child as a 'preemptive strike' and 'pioneer' toward an ominous fate. This strongly dictates a critical view centered on moral compromise or tragic flaw rather than a heroic framing."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narrator directly names emotions repeatedly—fear, love, guilt, honesty, irritation, pity—rather than relying mainly on bodily metaphor, pure action, or suppressed ambiguity.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires eerie atmosphere, dark past, and unsettling intentions, but it does not specify how emotions must be conveyed stylistically. Whether the narrator names emotions directly or implies them through imagery is an authorial choice."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator addresses a \"you\" within the story world—the child—not the reader or audience as reader. Even lines like \"You see the shape of it now\" continue the intra-diegetic address rather than breaking the frame to address an external audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a first-person perspective from the unnamed narrator, but it does not require direct address to the reader or audience. The absence of fourth-wall breaking is therefore not directly caused by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narration is not straightforwardly chronological: it begins in the present frame of sending the child to camp, moves into background exposition about the camp’s history, then into an extended childhood flashback, then returns to the present and advances to later events. These shifts are frequent and substantial, though still coherent rather than maximally fragmented.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of the unnamed narrator where their child is sent to Camp Cudgel Springs... The narrator, haunted by their own dark past at the camp, including a lost finger and the troubling history of the Cudgel Spring",
+      "prompt_reasoning": "The prompt explicitly asks for a present-tense situation involving the child being sent to camp while also requiring the narrator's own dark past there, including specific past events and history. That strongly encourages substantial flashback and temporal movement rather than a purely linear chronology."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

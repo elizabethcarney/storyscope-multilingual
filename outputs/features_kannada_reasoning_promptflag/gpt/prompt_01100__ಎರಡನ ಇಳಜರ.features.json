@@ -1,0 +1,96 @@
+{
+  "story_title": "ಎರಡನೇ ಇಳಿಜಾರು",
+  "prompt_id": 1100,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains frequent direct speech across scenes, especially during exploration and conflict, but substantial space is also devoted to descriptive world-building, action narration, and explanatory exposition. Dialogue is important yet does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, discoveries, hostile encounters, and a short-story length, but it does not require any particular dialogue-to-narration ratio. A balanced mix is a writing choice rather than a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only one or two minor external-style allusions, most notably the comparison of airships to early-earth Zeppelins and a few broad mythic phrases like an ancient god's eye. These references are sparse and not structurally dominant, so the allusive texture is light rather than dense.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for references to external texts, myths, history, brands, or cultural artifacts. Any light allusive texture comes from the writer's stylistic choices, not from the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story meaningfully inhabits multiple major locales across more than one world/system context: the research ship in orbit, the surface city and underground complexes on Thalasia, and the persistent presence of Aspasia as an active second world shaping events. Because the action spans distinct planetary settings rather than just several places in one region, this fits multi-regional/interplanetary scope rather than a single-region many-locales option.",
+      "prompt_driven": true,
+      "prompt_basis": "ಮೃತವೆಂದುಕೊಂಡಿದ್ದ ಥಲಾಸಿಯಾ ಗ್ರಹದ ಮೇಲೆ ಸಾವಿರಾರು ವರ್ಷಗಳ ಹಳೆಯ ಅವಶೇಷಗಳಲ್ಲಿ ... ಆದರೆ ಬಳಿಕ ಅದರ ಜವಳಿ ಜಗತ್ತು ಅಸ್ಪಾಸಿಯಾದಲ್ಲಿ ವೈರಭಾವಿ, ತಾಂತ್ರಿಕವಾಗಿ ಪ್ರಾಥಮಿಕವಾದ ಒಂದು ಜಾತಿ ವಾಸಿಸುತ್ತಿದ್ದು",
+      "prompt_reasoning": "The prompt explicitly requires action involving Thalasia and its twin world Aspasia, plus ruins on Thalasia and inhabitants on Aspasia. That directly drives a multi-world setting scope rather than a single-location story."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and dialogue is entirely between characters; neither narrator nor characters directly address the reader or audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt specifies direct address to the reader or forbids it. The absence of fourth-wall breaking is therefore not mainly determined by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on the expedition uncovering Thalasia’s past and retrieving Aasara while under attack. Secondary material exists—such as Brett’s intellectual fascination, the decoding of language/history, and the survival/chase thread—but these function as minor supporting arcs rather than a large ensemble of equally weighted interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a main adventure plot with several required elements, but it does not determine how many subplots the writer should develop. Having only one or two minor subplots is a compositional choice."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats Brett, the central protagonist, sympathetically and as morally justified in pursuing truth and preserving Aasara. His curiosity creates danger, but the story ultimately frames him as courageous and necessary rather than condemned or morally compromised.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt identifies Brett Carstairs as the archaeologist protagonist facing danger and truth, but it does not explicitly require that he be framed heroically rather than ambivalently or critically. The affirmative moral stance is therefore a writer decision."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narration is mostly linear from arrival in orbit through exploration, attack, discovery, and escape. There are references to ancient history and the holographic record recounts past events, but these are embedded explanations rather than frequent structural jumps in the main timeline, so chronological disruption is low.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt describes a sequence of events the story must include, which naturally supports a mostly linear narrative, but it does not explicitly require low chronological disruption. The assigned degree of continuity is not directly specified."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly, e.g. sadness, determination, fear, anger, excitement, and wonder, rather than relying mainly on bodily metaphor, pure action cues, or sustained suppression/ambiguity.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not prescribe how emotions should be conveyed stylistically. Using explicit emotion labels rather than bodily cues or ambiguity is a matter of narrative style, not a direct prompt requirement."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "甜蜜丝线",
+  "prompt_id": 1054,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never directly addresses the reader or audience with second-person appeals as such. Its occasional use of '你' occurs within character dialogue, not as narration speaking to the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies story content, characters, and plot events, but it does not require or forbid direct address to the reader. Whether the narration breaks the fourth wall is a stylistic choice beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage does not rely on explicit references to external texts, myths, historical events, brands, or recognizable cultural artifacts. Its imagery and magical system are internally generated, so the allusive density is effectively absent.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The low allusion density is not mainly dictated by the prompt. Although the prompt includes a brief comparison phrase, it does not require the story to build itself through external references; the absence of allusions is a writerly choice."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many stretches of direct quoted speech between characters, especially between Olgren and Selbin, but these are consistently embedded within substantial narration, scene-setting, and descriptive exposition. Dialogue is frequent, yet it does not dominate the text overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt introduces two companions, villagers, and conflict, which makes dialogue plausible, but it does not specify how much of the story must be in quoted speech versus narration. The assigned dialogue-heavy balance is therefore not directly required."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of connected places: the protagonists’ home/bee-farm area, Scott Village itself, and several nearby village-edge sites such as the abandoned orchard and the clocktower/well zone. These are distinct locales, but all remain within one local journey rather than many sites across a broad region.",
+      "prompt_driven": true,
+      "prompt_basis": "他们来到一个看似宁静的村庄，像斯科特一样。当地居民，甚至连这两位朋友，也莫名其妙地变得暴躁易怒、争吵不休。奥尔格伦注意到奇怪的紫色花朵，而蜜蜂会避开它们。请展开他们独特而互补的才能如何受到考验；他们如何设法查明这种怪异灾祸的源头——一种蔓延的魔法“瘟疫”——并恢复和谐",
+      "prompt_reasoning": "The prompt requires arrival at a village, investigation of a spreading magical plague, discovery of its source, and restoration of harmony. That setup naturally entails more than one meaningful locale but still within a local area, supporting a two-to-four-locale scope."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly—anger, irritation, anxiety, hurt, shame, relief, and fatigue are all explicitly stated. While there are also bodily cues and actions, direct labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does require emotional disturbance and friendship strain, but it does not dictate that emotions be conveyed mainly through explicit labels rather than gesture, metaphor, or implication. That expressive mode is a stylistic decision."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is curing the village’s emotion-amplifying blight. Secondary material includes the strained-then-repaired relationship arc between Olgren and Serbin and the implied investigation of the sabotage’s human culprit, but these remain subordinate rather than forming a broad ensemble structure.",
+      "prompt_driven": true,
+      "prompt_basis": "他们如何设法查明这种怪异灾祸的源头——一种蔓延的魔法“瘟疫”——并恢复和谐，同时他们彼此之间的友谊也在他们试图击败的魔法之下受到考验",
+      "prompt_reasoning": "The prompt explicitly requires both the main plague-solving plot and a friendship-under-strain arc. This directly creates at least one secondary arc subordinate to the main conflict, matching one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats the central protagonists, especially Olgren, as admirable and redemptive. His impulsiveness is acknowledged, but he grows, acts courageously, helps save the village, and the ending frames his and Serbin’s choices as morally worthy rather than tragic or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "请展开他们独特而互补的才能如何受到考验；他们如何设法查明这种怪异灾祸的源头——一种蔓延的魔法“瘟疫”——并恢复和谐，同时他们彼此之间的友谊也在他们试图击败的魔法之下受到考验",
+      "prompt_reasoning": "The prompt frames the protagonists as the ones who investigate the blight, restore harmony, and withstand a tested friendship. That setup strongly directs an ultimately heroic, affirmative treatment of the central protagonists rather than an antiheroic or tragic one."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told mostly in linear chronological order, moving from arrival, discovery, conflict, investigation, confrontation, and aftermath. There are a few brief backward references such as the letter sent a month earlier, the village troubles starting three weeks earlier, and the ending note about 'many years later,' but these are limited and do not strongly disrupt the main forward flow.",
+      "prompt_driven": true,
+      "prompt_basis": "他们来到一个看似宁静的村庄，像斯科特一样。当地居民，甚至连这两位朋友，也莫名其妙地变得暴躁易怒、争吵不休。奥尔格伦注意到奇怪的紫色花朵，而蜜蜂会避开它们。请展开他们独特而互补的才能如何受到考验；他们如何设法查明这种怪异灾祸的源头——一种蔓延的魔法“瘟疫”——并恢复和谐",
+      "prompt_reasoning": "The prompt lays out a straightforward sequence—arrival, noticing strange effects, investigation, finding the source, restoring harmony, and testing friendship. This directly encourages mostly linear chronology with little discontinuity."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

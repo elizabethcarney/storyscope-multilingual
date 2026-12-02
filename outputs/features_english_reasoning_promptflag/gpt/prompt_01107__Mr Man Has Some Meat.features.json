@@ -1,0 +1,96 @@
+{
+  "story_title": "Mr. Man Has Some Meat",
+  "prompt_id": 1107,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Most of the scene is carried by quoted exchanges between the boy and Uncle Remus, including the embedded Brer Rabbit tale and later moral discussion, while narration still provides setting, transitions, and reflection.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires a boy narrator listening to Uncle Remus recount a tale and says Uncle Remus 'describes' the scheme, which strongly calls for substantial quoted speech. But it does not require that dialogue be frequent rather than merely present, so the specific proportion is a writerly choice rather than a direct consequence."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains one clear cultural/literary reference system—Uncle Remus and the Brer Rabbit/Brer Fox folktale tradition—but it does not layer many additional external allusions to texts, myths, history, or brands. The allusive presence is noticeable yet limited.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where the narrator, a curious little boy, listens to Uncle Remus recount another tale of Brer Rabbit's wily ways.",
+      "prompt_reasoning": "The prompt explicitly invokes Uncle Remus and Brer Rabbit, which directly supplies the story's main allusive framework. That is enough to explain a low-but-present allusion density centered on that reference system."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The framing scene meaningfully inhabits the yard by the house/woodpile at evening, while the embedded Brer Rabbit tale shifts to the area around Mr. Man’s smokehouse and nearby fence/brush. These are distinct physical locales, but the story does not expand into many regions.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where the narrator, a curious little boy, listens to Uncle Remus recount another tale of Brer Rabbit's wily ways. The story should explore the peculiar ethics of survival and resourcefulness as Uncle Remus describes how Brer Rabbit and Brer Fox conspire to acquire Mr. Man's meat by deceiving him with a bamboo line and a cleverly substituted rock",
+      "prompt_reasoning": "The prompt specifies the frame situation of a boy listening to Uncle Remus and also requires the recounted action involving Mr. Man's meat, a bamboo line, and a substituted rock. That setup directly entails at least the frame locale and the locale of the embedded animal trick, supporting a small number of distinct locations."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Uncle Remus telling the Brer Rabbit episode, while a minor secondary arc follows the boy listener’s growing moral unease and questioning. There are not multiple fully interwoven subplots or an ensemble structure.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where the narrator, a curious little boy, listens to Uncle Remus recount another tale of Brer Rabbit's wily ways... leaving the little boy to ponder the definition of 'stealing' in the wild.",
+      "prompt_reasoning": "The prompt directly builds in a frame narrative and a secondary reflective thread: the boy listens to Uncle Remus's tale, and the boy is left to ponder what counts as stealing. That naturally creates a main embedded plot plus a minor moral-reflection subplot/secondary arc."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Brer Rabbit is presented as clever and sympathetically resourceful, yet also dishonest and selfish. The ending explicitly frames him as both admirable for surviving and blameworthy for stealing and cheating, producing a morally mixed final stance.",
+      "prompt_driven": true,
+      "prompt_basis": "The story should explore the peculiar ethics of survival and resourcefulness... leaving the little boy to ponder the definition of 'stealing' in the wild.",
+      "prompt_reasoning": "The prompt explicitly asks the story to explore 'the peculiar ethics of survival and resourcefulness' and to leave the boy pondering the definition of 'stealing' in the wild. That directly pushes the protagonist's moral status toward mixed or ambivalent rather than purely heroic or purely condemned."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is framed as a boy listening to Uncle Remus, and characters address each other within the scene, but neither the narrator nor any character speaks directly to the reader or audience as such.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt requires or even suggests direct address to the reader. A frame narrator and oral storyteller could still have broken the fourth wall, so the absence of direct address is not directly caused by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The frame scene unfolds mostly linearly over one evening, with a single embedded Brer Rabbit tale and some brief retrospective/generalizing remarks ('I remember,' 'on such evenings'). These create mild temporal layering, but the chronology remains easy to follow and only slightly disrupted.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where the narrator, a curious little boy, listens to Uncle Remus recount another tale of Brer Rabbit's wily ways.",
+      "prompt_reasoning": "The prompt requires a present frame scene in which the boy listens and an embedded past tale that Uncle Remus recounts. That directly creates at least mild temporal layering rather than a perfectly single-plane chronology, though not extreme discontinuity."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are conveyed mostly through what they do and how they act—Uncle Remus chuckles, pauses, glances sidelong, laughs tiredly; the boy leans closer, laughs uneasily, picks at a splinter, rises slowly. While there are occasional labels like 'troubled' or 'impatience,' the dominant method is behavioral cue and action.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions must be conveyed. A curious boy pondering morality could be rendered through explicit feeling words, bodily metaphors, or behavioral cues, so this dominant mode reflects the writer's stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

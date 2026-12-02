@@ -1,0 +1,67 @@
+{
+  "story_title": "第二次着陆",
+  "prompt_id": 1100,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by narration, description, exposition, and action, with direct quoted speech appearing regularly but in relatively small proportion compared with the large blocks of narrative prose."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear explicit allusions to external texts, myths, brands, or historical/cultural artifacts outside its own fictional world. References such as Orestes or twin-world mythology function as internal worldbuilding rather than recognizable external allusions shaping the prose."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through numerous distinct locales—underground ruins, a residential chamber, the surface wasteland, a fault valley, old transport tunnels, a giant station, the underground core facility, the control bridge, and later the orbital ship—yet all are concentrated within the same twin-world system/region rather than spanning many unrelated regions or worlds in equal depth."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The text explicitly addresses the reader outside the story frame in the prefatory and closing notes, using second-person phrasing such as '你要求' and '如果你愿意，我可以继续', which constitutes direct audience address."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—fear, hatred, anger, sadness, confusion, excitement, unease—rather than relying mainly on bodily sensations or action-only cues. While behavioral and sensory cues exist, explicit labeling is the dominant mode."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Brett discovering the photo, uncovering the truth of the 'gate,' and awakening Leona. Secondary arcs exist but remain subordinate: the survival/conflict with the Aspasia hunters and the orbit-ship crisis/ceasefire, plus brief cultural-political reconciliation threads. These enrich but do not form a large ensemble web."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats its central protagonist figure as morally complex rather than purely heroic or condemned. Brett is sympathetic and truth-seeking, but the story's deeper focal protagonist, Leona, is explicitly framed as both savior and condemned 'gate-closer.' The ending emphasizes tragic necessity and mixed moral legacy rather than straightforward affirmation."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main plot proceeds mostly linearly from discovery to pursuit, capture, revelation, and resolution. There are important references to events 1,200 years earlier, but these are delivered as exposition rather than frequent scene-level temporal jumps, so chronological disruption is limited."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}
