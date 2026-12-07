@@ -1,0 +1,96 @@
+{
+  "story_title": "Paul and Brady Get Hoodoo with the Voodoo",
+  "prompt_id": 1053,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains extensive direct quoted speech across nearly every scene, but it is still framed and advanced by substantial narration, description, and summary rather than being almost entirely dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, situations, and required plot material, but it does not require a dialogue-heavy presentation. A frequent-dialogue balance is a stylistic choice by the writer rather than a direct consequence of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration does not directly address the reader as 'you' in an audience-facing way; second-person phrases are used only within character dialogue or generalized expressions, not as direct reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address, metafiction, or reader-facing narration. The absence of fourth-wall breaking is therefore not directly determined by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves among several distinct local sites—Halverson Hall basement, Muenster Cemetery, Pristine Pete's, the Sievert house on Elm Street, the Kwik Trip on Highway 13, dorm rooms, and the campus/union context—but all are within the same Wisconsin college-town/regional setting rather than spanning multiple regions.",
+      "prompt_driven": true,
+      "prompt_basis": "a secret organization fighting supernatural threats in Wisconsin. Follow their attempts to balance mundane college life at WUSS with their new duties, such as learning how to properly cremate a zombie in Muenster Cemetery",
+      "prompt_reasoning": "The prompt directly requires several distinct locales and implies they are all in the same Wisconsin/WUSS setting: college life at WUSS, Muenster Cemetery, and Wisconsin. That strongly drives the story toward many locations within one region."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several cultural and regional allusions—e.g., Into the Wild, J. Press, Kwik Trip, Subway, the IRS, Scottish Highlands, Sigma Chi, Wisconsin/Ohio/Louisiana/Massachusetts references—but they are scattered for texture and humor rather than dominating the prose or requiring outside knowledge to function.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names some proper nouns and setting elements, but it does not require the broader pattern of scattered cultural and brand allusions described in the assigned value. That density is mainly the writer's embellishment."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological, moving forward from orientation through later training sessions in October and November. There are a few backward references and summaries of prior events (especially the Voodoo Vicky incident and relationship history), but these do not sharply disrupt the main forward flow.",
+      "prompt_driven": true,
+      "prompt_basis": "Paul and Brady, after their chaotic encounter with Voodoo Vicky and his zombie dog Gigi, are now unwilling recruits into the People's Assembly... Follow their attempts to balance mundane college life at WUSS with their new duties",
+      "prompt_reasoning": "The prompt frames the story as occurring after an earlier encounter and then following ongoing attempts to balance college life and Assembly duties, which naturally supports a mostly forward-moving chronology with some backward reference. This makes low chronological discontinuity substantially prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Alongside the main initiation/training arc with the People's Assembly, the story develops several substantive secondary threads: Paul's renewed relationship with Mary, Brady's stolen-clothes/Retriever arc, the Gigi zombie-dog ethical custody arc, and recurring cemetery/revenant cases. These are not isolated incidents but interweave with the protagonists' growth and the main supernatural plot.",
+      "prompt_driven": true,
+      "prompt_basis": "are now unwilling recruits into the People's Assembly, a secret organization fighting supernatural threats in Wisconsin. Follow their attempts to balance mundane college life at WUSS with their new duties, such as learning how to properly cremate a zombie in Muenster Cemetery under the guidance of the practical D.D. Carmi, all while navigating Brady's sartorial obsessions and Paul's continuing anxiety about his ex-girlfriend Mary Rockenfeffer",
+      "prompt_reasoning": "The prompt explicitly builds in several threads to juggle: People's Assembly recruitment, college life at WUSS, cremating a zombie under D.D. Carmi, Brady's sartorial obsessions, and Paul's anxiety about Mary Rockenfeffer. Multiple interwoven subplots follow directly from these required elements."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats Paul and Brady as fundamentally decent, capable protagonists whose accidental competence becomes meaningful service. Their compassion, willingness to help, and growth into responsibility are validated rather than condemned, despite comic flaws and uncertainty.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets Paul and Brady up as protagonists with burdens and comic complications, but it does not explicitly require an affirmative heroic moral stance toward them. That evaluative framing is a narrative choice beyond the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and internal states directly: Brady is described as skeptical, calm, pleased, and suppressing something; Paul feels guilt, is weird about Mary, is bothered by the cremation, and is better later. While behavior and metaphor also appear, direct labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt mentions Paul's anxiety, it does not require emotions to be conveyed primarily through explicit labeling rather than action, metaphor, or suppression. The dominant expressive mode is thus not directly specified by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

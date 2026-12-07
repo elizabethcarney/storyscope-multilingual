@@ -1,0 +1,96 @@
+{
+  "story_title": "给母亲的头发做霜染",
+  "prompt_id": 1098,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story uses third-person narration focused on Tom and does not directly address the reader or audience with second-person appeals or explicit asides.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, characters, and approximate length, but it does not require or suggest direct address to the reader or audience. Whether the story breaks the fourth wall is therefore a writerly choice rather than a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits the family home on Poplar Road and the town hair salon, with a brief but meaningful stop at the library/pickup point. These are a small number of distinct physical locales within one town, not a single location and not many dispersed settings.",
+      "prompt_driven": true,
+      "prompt_basis": "讲述汤姆——一位半退休的软饮料公司高管——在长期缺席后重返童年故居探望父母韦林厄姆夫人和韦林厄姆先生，却发现自己被母亲坚持要把头发做成霜染这件事缠住，又接到巴里·威克一通古怪的电话",
+      "prompt_reasoning": "The prompt requires Tom to return to his childhood home to visit his parents and to become entangled in his mother's insistence on frosting his hair, which strongly implies at least the family home and likely a hair-related location. It also includes a phone call from Barry Wick. This setup directly supports a small number of locales rather than a single fixed place or a broad multi-regional structure."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a few minor external-cultural references—e.g. magazine titles, a salon brand name, and media/public-relations references—but no dense mythic, literary, or historical allusive network. These references add realism rather than structurally shaping the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names a few characters and a profession, but it does not call for references to external texts, myths, brands, or cultural artifacts. The density of allusion is thus not directly determined by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many extended spoken exchanges among Tom, his parents, Gina, Barry, and Sam, but these are consistently framed by substantial narration, description, and interior reflection. Dialogue is frequent and important, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up several interpersonal situations—Tom visiting his parents, his mother pressing him about his hair, and Barry Wick calling him—which naturally encourage scenes of conversation. However, it does not explicitly require a dialogue-heavy treatment; the exact dialogue-to-narration balance remains the writer's choice."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly linear over a single visit, moving from arrival to salon trip to evening and night. There are some brief retrospective references to earlier years, the removed poplars, prior visits, childhood memories, and imagined near-future obligations, but these are short and do not strongly disrupt chronological flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt describes a present-tense-seeming chain of events during Tom's return visit, but it does not explicitly impose a linear chronology or forbid flashbacks. The low level of chronological discontinuity is therefore not directly specified, only compatible with the scenario."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Tom’s visit home and emotional negotiation of family/identity. Secondary arcs include the mother’s hair-dye outing and the looming media issue about Sam/public image, but these remain minor and support the central reconciliation arc rather than forming multiple fully interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "却发现自己被母亲坚持要把头发做成霜染这件事缠住，又接到巴里·威克一通古怪的电话，这迫使他直面自己公开形象、与山姆之间古怪的私人生活，以及他重新踏入其中的那种奇特家庭日常之间不断扩大的鸿沟",
+      "prompt_reasoning": "The prompt itself builds in a central situation plus a small number of secondary complications: the hair issue, Barry Wick's strange phone call, and Tom's confrontation with his public image, private life with Sam, and family routine. That naturally yields one or two minor subplots supporting the main homecoming plot rather than no subplot at all."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Tom sympathetically and with quiet affirmation, but not as a heroic figure. He is somewhat evasive, image-conscious, and uncertain, yet fundamentally decent and growing. The ending validates his partial openness without idealizing him.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt presents Tom as someone facing tensions among public image, private life, and family life, but it does not prescribe an affirmative, critical, ambivalent, or antiheroic moral stance toward him. The assigned mixed evaluative stance is therefore a storytelling choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story usually conveys emotion through pauses, repetitions, gestures, bodily reactions, and dialogue context—e.g., Tom idling in the car, Vera's controlled tone, Roy's brief comments, Tom's delayed texting and laughter—rather than through frequent direct emotion labels. While a few internal states are named, the dominant pattern is inference from behavior and action.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires Tom to confront widening gaps among aspects of his life, which creates emotional material, but it does not specify how emotions must be rendered stylistically—through labels, bodily metaphor, behavior, or suppression. That mode of expression is not directly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "黑刺李",
+  "prompt_id": 1097,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The story directly addresses the reader in the final section with '而你，恰好在这两种沉默之间的某个地方，读懂了它' ('and you... understood it'), which is explicit audience address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies point of view, setting, themes, and approximate length, but it does not require addressing the reader directly or breaking the fourth wall. That final 'you' is a stylistic choice by the writer."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated through descriptive first-person reflection, with only occasional direct quoted speech from villagers and the child. Dialogue appears at key moments but occupies a small proportion of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story from the perspective of a blackthorn bush with detailed description of suffering and friendship, which strongly favors narration and description over dialogue, but it does not explicitly require a low amount of direct speech. The exact dialogue proportion is therefore a writerly choice rather than a direct prompt consequence."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural or religious references, such as the church and a brief invocation of a godlike image, but it does not build its style through sustained allusion to external texts, myths, history, or cultural artifacts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not mention any external texts, myths, history, brands, or cultural artifacts to be referenced. Any allusions present are not directly supplied by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story remains centered on one main physical setting: the rocky hillside above Tomai village, especially around the blackthorn bush and the snowdrop at its base. The village and church are mentioned, but they are not meaningfully inhabited as developed locales within the narrative.",
+      "prompt_driven": true,
+      "prompt_basis": "从黑刺李灌木的视角写一个短篇故事，它扎根在托迈村上方那座多石的山丘上，详细描写它为保护娇弱的雪滴花而经历的痛苦挣扎",
+      "prompt_reasoning": "The prompt explicitly anchors the story in one place: the blackthorn bush is rooted 'on the stony hill above Tomai village,' and the requested action centers on protecting the snowdrop there. This directly supports a single primary location."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the blackthorn bush's protective bond with the snowdrop across the seasons. Secondary material exists—villagers harvesting flowers, the attempted clearing of the bush, and later pragmatic tolerance because of its fruit—but these remain minor arcs serving the central relationship rather than forming a large ensemble or multiple fully interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly gives one central narrative line: the blackthorn bush's painful struggle to protect the snowdrop and the misunderstood friendship between them. However, it does not explicitly require any secondary arcs; the minor subplots come from how the writer chose to elaborate the premise."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative clearly validates the protagonist bush as steadfast, self-sacrificing, and protective. Although the bush is outwardly harsh and misunderstood, the ending frames its painful constancy as noble guardianship rather than moral failure or ambiguity.",
+      "prompt_driven": true,
+      "prompt_basis": "详细描写它为保护娇弱的雪滴花而经历的痛苦挣扎——既要抵御冬天的怒火，也要承受春天出于好意却具有毁灭性的干预。探讨这株灌木沉默的苦难，以及它与雪滴花之间持久却被误解的友谊；即便托迈村的村民把它斥为“冬天的灌木”，说它让春天流了血。",
+      "prompt_reasoning": "The prompt frames the bush's experience as a 'painful struggle' to protect a 'delicate snowdrop' and asks to explore its 'silent suffering' and enduring friendship despite villagers' misjudgment. This wording strongly cues a sympathetic, valorizing stance toward the bush, making an affirmative-heroic treatment largely prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological across one year and into the next, but it includes several clear temporal jumps and compressions: from first emergence to day 7 and day 14, from January to February to April to summer to another winter, plus iterative summary in the ending. These shifts are noticeable but not radically disorienting.",
+      "prompt_driven": true,
+      "prompt_basis": "既要抵御冬天的怒火，也要承受春天出于好意却具有毁灭性的干预",
+      "prompt_reasoning": "The prompt explicitly requires the bush to endure both winter's fury and spring's destructive intervention, which directly implies movement across at least two seasons and therefore some chronological progression or time-jumping. The exact degree '3' is interpretive, but the presence of noticeable seasonal temporal shifts is prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration repeatedly names emotions directly, especially for the blackthorn shrub: indifference, care, happiness, grief, and something close to fear or sorrow are explicitly identified and discussed, rather than being left only to action or bodily cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks the writer to 'explore' the bush's silent suffering and misunderstood friendship, which encourages emotional portrayal, but it does not specifically require emotions to be conveyed through explicit labels rather than metaphor, action, or ambiguity. That mode of expression is the writer's choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "Daughters",
+  "prompt_id": 1077,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains many extended dialogue scenes—especially with Gene, Pierce, Nicholas, and Charlotte—but also substantial descriptive and reflective narration between and around those exchanges. Neither quoted speech nor narration clearly dominates.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires several named characters interacting during a rainy afternoon and mentions banter, which makes some dialogue likely, but it does not specify the proportion of quoted speech versus narration. A balanced mix is therefore a writerly choice rather than a direct consequence."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and never speaks to 'the reader' or 'you' as an audience; dialogue is only between characters within the story world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for direct address, second-person narration, or any metafictional device. The absence of fourth-wall breaking is not directly specified by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a few minor explicit cultural/artistic references—e.g., the Sistine Chapel ceiling, Harry Potter via 'Dracorex hogwartsia,' and Rose's lime juice. These allusions are incidental rather than structurally important, so the allusive texture is light.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require any references to external texts, brands, myths, or cultural artifacts. The light allusion density comes from the author's stylistic choices, not from prompt content."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is concentrated mainly in one house but meaningfully inhabits several rooms within it: the kitchen, living room, study area, upstairs hallway/bedroom, and stairs. It does not expand into many external places or regions; other places are only mentioned in passing, not dramatized.",
+      "prompt_driven": true,
+      "prompt_basis": "Dell, newly divorced and living with her father Gene, navigates a rainy afternoon with her daughter Charlotte",
+      "prompt_reasoning": "The prompt strongly centers the action in Dell's living situation with her father during a single rainy afternoon, which naturally constrains the story to a small number of locations, primarily the house they share. That limited location scope is mainly driven by the setup supplied in the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Dell confronting Charlotte over the stolen watch and money. Secondary material includes Dell's divorce/Marcus situation and a quieter thread about Pierce and Nicholas's adoption struggle, but these remain minor and support the central family conflict rather than forming multiple fully interwoven arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "As Dell grapples with Charlotte’s latest transgression—a broken heirloom watch and a substantial sum of stolen cash—her attempts to discipline are constantly interrupted by her eccentric father and the casual wit of her old friends, Pierce and Nicholas, whose gin gimlets and seemingly carefree banter obscure the underlying anxieties of their own lives.",
+      "prompt_reasoning": "The prompt specifies a main conflict and also introduces background tensions for Dell and her friends, which directly encourages one central plot with a small number of secondary threads rather than a large ensemble of subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Dell is treated with sympathy and emotional seriousness, but the narrative does not idealize her as heroic; it shows her avoidance, strain, and imperfect parenting alongside her care and eventual honesty. The stance is compassionate yet mixed rather than purely affirmative or critical.",
+      "prompt_driven": true,
+      "prompt_basis": "Dell, newly divorced and living with her father Gene, navigates a rainy afternoon with her daughter Charlotte, who has a habit of collecting things that don't belong to her. As Dell grapples with Charlotte’s latest transgression",
+      "prompt_reasoning": "The prompt describes Dell as newly divorced, struggling with parenting, and surrounded by others whose wit masks anxiety. That setup pushes toward a sympathetic but imperfect protagonist rather than a clearly heroic or villainous one, so the morally mixed stance is largely prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main plot unfolds mostly in linear order over a single rainy day, with only mild temporal disruption through brief backstory, habitual past references, and summary of earlier incidents. These shifts add context but do not sharply interrupt chronology.",
+      "prompt_driven": true,
+      "prompt_basis": "navigates a rainy afternoon",
+      "prompt_reasoning": "The prompt anchors the story in a single rainy afternoon, which directly encourages mostly linear, low-discontinuity chronology with only minor background references."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and inner states directly—e.g., Charlotte is described as upset, scared, sorry, relieved, guilty, and Dell as going through a hard time—rather than relying primarily on bodily metaphor, pure action, or suppression.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes emotional and psychological pressure points, but it does not dictate how emotions must be rendered on the sentence level. Whether emotions are named explicitly rather than shown through action or metaphor is a stylistic choice by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

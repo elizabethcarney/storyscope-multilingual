@@ -1,0 +1,96 @@
+{
+  "story_title": "母亲还是继母",
+  "prompt_id": 1093,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and never directly addresses the reader or audience with second-person framing or explicit audience invocation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, scene, and ending dynamics, but it does not require or forbid direct address to the reader. The absence of fourth-wall breaking is therefore a writerly choice rather than a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many stretches of direct quoted speech from the two women and the officer, but narration, description, and reflection still structure the scene and clearly remain substantial. Dialogue is frequent, yet it does not dominate the text completely.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up a heated custody dispute in a chaotic station and a final moment of mutual understanding, which makes dialogue plausible, but it does not explicitly require a dialogue-heavy balance or any specific dialogue-to-narration proportion."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains one or two minor cultural/place allusions—most notably Mumbai Victoria Terminus and references to local items and settings such as pav bread, saris, and Surat—but it does not build its style around dense external references or sustained allusive layering.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names no external texts, myths, brands, or historical/cultural references that would directly determine the allusion density. Any minor allusions in the story come from the writer's setting choices beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is concentrated in Mumbai's Victoria Terminus, especially Platform 7 and the small duty room beside it, with brief meaningful reference to Platform 3 in the backstory. Other places like Nashik and Surat are mentioned but not inhabited in the narrated present, so the setting meaningfully spans a small set of locales rather than many regions.",
+      "prompt_driven": true,
+      "prompt_basis": "在一处混乱的火车站台上，试图解决一场激烈的监护权争夺……并在火车驶离之际",
+      "prompt_reasoning": "The prompt explicitly centers the action at 'a chaotic train platform' and the climax as 'the train departs,' which strongly constrains the story to a small number of related physical locations. That directly supports a limited location scope rather than a wide-ranging setting."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main action unfolds mostly in a continuous present at the station, with a few brief retrospective accounts about January, February, and the past seven months. These shifts are clear and limited rather than frequent or strongly disruptive.",
+      "prompt_driven": true,
+      "prompt_basis": "在一处混乱的火车站台上，试图解决一场激烈的监护权争夺：一位巴贾林女人已经抚养了一个婴儿七个月，而孩子的生母曾经抛弃过它，如今却要求把孩子要回去。重点描写哈维尔达尔在偷窃与遗弃的指控之间，如何艰难地界定真正的母亲身份；并在火车驶离之际",
+      "prompt_reasoning": "The prompt describes a single scene-focused conflict at the station culminating as the train leaves, which directly encourages mostly continuous chronology with only limited backstory needed to explain the seven months of care and prior abandonment."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the custody confrontation over the child. A minor secondary arc appears in the policeman's memories of his mother and aunt, which informs his judgment, but there are not multiple fully developed interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "讲述哈维尔达尔在一处混乱的火车站台上，试图解决一场激烈的监护权争夺：一位巴贾林女人已经抚养了一个婴儿七个月，而孩子的生母曾经抛弃过它，如今却要求把孩子要回去。重点描写哈维尔达尔在偷窃与遗弃的指控之间，如何艰难地界定真正的母亲身份；并在火车驶离之际，让这两个绝望女人之间对照料产生出一种意想不到的理解。",
+      "prompt_reasoning": "The prompt specifies one central conflict—the custody struggle between the foster woman and the birth mother, mediated by the havildar. It does not call for multiple additional arcs, so a story with at most minor subplots is mainly a direct result of that focused prompt structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative centers on the policeman, but it does not frame him as purely heroic or flawed; instead it presents his role as humane yet constrained, balancing law, compassion, and uncertainty. The ending stresses moral complexity rather than a clear endorsement or condemnation.",
+      "prompt_driven": true,
+      "prompt_basis": "重点描写哈维尔达尔在偷窃与遗弃的指控之间，如何艰难地界定真正的母亲身份",
+      "prompt_reasoning": "The prompt explicitly emphasizes the havildar's difficulty in defining the 'true mother' between accusations of theft and abandonment. That setup directly calls for moral complexity rather than a simple heroic or condemnatory framing of the protagonist."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and mental states directly—such as fear, regret, madness, sadness, and crying—rather than relying mainly on bodily metaphor, pure action cues, or sustained ambiguity.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt describes 'two desperate women' and an emotionally fraught custody struggle, which motivates strong emotion, but it does not require that emotions be conveyed through explicit labels rather than actions, metaphors, or ambiguity. That mode of expression is the writer's choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

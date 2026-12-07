@@ -1,0 +1,96 @@
+{
+  "story_title": "SECOND LANDING",
+  "prompt_id": 1100,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story is predominantly narrated in descriptive prose, but it also contains frequent stretches of direct quoted speech across many scenes. Dialogue is substantial and recurrent, yet it does not overtake the narrative exposition, description, and summary.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies plot events, characters, and setting, but it does not require any particular dialogue-to-narration ratio. A balanced mix of dialogue and narration is a writing choice rather than something directly dictated by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in conventional third-person storytelling mode and never addresses the reader as 'you' or otherwise invokes an audience directly; even the authorial note is presented informationally rather than as direct address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or for a metafictional style. The absence of fourth-wall breaking is therefore not directly caused by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story meaningfully inhabits multiple major locales across a star system and beyond: the Perihelion in orbit, the ruins and archive on Thalassia, Aspasia via airships and political contact, and later human-world settings such as the University of New Meridian and broader human civilization. This is more than one region but not multiple universes.",
+      "prompt_driven": true,
+      "prompt_basis": "Brett Carstairs, a paleotechnologist on the Thalassia-Aspasia Expedition, finds a picture of a seemingly human girl in millennia-old ruins on the supposedly dead planet Thalassia, only to discover that its twin world Aspasia harbors a hostile, technologically primitive race who mistake his team for their ancient enemies, forcing them to evade deadly atomic booby-traps and relentless airship hunts",
+      "prompt_reasoning": "The prompt explicitly requires action on at least two worlds and mentions several distinct settings: millennia-old ruins on Thalassia, the twin world Aspasia, and evasion during airship hunts. That directly supports a broad multi-regional setting scope rather than a single confined locale."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a small number of explicit external-cultural references—e.g., ancient Greek ('Thalassia,' 'Aspasia'), Earth, Scotch, and a brief allusion to a candy shop—but these are sparse relative to the length of the story and do not structurally organize the prose. The texture is not densely allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes a few names with classical resonance such as Thalassia and Aspasia, but it does not explicitly call for allusive writing or references to external texts or culture. The assigned low allusion density is not directly mandated by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Beyond Brett’s main discovery arc, the story interweaves Aspasia first-contact politics, the Rememberers vs. Erasers factional struggle, the deactivation of the buried device, the translation of Kessa’s book, and the larger revision of human history. These are substantive and tightly braided into the main plot.",
+      "prompt_driven": true,
+      "prompt_basis": "finds a picture of a seemingly human girl in millennia-old ruins on the supposedly dead planet Thalassia, only to discover that its twin world Aspasia harbors a hostile, technologically primitive race who mistake his team for their ancient enemies, forcing them to evade deadly atomic booby-traps and relentless airship hunts while grappling with the impossible truth of the girl and the planet's violent history",
+      "prompt_reasoning": "The prompt itself builds in multiple major plot strands beyond a single simple objective: discovering the girl's picture, learning Aspasia's inhabitants mistake the team for ancient enemies, evading atomic booby-traps, surviving airship hunts, and grappling with the truth of the girl's identity and planetary history. That directly encourages multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently validates Brett Carstairs’s persistence, judgment, and moral commitment to truth and reconciliation. Though occasionally rash, he is ultimately proven right and framed as a constructive, ethically serious figure rather than a tragic or morally compromised one.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt identifies Brett as the protagonist and gives him dangerous challenges and revelations, but it does not explicitly require that the narrative frame him heroically rather than critically or ambivalently. That moral stance is a writerly decision."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—e.g., exasperation, affection, hope, guilt, fear, resignation, awe, and tension—rather than relying mainly on bodily metaphor, pure behavior, or suppression.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt says the story should involve 'grappling with the impossible truth,' it does not prescribe how emotions must be rendered on the page—whether through explicit labels, bodily sensations, actions, or suppression. The assigned mode of emotional expression is not directly prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The main plot proceeds mostly forward by expedition day counts ('first day,' 'third day,' 'eighth day'), but the narrative repeatedly makes notable temporal jumps: deep past exposition about the ruins and Kasara, later epilogue leaps of four years, five years, seventeen years, and retrospective author-note summaries. These shifts are frequent and substantial enough to disrupt a simple continuous chronology, though the core action remains intelligible rather than radically fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires discovery of ancient history and confrontation with a long violent past, which makes some past-oriented exposition likely, but it does not explicitly require frequent chronological jumps, epilogues, or a discontinuous temporal structure. The degree of time-shifting is therefore mainly a storytelling choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

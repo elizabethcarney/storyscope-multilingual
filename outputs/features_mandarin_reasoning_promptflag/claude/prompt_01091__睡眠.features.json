@@ -1,0 +1,96 @@
+{
+  "story_title": "睡眠",
+  "prompt_id": 1091,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in close third person focused on Louis and never directly addresses the reader or audience with second-person framing or explicit apostrophe.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, events, tone, and approximate length, but it does not require direct address or prohibit it. The absence of fourth-wall breaking is therefore a writerly choice rather than a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear explicit allusions to outside texts, myths, brands, or named cultural artifacts that structure interpretation. References like the year 1987 and the Siberian railway function as backstory setting rather than allusive texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not call for references to external texts, myths, brands, or cultural artifacts. A low allusion density is not directly specified; it results from how the story was written."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by narration, description, memory, and Louis's reflective interiority. There are several short exchanges between Louis and Margaret, but quoted speech remains sparse and brief rather than balanced with or dominant over narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for description of Louis's fatigue, resignation, repeated ritual, and his wife's weakening grip on reality, which naturally encourages narration over dialogue, but it does not explicitly require sparse direct speech. The assigned ratio is thus not directly mandated."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits the old house, but meaningfully moves through several distinct spaces within it: bedroom, hallway/stairs, living room, kitchen, laundry room, and garage. The Siberian train memory is evocative but functions as recollection rather than a sustained present locale, so this is more than a single location but not many across a wider region.",
+      "prompt_driven": true,
+      "prompt_basis": "因为她听见楼下有幻影般的声响。路易害怕离开电热毯的温暖，害怕把自己沉入冰冷的屋子里；他宁愿继续漂浮在支离破碎的梦境和关于过去与严寒艰苦搏斗的鲜明记忆之间。请描写他深沉的疲惫与沉默的认命：他一遍又一遍地重复着查看空荡房间的仪式，用手电筒照亮寂静，然后回到妻子身边，而在这栋年久失修的老房子静止的空气里",
+      "prompt_reasoning": "The prompt explicitly situates the action in a house, with Louis repeatedly checking downstairs rooms and returning to his wife. That setup directly supports a small number of meaningful locales within one house rather than a single fixed spot or a broad geographic spread."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the nighttime investigation of the recurring sound, with minor secondary arcs involving Louis's memories of past hardship and the implied progression of Margaret's cognitive decline. These enrich the main thread but do not form multiple fully interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "他宁愿继续漂浮在支离破碎的梦境和关于过去与严寒艰苦搏斗的鲜明记忆之间。请描写他深沉的疲惫与沉默的认命：他一遍又一遍地重复着查看空荡房间的仪式，用手电筒照亮寂静，然后回到妻子身边，而在这栋年久失修的老房子静止的空气里，她对现实的把握似乎正变得越来越脆弱。",
+      "prompt_reasoning": "The prompt directly provides the main plot and also explicitly introduces at least one secondary thread: memories of past struggles with cold, along with the wife's increasingly fragile grasp on reality. That setup directly yields one or two minor subplots rather than no subplot material at all."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats Louis with quiet admiration, emphasizing his endurance, tenderness, and repeated acts of care as morally dignified rather than flawed, compromised, or antiheroic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames Louis through fatigue, resignation, and repeated care for his wife, which may encourage sympathy, but it does not explicitly require an affirmative or heroic moral stance. The narrative's evaluative treatment remains a choice beyond the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main action unfolds mostly in a continuous single night, but the narrative repeatedly shifts into memories and longer retrospective summaries (1987 Siberia, buying and aging in the house, repeated prior nights, thoughts of tomorrow). These are noticeable disruptions of strict chronology, though not extreme or structurally fragmented.",
+      "prompt_driven": true,
+      "prompt_basis": "他宁愿继续漂浮在支离破碎的梦境和关于过去与严寒艰苦搏斗的鲜明记忆之间。",
+      "prompt_reasoning": "The prompt explicitly instructs the story to move between the present nighttime ritual and fragmented dreams plus vivid memories of past hardship. That directly entails noticeable temporal shifts away from a strictly continuous present-tense chronology."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed mainly through physical sensation and metaphor: Louis's waking is described as drifting underwater, cold biting his feet, heat seeping into his bones, and emotional states are framed through floating, thawing, and winter imagery. While some feelings are inferable from behavior, the dominant mode is embodied, metaphorical rendering rather than direct labels.",
+      "prompt_driven": true,
+      "prompt_basis": "路易害怕离开电热毯的温暖，害怕把自己沉入冰冷的屋子里；他宁愿继续漂浮在支离破碎的梦境和关于过去与严寒艰苦搏斗的鲜明记忆之间。请描写他深沉的疲惫与沉默的认命",
+      "prompt_reasoning": "The prompt explicitly emphasizes bodily warmth and cold, drifting, sinking, still air, and asks for Louis's deep fatigue and silent resignation. This directly encourages emotions to be rendered through physical sensation and metaphor rather than through abstract labels alone."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

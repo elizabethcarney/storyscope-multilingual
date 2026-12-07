@@ -1,0 +1,96 @@
+{
+  "story_title": "To Room Nineteen",
+  "prompt_id": 1117,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly composed of narrated exposition, summary, and interior description. Direct quoted speech appears at key moments—especially with Matthew, Janet, and a few family exchanges—but it occupies a small minority of the text rather than balancing or dominating the narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, characters, settings, and themes, but it does not require a mostly narrated style or restrict the amount of quoted speech. A low-dialogue proportion is therefore a writing choice rather than a direct consequence of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never uses second-person address to speak to the reader as reader or audience. It is reflective and essayistic at times, but phrases like 'one' are generalizing rather than direct address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or forbids it. The absence of fourth-wall breaking is not directly specified by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage repeatedly invokes external cultural and literary references that materially shape interpretation: Oxford, Bloomsbury, Virginia Woolf, Simone de Beauvoir, and the explicit framing in relation to Doris Lessing's 'To Room Nineteen.' These are not just incidental mentions; they help define the story's intellectual register and thematic concerns, though the prose is not so saturated with allusion that it fully depends on outside references.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names Susan Rawlings, Matthew, Richmond, Paddington, Fred's Hotel, and Number 19, which strongly evokes Doris Lessing's 'To Room Nineteen,' but it does not explicitly require additional allusions such as Virginia Woolf or Simone de Beauvoir. A high allusion density reflects the writer's interpretive approach, not a direct prompt requirement."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of recurring places: the Rawlingses' house and garden in Richmond, Fred's Hotel/Room 19 in Paddington, and to a lesser extent broader London spaces tied to transit and outings. Other places like Oxford, Bloomsbury, Hampstead, Guildford, and Edinburgh are mentioned only in backstory rather than inhabited in the present action.",
+      "prompt_driven": true,
+      "prompt_basis": "Susan Rawlings, a woman living in a big white gardened house in Richmond with her intelligent husband Matthew and their four children, who feels a profound, unexplainable emptiness beneath the surface of her perfectly planned life. Explore Susan's desperate quest for absolute solitude, leading her to seek refuge in a dingy rented room, Number 19, in Fred's Hotel in Paddington",
+      "prompt_reasoning": "The prompt explicitly requires at least two meaningful physical locales: Susan's house in Richmond and Number 19 in Fred's Hotel in Paddington. That directly supports a story inhabiting two to four locales rather than a single-location story."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is strongly centered on Susan’s loss and recovery of self. Secondary material exists—her conversations with Matthew, the lie about freelance work, and the shift back toward paid publishing work—but these function as minor supporting arcs rather than multiple equally weighted interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives a central plot arc—Susan's emptiness and quest for solitude—but does not specify whether there should be minor subplots, no subplots, or many interwoven arcs. The assigned level of subplot density is therefore not directly prompt-driven."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is deeply sympathetic to Susan and validates her need for solitude and selfhood, but it also treats her deception and withdrawal as morally costly and painful for others. It neither frames her as purely heroic nor condemns her as fatally flawed.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt frames Susan sympathetically through her emptiness and quest for selfhood, it does not prescribe the story's final moral stance toward her as ambivalent, heroic, critical, or antiheroic. That evaluative balance is a writerly choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration repeatedly names emotions and inner states directly—e.g., hollowness, grief, joy, guilt, despair, relief, tenderness, sorrow—rather than relying mainly on gesture alone, bodily metaphor, or sustained ambiguity.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to 'explore' Susan's inner emptiness and quest, which encourages attention to psychology, but it does not require emotions to be conveyed through explicit labels rather than metaphor, action, or ambiguity. The mode of emotional expression is not directly specified."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is not told in strict scene-by-scene chronology: it repeatedly moves across years, seasons, ages, remembered moments, and later reflections ('back in 1956,' births across 1957–1962, 'January again,' 'the second January since she had found the room'). However, these shifts remain intelligible and broadly progressive rather than radically fragmented, so the disruption is high but not maximal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not instruct the writer to use flashbacks, time jumps, or a non-linear chronology. Chronological discontinuity at the assigned level comes from narrative structuring choices beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

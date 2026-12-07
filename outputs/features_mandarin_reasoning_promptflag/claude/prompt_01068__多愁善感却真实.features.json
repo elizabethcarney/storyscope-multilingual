@@ -1,0 +1,96 @@
+{
+  "story_title": "多愁善感却真实",
+  "prompt_id": 1068,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits the Cornwall holiday villa and its immediate surroundings in Rafiel, with a secondary meaningful locale in London. There are also brief excursions to nearby places like Penzance and village paths, but these remain within a small set of locations rather than many regions.",
+      "prompt_driven": true,
+      "prompt_basis": "写一个短篇故事，其中康伯太太在康沃尔的拉菲尔度假时，遇到了那只古怪的流浪狗拉格斯",
+      "prompt_reasoning": "The prompt explicitly fixes the story in Cornwall during Mrs. Comber's holiday in Rafiel, and it centers her encounter with the stray dog there. That directly supports a small set of locales rather than a wide geographic spread, making the assigned location scope mainly prompt-driven."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and introspective, and although characters speak to each other and to the dog, neither the narrator nor any character addresses the reader or audience directly.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt specifies narration that addresses the reader or forbids it. The absence of fourth-wall breaking is a stylistic choice by the writer, not something directly required by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several clear cultural and literary allusions—Jane Rhys's Wide Sargasso Sea, Robert Louis Stevenson's Treasure Island, Mary Oliver's poem about wild geese, The Times, Victorian ivory chess pieces, and geographic references like Cornwall, Penzance, London, Bristol, and the Scottish Highlands. These enrich characterization and mood but do not dominate the prose or require external knowledge to function.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for literary, historical, geographic, or cultural allusions beyond naming Cornwall, Rafiel, and the characters. A density level of several allusions comes from the writer's stylistic choices, not from the prompt itself."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by narration, reflection, and descriptive passages, with direct speech appearing regularly but in short exchanges. Dialogue matters for characterization, yet it occupies a relatively small proportion of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for emotional development and relational change, but it does not specify how much dialogue versus narration the story should contain. The low-dialogue balance is therefore a compositional choice rather than a direct consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Margaret’s emotional awakening through her encounters with Rags and its effect on her marriage. Secondary material exists—Freddy’s subtle shift and the folklore/mystery of wandering dogs—but these remain minor supporting arcs rather than multiple fully interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "请描写康伯太太的情感历程：她与拉格斯之间的羁绊如何挑战她长期以来的孤独，并促使她对自己生活中令人窒息的期待作出一场静默的反抗。",
+      "prompt_reasoning": "The prompt strongly centers a single main arc: Mrs. Comber's bond with Rags, her loneliness, and her silent resistance to suffocating expectations. It does not call for multiple side plots, so having only one or two minor subplots is mainly a consequence of the prompt's tightly focused premise."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is sympathetic toward Margaret and validates her loneliness and self-recovery, but it does not frame her as purely heroic nor condemn her as tragically flawed. Her secrecy, emotional withdrawal, and uncertain marital future are treated with nuance, producing a morally mixed but compassionate stance.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames Mrs. Comber sympathetically as lonely, constrained, and denied care by her rigid husband, which pushes toward compassion for her. But it does not explicitly require an ambivalent or morally mixed stance rather than a fully affirmative one. That tonal nuance is the writer's choice."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving day by day through the vacation and immediate return home. There are some modest temporal disruptions through retrospective memories and summary references to the marriage's past, but these are brief and clearly framed, so they do not strongly disrupt overall linear flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about a holiday encounter and resulting emotional journey, which naturally favors a straightforward progression, but it does not explicitly specify chronology or time-jumping. The low discontinuity level is thus not directly required by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often conveys emotion through physical sensations and metaphorical descriptions: Margaret feels something move in her chest, weight rising to her throat, sourness in her eyes, and an inner tension loosening like a string. Although some emotions are named, the dominant mode is bodily and metaphorical rather than direct labels or action-only cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly asks to depict Mrs. Comber's emotional journey and inner resistance, but it does not dictate that emotions be conveyed primarily through bodily sensations and metaphor. That expressive mode is a stylistic decision by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

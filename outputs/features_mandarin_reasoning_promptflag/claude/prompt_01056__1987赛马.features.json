@@ -1,0 +1,96 @@
+{
+  "story_title": "1987，赛马",
+  "prompt_id": 1056,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story uses third-person narration focused on Andrew and never directly addresses the reader or audience with second-person appeals or explicit audience cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies Andrew's point of view but does not require or forbid direct address to the reader. A story from Andrew's perspective could still break the fourth wall or not, so this value is a writerly choice rather than a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial direct quoted speech throughout nearly every section, especially between Andrew, David, and Therese, but it is equally sustained by descriptive narration, scene-setting, and Andrew’s reflective observations. Dialogue is prominent but does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about a father-son outing, their tension, David trying to impress Therese, and a climactic act of quiet resistance, but it does not specify how much of the text should be dialogue versus narration. The assigned balance is therefore not directly dictated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of connected places: the drive from home through Chicago, the racetrack and its internal areas (stands, parking lot, concession zones), and the return drive/homeward route. Other places like the mother's home are mentioned but not directly inhabited in scene.",
+      "prompt_driven": true,
+      "prompt_basis": "1987年，他陪同父亲戴维每两个月前往一次奥克隆赛马场，观察父亲的一举一动。",
+      "prompt_reasoning": "The prompt directly anchors the story in recurring trips to Oaklawn Racetrack in 1987 and includes accompanying circumstances that naturally imply a small number of locales around that outing. Because it specifically centers the action on traveling with David to the racetrack and observing him there, a limited location scope is mainly prompt-driven."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a few minor explicit cultural references—such as I-90, WBBM, Chicago/Evanston, Oreo, Volvo, and Coca-Cola. These references help situate the setting realistically, but they do not create a heavily allusive texture or rely on external cultural knowledge to shape the story.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives a time period, characters, and setting, but it does not ask for cultural references, brand names, or external allusions. The low density of allusion comes from the author's execution, not a direct instruction."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the father-son day at the racetrack and the father's effort to connect with Therese. Secondary arcs include Andrew's reflective processing of his parents' separation and David's tentative emotional shift toward authenticity, but these remain limited rather than forming a large ensemble or many interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a central situation and a few required elements within it: the father-son relationship, David impressing Therese, the search for persimmons, and Andrew's quiet rebellion. It does not require separate secondary plotlines as such, so the degree of subplotting is not directly specified."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats David with sympathy but not simple heroization: he is shown performing, concealing, and emotionally awkward, yet also vulnerable, earnest, and capable of growth. The ending affirms his humanity without fully idealizing him.",
+      "prompt_driven": true,
+      "prompt_basis": "探讨他们之间微妙的紧张关系：戴维试图给一位前模特特蕾丝留下深刻印象，同时又拼命寻找柿子，借此揭示他隐藏的焦虑，以及他们这段关系中表演性的本质。故事应以安德鲁一次安静的反抗行为达到高潮，这一举动迫使戴维直面自己精心构建的世界其实有多么脆弱。",
+      "prompt_reasoning": "The prompt asks the story to explore subtle tension, hidden anxiety, performative relationships, and a fragile constructed world. That framing strongly steers the protagonist away from simple heroism or villainy and toward a mixed moral presentation. The assigned ambivalence is therefore mainly driven by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear over the course of a single day at the racetrack, with only mild temporal disruptions through brief retrospection and background summaries (e.g., first visit at age five, the past six months, a prior May conversation, the previous weekend, and a memory from two years earlier). These do not sharply fracture chronology, so temporal jumping is present but limited.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt describes a recurring outing pattern and a specific story arc culminating in a climactic act, but it does not prescribe the amount of flashback or time-jumping. Mild chronological discontinuity is a narrative choice, not a direct requirement."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through physical sensations and figurative description: tension 'tightens like a rubber band,' feelings sit 'in his chest,' silence has different textures, and smiles/emotional states are rendered through metaphor and bodily detail rather than direct labels alone.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt calls for hidden anxiety, subtle tension, and performative dynamics, it does not specify that emotions must be conveyed through bodily sensation and metaphor rather than labels or action-only cues. That dominant expressive mode is an authorial stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ಅಮೆಚ್ಯುರ್ಸ್",
+  "prompt_id": 1123,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and never speaks to the reader as 'you' or addresses an audience directly; dialogue is only between characters within the story world."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is predominantly narrated through descriptive and reflective prose, with dialogue appearing at key moments only. Quoted speech is clearly present throughout, but it does not approach a balanced share of the text."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural/place references—mainly Prague locations, Charles Bridge, Adidas, and a few city names. These help situate the story but do not create a strongly allusive texture or rely on external knowledge."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story meaningfully inhabits several locales within the Prague/Czech regional setting: the greenhouse, a cafe in the past, the staff room, the police station, Huk's apartment in Smichov, and surrounding Prague spaces. Other cities like Brno and Olomouc are mentioned but not directly inhabited as present settings, so it is more than 2–4 locales but not fully multi-regional."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—fear, satisfaction, anger, calmness, and love—rather than relying mainly on bodily metaphor, action-only cues, or sustained suppression."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Huk’s undercover operation and morally complicated bond with Suong. Secondary material exists—Emil’s planned robbery and the procedural question of Suong’s legal fate—but these function as minor arcs supporting the central thread rather than forming multiple fully interwoven ensemble subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative presents Huk sympathetically and emphasizes his human choice to protect Suong, but it also foregrounds his deception, compromised reporting, and abuse of professional boundaries. He is neither framed as purely heroic nor chiefly condemned by tragic flaw; the ending preserves moral ambiguity."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly linear in its main action, but it includes clear retrospective jumps to events six months earlier, the first meeting, prior reports, and then forward markers such as 'three days later' and 'one week later.' These shifts are noticeable yet not highly disorienting, so the disruption of chronological flow is moderate."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

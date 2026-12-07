@@ -1,0 +1,96 @@
+{
+  "story_title": "狼牙泉营地",
+  "prompt_id": 1124,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly first-person narration and reflective description, with only a few short quoted exchanges and rules spoken aloud. Dialogue appears intermittently but does not approach a balanced share of the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story from an unnamed narrator's perspective and emphasizes exploration of setting, backstory, and intention, but it does not specify how much direct quoted speech should appear. A mostly narrated style is a writer choice, not a direct prompt requirement."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Although the narrator repeatedly uses second person ('you'), this is addressed to an in-story child rather than to the reader or audience as reader/audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies that the story should be written 'from the perspective of an unnamed narrator' about their child and the camp; it does not ask for direct address to the reader. The absence of fourth-wall breaking therefore follows from the writer's execution rather than an explicit prompt instruction."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of recurring places: the narrator’s home/driveway and kitchen in the present, the Wolf Fang Spring camp as the main remembered setting, and notable sub-sites within the camp such as Axe-Handle Trail and the crater. These are more than one location but still not many across broad regions.",
+      "prompt_driven": true,
+      "prompt_basis": "他们的孩子被送往狼牙泉营地，那是一个废弃而荒凉的地方，长着高耸入云的树木，有危险的斧柄小径，还有一个神秘的禁入陨坑。",
+      "prompt_reasoning": "The prompt explicitly supplies the main setting and several distinct sublocations within it: the camp, the axe-handle trail, and the forbidden crater, while also framing a parent sending a child there. That naturally constrains the story to a small number of meaningful locales rather than a wide geographic spread."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage relies on its own invented mythos rather than explicit references to external texts, myths, historical events, brands, or named cultural artifacts. Mentions like '1987' or '1940s regional history' are contextual, not allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt builds an original fictional setting and does not request references to external texts, myths, brands, or historical materials. But having no allusions is still not directly required; the writer could have added some. So this value is not prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narration repeatedly moves between the present moment of sending the child away, the narrator's childhood in 1987, earlier records from 1962 and the 1940s, later adult research, Bruno's final years, and the current waiting scene. These shifts are frequent and clearly non-linear, though still understandable rather than maximally fragmented.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者被自己在营地里的黑暗过往所纠缠，其中包括失去的一根手指，以及狼牙泉那段令人不安的历史，向孩子提供令人毛骨悚然、语焉不详的建议。探究叙述者把孩子送到这个诡异之地的真正意图——他们称孩子为自己的“先发制人之击”和“拓荒者”——以及在那些有人消失的幽深树林里，这孩子可能会遭遇怎样的命运。",
+      "prompt_reasoning": "The prompt explicitly asks the story to explore the narrator's dark past at the camp, the camp's unsettling history, the narrator's current act of sending the child there, and the child's possible fate. That setup strongly requires movement between present, past, and speculative future, making substantial chronological shifting a direct consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the narrator sending the child to Wolf Fang Spring and framing that act. Secondary material includes the narrator’s own childhood experience at the camp and the archival/history thread about past disappearances, but these function as supporting backstory rather than multiple equally developed interwoven arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者被自己在营地里的黑暗过往所纠缠，其中包括失去的一根手指，以及狼牙泉那段令人不安的历史，向孩子提供令人毛骨悚然、语焉不详的建议。探究叙述者把孩子送到这个诡异之地的真正意图——他们称孩子为自己的“先发制人之击”和“拓荒者”——以及在那些有人消失的幽深树林里，这孩子可能会遭遇怎样的命运。",
+      "prompt_reasoning": "The prompt centers one main action—sending the child to the camp—while also explicitly requiring supporting material about the narrator's dark past, the camp's history, and the child's possible fate. That structure directly encourages a main plot with one or two secondary strands rather than no subplot at all or a sprawling ensemble."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is centered on a parent who knowingly sends a child into danger out of love, belief, and obsession. The text does not present this as straightforwardly heroic or purely condemnatory; instead it combines tenderness, rationalization, dread, and cruelty, producing a morally mixed final stance.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者被自己在营地里的黑暗过往所纠缠，其中包括失去的一根手指，以及狼牙泉那段令人不安的历史，向孩子提供令人毛骨悚然、语焉不详的建议。探究叙述者把孩子送到这个诡异之地的真正意图——他们称孩子为自己的“先发制人之击”和“拓荒者”——以及在那些有人消失的幽深树林里，这孩子可能会遭遇怎样的命运。",
+      "prompt_reasoning": "The prompt itself frames the narrator in morally conflicted terms: a parent haunted by a dark past, giving eerie advice, and sending their child into a dangerous, uncanny place for obscure motives. This directly supports an ambivalent or morally mixed stance rather than a clearly heroic one."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narrator directly names emotions and affective states repeatedly, such as love, worry, fearlessness versus curiosity, and later identifies Bruno's expression as 'recognition.' Although the story also uses imagery and behavior, emotions are most often conveyed through explicit labeling.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies eerie tone, dark past, and unsettling advice, but it does not dictate whether emotions must be conveyed through explicit labels, bodily imagery, action, or ambiguity. That dominant expressive mode is a stylistic choice by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

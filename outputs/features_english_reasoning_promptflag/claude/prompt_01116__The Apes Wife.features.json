@@ -1,0 +1,96 @@
+{
+  "story_title": "The Ape's Wife",
+  "prompt_id": 1116,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly composed of narration, reflection, and description, with only occasional stretches of direct quoted speech from Ann, the guard, Denham, and remembered exchanges with Jack. Dialogue is clearly present but not frequent enough to balance or dominate the narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, settings, and psychological focus, but it does not require a mostly narrative style or restrict the amount of dialogue. A writer could fulfill it with much more or much less quoted speech."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never addresses 'the reader' or 'audience' in a direct second-person rhetorical way. Although Ann speaks to in-story audiences and to other characters, the text itself does not directly address the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or forbids it. The absence of fourth-wall breaking is therefore a stylistic choice rather than a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage repeatedly invokes explicit cultural and historical references that shape the reader's frame: King Kong/Kong, Skull Island, the Empire State Building, biplanes, New York, the Depression, Macy's, museums, mummies, and the Venture. These allusions are frequent and structurally important, but the prose does not rely on a dense web of outside references beyond the central Kong mythos.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where Ann Darrow, the \"Ape's Wife,\" finds her reality fractured, cycling endlessly through traumatic memories and different versions of her life after the ape's death. From her jungle aerie high on Skull Island, to a desolate alcove in a New York City museum, and finally to a squalid sideshow tent, she grapples with the truth of her past, the loss of Jack Driscoll, and the identity the world has forced upon her.",
+      "prompt_reasoning": "The prompt explicitly names Ann Darrow, the 'Ape's Wife,' Skull Island, New York City, Jack Driscoll, and the ape's death, all of which naturally produce frequent references to the King Kong mythos and related iconic settings. That makes a high allusion density directly prompt-driven."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story meaningfully inhabits several recurring locales—Skull Island (aerie, jungle, village context), a New York museum alcove, theaters/sideshow tents, streets/lobby/Empire State memories, and ship references. These are multiple distinct places, but the narrative is not primarily spread across multiple national regions in an active present-tense travel sense; it cycles among many sites centered on Skull Island and New York rather than a broad international itinerary.",
+      "prompt_driven": true,
+      "prompt_basis": "From her jungle aerie high on Skull Island, to a desolate alcove in a New York City museum, and finally to a squalid sideshow tent",
+      "prompt_reasoning": "The prompt directly requires multiple distinct locales by specifying a movement 'from' Skull Island 'to' a New York City museum and 'finally' to a sideshow tent. That directly drives a story with several meaningful locations rather than a single setting."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Ann’s fractured identity and effort to reclaim her own story. Secondary arcs include her unresolved relationship with Jack and her conflict with Denham/the exploitative sideshow machinery, but these remain subordinate rather than forming a broad ensemble or many interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives a central conflict and mentions several thematic elements, but it does not determine how many subplots the writer must develop. Having one or two minor secondary arcs is a compositional choice."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is deeply sympathetic to Ann and validates her survival and self-assertion, but it does not frame her as straightforwardly heroic or wholly exemplary. She is traumatized, uncertain, and morally complex in her attachments and choices, so the final stance is compassionate yet mixed rather than purely affirmative.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore Ann's traumatic fractured reality and struggle with identity, which encourages sympathy and complexity, but it does not explicitly require an ambivalent moral stance rather than a heroic or purely tragic one. The exact evaluative posture remains the writer's choice."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly and sharply shifts among Skull Island, the museum, the sideshow, remembered New York, and uncertain reconstructed scenes, often without stable transitions. These temporal jumps are central to the story’s structure and strongly disrupt straightforward chronology.",
+      "prompt_driven": true,
+      "prompt_basis": "finds her reality fractured, cycling endlessly through traumatic memories and different versions of her life after the ape's death... Explore her desperate struggle to distinguish between delusion and the grim realities of her present, as she confronts the endless, shifting possibilities of her tragedy.",
+      "prompt_reasoning": "The prompt explicitly requires fractured reality, endless cycling through traumatic memories, and different versions of her life, all of which directly imply strong chronological disruption and repeated temporal jumps."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—fear, grief, terror, tenderness, pity, envy, horror, concern, love, and sorrow—rather than relying mainly on bodily metaphor or action alone.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt emphasizes trauma, loss, desperation, and grim reality, but it does not require emotions to be conveyed through explicit labels rather than embodiment, action, or ambiguity. That mode of emotional expression is a writing choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

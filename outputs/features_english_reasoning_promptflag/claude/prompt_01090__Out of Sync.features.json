@@ -1,0 +1,96 @@
+{
+  "story_title": "Out of Sync",
+  "prompt_id": 1090,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses the audience multiple times, e.g. 'I should explain...' and especially 'I need to tell you about Director Osei,' which explicitly frames the narration toward a reader/listener.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a narrator and subject matter but does not require direct address to the reader or any fourth-wall-breaking narration. Phrases like 'I should explain' are a stylistic choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by first-person narration, exposition, and reflection, with several quoted exchanges between the narrator and Harun and one scene with Osei. Dialogue is clearly present and important, but it occupies a minority of the total text rather than forming a balanced or dominant share.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story exploring a secret relationship and political tensions, but it does not prescribe how much direct dialogue versus narration should appear. The assigned dialogue proportion is therefore a compositional choice by the writer."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small cluster of recurring places within one settlement area: the narrator's room above Andaman Bay, the Listening Shelf by the bay, and the administrative hub/settlement spaces. Other places like Earth, the poles, or Khond territory are discussed but not directly inhabited as active scene settings.",
+      "prompt_driven": true,
+      "prompt_basis": "a human living in Andaman Bay",
+      "prompt_reasoning": "The prompt fixes the overall setting in Andaman Bay and mentions an alien settlement, which directly constrains the story to a small geographic scope rather than many regions or worlds. That supports a limited number of meaningful locales."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only one clear explicit cultural/literary allusion: Harun al-Rashid, identified as 'the great caliph of the old stories.' There are also minor references to Earth/history in general, but external allusion is not a dominant organizing texture of the prose.",
+      "prompt_driven": true,
+      "prompt_basis": "Harun al-Rashid",
+      "prompt_reasoning": "The prompt explicitly names Harun al-Rashid, a figure with strong cultural-literary associations, so at least some allusive texture is directly supplied by the prompt. The low-but-present allusion density follows from that named reference."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Cassie’s discovery, her death, and the narrator’s decision to reveal the truth. Interwoven but secondary are the narrator’s intimate relationship with Harun and the political/ethical conflict over the geothermal survey and colonial-Khond relations; these enrich but do not create a large ensemble structure.",
+      "prompt_driven": true,
+      "prompt_basis": "maintains a secret, intimate relationship with Harun al-Rashid, a translucent Demi whose touch and unique nature allow her to transcend the mundane worries of their alien settlement. Explore how their hidden connection navigates the rising tension between humans, the Khond, and the elusive Ah-Devasi aurora beings, especially after Cassie Papandreou's tragic fate hints at deeper, unacknowledged truths about their planet.",
+      "prompt_reasoning": "The prompt requires not just the central intimate relationship but also tensions among humans, the Khond, and the Ah-Devasi, plus Cassie Papandreou's tragic fate and deeper planetary truths. Those elements naturally create at least one or two secondary plot lines around the main narrative."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately validates the protagonist’s choice to publish Cassie’s findings despite personal and political risk. Although the protagonist faces ambiguity and cost, the ending frames this as a morally serious, courageous act that opens dialogue and reform rather than condemning or undercutting the protagonist.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up a situation and themes but does not require the protagonist to be framed heroically rather than tragically, ambivalently, or critically. The affirmative moral stance is the writer's interpretive choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly anchored in a readable present line around Cassie's death and its aftermath, but it repeatedly moves backward to earlier years (arrival history, Cassie's research, the start of the Harun relationship) and forward to an epilogue fourteen months later. These shifts are clear and manageable rather than radically disorienting, so the disruption to chronology is moderate.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes present conflict, a prior tragic fate, and hidden truths, which may invite backstory, but it does not require a moderately discontinuous chronology or any specific time-jumping structure. That level of temporal movement is a narrative choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through physicalized, metaphorical description: Harun’s light dims like dreaded recognition, the narrator feels knots loosening, grief is rendered through color shifts and bodily states, and understanding appears as sensations rather than direct labels. Explicit labels exist, but the dominant mode is embodied and metaphorical.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mentions intimacy, tension, and tragedy, but it does not dictate that emotions be conveyed primarily through embodied sensations and metaphors rather than explicit labels or behavioral cues. This is a stylistic decision by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

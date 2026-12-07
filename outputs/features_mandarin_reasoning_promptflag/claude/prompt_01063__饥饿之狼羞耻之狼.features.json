@@ -1,0 +1,96 @@
+{
+  "story_title": "饥饿之狼，羞耻之狼",
+  "prompt_id": 1063,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage does not rely on explicit references to external texts, myths, historical events, brands, or recognizable cultural artifacts. Its imagery and worldbuilding are internally generated, so allusive density is effectively absent.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies an original fantasy setup with named places and customs, but it does not require or supply external references, myths, brands, or cultural artifacts. A lack of allusions is therefore not directly dictated by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and never speaks to the reader as 'you' in an audience-addressing sense; dialogue is only between characters within the story world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for direct address to the reader or any metafictional device. The absence of fourth-wall breaking is not a specific consequence of the prompt; it is simply a default stylistic choice."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a few distinct places: the snowy wilderness/forest, the city of Vicks Tracilia, and specific city interiors such as the inn and the hidden winding door area. This is more than a single location but not a large regional or international spread.",
+      "prompt_driven": true,
+      "prompt_basis": "写一个短篇故事，讲述一只孤狼在他那覆盖着冰雪的森林中因饥饿而虚弱，跟随钟狼卢珀·基夫里安前往闪闪发光的维克斯·特拉西利亚城。探索这只狼如何与这座城市奇特的习俗周旋，从以油代替猎物进食，到钟族必须秘密给自己的主发条倒回的隐秘羞耻之屋",
+      "prompt_reasoning": "The prompt explicitly requires at least the snow-covered forest, the journey with Lupo Kivrian, and the shining city of Vicks Tracilia, plus the city's secret rewinding house custom. That directly creates a story spanning a small number of distinct locales rather than a single place or many regions."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is primarily narrated through descriptive and reflective prose, with occasional short stretches of direct quoted speech. Dialogue matters structurally, but it occupies a relatively small proportion of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue the story should contain. It asks for a short story exploring customs and identity, but the low dialogue proportion is a writerly execution choice rather than a direct requirement."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single main arc about the starving lone wolf entering the clockwork city and deciding whether to remain within its false perfection. A minor secondary thread concerns Luper and the hidden rewinding system, which deepens the central conflict but does not expand into multiple distinct subplot lines.",
+      "prompt_driven": true,
+      "prompt_basis": "写一个短篇故事，讲述一只孤狼在他那覆盖着冰雪的森林中因饥饿而虚弱，跟随钟狼卢珀·基夫里安前往闪闪发光的维克斯·特拉西利亚城。探索这只狼如何与这座城市奇特的习俗周旋，从以油代替猎物进食，到钟族必须秘密给自己的主发条倒回的隐秘羞耻之屋，这一切都促使他质疑他们人工完美的真正代价，以及他自身的身份。",
+      "prompt_reasoning": "The prompt lays out one central arc: a starving lone wolf follows a clock wolf to a city, navigates its customs, and questions artificial perfection and identity. While the hidden rewinding-house element introduces a secondary thread, the prompt itself largely defines a single main plot with perhaps minor ancillary material."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative validates the protagonist’s choice to reject the city’s shame-driven perfection and reclaim authenticity, but it does not frame him as simply heroic. He remains driven by hunger, blood, and animal need; the ending affirms his truthfulness rather than elevating him into a pure moral ideal.",
+      "prompt_driven": true,
+      "prompt_basis": "这一切都促使他质疑他们人工完美的真正代价，以及他自身的身份。",
+      "prompt_reasoning": "The prompt requires the wolf to question the true cost of artificial perfection and his own identity, which strongly pushes the story away from a simple heroic framing and toward a mixed or questioning moral stance. That ambivalence is substantially built into the prompt's thematic design."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story most often names emotions and evaluative inner states directly, such as hunger, anger, shame, and satisfaction, while also explicitly framing the wolf's reflections on what feels true or false. Although there are behavioral and mechanical cues, direct emotional labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives emotional and thematic material such as hunger, shame, and identity questioning, but it does not require that emotions be conveyed through explicit labels rather than imagery, action, or ambiguity. That mode of expression is a stylistic choice."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear: collapse in the snow, rescue, life in the city, discovery, reflection, departure. There are only minor retrospective references to earlier hunting life and compressed transitions such as 'slowly' and 'that night/the next morning,' so chronological flow is only mildly disrupted.",
+      "prompt_driven": true,
+      "prompt_basis": "讲述一只孤狼在他那覆盖着冰雪的森林中因饥饿而虚弱，跟随钟狼卢珀·基夫里安前往闪闪发光的维克斯·特拉西利亚城。探索这只狼如何与这座城市奇特的习俗周旋",
+      "prompt_reasoning": "The prompt presents a naturally sequential scenario: weakness in the forest, following Lupo, arriving in the city, encountering customs, and questioning their cost. This directly supports a mostly linear chronology with only limited discontinuity."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

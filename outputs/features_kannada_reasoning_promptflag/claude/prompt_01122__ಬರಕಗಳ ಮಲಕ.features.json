@@ -1,0 +1,96 @@
+{
+  "story_title": "ಬಿರುಕುಗಳ ಮೂಲಕ",
+  "prompt_id": 1122,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never directly addresses the reader or audience with second-person rhetorical framing; characters speak only to each other.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies Emma's point of view, but it does not require or forbid direct address to the reader. A story from a character's perspective could still break the fourth wall or not, so this value is a writerly choice rather than a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial direct speech between Emma, Prentis, Adrian, and the taxi driver, but it is equally driven by descriptive narration, scene-setting, and Emma's reflective thought. Dialogue is important and recurring, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up a meeting between Emma and Prentis and her confrontation with his condition, which makes some dialogue likely, but it does not specify how much of the story should be in direct speech versus narration. The assigned proportion is therefore not directly dictated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of linked places: the train journey, Newcastle Central Station/taxi approach through Jesmond, and primarily Prentiss's house (including several rooms). These are more than a single location, but not many dispersed settings.",
+      "prompt_driven": true,
+      "prompt_basis": "ನ್ಯೂಕ್ಯಾಸಲ್‌ಗೆ ಹೊರಡುತ್ತಿರುವ ರೈಲಿನಲ್ಲಿ ಇರುವ ಎಮ್ಮಾ ಎಂಬ ಮಹಿಳೆಯ ದೃಷ್ಟಿಕೋಣದಿಂದ ... ದೂರವಾಗಿರುವ ತನ್ನ ಮಾಜಿ ಪ್ರೇಮಿ ಪ್ರೆಂಟಿಸ್ ಅನ್ನು ಭೇಟಿಯಾಗಲು ... ಜೆಸ್‌ಮಂಡ್‌ನಲ್ಲಿರುವ ಅವನ ಹಾಳಾಗುತ್ತಿರುವ ಮನೆಯಲ್ಲಿಗೆ ಎಮ್ಮಾ",
+      "prompt_reasoning": "The prompt explicitly requires multiple physical settings: the train to Newcastle and Prentis's house in Jesmond, with the meeting unfolding across that movement. That directly supports a story inhabiting two to four locales rather than a single location."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a few minor explicit cultural references—e.g., York, Newcastle, Victorian/Edwardian architecture, Beethoven's Seventh Symphony, and Italian sweet/pasta—but these do not create a strongly allusive texture or depend on outside knowledge.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names places and characters, but it does not call for explicit references to external texts, myths, brands, or cultural artifacts. The low allusion density is therefore not directly caused by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Emma visiting Prentis and deciding how to respond to his apparent breakdown or possible supernatural threat. Secondary material includes their past relationship and the tension with Adrian over responsibility for Prentis, but these remain minor supporting arcs rather than multiple fully interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives a central plot involving Emma traveling to meet Prentis, confronting his decline, and wrestling with attraction and fear. It does not require any particular number of subplots; minor secondary arcs are the writer's way of elaborating the premise."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Emma sympathetically and validates her compassion, but it does not frame her as purely heroic; she is uncertain, conflicted, and morally torn between skepticism, care, self-protection, and lingering attachment. The ending preserves ambiguity rather than delivering a triumphant or condemning judgment.",
+      "prompt_driven": true,
+      "prompt_basis": "ಅವಳು ಇಚ್ಛೆಯಿಲ್ಲದೆ ಒಪ್ಪಿಕೊಳ್ಳುತ್ತಾಳೆ ... ಅವನ ಮೇಲಿನ ತನ್ನ ಉಳಿದಿರುವ ಆಕರ್ಷಣೆಯೊಂದಿಗೆ ಮತ್ತು 'ಬಿರುಕುಗಳ ಮೂಲಕ ಏನೋ ಬರುತ್ತಿದೆ' ಎಂಬ ಅವನ ಭ್ರಮೆಗಳು ನಿಜವಾಗಿರಬಹುದೆಂಬ ಭಯಾನಕ ಸಾಧ್ಯತೆಯೊಂದಿಗೆ ಹೋರಾಡಬೇಕು",
+      "prompt_reasoning": "The prompt explicitly frames Emma as conflicted and reluctant, torn between lingering attraction and fear about Prentis's possible delusions being real. That setup naturally drives a morally mixed or ambivalent stance rather than a clearly heroic or condemnatory one."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and mental states directly: Emma feels anxiety, fear, relief, shame, attraction, and care; Prentis shows joy and fear together, and Adrian's exhaustion is explicitly stated. Although bodily cues and behavior also appear, direct labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires strong emotional conflict and deterioration, but it does not specify the stylistic mode by which emotions must be conveyed. Whether emotions are named explicitly or shown indirectly is a narrative choice beyond the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot mostly proceeds in linear order over a train journey, arrival, one night, and the next day, but it includes several clear backward references and recollections: the message from three weeks earlier, Adrian's earlier withdrawal, delays before booking the ticket, memories from two years earlier, and the house purchase in the past. These temporal shifts are noticeable but not highly disruptive or structurally fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt implies a mostly forward-moving sequence—on the train, then at the house, then confronting Prentis—but it does not require flashbacks or temporal disruptions. The moderate amount of chronological discontinuity comes from how the writer chose to structure background and memory."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "And You Shall Know Her by the Trail of Dead",
+  "prompt_id": 1108,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is told in third person and never directly addresses the reader or audience with second-person appeals like 'reader' or equivalent framing.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, premise, themes, and approximate length, but it does not require or forbid direct address to the reader. A lack of fourth-wall breaking is therefore a stylistic choice by the writer rather than a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear explicit allusions to external texts, myths, historical events, brands, or named cultural artifacts. Terms like 'Labyrinth' and 'ghost' function as internal genre motifs rather than overt references shaping interpretation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for references to external texts, myths, brands, or cultural artifacts. The low allusion density reflects the writer's execution, not something explicitly specified by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains many extended conversations and quoted exchanges, but substantial space is also devoted to scene-setting, action, exposition, and Rhye-focused descriptive narration. Dialogue is prominent without dominating the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt dictates how much of the story should be in direct dialogue versus narration. A balanced mix is a compositional choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves across several meaningful locales—Rack's apartment, Castellan's facility area/van, the Labyrinth's multiple internal spaces, a coffee shop, Voss's lab, and Rhye's apartment—but all are centered in and around New Meridian rather than spanning multiple regions or worlds in equal physical-world terms.",
+      "prompt_driven": true,
+      "prompt_basis": "must enter a dangerous virtual reality system to retrieve her partner, Rack, after his physical body is destroyed by a mob boss. Explore Rhye's journey through this distorted digital landscape",
+      "prompt_reasoning": "The prompt requires Rhye to enter 'a dangerous virtual reality system' and to undergo a 'journey through this distorted digital landscape,' which directly implies more than one meaningful locale within a broader connected setting. That supports a story inhabiting many locations within one overarching region/system, though not necessarily multiple worlds in the fullest sense."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Rhye's mission to recover Rack from the Labyrinth. Secondary arcs exist but remain subordinate: bringing down Castellan through the evidence, and the post-rescue substrate/re-embodiment process. These support the main arc rather than forming a dense ensemble structure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt establishes a main rescue mission and thematic conflict, but it does not require any particular number of subplots. Having one or two minor secondary arcs is a writerly elaboration rather than a direct prompt consequence."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Although Rhye begins guarded and morally hard-edged, the narrative ultimately validates her choices and growth. She risks herself to save Rack, helps expose Castellan, changes toward a more principled ethic, and the ending frames her continued work as admirable rather than tragic or subversive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt calls Rhye 'a cynical cyborg mercenary' and asks the story to explore her loyalty and the cost of rescue, but it does not explicitly require an ultimately affirmative heroic stance toward her. That evaluative framing is determined by the story's execution."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly, such as relief, surprise, concern, skepticism, and trust, especially in descriptions of Rhye and Rack. While body cues and metaphoric atmosphere also appear, direct emotion labeling is the dominant way characters' feelings are conveyed.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to 'Explore Rhye's journey' and her grappling with loyalty and cost, which implies emotional content, but it does not specify that emotions must be conveyed primarily through explicit labels rather than action, metaphor, or ambiguity. This is a stylistic choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological from the murder investigation through the rescue, aftermath, and epilogue, but it includes several temporal disruptions: references to prior months of infiltration, past trauma, years-earlier backstory, and a seven-month-later epilogue. These shifts are clear and manageable rather than highly disorienting, so the level is moderate.",
+      "prompt_driven": true,
+      "prompt_basis": "fighting a past, more ruthless version of herself",
+      "prompt_reasoning": "The prompt requires present action plus confrontation with 'a past, more ruthless version of herself,' which directly introduces a past-versus-present structure and makes at least some temporal shifting or backstory integration likely. That supports a moderate degree of chronological discontinuity, though the exact level remains partly a craft choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

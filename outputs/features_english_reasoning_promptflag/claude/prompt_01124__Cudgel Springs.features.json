@@ -1,0 +1,96 @@
+{
+  "story_title": "Cudgel Springs",
+  "prompt_id": 1124,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator recounts events and occasionally comments on clarity or explanation, but never directly addresses a reader or audience as 'you' in the sense of speaking to the audience outside the story.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a first-person perspective from the unnamed narrator, but it does not specify whether the narrator should directly address the reader or break the fourth wall. So the absence of direct address is a writer choice, not dictated by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by first-person narration, reflection, and exposition, with several short quoted exchanges between the narrator and Petra and a few recalled lines from others. Dialogue is clearly present but occupies a relatively small proportion of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story exploring the narrator's intentions and dark history, which encourages substantial narration, but it does not require any particular amount of direct dialogue. The low dialogue proportion is therefore not directly prompt-specified."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear explicit allusions to external texts, myths, brands, or major cultural artifacts. References are internal to the story world (camp records, family history, the 1980s) rather than functioning as overt allusive texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt calls for references to external texts, myths, brands, history, or cultural artifacts. The lack of allusions is not directly caused by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of connected places: the narrator's home/kitchen and yard, the drive/highway past the reservoir, and Camp Cudgel Springs itself (including its cabins, trails, woods, and crater). These are distinct locales, but all remain within one regional setting rather than expanding into many regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "their child is sent to Camp Cudgel Springs, an abandoned, desolate place filled with towering trees, the dangerous Hatchet Trail, and a mysterious off-limits crater",
+      "prompt_reasoning": "The prompt explicitly centers the story on Camp Cudgel Springs and specifies notable camp locales such as the Hatchet Trail, the crater, and the deep woods. That strongly constrains the story to a small number of connected locations rather than a broad geographic range, supporting the assigned limited location scope."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The narrator rarely names emotions directly; instead, feelings are mostly inferred through actions, observations, pauses, tone, and choices—such as Petra watching the narrator's face, nodding silently, or the narrator calmly describing sending her daughter into danger.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for an eerie story with unsettling and cryptic advice and exploration of true intentions, but it does not specify how emotions must be conveyed stylistically. Using behavioral cues rather than explicit labels is a writing choice beyond the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the narrator sending Petra to Camp Cudgel Springs to confront the family curse. Secondary arcs include the narrator's own 1989 camp experience and the older family history involving the mother and Vera; these deepen the main plot but do not branch into multiple fully independent ensemble threads.",
+      "prompt_driven": true,
+      "prompt_basis": "their child is sent to Camp Cudgel Springs... The narrator, haunted by their own dark past at the camp, including a lost finger and the troubling history of the Cudgel Spring, offers unsettling and cryptic advice. Explore the narrator's true intentions in sending their child",
+      "prompt_reasoning": "The prompt explicitly requires both the present situation of sending the child to camp and the narrator's own dark past there, including the lost finger and the history of the Cudgel Spring. This naturally creates a main plot plus one or more minor secondary arcs tied to backstory, making the assigned subplot density largely prompt-driven."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist-narrator is neither framed as heroic nor purely condemned: the story presents their calculated sacrifice of Petra as chilling and ethically troubling, yet also rooted in fear, inherited doom, and sincere attachment. The ending preserves this moral complexity rather than delivering clear approval or outright denunciation.",
+      "prompt_driven": true,
+      "prompt_basis": "haunted by their own dark past at the camp, including a lost finger and the troubling history of the Cudgel Spring, offers unsettling and cryptic advice. Explore the narrator's true intentions in sending their child, whom they call their \"preemptive strike\" and \"pioneer,\" to this eerie site",
+      "prompt_reasoning": "The prompt sets up morally troubling material: the narrator has dark motives, gives unsettling advice, and calls the child a \"preemptive strike\" and \"pioneer.\" That directly pushes the protagonist toward moral ambiguity rather than clear heroism or straightforward villainy."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narration repeatedly moves between the present framing scene, the narrator's 1989 camp memories, the mother's 1962 story, 1891 county records, 1944 journal material, and later hearsay about Rosalie. These are clear, frequent temporal jumps that interrupt linear chronology, though the story remains understandable rather than maximally fragmented.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of the unnamed narrator where their child is sent to Camp Cudgel Springs... The narrator, haunted by their own dark past at the camp, including a lost finger and the troubling history of the Cudgel Spring",
+      "prompt_reasoning": "The prompt explicitly requires the present-tense premise of the child being sent to camp together with the narrator's past at the camp and the troubling history of the spring. This necessitates movement between present action and multiple layers of past material, making substantial chronological discontinuity a direct consequence of the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

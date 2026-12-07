@@ -1,0 +1,67 @@
+{
+  "story_title": "How Best to Serve",
+  "prompt_id": 1085,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by descriptive narration, exposition, and interior reflection, with several direct-speech scenes embedded throughout. Dialogue appears regularly enough to matter, but it occupies a clearly smaller proportion of the text than narration."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and does not directly address a reader as 'you' or invoke an audience. Characters speak to each other, but no one breaks frame to address the reader."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit allusions that materially shape its style and meaning: Fort Sumter, Lincoln's call for volunteers, McGuffey, Tennyson's Idylls of the King, Dickens, The Federalist Papers, Marcus Aurelius's Meditations, Romans 8:28, and especially the recurring intertextual frame of Fanny Campbell. These references are not incidental; they help organize the protagonist's self-conception and the prose's cultural-historical texture."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered mainly in Flint, Michigan, but it meaningfully moves among several distinct local places there: Thompson's bookshop, Saginaw Street, the courthouse/courthouse square, the Exchange Hotel, the church/churchyard, and the telegraph office. These are multiple locales, but all remain within one city rather than expanding into many regions."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Emma/Frank deciding whether and how to serve in the war. Secondary material exists—James Reid's enlistment, Captain Morse's recruitment, and the bookshop/community farewell dynamics—but these remain minor supporting arcs rather than multiple fully interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats the protagonist's choice as principled, brave, and self-realizing. The ending frames Emma/Frank's enlistment as true, necessary, and morally admirable rather than flawed, tragic, or antiheroic."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—Emma/Frank is described as 'afraid,' feeling 'admiration,' 'longing,' 'frustration,' 'tenderness,' and believing or wanting things with clarity. While bodily cues and behavior also appear, the dominant mode is explicit labeling of inner emotional states."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly linear across April 1861 into May 1, but it includes several clear temporal shifts: backstory about Emma's earlier life and arrival in Flint, memories of reading Fanny Campbell at fourteen, references to prior months and years, and compressed summaries such as the 'next two weeks.' These disruptions are noticeable but not extreme or structurally disorienting."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

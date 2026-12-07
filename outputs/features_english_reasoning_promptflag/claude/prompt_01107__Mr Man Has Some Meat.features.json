@@ -1,0 +1,96 @@
+{
+  "story_title": "Mr. Man Has Some Meat",
+  "prompt_id": 1107,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage does not rely on explicit references to outside texts, myths, history, brands, or cultural artifacts. While it evokes the Uncle Remus/Brer Rabbit storytelling tradition internally, it contains no dense or overt allusive network shaping the prose.",
+      "prompt_driven": true,
+      "prompt_basis": "a curious little boy, listens to Uncle Remus recount another tale of Brer Rabbit's wily ways",
+      "prompt_reasoning": "The low allusion density is mainly a consequence of the prompt's own required reference frame: it explicitly asks for Uncle Remus and Brer Rabbit, so the presence of that single story-world allusion is prompt-supplied. The assigned value of 1 reflects that there are no further explicit outside references beyond those prompt-mandated ones."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is framed as a first-person reminiscence and dialogue with Uncle Remus, but neither the narrator nor any character explicitly addresses the reader or audience as 'reader,' 'you' in that sense, or otherwise breaks toward the audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a narrator and a listening situation, but it does not require or forbid direct address to the reader. Whether the story breaks the fourth wall is therefore a writer choice, not a direct result of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted speech in both the frame conversation and the embedded Brer Rabbit tale, but narration and descriptive passages still provide clear scene-setting, transitions, and commentary, so dialogue is frequent without fully dominating.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where the narrator, a curious little boy, listens to Uncle Remus recount another tale",
+      "prompt_reasoning": "Because the prompt requires that the narrator 'listens to Uncle Remus recount another tale,' it strongly entails substantial spoken storytelling and likely exchanges between boy and Uncle Remus. That setup directly drives a dialogue-heavy but not purely dialogue-only story."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of places: the porch framing scene, and within Uncle Remus's tale the road by the riverbank/smokehouse-wagon setting. These are several distinct locales, but not many across a broad region.",
+      "prompt_driven": true,
+      "prompt_basis": "the narrator, a curious little boy, listens to Uncle Remus recount another tale of Brer Rabbit's wily ways. The story should explore the peculiar ethics of survival and resourcefulness as Uncle Remus describes how Brer Rabbit and Brer Fox conspire to acquire Mr. Man's meat by deceiving him with a bamboo line and a cleverly substituted rock",
+      "prompt_reasoning": "The prompt gives a frame situation and also specifies action within Uncle Remus's recounted tale involving Mr. Man's meat and the bamboo-line trick, which naturally creates more than one locale: the listening scene and the tale's action scene(s). That limited multi-location scope is mainly prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the embedded trickster tale about stealing Mr. Man's meat. A minor secondary arc frames it: the porch conversation between the child narrator and Uncle Remus, especially the child's moral question and reflection at the end.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where the narrator, a curious little boy, listens to Uncle Remus recount another tale of Brer Rabbit's wily ways",
+      "prompt_reasoning": "The prompt itself imposes a framed structure: the boy listening in the present and the embedded Brer Rabbit tale Uncle Remus recounts. That naturally produces a main plot plus a minor framing arc, matching the assigned subplot density."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The central active protagonists, Brer Rabbit and Brer Fox, are clever and effective, but they commit theft and deception. The ending neither fully condemns nor celebrates them; instead it presents a morally ambiguous reflection about different 'arithmetics' of the world.",
+      "prompt_driven": true,
+      "prompt_basis": "The story should explore the peculiar ethics of survival and resourcefulness ... leaving the little boy to ponder the definition of 'stealing' in the wild",
+      "prompt_reasoning": "The prompt explicitly asks the story to 'explore the peculiar ethics of survival and resourcefulness' and to leave the boy pondering the definition of 'stealing' in the wild. That directly calls for moral ambiguity rather than a straightforward heroic or condemnatory stance."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly linear within a framed storytelling situation: a present porch scene leads into Uncle Remus recounting a past event, then returns to the present. This is a mild temporal shift rather than frequent or sharply disruptive jumps.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where the narrator, a curious little boy, listens to Uncle Remus recount another tale",
+      "prompt_reasoning": "The prompt requires a present-time frame in which the boy listens, plus a past or separate narrated tale Uncle Remus recounts. That directly creates a mild chronological shift without demanding complex time fragmentation."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are conveyed mainly through actions, tone, gestures, and behavior: Uncle Remus’s mouth shifting, Mr. Man pulling up short, Brer Fox driven to distraction, the narrator fidgeting and waiting. The story rarely names emotions directly and instead shows them through conduct.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions must be rendered—whether by explicit naming, bodily sensation, action, or ambiguity. The assigned mode of emotional expression comes from stylistic execution beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 6,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

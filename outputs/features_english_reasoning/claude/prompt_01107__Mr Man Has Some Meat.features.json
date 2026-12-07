@@ -1,0 +1,67 @@
+{
+  "story_title": "Mr. Man Has Some Meat",
+  "prompt_id": 1107,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage does not rely on explicit references to outside texts, myths, history, brands, or cultural artifacts. While it evokes the Uncle Remus/Brer Rabbit storytelling tradition internally, it contains no dense or overt allusive network shaping the prose."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is framed as a first-person reminiscence and dialogue with Uncle Remus, but neither the narrator nor any character explicitly addresses the reader or audience as 'reader,' 'you' in that sense, or otherwise breaks toward the audience."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted speech in both the frame conversation and the embedded Brer Rabbit tale, but narration and descriptive passages still provide clear scene-setting, transitions, and commentary, so dialogue is frequent without fully dominating."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of places: the porch framing scene, and within Uncle Remus's tale the road by the riverbank/smokehouse-wagon setting. These are several distinct locales, but not many across a broad region."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the embedded trickster tale about stealing Mr. Man's meat. A minor secondary arc frames it: the porch conversation between the child narrator and Uncle Remus, especially the child's moral question and reflection at the end."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The central active protagonists, Brer Rabbit and Brer Fox, are clever and effective, but they commit theft and deception. The ending neither fully condemns nor celebrates them; instead it presents a morally ambiguous reflection about different 'arithmetics' of the world."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly linear within a framed storytelling situation: a present porch scene leads into Uncle Remus recounting a past event, then returns to the present. This is a mild temporal shift rather than frequent or sharply disruptive jumps."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are conveyed mainly through actions, tone, gestures, and behavior: Uncle Remus’s mouth shifting, Mr. Man pulling up short, Brer Fox driven to distraction, the narrator fidgeting and waiting. The story rarely names emotions directly and instead shows them through conduct."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "砰砰，你死了",
+  "prompt_id": 1055,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial direct quoted speech throughout many sections, but extended reflective narration and descriptive exposition remain at least equally prominent. Dialogue is frequent and important, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, characters, and major relationship/history content, but it does not require any particular dialogue-to-narration ratio. A balanced mix is a stylistic execution choice by the writer."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story does not directly address the reader as 'you' in the sense of an audience address. It is narrated in close third person and dialogue addresses other characters, while the author’s note discusses the story’s aims without speaking to the reader directly.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt calls for direct address to the reader or forbids it. The absence of fourth-wall breaking comes from the writer's chosen narration style, not from an explicit prompt constraint."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story meaningfully inhabits 1978 London as its main present setting, but also extensively revisits Rhodesia/Zimbabwean colonial locales, plus references and situates characters through Cape Town, Johannesburg, Toronto, Paris, and England-linked movement. The remembered action spans multiple countries/regions rather than just one local area.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires both a present scene of watching old family films with friends and recollection of life 'in the British colony period,' which naturally entails at least more than one meaningful setting/time-place sphere. However, the specific multi-regional or international spread reflected in the assigned value goes beyond what is explicitly required. So this value is not mainly dictated by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit cultural-historical allusions that help structure its texture: Victorian furniture, 1952 projector technology, 1978 London, Rhodesia, Cape Town, Chelsea, Finsbury Park, Highgate, St. Mary’s Church, empire/colonial history, and social artifacts like Super 8 film and silent cinema framing. These references are not merely incidental; they shape atmosphere, historical meaning, and interpretation, though the prose does not rely on ultra-dense literary name-dropping enough for level 5.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does invoke a colonial historical context and named relationships, which can enable historical references, but it does not require a frequent allusive texture or dense explicit cultural-historical referencing. That density is a stylistic choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Sybil’s reflective confrontation with her past through the film screening. Secondary arcs include her relationship-history with Desirée and her unresolved connection to Barry/Claudia, but these remain supporting strands rather than a large ensemble of equally weighted plotlines.",
+      "prompt_driven": true,
+      "prompt_basis": "她和朋友们一起观看旧家庭电影，借此回顾自己在英属殖民地时期的生活。在这个过程中，她回想起自己那些被迫上演的关系，尤其是她和德西蕾以及巴里·韦斯顿之间的关系",
+      "prompt_reasoning": "The prompt explicitly asks the story to revisit several relationships during the film-viewing process, especially Sybil's relationships with Desirée and Barry Weston, which directly motivates secondary plot strands beyond the main framing situation. That supports the presence of one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Sybil with sympathy and grants her insight, yet also critiques her self-protective detachment and complicity within colonial structures. She is neither celebrated straightforwardly as heroic nor condemned as chiefly tragic or antiheroic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt describes Sybil as intellectually alienated and says she is forced to confront her identity and surrounding hypocrisy, which suggests complexity, but it does not explicitly require an ambivalent moral stance toward her. The precise evaluative posture remains the writer's choice."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative frequently and prominently shifts between 1978 framing scenes and multiple earlier periods (1960, 1962, 1963, 1964, 1965, 1969, 1975), often triggered by film reels and memory. It also uses retrospective commentary, layered recollection, and explicitly non-sequential memory logic, making the chronology strongly discontinuous.",
+      "prompt_driven": true,
+      "prompt_basis": "她和朋友们一起观看旧家庭电影，借此回顾自己在英属殖民地时期的生活。在这个过程中，她回想起自己那些被迫上演的关系",
+      "prompt_reasoning": "The prompt explicitly builds the story around present-time film watching that triggers recollection of past colonial life and past relationships. This inherently requires movement between present and past, making chronological discontinuity directly prompt-driven; the assigned very high degree follows from that memory-based structure."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through sensory imagery and metaphorical description rather than direct labels: smiles 'like perfume,' a voice 'wrapped in cotton around a stone,' silence as self-protection, and memory/emotion filtered through rain, light, trees, dust, and bodily gestures. Explicit labels appear occasionally, but the dominant mode is metaphor-rich embodied evocation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies emotional/intellectual themes such as alienation, boredom, identity, and hypocrisy, but it does not prescribe how emotions must be rendered stylistically. Using embodied sensations and metaphors is a writerly choice rather than a direct consequence of the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

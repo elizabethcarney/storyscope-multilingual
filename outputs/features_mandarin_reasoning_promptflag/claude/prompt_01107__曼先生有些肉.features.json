@@ -1,0 +1,96 @@
+{
+  "story_title": "曼先生有些肉",
+  "prompt_id": 1107,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted speech in both the framing scene and the embedded folktale, but narration still carries scene-setting, action, and reflection. Dialogue is frequent rather than balanced or dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a narrated frame in which a little boy listens to Uncle Remus tell a story, which naturally implies some speech, but it does not specify that direct quoted dialogue should be frequent rather than sparse or balanced. That proportion is mainly the writer's execution choice."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is framed as a conversation between the child narrator and Uncle Remus, but neither the narrator nor any character explicitly addresses the reader or audience outside the story world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or audience. The frame involves one character telling another a story, but that does not require fourth-wall breaking. So the absence of direct address is not specifically dictated by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear explicit allusions to external texts, myths, historical events, brands, or broader cultural artifacts. Names like '雷穆斯叔叔' and the trickster-animal frame may evoke folklore traditions, but the text itself does not rely on overt references.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies folkloric characters like Uncle Remus, Rabbit Brother, and Fox Brother, but it does not require explicit allusions to outside texts or cultural artifacts. A low allusion density therefore reflects the writer's handling rather than a direct prompt mandate."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the frame setting at Uncle Remus's hut under the oak tree by the cornfield, the embedded tale's forest, and Mr. Man's porch/shed area. These are more than one primary location but not a large regional spread.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者是一个好奇的小男孩，他听雷穆斯叔叔讲述一个关于兔子哥哥又一次狡黠伎俩的故事。这个故事应探讨生存与机智那种奇特的伦理：雷穆斯叔叔讲到兔子哥哥和狐狸哥哥如何合谋，用一根竹线和一块巧妙替换的石头欺骗曼先生，从而弄到他的肉，留下小男孩去思索在野外“偷窃”的定义。",
+      "prompt_reasoning": "The prompt sets up at least two functional story spaces: the boy listening to Uncle Remus, and the embedded tale where Rabbit Brother and Fox Brother trick Mr. Man in the wild. Because the required events include a frame narrative plus an outdoor theft/trick episode, having a small number of distinct locales is mainly prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the theft of the pork using the bamboo string trick. A minor secondary arc frames this with the child listener asking for the story and then reflecting on whether survival excuses theft, but there are not multiple fully interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者是一个好奇的小男孩，他听雷穆斯叔叔讲述一个关于兔子哥哥又一次狡黠伎俩的故事。这个故事应探讨生存与机智那种奇特的伦理：雷穆斯叔叔讲到兔子哥哥和狐狸哥哥如何合谋，用一根竹线和一块巧妙替换的石头欺骗曼先生，从而弄到他的肉，留下小男孩去思索在野外“偷窃”的定义。",
+      "prompt_reasoning": "The prompt explicitly requires a main embedded trickster plot and also a framing reflective element in which the little boy is left to think about the meaning of 'theft' in the wild. That directly supports a main plot plus a minor secondary arc rather than no subplot at all."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative admires Rabbit Brother's cleverness and survival instinct, yet explicitly acknowledges that he stole from Mr. Man and even exploited Fox Brother in the division of meat. The ending stresses moral uncertainty rather than fully heroic or condemnatory judgment.",
+      "prompt_driven": true,
+      "prompt_basis": "这个故事应探讨生存与机智那种奇特的伦理：雷穆斯叔叔讲到兔子哥哥和狐狸哥哥如何合谋，用一根竹线和一块巧妙替换的石头欺骗曼先生，从而弄到他的肉，留下小男孩去思索在野外“偷窃”的定义。",
+      "prompt_reasoning": "The prompt explicitly says the story should explore the strange ethics of survival and cleverness, and end by leaving the boy to ponder the definition of 'theft' in the wild. That directly calls for a morally mixed or ambivalent stance toward the protagonist's trickery."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are conveyed mostly through actions and physical cues—e.g., ears standing up, licking lips, low whispers, pausing, looking, and the narrator’s restless questioning—rather than direct emotion words or sustained metaphorical interior feeling language.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not prescribe how emotions must be expressed stylistically. It gives characters, situation, and moral theme, but not whether feelings should be labeled directly, shown behaviorally, or rendered metaphorically. So this value is not directly prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story has a framed temporal structure: a present-time afternoon conversation contains an embedded past tale, with small forward summaries afterward ('later,' 'that night'). These shifts are clear and moderate rather than frequent or highly disruptive, so the chronology is somewhat but not strongly interrupted.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者是一个好奇的小男孩，他听雷穆斯叔叔讲述一个关于兔子哥哥又一次狡黠伎俩的故事。这个故事应探讨生存与机智那种奇特的伦理：雷穆斯叔叔讲到兔子哥哥和狐狸哥哥如何合谋，用一根竹线和一块巧妙替换的石头欺骗曼先生，从而弄到他的肉，留下小男孩去思索在野外“偷窃”的定义。",
+      "prompt_reasoning": "The prompt explicitly requires a frame structure: the narrator is a little boy listening in the present while Uncle Remus tells a past trickster story, followed by the boy's reflection. That inherently creates a moderate chronological layering rather than a single uninterrupted timeline."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

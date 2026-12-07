@@ -1,0 +1,96 @@
+{
+  "story_title": "The Tennis Lover",
+  "prompt_id": 1058,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is told in third person and never directly addresses the reader or audience with second-person framing like 'dear reader' or similar explicit audience address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, relationship dynamics, and approximate length, but it does not require or forbid direct address to the reader. A third-person, non-fourth-wall-breaking narration is a writerly choice rather than a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains extensive direct quoted speech across several long scenes between Mara, Nicholas, and Alexei, but it is still framed and developed by substantial narration, description, reflection, and scene-setting. Dialogue is frequent rather than dominant.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore their verbal spars in hotel rooms after matches, as he critiques her performance and future ambitions",
+      "prompt_reasoning": "The prompt explicitly emphasizes a relationship built through 'verbal spars in hotel rooms after matches' and asks to 'explore' that teasing, complex bond. That setup strongly calls for frequent direct conversation, making a dialogue-heavy but not necessarily dialogue-dominant proportion a prompt-driven result."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is primarily set in Mara's hotel room/balcony in Rome, but it also meaningfully includes the tennis match/locker room context and references a formative past scene in Eastbourne. These are a few distinct locales, not just one single place and not a broad many-location travel narrative in the present action.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore their verbal spars in hotel rooms after matches, as he critiques her performance and future ambitions, all while she strives to prove her worth on the court.",
+      "prompt_reasoning": "The prompt directly anchors the story in at least two meaningful physical contexts: hotel rooms after matches and the tennis court/match setting where she proves her worth. That naturally yields multiple locales rather than a single-location story."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several clear cultural and place-based allusions—Rome, Cincinnati, Doha, Wimbledon, the Italian Open, Eastbourne, Indian Wells, Madrid, Barolo—plus references to broader sports culture. These references enrich the texture and setting but do not dominate the prose or require outside knowledge to understand the scene.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt is about tennis and names coach Alexei, but it does not require references to specific tournaments, cities, drinks, or other external cultural artifacts. The particular level of allusiveness comes from the author's elaboration beyond the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Mara’s tactical and psychological development around tournament matches. A secondary arc meaningfully interweaves with it: her complicated relationship dynamic with Nicholas versus her coach Alexei. These support the main plot but do not expand into multiple ensemble-level subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story about a rising tennis player who navigates the complex, often teasing relationship with her older partner, the tennis lover... especially as her coach, Alexei, becomes a point of contention.",
+      "prompt_reasoning": "The prompt explicitly asks not just for the tennis player's rise but also for the partner dynamic and for Alexei to become 'a point of contention.' That directly introduces at least one secondary relational arc alongside the main athletic plot, supporting the presence of one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately endorses Mara’s growth, discipline, and willingness to pursue truth over comfort. It presents her as admirable and improving rather than morally condemned or deeply compromised, even though the story allows some ambiguity in her personal relationship.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt frames the protagonist as striving and navigating complex dynamics, it does not prescribe that the narrative ultimately celebrate her heroically rather than treat her ambivalently or critically. The affirmative stance is an interpretive choice by the writer."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main storyline proceeds mostly linearly over two consecutive nights and a match, but it includes several clear time shifts: habitual summaries of tournament life, references to prior years, mention of Wimbledon and Cincinnati, and an extended flashback to Eastbourne eighteen months earlier. These disruptions are noticeable but not constant or radically fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any flashbacks, time jumps, or nonlinear structure. It only asks for certain relationship and career elements to be explored, so the moderate chronological discontinuity is not directly required by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story usually conveys emotion through actions, tone, pauses, expressions, and behavior: Mara throws her bag, stares at the ceiling, laughs despite herself, sits with her knees to her chest; Nicholas pauses, smiles, turns pages, and leans forward. While there are occasional direct feeling words, emotional meaning is most often shown through conduct rather than explicit labels or highly metaphorical bodily imagery.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for subtle power dynamics and a blend of 'fondness' and challenge, which encourages emotionally nuanced depiction. But it does not specifically require emotions to be conveyed mainly through behavioral cues and action rather than explicit labels or other methods. That is a stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

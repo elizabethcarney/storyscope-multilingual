@@ -1,0 +1,96 @@
+{
+  "story_title": "基尔罗伊到此一游",
+  "prompt_id": 1079,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses the reader multiple times, e.g. '我的名字你不必知道' and '在继续讲故事之前，我需要交代一些背景', explicitly positioning an audience being told the story.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies an unnamed narrator and a short story, but it does not require direct address to the reader or fourth-wall breaking. That is a stylistic choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story is primarily narrated in first-person prose with extensive description and reflection, but it also includes frequent stretches of direct quoted speech from multiple characters. Dialogue is important and recurring, yet it does not dominate the text over narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue versus narration the story should contain. Even though it includes multiple characters, the assigned balance is a matter of execution rather than a direct requirement."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of recurring physical locales: chiefly the veterans hospital geriatric ward, especially rooms/hallways/lounge, and the adjacent old Victorian memorial park with its gazebo. Other places like past war zones are remembered rather than physically inhabited in the present action, so the count fits two to four locales rather than many regional sites.",
+      "prompt_driven": true,
+      "prompt_basis": "故事中的无名叙述者是一位住在退伍军人医院老年病区的老兵，他要面对一种悄然逼近的“黑暗”……尤其是由约翰逊护士和那座被遗忘的维多利亚风格公园所体现出来的那一切。",
+      "prompt_reasoning": "The prompt directly supplies the main physical setting as the veterans hospital geriatric ward and also names the forgotten Victorian park. That strongly drives a story inhabiting a small number of locales, matching two to four meaningful locations."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit cultural and historical allusions that materially shape its texture: multiple wars (WWII, Korea, Vietnam, Normandy, Guadalcanal, Leyte Gulf, Chosin Reservoir), the Victorian era, and named historical-style figures and settings. These references are not merely decorative; they organize characterization, atmosphere, and theme. However, the prose does not depend on dense intertextual decoding of many external texts or brands, so 5 would be too strong.",
+      "prompt_driven": true,
+      "prompt_basis": "故事中的无名叙述者是一位住在退伍军人医院老年病区的老兵……他们的目标不仅是保护自己所剩无几的生命，更是守护历史本身的记忆与精神，尤其是由约翰逊护士和那座被遗忘的维多利亚风格公园所体现出来的那一切。",
+      "prompt_reasoning": "The prompt itself invokes veterans, a veterans hospital, history, memory, and a Victorian-style park, all of which naturally require historical reference. The elevated allusion density is therefore substantially driven by the prompt's subject matter and named historical framing, though not every specific allusion is mandated."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is mainly one central supernatural-defense arc, but it includes a few meaningful secondary strands, especially Williams's partial loss/recovery/death and Johnson Nurse's historical investigation into the park and Isabella. These enrich the main line without creating a full ensemble of equally weighted independent arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives a central conflict and also introduces supporting figures and thematic obligations, such as Johnson Nurse and the Victorian park, which makes at least minor secondary strands likely. Still, the exact density of subplots is not directly required by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The unnamed narrator is ultimately framed as courageous, perceptive, and morally admirable. He helps organize resistance, protects others, and preserves memory; the narrative honors rather than criticizes him, even while presenting him humbly as part of a collective effort.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者和他那些同样年迈的战友，包括喧闹不休的伯恩赛德，必须利用他们与医院里的幽灵之间独特的联系，以及他们自己冷峻的幽默感，进行最后的坚守。他们的目标不仅是保护自己所剩无几的生命，更是守护历史本身的记忆与精神",
+      "prompt_reasoning": "The prompt frames the narrator and his comrades as making a 'last stand' to protect lives, memory, and history from encroaching darkness. That setup directly encourages a heroic, affirmative treatment of the protagonist rather than a critical or antiheroic one."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main action largely proceeds in chronological order across several days and nights, but the narration repeatedly inserts background histories, war memories, references to events thirty years earlier, and a six-month-later epilogue. These time shifts are noticeable and moderately disruptive, but not so frequent or radical as to fragment the storyline completely.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Because the prompt centers an elderly veteran narrator defending history and memory, some flashbacks or temporal movement are strongly motivated, but the degree of chronological discontinuity is not explicitly specified. The assigned moderate level remains a storytelling choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters' emotions are most often conveyed through physicalized imagery and metaphorical sensations—e.g., heaviness in the hands, pressure like deep water, warmth in the corridor, and the sense of something being hollowed out—rather than primarily through direct labels or pure action cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not dictate the dominant technique for expressing emotion. Although its dark, ghostly atmosphere may invite metaphorical embodiment, that specific emotional mode is a stylistic decision by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

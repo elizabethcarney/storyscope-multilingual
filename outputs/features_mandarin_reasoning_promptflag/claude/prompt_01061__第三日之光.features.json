@@ -1,0 +1,96 @@
+{
+  "story_title": "第三日之光",
+  "prompt_id": 1061,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story does not directly address the reader or audience with second-person audience cues; occasional uses of 'you' occur only within character dialogue directed at other characters.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies first-person perspective from Naifu's viewpoint, but it does not require or forbid direct address to the reader. The absence of fourth-wall breaking is therefore a writerly choice, not a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Large stretches of the story are built from direct exchanges between Naifu and Israfil, plus brief speech to the castle, but these are consistently framed by substantial narration, description, and interior reflection. Dialogue is frequent and central, yet it does not fully dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up two central characters whose interaction drives the story and mentions changing perspectives through their differences and Israfil's task, which strongly encourages frequent dialogue. However, it does not explicitly require a high dialogue proportion, so this exact level is not directly specified by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains one or two minor cultural/mythic signals, most notably the name 'Israfil/Israfil' with angelic-religious resonance, but it does not build its style through sustained explicit references to external texts, brands, or historical artifacts. Most imagery and cosmology are internally generated.",
+      "prompt_driven": true,
+      "prompt_basis": "来访者是名为伊斯拉菲尔的神秘求愿者",
+      "prompt_reasoning": "The prompt itself supplies the name '伊斯拉菲尔,' which carries an external religious/mythic resonance and directly creates at least some allusive texture. Since the assigned value is low-density allusion and is grounded in that prompt-given name, this feature value is mainly prompt-driven."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits two main physical locales: the burning desert outside and the sentient castle interior (tower, hall, walls/windows). Although other universes are discussed extensively, they are not directly inhabited as active settings within the narrated present.",
+      "prompt_driven": true,
+      "prompt_basis": "奈芙是一名古老的、能变形的恶魔，居住在一座有感知的城堡中，这座城堡坐落于一片灼热的沙漠里",
+      "prompt_reasoning": "The prompt explicitly fixes the main setting as a sentient castle in a scorching desert, and the assigned value reflects those primary locales. Although multiversal elements are mentioned, the prompt does not require inhabiting many worlds directly, so the two-to-four-locale scope follows mainly from the specified setting."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is primarily a single high-stakes negotiation and decision arc, but it includes minor secondary strands: Neph's bond with the sentient castle and the emerging relational thread with Israfil. These enrich the main plot without becoming fully separate interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "他的到来打破了她孤独的生活。随着伊斯拉菲尔提出令人困惑的任务，并揭示一项宇宙级使命——通过吞噬其他宇宙来带回全人类——请探索奈芙不断变化的视角：从轻蔑到不情愿的理解；当他们在力量、目的与哲学上的巨大差异，在发光的蛆虫与笼罩她世界的迫近威胁之间交汇时，推动这一变化。",
+      "prompt_reasoning": "The prompt gives a main plotline plus two built-in secondary relational/philosophical strands: Naifu's lonely life in a sentient castle and her evolving understanding of Israfil amid differences in power, purpose, and philosophy. That naturally supports one or two minor subplots rather than none or many."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Neph sympathetically and grants her moral seriousness, but she is not framed as purely heroic. She is aloof, predatory, self-protective, and motivated partly by attachment to her castle rather than altruism alone, producing a mixed but ultimately respectful stance.",
+      "prompt_driven": true,
+      "prompt_basis": "请从奈芙的视角写一篇短篇故事。奈芙是一名古老的、能变形的恶魔……请探索奈芙不断变化的视角：从轻蔑到不情愿的理解；当他们在力量、目的与哲学上的巨大差异",
+      "prompt_reasoning": "The prompt defines Naifu as an ancient shapeshifting demon and asks for an arc from contempt to reluctant understanding amid vast philosophical conflict. That setup directly steers the protagonist away from simple heroism and toward a morally mixed portrayal."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly linear in present-time progression, moving from the visitor’s arrival to Neph’s decision and departure. There are a few retrospective references to long past durations and earlier experiences, but they are brief background insertions rather than frequent or sharply disruptive chronological jumps.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt describes a forward-moving encounter: visitor arrives, disrupts her life, proposes a task, reveals a mission, and changes her perspective. That naturally supports mostly linear chronology, but the low discontinuity level is not explicitly required; it remains a narrative handling choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—curiosity, discomfort,警惕,愤怒,疲惫,悲伤,惘然,温暖—rather than relying mainly on action alone or sustained ambiguity, though bodily cues also appear.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore Naifu's changing perspective from contempt to reluctant understanding, which requires emotional and attitudinal development. But it does not dictate that emotions be conveyed primarily through explicit labels rather than imagery, action, or ambiguity. That mode of expression is the writer's choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

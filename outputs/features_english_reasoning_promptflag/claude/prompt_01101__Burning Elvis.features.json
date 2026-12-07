@@ -1,0 +1,96 @@
+{
+  "story_title": "Burning Elvis",
+  "prompt_id": 1101,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly retrospective narration and description, with intermittent stretches of direct quoted speech between the narrator and Lindy or family members. Dialogue is clearly present and important, but it occupies a minority of the total text rather than balancing or dominating it.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a first-person perspective, emotional focus, and major events, but it does not require a low proportion of dialogue. The assigned dialogue-to-narration balance is therefore a stylistic choice rather than a direct consequence of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator is reflective and self-conscious, but does not directly address the reader as 'you' in the sense of speaking to an audience; uses like 'you know things' are generic rather than direct audience address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story 'from the perspective of the unnamed narrator,' but it does not say anything about directly addressing the reader or avoiding such address. So the absence of fourth-wall breaking is not directly specified by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit cultural and historical allusions—Elvis, old Hollywood, Lupe Velez, Gary Cooper, Peg Entwistle, Frances Farmer, Gia Carangi, Bobby Driscoll, Fitzgerald, Plath, James Agee, Marilyn Monroe, Peter Pan, Sunoco, United Van Lines, and Catholic ritual language. These references substantially shape the narrator’s and Lindy’s shared vocabulary and the story’s meaning, though the prose does not wholly depend on outside knowledge to be intelligible.",
+      "prompt_driven": true,
+      "prompt_basis": "a girl obsessed with old Hollywood, obscure knowledge, and the concept of \"burning\" to achieve redemption, culminating in their bizarre ritual of setting an Elvis effigy ablaze",
+      "prompt_reasoning": "The prompt explicitly says Lindy is 'a girl obsessed with old Hollywood' and requires 'setting an Elvis effigy ablaze,' which directly supplies a strong basis for frequent cultural allusions. Given the assigned value, the density of allusions is mainly driven by those prompt-mandated reference fields."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits Meadowbrook as one suburban setting, but meaningfully uses several distinct locales within it: the narrator's house/yard, Lindy's house/yard next door, the derelict nurseries, and smaller recurring neighborhood spots like the Sunoco/streets. These are multiple important physical places, but all remain within one local suburban area rather than many regions.",
+      "prompt_driven": true,
+      "prompt_basis": "an observant adolescent in a quiet suburb, whose world becomes irrevocably altered by the arrival of Lindy next door... culminating in their bizarre ritual of setting an Elvis effigy ablaze in the derelict nurseries",
+      "prompt_reasoning": "The prompt explicitly places the story in 'a quiet suburb,' includes Lindy 'next door,' and culminates in an event 'in the derelict nurseries.' That directly implies several distinct locales within one local area, matching the assigned scope."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on the narrator's summer with Lindy, the ritual burning, and its aftermath. Secondary arcs exist—such as the narrator's coming-of-age/awakening as a writer and his unreciprocated love for Lindy—but they support rather than rival the central narrative.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a central arc—arrival of Lindy, fascination, ritual burning, aftermath—but does not explicitly require any particular number of subplots. The presence of one or two minor secondary arcs is a compositional choice beyond the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The central protagonist-narrator is treated sympathetically and seriously, but not idealized as heroic. He is caring and attentive, yet also voyeuristic, uncertain, and implicated in misunderstandings; the narrative ultimately preserves complexity rather than affirming or condemning him.",
+      "prompt_driven": true,
+      "prompt_basis": "Follow the narrator's deepening, unrequited fascination with Lindy... Explore the lingering emotional aftermath as the narrator struggles with the elusive nature of memory and the shock of a devastating, senseless act.",
+      "prompt_reasoning": "The prompt asks for unrequited fascination, lingering emotional aftermath, elusive memory, and a devastating senseless act, all of which encourage a nuanced and tragic treatment rather than a heroic one. This makes an ambivalent or morally mixed stance toward the narrator mainly prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and affective states directly—e.g., characters are described as sad, shy, afraid, not happy, not sad, raw, released, and okay—rather than relying mainly on bodily metaphor, pure action cues, or systematic suppression.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt emphasizes emotional material and aftermath, it does not require emotions to be conveyed through explicit labels rather than metaphor, behavior, or ambiguity. That mode of expression is the writer's choice."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is broadly organized around a summer in chronological sequence, but it is heavily mediated by retrospective narration, segmented into 'Before,' 'After,' and reflective later sections. It frequently moves between the narrated past, later interpretation, and glimpses of subsequent years, creating repeated temporal shifts that noticeably disrupt simple linear flow without becoming maximally fragmented.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the lingering emotional aftermath as the narrator struggles with the elusive nature of memory and the shock of a devastating, senseless act.",
+      "prompt_reasoning": "The prompt explicitly requires both the central past sequence and 'the lingering emotional aftermath' plus struggle with 'the elusive nature of memory,' which strongly encourages retrospective shifts between earlier events and later reflection. That makes a fairly high degree of chronological discontinuity mainly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

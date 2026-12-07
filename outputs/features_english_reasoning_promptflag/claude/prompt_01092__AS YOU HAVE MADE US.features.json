@@ -1,0 +1,96 @@
+{
+  "story_title": "AS YOU HAVE MADE US",
+  "prompt_id": 1092,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Large stretches of the story are carried by direct quoted speech, especially in the middle and later sections, but there remains substantial narration, scene-setting, and descriptive exposition throughout. Dialogue is frequent rather than dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up a confrontation between Ben and Ryan and asks to 'explore Ben's desperate attempts' and how Ryan challenges him, which makes dialogue likely, but it does not explicitly require a dialogue-heavy proportion rather than more narrated summary or interior exposition. The assigned value reflects the writer's execution choice."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes one clear cultural/brand reference ('ESSO') and a minor institutional reference ('NHS-issue'), plus faint biblical/church resonance in words like 'chapel,' 'cross,' and 'preacher.' These allusions are present but sparse and not structurally dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a chapel, preacher, and names/setting elements that may invite religious or cultural resonances, but it does not require any explicit allusions to external texts, brands, myths, or institutions. Sparse allusiveness is therefore not directly determined by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never addresses the reader as 'you' in the sense of the audience, and no character speaks to an implied reader or audience outside the story world. All second-person usages are internal to scene description or dialogue between characters.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address, metafiction, or reader-facing narration. The absence of fourth-wall breaking is not a specific consequence of the prompt but simply a neutral authorial choice."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered overwhelmingly in one main setting—the abandoned service station/chapel—but it also meaningfully includes adjacent exterior space on the forecourt/broken asphalt and brief movement into the surrounding night/roadside world. It does not expand into many separate places or regions.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where the Discards gather at a gutted service station chapel at midnight",
+      "prompt_reasoning": "The prompt strongly anchors the story in one main place: 'a gutted service station chapel at midnight,' with the Discards gathering there and Ben arriving there. That directly constrains location scope toward one primary setting with perhaps slight spillover to nearby areas, matching a low-variety setting profile."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot centers overwhelmingly on Ben's arrival, challenge, and partial transformation within the gathering. Secondary arcs exist—Ryan's role as keeper of the chapel and brief personal testimonies from Miriam, Thomas, and Delia—but these support rather than rival the main conflict, so there are minor subplots rather than multiple equal interwoven arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt defines a central conflict—Ben arrives claiming to serve a Master and tries to corrupt Ryan, while Ryan's wisdom challenges him—but it does not specify additional subplots or their number. Having only minor secondary arcs is a writerly structuring choice beyond the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Ryan is ultimately framed positively: patient, perceptive, compassionate, and effective in helping Ben loosen despair's hold. The narrative does not undercut him with fatal flaws or antiheroic judgment; instead it affirms his sustaining moral role as someone who 'keeps the light on.'",
+      "prompt_driven": true,
+      "prompt_basis": "under the guidance of their deformed preacher, Ryan. A new Discard arrives, Ben, a twisted, hole-faced man in a decrepit wheelchair, who claims to be a minion of a tormenting 'Master' sent to corrupt Ryan. Explore Ben's desperate attempts to break Ryan's spirit by exposing the perceived futility of their lives, and how Ryan's quiet wisdom challenges Ben's self-inflicted torment and reveals the true nature of their suffering and the world around them.",
+      "prompt_reasoning": "The prompt frames Ryan as a guiding preacher whose 'quiet wisdom' challenges Ben's torment and 'reveals the true nature of their suffering,' which strongly pushes the narrative to treat Ryan positively and as morally sound. That wording directly supports an affirmative stance toward Ryan."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and affective states directly—e.g., discomfort, contempt, curiosity, sorrow, fearlessness, amusement, and attention—rather than relying mainly on bodily metaphor or action alone. Behavioral cues are present, but explicit labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires themes of torment, futility, solace, and wisdom, so emotional material must be present, but it does not dictate whether emotions are conveyed through explicit labels, bodily metaphors, or behavioral cues. The specific mode of emotional expression is not prompt-determined."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological within a single night, then moves to the following week. It includes background summaries and past references (surgeries, hospital at seventeen, years of gatherings), but these are embedded exposition rather than sharp scene-breaking jumps, so disruption of linear flow is low rather than absent.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt situates the gathering 'at midnight' and focuses on Ben's arrival and ensuing conflict, which encourages a largely continuous scene, but it does not explicitly require low chronological discontinuity. The exact time structure remains the writer's choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

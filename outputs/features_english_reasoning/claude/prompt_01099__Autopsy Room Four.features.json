@@ -1,0 +1,67 @@
+{
+  "story_title": "Autopsy Room Four",
+  "prompt_id": 1099,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses the audience in passages like “I want to tell you about the paralysis” and “I think it is important to understand it,” explicitly positioning a reader as being spoken to."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story is primarily driven by first-person narration and interior reflection, but it also includes many sustained stretches of direct quoted speech among medical staff and family. Dialogue is substantial and plot-important, yet it does not dominate the text over narration."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the golf course at Springbrook, the county medical examiner/autopsy room, the hospital/ER and recovery rooms, and finally the family home. These are more than one setting but not enough to qualify as many locales across a wider region."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains essentially no explicit allusions to outside texts, myths, brands as cultural signifiers, or historical/canonical references that shape interpretation. Mentions like Ford or medical product names function as realistic detail rather than allusive texture."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is tightly centered on Howard's near-autopsy survival ordeal. Secondary material exists—his family relationships, the medical staff's responses, and the later protocol change—but these function as minor supporting arcs rather than multiple equally weighted interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats Howard sympathetically and ultimately affirms him as a worthy central figure whose survival leads to gratitude, renewed commitment to family, and a resolve to live fully, rather than condemning or morally undermining him."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly—terror, fear, hope, relief, gratitude, alarm, and distress—rather than relying mainly on indirect cues or sustained ambiguity."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly told in a clear chronological line from awakening in darkness through rescue and recovery. There are some brief memory reconstructions and later retrospective summaries, but these do not sharply fragment or disrupt the timeline."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

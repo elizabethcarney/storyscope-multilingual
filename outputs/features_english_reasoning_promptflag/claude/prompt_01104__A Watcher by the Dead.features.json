@@ -1,0 +1,96 @@
+{
+  "story_title": "A Watcher by the Dead",
+  "prompt_id": 1104,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to 'the reader' or 'you' as audience; all second-person-like formulations are absent, and dialogue is only between characters within the story world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify whether the story should address the reader or break the fourth wall. A lack of direct address is therefore a stylistic choice by the writer, not something required by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes only a small number of external/cultural references—mainly San Francisco details like Geary Street and cable cars, plus the medical college—but they are minor contextual anchors rather than a dominant allusive framework.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies San Francisco and named elements like Jarette and an unoccupied dwelling, which may incidentally invite a few contextual references, but it does not require any explicit allusions or set their density. The assigned low-allusion value is thus not directly caused by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story chiefly inhabits Donnelly's parlor, the upstairs room in the Brentwood house, and briefly the hallway/stairs and foggy San Francisco streets afterward. These are a small number of meaningful physical locales, not a single setting and not a broad multi-regional span.",
+      "prompt_driven": true,
+      "prompt_basis": "locked alone with a supposed corpse in a dimly lit room of an unoccupied San Francisco dwelling",
+      "prompt_reasoning": "The prompt strongly centers the action in 'a dimly lit room of an unoccupied San Francisco dwelling,' which directly pushes the story toward a very limited setting scope. While it does not explicitly require exactly two to four locales, the constrained setup is the main reason the story inhabits only a small number of places."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is predominantly narrated through descriptive and psychological exposition, with only occasional stretches of direct quoted speech, mainly in the opening setup and the late reveal with Dr. Harmon.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story about Jarette, a man locked alone with a supposed corpse in a dimly lit room of an unoccupied San Francisco dwelling, as part of a macabre wager. Explore his steadfast resolution crumbling against the oppressive silence and deepening darkness, where his rational mind battles against primal fear.",
+      "prompt_reasoning": "The prompt asks to explore psychological deterioration, oppressive silence, darkness, and internal conflict, all of which naturally favor narration and interior description over extensive dialogue. Since Jarette is also 'locked alone,' the low-dialogue proportion mainly follows from the prompt's setup."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Jarette’s night in the room and his psychological ordeal. Secondary material exists—Dr. Harmon’s long-running experiment and the implied histories of previous subjects—but these support the central arc rather than forming multiple fully interwoven subplot lines.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story about Jarette, a man locked alone with a supposed corpse in a dimly lit room of an unoccupied San Francisco dwelling, as part of a macabre wager. Explore his steadfast resolution crumbling against the oppressive silence and deepening darkness, where his rational mind battles against primal fear. The story should delve into his escalating psychological torment and the horrifying events that unfold",
+      "prompt_reasoning": "The prompt defines a tightly focused central premise: Jarette alone in confinement, psychologically unraveling, with horrifying events unfolding. It does not invite multiple major side plots, so having only minor secondary arcs mainly results from that narrow prompt structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither celebrates Jarette as heroic nor condemns him through tragic flaw. It presents him as vain and performative at first, but also honest and introspective by the end, treating his fear and self-discovery with mixed, nuanced sympathy.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires psychological conflict and uncertainty about the true nature of the confinement, but it does not prescribe a moral stance toward Jarette such as heroic, condemnatory, or mixed. The ambivalent treatment is therefore a writerly interpretive choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration directly names emotions and states—e.g., Jarette is described as 'frightened,' 'embarrassed,' and under 'extreme stress.' Although bodily reactions and behavior also appear, the story most often makes emotion explicit in the narration.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore his steadfast resolution crumbling against the oppressive silence and deepening darkness, where his rational mind battles against primal fear. The story should delve into his escalating psychological torment",
+      "prompt_reasoning": "The prompt requires that the story 'explore' Jarette's crumbling resolve, psychological torment, and battle between rationality and primal fear, which strongly encourages direct articulation of emotional states. That makes explicit emotion labeling mainly prompt-driven, even if other methods could also have been used."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological, moving hour by hour through a single night. There are a few temporal shifts—brief references to events four hours earlier, the eleven months since Brentwood's death, eleven years of Harmon's experiment, and a short afterward summarizing Jarette's later life—but these are clearly framed and do not strongly disrupt the main linear flow.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story about Jarette, a man locked alone with a supposed corpse in a dimly lit room of an unoccupied San Francisco dwelling, as part of a macabre wager. Explore his steadfast resolution crumbling against the oppressive silence and deepening darkness, where his rational mind battles against primal fear. The story should delve into his escalating psychological torment and the horrifying events that unfold",
+      "prompt_reasoning": "The prompt presents a single-night confinement scenario with escalating events, which naturally supports mostly linear chronology. Although it does not explicitly forbid flashbacks or nonlinear structure, the assigned low discontinuity mainly follows from the prompt's event design."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "如何最好地效力",
+  "prompt_id": 1085,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The epilogue directly addresses the reader with second-person language: '它不要求你是什么人，才允许你读它。它只是放在那里，等着你准备好了，来。' This is explicit audience address rather than purely impersonal narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require direct address to the reader or any fourth-wall-breaking technique. That epilogue choice is a stylistic decision by the writer rather than something explicitly specified."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains many scenes with direct quoted speech, but these are interwoven with substantial narration, historical framing, description, and interior reflection. Dialogue is clearly present and important, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about Emma/Frank's situation and inner conflict, but it does not specify how much dialogue versus narration should be used. A balanced dialogue-to-narration ratio is therefore a writerly choice."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is primarily grounded in Flint, Michigan, but meaningfully inhabits several distinct places within that setting: the bookstore, the town square/recruitment area, the Hayward mansion, the bedroom above the shop, and the train-station departure route. Although backstory mentions New Brunswick, Montreal, Detroit, and later war zones, the main narrated action concentrates on a small set of concrete locales rather than many regions.",
+      "prompt_driven": true,
+      "prompt_basis": "在美国内战爆发之际，于弗林特的上流社会中周旋。弗兰克在日益高涨的全国热情中挣扎，尤其是在萨姆特堡陷落之后，以及在摩尔斯上尉率领的弗林特联邦灰衣军中从军的压力不断增加之后。",
+      "prompt_reasoning": "The prompt anchors the story in Flint high society at the outbreak of the Civil War and mentions pressures around enlistment in Flint, which strongly constrains the setting to a small number of related locales in that town. This makes a two-to-four-locale scope mainly prompt-driven."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit allusions to historical events, figures, songs, and books: Fort Sumter, Lincoln, Hawthorne, Longfellow, Webster, Uncle Tom's Cabin, Fanny Campbell, The Star-Spangled Banner, and Emma Edmonds's memoir. These references are not incidental; they significantly shape the story's meaning and texture, though the prose does not rely so densely on external reference that it becomes impossible without them.",
+      "prompt_driven": true,
+      "prompt_basis": "在美国内战爆发之际……尤其是在萨姆特堡陷落之后……这一秘密她一直谨慎守护着，灵感来自她珍爱的书，《范妮·坎贝尔，女海盗船长》。",
+      "prompt_reasoning": "The prompt explicitly invokes major historical referents and a specific cherished book as inspiration, which directly encourages a story dense with allusions to Civil War history and to that text. While the exact additional references are optional, the assigned high allusion density is mainly rooted in the prompt's required historical and literary frame."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Emma/Frank deciding to enlist and successfully doing so. Secondary material exists—especially the tension with Mrs. McCaffrey and the social pressure around Willie and the town—but these remain minor supporting arcs rather than multiple fully interwoven ensemble subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a central conflict—how Emma/Frank can best serve the Union without exposing her identity—but it does not require any particular number of subplots. Having only one or two minor secondary arcs is a structural choice beyond the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative presents the protagonist as brave, principled, and morally serious: she opposes slavery, risks exposure to serve, and is later historically vindicated. Although there are complications such as the desertion record, the story’s ultimate stance is admiring rather than critical or morally mixed.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames the protagonist around serving the Union under danger and preserving a secret identity, which tends to position her sympathetically, but it does not explicitly require an affirmative heroic moral stance. The admiring treatment is therefore mainly the writer's choice."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The main plot proceeds mostly from April 1861 in linear order, but it is repeatedly interrupted by substantial backward shifts into Emma's childhood, earlier cross-dressing, settlement in Flint, prior anti-slavery aid, and then a strong epilogue leap forward across years and decades. These jumps are clear and meaningful, though not so fragmented or disorienting as to merit the maximum level.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not call for flashbacks, an epilogue, or any non-linear chronology. It only provides a historical moment and internal conflict, so the strong time-jumping structure is not directly specified."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and affective states directly, such as fear, hesitation, pride, excitement, sorrow, and determination, often alongside some metaphorical support. Because emotions are repeatedly labeled in clear terms rather than only implied through action or bodily sensation, explicit labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt asks to 'explore' her inner conflict, it does not dictate that emotions be expressed through explicit labels rather than action, metaphor, or ambiguity. This mode of emotional presentation is a stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

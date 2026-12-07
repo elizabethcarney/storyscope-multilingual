@@ -1,0 +1,67 @@
+{
+  "story_title": "Muir on Shasta",
+  "prompt_id": 1109,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by expansive narration, description, and interior/philosophical exposition. Direct speech appears regularly in key scenes, but it occupies a relatively small proportion of the overall text rather than balancing or dominating the narration."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration does not directly address the reader with second-person audience address such as 'reader' or 'you' in that sense; it remains focused on Muir, Bixby, and the narrated events."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small set of linked physical places: the Sacramento Valley/Sisson Hotel area at the mountain’s base, the ascent on Mount Shasta, and especially the summit fumarole zone. Other places like Yosemite or San Francisco appear only in recollection or aftermath, not as fully inhabited story locations."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit allusions to historical figures, institutions, scientific concepts, and texts—John Muir, the California Academy of Sciences, Yosemite, Jeanne Carr, James Hutton, Siccar Point, the Cambrian and Carboniferous, and the authorial historical note. These references strongly shape the passage’s intellectual texture, though the story remains understandable without external knowledge, so it is not maximally allusion-dependent."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—e.g., Muir feels 'happiness,' 'affection,' 'gratitude,' 'love,' 'determination,' and Bixby feels concern and awe-adjacent reactions. Although bodily sensations and actions also appear, explicit labeling is the dominant mode."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the storm-survival episode on Mount Shasta. Secondary material includes Bixby's parallel experiential arc and Muir's later conservation resolve, but these remain tightly subordinate rather than forming multiple independent, interwoven plotlines."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats Muir as admirable and visionary: he leads the survival effort, undergoes transformative insight, and emerges with a noble commitment to speak for the natural world. His risks are framed as courageous and meaningful rather than condemned as tragic flaw or antiheroism."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The main ascent-and-storm plot is mostly chronological, but the narrative repeatedly disrupts linear flow with retrospective references (first ascent four years earlier, earlier experiences in Yosemite and storms), future-oriented framing ('would later describe,' 'would spend years trying to describe'), the long deep-time visionary expansions across billions of years, and the epilogue's jumps to weeks, months, decades, and the continuing present. These are frequent and substantial, though not so fragmented as to make chronology entirely unstable."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

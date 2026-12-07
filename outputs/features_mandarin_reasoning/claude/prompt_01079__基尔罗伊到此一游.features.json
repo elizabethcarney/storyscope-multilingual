@@ -1,0 +1,67 @@
+{
+  "story_title": "基尔罗伊到此一游",
+  "prompt_id": 1079,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses the reader multiple times, e.g. '我的名字你不必知道' and '在继续讲故事之前，我需要交代一些背景', explicitly positioning an audience being told the story."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story is primarily narrated in first-person prose with extensive description and reflection, but it also includes frequent stretches of direct quoted speech from multiple characters. Dialogue is important and recurring, yet it does not dominate the text over narration."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of recurring physical locales: chiefly the veterans hospital geriatric ward, especially rooms/hallways/lounge, and the adjacent old Victorian memorial park with its gazebo. Other places like past war zones are remembered rather than physically inhabited in the present action, so the count fits two to four locales rather than many regional sites."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit cultural and historical allusions that materially shape its texture: multiple wars (WWII, Korea, Vietnam, Normandy, Guadalcanal, Leyte Gulf, Chosin Reservoir), the Victorian era, and named historical-style figures and settings. These references are not merely decorative; they organize characterization, atmosphere, and theme. However, the prose does not depend on dense intertextual decoding of many external texts or brands, so 5 would be too strong."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is mainly one central supernatural-defense arc, but it includes a few meaningful secondary strands, especially Williams's partial loss/recovery/death and Johnson Nurse's historical investigation into the park and Isabella. These enrich the main line without creating a full ensemble of equally weighted independent arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The unnamed narrator is ultimately framed as courageous, perceptive, and morally admirable. He helps organize resistance, protects others, and preserves memory; the narrative honors rather than criticizes him, even while presenting him humbly as part of a collective effort."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main action largely proceeds in chronological order across several days and nights, but the narration repeatedly inserts background histories, war memories, references to events thirty years earlier, and a six-month-later epilogue. These time shifts are noticeable and moderately disruptive, but not so frequent or radical as to fragment the storyline completely."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters' emotions are most often conveyed through physicalized imagery and metaphorical sensations—e.g., heaviness in the hands, pressure like deep water, warmth in the corridor, and the sense of something being hollowed out—rather than primarily through direct labels or pure action cues."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

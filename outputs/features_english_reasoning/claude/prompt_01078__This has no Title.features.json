@@ -1,0 +1,67 @@
+{
+  "story_title": "This has no Title",
+  "prompt_id": 1078,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story contains virtually no direct quoted speech exchanged between characters; it is dominated by first-person narration, reflection, and description. Quoted material appears mainly as interior thoughts rather than spoken dialogue."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is a first-person interior monologue addressed to the self, not to a reader or audience; it never uses direct second-person address to speak to 'reader' explicitly."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits the bus interior, but it also meaningfully includes the broader nighttime city seen through the windows and the final pavement/street outside the narrator's stop before walking home. These are a small number of distinct locales, not a single setting and not many dispersed regions."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit external references, chiefly the Hemingway allusion about bankruptcy and a brief mention of meditation apps as a contemporary cultural artifact. These references are minor and do not structure the prose, which is otherwise inward, observational, and self-contained."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator’s emotions are conveyed mainly through bodily heaviness, inability to move, aching chest, stinging eyes, warmth, and extended metaphors like collapse, withoutness, and the gap being the size of a continent, rather than mostly direct emotion labels or action-only cues."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is tightly centered on a single interior crisis during one bus ride: the protagonist's burnout-induced collapse and partial recovery. Other figures on the bus add resonance and contrast, but they do not develop into independent secondary arcs or substantive subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist with sympathy and compassion rather than condemnation, but it does not frame them as heroic. Their condition is presented as human vulnerability and partial endurance, yielding a mixed, reflective stance rather than clearly affirmative or critical."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly told in a continuous present-time bus ride, with only mild temporal disruption through reflective references to the past ('used to,' 'two weeks in August,' 'eleven days') and some uncertainty about elapsed minutes. These do not sharply fracture chronology, so disruption is low rather than moderate or high."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "燃烧的猫王",
+  "prompt_id": 1101,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly reflective first-person narration and description, with some direct quoted exchanges between the narrator and Lindy or family members. Dialogue is clearly present and important, but it occupies a relatively small proportion of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires an unnamed narrator's perspective and asks for psychological exploration, but it does not specify how much direct dialogue versus narration the story should contain. A low-dialogue balance is a stylistic choice by the writer, not a direct requirement."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits Maple Leaf Road and house no. 17/the narrator’s suburban street, with secondary meaningful settings including the park and the abandoned nursery on the edge of the suburb. Later places like college, later apartments, and the redeveloped site are mentioned retrospectively rather than fully inhabited as active story spaces.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者是一个住在安静郊区、善于观察的青少年……故事最终走向他们怪诞的仪式：在废弃的苗圃里点燃一个猫王稻草人。",
+      "prompt_reasoning": "The prompt explicitly establishes a quiet suburb as the main setting and requires the story to culminate in an abandoned nursery, which directly creates a small set of core locations rather than a wide geographic scope."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator is reflective and self-analytical, but never explicitly addresses the reader as 'you' in the sense of speaking to an audience or reader directly; second-person uses are internal or refer to characters/generalized statements.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or for metafictional audience engagement. The absence of fourth-wall breaking is therefore not directly caused by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit cultural and historical allusions—Elvis Presley, Graceland, Sun Studio, old Hollywood, B movies, folklore, ancient funerary rituals, and specific cultural-historical domains—which repeatedly shape characterization and theme rather than appearing only incidentally.",
+      "prompt_driven": true,
+      "prompt_basis": "林迪是个痴迷于旧好莱坞、冷僻知识，以及通过“燃烧”来获得救赎这一概念的女孩。故事最终走向他们怪诞的仪式：在废弃的苗圃里点燃一个猫王稻草人。",
+      "prompt_reasoning": "The prompt explicitly makes Lindy obsessed with old Hollywood, obscure knowledge, and a cat-shaped Elvis-related ritual object, so a high density of cultural allusions is strongly motivated by the prompt itself."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is mostly anchored in the summer's chronology, but it is repeatedly interrupted by reflective temporal shifts: retrospective framing from many years later, summary leaps across days and weeks, and returns to reinterpret earlier events. These jumps are frequent and meaningfully disrupt simple linear flow, though the overall plot remains recoverable.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does ask for lasting emotional aftermath and struggles with memory, which can encourage retrospective structure, but it does not require frequent or strongly disruptive time jumps. The degree of chronological discontinuity is therefore mainly a writerly structural choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on the narrator's fascination with Lindy and the ritual burning at the nursery. Secondary arcs exist but remain limited: Lindy's grief over her mother's death and the narrator's later-life reflection on memory and meaning. These support rather than rival the central line, so the story has a small number of minor subplots rather than no subplot structure or a large ensemble weave.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a central relationship, obsession, ritual, and aftermath, but it does not require any particular number of subplots. Having one or two minor secondary arcs is an authorial expansion beyond the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is treated with sympathy, but not as a heroic figure. He is passive, complicit in a troubling ritual, self-aware about his obsession, and never fully resolves whether he should have intervened. The narrative neither condemns him as chiefly tragic through a fatal flaw nor elevates him affirmatively; instead it presents him as morally and emotionally mixed.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for obsession, shock, and emotional aftermath around a horrifying and senseless act, which makes a morally mixed treatment plausible, but it does not explicitly dictate the story's evaluative stance toward the protagonist. That ambivalence is a narrative choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often conveys emotion through bodily feelings and figurative imagery: heat, tightness in the throat, stomach tightening, feeling outside glass, smoke and fire imagery, and metaphors of orbit, cracks, and burning. While some emotions are explicitly named, the dominant mode is sensory-metaphorical embodiment.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks the story to explore infatuation, emotional aftermath, memory, and shock, but it does not prescribe that emotions be expressed primarily through embodied sensations and metaphors rather than explicit labels or actions. That is a stylistic execution choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

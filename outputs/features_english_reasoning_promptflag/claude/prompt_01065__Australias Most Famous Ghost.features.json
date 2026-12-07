@@ -1,0 +1,96 @@
+{
+  "story_title": "Australia's Most Famous Ghost",
+  "prompt_id": 1065,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story contains virtually no quoted speech; events are conveyed through descriptive narration, summary, and interior-oriented third-person prose rather than direct dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the scenario, characters, and major events, but it does not require any particular amount of direct dialogue. A story about this event could include substantial quoted speech or almost none, so this value reflects the writer's stylistic choice."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person throughout and never directly addresses the reader or audience with second-person appeals or explicit audience markers.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or forbids it. The absence of fourth-wall breaking comes from the writer's narrative choice rather than an explicit prompt constraint."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits Farley’s farm/paddock and the nearby creek search site, with a brief but meaningful shift to the magistrate’s place the next morning. These are a small number of distinct physical locales within one district, not a single uninterrupted setting and not many locations.",
+      "prompt_driven": true,
+      "prompt_basis": "James Farley, a respected farmer in Campbelltown, encounters the spectral form of Frederick Fisher on a fence rail late one night, its dead eyes and terrifying moan pointing toward the creek, forcing Farley to grapple with the supernatural event that exposes a heinous crime and leads authorities to Fisher's mutilated body.",
+      "prompt_reasoning": "The prompt explicitly anchors the story in Campbelltown and requires action around a fence rail and a creek, plus the aftermath leading authorities to Fisher's body. That setup naturally entails a small number of distinct locales rather than one single place or many regions."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit historical-cultural references—1826, Campbelltown, the colonial setting, the named figures Frederick Fisher and George Worrall, the magistrate, convict history, and the well-known ghost-story context—but these references support the narrative rather than dominating it through dense allusive layering.",
+      "prompt_driven": true,
+      "prompt_basis": "James Farley, a respected farmer in Campbelltown, encounters the spectral form of Frederick Fisher",
+      "prompt_reasoning": "The prompt itself supplies historically specific names and place references—James Farley, Frederick Fisher, and Campbelltown—which directly create an allusive/historical texture. The exact density is still somewhat shaped by execution, but the presence of several explicit external references is prompt-based."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The narrative is tightly focused on a single chain of events: Farley witnesses Fisher's ghost, reports it, the body is found, and Worrall is punished. Background details about Fisher's disappearance and colonial life support the main plot rather than forming secondary arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where James Farley, a respected farmer in Campbelltown, encounters the spectral form of Frederick Fisher on a fence rail late one night, its dead eyes and terrifying moan pointing toward the creek, forcing Farley to grapple with the supernatural event that exposes a heinous crime and leads authorities to Fisher's mutilated body.",
+      "prompt_reasoning": "The prompt lays out a single tightly focused narrative arc: Farley sees the ghost, is forced to confront the event, and this leads to discovery of the body. It does not invite or require secondary plotlines, so the lack of significant subplots is mainly a consequence of the prompt's narrowly specified action."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "James Farley is presented as credible, responsible, and morally serious; his decision to report the apparition leads directly to justice for Fisher. The story validates his action rather than criticizing or morally complicating him.",
+      "prompt_driven": true,
+      "prompt_basis": "James Farley, a respected farmer in Campbelltown, encounters the spectral form of Frederick Fisher on a fence rail late one night, its dead eyes and terrifying moan pointing toward the creek, forcing Farley to grapple with the supernatural event that exposes a heinous crime and leads authorities to Fisher's mutilated body.",
+      "prompt_reasoning": "The prompt frames Farley as \"a respected farmer\" and makes him the one forced to confront the supernatural sign that helps expose a heinous crime. That wording strongly predisposes an affirmative, morally validated treatment of him."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly linear: ominous night, apparition, report to magistrate, discovery, arrest, and later recollection. There are brief temporal shifts backward and forward ('some months prior,' 'in later years'), but they are limited and do not strongly disrupt chronological flow.",
+      "prompt_driven": true,
+      "prompt_basis": "encounters the spectral form of Frederick Fisher on a fence rail late one night, its dead eyes and terrifying moan pointing toward the creek, forcing Farley to grapple with the supernatural event that exposes a heinous crime and leads authorities to Fisher's mutilated body",
+      "prompt_reasoning": "The prompt describes a straightforward sequence of events in chronological order—encounter, indication toward the creek, confrontation with the event, exposure of the crime, discovery of the body. It does not call for nonlinear structure, so a low level of chronological discontinuity is mainly prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is conveyed mainly through physical reactions and sensory metaphors: Farley’s shaking hand, inability to speak, full-body trembling, feeling the moan in his teeth and eyes, and the atmosphere of dread rendered through vivid bodily sensation rather than simple emotion labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt implies a frightening supernatural atmosphere, but it does not specify how emotions must be rendered on the page. Using embodied sensations and metaphors instead of explicit labels or action-only cues is the writer's stylistic decision."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

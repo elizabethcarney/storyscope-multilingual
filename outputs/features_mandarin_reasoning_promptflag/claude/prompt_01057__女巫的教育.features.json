@@ -1,0 +1,96 @@
+{
+  "story_title": "女巫的教育",
+  "prompt_id": 1057,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains one or two clear cultural allusions, most notably to Maleficent/Disney imagery and a minor church-dome comparison, but it does not build a dense intertextual network or rely heavily on outside references.",
+      "prompt_driven": true,
+      "prompt_basis": "紧紧抱着自己的玛琳菲森玩偶，从女巫“温柔”的声音和强大的形象中寻求慰藉与认同",
+      "prompt_reasoning": "The assigned allusion density is mainly prompt-driven because the prompt explicitly requires Lizzie to cling to a Maleficent doll and seek comfort in the witch's voice and image, which directly imports a recognizable external cultural reference. A low-but-present allusion level follows from that requirement, even if any additional allusions were optional."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of recurring physical places: the family home (kitchen, bedroom, backyard), the kindergarten/school, and the park, with the hospital appearing only briefly in memory. This is more than a single primary location, but not a broad many-locales or multi-regional setting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The number of locales is not directly specified by the prompt. While the prompt mentions parents and a kindergarten teacher, which makes home and school likely, it does not require the story to inhabit exactly two to four distinct places; that scope results from the writer's execution."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains frequent direct speech between Lizzie, her parents, and the teacher, plus imagined exchanges with Maleficent, but most of the text is still devoted to narration, description, and interior reflection. Dialogue is substantial yet does not dominate.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The dialogue-to-narration ratio is not fixed by the prompt. The prompt asks for Lizzie's perspective and names several relationships, but it does not require any particular amount of direct quoted speech versus narration."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and does not directly address the reader or audience with second-person appeals or explicit audience invocation. Dialogues are between characters only.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The absence of direct address is not a direct consequence of the prompt. The prompt specifies perspective ('from Lizzie's point of view') but does not prohibit second-person audience address or otherwise determine fourth-wall behavior."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Lizzie's struggle to be seen and understood within her family and school while discovering possible magic. Secondary material exists—her emerging magical abilities and the parents' adjustment to Rosemary—but these support the core arc rather than forming many fully separate interwoven plotlines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The subplot density is not explicitly dictated by the prompt. The prompt gives a central arc—Lizzie feeling excluded, identifying with Maleficent, and confronting emerging magic—but whether supporting elements become minor subplots or fuller interwoven arcs is a compositional choice."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is deeply sympathetic to Lizzie and validates her inner life, but it does not frame her in straightforward heroic terms. Her thorn/self-witch identity carries unsettling edges, ambiguity, and emotional intensity, and the ending preserves uncertainty rather than declaring her simply noble or flawed.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The morally mixed stance is partly encouraged by the prompt's unsettling material, but it is not strictly required. The prompt asks to explore an 'unsettling intersection' and end with an action suggesting wishes manifesting in reality, which invites ambiguity, yet the exact moral framing of Lizzie remains the writer's choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly linear in its present-tense progression across about two weeks, but it includes several clear backward looks to earlier times (e.g., Rosemary's birth, the Maleficent doll at age three, kindergarten memories). These shifts are noticeable yet not extreme or highly disorienting, so the temporal disruption is moderate rather than minimal or severe.",
+      "prompt_driven": true,
+      "prompt_basis": "在她的妹妹罗斯玛丽出生后，她越来越觉得自己被排挤在外。跟随莉齐，她紧紧抱着自己的玛琳菲森玩偶，从女巫“温柔”的声音和强大的形象中寻求慰藉与认同，尤其是在她的父母和幼儿园老师迪金斯夫人似乎都不愿理会她日渐萌发的魔法身份时。探索莉齐鲜明的幻想世界与她初现端倪、无法解释的力量之间令人不安的交汇",
+      "prompt_reasoning": "The moderate chronological discontinuity is mainly prompted by the setup, because the story must cover Lizzie's feelings after Rosemary's birth and also her earlier relation to Maleficent, parents, and teacher, which naturally calls for some backward reference. However, the exact degree of time-jumping is not tightly specified. Still, the assigned moderate level is substantially rooted in the prompt's before/after structure."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through bodily feelings and metaphorical imagery: Lizzie’s stomach dropping, throat tightening, chest expanding, and recurring images of doors, roots, soil, and rivers. While some explicit labels appear, the dominant mode is sensory-metaphoric interior description.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The dominant emotional-expression mode is not directly specified. Although the prompt encourages an interior, uncanny exploration of Lizzie's fantasy world and emerging powers, it does not require emotions to be conveyed primarily through embodied sensations and metaphors rather than labels or behavior."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

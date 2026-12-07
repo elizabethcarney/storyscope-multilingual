@@ -1,0 +1,96 @@
+{
+  "story_title": "In Red, with Pearls",
+  "prompt_id": 1112,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never addresses 'the reader' or 'audience' directly in the narration or dialogue. Even the addendum note is addressed to Warren, an internal character, not to external readers.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify anything about breaking or not breaking the fourth wall, direct address, or narrative stance toward the reader. This value reflects the writer's execution rather than a requirement of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many extended exchanges between Warren and Kyle, plus conversations with Celeste and others, but substantial descriptive and action-focused narration still frames and carries the plot. Dialogue is frequent, yet it does not dominate the text completely.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives characters, setting, conflict, and approximate length, but it does not require a dialogue-heavy or narration-heavy balance. A frequent-dialogue mix is a stylistic choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story meaningfully moves among several distinct places—riverbank, Jadwin office, Hanford reach field sites, Celeste's shop in Pasco, Kyle's apartment in Kennewick, and the final outbuilding—but all remain within the Tri-Cities/Hanford area of southeastern Washington rather than spanning multiple regions.",
+      "prompt_driven": true,
+      "prompt_basis": "Warren Smith, a werewolf private detective in the Tri-Cities, works to protect his human partner Kyle Brooks from escalating supernatural threats. A zombie attack on Kyle reveals a dangerous magical assassin",
+      "prompt_reasoning": "The prompt explicitly places the story in 'the Tri-Cities' and has Warren navigating 'the dark corners of their world,' while also involving a zombie attack, an assassin, and protective action across the case. That setup directly supports the story inhabiting many locales within one region rather than multiple regions."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage repeatedly invokes real places and historical/cultural material—Tri-Cities, Hanford, the Manhattan Project, Cold War cleanup, Spokane, Hollywood zombies, and the Marrok mythology from urban fantasy context. These references meaningfully shape setting and atmosphere, though the prose does not depend on an extremely dense network of allusions on every page.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Some allusive material is directly prompted by the named setting and supernatural elements: 'werewolf,' 'zombie,' 'magical assassin,' and 'Tri-Cities' naturally bring in mythic and real-world references. However, the assigned density level depends heavily on the writer's elaboration, especially references like Hanford, the Manhattan Project, Cold War cleanup, Hollywood zombies, and other contextual allusions not demanded by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the investigation of the disappearances and confrontation with Vesper. Secondary material exists—especially the deepening Warren/Kyle partnership and the lingering thread about the Collector—but these support the central case rather than forming multiple equally developed interwoven arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mainly specifies a central plot: Warren protects Kyle, a zombie attack reveals an assassin, and Warren ultimately uses brutal extralegal justice while balancing predatory nature and loyalty. It does not require additional subplots, nor does it dictate exactly how many secondary arcs appear. The subplot density is therefore a writerly choice."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative clearly respects Warren’s courage, loyalty, and protective role, but it also emphasizes the brutality and moral weight of his final violence and the imperfect outcome. He is validated without being presented as purely heroic or unproblematically righteous.",
+      "prompt_driven": true,
+      "prompt_basis": "forcing Warren to dispense a brutal, extralegal justice. The story follows Warren as he balances his predatory nature with his fierce loyalty",
+      "prompt_reasoning": "The prompt explicitly frames Warren as balancing 'his predatory nature with his fierce loyalty' and calls for 'a brutal, extralegal justice,' which directly encourages a morally mixed presentation rather than a purely heroic one."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main plot proceeds mostly in linear chronological order over several weeks, with only mild temporal shifts such as brief backstory, references to earlier events, and the later 'Three Weeks Later' section break. These jumps are clear and not strongly disruptive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a sequence of events, but it does not require flashbacks, time jumps, or a mostly linear chronology. A mildly discontinuous structure is a narrative choice rather than something specified by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and internal states directly—e.g., Warren is 'annoyed,' Kyle is 'alarmed,' characters are 'scared,' 'shaken,' and protective—rather than relying mainly on bodily metaphor, action alone, or suppression.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt emphasizes Warren's loyalty and inner balance, it does not prescribe how emotions must be conveyed on the page—whether through explicit labels, bodily metaphor, action, or suppression. This value comes from the writer's style."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

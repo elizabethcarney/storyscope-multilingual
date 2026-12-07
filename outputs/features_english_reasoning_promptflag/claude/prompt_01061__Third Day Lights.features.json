@@ -1,0 +1,96 @@
+{
+  "story_title": "Third Day Lights",
+  "prompt_id": 1061,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains extensive direct quoted exchanges between Naeve, Israphel, and Kor throughout most sections, but these are still embedded within substantial descriptive and expository narration rather than fully dominating the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets characters, setting, and a disruptive arrival with presented tasks, which makes some interaction likely, but it does not explicitly require a dialogue-heavy proportion. A frequent-dialogue balance is a writerly execution choice rather than a direct prompt consequence."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage does not rely on explicit references to external texts, myths, historical events, brands, or recognizable cultural artifacts. Terms like 'Israphel' may faintly echo prior traditions, but the story’s texture is overwhelmingly self-contained rather than allusively driven.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for references to outside texts, myths, history, brands, or other cultural artifacts. A low allusion density therefore reflects the writer's style rather than an explicit prompt requirement."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is in third person and never addresses the reader or audience directly with second-person framing such as 'reader' or 'you' as audience. Occasional generic 'you' appears only in figurative description, not as direct address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies perspective 'from the perspective of Naeve,' but it does not instruct the story to address the reader directly or avoid doing so. The absence of fourth-wall breaking is thus not directly determined by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits Kor, the living castle, and its immediate surrounding Ashfield desert, with meaningful movement between tower, gatehouse, Amber Hall, deep/root chambers, and exterior desert approach. It gestures to distant cities and neighboring universes, but those are described rather than fully inhabited as active physical settings.",
+      "prompt_driven": true,
+      "prompt_basis": "from the perspective of Naeve, an ancient, shape-shifting demon living in a sentient castle in a scorched desert, where the arrival of a mysterious supplicant named Israphel disrupts her solitary existence",
+      "prompt_reasoning": "The prompt explicitly anchors the story in a sentient castle in a scorched desert and centers the arrival of Israphel there. That setup strongly drives a small number of core locales rather than a wide geographic spread, even though exact room-level movement remains up to the writer."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Naeve's encounter with Israphel and her decision whether to join his universe-consuming mission. Secondary material exists—especially Kor's latent potential/relationship with Naeve and the mystery-test structure of the three tasks—but these support the central arc rather than forming multiple fully independent interwoven storylines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a main encounter and thematic arc involving Israphel's arrival, perplexing tasks, cosmic mission, and Naeve's shifting perspective. It does not explicitly require separate subplots, so having only minor secondary arcs is a matter of construction rather than direct prompt specification."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Naeve is treated with seriousness and sympathy, and her growth is affirmed, but her final choice is not framed as simply heroic. She joins a morally fraught project of preserving reality through consuming universes. The narrative emphasizes understanding, complexity, and unresolved ethical tension rather than pure endorsement or condemnation.",
+      "prompt_driven": true,
+      "prompt_basis": "As Israphel presents perplexing tasks and reveals a cosmic mission to retrieve all humanity by consuming other universes, explore Naeve's shifting perspectives—from disdain to a reluctant understanding—as their profound differences in power, purpose, and philosophy converge",
+      "prompt_reasoning": "The prompt explicitly frames a morally fraught situation: a 'cosmic mission to retrieve all humanity by consuming other universes' and asks to explore Naeve's movement from disdain to reluctant understanding as philosophies converge. That directly supports an ambivalent or morally mixed stance toward the protagonist rather than simple heroization."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters' emotions are most often conveyed through physicalized imagery and metaphorical sensations: Kor's fear is a 'clenching of the walls,' Israphel is 'tired' like 'a river,' and Naeve experiences emotion as layered geological pressure and weight rather than mainly via direct labels or action-only cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore shifting perspectives and profound differences in philosophy, but it does not specify that emotions must be conveyed through embodied sensations and metaphors rather than labels or actions. That mode of emotional expression is a stylistic choice by the writer."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly told in forward sequence, but it includes several notable temporal displacements: large retrospective spans ('lived inside Kor for four hundred and twelve years'), compressed summaries of multi-day events, deep historical references, and an epilogue that jumps ahead. These shifts are clear and meaningful but do not heavily fragment chronology, so the disruption is moderate rather than minimal or extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt implies some temporal span through ancient age, solitary existence, shifting perspectives, and a cosmic mission, but it does not explicitly require moderate chronological discontinuity or time jumps. The degree of temporal disruption is therefore an implementation choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

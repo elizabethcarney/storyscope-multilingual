@@ -1,0 +1,96 @@
+{
+  "story_title": "BIANCA'S HANDS",
+  "prompt_id": 1102,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and never directly addresses the reader or audience with second-person framing such as 'reader' or explicit audience appeals.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any direct address to the reader or forbid it. Whether the narration breaks the fourth wall is a stylistic choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: Ran's shop in town, the Voss house and its interior spaces, and the house's garden/grounds with the larches and wall. These are several significant locales, but all remain within one local region rather than expanding into many settings.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where Ran, a simple shop assistant, becomes enthralled by the otherworldly beauty and uncanny sentience of Bianca's hands. Following Ran as he moves into the isolated house of Bianca and her mother",
+      "prompt_reasoning": "The prompt explicitly requires movement into Bianca and her mother's isolated house, which strongly entails at least Ran's prior life and the house as meaningful locales. That directly supports a small multi-location scope rather than a single fixed setting."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only one clear explicit cultural-historical allusion: 'lares,' identified as Roman household spirits. Other imagery is original rather than referential, so the allusive texture is present but minor, not dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not call for any allusions to external texts, myths, history, or cultural artifacts. The low level of allusion is therefore a writerly choice, not something directly specified."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated through descriptive exposition and interior-oriented narration, with occasional short stretches of quoted speech. Dialogue appears at key moments but occupies a small proportion of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a story focus and approximate length, but says nothing about how much dialogue versus narration should be used. A narration-heavy treatment is not directly required."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Ran's growing fixation with Bianca's hands and his eventual transformation through contact with them. Secondary material exists but remains minor: his abandoned shop life, estranged contact with his sister, and Madame Voss's history with prior seekers. These enrich the main arc rather than forming multiple fully interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Following Ran as he moves into the isolated house of Bianca and her mother, explore his escalating, single-minded devotion to these hands, which appear to live independently from Bianca's 'imbecile' body. The story should culminate in the terrifying and sublime 'possession' Ran yearns for, revealing the true nature of their strange connection and the ultimate sacrifice demanded for such a bond.",
+      "prompt_reasoning": "The prompt lays out a single dominant arc: Ran's enthrallment, move into the house, escalating devotion, and final possession/sacrifice. That concentration on one central progression directly favors only limited subplotting."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Ran's trajectory is presented as both dangerous and fulfilling. His obsession isolates him and destabilizes his ordinary life, yet the ending frames his surrender to this new reality as authentic completion and belonging. The narrative neither straightforwardly condemns nor purely celebrates him, making the stance morally mixed.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a terrifying yet sublime culmination and a devotion Ran yearns for, which encourages complexity, but it does not explicitly require an ambivalent moral stance toward him. That evaluative framing remains the writer's choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly chronological, but it includes repeated time jumps and compressions across weeks and months ('every Thursday,' 'by the fourth visit,' 'on the seventh Thursday,' 'in six weeks,' 'fifteen years ago'). These shifts alter pacing and skip intervals, yet they do not radically scramble chronology or create severe temporal disorientation.",
+      "prompt_driven": true,
+      "prompt_basis": "Following Ran as he moves into the isolated house of Bianca and her mother, explore his escalating, single-minded devotion to these hands... The story should culminate in the terrifying and sublime 'possession' Ran yearns for",
+      "prompt_reasoning": "The prompt requires an escalating devotion culminating in possession and sacrifice, which implies development over time rather than a single moment. That makes some temporal progression and compression directly likely, though not extreme discontinuity."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are primarily conveyed through visceral sensations and metaphorical experience: Ran feels 'a key turning in a lock,' terror and sublimity are described through bodily transformation, and understanding comes as warmth, pressure, music, and reorganization rather than simple labels or action-only cues.",
+      "prompt_driven": true,
+      "prompt_basis": "becomes enthralled by the otherworldly beauty and uncanny sentience of Bianca's hands... explore his escalating, single-minded devotion... The story should culminate in the terrifying and sublime 'possession' Ran yearns for",
+      "prompt_reasoning": "The prompt's emphasis on 'otherworldly beauty,' 'uncanny sentience,' 'terrifying and sublime,' and yearning strongly steers the story toward visceral, metaphor-rich emotional expression rather than flat labeling. The assigned mode is therefore mainly prompted by the requested tone and subject matter."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

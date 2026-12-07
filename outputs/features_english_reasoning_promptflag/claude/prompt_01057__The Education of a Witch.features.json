@@ -1,0 +1,96 @@
+{
+  "story_title": "The Education of a Witch",
+  "prompt_id": 1057,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of recurring places: chiefly Lizzy’s home (especially her bedroom, nursery, garden, and downstairs family space), plus nursery school, the hospital, and her grandmother’s house. These are more than a single location, but they do not expand into a broad regional or international geography.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies some core settings or situational domains—home life after Rosemary's birth and nursery school via Mrs. Dickens—but it does not determine that the story must inhabit exactly two to four distinct locales. That scope results from the writer's expansion choices."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains frequent direct quoted speech between Lizzy, her parents, Mrs. Dickens, and Mal, but it is still predominantly carried by substantial narration, description, and interior reflection. Dialogue is clearly important, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt specifies how much direct dialogue versus narration the story should use. A balanced mix is a stylistic choice by the writer, not a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains one or two clear cultural/literary allusions, most notably to Maleficent/Disney and a minor nod via the surname Dickens, but it does not build a dense network of external references or rely on allusion structurally.",
+      "prompt_driven": true,
+      "prompt_basis": "her Maleficent puppet",
+      "prompt_reasoning": "The prompt explicitly requires Lizzy to cling to her 'Maleficent puppet,' which directly imports at least one external cultural allusion. That requirement largely explains the presence of a low but definite allusion density."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and never directly addresses the reader as 'you' in a rhetorical audience-address sense; the final conditional 'if you had been in the room' is hypothetical scenic framing rather than explicit reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story 'from the perspective of Lizzy,' but it does not specify whether the narration should or should not address the reader directly. The absence of fourth-wall breaking is therefore not directly required by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly, especially for Lizzy: she is described as puzzled, territorial, frustrated, furious, peaceful, and terrible/guilty, rather than relying primarily on indirect cues or bodily metaphor alone.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks the story to 'Explore' Lizzy's feelings of displacement and solace, but it does not require emotions to be conveyed through explicit labels rather than action, metaphor, or ambiguity. That mode of expression is a writerly choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Lizzy's emotional and moral adjustment to Rosemary's arrival through her bond with Mal and her sense of power. Secondary material exists—especially nursery-school tensions with Mrs. Dickens/Marcus and the father-daughter reconnection—but these remain minor arcs supporting the central storyline rather than multiple equally interwoven plotlines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a central arc focused on Lizzy, Rosemary, Maleficent, dismissal by adults, and a culminating act of possible real magic. It does not require one or two minor subplots; subplot density depends on how the writer develops the material."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is sympathetic to Lizzy and affirms her growth, but it does not treat her as purely heroic. She acts out of jealousy, harms Rosemary through dark intention, then recognizes the cost and chooses care. The ending validates her development while preserving moral complexity rather than simple heroization or tragic condemnation.",
+      "prompt_driven": true,
+      "prompt_basis": "an untidy child who feels increasingly displaced after the birth of her baby sister, Rosemary. Follow Lizzy as she clings to her Maleficent puppet, finding solace and validation in the witch's \"kind\" voice and powerful image, especially as her parents and nursery school teacher, Mrs. Dickens, seem to dismiss her burgeoning magical identity. Explore the unsettling convergence of Lizzy's vivid fantasy world and her burgeoning, inexplicable powers, culminating in an act that suggests her wishful thinking might be manifesting in reality.",
+      "prompt_reasoning": "Because the prompt requires Lizzy to feel displaced, embrace a dark magical identity, and culminate in an unsettling act suggesting her wishes affect reality, it directly encourages a morally mixed treatment rather than a simply heroic one."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological, moving from before Rosemary’s birth through the early weeks after. There are only mild temporal shifts such as retrospective background ('before Rosemary,' birthday six months earlier, earlier Saturdays) and summary jumps across days or weeks, but these do not strongly disrupt linear flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt implies a developmental sequence—from Rosemary's birth through increasing displacement to a climax—but it does not specifically require the low level of time-jumping represented by this value. The mostly chronological handling is a structural choice by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

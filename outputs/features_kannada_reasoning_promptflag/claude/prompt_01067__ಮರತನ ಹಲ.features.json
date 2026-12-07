@@ -1,0 +1,96 @@
+{
+  "story_title": "ಮರೆತಿನ ಹೊಲ",
+  "prompt_id": 1067,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The text explicitly addresses the audience with phrases equivalent to 'I can instead help' and 'If you want a different kind of story, let me know,' which directly speaks to the reader/user.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story from the perspective of the flowers, but it does not require direct address to the reader or any fourth-wall breaking. That feature comes from the actual response format, not from the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear explicit allusions to external texts, myths, historical events, brands, or named cultural artifacts. It is a refusal/explanatory note with general references only, so the allusive density is minimal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for references to external texts, myths, history, brands, or cultural artifacts. So a value of no clear allusions is not directly specified by the prompt; it is simply a writer choice or absence of such choice."
+    },
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The text contains no quoted direct speech between characters and is almost entirely expository/refusal-style prose with bullet points. Therefore it has essentially no direct dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requests a short story from the collective perspective of flowers and emphasizes atmosphere, hunger, and survival, but it does not explicitly require little or no dialogue. The low-dialogue outcome is plausible, yet not directly mandated."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The provided text is not an actual story scene but a refusal/meta-response, so it does not meaningfully inhabit multiple physical settings. The only implied place is a vague 'forgotten field' mentioned as an alternative idea, which is not developed into a separate locale.",
+      "prompt_driven": true,
+      "prompt_basis": "ಅನೇಮೋನ್ ಮತ್ತು ಮರೆತಿನ ಹೊಲದಲ್ಲಿನ ಇತರ ಹೂಗಳ ದೃಷ್ಟಿಕೋನದಿಂದ ಒಂದು ಚಿಕ್ಕ ಕಥೆಯನ್ನು ಬರೆಯಿರಿ",
+      "prompt_reasoning": "The prompt explicitly centers the story in 'the field of forgetting' and frames events around flowers in that field and humans coming toward it. This strongly directs the story toward a single primary location."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "There is no actual developed narrative arc; the text is a refusal/meta-response describing disallowed content and offering alternatives, so no substantive secondary plotlines are present.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a central situation and thematic conflict, but it does not say the story must avoid subplots. Whether there are no significant subplots is a compositional choice rather than a direct consequence of the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The text does not present a central protagonist in a story world. Because there is no enacted protagonist to affirm, condemn, or frame as antiheroic, the closest fit is an indeterminate/ambivalent stance rather than any clear evaluative position.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames the flowers as memory-devouring predators facing desperation and the need for restraint, which suggests complexity, but it does not explicitly require an ambivalent or morally mixed stance toward a protagonist. That evaluative framing remains the writer's choice."
+    },
+    "TMP_ORD_010": {
+      "value": 1,
+      "reasoning": "The text is not an actual narrative but a refusal and offer of alternatives, so it contains no developed chronology or time shifts. There are no flashbacks, flashforwards, or disruptive jumps in temporal order.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not prescribe flashbacks, nonlinear structure, or time jumps; however, it also does not require strictly linear chronology. Therefore a minimally discontinuous timeline is not directly prompt-specified."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The text is not an actual narrative but a refusal describing the excluded story content. It refers to fear/horror and harmful acts directly rather than conveying characters' emotions through bodily imagery, action cues, or sustained ambiguity.",
+      "prompt_driven": true,
+      "prompt_basis": "ಹೆಚ್ಚುತ್ತಿರುವ ನಿರಾಶೆಯನ್ನು ಮತ್ತು ಅವರ ಆಳವಾದ ಹಸಿವನ್ನು ತಣಿಸಲು",
+      "prompt_reasoning": "The prompt explicitly names emotional states like growing despair and deep hunger, which directly encourages emotion to be conveyed through explicit labels rather than only through action or bodily cues."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

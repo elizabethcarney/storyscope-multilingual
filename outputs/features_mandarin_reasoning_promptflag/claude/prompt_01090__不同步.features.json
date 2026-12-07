@@ -1,0 +1,96 @@
+{
+  "story_title": "不同步",
+  "prompt_id": 1090,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is narrated in first person and includes reflection, but it never directly addresses a reader or audience with second-person appeals like 'reader' or equivalent explicit audience invocation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a narrator and story situation but does not say anything about addressing the reader or breaking the fourth wall. The absence of direct address is therefore a writerly choice, not a direct result of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains many stretches of direct quoted speech across scenes, but these are interwoven with substantial first-person narration, exposition, and descriptive reflection. Dialogue is clearly important, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story exploring a secret intimate relationship amid political tensions, but it does not require any particular ratio of dialogue to narration. A balanced mix is possible, but not directly specified."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural or historical references external to the immediate story world, such as Earth, colonial bureaucracy, and a few personal-name resonances, but these are minor and not the main engine of the prose. Most references are internal worldbuilding rather than dense allusion.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt provides names, groups, and setting-specific elements from the story world, but it does not require explicit allusions to external texts, myths, history, brands, or cultural artifacts. The low allusion density is not directly mandated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story centers on a small cluster of recurring places within the Andaman Bay colony: the rocky reef zone, the hydrology station/settlement, the northeastern highland 'restricted area' (mostly discussed but still meaningful), and the sea cave meeting site. These are several distinct locales, but not a large many-place regional sprawl.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者是一名居住在安达曼湾的人类，她与哈伦·拉希德维持着一段秘密而亲密的关系。哈伦·拉希德是一位半透明的Demi，她的触碰与独特本质使她能够超越他们这个外星定居点里那些平凡琐碎的忧虑。请探索这段隐秘联结如何在不断升高的人类、Khond族与神秘难觅的Ah-Devasi极光存在之间的紧张局势中周旋，尤其是在卡西·帕潘德雷乌的悲惨命运暗示出关于这颗星球更深层、尚未被承认的真相之后。",
+      "prompt_reasoning": "The prompt fixes a primary setting in Andaman Bay and also invokes broader tensions within the alien settlement and truths about the planet, which naturally supports movement across a small number of meaningful locales rather than a single room or many regions. This makes the limited-but-multiple location scope substantially prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Beyond the main arc of Priya discovering and responding to the planet-contact truth, the story interweaves several substantive secondary arcs: the romance with Halen, the mystery and death of Cassi, the political conflict among humans/Khond/Demi, and the building of a covert multi-group network.",
+      "prompt_driven": true,
+      "prompt_basis": "她与哈伦·拉希德维持着一段秘密而亲密的关系。哈伦·拉希德是一位半透明的Demi，她的触碰与独特本质使她能够超越他们这个外星定居点里那些平凡琐碎的忧虑。请探索这段隐秘联结如何在不断升高的人类、Khond族与神秘难觅的Ah-Devasi极光存在之间的紧张局势中周旋，尤其是在卡西·帕潘德雷乌的悲惨命运暗示出关于这颗星球更深层、尚未被承认的真相之后。",
+      "prompt_reasoning": "The prompt explicitly combines several major required elements: a secret intimate relationship, rising tensions among three groups, and Cassi Papandreou's tragic fate pointing to deeper planetary truth. Those ingredients strongly entail multiple substantive strands beyond a single simple plot."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats Priya as courageous and ethically right: she moves from cautious observer to truth-bearer and coalition-builder, and the ending validates her stance of listening, resisting suppression, and acting despite fear.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not prescribe whether the narrator/protagonist should be framed heroically, tragically, ambivalently, or antiheroically. That evaluative stance comes from the story's execution rather than the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narrative frequently names emotions directly, such as fear, love-like attachment, urgency, and calmness ('我也害怕', '令人不安的安静', '某种急迫感'). Although bodily imagery and behavior also appear, direct emotion words are the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt calls for a secret intimate relationship and rising tensions, it does not specify how emotions must be expressed stylistically—whether through explicit labels, bodily metaphor, actions, or suppression. This is a narrative-choice feature, not directly prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly chronological in its main present-time arc, but it includes several clear backward jumps and temporal references: the first meeting is recounted in flashback, Kassi’s earlier expedition and death are reconstructed retrospectively, and the narrator summarizes spans like 'three years,' 'one year and seven months,' 'four months ago,' and 'three weeks later.' These shifts interrupt strict chronology noticeably, but not so radically or frequently that the timeline becomes difficult to follow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes a present relationship plus an earlier tragic fate that now 'hints' at deeper truths, which makes some retrospective structure or temporal shifting likely. Still, the specific moderate degree of chronological discontinuity is not directly fixed by the prompt and depends on how the writer organizes the material."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

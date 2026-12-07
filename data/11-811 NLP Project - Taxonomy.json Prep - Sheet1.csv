@@ -1,0 +1,53 @@
+id,Feature Name,Question,Type,Description,Values
+STY_ALL_017,"Named references to other real works, brands, or places","How densely does the passage employ explicit allusions to external texts, myths, history, brands, or cultural artifacts?",scale,"Count named references (e.g. specific people, works, places, brands, doctrines) whose significance depends on outside knowledge; judge their density using the scale.","""1 - no_clear_allusions"",
+
+""2 - one_or_two_minor_allusions"",
+
+""3 - several_allusions_but_not_dominant"",
+
+""4 - frequent_allusions_that_shape_the_passage"",
+
+""5 - very_dense_allusive_texture_relying_on_external_references"""
+PLT_STR_003,Density of subplots,How many substantive subplots or secondary arcs interweave with the main plot?,ordinal,"Identify additional narrative threads with their own goals and turns (e.g., side romances, institutional reforms, parallel investigations). Count only those developed over multiple scenes. Judge whether there are none, a couple of minor ones, or a dense ensemble of interlocking arcs.","""no_significant_subplots"",
+
+""one_or_two_minor_subplots"",
+
+""multiple_interwoven_subplots_or_ensemble_arcs"""
+REV_DIS_003,"Time jumps, flashbacks, and flash-forwards","To what extent does the story use flashbacks, frame narratives, or time jumps specifically to delay or stage revelations?
+              ",scale,"Identify changes in narrative time: jumps backward/forward, stories told within stories, letters from the future, etc. Evaluate both frequency and structural importance of these devices in controlling when the reader learns key facts, then pick the best-fitting level.","""1_strictly_linear_no_frames"",
+                ""2_minor_analepses_or_prologue_only"",
+                ""3_regular_flashbacks_but_easy_to_track"",
+                ""4_complex_frame_or_time_braid"",
+                ""5_heavily_fragmented_time_with_reconstruction_required"""
+AGENT_EMO_009,Explicit emotion labels,How are characters' emotions most commonly conveyed?,categorical,"Review scenes with strong affect. If emotions are usually named directly (e.g., 'she was angry, terrified'), choose 'explicit_emotion_labels'. If emotions are more often shown via bodily states or metaphors (tight throat, weights on chest, storm imagery), choose 'embodied_sensations_and_metaphors'. If feelings are mostly inferred from what characters do and say without explicit naming or sensory description, choose 'behavioral_cues_and_action_only'. If the narration avoids or undercuts emotional disclosure so that states remain unclear, choose 'consistently_ambiguous_or_suppressed'.","""explicit_emotion_labels"",
+
+""embodied_sensations_and_metaphors"",
+
+""behavioral_cues_and_action_only"",
+
+""consistently_ambiguous_or_suppressed"""
+SIT_MET_002,Breaking the fourth wall,Does the narration or a character directly address the reader or audience as such,binary,"Look for second-person plural or singular addresses like 'you, dear reader', 'let me tell you', or direct comments assuming an audience outside the story-world. Ignore in-world second-person dialogue between characters.","""no direct address"",
+                ""yes, direct address present"""
+PLT_MOR_002,Morally ambivalent protagonists,What evaluative stance does the narrative ultimately take toward its central protagonist?,categorical,"Combine narrator commentary, plot consequences, and other characters' responses. If the protagonist's actions are framed as admirable and largely vindicated, mark affirmative_heroic. If they are sympathetically portrayed but ultimately condemned or destroyed by their own flaw, mark critical_tragic_flaw. If the story neither clearly endorses nor condemns them, or presents a complex blend, mark ambivalent_or_morally_mixed. If the narrative invites readers to side with someone conventionally villainous or to question all moral frames, mark subversive_or_antiheroic.
+","""affirmative_heroic"",
+                ""critical_tragic_flaw"",
+                ""ambivalent_or_morally_mixed"",
+                ""subversive_or_antiheroic"""
+SET_LOC_011,Number of locations,How many distinct physical locales does the story meaningfully inhabit over its course?,ordinal,"Count distinct settings that host full scenes (not just mentioned in passing). Single cottage or lab = 1. A house plus a school and one bar = 2\u20134. Numerous neighborhoods within the same city/valley = 3. Travel between cities/countries = 4. Regular shifts between planets, dimensions, or branched realities = 5.","""1_single_primary_location"",
+
+""2_two_to_four_locales"",
+
+""3_many_within_one_region"",
+
+""4_multi_regional_or_international"",
+
+""5_multiworld_or_multiverse"""
+PER_DIA_001,Dialogue-to-narration proportion,Roughly what proportion of the text consists of direct dialogue (quoted speech) versus narration and description?,scale,Visually scan pages or sections and estimate the fraction of lines that are within dialogue markers versus those that are narrative; assign the closest category from nearly none (1) to almost all (5).,"""1_almost_no_dialogue_mostly_narration"",
+
+""2_dialogue_is_rare_but_present"",
+
+""3_balanced_mix_of_dialogue_and_narration"",
+
+""4_dialogue_is_frequent_with_some_narrative_linking"",
+
+""5_dialogue_dominates_with_minimal_narrative_exposition"""

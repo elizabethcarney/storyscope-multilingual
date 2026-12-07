@@ -1,0 +1,96 @@
+{
+  "story_title": "库尔-阿-伦",
+  "prompt_id": 1096,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never addresses the reader as 'you' in an audience-facing way; occasional second-person phrasing is generic explanatory rhetoric, not direct reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies first-person perspective from Gorel/Gorer's viewpoint, but it does not say anything about addressing the reader or breaking the fourth wall. The absence of direct address is therefore a stylistic choice, not directly required by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage does not rely on explicit external references to real-world texts, myths, history, brands, or cultural artifacts. Most names, gods, places, and institutions are internally invented worldbuilding rather than recognizable outside allusions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt provides invented proper nouns, characters, and settings, which can support low external allusion density, but it does not explicitly require avoiding outside references. This value reflects the writer's handling of the material rather than a direct prompt constraint."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains sustained, repeated direct exchanges across many scenes (appointments, investigations, interrogations, meetings), but narration, description, and interior reflection still occupy substantial space. Dialogue is frequent rather than dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a murder investigation, political intrigue, and several key figures, which make dialogue plausible, but it does not specify how much of the story should be in direct speech versus narration. The high dialogue proportion is not directly dictated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is strongly anchored in one city, Kuur-a-Lun, but meaningfully inhabits several distinct locales within it: the hotel, council hall, statue garden/Zone 7, embalmer's clinic, undead affairs bureau, factory/workshop, and related city sectors. These are more than one setting, but they remain within a single urban region rather than multiple regions.",
+      "prompt_driven": true,
+      "prompt_basis": "戈雷尔是一名历经沧桑的流亡者和枪手，最近被任命为库尔-阿-伦——那座广袤无垠的雕像花园——的“警长”。戈雷尔调查这座巨大死城中的一桩谋杀案，揭开了一个错综复杂、古老悠久的冲突：塞拉夫·加达什蒂尔，这位让死者复起的亡灵法王；一位被困在“诸神之尘”工厂里的无名神祇；以及一位神秘的公主。",
+      "prompt_reasoning": "The prompt explicitly anchors the story in Kuur-a-Lun and names multiple major plot sites or setting-elements within that environment, including the vast statue garden and the dust factory. That directly supports a story inhabiting several locales within one broader region rather than many regions."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main plot proceeds mostly in linear chronological order from appointment through investigation and aftermath. There are some backward references, memories, dreams, and mentions of long historical time spans, but these rarely disrupt the forward flow sharply.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a present-tense investigative arc with ancient backstory, but it does not prescribe a mostly linear chronology or only mild temporal disruption. The degree of chronological discontinuity is a structural choice by the writer."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through bodily states and figurative texture—Gorel’s trembling hands, calibrated numbness, craving in his throat, pressure in the air, and the city’s ‘gravity’—rather than mainly by direct labels or action-only cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt states that Gorel must confront his deepening addiction, which encourages emotional and bodily intensity, but it does not specify that emotions be conveyed mainly through embodied sensations and metaphors rather than labels or actions. That mode of expression is not directly prompt-mandated."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Beyond the murder investigation, the plot substantially interweaves Gorer's addiction and recovery struggle, the political-industrial conspiracy around the factory, the imprisonment/liberation arc of Bethenel, Seraph's long-term secret plan, and Emma's parallel investigation. These are not minor side threads but structurally important arcs that converge.",
+      "prompt_driven": true,
+      "prompt_basis": "戈雷尔调查这座巨大死城中的一桩谋杀案，揭开了一个错综复杂、古老悠久的冲突：塞拉夫·加达什蒂尔，这位让死者复起的亡灵法王；一位被困在“诸神之尘”工厂里的无名神祇；以及一位神秘的公主。在戈雷尔周旋于这片亡者不安与政治阴谋交织的世界时，他还必须面对自己对这种强效尘埃日益加深的成瘾。",
+      "prompt_reasoning": "The prompt explicitly requires not just a murder investigation but also an ancient conflict involving multiple major figures and Gorel's worsening addiction. That setup directly entails several substantive plot threads beyond a single simple main line."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Gorer with sympathy and grants him moral seriousness, but it also foregrounds his addiction, compromised past, evasiveness, and imperfect self-control. He is neither condemned as fundamentally tragic/flawed nor framed as purely heroic; the final stance is mixed but humane.",
+      "prompt_driven": true,
+      "prompt_basis": "请以戈雷尔·戈利里斯的视角写一篇短篇小说。戈雷尔是一名历经沧桑的流亡者和枪手，最近被任命为库尔-阿-伦——那座广袤无垠的雕像花园——的“警长”。在戈雷尔周旋于这片亡者不安与政治阴谋交织的世界时，他还必须面对自己对这种强效尘埃日益加深的成瘾。",
+      "prompt_reasoning": "The prompt characterizes the protagonist as a weathered exile and gunslinger struggling with growing addiction amid political intrigue, which strongly pushes the story away from a purely heroic framing and toward a morally mixed stance. While not absolutely mandatory, the assigned value is mainly grounded in the prompt's characterization."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

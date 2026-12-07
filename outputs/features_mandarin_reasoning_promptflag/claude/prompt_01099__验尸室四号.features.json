@@ -1,0 +1,96 @@
+{
+  "story_title": "验尸室四号",
+  "prompt_id": 1099,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in close third person and never speaks to the reader as 'you' in the sense of addressing the audience. Occasional second-person phrasing is descriptive/comparative, not a direct appeal to the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a point of view ('以霍华德·科特雷尔的视角') but does not require direct address to the reader or forbid it. The absence of fourth-wall breaking is therefore a stylistic choice beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit external references, mainly medical-cultural/geographic ones such as Guillain-Barré syndrome, Mojave rattlesnake, Arizona, and the hospital-quality memo framework. These references support realism and plot explanation, but allusion is not a dominant stylistic texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a scenario involving paralysis, presumed death, autopsy preparation, and a snake bite, which may encourage some medical or geographic references, but it does not specify any external allusions or their density. A low allusion density is not directly dictated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a few key physical settings: the county park trail where Howard is bitten, the hospital morgue/autopsy room where most of the action unfolds, and later the ICU/regular hospital room during recovery. These are distinct locales, but the story does not range across many places or regions.",
+      "prompt_driven": true,
+      "prompt_basis": "他醒来时发现自己被装在裹尸袋里，躺在一辆担架车上，神志清醒却完全瘫痪，正被推进验尸室四号。故事应描写他在听到医务人员若无其事地讨论他被推定死亡、并准备进行尸检时不断加剧的恐惧，以及他拼命试图发出信号证明自己还活着的挣扎；还要写出一个骇人的真相——导致他瘫痪的并不是死亡，而是一记被彻底忽视的蛇咬伤。",
+      "prompt_reasoning": "The prompt directly requires at least the gurney/body bag setting and the destination of autopsy room four, and it also requires revealing that a snake bite caused the paralysis, which naturally entails at least one earlier bite location or recalled scene. That makes a small set of locales a direct consequence of the mandated events."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear in present progression from awakening in darkness through rescue and recovery. It includes a few brief backward looks (his park routine, the snake bite, prior training memories, divorce) and some forward compression in the epilogue, but these do not heavily disrupt chronological flow.",
+      "prompt_driven": true,
+      "prompt_basis": "他醒来时发现自己被装在裹尸袋里，躺在一辆担架车上，神志清醒却完全瘫痪，正被推进验尸室四号。故事应描写他在听到医务人员若无其事地讨论他被推定死亡、并准备进行尸检时不断加剧的恐惧，以及他拼命试图发出信号证明自己还活着的挣扎；还要写出一个骇人的真相——导致他瘫痪的并不是死亡，而是一记被彻底忽视的蛇咬伤。",
+      "prompt_reasoning": "The prompt lays out a largely continuous sequence: awakening in a body bag, being wheeled to autopsy room four, hearing staff discuss presumed death, struggling to signal life, and the later revelation about the snake bite. This encourages mostly straightforward chronology with at most limited backstory insertion."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are primarily conveyed through Howard’s bodily sensations and figurative language: fear tastes metallic, feels like a hand squeezing his heart, despair rises like deep water, and consciousness is described through rich metaphors rather than mainly direct emotion labels or action-only cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires escalating fear and struggle, but it does not specify that emotions must be conveyed through bodily sensations and metaphors rather than labels or action cues. That dominant expressive mode is the writer's stylistic choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Howard's mistaken declaration of death and rescue before autopsy. Secondary material exists but remains limited: Jennifer's insistence and professional judgment, and the aftermath involving hospital protocol reform and forgiveness toward the ER doctor. These support the main line rather than forming multiple fully interwoven arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "故事应描写他在听到医务人员若无其事地讨论他被推定死亡、并准备进行尸检时不断加剧的恐惧，以及他拼命试图发出信号证明自己还活着的挣扎；还要写出一个骇人的真相——导致他瘫痪的并不是死亡，而是一记被彻底忽视的蛇咬伤。",
+      "prompt_reasoning": "The prompt defines a single strong central plot line: presumed death, mounting fear, attempted signaling, and the snake-bite truth. It does not call for multiple side arcs, so having only one or two minor subplots is mainly a direct effect of the tightly constrained premise."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats Howard sympathetically and ultimately affirms him as a fundamentally worthy protagonist who endures terror, survives, reflects with grace, and emerges with renewed appreciation for life. Although he once laughed at a similar case, the story does not condemn him; it frames him as humane and resilient rather than morally compromised.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt supplies the protagonist and his horrifying predicament but does not require a heroic, critical, ambivalent, or antiheroic moral framing. The affirmative stance toward Howard is not directly specified."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by close descriptive narration and the protagonist’s perception, with direct speech appearing regularly but in relatively short bursts, mainly among medical staff. Dialogue is important to plot progression, yet it occupies clearly less space than narration and interiorized description.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires that Howard hear medical staff discussing his presumed death, which makes some dialogue likely, but it does not determine the overall dialogue-to-narration ratio. Choosing narration-heavy treatment is a compositional decision beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "perspective": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "曼先生有些肉",
+  "prompt_id": 1107,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted speech in both the framing scene and the embedded folktale, but narration still carries scene-setting, action, and reflection. Dialogue is frequent rather than balanced or dominant."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is framed as a conversation between the child narrator and Uncle Remus, but neither the narrator nor any character explicitly addresses the reader or audience outside the story world."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear explicit allusions to external texts, myths, historical events, brands, or broader cultural artifacts. Names like '雷穆斯叔叔' and the trickster-animal frame may evoke folklore traditions, but the text itself does not rely on overt references."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the frame setting at Uncle Remus's hut under the oak tree by the cornfield, the embedded tale's forest, and Mr. Man's porch/shed area. These are more than one primary location but not a large regional spread."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the theft of the pork using the bamboo string trick. A minor secondary arc frames this with the child listener asking for the story and then reflecting on whether survival excuses theft, but there are not multiple fully interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative admires Rabbit Brother's cleverness and survival instinct, yet explicitly acknowledges that he stole from Mr. Man and even exploited Fox Brother in the division of meat. The ending stresses moral uncertainty rather than fully heroic or condemnatory judgment."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are conveyed mostly through actions and physical cues—e.g., ears standing up, licking lips, low whispers, pausing, looking, and the narrator’s restless questioning—rather than direct emotion words or sustained metaphorical interior feeling language."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story has a framed temporal structure: a present-time afternoon conversation contains an embedded past tale, with small forward summaries afterward ('later,' 'that night'). These shifts are clear and moderate rather than frequent or highly disruptive, so the chronology is somewhat but not strongly interrupted."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

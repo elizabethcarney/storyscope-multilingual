@@ -1,0 +1,96 @@
+{
+  "story_title": "Dray Wara Yow Dee",
+  "prompt_id": 1052,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator explicitly addresses an audience with phrases like “Let me tell you how this began,” which directly frames the tale for a listener/reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires first-person perspective ('from the perspective of the narrator'), but it does not require directly addressing the reader or audience. Fourth-wall breaking is therefore a stylistic choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly a first-person retrospective monologue with descriptive and reflective narration. There are a few direct quoted utterances ('I will find him,' exchanges with the constable, and the confrontation with Daoud Shah), but these are sparse relative to the total length.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story in the narrator's perspective and outlines a revenge journey, but it does not require sparse dialogue. The low dialogue proportion is a compositional choice, not a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across multiple named locales and regions: hills above Landi Kotal/Khyber, Peshawar, Attock, Jamrud, Nowshera, villages above the Kabul River, Kohat, Rawalpindi, and possibly Afghanistan beyond the Durand Line. These are not just passing mentions; the pursuit and narration meaningfully inhabit several distinct places across frontier and British-controlled regions.",
+      "prompt_driven": true,
+      "prompt_basis": "undertakes a relentless, arduous journey across the North-West Frontier and into British India",
+      "prompt_reasoning": "The prompt explicitly requires an arduous journey 'across the North-West Frontier and into British India,' which directly implies movement through more than one region and supports a multi-regional location scope."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage frequently invokes specific external cultural and historical references—Pashtunwali, British colonial law, the Khyber/Peshawar frontier, the Durand Line, mission schools, cantonments, and named regional places. These references are not ornamental; they shape the moral framework, setting, and conflict throughout, though the prose does not rely on dense literary or mythic allusion in every paragraph.",
+      "prompt_driven": true,
+      "prompt_basis": "an unnamed Pathan horse-dealer, who undertakes a relentless, arduous journey across the North-West Frontier and into British India ... where tribal justice clashes with the ever-present British Law",
+      "prompt_reasoning": "The prompt explicitly supplies historically and culturally specific material—Pathan identity, the North-West Frontier, British India, tribal justice, and British Law—which naturally drives the presence of frequent historical-cultural references in the story."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is a revenge hunt for Daoud Shah. Secondary material exists—especially the tension with British law/possible pursuit and the narrator’s reflective grief over Zarina and what vengeance has made of him—but these function as minor supporting arcs rather than multiple fully interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives one central plotline: vengeance against Daoud Shah after the killing of the narrator's unfaithful wife, with the justice/law clash as part of that main conflict. It does not require additional subplots, and having one or two minor subplots reflects the writer's expansion choices."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative gives the protagonist dignity, coherence, and subjective justification, but it also exposes his honor code as bound up with wife-killing, vengeance, emotional damage, and unresolved loss. He is neither straightforwardly heroic nor purely condemned; the ending stresses complexity and inner emptiness.",
+      "prompt_driven": true,
+      "prompt_basis": "driven solely by a consuming desire for vengeance against Daoud Shah. His pursuit of honor, which led him to brutally kill his unfaithful Abazai wife, now manifests as a desperate, years-long hunt where tribal justice clashes with the ever-present British Law",
+      "prompt_reasoning": "The prompt builds in morally conflicting material: the narrator is driven by honor and vengeance, has 'brutally' killed his wife, and moves through a clash between tribal justice and British law. That setup directly encourages a morally mixed stance toward the protagonist rather than a simply heroic one."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is not strictly chronological: it opens in the present of the hunt's aftermath, then jumps back to the marriage, the betrayal, the killing of Zarina, the three-year pursuit, and returns to later reflection. It also includes smaller retrospective insertions about the father and other past moments. These shifts are frequent and clearly shape the telling, though the overall timeline remains understandable rather than radically fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies backstory (the wife-killing) and a 'years-long hunt,' which may invite retrospective structure, especially in first person, but it does not explicitly require frequent temporal jumps or a non-chronological arrangement. The degree of discontinuity is therefore the writer's structural choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narrator frequently names emotions directly—anger, satisfaction, fear, guilt, grief, regret, tiredness, and emptiness—rather than relying mainly on bodily metaphor, pure action, or suppression.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mandates intense emotional circumstances—vengeance, brutal killing, desperate hunt—but it does not require emotions to be conveyed through explicit labels rather than action, metaphor, or suppression. That mode of expression is a stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

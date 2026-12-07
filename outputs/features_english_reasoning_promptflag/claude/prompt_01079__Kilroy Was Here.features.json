@@ -1,0 +1,96 @@
+{
+  "story_title": "Kilroy Was Here",
+  "prompt_id": 1079,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator explicitly addresses an audience multiple times, e.g. 'Let me tell you about the park,' 'I want to tell you what I know about memory,' and especially 'Come in' at the end, which directly invokes the reader/listener.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies an unnamed narrator and subject matter, but it does not require direct address to the reader or any fourth-wall-breaking narration. That is a stylistic choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by first-person narration, reflection, and description. There are many stretches of quoted speech, but they appear intermittently within long expository and atmospheric passages rather than balancing or overtaking the narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not prescribe how much dialogue versus narration the story should contain. Even with multiple named characters, the assigned dialogue proportion reflects the writer's execution rather than an explicit prompt requirement."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits Ward Seven/the V.A. hospital interior, the adjacent Victorian park, and a few connected hospital spaces like the common room and corridors. Recalled war zones and Ohio are backstory rather than present-action settings, so the active setting remains a small cluster of 2–4 locales.",
+      "prompt_driven": true,
+      "prompt_basis": "a veteran in the geriatric ward of a V.A. hospital ... especially as embodied in Nurse Johnson and the forgotten Victorian park",
+      "prompt_reasoning": "The prompt directly anchors the story in the geriatric ward of a V.A. hospital and also explicitly mentions the forgotten Victorian park. Those prompt-specified settings strongly drive the story's limited cluster of locations."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit cultural and historical references—Korea, Chosin Reservoir, Imjin River, the Gloucestershire Regiment, Vietnam, the Mekong Delta, the Iron Triangle, the Civil War, Spanish-American War, First World War, Brahms, Louis L'Amour, CIA, V.A. culture, Victorian moral therapy. These allusions materially shape the story’s texture and themes, though the prose does not rely so densely on external references that understanding becomes impossible without them.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt invokes veterans, a V.A. hospital, and history, it does not explicitly require frequent named historical, military, musical, or cultural references. The density of allusions is therefore mainly a writerly elaboration rather than directly specified."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Harvey's spiritual rescue and the confrontation with the darkness. Secondary arcs exist but remain subordinate: the reopening/restoration of the park and the quieter arc of Drummond's death/continuing presence. The story is not built as a many-thread ensemble with multiple equally weighted plotlines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a main conflict, several supporting figures, and thematic protection of memory and history, but it does not specify how many secondary arcs or subplots should be developed. The exact subplot density is a compositional choice."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The central narrator-protagonist is treated as morally admirable: perceptive, compassionate, brave, and instrumental in organizing the resistance to the darkness. The narrative honors his values of memory, solidarity, and witness rather than critiquing him as fatally flawed or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "confronts a creeping \"darkness\" that threatens to snatch the spirits of its residents ... must leverage their unique connection to the hospital's ghosts and their own grim humor to make a final stand. The goal is to protect not just their own remaining lives, but the very memory and spirit of history itself",
+      "prompt_reasoning": "The prompt frames the narrator and fellow veterans as making a 'final stand' to protect vulnerable residents, memory, and history from a threatening darkness. That setup strongly cues a heroic treatment of the protagonist rather than a critical or antiheroic one."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—fear, relief, gladness, kindness, peace, frustration—rather than relying mainly on bodily metaphor or action alone. While behavior and atmosphere also contribute, explicit labels are the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt establishes high-stakes emotional material, but it does not dictate whether emotions should be conveyed through explicit labels, embodiment, action cues, or ambiguity. This is a stylistic decision by the writer."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot mostly proceeds in linear order over several days and then weeks, but it is repeatedly interrupted by retrospective memories and background flashbacks about Korea, Vietnam, the park's history, and prior incidents. These shifts are frequent enough to complicate strict chronology, yet they are clearly signposted and not radically disorienting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt's emphasis on veterans, ghosts, memory, and history makes some temporal reflection or backstory likely, but it does not explicitly require flashbacks or a moderately discontinuous chronology. The assigned level of time-jumping is therefore not directly prompt-mandated."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

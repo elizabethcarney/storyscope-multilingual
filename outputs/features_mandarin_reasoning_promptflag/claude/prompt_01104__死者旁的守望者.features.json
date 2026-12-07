@@ -1,0 +1,96 @@
+{
+  "story_title": "死者旁的守望者",
+  "prompt_id": 1104,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of connected locales: the gambling/contract setting, the exterior and interior of the old house (including hall, stairs, and upstairs room), and the street outside at dawn. These are distinct but limited, so it fits two to four locales rather than a single fixed place or a broader regional spread.",
+      "prompt_driven": true,
+      "prompt_basis": "他被独自锁在旧金山一处无人居住的房屋里一间昏暗的房间中，和一具据称是尸体的东西关在一起",
+      "prompt_reasoning": "The prompt explicitly fixes the core setting as an uninhabited house in San Francisco and specifically a dark room where Jarrett is locked with an alleged corpse, which strongly determines a small set of related locations rather than a broad geographical spread. The assigned value of two to four locales is mainly a consequence of that setup, even if the exact additional spaces are the writer's elaboration."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear explicit allusions to external texts, myths, brands, or major cultural artifacts beyond ordinary setting references like San Francisco and Victorian architecture, which function as scene-setting rather than allusive texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify anything about using or avoiding external allusions, references, brands, myths, or cultural artifacts. A low-allusion texture is therefore a stylistic choice by the writer, not something directly required by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by narrated action, description, and the protagonist’s thought process. There are several short stretches of direct quoted speech, especially at the beginning, near the climax, and in the ending, but dialogue remains limited compared with the overall narrative exposition.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story focused on psychological torment, silence, darkness, and internal struggle, which tends to favor narration over dialogue, but it does not explicitly require a particular dialogue-to-narration ratio. The limited amount of dialogue is thus not directly specified."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in close third person focused on Jarrett and never directly addresses the reader or audience with second-person apostrophe or explicit audience cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt calls for direct address to the reader or for metafictional framing. The absence of fourth-wall breaking is simply a normal narrative choice, not a feature directly determined by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely linear, unfolding from pre-midnight setup through the night to dawn. There are minor temporal distortions in subjective experience ('time became immeasurable') and brief retrospective references, but no frequent or sharp chronological jumps that strongly disrupt narrative order.",
+      "prompt_driven": true,
+      "prompt_basis": "讲述贾雷特的经历：他被独自锁在旧金山一处无人居住的房屋里一间昏暗的房间中，和一具据称是尸体的东西关在一起，这一切都是一场阴森可怖的赌局的一部分。描写他坚定的决心如何在令人窒息的沉默与愈发浓重的黑暗中逐渐崩溃，在理性的头脑与原始恐惧之间展开激烈搏斗。故事应深入刻画他不断升级的心理折磨，以及接连发生的恐怖事件",
+      "prompt_reasoning": "The prompt presents a continuous scenario: Jarrett is locked in a room, his resolve collapses in silence and darkness, and successive horrifying events occur. That setup naturally implies a mostly linear unfolding over the course of the confinement, so the low degree of chronological discontinuity is mainly prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Jarrett enduring the night watch with the corpse. Secondary material exists but stays limited: the implied conspiracy around the briefcase and the hinted debt/gambling background. These deepen the story but do not form multiple fully developed interwoven arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "讲述贾雷特的经历：他被独自锁在旧金山一处无人居住的房屋里一间昏暗的房间中，和一具据称是尸体的东西关在一起，这一切都是一场阴森可怖的赌局的一部分。描写他坚定的决心如何在令人窒息的沉默与愈发浓重的黑暗中逐渐崩溃，在理性的头脑与原始恐惧之间展开激烈搏斗。故事应深入刻画他不断升级的心理折磨，以及接连发生的恐怖事件，让读者不禁怀疑他这场囚禁的真正性质，以及他究竟在死者旁看守着什么。",
+      "prompt_reasoning": "The prompt strongly centers one main plot: Jarrett's confinement, psychological collapse, and the mystery of what he is guarding. It does not ask for side stories, ensemble arcs, or multiple threads. The relative lack of subplots is therefore mainly a direct result of the prompt's narrow scenario."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative respects Jarrett’s endurance and rational courage, but he is also a gambler drawn by money and murky circles rather than a plainly heroic figure. The ending affirms his perceptiveness without fully moralizing him as noble or condemning him through a tragic flaw.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does specify a grim gambling context and intense fear, but it does not prescribe the story's evaluative stance toward Jarrett as heroic, tragic, mixed, or antiheroic. The morally ambivalent treatment comes from the writer's handling, not directly from the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily reactions and metaphorical sensory language: Jared’s stomach tightens, muscles tense, heart feels like it is escaping his chest, he freezes, retreats, and experiences fear through physical sensations and dark imagery rather than primarily through simple emotion labels.",
+      "prompt_driven": true,
+      "prompt_basis": "描写他坚定的决心如何在令人窒息的沉默与愈发浓重的黑暗中逐渐崩溃，在理性的头脑与原始恐惧之间展开激烈搏斗。故事应深入刻画他不断升级的心理折磨，以及接连发生的恐怖事件",
+      "prompt_reasoning": "The prompt explicitly asks for the collapse of Jarrett's resolve, a battle between rational mind and primal fear, and deep portrayal of escalating psychological torment. That strongly drives a mode of emotional expression centered on bodily sensation and intense psychological rendering rather than detached action-only depiction."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

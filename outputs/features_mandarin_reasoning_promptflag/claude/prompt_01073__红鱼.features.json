@@ -1,0 +1,96 @@
+{
+  "story_title": "红鱼",
+  "prompt_id": 1073,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains many direct speech exchanges between the narrator and Kirby throughout, but extended descriptive and reflective narration clearly occupies at least as much space. Dialogue is frequent and important, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a first-person short story about the narrator and his friend Kirby spending a wild night together and confronting their friendship, which makes some dialogue likely, but it does not require a balanced proportion of dialogue and narration. That ratio is a stylistic choice by the writer."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator uses first-person reflection and occasionally explains background information, but never directly addresses the reader or audience with second-person appeals such as 'reader' or equivalent explicit audience address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or forbids it. The absence of fourth-wall breaking is therefore not determined by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural references, such as Cuba Libre, BMW, The Galveston Daily News, Dallas, Houston, and the Gulf of Mexico. These references ground the setting and milieu, but they do not create a heavily allusive texture or require outside knowledge to interpret the story.",
+      "prompt_driven": true,
+      "prompt_basis": "柯比在加尔维斯顿海滩上度过一个狂野、狂风呼啸的夜晚……在古巴自由鸡尾酒的催动下不断升级的胡闹：从熊熊燃烧的漂流木篝火、沙滩上的一张沙发，到一辆BMW卡住了",
+      "prompt_reasoning": "The prompt itself explicitly supplies a few external references and named cultural artifacts, especially the place, drink, and car brand, which directly support a low-but-present level of allusion density. The assigned value follows from those prompt-provided references rather than from a purely independent stylistic decision."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits the Galveston beach at night, but it also meaningfully includes the drive away toward Houston across the bay bridge at dawn, plus brief but relevant recalled settings such as a bar and past places tied to Kirby's father. The dominant action remains within a small number of locales rather than many settings.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly fixes the main setting as Galveston Beach and also specifies several beachside elements and actions there, but it does not require the story to inhabit exactly two to four distinct locales. The number of meaningful locales beyond the beach is the writer's choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the night fishing for the redfish and what it means emotionally. Secondary arcs include Kirby's looming business shutdown/audit and the narrator's contract-renewal dilemma; these support the main arc but do not form a large ensemble or many interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires the fishing pursuit, escalating antics, friendship absurdity, and looming responsibilities, which creates at least a main plot plus supporting concerns. However, whether those become one or two minor subplots rather than a more integrated single arc or multiple subplots is a matter of execution."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The central protagonist figure is treated with warmth and sympathy, but also shown as reckless, evasive, and somewhat self-destructive. The narrative neither fully glorifies nor condemns him; it frames his flaws and yearning together in a morally mixed light.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks the story to explore absurd friendship, escape from looming responsibility, and a desperate pursuit of an idealized fishing experience. That setup encourages complexity, but it does not mandate an ambivalent moral stance toward the protagonist. The evaluative stance remains the writer's choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions or near-emotions directly, especially for Kirby: 'not quite sadness, not quite longing,' and states like seriousness, generosity, and lack of frustration are explicitly identified rather than conveyed only through action or bodily sensation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks the writer to explore friendship, responsibility, and desperate pursuit, but it does not specify how emotions must be expressed—whether by explicit labels, bodily imagery, or action. This is a stylistic/narrative choice beyond the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot largely follows one continuous November night into dawn, but it includes several clear temporal shifts: explanatory flashbacks about Kirby's father, an earlier bar conversation in their twenties, age comparisons ('now thirty-one'), and small forward references. These jumps interrupt strict chronology moderately, but not so often or radically that the story feels heavily fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on one wild night on Galveston Beach, which suggests a fairly continuous timeframe, but it does not require moderate flashbacks or time jumps. The degree of chronological discontinuity is therefore not directly set by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

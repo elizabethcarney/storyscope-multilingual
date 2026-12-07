@@ -1,0 +1,96 @@
+{
+  "story_title": "Muir on Shasta",
+  "prompt_id": 1109,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by expansive narration, description, and interior/philosophical exposition. Direct speech appears regularly in key scenes, but it occupies a relatively small proportion of the overall text rather than balancing or dominating the narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies scenario, characters, setting, themes, and approximate length, but it does not require a low-dialogue narration-heavy balance. That proportion is a stylistic choice by the writer rather than a direct consequence of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration does not directly address the reader with second-person audience address such as 'reader' or 'you' in that sense; it remains focused on Muir, Bixby, and the narrated events.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for or forbids direct address to the reader. The absence of fourth-wall breaking is therefore not directly determined by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small set of linked physical places: the Sacramento Valley/Sisson Hotel area at the mountain’s base, the ascent on Mount Shasta, and especially the summit fumarole zone. Other places like Yosemite or San Francisco appear only in recollection or aftermath, not as fully inhabited story locations.",
+      "prompt_driven": true,
+      "prompt_basis": "John Muir and Jerome Bixby are trapped on Mount Shasta's summit during a fierce blizzard, forced to shelter in the boiling mud of a volcanic fumarole",
+      "prompt_reasoning": "The prompt explicitly anchors the story on Mount Shasta's summit during a blizzard and in a volcanic fumarole, which strongly constrains the story to a small number of related locations rather than many dispersed settings."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit allusions to historical figures, institutions, scientific concepts, and texts—John Muir, the California Academy of Sciences, Yosemite, Jeanne Carr, James Hutton, Siccar Point, the Cambrian and Carboniferous, and the authorial historical note. These references strongly shape the passage’s intellectual texture, though the story remains understandable without external knowledge, so it is not maximally allusion-dependent.",
+      "prompt_driven": true,
+      "prompt_basis": "John Muir and Jerome Bixby are trapped on Mount Shasta's summit",
+      "prompt_reasoning": "The prompt itself supplies named historical/cultural figures and a specific famous setting, which directly creates at least a fairly allusive texture. The assigned value depends on those explicit references embedded in the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—e.g., Muir feels 'happiness,' 'affection,' 'gratitude,' 'love,' 'determination,' and Bixby feels concern and awe-adjacent reactions. Although bodily sensations and actions also appear, explicit labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore Muir's internal struggle and profound disorienting vision, but it does not require emotions to be conveyed through explicit labels rather than through action, imagery, or ambiguity. That dominant mode is a writerly choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the storm-survival episode on Mount Shasta. Secondary material includes Bixby's parallel experiential arc and Muir's later conservation resolve, but these remain tightly subordinate rather than forming multiple independent, interwoven plotlines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives a central survival-and-vision scenario but does not specify whether there should be subplots or how many. Having one or two minor subplots is not directly required by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats Muir as admirable and visionary: he leads the survival effort, undergoes transformative insight, and emerges with a noble commitment to speak for the natural world. His risks are framed as courageous and meaningful rather than condemned as tragic flaw or antiheroism.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt centers John Muir and asks for a profound natural-world vision, it does not explicitly require an affirmative heroic stance toward him. The positive moral framing is an interpretive choice by the writer."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The main ascent-and-storm plot is mostly chronological, but the narrative repeatedly disrupts linear flow with retrospective references (first ascent four years earlier, earlier experiences in Yosemite and storms), future-oriented framing ('would later describe,' 'would spend years trying to describe'), the long deep-time visionary expansions across billions of years, and the epilogue's jumps to weeks, months, decades, and the continuing present. These are frequent and substantial, though not so fragmented as to make chronology entirely unstable.",
+      "prompt_driven": true,
+      "prompt_basis": "leading to a profound, disorienting vision of deep time and humanity's place in the vastness of the natural world",
+      "prompt_reasoning": "The prompt explicitly calls for a vision of deep time and humanity's place in the vastness of the natural world, which directly encourages major temporal expansion beyond the immediate storm and thus supports substantial chronological discontinuity."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "刀",
+  "prompt_id": 1106,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narration is intensely self-reflective, but it never directly addresses a reader or audience with second-person framing such as 'dear reader' or equivalent. Uses of 'you' are generic or internal thought, not audience address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies Harriet's point of view but does not say anything about addressing the reader or breaking the fourth wall. The absence of direct address is therefore a stylistic choice, not a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains one clear cluster of cultural/mythic reference: Norse mythology and the Norns, plus a minor brand mention ('Nikon'). These allusions are present and meaningful, but they are limited in number and do not create a densely allusive texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require any allusions to mythology, brands, history, or other external cultural material. The limited allusions described are writer-added rather than prompted."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly driven by first-person narration, reflection, and description, with dialogue appearing at key tense moments but occupying a relatively small proportion of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story from Harriet's perspective about a robbery and her inner conflict, which may encourage narration and introspection, but it does not directly determine how much quoted dialogue the story should contain. The dialogue proportion is therefore not directly prompt-specified."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of connected spaces within one house: the living/dining area, kitchen, staircase/hallway, bedrooms, and briefly the exterior as implied by the window entry and dawn outside. These are multiple distinct locales, but all remain within a single domestic setting rather than many places or regions.",
+      "prompt_driven": true,
+      "prompt_basis": "在一场入室抢劫中，试图维持平静与配合的表象；闯入者是一名身材瘦长、红头发的男人，身边还有他的同伙。哈丽特在不断升级的威胁中周旋，拿出银餐具和一台相机之类的贵重物品，同时她年幼的女儿邦妮也在屋里。请探讨哈丽特在竭力保护邦妮的绝望尝试，与她在卧室里面对那个拿着刀的男人时所进行的心理自我辩解之间的深层内心冲突。",
+      "prompt_reasoning": "The prompt explicitly situates the action in a house during a home invasion and specifically mentions the bedroom, plus Bonnie being elsewhere in the house. That naturally constrains the story to a small number of domestic spaces, making the limited location scope mainly prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The narrative is tightly centered on a single home-invasion crisis and its immediate aftermath. Background memories, the Norse-fate motif, and the final note about future explanation deepen theme and characterization, but they do not develop into substantive secondary plotlines.",
+      "prompt_driven": true,
+      "prompt_basis": "以哈丽特的视角写一篇短篇小说。哈丽特是一名女子，在一场入室抢劫中，试图维持平静与配合的表象；闯入者是一名身材瘦长、红头发的男人，身边还有他的同伙。哈丽特在不断升级的威胁中周旋，拿出银餐具和一台相机之类的贵重物品，同时她年幼的女儿邦妮也在屋里。请探讨哈丽特在竭力保护邦妮的绝望尝试，与她在卧室里面对那个拿着刀的男人时所进行的心理自我辩解之间的深层内心冲突。",
+      "prompt_reasoning": "The prompt is tightly focused on one crisis: a home invasion, Harriet's attempts to protect Bonnie, and her internal conflict in the bedroom. That narrow event structure directly supports a story with no significant subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The story ultimately frames the protagonist's choices as protective, courageous, and maternal rather than flawed or morally suspect. Even though she reflects on fear and compromise, the narrative affirms her restraint and successful protection of her child.",
+      "prompt_driven": true,
+      "prompt_basis": "哈丽特在不断升级的威胁中周旋，拿出银餐具和一台相机之类的贵重物品，同时她年幼的女儿邦妮也在屋里。请探讨哈丽特在竭力保护邦妮的绝望尝试，与她在卧室里面对那个拿着刀的男人时所进行的心理自我辩解之间的深层内心冲突。",
+      "prompt_reasoning": "The prompt frames Harriet around protecting her young daughter amid escalating threats and asks to explore her desperate attempts and inner conflict. This strongly steers the protagonist toward a sympathetic, protective, and thus affirmative-heroic framing."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often conveys emotion through physical sensations and figurative description: the narrator presses down trembling hands, feels the heart in the throat, describes fear as sounds carved into the spine, and uses metaphors like knots in the gut and water ripples. While some explicit labels like fear appear, embodied and metaphorical rendering dominates.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt requires deep inner conflict, it does not specify that emotions must be conveyed through bodily sensation and metaphor rather than explicit labels or action cues. That dominant expressive mode is a writerly choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot largely follows the home-invasion night in chronological order, but it is interrupted by several clear temporal shifts: an opening jump from a memory four years earlier to the present, retrospective clarification of events at 9:40, repeated brief recollections, and a forward-looking coda about 'some future day.' These jumps are noticeable but not so frequent or disorienting that chronology becomes hard to follow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for flashbacks, time jumps, or any disrupted chronology. Even though the psychological focus could invite temporal shifts, the degree of chronological discontinuity is not directly specified by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

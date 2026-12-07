@@ -1,0 +1,67 @@
+{
+  "story_title": "不同步",
+  "prompt_id": 1090,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is narrated in first person and includes reflection, but it never directly addresses a reader or audience with second-person appeals like 'reader' or equivalent explicit audience invocation."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains many stretches of direct quoted speech across scenes, but these are interwoven with substantial first-person narration, exposition, and descriptive reflection. Dialogue is clearly important, yet it does not dominate the text."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural or historical references external to the immediate story world, such as Earth, colonial bureaucracy, and a few personal-name resonances, but these are minor and not the main engine of the prose. Most references are internal worldbuilding rather than dense allusion."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story centers on a small cluster of recurring places within the Andaman Bay colony: the rocky reef zone, the hydrology station/settlement, the northeastern highland 'restricted area' (mostly discussed but still meaningful), and the sea cave meeting site. These are several distinct locales, but not a large many-place regional sprawl."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Beyond the main arc of Priya discovering and responding to the planet-contact truth, the story interweaves several substantive secondary arcs: the romance with Halen, the mystery and death of Cassi, the political conflict among humans/Khond/Demi, and the building of a covert multi-group network."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats Priya as courageous and ethically right: she moves from cautious observer to truth-bearer and coalition-builder, and the ending validates her stance of listening, resisting suppression, and acting despite fear."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narrative frequently names emotions directly, such as fear, love-like attachment, urgency, and calmness ('我也害怕', '令人不安的安静', '某种急迫感'). Although bodily imagery and behavior also appear, direct emotion words are the dominant mode."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly chronological in its main present-time arc, but it includes several clear backward jumps and temporal references: the first meeting is recounted in flashback, Kassi’s earlier expedition and death are reconstructed retrospectively, and the narrator summarizes spans like 'three years,' 'one year and seven months,' 'four months ago,' and 'three weeks later.' These shifts interrupt strict chronology noticeably, but not so radically or frequently that the timeline becomes difficult to follow."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

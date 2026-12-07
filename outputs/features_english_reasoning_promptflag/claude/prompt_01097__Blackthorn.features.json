@@ -1,0 +1,96 @@
+{
+  "story_title": "Blackthorn",
+  "prompt_id": 1097,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses the audience multiple times with second-person appeals such as “This is what I want you to understand,” “Let me tell you what actually happened,” and “Draw your own conclusions.”",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story from the blackthorn bush's perspective, but it does not require direct address to the reader or any fourth-wall-breaking language. That is a stylistic choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story is overwhelmingly a first-person monologic narration by the blackthorn, with description, exposition, and reflection. There is virtually no direct quoted back-and-forth speech; only brief reported naming/shouting and an embedded legend, so dialogue is minimal.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of the blackthorn bush, rooted on the rocky hill above the village of Tomai, detailing its painful struggle to protect the delicate snowdrop from both Winter's wrath and Spring's well-meaning, yet destructive, intervention. Explore the bush's silent suffering and its enduring, misunderstood friendship with the snowdrop",
+      "prompt_reasoning": "The prompt asks for a story from the perspective of the blackthorn bush and emphasizes internal struggle, silent suffering, and friendship. That setup directly favors reflective narration over quoted conversation, making the very low dialogue proportion mainly prompt-driven."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered mainly on Tomai Hill and specifically the blackthorn’s eastern-root hollow, but it also meaningfully includes the village of Tomai below and the surrounding valley/path/well/church area. These are a small number of distinct but connected physical locales rather than a single undifferentiated place or many regions.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of the blackthorn bush, rooted on the rocky hill above the village of Tomai",
+      "prompt_reasoning": "The prompt explicitly anchors the story in a primary place: the blackthorn bush on the rocky hill above Tomai, and also names the village of Tomai. Those specifications directly support a small set of connected locales rather than many settings."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only limited external/cultural references: a church steeple, botanists from a university, and a folkloric legend structure. These are minor and not densely intertextual; the prose relies primarily on original personification and internal myth rather than sustained allusion to specific external texts, myths, or historical artifacts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for references to outside texts, myths, history, brands, or cultural artifacts. The low allusion density reflects the writer's style rather than any explicit prompt requirement."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration directly names emotions and affective states—e.g., the blackthorn says it 'love[s]' the snowdrop, describes villagers' 'disappointment,' and frames Spring as 'well-meaning.' While imagery and behavior also appear, emotions are most often conveyed through explicit labels.",
+      "prompt_driven": true,
+      "prompt_basis": "detailing its painful struggle to protect the delicate snowdrop from both Winter's wrath and Spring's well-meaning, yet destructive, intervention. Explore the bush's silent suffering and its enduring, misunderstood friendship with the snowdrop, even as the villagers of Tomai revile it as Winter's Bush, which made Spring bleed.",
+      "prompt_reasoning": "The prompt explicitly asks the story to explore painful struggle, silent suffering, enduring friendship, revilement, and misunderstanding. That strongly drives overt emotional articulation, even though the exact mode of expression remains somewhat stylistic."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the blackthorn's protective relationship with the snowdrop and the misunderstanding of that protection. Secondary material exists—especially the 1743 Marta incident and the village legend's development—but these serve as minor supporting arcs rather than multiple fully interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies one central conflict and relationship, but it does not require any secondary arcs or subplots. The presence of one or two minor subplots is therefore a writerly addition, not a direct consequence of the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative strongly justifies and humanizes the blackthorn, but it also preserves its harshness: it hurts, withholds warmth, and embraces being 'the thing that hurts.' This is not framed as simple heroism, yet neither is it condemned as tragic flaw or antiheroism; the stance is morally complex and mixed.",
+      "prompt_driven": true,
+      "prompt_basis": "detailing its painful struggle to protect the delicate snowdrop from both Winter's wrath and Spring's well-meaning, yet destructive, intervention. Explore the bush's silent suffering and its enduring, misunderstood friendship with the snowdrop, even as the villagers of Tomai revile it as Winter's Bush, which made Spring bleed.",
+      "prompt_reasoning": "The prompt itself builds in moral complexity: the bush is protecting the snowdrop yet is reviled by villagers, while Spring is 'well-meaning' but also 'destructive.' That directly supports an ambivalent or morally mixed stance toward the protagonist."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narration is not linear: it moves from the present frame to centuries of background, recurring yearly patterns, the specific past event of 1743, and then back to the current February. These shifts are frequent and clear, though still well-signposted rather than maximally disorienting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not explicitly require nonlinear chronology, flashbacks, or repeated time jumps. A story about seasonal struggle could be told linearly, so the high degree of chronological discontinuity comes from the writer's structuring choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

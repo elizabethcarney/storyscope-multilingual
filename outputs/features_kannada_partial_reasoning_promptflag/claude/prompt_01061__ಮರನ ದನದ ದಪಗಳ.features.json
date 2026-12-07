@@ -1,0 +1,96 @@
+{
+  "story_title": "ಮೂರನೇ ದಿನದ ದೀಪಗಳು",
+  "prompt_id": 1061,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and does not address the reader or audience as 'you' in a reader-directed way. Dialogues are between characters, not aimed at the audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies point of view from Neve's perspective, but it does not say anything about addressing the reader or avoiding fourth-wall breaks. So this value reflects a writing choice, not a direct prompt requirement."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains many extended dialogue exchanges between Neve and Israfil, but these are interwoven with substantial descriptive and reflective narration, especially in scene-setting, transformation imagery, and internal reflection. Dialogue is important but does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up an encounter between Neve and Israfil and asks for shifting perspectives on their differences, which makes dialogue likely, but it does not require a balanced dialogue-to-narration ratio. The exact proportion is a writerly choice."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit cultural and mythic references—especially Israfil/Israfel, apocalypse imagery, Rub' al Khali ('Empty Quarter'), the Himalayas, and the multiverse concept—but these references do not dominate every paragraph or require dense external knowledge to function. They shape parts of the story, yet the prose remains primarily self-contained.",
+      "prompt_driven": true,
+      "prompt_basis": "ಒಣಗಿದ ಮರುಭೂಮಿಯಲ್ಲಿರುವ ಸಂವೇದನಾಶೀಲ ಕೋಟೆಯಲ್ಲಿ ವಾಸಿಸುವ, ಪುರಾತನವಾದ, ಆಕಾರ ಬದಲಿಸಿಕೊಳ್ಳುವ ದೆವ್ವ ನೇವ್‌ನ ದೃಷ್ಟಿಕೋಣದಿಂದ ಒಂದು ಚಿಕ್ಕ ಕಥೆಯನ್ನು ಬರೆಯಿರಿ; ಅಲ್ಲಿ ಇಸ್ರಾಫೆಲ್ ಎಂಬ ರಹಸ್ಯಮಯ ಅರ್ಜಿದಾರನ ಆಗಮನವು ಅವಳ ಏಕಾಂಗಿ ಅಸ್ತಿತ್ವವನ್ನು ಅಸ್ತವ್ಯಸ್ತಗೊಳಿಸುತ್ತದೆ. ಇಸ್ರಾಫೆಲ್ ಗೊಂದಲಕಾರಿ ಕಾರ್ಯಗಳನ್ನು ಮುಂದಿಟ್ಟುಕೊಂಡು, ಇತರ ಬ್ರಹ್ಮಾಂಡಗಳನ್ನು ನುಂಗುವ ಮೂಲಕ ಎಲ್ಲಾ ಮಾನವಕುಲವನ್ನು ಮರಳಿ ಪಡೆಯುವ ಒಂದು ಬ್ರಹ್ಮಾಂಡೀಯ ಧ್ಯೇಯವನ್ನು ಬಹಿರಂಗಪಡಿಸುತ್ತಿದ್ದಂತೆ",
+      "prompt_reasoning": "Some allusive material is directly supplied by the prompt itself, especially the named figure Israfil/Israfel and the cosmic multiverse premise. Since the assigned value is about a several-allusions level, that density is mainly supported by explicit prompt content."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered primarily on the desert castle, but it meaningfully uses a few distinct spaces within and around it: the courtyard, tower, interior chamber with the skeleton, and the surrounding Al Khali desert. It does not range across many regions physically; references to oceans, Himalayas, or other universes are explanatory rather than inhabited settings.",
+      "prompt_driven": true,
+      "prompt_basis": "ಒಣಗಿದ ಮರುಭೂಮಿಯಲ್ಲಿರುವ ಸಂವೇದನಾಶೀಲ ಕೋಟೆಯಲ್ಲಿ ವಾಸಿಸುವ, ಪುರಾತನವಾದ, ಆಕಾರ ಬದಲಿಸಿಕೊಳ್ಳುವ ದೆವ್ವ ನೇವ್‌ನ ದೃಷ್ಟಿಕೋಣದಿಂದ ಒಂದು ಚಿಕ್ಕ ಕಥೆಯನ್ನು ಬರೆಯಿರಿ; ಅಲ್ಲಿ ಇಸ್ರಾಫೆಲ್ ಎಂಬ ರಹಸ್ಯಮಯ ಅರ್ಜಿದಾರನ ಆಗಮನವು ಅವಳ ಏಕಾಂಗಿ ಅಸ್ತಿತ್ವವನ್ನು ಅಸ್ತವ್ಯಸ್ತಗೊಳಿಸುತ್ತದೆ.",
+      "prompt_reasoning": "The prompt explicitly anchors the story in a sentient castle in a dried desert and frames Israfil's arrival there. That directly supports a small number of meaningful physical locales centered on the castle/desert environment rather than many regions."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—e.g., Neve feels anger, discomfort, irritation, fear-like danger, pain, lightness, and loneliness—rather than relying mainly on gesture alone or purely metaphorical bodily sensation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore Neve's changing perspectives from disdain to reluctant understanding, but it does not require that emotions be conveyed through explicit labels rather than metaphor, behavior, or ambiguity. That mode of expression is a stylistic choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Neve deciding whether to let her fortress become a vessel for humanity’s memory and helping avert cosmic destruction. Secondary arcs exist but remain subordinate: her guilt/connection to the dead traveler Muhammad al-Rashid, and her evolving relationship with Israfil. These deepen the main arc rather than creating a broad ensemble or many interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mainly specifies a central arc: Israfil arrives, reveals a cosmic mission, and Neve's perspective changes amid threat. It does not require additional subplots, minor or otherwise. The presence of one or two minor subplots is therefore not directly prompt-driven."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats Neve as a heroic figure: she moves from isolation to responsibility, accepts immense risk, preserves memory, and helps save her universe. While she has a troubling past and moral ambiguity early on, the ending clearly affirms her growth, sacrifice, and guardianship rather than condemning or subverting her.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for Neve's changing viewpoint and the convergence of differences under looming danger, but it does not dictate that the narrative must ultimately affirm her as heroic. That evaluative stance is the author's choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly told in forward chronological order across days and nights, but it repeatedly invokes distant past events (hundreds of years earlier, the castle's imperial past, the dead traveler, prior universes) and occasionally compresses or bridges time with jumps like 'three days passed,' 'the next day,' and 'one week later.' These shifts are noticeable but not radically disorienting or structurally fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes ancient backstory, a lonely existence, and a developing realization, which can invite some temporal reference, but it does not require a moderate level of chronological discontinuity. The specific degree of time-jumping is not directly specified."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

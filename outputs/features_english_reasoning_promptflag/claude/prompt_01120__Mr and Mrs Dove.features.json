@@ -1,0 +1,96 @@
+{
+  "story_title": "Mr. and Mrs. Dove",
+  "prompt_id": 1120,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in third person and never directly addresses the reader or audience as 'you' in an explicit rhetorical aside. Interior commentary and general statements occur, but not reader-directed address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, characters, and themes, but says nothing about directly addressing the reader or breaking the fourth wall. A lack of direct address is therefore a stylistic choice, not something explicitly required by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a few minor external references—mainly geographic/historical-cultural markers such as the Thames, Calcutta, and Copernicus, plus Portobello Road and the ship name. These orient setting and tone but do not create a strongly allusive texture or rely on outside knowledge.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not request allusions to external texts, history, myths, or cultural artifacts. Any low allusion density comes from the writer's execution rather than an explicit prompt requirement."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of London locations: Reginald's rooms on Clement's Lane, the walk through London/Kensington, and Anne's house on Pembridge Gardens, especially its kitchen and conservatory. Calcutta, Portsmouth, Surrey, and Portobello Road are mentioned but not substantially inhabited in present action.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt fixes some situation and character elements—Reginald is on his last day in England and undertakes a proposal to Anne—but it does not specify how many distinct physical locations the story should inhabit. The limited number of locales is therefore not directly mandated."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial quoted exchanges between Reginald and Anne, especially in the central kitchen and conservatory scenes, but these are framed by extensive narration, description, and interior reflection. Dialogue is important but does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although a marriage proposal and interaction with Anne make some dialogue likely, the prompt does not prescribe the proportion of dialogue to narration. A balanced mix is a compositional choice beyond the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Reginald's last-minute confession and proposal to Anne before leaving for Calcutta. Secondary material exists—his financial ruin and impending departure, plus the doves/egg as a parallel mini-arc—but these support the central romantic decision rather than forming multiple fully interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a central plot line—Reginald's desperate, ill-fated proposal and the role of Anne's laughter and the doves—but it does not require any particular number of subplots. Having one or two minor secondary arcs is not directly dictated."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Reginald sympathetically and acknowledges his emotional courage, but it also stresses his failures: wasted inheritance, cowardice, and poor timing. He is neither condemned nor idealized; the ending grants partial hope while preserving a mixed evaluation.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore his inner turmoil and hopeless devotion despite his awareness of his unsuitability",
+      "prompt_reasoning": "The prompt asks to 'Explore his inner turmoil and hopeless devotion despite his awareness of his unsuitability,' which directly pushes the protagonist toward a mixed, non-heroic evaluation rather than a purely affirmative one. This supports an ambivalent moral stance toward Reginald."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main action proceeds mostly in chronological order over a single morning, with only a few clear backward references and memories (e.g., meeting Anne four years earlier, recent financial decline, future departure plans). These temporal shifts are mild and do not strongly disrupt the forward flow.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story following Reginald on his last day in England",
+      "prompt_reasoning": "The prompt anchors the action on 'his last day in England,' which strongly encourages a mostly linear, single-day chronology, with only limited room for temporal disruption. That makes a low degree of chronological discontinuity largely prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and inner states directly: Reginald 'love[s]' Anne, is 'frightened,' feels 'angry,' 'relief,' 'hope,' and is described as not 'happy' but between 'despair and hope.' While there are also behavioral and metaphorical cues, direct labeling is the dominant mode.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore his inner turmoil and hopeless devotion despite his awareness of his unsuitability",
+      "prompt_reasoning": "The prompt explicitly calls for exploration of Reginald's 'inner turmoil' and 'hopeless devotion,' which directly encourages overt articulation of emotional states. This makes explicit emotion labeling a natural consequence of the prompt's emphasis on interior feeling."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

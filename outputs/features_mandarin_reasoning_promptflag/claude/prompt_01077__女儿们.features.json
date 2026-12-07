@@ -1,0 +1,96 @@
+{
+  "story_title": "女儿们",
+  "prompt_id": 1077,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story uses third-person narration focused on Del and never directly addresses the reader or audience with second-person apostrophe or explicit audience cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, situation, and approximate length, but it does not require or forbid direct address to the reader. A third-person narration without fourth-wall breaking is therefore a writerly choice rather than a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a few minor explicit cultural/historical references—such as Impressionism, Latin, and medieval navigation—plus period details like a nineteenth-century watch. These allusions lightly color the prose but do not structure or dominate the passage.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for any allusions, references, brands, myths, or cultural artifacts beyond the story situation itself. A low allusion density reflects stylistic choice, not an explicit prompt requirement."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "A large portion of the story is made up of direct quoted exchanges among Del, Charlotte, Gene, Pierce, and Nicholas. However, there is still substantial narrative exposition, scene-setting, and access to Del's reflections, so dialogue is frequent but does not fully dominate.",
+      "prompt_driven": true,
+      "prompt_basis": "她试图管教女儿，却不断被古怪的父亲以及她的老朋友皮尔斯和尼古拉斯打断；他们手中的金酒马提尼和看似无忧无虑的调侃，掩盖了他们自己生活中潜藏的焦虑。",
+      "prompt_reasoning": "The prompt requires several characters to interact and specifically says Del is repeatedly interrupted by her father and her old friends, which strongly pushes the story toward frequent direct exchanges. That supports a high dialogue presence, even though the exact proportion is still partly a craft choice."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered almost entirely in Gene's house, but it meaningfully inhabits several distinct spaces within it: the kitchen, living room, Charlotte's bedroom, and the porch/entry area. Other places like the library, downtown apartment, and past locations are mentioned only in summary and are not directly inhabited in the narrative.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt places the action with Del living with Gene and spending a rainy afternoon with Charlotte, which suggests a domestic setting, but it does not specify the number of distinct locales the story must meaningfully inhabit. The choice to keep it to a few spaces is not directly required."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are most often shown through gestures, pauses, posture, expressions, and actions—such as Charlotte lifting her shoulders, Dell closing her eyes, Pierce tapping his fingers, and Nicholas smiling in a controlled way—rather than being directly labeled. While there are occasional internal reflections, the dominant mode is behavioral cueing.",
+      "prompt_driven": true,
+      "prompt_basis": "他们手中的金酒马提尼和看似无忧无虑的调侃，掩盖了他们自己生活中潜藏的焦虑。",
+      "prompt_reasoning": "The prompt states that the joking manner of Gene, Pierce, and Nicholas hides underlying anxiety, which does encourage emotion being conveyed indirectly through behavior and banter rather than explicit labeling. That makes the assigned dominant mode substantially prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Beyond the main arc of Del confronting Charlotte's theft and understanding its emotional roots, the story interweaves several secondary arcs: Del's post-divorce adjustment, Gene's family-memory/history thread, Pierce's professional disappointment, and Nicholas's stalled screenplay/career anxiety. These are thematically linked and recur in the central gathering, making the structure more than one or two minor side threads.",
+      "prompt_driven": true,
+      "prompt_basis": "主角德尔刚刚离婚，和父亲吉恩住在一起。故事中，她要和女儿夏洛特一起度过一个多雨的下午；夏洛特有个习惯，喜欢收集不属于她的东西。就在德尔为夏洛特最近这次越界行为——一只被打碎的传家怀表和一大笔被偷走的现金——而苦恼时，她试图管教女儿，却不断被古怪的父亲以及她的老朋友皮尔斯和尼古拉斯打断；他们手中的金酒马提尼和看似无忧无虑的调侃，掩盖了他们自己生活中潜藏的焦虑。",
+      "prompt_reasoning": "The prompt explicitly builds in several concurrent character situations beyond the main disciplinary conflict: Del has just divorced, lives with Gene, must spend the afternoon with Charlotte, and Pierce and Nicholas have hidden anxieties of their own. This directly encourages multiple interwoven secondary arcs rather than a single-thread plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Del with sympathy and fundamental approval, but not as a straightforward heroic figure. She is uncertain, avoidant, emotionally strained, and late in seeking help for Charlotte, yet she is also caring and ultimately constructive. The stance is compassionate but mixed rather than purely affirmative or critical.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives Del a difficult, sympathetic situation but does not prescribe the narrative's moral stance toward her. An ambivalent or morally mixed treatment is a matter of execution rather than an explicit prompt demand."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly anchored in a continuous present-day sequence during one rainy afternoon and evening, but it includes several clear temporal shifts: references to the three months since Del moved back, the discovery 'yesterday' of the broken watch and missing money, recurring past incidents with Charlotte, background summaries of Gene, Pierce, and Nicholas, and family history reaching back generations. These jumps are noticeable and recurrent, yet they are signposted and do not radically fragment chronology, so the disruption is moderate rather than minimal or extreme.",
+      "prompt_driven": true,
+      "prompt_basis": "主角德尔刚刚离婚，和父亲吉恩住在一起。故事中，她要和女儿夏洛特一起度过一个多雨的下午；夏洛特有个习惯，喜欢收集不属于她的东西。就在德尔为夏洛特最近这次越界行为——一只被打碎的传家怀表和一大笔被偷走的现金——而苦恼时",
+      "prompt_reasoning": "The prompt centers the story on one rainy afternoon but also embeds important prior events and backstory: Del has just divorced, Charlotte has a recurring habit, and there was a recent transgression involving the watch and stolen cash. This naturally requires some movement into past time, supporting a moderate level of chronological discontinuity."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "打架",
+  "prompt_id": 1066,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator recounts events to an implied listener, but neither the narrator nor any character directly addresses 'the reader' or 'audience' explicitly.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies first-person narration ('从叙述者的视角') but does not require or forbid directly addressing the reader or audience. The absence of fourth-wall breaking is therefore a writer choice, not a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial direct quoted speech across many scenes, but it is still framed and sustained by first-person narration, description, and reflection. Dialogue is frequent and prominent, yet it does not fully dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires scenes involving collaborative activity with Percy Doctor and interactions with Mrs. Bevan in Wormley, which make dialogue likely, but it does not specify any particular dialogue-to-narration ratio. A value of frequent dialogue remains a stylistic choice beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural or historical references—most notably 'Victorian' architecture, Saturn, and a few musical/technical terms plus the nursery song 'Two Tigers.' These are present but not dense or structurally dominant, so this fits one or two minor allusions rather than a strongly allusive texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for references to external texts, myths, history, brands, or cultural artifacts. Any low density of allusions comes from the writer's execution rather than an explicit prompt requirement."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of connected places: the school playground, Wormley house (including hall, dining room, sitting room, and studio as one primary house locale), and briefly the street/doorway outside. This is more than a single location but not enough for many locales or broader regional movement.",
+      "prompt_driven": true,
+      "prompt_basis": "在操场打架后弄得黑眼圈、鼻子流血，却因此与丹结下了一段意想不到的友谊；丹是他新认识的同伴，同样富有想象力，也同样有艺术天赋。请描写他们整个下午如何一起反抗成人世界：从与珀西医生一起编排精巧复杂的二重唱，到探索他们秘密而奇幻的内心世界，同时还要应对像贝文太太这样的客人在丹那座格外凌乱却美妙的房子“沃姆利”里的古怪行为。",
+      "prompt_reasoning": "The prompt explicitly anchors the story in several required places: the playground ('在操场打架后') and Dan's house Wormley ('在丹那座格外凌乱却美妙的房子“沃姆利”里'). This directly supports a small set of distinct locales rather than a single setting or a wide geographic spread."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told mostly in linear chronological order across one afternoon, with clear clock times (3:15, 4:30, 4:50, 5:05). There is only a small forward jump at the end to 'the next day,' and no sharp disruptive flashbacks or complex temporal rearrangement.",
+      "prompt_driven": true,
+      "prompt_basis": "请描写他们整个下午如何一起反抗成人世界",
+      "prompt_reasoning": "The prompt asks for 'their whole afternoon' ('整个下午'), which strongly encourages a continuous, largely linear time span. That said, the specific low level of chronological discontinuity is still partly an execution choice, since the writer could have used flashbacks. Because the prompt directly constrains the story to one afternoon, this value is mainly prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Oli’s accidental visit to Wormley and the formation of a bond with Dan. Secondary threads exist but remain minor: the aftermath of the school fight and the brief social tension around Mrs. Bevan/Percy Doctor. These enrich the narrative without becoming fully independent interwoven arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者是个顽皮的男孩，在操场打架后弄得黑眼圈、鼻子流血，却因此与丹结下了一段意想不到的友谊；丹是他新认识的同伴，同样富有想象力，也同样有艺术天赋。请描写他们整个下午如何一起反抗成人世界：从与珀西医生一起编排精巧复杂的二重唱，到探索他们秘密而奇幻的内心世界，同时还要应对像贝文太太这样的客人在丹那座格外凌乱却美妙的房子“沃姆利”里的古怪行为。",
+      "prompt_reasoning": "The prompt lays out one main arc plus a few required secondary elements: the playground fight, the duet with Percy Doctor, the inner-world exploration, and Mrs. Bevan's behavior at Wormley. This naturally yields a main plot with one or two minor subplot-like threads rather than no subplots or a large ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is warmly aligned with Oli and treats his sensitivity and openness positively, but it does not fully idealize him: he begins with a fight, admits retaliating multiple times, and his mother explicitly rebukes both fighting and following a stranger. The final stance is sympathetic yet not wholly heroic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt makes the protagonist a mischievous boy who gets into a fight and then forms an unexpected friendship, which points away from pure heroic idealization. Still, the exact moral stance toward him is not explicitly specified; the ambivalent treatment is a narrative choice rather than a required prompt outcome."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and mental states directly, such as liking, laughter, doubt, relief, and complex preparation, rather than relying mainly on bodily metaphor, pure action cues, or suppression.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not prescribe how emotions must be conveyed—whether through explicit labels, bodily imagery, action cues, or suppression. The assigned mode of emotional expression is therefore not directly caused by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

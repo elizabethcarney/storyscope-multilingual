@@ -1,0 +1,96 @@
+{
+  "story_title": "《国家驾驶的怪癖》",
+  "prompt_id": 1089,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narration never speaks to the reader as 'you' in the sense of addressing an audience, and no character explicitly addresses a reader/listener outside the story. Uses of 'you' are either dialogue between characters or general reflection, not direct audience address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story about an unnamed narrator, her father, driving lessons, and family tensions, but it does not require or forbid direct address to the reader. The absence of fourth-wall breaking is therefore a writerly choice, not a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits the family's home on Alma Street and the recurring driving route around Squirrel Hill/Pittsburgh, including local streets and the highway. Kansas exists only as a contemplated future place, not as a physically inhabited setting in the story.",
+      "prompt_driven": true,
+      "prompt_basis": "一位未具名的叙述者在匹兹堡松鼠山熟悉的街道上，忍受着她那位控制欲极强的移民父亲每天的驾驶课；与此同时，他又若隐若现地为可能搬去堪萨斯做准备",
+      "prompt_reasoning": "The prompt directly grounds the story in familiar streets of Squirrel Hill in Pittsburgh and also introduces the possible move to Kansas. That setup strongly constrains the location scope to a small number of real-world locales rather than a wide or fantastical spread, supporting the assigned value."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many scenes built around direct speech between the narrator and father, with quoted exchanges recurring throughout. However, substantial narrative exposition, reflection, and description remain important, so dialogue is frequent but does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt sets up an interpersonal conflict that could invite dialogue, it does not specify how much quoted speech versus narration the story should contain. A frequent-dialogue balance is therefore not directly required by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural/place references—Toyota, Google Maps, Office Depot, Pittsburgh-area roads, and named universities—but these serve realism and setting rather than creating a strongly allusive texture. There are more than zero, yet they are minor and not interpretively dominant.",
+      "prompt_driven": true,
+      "prompt_basis": "在匹兹堡松鼠山熟悉的街道上……为可能搬去堪萨斯做准备……他在 Office Depot 的秘密求职",
+      "prompt_reasoning": "The prompt explicitly includes real-world place and brand references, especially Pittsburgh, Squirrel Hill, Kansas, and Office Depot. That naturally yields at least some external references in the story, which helps account for a low-but-nonzero allusion density."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the driving lessons leading toward the narrator’s independence. Interwoven with it are minor secondary arcs: the father’s possible move to Kansas for work and the family’s looming relocation/college decision. These deepen the central arc but do not form a large ensemble or multiple equally weighted subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "忍受着她那位控制欲极强的移民父亲每天的驾驶课；与此同时，他又若隐若现地为可能搬去堪萨斯做准备，在考验她的驾驶技术——以及她的忠诚——的同时，周旋于家庭焦虑、他在 Office Depot 的秘密求职，以及她自己对独立的复杂渴望之间",
+      "prompt_reasoning": "The prompt explicitly builds in a main situation plus secondary tensions: the daily driving lessons, the possible move to Kansas, family anxiety, the secret Office Depot job search, and the narrator's desire for independence. That directly supports having one or two minor subplots alongside the main arc."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully glorifies nor condemns the father-protagonist figure at the center of the dramatic tension. He is controlling, withholding, and anxious, yet also vulnerable, loving, and ultimately capable of letting go. The final stance is sympathetic but mixed rather than purely heroic or chiefly tragic/critical.",
+      "prompt_driven": true,
+      "prompt_basis": "她那位控制欲极强的移民父亲……在考验她的驾驶技术——以及她的忠诚——的同时，周旋于家庭焦虑、他在 Office Depot 的秘密求职，以及她自己对独立的复杂渴望之间",
+      "prompt_reasoning": "The prompt characterizes the father as controlling but also embeds him in family anxiety and possible relocation, and it frames the narrator's wish for independence as complex. This setup directly encourages a morally mixed treatment rather than a purely heroic or purely condemnatory one."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are conveyed mainly through posture, silence, pauses, tightened hands, eye movements, and dialogue patterns rather than direct naming of feelings. The father’s tension and control, and the narrator’s anxiety and growing independence, are mostly shown through actions and interactions, with only limited explicit labeling.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies emotional tensions—family anxiety, loyalty, and complex desire for independence—but it does not prescribe how emotions must be rendered on the page. Conveying them mainly through behavioral cues rather than explicit labels is a stylistic choice beyond the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly linear in the present driving lessons, but it includes several clear temporal shifts to earlier moments ('first time,' 'second time,' 'third time,' earlier Thursdays, last week, three months ago) and some retrospective summary. These jumps are noticeable yet controlled, so they moderately disrupt strict chronology rather than dominating it.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt implies an ongoing period of daily driving lessons and preparations for a possible move, which can support some temporal movement, but it does not require a particular degree of chronological discontinuity. The moderate time-jumping is thus not directly prompt-mandated."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

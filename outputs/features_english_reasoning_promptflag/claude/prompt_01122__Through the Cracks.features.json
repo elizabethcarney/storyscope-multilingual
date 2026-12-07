@@ -1,0 +1,96 @@
+{
+  "story_title": "Through the Cracks",
+  "prompt_id": 1122,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and does not directly address a reader or audience as 'you' in the rhetorical sense. Occasional uses of 'you' occur only within character dialogue directed at other characters, not to the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a first-person-like perspectival framing ('from the perspective of Emma') but does not say anything about addressing the reader or breaking the fourth wall. The absence of direct address is therefore a writing choice, not a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is predominantly narrated through descriptive and reflective prose, with direct speech appearing regularly but in relatively limited stretches. Dialogue is important in key scenes, yet it does not approach a balanced or dialogue-dominant proportion.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies scenario, characters, and events, but it does not prescribe how much dialogue versus narration the story should contain. A low-dialogue proportion is not directly required by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural/place references—e.g., King's Cross, Islington, Bethnal Green, Shoreditch, Jesmond, and a daguerreotype/comference mention—but they are minor grounding details rather than a dense allusive network shaping interpretation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names specific places and characters, which can lead to a small number of explicit references, but it does not require any particular density of allusion beyond those story-setting details. The assigned low allusion density is therefore not directly prompt-driven."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the train journey from London north, Newcastle/Jesmond, and especially Prentiss's house (including multiple rooms within it). London also appears in memory, but the overall setting scope remains within a few locales rather than many or multiple regions.",
+      "prompt_driven": true,
+      "prompt_basis": "from the perspective of Emma, a woman on a train to Newcastle, who reluctantly agrees to meet her estranged ex-boyfriend Prentiss ... in his dilapidated Jesmond home",
+      "prompt_reasoning": "The prompt explicitly constrains the action to a train to Newcastle and Prentiss's home in Jesmond, with Emma meeting him there. That setup directly supports a small number of meaningful locales rather than a wide geographic spread."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Emma returning to witness Prentiss's phenomenon. Secondary material exists—most notably the backstory of their failed relationship and Emma's internal struggle about whether to re-enter his life—but these support the central arc rather than forming multiple fully independent interwoven plotlines.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of Emma, a woman on a train to Newcastle, who reluctantly agrees to meet her estranged ex-boyfriend Prentiss, a man obsessed with the belief that reality is tearing apart. As Emma confronts Prentiss's decaying physical and mental state in his dilapidated Jesmond home, exploring the cracks he has compulsively tried to seal, she must grapple with her lingering attraction to him and the horrifying possibility that his delusions about something 'coming through the cracks' might be true.",
+      "prompt_reasoning": "The prompt lays out one central plotline—Emma goes to meet Prentiss, confronts his condition and beliefs, and grapples with attraction and possible horror. It does not specify substantial secondary plotlines, so the presence of only minor subplots is mainly a consequence of the prompt's tightly focused setup."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Emma is treated with sympathy and seriousness, but the narrative does not frame her as straightforwardly heroic or flawed in a tragic-moral sense. Her choice to return is both compassionate and potentially self-destructive, and the ending preserves that moral ambiguity rather than endorsing or condemning her outright.",
+      "prompt_driven": true,
+      "prompt_basis": "reluctantly agrees to meet her estranged ex-boyfriend Prentiss ... she must grapple with her lingering attraction to him and the horrifying possibility that his delusions about something 'coming through the cracks' might be true",
+      "prompt_reasoning": "The prompt gives Emma conflicting motives and pressures—reluctance, lingering attraction, and possible real horror—which strongly steers the story toward moral ambiguity rather than heroic affirmation or outright condemnation. The assigned ambivalent stance is thus directly rooted in the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed mainly through physical sensations and metaphorical framing: Emma’s irregular heartbeat, the cold moving through rooms and bodies, stillness, pressure, and images like water behind a dam. While some feelings are named, the dominant mode is bodily experience and metaphor rather than simple labels or action-only cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires Emma to 'grapple' with attraction and horror and to confront Prentiss's decay, but it does not dictate that emotions be conveyed specifically through bodily sensation and metaphor rather than labels or behavior. That expressive mode is a stylistic choice beyond the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The main present-time frame follows Emma’s train trip, visit, overnight stay, and departure, but the narrative repeatedly jumps back to earlier periods: their breakup two years earlier, the recent message six days earlier, their relationship history, their first meeting, and Prentiss’s retrospective account of how the cracks began. These shifts are clear rather than chaotic, yet they substantially interrupt straight chronological flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes present action plus preexisting estrangement and lingering attraction, which make backstory likely, but it does not require frequent or strongly interruptive time shifts. The high degree of chronological discontinuity is therefore not directly specified by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

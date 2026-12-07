@@ -1,0 +1,96 @@
+{
+  "story_title": "香蕉鱼最完美的一天",
+  "prompt_id": 1074,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never directly addresses the reader or audience with second-person rhetorical framing such as 'dear reader' or equivalent. Although dialogue includes 'you' between characters, the narration itself does not break outward toward the audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, setting, events, and approximate length, but it does not require any direct address to the reader or forbid it. So the absence of fourth-wall breaking is a stylistic choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains several substantial stretches of direct speech, especially the phone call with Muriel's mother and Seymour's exchanges with Sybil, but these are interwoven with equally substantial narration, description, and interior-oriented exposition. Dialogue is important but does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires certain scenes and interactions, including Seymour's interaction with Sybil, which makes some dialogue likely, but it does not specify the proportion of dialogue versus narration. A balanced mix is therefore not directly dictated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of connected hotel-and-beach spaces in Florida: the hotel room(s), the beach/shallow water, the hotel lobby/elevator/hallway, and nearby guest rooms. These are distinct locales, but all remain within one immediate setting rather than many sites or regions.",
+      "prompt_driven": true,
+      "prompt_basis": "穆里尔·格拉斯在佛罗里达一家酒店表面化的世界里周旋……描写西摩生命最后的几个小时，包括他在海滩上与西比尔·卡彭特那段既动人又令人不安的互动……最终走向507房间里那不可避免、令人震惊的结局。",
+      "prompt_reasoning": "The prompt confines the story to a Florida hotel world, the beach interaction with Sybil, and the ending in room 507, which directly implies a small number of closely linked locations rather than a wide geographic spread."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural references, such as Macy's and magazine titles like Vogue and Harper's Bazaar, plus a vague mention of the Army. These are minor and do not create a heavily allusive texture or require external knowledge to interpret the story.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for references to outside texts, brands, myths, or cultural artifacts. Any low level of allusion comes from the writer's execution, not from an explicit prompt requirement."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot largely proceeds through a single day in chronological order, but it includes several brief backward glances and reflective temporal pauses: references to last night, this morning, the previous summer honeymoon, and general past history. These shifts are noticeable yet not highly disruptive, so the temporal jumping is moderate rather than minimal or extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for Seymour's final hours, which suggests a broadly time-bounded narrative, but it does not require the particular degree of flashback or chronological interruption reflected in the assigned value. Moderate discontinuity is therefore not directly prompt-determined."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Seymour’s final day culminating in suicide. Secondary material includes Muriel’s parallel social/domestic thread and the beach interaction with Sybil, but these serve the central arc rather than forming many fully independent interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "穆里尔·格拉斯在佛罗里达一家酒店表面化的世界里周旋，似乎只顾着一些琐碎小事，而她的丈夫西摩·格拉斯却在经历一场深刻的内心挣扎，暗示着一场迫近的悲剧。描写西摩生命最后的几个小时，包括他在海滩上与西比尔·卡彭特那段既动人又令人不安的互动……最终走向507房间里那不可避免、令人震惊的结局。",
+      "prompt_reasoning": "The prompt explicitly requires both Muriel's thread in the hotel world and Seymour's inner struggle, plus the Sybil beach interaction and the final room 507 ending. That setup naturally yields a main arc with one or two minor secondary threads rather than many separate subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Seymour with deep sympathy and tragic sensitivity, but it does not simply heroicize him; his inner suffering is emphasized alongside the devastating, destructive consequences of his final act for others.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames Seymour through 'deep inner struggle' and an 'approaching tragedy,' which pushes the story toward a tragic and sympathetic treatment, but it does not explicitly require the precise morally mixed stance captured by the assigned value. That evaluative balance is the writer's choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters' emotions are most often conveyed through physical sensations and metaphorical imagery: Seymour's 'thin, translucent skin,' sounds feeling 'too loud' and 'too heavy,' Muriel's numb feet, and the bananafish allegory externalizing inner distress. While some feelings are named, the dominant mode is embodied and figurative rather than direct labeling or action-only cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for inner struggle and an unsettling, moving interaction, but it does not prescribe how emotion must be rendered stylistically—whether through embodiment, metaphor, direct labels, or suppressed cues. The assigned mode of emotional expression is therefore not directly specified by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

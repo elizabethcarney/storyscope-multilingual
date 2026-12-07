@@ -1,0 +1,67 @@
+{
+  "story_title": "ಅತ್ಯುತ್ತಮವಾಗಿ ಹೇಗೆ ಸೇವೆ ಸಲ್ಲಿಸಬೇಕು",
+  "prompt_id": 1085,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial direct quoted speech across many scenes, but narration, exposition, and interior reflection remain equally prominent. Dialogue is neither rare nor dominant; it is interwoven with descriptive and psychological narration in a fairly balanced way."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story does not address the reader with second-person audience cues like 'reader' or 'you' in an explicit narratorial aside. It stays within third-person narration and character dialogue, even though it includes a final note."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered in Flint, Michigan, but meaningfully inhabits several distinct local places within that town: the streets/Main Street and town square, Emma/Frank's rented room, several homes/shops, Captain Morse's office, and the Flint River bank. It does not range across many regions during the narrated present, despite brief backstory reference to Ontario."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage frequently invokes concrete historical and cultural references that shape its meaning: Flint, Michigan; April 1861; Fort Sumter; Lincoln; the Civil War context; Frederick Douglass; the Underground Railroad; the Mexican War; and especially the repeated literary allusion to 'Fanny Campbell' and the final note referencing Emma Edmonds's memoir. These allusions are not merely decorative; they structure character motivation and thematic development. However, the prose does not depend so densely on external references that it becomes fully allusion-driven, so 5 would be too strong."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration repeatedly names emotions directly—anxiety, excitement, fear, pain, pride, sadness, and a sense of completeness—rather than relying mainly on bodily metaphor or action alone."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Emma/Frank deciding to enlist while maintaining a male disguise. Secondary material exists—Arthur and Miss Harris’s family thread, plus consultations with Fletcher and Dr. Britton—but these support the central decision rather than forming multiple fully independent interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative frames the protagonist’s choice as courageous, principled, and morally serious. Emma/Frank is depicted as acting from conscience, justice, and service, and the ending confirms admiration rather than critique or moral ambiguity."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly chronological across several consecutive days in April 1861, but it includes moderate disruptions through background retrospection (Emma's earlier flight from Ontario, her two years in Flint), references to historical events, and reflective insertions. These shifts are clear and not highly fragmented, so the disruption is moderate rather than minimal or extreme."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

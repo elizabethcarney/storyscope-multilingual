@@ -1,0 +1,96 @@
+{
+  "story_title": "会思考的公牛",
+  "prompt_id": 1069,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story does not directly address the reader as 'you' in a rhetorical or second-person audience-facing way. It includes reflective generalizations ('we') and quoted speech, but no explicit narration to the reader or audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, setting, characters, and broad plot focus, but it does not require or forbid direct address to the reader or audience. So the absence of fourth-wall breaking is a writerly choice, not a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by narrated exposition, scene-setting, and summary across long stretches, with only intermittent quoted speech from characters. Dialogue appears regularly enough to matter, but it occupies a clearly smaller proportion than the descriptive and reflective narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about Apis, centered on calculated performances and an artistic 'dialogue' with Chisto, but it does not specify how much of the text must be rendered as quoted speech versus narration. A low-dialogue ratio is therefore not directly mandated."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit cultural and historical references—Apis from ancient Egypt, Montpellier University, Catalonia, Barcelona, Madrid, and bullfighting terminology and institutions. These enrich the prose, but the narrative does not depend heavily on a dense network of external allusions in the way a highly allusive text would.",
+      "prompt_driven": true,
+      "prompt_basis": "非凡公牛阿皮斯的短篇故事，他为维罗恩先生和来自卡马格的克里斯托夫所熟知；在加泰罗尼亚一个小镇的传统斗牛场里",
+      "prompt_reasoning": "Several explicit references in the story are directly supplied by the prompt itself: Apis, Mr. Véron, Christophe from Camargue, Catalonia, and the traditional bullring. Those prompt-given names and places naturally create a moderate level of allusion/reference density."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the Camargue marsh/pasture and ranch, Montpellier and its suburban house context, and the inland Catalan town of Sala de Palleru with its arena, inn, square, and bar. These are more than one setting but do not expand into many regions or a broad multi-regional sprawl.",
+      "prompt_driven": true,
+      "prompt_basis": "来自卡马格的克里斯托夫；在加泰罗尼亚一个小镇的传统斗牛场里",
+      "prompt_reasoning": "The prompt directly provides multiple meaningful locales: Camargue via Christophe, and a small town in Catalonia with a traditional bullring. This makes more than a single location structurally built into the story setup."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Beyond Apis's main arc from discovery to arena to legacy, the plot substantially interweaves Christophe's financial/moral struggle, Veron's scientific/intellectual project, Chisto's ethical transformation, and the broader social ripple effects on bullfighting culture and the arena's closure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives a central arc—Apis challenging bullfighting tradition through strategic performance and an artistic encounter with Chisto—but it does not require multiple substantive subplots or ensemble secondary arcs. That density of subplotting comes from the writer's expansion."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately frames Apis with admiration and moral elevation: his intelligence, restraint, and transformative action redirect violence into dialogue, changing other characters for the better. The ending explicitly treats his act as meaningful and successful rather than flawed or morally compromised.",
+      "prompt_driven": true,
+      "prompt_basis": "非凡公牛阿皮斯……他非凡的智慧与富有策略的幽默挑战着这一传统……最终通过一只动物出人意料的智慧与意志，重新定义这场残酷的表演",
+      "prompt_reasoning": "The prompt frames Apis as extraordinary and as ultimately redefining a cruel spectacle through unexpected intelligence and will. That wording strongly steers the protagonist toward an admiring, heroic treatment rather than a critical or antiheroic one."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly: curiosity, excitement, calm, shame, respect, confusion, surprise, and peace are explicitly identified for Apis, Veron, Christophe, Chisto, and the crowd. Although actions and gestures also matter, direct labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not prescribe how emotions must be conveyed—whether by explicit labels, bodily metaphor, action cues, or suppression. Thus the dominance of explicit emotion labels is not directly caused by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is broadly chronological but contains frequent marked jumps across larger spans of time: 'eleven years earlier,' 'three years later,' 'three weeks later,' 'three months later,' 'five years later,' and retrospective framing throughout. These shifts noticeably disrupt strict scene-by-scene chronology, though they remain clearly signposted rather than radically fragmented, so 4 fits better than 5.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a roughly 6000-word story and outlines a progression from Apis's performances to the final redefinition of the spectacle, but it does not require frequent signposted time jumps or a discontinuous chronology. That temporal structure is the writer's choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

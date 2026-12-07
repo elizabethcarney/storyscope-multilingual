@@ -1,0 +1,96 @@
+{
+  "story_title": "鸽先生与鸽太太",
+  "prompt_id": 1120,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and does not speak to the reader as 'you' in an audience-addressing way. Characters speak only to each other, not to an external reader or audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any fourth-wall-breaking, reader address, or metafictional device. A third-person narration without direct address is a writerly choice, not required by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains several extended dialogue scenes between Reginald and Annie, but these are embedded within substantial descriptive and introspective narration. Neither quoted speech nor narration clearly dominates overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about Reginald's last day, his failed proposal, his inner turmoil, Annie's laughter, and the symbolic pigeons, but it does not constrain how much dialogue versus narration should be used. The balanced mix is therefore not directly mandated."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of minor cultural/geographic references, such as England, Oxford, India, Bombay, and Earl Grey tea. These help situate the story socially and geographically, but the prose does not rely on dense literary, mythic, historical, or brand-based allusion.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly sets the story in England and names Reginald and Annie, but it does not require the specific density of external allusions. Any low level of references beyond the basic setting is a stylistic choice."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of places: Reginald’s kitchen/home in England, Annie’s house and garden in the Oxford outskirts, the path/ride between them, and the hotel room at night. India/Bombay is mentioned as an imminent destination but is not actually inhabited within the narrated action.",
+      "prompt_driven": true,
+      "prompt_basis": "写一篇短篇故事，跟随雷金纳德度过他在英格兰的最后一天",
+      "prompt_reasoning": "The prompt explicitly requires following Reginald through 'his last day in England,' which strongly anchors the story in England and within a bounded day of action. That setup directly tends to produce a small number of meaningful locales rather than a broad geographical spread."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Reginald's final visit and confession before leaving for India. Secondary material exists mainly in the form of brief retrospective strands about the three-year relationship and the symbolic pigeon pair, but these do not develop into multiple fully independent interwoven arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "写一篇短篇故事，跟随雷金纳德度过他在英格兰的最后一天，讲述他如何向安妮提出一场绝望而注定失败的求婚。探讨他内心的煎熬，以及尽管他明知自己并不适合她，却依然怀着无望的忠诚；同时描写安妮那莫名其妙的笑声，以及她的两只鸽子——鸽先生与鸽太太——所具有的象征意义，最终如何界定他们的未来。",
+      "prompt_reasoning": "The prompt specifies one central plot line: Reginald's last day and his desperate, doomed proposal to Annie, along with thematic exploration of his inner conflict and the pigeons' symbolism. It does not require secondary plotlines; the presence of only minor subplots follows from the prompt's narrow focus."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Reginald with sympathy and emotional seriousness, but does not frame him as heroic; it emphasizes his hesitation, lateness, and emotional avoidance while also recognizing his final honesty and growth. The result is neither condemnation nor full affirmation.",
+      "prompt_driven": true,
+      "prompt_basis": "讲述他如何向安妮提出一场绝望而注定失败的求婚。探讨他内心的煎熬，以及尽管他明知自己并不适合她，却依然怀着无望的忠诚",
+      "prompt_reasoning": "The prompt itself frames Reginald in mixed terms: he is desperate, doomed to fail, inwardly tormented, loyal, and aware he is not right for Annie. That combination directly supports an ambivalent or morally mixed stance rather than heroic affirmation or outright condemnation."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed mainly through physicalized inner sensations and metaphorical imagery: Reginald feels his chest twisted, his throat tighten, and the light, birds, and laughter carry emotional meaning. While some feelings are named, the dominant mode is embodied and metaphorical rather than direct labels or action-only cues.",
+      "prompt_driven": true,
+      "prompt_basis": "探讨他内心的煎熬，以及尽管他明知自己并不适合她，却依然怀着无望的忠诚；同时描写安妮那莫名其妙的笑声，以及她的两只鸽子——鸽先生与鸽太太——所具有的象征意义",
+      "prompt_reasoning": "The prompt requires exploration of Reginald's inner torment and the symbolic meaning of Annie's laughter and the two pigeons. This directly encourages emotions to be conveyed through embodied and metaphorical imagery rather than only action or flat labeling."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main action is largely linear over a single day, but the narration includes several clear backward jumps to three weeks earlier, three years earlier, and the first visit to Annie's house. These shifts are meaningful but not highly fragmented or structurally disorienting, so the disruption is moderate rather than minimal or extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers the story on a single final day, which suggests primarily linear chronology, but it does not explicitly require flashbacks or a moderate level of temporal disruption. The assigned degree of discontinuity comes from the writer's structural choice in handling backstory."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

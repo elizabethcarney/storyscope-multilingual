@@ -1,0 +1,67 @@
+{
+  "story_title": "教母",
+  "prompt_id": 1113,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and does not speak to the reader as 'you' or otherwise address an audience directly. Dialogue is only between characters within the story world."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear explicit allusions to external texts, myths, historical events, brands, or named cultural artifacts. References to church life and Cribbage are internal world elements rather than dense intertextual allusion."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial quoted speech throughout key scenes, especially between Elodie and Gabriel, but narration, summary, and interior reflection are at least equally prominent and often dominate whole passages. Dialogue is important but does not outweigh the descriptive and psychological prose."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits Elodie’s house, with meaningful secondary settings including the Nigel-Luke hut, the small town of Saint-Colomb (shops/church/social spaces), and the hospital. These are a few distinct locales within the same local area, not a single setting and not many sites across wider regions."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—fear, shame, regret, disgust, exhaustion, love, and terror are explicitly identified, rather than being conveyed mainly through bodily imagery, action alone, or suppression."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Elodie helping Gabriel conceal a killing and living with the consequences. Secondary material exists—such as the police investigation and their later estranged relationship/repeated visits—but these support the central arc rather than forming multiple equally developed interwoven storylines."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Elodie with deep sympathy and emotional seriousness, but it never frames her choice as heroic or fully justified. Her love is understandable yet ethically corrupting, and the ending emphasizes lasting moral burden rather than vindication or pure condemnation."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story’s main present action is repeatedly interrupted by sharp temporal shifts: confession in the present, recap of the killing three days earlier, retrospective commentary from later sleepless nights, jumps to the body’s discovery, police interviews, a three-week investigation, later visits, illness in winter, the next spring, and finally nearly two years later. These jumps are frequent and structurally important, though still readable and not maximally fragmented."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

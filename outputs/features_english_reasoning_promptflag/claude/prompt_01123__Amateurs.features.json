@@ -1,0 +1,96 @@
+{
+  "story_title": "Amateurs",
+  "prompt_id": 1123,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in a close third-person mode and does not directly address the reader or audience with second-person appeals or explicit audience invocation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, setting, and core events, but it does not require or imply any direct address to the reader. Whether the story breaks the fourth wall is a stylistic choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains many extended dialogue scenes, but substantial portions are still devoted to exposition, scene-setting, summary, and internal reflection. Dialogue is important and recurring, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue versus narration the story should contain. A balanced mix is a compositional choice, even if the undercover-romance-and-sting premise makes dialogue likely."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits the Letňany warehouse, but also meaningfully uses several other recurring or important places: the Kaufland parking lot, the decoy warehouse in Horní Počernice, and Suong’s father’s restaurant/balcony-home context in Prague. These are more than a single setting, but they remain within a small cluster rather than many locales across regions.",
+      "prompt_driven": true,
+      "prompt_basis": "posing as a gardener in a Vietnamese marijuana growhouse on the outskirts of Prague. Following the meticulously planned police sting operation, a gang of amateur Czech criminals led by Emil storms the decoy warehouse",
+      "prompt_reasoning": "The prompt explicitly supplies multiple meaningful locations: the growhouse on Prague's outskirts and the decoy warehouse, and it also implies movement around Prague through the undercover setup and sting operation. That directly supports a story inhabiting two to four locales rather than a single setting."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit cultural and place-based references—Czech/Vietnamese contexts, Prague districts, Kaufland, \u00160koda, SIG Sauer, Wenceslas Square, CTU, and a titled crime novel—but these allusions provide realism rather than dominating the prose or requiring outside knowledge.",
+      "prompt_driven": true,
+      "prompt_basis": "First Lieutenant Břetislav Hukvald, an undercover police officer, believes he has found true love with Suong, his informant, while posing as a gardener in a Vietnamese marijuana growhouse on the outskirts of Prague. Following the meticulously planned police sting operation, a gang of amateur Czech criminals led by Emil storms the decoy warehouse",
+      "prompt_reasoning": "The prompt directly names culturally and geographically specific elements—Prague, Vietnamese growhouse, Czech criminals, police ranks and names—which naturally generate several explicit real-world references. That said, the exact density of allusion is partly stylistic, but this mid-level presence is mainly supplied by the prompt's concrete referential material."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the undercover operation entwined with Huk and Suong’s relationship. Secondary material exists—such as the decoy raid plan and the broader financial investigation—but these function as supporting arcs rather than multiple fully separate interwoven subplot lines.",
+      "prompt_driven": true,
+      "prompt_basis": "believes he has found true love with Suong, his informant, while posing as a gardener in a Vietnamese marijuana growhouse on the outskirts of Prague. Following the meticulously planned police sting operation, a gang of amateur Czech criminals led by Emil storms the decoy warehouse, forcing Huk to confront the blurring lines between genuine affection and calculated betrayal",
+      "prompt_reasoning": "The prompt itself builds in a main plot plus supporting lines: the love relationship, the informant dynamic, the undercover role, and the sting/raid. That structure directly encourages one or two minor subplots around the main action rather than no subplot at all or a sprawling ensemble."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Huk is portrayed sympathetically and not condemned outright, but the narrative clearly recognizes his deception, professional concealment, and emotional compromise. The ending grants him partial grace and continued possibility rather than full heroic vindication or tragic denunciation.",
+      "prompt_driven": true,
+      "prompt_basis": "an undercover police officer, believes he has found true love with Suong, his informant... forcing Huk to confront the blurring lines between genuine affection and calculated betrayal",
+      "prompt_reasoning": "The prompt explicitly frames Huk as torn between love, betrayal, and undercover duty, which strongly sets up a morally mixed treatment rather than a purely heroic one. The phrase about 'blurring lines' directly drives the ambivalent moral stance."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological, moving from arrival through weeks of undercover work to the operation and epilogue. It does include some temporal disruption through brief background flashbacks, retrospective exposition, and compressed summaries across weeks and months, but these do not strongly fracture the timeline.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives a sequence of events but does not require flashbacks, summaries, or any particular degree of chronological disruption. A moderately discontinuous timeline is a narrative-structure choice by the writer."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and feeling states directly—e.g., Huk 'learned to love,' was not briefed to 'fall in love,' felt something 'cold' move through him, and Suong's expression is parsed into 'shock, calculation,' and 'cold clarity.' While there are also behavioral and metaphorical cues, direct labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires emotional conflict—true love, betrayal, unexpected violence—but it does not dictate that emotions be conveyed through explicit labels rather than action, metaphor, or ambiguity. That mode of expression is a stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

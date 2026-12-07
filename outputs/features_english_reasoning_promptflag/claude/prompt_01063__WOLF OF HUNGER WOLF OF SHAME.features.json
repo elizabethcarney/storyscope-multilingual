@@ -1,0 +1,96 @@
+{
+  "story_title": "WOLF OF HUNGER, WOLF OF SHAME",
+  "prompt_id": 1063,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and no character speaks to a reader or audience; dialogue is entirely between characters within the story world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any direct address to the reader or any metafictional mode. A story about the wolf and the city could have been written either with or without fourth-wall breaking, so this value reflects the writer's choice rather than an explicit prompt requirement."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains multiple direct exchanges between Kael and Luper throughout key scenes, but descriptive narration and atmospheric exposition remain at least equally prominent, so it reads as a balanced mix rather than dialogue-dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story exploring the wolf's experience and questioning identity, but it does not require any particular balance between dialogue and narration. The assigned dialogue proportion is therefore a compositional choice, not directly dictated by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains one clear cultural/mythic-style allusion in the name 'Luper' and a faint echo of mechanical/cathedral imagery, but it does not rely on sustained external references, named texts, or dense historical/brand allusion.",
+      "prompt_driven": true,
+      "prompt_basis": "ventures into the glittering city of Vex Trassilia with the clock-wolf Luper Kyphrian",
+      "prompt_reasoning": "The prompt itself supplies the invented names 'Vex Trassilia' and 'Luper Kyphrian,' which could contribute to the perceived allusive texture noted in the assigned value. Since the reasoning for the value specifically points to 'Luper,' that element comes directly from the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the snowy forest edge, the city of Vex Trassilia, Kael's room/watchmaker area and market within the city, and the underground House of Shame. These are multiple locales, but all remain within one city-region rather than expanding into many regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "a lone wolf, faint with hunger in his ice-covered forest, ventures into the glittering city of Vex Trassilia with the clock-wolf Luper Kyphrian. Explore how the wolf grapples with the city's strange customs, from consuming oil instead of prey, to the hidden Houses of Shame",
+      "prompt_reasoning": "The prompt explicitly requires at least two major settings: the wolf's 'ice-covered forest' and 'the glittering city of Vex Trassilia,' and it also specifies the 'hidden Houses of Shame.' That directly supports a story inhabiting multiple distinct locales rather than a single place."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single arc about Kael's hunger, encounter with Vex Trassilia, and realization about need and identity. A minor secondary thread concerns Luper and the city's hidden shame around rewinding and dependence, but there are not multiple fully interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets a main arc about the wolf entering the city and grappling with its customs and his identity. While it includes several elements to explore, it does not explicitly require a secondary subplot structure; the presence of one minor secondary thread is a matter of execution."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately validates Kael's perspective and growth. He reaches a clarifying insight about hunger, limitation, and self-knowledge, and the ending frames this as the beginning of 'enough,' treating his stance as wiser and more authentic rather than flawed or morally compromised.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks the story to explore the cost of artificial perfection and the wolf's identity, but it does not prescribe that the protagonist be treated heroically or affirmatively in the end. The moral stance is therefore the writer's interpretive choice."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly told in linear order: Kael is found, brought to the city, spends time there, and on the third night discovers the hidden chamber. There are a few small temporal compressions and markers ('In the morning,' 'On the third night'), but no major flashbacks, loops, or disruptive chronological jumps.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt specifies chronology, flashbacks, or temporal fragmentation. A mostly linear timeline is a common but optional way to tell this story, so the assigned degree of discontinuity is not directly prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed mainly through physicalized imagery and metaphor: Kael's hunger is described through his ribs as a 'xylophone,' the city's order feels 'subtly maddening,' and inner realization is rendered as something 'clarify[ing] inside him.' While some behavioral cues appear, the dominant mode is embodied, metaphorical sensation rather than direct labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to 'Explore how the wolf grapples' and to have him 'question the true cost' and 'his own identity,' which encourages interior and affective treatment, but it does not require emotions to be conveyed specifically through embodied sensations and metaphors rather than direct labels or actions. That dominant expressive mode is the writer's stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

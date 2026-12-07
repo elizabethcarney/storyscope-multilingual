@@ -1,0 +1,96 @@
+{
+  "story_title": "你将从死者之迹认出她",
+  "prompt_id": 1108,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays within third-person storytelling and dialogue between characters; neither narrator nor characters explicitly address a reader or audience as 'you' in the direct-audience sense.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any fourth-wall-breaking technique or direct address to the reader. It only asks for a short story about Lai's journey and struggle, so the absence of direct address is a writerly choice rather than a prompt-imposed feature."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains one or two minor cultural/religious references, most notably the chapter title '复活节' (Easter), plus generic cyberpunk naming echoes, but it does not rely on dense explicit allusions to external texts, myths, brands, or history to structure the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require references to external texts, myths, brands, religion, or cultural artifacts. Any low-density allusiveness in the story comes from the author's stylistic choices, not from explicit prompt content."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains extensive direct quoted speech across nearly every chapter, with many scenes driven by exchanges between Lai, Aran, Lak, and others. However, substantial narration, description, and action framing remain present, so dialogue is frequent but does not fully dominate.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story exploring Lai's journey, conflict, and loyalty, but it does not require a specific dialogue-to-narration ratio. Frequent dialogue is a compositional choice, not something directly specified."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through multiple meaningful locales—rooftops, alleys, the data center, Ghost Tower, district streets, a clinic, a taxi, and the Rust bar—plus virtual spaces inside the Furnace. However, these are all concentrated within the same city region (New Qidong City and its districts), not separate countries or worlds in the dominant physical setting.",
+      "prompt_driven": true,
+      "prompt_basis": "必须进入一个危险的虚拟现实系统，去找回她的搭档拉克，因为拉克的肉体已被一名黑帮老大摧毁。探索莱在这片扭曲的数字景观中的旅程",
+      "prompt_reasoning": "The prompt explicitly requires movement into 'a dangerous virtual reality system' and a journey through 'this twisted digital landscape,' which directly implies more than one meaningful locale or environment within a broader single narrative region. That supports the assigned value of many locales within one region rather than a single place."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Lai rescuing Rack's consciousness and restoring him. Secondary arcs exist but remain subordinate: Lai's inner conflict with her split self and the practical follow-through of securing a new body and paying the cost.",
+      "prompt_driven": true,
+      "prompt_basis": "必须进入一个危险的虚拟现实系统，去找回她的搭档拉克，因为拉克的肉体已被一名黑帮老大摧毁。探索莱在这片扭曲的数字景观中的旅程，她要与过去那个更为冷酷无情的自己战斗，并挣扎于自己出人意料的忠诚，以及救回拉克和那些数据所要付出的代价。",
+      "prompt_reasoning": "The prompt explicitly builds in a main rescue plot plus at least one secondary internal arc: Lai must recover Lak, battle her past colder self, and struggle with loyalty and the cost of rescue. That directly motivates a main plot with one or two subordinate subplots/secondary arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately validates Lai's choices: she risks herself out of loyalty, defeats the system and her colder former self, saves Rack, and the ending frames her emotional vulnerability as strength rather than failure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt describes Lai as a cynical cyborg mercenary and frames her around loyalty, inner struggle, and cost, but it does not explicitly require the narrative to judge her heroically. An affirmative heroic stance is an interpretive choice by the writer, not a necessary consequence of the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions and inner states directly—e.g., fear, urgency, loyalty, regret, not regretting, caring, and recognition are all discussed in explicit psychological terms rather than being left only to gesture or bodily metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires emotional material—Lai struggles with unexpected loyalty and the cost of rescue—but it does not prescribe how emotions must be expressed on the page. Using explicit emotion labels instead of metaphor or behavioral cues is a stylistic choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot is mostly linear, but it includes several clear temporal disruptions: flashbacks to three years ago and six years ago, recalled dialogue, and shifts between external time and compressed/unstable VR time. These jumps are noticeable but not so constant or radically disorienting as to dominate the narrative.",
+      "prompt_driven": true,
+      "prompt_basis": "她要与过去那个更为冷酷无情的自己战斗",
+      "prompt_reasoning": "The prompt explicitly asks Lai to battle 'her past more ruthless self,' which strongly invites some temporal disruption such as flashbacks, memory scenes, or past/present confrontation. It also places part of the action in virtual reality, which can naturally support time instability. So a moderate degree of chronological discontinuity is mainly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

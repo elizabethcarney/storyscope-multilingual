@@ -1,0 +1,67 @@
+{
+  "story_title": "ಗಾಡ್ಮದರ್",
+  "prompt_id": 1113,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never addresses the reader as 'you' or explicitly invokes an audience. It stays in third-person storytelling mode, even in reflective passages and the end note."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial quoted speech across many scenes, but narration, description, and summary remain equally important and often dominate transitions and interior reflection. Dialogue is frequent but does not outweigh the descriptive and reflective prose."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes only a small number of explicit cultural/place references—mainly Louisiana bayou setting details, Creole/French terms, church, and the cribbage game. These shape local color, but the prose does not rely on dense external literary, mythic, historical, or brand allusion."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small cluster of recurring places within the same Louisiana bayou community: Elodie’s house/porch, Trahan’s cabin in the bayou, and a few village spots like the store/church/wedding area. These are distinct but limited locales, not a broad many-location or multi-regional structure."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Elodie covering up Trahan’s death to protect Gabriel. Secondary material exists—Deputy Terry’s lingering suspicion and Elodie’s long moral aftermath across family life—but these support the central arc rather than forming many equally developed interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative deeply sympathizes with Elodie’s protective love and sacrifice, but it never frames her actions as purely heroic: she destroys evidence, obstructs justice, and lives under enduring guilt. The ending explicitly holds love and sin together without fully absolving or condemning her."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is not strictly linear: it starts in the present scene, recounts the previous night's events in extended retrospective narration, then moves forward through marked intervals such as the next morning, one month later, three years later, five years later, six years later, and seven years later. These time jumps are frequent and substantial, though clearly signposted rather than radically disorienting, so the disruption is high but not maximal."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and inner states directly—fear, relief, sorrow, clarity, happiness, guilt-like burden—especially for Elodie and Gabriel, rather than relying mainly on bodily cues or leaving feelings suppressed."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

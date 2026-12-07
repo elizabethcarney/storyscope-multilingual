@@ -1,0 +1,96 @@
+{
+  "story_title": "《比安卡的双手》",
+  "prompt_id": 1102,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage relies on original imagery and atmosphere rather than explicit references to outside texts, myths, history, brands, or named cultural artifacts. Any resonance with possession or ritual traditions remains implicit, not overtly allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, premise, escalation of obsession, climax, and length, but it does not call for any allusions to external texts, myths, brands, or cultural artifacts, nor does it require their absence. So this value is not mainly dictated by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is predominantly narrated through descriptive and psychological exposition, with only occasional short stretches of direct quoted speech. Dialogue appears at key moments, but it does not approach a balanced share of the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about Lan En's escalating obsession and the revelation of the bond's true nature, which tends to favor narration, but it does not explicitly require sparse dialogue or any particular dialogue-to-narration ratio. That proportion is a writerly choice."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader as 'you' in an audience-directed way, and no character speaks to a reader or audience outside the story world. The second-person forms that appear are only dialogue between characters.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader, metafiction, or audience-facing narration. The absence of fourth-wall breaking is therefore not a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of recurring physical settings: the supermarket, the old house as the main site, and specific subspaces within it such as Bianca’s room and the basement. These are distinct but limited locales within one local area, not a single setting and not many dispersed regions.",
+      "prompt_driven": true,
+      "prompt_basis": "故事应跟随兰恩搬进比安卡和她母亲那座与世隔绝的房子",
+      "prompt_reasoning": "The prompt explicitly anchors the story in a limited spatial setup: Lan En is to move into Bianca and her mother's isolated house, and the story should follow that relationship there. While not every exact locale is named, the prompt strongly constrains the story to a small number of locations centered on the house."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is dominated by Lan En's obsession and transformation arc. Secondary material exists—such as the grandmother's orchestration and Bianca's inherited condition—but these function as minor supporting arcs rather than multiple fully interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "兰恩是一个普通的店员，却被比安卡那双超凡脱俗的美丽与诡异自觉的双手深深迷住。故事应跟随兰恩搬进比安卡和她母亲那座与世隔绝的房子，展现他对这双手不断升级、专一执迷的迷恋；这双手仿佛能脱离比安卡那个“白痴”身体而独立生存。故事应在兰恩渴望的那种可怕而崇高的“附身”中达到高潮，揭示他们这段奇异联系的真实本质，以及这种羁绊所要求的终极牺牲。",
+      "prompt_reasoning": "The prompt lays out a single dominant plot line: Lan En's obsession with Bianca's hands, moving into the isolated house, escalation, climax in possession, and revelation with sacrifice. It does not call for multiple side arcs, so a story with only minor subplots is mainly a direct result of that tightly specified central arc."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither clearly condemns nor celebrates Lan En. His obsession is eerie and dehumanizing, yet the ending frames his fusion as fulfillment and 'homecoming,' creating a morally mixed final stance.",
+      "prompt_driven": true,
+      "prompt_basis": "故事应在兰恩渴望的那种可怕而崇高的“附身”中达到高潮，揭示他们这段奇异联系的真实本质，以及这种羁绊所要求的终极牺牲。",
+      "prompt_reasoning": "The prompt frames the obsession and possession in charged, double-sided terms like '可怕而崇高' and asks for revelation of a strange bond and ultimate sacrifice. That language directly encourages a morally mixed stance rather than simple endorsement or condemnation."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological from November through the epilogue, but it includes moderate temporal compression, summary leaps across months, recurring dream cycles, and brief retrospective framing ('he later tried many times to describe that moment'). These shifts complicate linear flow somewhat, though not radically.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires an escalating obsession and a culminating revelation, but it does not specify any particular time structure, flashbacks, jumps, or discontinuous chronology. Moderate chronological disruption is therefore not directly prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters' emotions are mainly conveyed through physical sensations and rich metaphoric description: Lan En's obsession appears as trembling hands, cold-river touch, wet pillow, spinal chill, and feelings like 'ice water with honey,' rather than mainly direct emotion labels or action-only cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly emphasizes obsession, eerie bodily autonomy of the hands, possession, and sacrifice, which naturally pushes emotional expression toward bodily sensation and metaphor. However, it does not explicitly require that mode of conveying emotion; the writer could have rendered the same material through direct labels or dialogue. So this value is not mainly a direct consequence of the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

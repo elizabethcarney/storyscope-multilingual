@@ -1,0 +1,96 @@
+{
+  "story_title": "Walkdog",
+  "prompt_id": 1087,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial quoted exchanges, especially in scenes with Eunice and later with Andrew, but extended narration, description, and Yolanda-focused interior reflection occupy at least as much space. Dialogue is prominent but does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue versus narration the story should contain. It asks for a short story about Yolanda, Andrew's disappearance, and local folklore, but the balanced dialogue/narration ratio is a stylistic choice by the writer."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in close third person centered on Yolanda and never directly addresses the reader or audience with a 'you, reader' frame or similar explicit address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt requires or forbids direct address to the reader. The absence of fourth-wall breaking comes from the writer's narrative approach, not from an explicit prompt instruction."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small cluster of recurring places within one town: Turrell Avenue/the neighborhood, the Bookman house (especially Eunice's back bedroom), and the South Mountain Reservation/creek. These are distinct locales, but not numerous enough for a broad regional or international spread.",
+      "prompt_driven": true,
+      "prompt_basis": "following Yolanda Price in South Orange, New Jersey",
+      "prompt_reasoning": "The prompt explicitly anchors the story in South Orange, New Jersey, which directly constrains the setting to a limited local scope rather than a multi-regional or fantastical spread. That supports a small number of locales within one town."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit external-cultural references—e.g., Seton Hall, Little League, South Mountain Reservation/New Jersey local geography—while its folklore elements are largely internal to the story world rather than overt allusions to established outside texts or myths. Allusion is present but not dense or structurally dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes folklore elements like Walkdog and a conjure mat, but these are internal story materials supplied by the prompt, not necessarily external allusions. The low allusion density is therefore not directly dictated by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Yolanda's attempt to understand Andrew's disappearance and cope with its meaning. Secondary material includes the conjure mat/Eunice folklore thread and the aftermath of Andrew's return, but these support the central arc rather than forming many distinct interwoven plots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a central narrative problem—Yolanda grappling with Andrew's disappearance and hoping folklore offers an explanation—but it does not determine how many subplots the writer includes. Having only one or two minor subplots is a compositional choice."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Yolanda sympathetically and validates her grief, courage, and growth, but it also shows her self-deception and desire for a supernatural explanation as a coping mechanism rather than pure heroism. The final stance is compassionate yet clear-eyed, neither fully celebratory nor condemnatory.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a narrative exploring Yolanda's desperate hope for a magical explanation rather than brutal truth, which encourages sympathy and complexity, but it does not explicitly require an ambivalent or morally mixed stance. That evaluative framing is mainly the writer's choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and mental states directly—e.g., Yolanda's shame, eagerness, grief, fear, and Eunice's sadness—rather than relying primarily on action-only cues or sustained ambiguity, even though some embodiment is also present.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt centers trauma, desperate hope, and brutal truth, it does not prescribe whether emotions should be conveyed through explicit labels, embodiment, or behavioral cues. The chosen mode of emotional expression is stylistic rather than prompt-mandated."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly organized around a clear central timeline—from the morning after Andrew disappears through his return—but it repeatedly moves backward to Tuesday, Monday morning, Yolanda at eleven, and local folklore/history, then forward again. These shifts are noticeable yet generally well-signaled and not radically disorienting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up past disappearance, present grappling, and possible retrieval, which makes some time shifting plausible, but it does not require a moderately discontinuous chronology. The extent of flashbacks and temporal movement is a structural choice by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

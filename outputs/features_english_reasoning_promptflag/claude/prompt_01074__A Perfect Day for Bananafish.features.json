@@ -1,0 +1,96 @@
+{
+  "story_title": "A Perfect Day for Bananafish",
+  "prompt_id": 1074,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit cultural/literary references—Revlon, the Eiffel Tower, Rilke, and Asbury Park—plus contextual wartime reference to the Pacific. These allusions enrich characterization and texture but do not dominate the prose or require external knowledge to function.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies named characters, a Florida hotel setting, Sybil Carpenter, bananafish, and room 507, but the assigned value depends on additional allusions like Revlon, the Eiffel Tower, Rilke, and Asbury Park, which are not required by the prompt. So this density level is mainly a writer choice rather than a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial direct speech in the phone call, Seymour's conversation with Sybil, and brief exchanges with Walter, but long stretches of descriptive and introspective narration clearly occupy at least as much space as the dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires Seymour's 'poignant yet unsettling interaction with Sybil Carpenter' and also includes Muriel and Seymour navigating their final hours, which strongly implies some dialogue, but it does not dictate the overall dialogue-to-narration balance. A balanced mix is therefore not directly specified."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses a reader or audience as 'you' in a rhetorical audience-facing sense, and no character speaks to the reader; second-person appears only in generalized descriptive phrasing, not as direct address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt calls for direct address to the reader or any metafictional frame. The absence of fourth-wall breaking is not something the prompt explicitly determines; it is simply an unrequired stylistic choice."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct physical locales within one hotel/beach setting: room 507, the beach/ocean shallows, the elevator, and hotel corridor/lobby-adjacent interior spaces. These are more than a single location but not numerous enough for a broad regional structure.",
+      "prompt_driven": true,
+      "prompt_basis": "the superficial world of a Florida hotel ... interaction with Sybil Carpenter on the beach ... conclusion in room 507",
+      "prompt_reasoning": "The prompt directly anchors the story in a small set of locales: 'the superficial world of a Florida hotel,' the beach interaction with Sybil, and the conclusion 'in room 507.' That naturally constrains the story to a few meaningful physical locations rather than many."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Seymour’s final afternoon culminating in suicide. Secondary material exists—Muriel’s phone call with her mother and the beach interaction with Sybil—but these function as minor supporting arcs rather than multiple fully interwoven ensemble subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where Muriel Glass navigates the superficial world of a Florida hotel, seemingly preoccupied with trivialities while her husband, Seymour Glass, grapples with a profound internal struggle that hints at a looming tragedy. Explore Seymour's final hours, including his poignant yet unsettling interaction with Sybil Carpenter on the beach, as he speaks of bananafish and a world that consumes its sensitive souls, leading to an inevitable, shocking conclusion in room 507.",
+      "prompt_reasoning": "The prompt lays out a main arc centered on Seymour's final hours and specifies a few supporting elements: Muriel's hotel-world perspective, Sybil on the beach, and the ending in room 507. That setup directly supports one main plot with one or two minor secondary arcs rather than multiple ensemble subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Seymour with deep sympathy and emotional seriousness, but it does not frame his final act as straightforwardly heroic or wholly condemn him through a tragic-flaw lens. It presents him as damaged, perceptive, loving, and self-destructive, yielding an ultimately morally mixed stance.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames Seymour as struggling profoundly in a world that 'consumes its sensitive souls,' which encourages sympathy, but it does not explicitly require an ambivalent or morally mixed stance rather than a purely tragic or affirmative one. The exact moral framing remains the writer's choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot proceeds mostly linearly through one afternoon, but it is repeatedly interrupted by temporal shifts into recent past and older memories: the car incident, Dr. Sivetski, the war, childhood memories of Buddy, and the prior night’s dream. These jumps are meaningful and somewhat disruptive, but not so frequent or structurally dominant as to make chronology highly fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to 'Explore Seymour's final hours,' which suggests a mostly chronological window, but it does not require the specific amount of flashback or temporal disruption reflected in the assigned value. The moderate discontinuity comes from execution beyond the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters' emotions are most often conveyed through physicalized description and metaphor: Seymour's skin feels like an ill-fitting garment, his inner burden is figured through bananafish, grief/love are described as adjacent colors, and war residue is rendered as lingering frequency. While some emotions are named, the dominant mode is embodied and metaphorical.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a superficial social world, a profound internal struggle, and a poignant yet unsettling interaction, but it does not prescribe that emotions be conveyed mainly through embodied sensations and metaphors. That expressive mode is a stylistic decision by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

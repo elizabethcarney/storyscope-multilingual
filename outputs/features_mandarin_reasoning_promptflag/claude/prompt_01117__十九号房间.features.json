@@ -1,0 +1,96 @@
+{
+  "story_title": "《十九号房间》",
+  "prompt_id": 1117,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader as 'you' or explicitly invokes an audience. Rhetorical questions appear, but they are internal/expository rather than a direct address to readers.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any direct address to the reader or any metafictional narration. A lack of fourth-wall breaking is therefore a stylistic choice by the writer rather than something explicitly required by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated through descriptive and reflective prose, with only occasional quoted exchanges between Susan and Matthew or hotel staff. Dialogue appears at key moments but occupies a small proportion of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about Susan's inner emptiness and pursuit of solitude, which may encourage narration and interior description, but it does not explicitly require sparse dialogue. The assigned dialogue proportion reflects authorial execution rather than a direct prompt constraint."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of recurring physical settings: the Richmond family house, central/Paddington London with the Fred Hotel, and a few secondary urban places such as the restaurant and station area. These are more than one setting but not numerous enough to count as many locales across a broad region.",
+      "prompt_driven": true,
+      "prompt_basis": "她住在里士满一座带花园的大白房子里，和她聪明的丈夫马修以及他们的四个孩子生活在一起，却在她那被精心安排得近乎完美的人生表面之下，感到一种深刻而无法解释的空虚。请描写苏珊对绝对独处的绝望追寻，写出她如何躲进帕丁顿弗雷德旅馆里一间肮脏、简陋的出租房——十九号房间——在那里她希望重新找回自我",
+      "prompt_reasoning": "The prompt explicitly names multiple meaningful locations: Susan lives in Richmond in a big white house with a garden, and she hides in a shabby rented room, Room 19, in the Paddington Fred Hotel. That directly supplies a story spanning more than one physical locale, consistent with the assigned value."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit cultural and literary allusions that meaningfully shape its style and interpretation: Oxford, Borges, Kafka, Simone de Beauvoir, The Second Sex, Virginia Woolf's A Room of One's Own, GDP, and the closing acknowledgment of Doris Lessing's To Room Nineteen. These references are not merely decorative; they reinforce the protagonist's intellectual identity and the theme of female interior freedom. However, the text remains readable without constantly relying on external reference density, so it is not at the maximum allusive level.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not request references to external texts, authors, brands, history, or cultural artifacts. Any dense allusive texture comes from the writer's added literary framing, not from explicit prompt requirements."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Susan’s inner crisis and her creation of Room 19 as a private refuge. Secondary strands exist—her brief connection with David, her evolving communication with Matthew, and her writing practice—but they remain subordinate rather than forming a broad ensemble or many equally weighted arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the central plot: Susan's life with her family, her inner emptiness, and her retreat to Room 19. It does not require secondary arcs like a connection with David, a writing practice, or extended marital subplots. Those are writer-added elaborations."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is deeply sympathetic to Susan and validates her search for selfhood, but it does not frame her as simply heroic. Her secrecy, divided identity, and unresolved existential emptiness are treated with nuance rather than straightforward praise or blame, making the final stance mixed and contemplative.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt establishes Susan's emptiness and desperate search for solitude, which supports a nuanced treatment, but it does not explicitly prescribe an ambivalent or morally mixed stance. The narrative's moral attitude toward her is therefore a matter of authorial interpretation."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is broadly chronological, but it repeatedly compresses years, moves back to earlier life stages, and shifts between iterative routine, remembered episodes, and later reflective framing. These jumps are frequent and clearly non-linear in texture, though not radically disorienting enough for the maximum level.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about Susan's family life and then her retreat to Room 19, but it does not specify non-linear chronology, flashbacks, or temporal disruption. The degree of chronological discontinuity is a structural choice beyond the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often renders emotion through physical sensation and metaphorical imagery: emptiness as something in her chest, like water seeping into foundations, a creature curled inside her, a hand’s negative space, a room’s missing corner. Although some emotions are named, the dominant mode is embodied and metaphorical rather than direct labels or action-only cues.",
+      "prompt_driven": true,
+      "prompt_basis": "却在她那被精心安排得近乎完美的人生表面之下，感到一种深刻而无法解释的空虚。请描写苏珊对绝对独处的绝望追寻，写出她如何躲进帕丁顿弗雷德旅馆里一间肮脏、简陋的出租房——十九号房间——在那里她希望重新找回自我，并逃离家庭生活与社会期待中那种潜伏不去的“恶魔”",
+      "prompt_reasoning": "The prompt requires that Susan feel 'a deep and inexplicable emptiness' and that the story depict her desperate pursuit of solitude and escape from a lurking 'demon.' This explicitly pushes the story toward interior, figurative, and metaphor-friendly emotional rendering, matching the assigned mode."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

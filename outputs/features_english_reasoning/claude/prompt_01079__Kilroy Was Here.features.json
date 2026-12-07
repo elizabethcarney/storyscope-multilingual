@@ -1,0 +1,67 @@
+{
+  "story_title": "Kilroy Was Here",
+  "prompt_id": 1079,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator explicitly addresses an audience multiple times, e.g. 'Let me tell you about the park,' 'I want to tell you what I know about memory,' and especially 'Come in' at the end, which directly invokes the reader/listener."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by first-person narration, reflection, and description. There are many stretches of quoted speech, but they appear intermittently within long expository and atmospheric passages rather than balancing or overtaking the narration."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits Ward Seven/the V.A. hospital interior, the adjacent Victorian park, and a few connected hospital spaces like the common room and corridors. Recalled war zones and Ohio are backstory rather than present-action settings, so the active setting remains a small cluster of 2–4 locales."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit cultural and historical references—Korea, Chosin Reservoir, Imjin River, the Gloucestershire Regiment, Vietnam, the Mekong Delta, the Iron Triangle, the Civil War, Spanish-American War, First World War, Brahms, Louis L'Amour, CIA, V.A. culture, Victorian moral therapy. These allusions materially shape the story’s texture and themes, though the prose does not rely so densely on external references that understanding becomes impossible without them."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Harvey's spiritual rescue and the confrontation with the darkness. Secondary arcs exist but remain subordinate: the reopening/restoration of the park and the quieter arc of Drummond's death/continuing presence. The story is not built as a many-thread ensemble with multiple equally weighted plotlines."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The central narrator-protagonist is treated as morally admirable: perceptive, compassionate, brave, and instrumental in organizing the resistance to the darkness. The narrative honors his values of memory, solidarity, and witness rather than critiquing him as fatally flawed or antiheroic."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—fear, relief, gladness, kindness, peace, frustration—rather than relying mainly on bodily metaphor or action alone. While behavior and atmosphere also contribute, explicit labels are the dominant mode."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot mostly proceeds in linear order over several days and then weeks, but it is repeatedly interrupted by retrospective memories and background flashbacks about Korea, Vietnam, the park's history, and prior incidents. These shifts are frequent enough to complicate strict chronology, yet they are clearly signposted and not radically disorienting."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

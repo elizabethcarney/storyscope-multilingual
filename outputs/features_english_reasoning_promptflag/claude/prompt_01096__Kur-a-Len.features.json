@@ -1,0 +1,96 @@
+{
+  "story_title": "Kur-a-Len",
+  "prompt_id": 1096,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses the audience in passages like 'I want to tell you about the wanting' and the author's note says 'depending on when you are reading this,' explicitly invoking the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a first-person perspective ('from the perspective of Gorel of Goliris') but does not ask for direct address to the reader or any fourth-wall-breaking narration. That is a stylistic choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story is predominantly narrated in first-person exposition and reflection, but it also contains frequent stretches of quoted speech in scenes with guards, Gadashtill, Issik, Dassek, Soran, and others. Dialogue is substantial and recurring, yet it does not outweigh the descriptive and interior narrative.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a murder investigation, political intrigue, and several key figures, which make some dialogue likely, but it does not determine the proportion of dialogue versus narration. A balanced mix is a compositional choice by the writer."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a small number of explicit external-style references or quasi-allusions—mainly broad mythic/religious motifs such as gods, necromancy, and underworld-like 'Worlds Below' framing—but it does not rely on recognizable historical, literary, branded, or culturally specific outside references. Its texture is largely self-contained rather than densely allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt includes fantasy-religious elements like a necromancer-king, a trapped god, and a princess, it does not require explicit allusions to external texts, myths, or cultural artifacts. The low allusion density reflects the writer's handling, not a direct prompt mandate."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story meaningfully inhabits many distinct locales within and around Kur-a-len: the desert approach, city streets, inn, palace and lower corridors, the Garden of Statues, market and trade district, scholars' quarter/workshop, Dust Quarter, archive-related spaces, and later a brief epilogue movement to Vel Tassik and the road. However, the main narrative is concentrated in one regional setting centered on Kur-a-len rather than spanning multiple major regions throughout.",
+      "prompt_driven": true,
+      "prompt_basis": "recently appointed \"sheriff\" of Kur-a-len, the sprawling Garden of Statues. Gorel investigates a murder within this vast necropolis",
+      "prompt_reasoning": "The prompt centers the story on 'Kur-a-len, the sprawling Garden of Statues' and a murder investigation within that necropolis, which directly encourages many distinct places within one main region rather than multiple regions or worlds."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Beyond the murder investigation, the plot interweaves Gorel's addiction/recovery arc, Issik and Meret-Seris's family-history/restoration arc, the political-moral conflict over freeing the god, Vel Soran's competing liberation scheme, and Gorel's larger Goliris/homeward quest.",
+      "prompt_driven": true,
+      "prompt_basis": "Gorel investigates a murder within this vast necropolis, uncovering a complex, ancient conflict between Seraph Gadashtill, the reanimating necromancer-king, a nameless god trapped as a \"gods' dust\" factory, and a mysterious princess. As Gorel navigates this world of restless dead and political intrigue, he must also contend with his own growing addiction to the potent dust.",
+      "prompt_reasoning": "The prompt explicitly requires not just a murder investigation but also an ancient conflict involving multiple major figures and Gorel's growing addiction to dust. That combination directly sets up multiple interwoven plotlines rather than a single-thread plot."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative presents Gorel as flawed but ultimately morally validated: he chooses justice over convenience and over his own access to dust, helps free the god without exploitation, and leaves on a path of difficult but honorable transformation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt describes Gorel as a hardened exile, gunslinger, investigator, and addict, but it does not specify whether the narrative should ultimately affirm, condemn, or complicate him morally. The affirmative heroic stance is therefore not directly prompt-determined."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot proceeds mostly in forward chronological order over several days, but it is repeatedly interrupted by memories, backstory, historical exposition spanning centuries, an epilogue six months later, and meta-comments about time. These shifts are noticeable and sometimes sharp, but they do not fully disrupt comprehension or replace the primary linear progression.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt's mention of a 'complex, ancient conflict' makes some backstory likely, but it does not require a particular degree of chronological discontinuity, flashbacks, epilogues, or time jumps. The assigned mid-level discontinuity is a narrative-structure choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—wariness, calculation, relief, anger, grief, joy, wanting, surprise—rather than relying mainly on bodily metaphor, action-only cues, or sustained suppression.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires Gorel's perspective and his struggle with addiction, which invites emotional material, but it does not specify how emotions must be expressed—whether by explicit labels, bodily metaphors, behavior, or suppression. This is a stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

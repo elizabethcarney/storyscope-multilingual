@@ -1,0 +1,96 @@
+{
+  "story_title": "Maggie Meriwether's Rich Experience",
+  "prompt_id": 1081,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story does not directly address the reader as 'you' in an audience-facing way; second-person phrasing appears only generically within narration, not as explicit reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any audience address, metafiction, or fourth-wall breaking. Whether the story directly addresses the reader is a stylistic choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many extended stretches of direct quoted speech across multiple scenes and character interactions, but substantial descriptive narration and interior reflection still frame and connect those exchanges. Dialogue is frequent, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a social gathering with named guests, Maggie's discomfort, a connection with Serge, and an eventual triumph, which makes some dialogue likely, but it does not require a specific dialogue-to-narration ratio. A value of frequent dialogue is therefore not directly determined by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit cultural and literary allusions—Flaubert, Proust, Vanderbilt, Faulkner, O'Connor, Welty, the Musée d'Orsay, the State Department, the Parthenon replica in Nashville, and specific Parisian/French place references. These enrich characterization and theme, but the story does not rely so heavily on them that allusion becomes the dominant texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names a few characters and places, but it does not ask for explicit allusions to external authors, institutions, myths, brands, or cultural artifacts. The assigned density of allusion reflects the writer's embellishment rather than a direct prompt requirement."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits Magnamont and its grounds near Chantilly, but it also meaningfully includes Maggie's Paris life (the Marais apartment/institute context) and the departure/return framing around those places. Nashville is evoked strongly in memory, but not inhabited as a present physical locale within the story's main action.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story about Maggie Meriwether, a young American from Nashville, attending a lavish, absurd Sunday gathering at Magnamont, M. le Baron Karl von Bubnoff's estate in Chantilly.",
+      "prompt_reasoning": "The prompt explicitly anchors the story at Magnamont in Chantilly and also specifies that Maggie is 'a young American from Nashville,' with homesickness and outsider status, which directly supplies at least the main present location plus another salient place of reference. The resulting scope of a few locales is substantially shaped by those prompt-specified settings and origins."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Maggie's anxious arrival, social alienation, and recovery of confidence/language at Magnamont. Secondary arcs exist but remain minor: her emerging connection with Serge and her reassessment of Mme Floquet/social belonging. These support the central arc rather than forming multiple fully interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a main arc for Maggie and mentions one secondary relationship with Serge, but it does not require a particular subplot density. Having one or two minor subplots is a structural choice by the writer."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats Maggie sympathetically and positively: her vulnerability, perseverance, and recovery of voice are validated, and the ending confirms growth, belonging, and future promise rather than condemning her flaws or framing her as morally compromised.",
+      "prompt_driven": true,
+      "prompt_basis": "her eventual triumph of finding her voice and cultural belonging",
+      "prompt_reasoning": "The prompt explicitly calls for Maggie's 'eventual triumph of finding her voice and cultural belonging,' which strongly determines a positive, supportive ultimate stance toward her rather than a tragic or antiheroic one."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear over a single day, with a few brief retrospective insertions about earlier invitations, past studies, September, Nashville memories, and the next morning phone call. These shifts are clear and controlled rather than sharply disruptive, so chronological flow is only mildly interrupted.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt presents a scenario centered on a single Sunday gathering and Maggie's experience there, which encourages a mostly linear time frame, but it does not explicitly require the low level of chronological discontinuity. The exact degree of flashback or time-jumping remains the writer's choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly—Maggie feels dread, horror, misery, homesickness, fear, anger, and relief—rather than relying primarily on bodily metaphor or action alone. While behavior and imagery also appear, explicit labeling is the dominant mode.",
+      "prompt_driven": true,
+      "prompt_basis": "Maggie, feeling utterly out of place and homesick, struggles with a sudden inability to speak French, making her an invisible outsider amidst the sophisticated, gossiping international guests like Mme Floquet and Mrs. Preston. Explore Maggie's deepening social discomfort",
+      "prompt_reasoning": "The prompt asks the story to 'Explore Maggie's deepening social discomfort' and notes that she feels 'utterly out of place and homesick,' which directly foregrounds explicit emotional states. That makes an emotion-conveyance mode centered on named feelings largely prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

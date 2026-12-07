@@ -1,0 +1,67 @@
+{
+  "story_title": "ಶ್ರೀ ಮನ್ ಬಳಿ ಸ್ವಲ್ಪ ಮಾಂಸವಿದೆ",
+  "prompt_id": 1107,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The frame story meaningfully uses Uncle Remus's yard/old wooden house, while the embedded tale uses the forest/bamboo thicket and references Mr. Man's house and another end of the forest. These are a small number of distinct physical locales, more than one but not many across broad regions."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "A large portion of the story is presented through quoted exchanges between Joel and Uncle Remus, and within the embedded animal tale as well. However, there is still substantial narrative framing and descriptive exposition, so dialogue is frequent but does not fully dominate."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The embedded tale includes a direct audience address: 'ಅಲ್ಲ ಸ್ನೇಹಿತರೇ' ('well, friends'), which explicitly addresses listeners/readers rather than only characters within the scene."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage is strongly shaped by recurring cultural/literary references to Uncle Remus, Brer Rabbit, and Brer Fox, which are not incidental but frame the whole storytelling mode. While it does not layer many different outside references, these frequent named allusions substantially structure the passage."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the trick against Mr. Man, while a minor secondary arc frames it: Joel and Uncle Remus debating the morality of the rabbit’s actions. This is more than no subplot, but not a densely interwoven multi-arc structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully condemns nor straightforwardly celebrates the central protagonist’s deception. Brer Rabbit is shown as clever and justified by oppression, yet the framing dialogue repeatedly questions whether his method is morally right."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological within a frame narrative: present-time storytelling, then a past tale introduced as 'once,' then return to the present discussion. These are clear but limited temporal shifts, and they do not strongly disrupt comprehension or overall linear flow."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly: Joel’s eyes 'shone,' Mr. Man became angry, Brer Fox is described as doubtful, and Remus’s smile is said to contain pain. While actions and imagery also appear, explicit labeling is the dominant method."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

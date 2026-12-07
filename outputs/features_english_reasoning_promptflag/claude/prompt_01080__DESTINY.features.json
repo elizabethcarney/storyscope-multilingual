@@ -1,0 +1,96 @@
+{
+  "story_title": "DESTINY",
+  "prompt_id": 1080,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story uses first-person narration but never directly addresses the reader as 'you' in the sense of audience address; all second-person uses are within dialogue between characters.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a first-person perspective ('from the perspective of the narrator') but does not specify whether the narrator should directly address the reader or break the fourth wall. The absence of direct address is therefore a writerly choice, not a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains one or two minor cultural/scientific references—such as the metaverse, VR, and general shuttle/aerospace discourse—but it does not rely on dense explicit allusion to specific external texts, myths, brands, or historical artifacts as a shaping stylistic principle.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt introduces VR, a shuttle, and another dimension, which may encourage some technological or cultural references, but it does not require any explicit allusions to external texts, brands, myths, or history. A low allusion density is not directly specified by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains many scenes built around direct quoted exchanges among Miriam, Gran, Don, Theo, and Dr. Okafor, but these are interwoven with substantial narration, memory, description, and reflection. Dialogue is prominent without dominating the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up several interpersonal conflicts and decisions involving Gran, the narrator, Don, and a doctor, which makes dialogue likely, but it does not dictate the proportion of dialogue versus narration. A balanced mix is not directly required."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of recurring real-world places: Miriam and Don's home, Gran's house/yard/playhouse shuttle, and a few secondary sites like the road/bypass and the restaurant with Dr. Okafor. It does not range across many regions or worlds in enacted scene space; virtual and dimensional spaces are discussed but not substantially inhabited as physical locales in the narrative.",
+      "prompt_driven": true,
+      "prompt_basis": "a modified playhouse, once her grandfather's shuttle, can transport them to another dimension where her deceased husband awaits. The narrator grapples with the doctor's warnings about Gran's mental state and her husband Don's increasing immersion in virtual reality, as she considers placing Gran in a sophisticated holographic assisted living facility that perfectly mimics her home.",
+      "prompt_reasoning": "The prompt strongly implies a limited set of physical settings: Gran's home with the modified playhouse, the narrator's domestic life with Don, and the possible assisted living facility. This supports a story meaningfully inhabiting only a few locales."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Miriam deciding whether to stop or support Gran's shuttle project. Alongside it run a small number of secondary arcs, especially Don's retreat into the Archipelago and partial return to real life, plus the care-facility dilemma with Dr. Okafor as a related but subordinate thread.",
+      "prompt_driven": true,
+      "prompt_basis": "must decide how to address her Gran's conviction that a modified playhouse, once her grandfather's shuttle, can transport them to another dimension where her deceased husband awaits. The narrator grapples with the doctor's warnings about Gran's mental state and her husband Don's increasing immersion in virtual reality, as she considers placing Gran in a sophisticated holographic assisted living facility that perfectly mimics her home.",
+      "prompt_reasoning": "The prompt explicitly builds in a main dilemma plus a small number of secondary threads: Gran's conviction about the shuttle, the doctor's warnings, Don's immersion in VR, and the assisted-living decision. That structure directly supports one or two minor subplots rather than no subplot or a broad ensemble."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Miriam sympathetically and validates her compassion and growth, but it does not frame her as simply heroic; her uncertainty, fear, and morally difficult choice remain central. The story sustains ambiguity rather than offering a fully triumphant or fully critical judgment.",
+      "prompt_driven": true,
+      "prompt_basis": "must decide how to address her Gran's conviction that a modified playhouse, once her grandfather's shuttle, can transport them to another dimension where her deceased husband awaits. The narrator grapples with the doctor's warnings about Gran's mental state and her husband Don's increasing immersion in virtual reality, as she considers placing Gran in a sophisticated holographic assisted living facility that perfectly mimics her home.",
+      "prompt_reasoning": "The prompt frames the story around a difficult family and care decision involving grief, mental state, and escapism, which strongly cues moral complexity rather than simple heroism or villainy. That makes an ambivalent or morally mixed stance mainly prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological from a Tuesday in October forward, but it includes several clear temporal shifts: backstory about the grandfather and playhouse, reference to events eleven years earlier, recollections of prior phone calls and conversations, and a final spring epilogue. These jumps are noticeable but not highly disorienting or radically fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes past-oriented material about Gran's deceased husband and the grandfather's former shuttle, which may invite some backstory, but it does not require a moderate level of chronological jumping or any epilogue structure. The specific degree of discontinuity is a compositional choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names characters' emotions and states directly—e.g., Miriam says Gran looked 'happier,' Don looked 'grateful,' Gran says she has 'been afraid,' and Dr. Okafor discusses 'despair' and emotional improvement. While there are also behavioral and sensory cues, direct labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on grief, conviction, warnings about mental state, and a difficult caregiving decision, so emotion is certainly important. However, it does not specify that emotions must be conveyed primarily through explicit labels rather than action, imagery, or ambiguity. That mode of expression is not directly prompt-mandated."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

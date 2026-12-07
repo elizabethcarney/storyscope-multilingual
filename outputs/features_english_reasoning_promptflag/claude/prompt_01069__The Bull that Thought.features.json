@@ -1,0 +1,96 @@
+{
+  "story_title": "The Bull that Thought",
+  "prompt_id": 1069,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The closing note explicitly mentions 'the reader' in 'that the reader make of it what they will,' which directly addresses the audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for direct address, metafiction, or any reference to the reader or audience. A closing note mentioning 'the reader' is a stylistic choice beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage frequently invokes external cultural and historical frames: Apis/Apis the sacred bull of Egypt, chess, historical sieges, corrida traditions and technical vocabulary, and repeated place-specific references to French/Catalan/Spanish bullfighting culture. These allusions shape interpretation throughout, though the story remains comprehensible without specialized outside knowledge, so it is not maximally dense.",
+      "prompt_driven": true,
+      "prompt_basis": "the extraordinary bull Apis, known to Monsieur Voiron and Christophe from the Camargue, as his remarkable intelligence and strategic humor challenge the traditional bullring in a small Catalan town. The narrative focuses on Apis's calculated performance, from disarming opponents by seemingly accidental blunders to his profound, artistic 'conversation' with the veteran matador Chisto",
+      "prompt_reasoning": "The prompt directly supplies culturally and historically loaded material that naturally generates several allusions: Apis, the Camargue, the traditional bullring, a Catalan town, and a veteran matador. Those named elements are explicit external cultural references and strongly shape the assigned allusion density."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly composed of narrated description, scene-setting, and interpretive exposition, with occasional short stretches of quoted speech from Voiron, Christophe, Chisto, and others. Dialogue is clearly present, but it occupies a small proportion of the total text rather than balancing or dominating the narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter and broad action, but it does not require a low-dialogue, narration-heavy treatment. The dialogue proportion is a compositional choice by the writer."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: mainly Voiron's south pasture/estate in the Camargue, the bullring and corrals at Arles-sur-Tech, and briefly Chisto's apartment/beach life near Perpignan and the frame note at the estate near Saint-Gilles. These are more than one locale but not many across multiple regions in a sustained way.",
+      "prompt_driven": true,
+      "prompt_basis": "known to Monsieur Voiron and Christophe from the Camargue, as his remarkable intelligence and strategic humor challenge the traditional bullring in a small Catalan town",
+      "prompt_reasoning": "The prompt explicitly establishes at least two meaningful locales: the Camargue origin context and the small Catalan town with its traditional bullring. That directly supports a story inhabiting a small number of distinct locations rather than a single site."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological, but it frequently compresses and leaps across longer spans: 'over the following months,' 'over three months,' 'for the better part of a year,' then the single day of the corrida, then 'three days after,' then 'weeks since Arles-sur-Tech,' and finally the winter framing note. These jumps are clear and controlled rather than highly disorienting, so disruption is moderate rather than extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a narrative spanning Apis's calculated performance from one phase to another, but it does not explicitly require the particular degree of time-jumping described. Moderate chronological discontinuity comes from how the writer chose to cover that material."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Apis's exceptional intelligence culminating in the Arles-sur-Tech corrida. Secondary arcs exist but remain subordinate: Chisto's late-career artistic/spiritual crisis and transformation, and Voiron's debate over whether to keep or enter Apis. These enrich the main line without forming a large ensemble or many interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers one main arc—Apis redefining the bullring through his performance and artistic exchange with Chisto. It does not explicitly require secondary arcs such as Voiron's debate or Chisto's broader crisis, so the presence of one or two minor subplots is not directly mandated."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative admires Apis intensely and treats him with wonder, but the surrounding system is morally fraught: he is bred for bullfighting, subjected to ritual violence, and returned to potential future exploitation. The story neither frames him in simple heroic terms nor critiques him as flawed; instead it presents a complex, reverent, morally mixed stance.",
+      "prompt_driven": true,
+      "prompt_basis": "ultimately redefining the brutal spectacle through an animal's unforeseen intellect and will",
+      "prompt_reasoning": "The prompt frames the bullring as a 'brutal spectacle' and asks for it to be redefined through Apis's intellect and will, which directly encourages a morally complex stance rather than a simple heroic celebration. The required situation itself builds ambivalence into the protagonist's treatment."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly: Apis is described as showing 'satisfaction,' Brassard has 'furious dignity,' Chisto feels 'genuine uncertainty' and 'afraid,' spectators are 'crying' or 'laughing,' and Apis is finally called 'content.' Although behavior and posture also matter, the dominant mode is direct labeling of emotional states.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not instruct the writer to convey emotion through explicit labels rather than action, metaphor, or suppression. That dominant expressive mode is a stylistic decision, not a prompt requirement."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

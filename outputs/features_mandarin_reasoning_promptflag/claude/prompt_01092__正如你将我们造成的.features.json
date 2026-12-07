@@ -1,0 +1,96 @@
+{
+  "story_title": "正如你将我们造成的",
+  "prompt_id": 1092,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narration directly addresses the reader in the line equivalent to 'But these are not what you truly notice. What you truly notice is...' using second person ('you'), which counts as explicit audience address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require direct address to the reader or any fourth-wall-breaking narration. It specifies characters, setting, conflict, and themes, but not this narrational technique."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "A large portion of the story consists of direct quoted exchanges among Rui'an, Ben, and the group, especially in the middle sections, but there is still substantial descriptive and scene-setting narration. Dialogue is more frequent than a balanced split, yet it does not fully dominate the text.",
+      "prompt_driven": true,
+      "prompt_basis": "描写本如何绝望地试图击碎瑞安的精神，揭露他们生命中所谓徒劳无望的本质，以及瑞安的静默智慧如何挑战本自我施加的折磨，并揭示他们痛苦的真正本质以及他们周围这个世界的真相。",
+      "prompt_reasoning": "The prompt strongly implies a substantial confrontation between Ben and Ryan: Ben must 'desperately try to shatter Ryan's spirit' and Ryan's wisdom must 'challenge' him and reveal truths. That setup naturally requires a lot of spoken exchange, making frequent dialogue largely prompt-driven, even though the exact proportion is still a craft choice."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered primarily in the abandoned roadside gas station interior, but it also meaningfully invokes a few other physical places: the road/outside approach to the station, the town/rented rooms people come from, hospitals/parking lot in recollection, and Ben's small room with the wall-facing window. These remain limited rather than sprawling, so the setting range fits two to four locales rather than a single site or many-region structure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly anchors the story in a single gathering place at midnight: the hollowed-out gas station chapel. It does not require the additional recalled or secondary locales mentioned in the assigned reasoning, so the value of two to four locales is not mainly dictated by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains vivid imagery and symbolic motifs, but it does not rely on explicit references to outside texts, myths, historical events, brands beyond the in-world gas station name, or broader cultural artifacts. Any possible resonance with chapel imagery remains implicit rather than an overt allusive network.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for references to external texts, myths, history, brands, or cultural artifacts. The absence of allusion is therefore not a direct consequence of the prompt but simply a non-required stylistic choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly linear across a single night and then a later return three weeks afterward, but it includes several moderate temporal shifts through backstory, habitual past ('they had come many times'), and references to earlier life events. These jumps do not radically fracture chronology, yet they do interrupt a strictly continuous present-time flow often enough to merit a mid-level score.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a present-time scenario at midnight with one arrival and one confrontation, but it does not require flashbacks, later returns, or other time jumps. Any moderate chronological discontinuity comes from the writer's handling, not the prompt itself."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Ben's arrival, confrontation, confession, and tentative integration. Secondary arcs exist—such as the brief personal testimonies of A-Zhen, Lao Liu, Xiao Mei, and the implied coercive controller behind Ben—but these support rather than rival the main line, so there are only one or two minor substantive subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies one central dramatic line: the maimed gather, Ben arrives claiming to serve a tormenting master, he tries to break Ryan, and Ryan's wisdom reveals the truth. It does not call for secondary arcs; any minor subplots are writer-added rather than directly required."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats Ryan with clear moral affirmation: his patience, honesty, and hospitality are validated by Ben's transformation and return. Although Ryan is shown as imperfect and limited, the story endorses his stance and role rather than criticizing or morally destabilizing him.",
+      "prompt_driven": true,
+      "prompt_basis": "在他们畸形的传教士瑞安的引导下寻求慰藉。描写本如何绝望地试图击碎瑞安的精神，揭露他们生命中所谓徒劳无望的本质，以及瑞安的静默智慧如何挑战本自我施加的折磨，并揭示他们痛苦的真正本质以及他们周围这个世界的真相。",
+      "prompt_reasoning": "The prompt frames Ryan as a guiding preacher whose 'silent wisdom' challenges Ben's self-torment and reveals the true nature of suffering and reality. That wording strongly steers the story toward validating Ryan's stance, making an affirmative treatment of him mainly prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—fear, sadness, discomfort, despair, relief—e.g., Ben's fear, Liu crying, and characters saying they are sad or afraid. Although bodily and behavioral cues also appear, direct labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt demands intense emotional and philosophical conflict, but it does not specify how emotions must be conveyed stylistically. Using explicit emotion labels rather than bodily cues or ambiguity is the writer's choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

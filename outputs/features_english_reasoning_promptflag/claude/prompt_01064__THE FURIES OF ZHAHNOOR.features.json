@@ -1,0 +1,96 @@
+{
+  "story_title": "THE FURIES OF ZHAHNOOR",
+  "prompt_id": 1064,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and never addresses the reader or audience as 'you' or otherwise directly invokes a reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify direct address, narration addressing the reader, or any metafictional device. A lack of fourth-wall breaking is therefore a writerly choice rather than something explicitly required by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many direct spoken exchanges across scenes, especially between Tawmsin and the Tolvians, but substantial narration, description, and exposition remain dominant enough that dialogue does not fully overtake the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up multiple named characters who 'struggle to understand' Tawmsin and make 'pragmatic efforts to humor him,' which naturally supports substantial conversation. Still, it does not explicitly require a high proportion of direct dialogue as opposed to narrated summary, so this exact dialogue-heavy balance is not directly dictated."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage does not rely on clear external allusions to prior texts, myths, historical events, brands, or recognizable cultural artifacts. Terms like 'furies' are used descriptively within the story's own world rather than as dense intertextual reference.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for references to external texts, myths, brands, or history. Although it uses the word 'furies,' that term appears inside the prompt's own fictional setup and does not require an allusive style. So the low allusion density is not directly prompt-imposed."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small cluster of distinct places on Zhahnoor: the crash site/frozen river, the Tolvian monitoring station, and the upper basin farther upriver. Earth and space are mentioned but not meaningfully inhabited in-scene, so the setting remains a few locales within one planetary region rather than many or multi-regional.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story about the Earthman Tawmsin, who crash-lands on the chilly, blue planet Zhahnoor and believes it holds a vast fortune in gold and uranium, visible only to him. The Tolvian observers Doolni, Yarlyamah, and Rholpl, tasked with aiding Earthmen, struggle to understand Tawmsin's increasingly erratic behavior",
+      "prompt_reasoning": "The prompt explicitly anchors the story on one planet after a crash-landing and frames the action around Tolvian observers aiding Tawmsin there. That setup strongly constrains the story to a small number of Zhahnoor-based locales rather than many regions or worlds, supporting a limited location scope such as two to four meaningful places."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and inner states directly—e.g., shock, calculation, longing, unease, concern, gratitude, reluctance, and uncertainty—rather than relying primarily on bodily sensation or action alone.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks the story to 'explore the clash' between Tawmsin's delusions and the Tolvians' efforts, but it does not prescribe how emotions must be rendered stylistically. Using explicit emotion labels rather than bodily cues or ambiguity is a compositional choice beyond the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot follows Tawmsin's crash, mistaken fortune, and resulting self-correction. Secondary arcs exist but remain subordinate: the Tolvians' ethical debate over the mandate and the mystery of the furies. These enrich the main line rather than forming multiple equally weighted interwoven plots.",
+      "prompt_driven": true,
+      "prompt_basis": "The Tolvian observers Doolni, Yarlyamah, and Rholpl, tasked with aiding Earthmen, struggle to understand Tawmsin's increasingly erratic behavior and his interactions with unseen \"furies\"—faint blue shadows that seem to manifest his deep desires. Explore the clash between Tawmsin's delusions and the Tolvians' pragmatic efforts to humor him, questioning whether his madness is purely internal or influenced by Zhahnoor's strange, invisible inhabitants.",
+      "prompt_reasoning": "The prompt provides a main plot and also introduces at least two secondary concerns: the Tolvians' effort to aid and interpret Tawmsin, and the uncertain status of the 'furies' as possibly external influences. That built-in complexity directly supports having one or two minor subplots rather than no secondary arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Tawmsin with sympathy and grants him growth, but it does not present him as purely heroic. His greed, fixation on fortune, and neglect of his marriage are acknowledged as serious failings, yet he is neither condemned outright nor framed as antiheroic; the final stance is compassionate but morally mixed.",
+      "prompt_driven": true,
+      "prompt_basis": "believes it holds a vast fortune in gold and uranium, visible only to him. The Tolvian observers Doolni, Yarlyamah, and Rholpl, tasked with aiding Earthmen, struggle to understand Tawmsin's increasingly erratic behavior and his interactions with unseen \"furies\"—faint blue shadows that seem to manifest his deep desires. Explore the clash between Tawmsin's delusions and the Tolvians' pragmatic efforts to humor him, questioning whether his madness is purely internal or influenced by Zhahnoor's strange, invisible inhabitants.",
+      "prompt_reasoning": "The prompt frames Tawmsin through delusion, erratic behavior, deep desires, and possible outside influence, while also emphasizing the Tolvians' attempts to aid him. This setup pushes toward neither straightforward heroization nor outright condemnation, but toward a mixed, questioning stance. That makes the morally ambivalent treatment largely prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told mostly in linear chronological order from crash arrival through departure, with only small forward markers ('tomorrow,' 'fourth day,' 'second week,' 'three weeks later') and retrospective exposition rather than disruptive time jumps. Temporal flow is orderly, so disruption is low but not absent.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt describes a situation and thematic question but does not require flashbacks, nonlinear framing, or temporal disruption. A mostly chronological telling is possible, but not explicitly mandated, so the low discontinuity value is not directly caused by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

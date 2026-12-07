@@ -1,0 +1,96 @@
+{
+  "story_title": "This has no Title",
+  "prompt_id": 1078,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story contains virtually no direct quoted speech exchanged between characters; it is dominated by first-person narration, reflection, and description. Quoted material appears mainly as interior thoughts rather than spoken dialogue.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of the narrator, who, on a late-night bus journey home, experiences a profound, debilitating burnout... Explore the narrator's fragmented internal monologue",
+      "prompt_reasoning": "The prompt explicitly asks for a story 'from the perspective of the narrator' that explores a 'fragmented internal monologue,' which strongly drives the piece toward introspective narration rather than direct quoted conversation. While not absolutely forbidding dialogue, the assigned value of almost no dialogue is mainly a consequence of that specification."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is a first-person interior monologue addressed to the self, not to a reader or audience; it never uses direct second-person address to speak to 'reader' explicitly.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt requires or suggests addressing the reader directly. First-person perspective and internal monologue do not by themselves determine whether the fourth wall is broken, so this value reflects the writer's choice rather than a direct prompt consequence."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits the bus interior, but it also meaningfully includes the broader nighttime city seen through the windows and the final pavement/street outside the narrator's stop before walking home. These are a small number of distinct locales, not a single setting and not many dispersed regions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt directly establishes the main setting as a 'late-night bus journey home,' and also implies at least the destination/homeward movement. However, the exact number of distinct locales meaningfully inhabited is not fixed by the prompt; the writer could have kept everything entirely on the bus or expanded beyond it. So this specific value is not directly determined by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit external references, chiefly the Hemingway allusion about bankruptcy and a brief mention of meditation apps as a contemporary cultural artifact. These references are minor and do not structure the prose, which is otherwise inward, observational, and self-contained.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any external texts, myths, brands, or cultural references. Any allusions present are therefore optional stylistic choices by the writer, not direct consequences of the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator’s emotions are conveyed mainly through bodily heaviness, inability to move, aching chest, stinging eyes, warmth, and extended metaphors like collapse, withoutness, and the gap being the size of a continent, rather than mostly direct emotion labels or action-only cues.",
+      "prompt_driven": true,
+      "prompt_basis": "experiences a profound, debilitating burnout that leaves them physically unable to move from their seat... grappling with a pervasive weariness that makes even holding one's head aloft a monumental task",
+      "prompt_reasoning": "The prompt explicitly emphasizes physical debilitation and weariness: the narrator is 'physically unable to move from their seat' and finds 'even holding one's head aloft a monumental task.' That strongly pushes emotional expression toward bodily sensation and metaphor rather than pure action or abstract labeling."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is tightly centered on a single interior crisis during one bus ride: the protagonist's burnout-induced collapse and partial recovery. Other figures on the bus add resonance and contrast, but they do not develop into independent secondary arcs or substantive subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of the narrator, who, on a late-night bus journey home, experiences a profound, debilitating burnout that leaves them physically unable to move from their seat. Explore the narrator's fragmented internal monologue as they observe the woman in front with long dark hair and the plump big heavy fellow seated beside them",
+      "prompt_reasoning": "The prompt centers on a single situation: one narrator on one late-night bus journey experiencing burnout, observing two nearby passengers, and reflecting on return and connection. That narrow setup strongly constrains the story toward one main arc without substantive subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist with sympathy and compassion rather than condemnation, but it does not frame them as heroic. Their condition is presented as human vulnerability and partial endurance, yielding a mixed, reflective stance rather than clearly affirmative or critical.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for burnout, weariness, and struggle for connection, but it does not prescribe a moral stance toward the protagonist. Whether the narrative treats them heroically, critically, or ambivalently is a matter of execution, not a direct prompt requirement."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly told in a continuous present-time bus ride, with only mild temporal disruption through reflective references to the past ('used to,' 'two weeks in August,' 'eleven days') and some uncertainty about elapsed minutes. These do not sharply fracture chronology, so disruption is low rather than moderate or high.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the narrator's fragmented internal monologue",
+      "prompt_reasoning": "The prompt explicitly asks the story to 'explore the narrator's fragmented internal monologue,' which directly supports at least some non-linear or mildly disrupted temporal flow. Since the assigned value is low-but-present discontinuity rather than fully linear, that is mainly traceable to the prompt's request for fragmentation."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

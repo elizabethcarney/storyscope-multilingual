@@ -1,0 +1,96 @@
+{
+  "story_title": "THE KNIFE",
+  "prompt_id": 1106,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in close third person around Harriet and never addresses the reader as 'you' or otherwise speaks to an audience directly.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies perspective ('from the perspective of Harriet') but does not forbid or require direct address to the reader. The absence of fourth-wall breaking is therefore a writerly choice, not a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by narrated action, description, and Harriet's interior processing. Direct speech appears at key moments, but it occupies a relatively small proportion of the total text rather than balancing or dominating the narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a home-invasion story with internal conflict, which may encourage narration and interiority, but it does not specify how much dialogue versus narration the story should contain. This proportion is not directly set by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a few minor cultural/material references—e.g., Canon DSLR and Sheffield silver—without building meaning through sustained literary, mythic, historical, or intertextual allusion. The style is largely self-contained rather than allusion-driven.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for any allusions, brands, historical references, or intertextual texture. The low allusion density reflects stylistic choice rather than an explicit prompt requirement."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered on Harriet’s house, but it meaningfully inhabits several distinct spaces within it and its immediate surroundings: the downstairs rooms, the upstairs bedrooms/hallway, and the street/front-door threshold. It does not extend to many places across a wider region.",
+      "prompt_driven": true,
+      "prompt_basis": "during a home invasion by a lanky red-haired man and his accomplice. Harriet navigates the escalating threats, offering up valuables like silverware and a camera, all while her young daughter Bonnie is present in the house. Explore the deep internal conflict between Harriet's desperate attempts to protect Bonnie and her own psychological rationalizations when faced with the man with the knife in her bedroom.",
+      "prompt_reasoning": "The prompt explicitly situates the action during 'a home invasion' and mentions 'in her bedroom' and that 'her young daughter Bonnie is present in the house,' which directly confines the story to the house and its immediate spaces. A small number of closely related locales follows from that setup."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the home invasion and Harriet's effort to protect Bonnie. Secondary material exists—Harriet's post-event psychological processing, her relationship with Bonnie and Clare, and reflections on the stolen heirlooms—but these are minor supporting arcs rather than multiple fully interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt defines a central conflict and a psychological focus, but it does not require any particular number of subplots. Having only minor secondary arcs is a matter of execution rather than direct prompt instruction."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately frames Harriet positively: her calm, strategic behavior and maternal protectiveness are validated, and the ending emphasizes love, vigilance, and endurance rather than condemning her actions or presenting her as morally compromised.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames Harriet as trying to protect her daughter and maintain calm, which makes a sympathetic treatment likely, but it does not explicitly require the narrative to take an affirmative heroic stance toward her. That evaluative framing remains the writer's choice."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely linear, moving from the 9:20 p.m. intrusion through the night and into the next morning. There are brief retrospective and iterative reflections ('she would later...,' future habits like installing a peephole, and repeated mental re-examination), but these do not strongly disrupt chronological flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt describes a specific unfolding situation and asks to explore Harriet's internal conflict during it, which encourages a mostly continuous sequence of events, but it does not explicitly require low chronological discontinuity. The degree of time-jumping is still a structural choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often rendered through Harriet’s bodily experience and metaphorical internal states: 'crowd noise in her chest,' 'like cold water,' 'a loosening behind her sternum,' and 'a single sustained note.' While some explicit labels like 'frightened' appear, the dominant mode is embodied and metaphorical rather than purely labeled, behavioral only, or suppressed.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly asks to 'Explore the deep internal conflict' and Harriet's 'psychological rationalizations,' which directly pushes the story toward representing emotion and thought from the inside rather than only through external action. That said, the specific mode of embodied sensations and metaphors is a stylistic realization of that requirement."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

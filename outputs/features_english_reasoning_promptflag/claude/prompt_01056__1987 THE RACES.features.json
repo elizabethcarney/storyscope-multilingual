@@ -1,0 +1,96 @@
+{
+  "story_title": "1987, THE RACES",
+  "prompt_id": 1056,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial direct speech throughout scenes between Andru, his father, and Therese, but narration, reflection, description, and interior commentary are at least equally prominent. Dialogue is important but does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies key characters, a perspective, a setting, and a dramatic situation with tension, but it does not require any particular dialogue-to-narration ratio. A balanced mix is a writerly choice rather than a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a few minor cultural references—e.g., Old Spice, Razorbacks, Oaklawn Park, and mentions of New York/Paris—but it does not build its style around sustained external allusion or require outside knowledge to function.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt directly supplies a few culturally specific references such as Oaklawn racetrack, 1987, and the named characters, which can naturally produce a small number of allusions or real-world references. However, it does not call for an allusive style, so the low allusion density is only weakly implied and not directly required."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is a first-person retrospective narration, but it never directly addresses the reader as 'you' in the sense of calling out an audience or speaking to the reader as reader; its occasional generic 'you' is figurative, not direct audience address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story 'from the perspective of Andru,' which determines point of view, but it does not say to address the reader. The absence of fourth-wall breaking is therefore not directly specified by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of connected physical places: the drive through Hot Springs/Arkansas roads, Oaklawn Park itself (including rail, paddock, grandstand, concession area), and references to home-related places like Little Rock/Texarkana that deepen setting but are not fully inhabited scenes. The main action remains across two to four locales rather than one single spot or many regional sites.",
+      "prompt_driven": true,
+      "prompt_basis": "during their bimonthly trip to Oaklawn racetrack in 1987",
+      "prompt_reasoning": "The prompt anchors the story around 'their bimonthly trip to Oaklawn racetrack in 1987,' which strongly constrains the action to a trip framework and the racetrack setting. That naturally supports a small number of meaningful locales rather than a wide spatial range."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the father-son day at the racetrack and the father's attempt to impress Therese. Secondary arcs exist but remain limited: the father's memory of his own father through the persimmons, and the implied romantic rival/failed courtship with Therese. These enrich the main arc without creating multiple fully interwoven subplot structures.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the subtle tension between them as David attempts to impress a former model, Therese, and desperately searches for persimmons, revealing his hidden anxieties and the performative nature of their bond. The story should culminate in Andru's quiet act of rebellion",
+      "prompt_reasoning": "The prompt lays out one main arc with a few built-in secondary tensions: David trying to impress Therese, searching for persimmons, and the father-son tension culminating in Andru's rebellion. That structure directly encourages a main plot with one or two minor subplots rather than no subplot or a large ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the father with sympathy but not idealization. He is vain, performative, and self-deceiving, yet also lonely, vulnerable, and capable of genuine connection. The ending does not condemn or celebrate him outright; it presents him as flawed, human, and partially redeemable.",
+      "prompt_driven": true,
+      "prompt_basis": "revealing his hidden anxieties and the performative nature of their bond",
+      "prompt_reasoning": "The prompt explicitly asks to reveal David's 'hidden anxieties' and 'the performative nature of their bond,' which pushes the portrayal away from simple heroization or outright condemnation. This directly supports a morally mixed, ambivalent stance toward the central figure."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear over a single day, with only a few modest departures from chronology: a clear flashback to the February racetrack meeting and brief backward references to family history and prior trips. These shifts add context but do not strongly disrupt chronological flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers the story on a single trip and its culmination, which encourages mostly linear narration. But it does not explicitly specify flashbacks or their frequency, so a low level of chronological discontinuity is not directly required."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ feelings are conveyed mostly through posture, gestures, facial changes, pauses, tone, and actions—e.g., Dad scanning for Therese, straightening his tie, Therese’s expression softening, and shifts in bearing—rather than direct emotion labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt asks to 'Explore the subtle tension' and reveal 'hidden anxieties,' it does not prescribe the technique for conveying emotion. Using behavioral cues and actions rather than explicit labels is a stylistic choice by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

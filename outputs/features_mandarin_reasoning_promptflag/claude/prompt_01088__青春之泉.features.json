@@ -1,0 +1,96 @@
+{
+  "story_title": "青春之泉",
+  "prompt_id": 1088,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator repeatedly addresses an implied reader directly with phrases like '我应该向你解释' and '我需要先说明一件事,' explicitly speaking to 'you' as an audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a first-person perspective from a specific narrator, but it does not require direct address to the reader or fourth-wall breaking. That is a stylistic choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by extended first-person narration, reflection, and description, but it includes recurring direct quoted exchanges with Darya, Kaspar, neighbors, and others. Dialogue is clearly present yet occupies a minority of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story, narrator viewpoint, setting, and major plot elements, but it does not determine how much direct dialogue versus narration the story should contain. A dialogue-light balance is therefore not directly prompt-mandated."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story meaningfully spans many distinct locales across multiple regions and even orbital space: Brussels Dome, St. Petersburg, Prague, Warsaw, Vienna, Lisbon/Sintra, a West African launch base, the space elevator journey, and the Sequn orbital habitat. This exceeds a single region and is broader than many locales within one area.",
+      "prompt_driven": true,
+      "prompt_basis": "如今身处一个由生物工程穹顶和太空轨道居住站构成的未来世界；他踏上最后一次、近乎绝望的旅程，去寻找达莉亚，并夺回一块能够触摸的过去。由于一只机器人狗意外毁掉了他珍视的戒指——戒指里藏着她的一缕头发和一个吻——他接受了昂贵的焕新，以前往专属的塞奎恩轨道居住站",
+      "prompt_reasoning": "The prompt directly establishes a future world with biotechnological domes and orbital habitats, and it requires a journey to the exclusive Sequn orbital habitat. That setup strongly drives the story to inhabit multiple distinct locales, including at least Earth-based and orbital settings."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit cultural and historical references—Brussels, Prague, Lisbon, Saint Petersburg, Siberia, tsar-era furniture, orbit stations, and named scientific/technological concepts—that substantially shape the prose world and its texture. These allusions are numerous and structurally important, though the story does not depend on dense reference to external canonical texts in every paragraph.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt supplies a futuristic biotech-and-orbital setting and named elements like Darya, D-treatment, and the Sequn orbital habitat, but it does not require a high density of allusions to history, places, brands, or cultural artifacts. That density is a writerly elaboration."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—grief, anger, regret, unhappiness, hope, guilt—rather than relying mainly on bodily cues or pure action. While imagery and behavior also appear, explicit labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt cues emotional material through a cynical narrator, a desperate final journey, obsession, and an unwilling scientific marvel, it does not require emotions to be expressed mainly through explicit labels rather than metaphor, behavior, or suppression. That is a stylistic execution choice."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narration frequently departs from the present frame to revisit events from 30–31 years earlier, summarize intervening decades, describe six-week and multi-month processes, and then return to the present action. These shifts are clear rather than chaotic, but they substantially disrupt simple chronological progression through sustained flashbacks and retrospective reconstruction.",
+      "prompt_driven": true,
+      "prompt_basis": "去寻找达莉亚，并夺回一块能够触摸的过去。由于一只机器人狗意外毁掉了他珍视的戒指——戒指里藏着她的一缕头发和一个吻——他接受了昂贵的焕新，以前往专属的塞奎恩轨道居住站；在那里，D治疗承诺延长寿命，却无法带来真正的青春，而他痴迷了数十年的对象",
+      "prompt_reasoning": "The prompt explicitly sets up a past-present structure: the narrator seeks to reclaim a tangible past, the ring contains preserved tokens of an earlier relationship, and he has been obsessed for decades. This naturally drives substantial retrospective movement and temporal jumps."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the narrator’s journey to find Dalia and restore/resolve a long-suspended love. Secondary material exists—especially the ethical struggle around D-treatment and Kaspar’s effort to expose the coercive system—but these remain limited supporting arcs rather than a broad ensemble of multiple equally developed subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "他踏上最后一次、近乎绝望的旅程，去寻找达莉亚，并夺回一块能够触摸的过去。由于一只机器人狗意外毁掉了他珍视的戒指——戒指里藏着她的一缕头发和一个吻——他接受了昂贵的焕新，以前往专属的塞奎恩轨道居住站；在那里，D治疗承诺延长寿命，却无法带来真正的青春，而他痴迷了数十年的对象，如今正以一个被榨干、心不甘情不愿的科学奇观而居于此",
+      "prompt_reasoning": "The prompt lays out one dominant central quest: the narrator's last journey to find Darya and recover a tangible past. It also introduces one major adjacent issue involving D-treatment and Darya's condition, which supports the presence of only limited secondary arcs rather than many subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist is a self-described lifelong con artist, and the narrative repeatedly acknowledges his manipulative past and moral compromise. Yet it ultimately treats him with sympathy and grants him genuine moral growth, loyalty, and truth-telling. This is neither fully heroic nor condemnatory, but morally mixed.",
+      "prompt_driven": true,
+      "prompt_basis": "请从那位愤世嫉俗、身份不明的叙述者的视角写一篇短篇故事。他曾是个骗子，如今身处一个由生物工程穹顶和太空轨道居住站构成的未来世界；他踏上最后一次、近乎绝望的旅程，去寻找达莉亚",
+      "prompt_reasoning": "The prompt explicitly makes the narrator both cynical and formerly a con artist, while also framing him as driven by longing, desperation, and decades-long devotion. That combination directly supports a morally mixed or ambivalent stance rather than a purely heroic one."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

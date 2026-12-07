@@ -1,0 +1,67 @@
+{
+  "story_title": "这没有标题",
+  "prompt_id": 1078,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in first-person interior monologue and never directly addresses the reader or audience with second-person appeals such as 'reader' or equivalent forms."
+    },
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The text is overwhelmingly introspective narration and description. There is virtually no direct quoted speech exchanged between characters; even the narrator's imagined phrases are embedded as thoughts rather than actual spoken dialogue."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits the night bus interior, but it also meaningfully includes the bus stop where the narrator gets off and the anticipated home/apartment corridor and door as a concrete destination. These are a small number of distinct physical locales, not just one single place."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only one or two minor external-cultural references, most notably the explicit mention of the English phrase \"losing it.\" Most of the imagery and meaning are internally generated rather than built through sustained references to myths, history, literature, brands, or other outside texts."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the narrator's internal crisis during the bus ride and tentative movement toward 'home.' Secondary threads exist but remain minor: the sleeping man's physical contact and the observed woman with beautiful hair, plus a brief childhood memory. These support the main arc rather than forming multiple fully interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist with sympathy and compassion, but not in a heroic register. The protagonist is fragile, passive, and psychologically adrift rather than triumphant; yet the story does not condemn them either. It ends on a quietly hopeful but morally nonjudgmental note."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrative conveys emotion primarily through bodily states and metaphorical description: immobile legs, hot eyes without tears, a shoulder bearing another person's head, and images like dissolving, leaking containers, wet sand, and darkness. While some feelings are named, the dominant mode is embodied and metaphorical rather than direct labeling or action-only cues."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear, unfolding during a single late-night bus ride. There are some modest temporal disruptions: uncertainty about whether events were ten or twenty minutes ago, a reflective glance toward a possible near future at home, and one clearer flashback to childhood. These shifts do not heavily fracture chronology, so the disruption is low but present."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}
