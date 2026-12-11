@@ -2,7 +2,7 @@
 
 Do narrative features of AI-written fiction differ by language? This repo extends [StoryScope](https://github.com/jenna-russell/storyscope) to **English, Mandarin Chinese and Kannada**, using 100 matched writing prompts, stories from GPT and Claude, and eight StoryScope features.
 
-The story generation stage was extracted from StoryScope (commit `b82d935`, `storyscope/1_story_generation`) and renamed to `story_generation` so it is importable.
+The story generation stage was extracted from StoryScope (`storyscope/1_story_generation`, renamed to `story_generation`)
 
 ## Pipeline
 
