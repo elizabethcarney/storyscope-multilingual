@@ -128,6 +128,14 @@ python -m storyscope.feature_application.prompt_level_filter decide \
 
 `sample` overwrites its `--out` file, so skip it if you only want to reuse the saved votes.
 
+To summarise the filter (no model calls):
+
+```bash
+python -m storyscope.analysis.filter_summary
+```
+
+This saves `outputs/results/prompt_filter.csv` (prompts dropped and kept per feature and annotator) and `outputs/results/prompt_filter_stability.csv` (how often two independent groups of 1, 3 or 5 samples reach the same decision, from the 10-sample GPT-5.4-mini votes).
+
 ## 5. Choose an annotator per feature
 
 ```bash
