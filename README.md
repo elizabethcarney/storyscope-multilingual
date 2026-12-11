@@ -172,7 +172,7 @@ Builds a standalone HTML page that highlights each feature's evidence in the sto
 
 ```bash
 python -m storyscope.viewer.build_viewer \
-    --stories-dir data/stories_kannada_selected --features-dir outputs/features_kannada_selected_evidence/gpt \
+    --stories-dir experimental/data/stories_kannada_selected --features-dir experimental/outputs/features_kannada_selected_evidence/gpt \
     --taxonomy data/taxonomy.json --output viewer.html
 ```
 
@@ -188,6 +188,9 @@ storyscope/
   providers/             model APIs
   viewer/                human annotation page
 config/                  which model each stage uses
-data/                    prompts, stories, taxonomy, filter results
-outputs/                 feature labels and figures
+data/                    prompts, stories, taxonomy, filter results used in the final results
+outputs/                 final results: feature labels and figures
+experimental/            earlier and exploratory work, not used in the final results
+  data/                  other prompt and story sets
+  outputs/               other runs and figures
 ```

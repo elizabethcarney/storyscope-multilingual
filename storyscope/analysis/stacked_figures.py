@@ -27,7 +27,7 @@ from matplotlib.patches import Patch
 from storyscope.analysis.common import ANNOTATORS, load_choice, load_dropped, load_taxonomy
 
 
-def build_modes(suffix="_haiku", human=True, human_dir="outputs/features_english_human/human"):
+def build_modes(suffix="_haiku", human=True, human_dir="outputs/features_english_human_100/human"):
     def feature_dir(language, source):
         return f"outputs/features_{language}_reasoning{suffix}/{source}"
     gpt = {lang: feature_dir(lang.lower(), "gpt") for lang in ("English", "Kannada", "Mandarin")}
@@ -164,7 +164,7 @@ def main():
     ap.add_argument("--annotator", choices=["best", *ANNOTATORS], default="best")
     ap.add_argument("--ids", default=None, help="JSON file whose 'all' list restricts the prompt IDs")
     ap.add_argument("--no-human", action="store_true")
-    ap.add_argument("--human-dir", default="outputs/features_english_human/human")
+    ap.add_argument("--human-dir", default="outputs/features_english_human_100/human")
     a = ap.parse_args()
     mode, out = a.mode, Path(a.out_dir)
     keep = set(json.load(open(a.ids))["all"]) if a.ids else None
