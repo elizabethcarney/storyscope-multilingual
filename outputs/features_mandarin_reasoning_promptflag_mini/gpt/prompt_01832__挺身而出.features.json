@@ -1,0 +1,96 @@
+{
+  "story_title": "挺身而出",
+  "prompt_id": 1832,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience with second-person phrasing; it remains third-person and internal to the story world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify whether the narration should address the reader directly. It asks for a short story with Heli, Benton, and the Talbot threat, but says nothing about second-person narration or fourth-wall breaking."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits several connected physical places: Grey Spring town and its tavern/streets, the open plain/荒地 during the ride, and the isolated mud-and-thatch cabin where most of the tense night occurs. These are distinct but all within one region, not a single site or multiple regions.",
+      "prompt_driven": true,
+      "prompt_basis": "逃离了一个西部小镇。随着一场无情的暴风雪逼近，赫利在一座偏远的土屋里寻求庇护，却发现自己被困在里面",
+      "prompt_reasoning": "The prompt supplies the core locations and implies movement between them: a western town, the escape, and the isolated cabin. That makes a small number of distinct locales likely, though the exact count and how many scenes each receives are still the writer's choice."
+    },
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story is overwhelmingly narrated in exposition and scene description, with only occasional quoted lines of dialogue. Direct speech appears at key moments, but narration clearly dominates throughout.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require a specific dialogue-to-narration ratio. It asks for a short story and emphasizes internal struggle and threat, but the amount of quoted speech is not dictated."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains almost no explicit external allusions to specific texts, myths, historical events, brands, or cultural artifacts. Its imagery and references are original to the story world, with only generic Western frontier details rather than clear allusive material.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for explicit allusions to outside texts, myths, history, brands, or cultural artifacts. The western setting is specified, but that only suggests genre details, not an allusive style."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is centered on one main arc: Heli kills Jack Talbot, flees, meets Benton, and resolves to return and resist. There are only minor secondary threads, such as Benton's injured leg and Heli's memories of his father and farm life, which support the main plot rather than forming separate interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt focuses on one central arc: Heli kills Jack Talbot, flees, meets Benton, faces his fear, and decides whether to stand up. It does not ask for additional subplots, so any minor secondary threads are writer-added."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately validates Heli's moral awakening and courageous choice to stop fleeing and defend his community. Although he begins as fearful and guilty, the story frames his final decision to return and stand against the Talbots as a positive, heroic turning point rather than a tragic flaw or antiheroic stance.",
+      "prompt_driven": true,
+      "prompt_basis": "请深入描写赫利与自己怯懦之间的内心搏斗……最终在某一刻，他必须决定是否要为属于自己的东西挺身而出。",
+      "prompt_reasoning": "The prompt explicitly frames the story around Heli overcoming cowardice and deciding whether to stand up for what is his. That strongly points toward an ultimately affirmative treatment of the protagonist's moral choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative mostly proceeds in chronological order from afternoon to next morning, but it includes several retrospective passages about Heli's past, his father, childhood, and earlier events leading up to Jack Talbot's death. These flashbacks are present and meaningful, yet they do not dominate the story or create highly fragmented time shifts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a specific sequence of events, but it does not require flashbacks or any particular amount of chronological jumping. Any discontinuity is a stylistic choice beyond the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story mostly conveys emotions through posture, gestures, speech tone, and actions (shaking hands, avoiding eye contact, silence, trembling voice, handling weapons), with only occasional direct labels like 'fear' or 'shame.' These embodied and behavioral signals are more common than explicit emotion naming.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to deeply depict Heli's inner struggle and fear, but it does not require that emotions be shown mainly through action and behavior rather than explicit labels. That representation method is chosen by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

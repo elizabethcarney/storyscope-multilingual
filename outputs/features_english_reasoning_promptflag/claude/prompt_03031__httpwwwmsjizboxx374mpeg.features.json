@@ -1,0 +1,96 @@
+{
+  "story_title": "httpwww.msjizboxx374mpeg",
+  "prompt_id": 3031,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is predominantly first-person narration, reflection, and description, with only occasional short stretches of quoted speech between the narrator and her mother.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story about the narrator returning to her mother's house, helping with tasks, and uncovering remnants of her father's life, but it does not require a mostly narrative rather than dialogue-heavy presentation. The low dialogue proportion is a stylistic choice beyond the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator speaks about her experience and uses generalized statements like 'nobody warns you,' but never directly addresses 'you' as the reader or explicitly invokes an audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt calls for direct address to the reader or forbids it. The absence of fourth-wall breaking is therefore not directly determined by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits the parents' house in Millinocket, especially the study, kitchen, and guest room, with brief but meaningful reference to the drive from Portland and the funeral home. These are a small number of distinct real-world locales, not a single room and not a large regional or international spread.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where the narrator returns to her mother’s house in the wake of her father’s death, attempting to help with mundane tasks like fixing the computer",
+      "prompt_reasoning": "The prompt explicitly anchors the story in the narrator's return to her mother's house after her father's death and in helping with mundane tasks there. That setup strongly determines a small, house-centered set of locations rather than a broad geographical spread."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main frame progresses fairly linearly over a visit from Friday through night to the next morning, but it is repeatedly interrupted by memories, references to earlier events (the Tuesday death, funeral-home trip, 1987/1994 letter, months of guitar lessons), and reflective temporal layering. These shifts are noticeable but not radically disorienting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks the story to explore how concrete details of a loved one's past reshape memory and grief, which encourages some looking backward and reflective temporal movement. But it does not specifically require the moderate degree of chronological disruption captured by this value; that remains a narrative-structuring choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the daughter processing her father's death through discoveries in his study. Secondary arcs include uncovering the uncle's letter/family inheritance and learning about the father's secret guitar lessons; these deepen the central grief narrative but do not form a large ensemble or multiple fully interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a central plot of returning home, helping with tasks, and uncovering private remnants of the father's life, but it does not require one or two minor subplots specifically. The presence and number of secondary arcs are authorial choices."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Although the father is shown with flaws and loneliness, the narrative ultimately treats him with warmth, empathy, and admiration, ending by reframing him as quietly hopeful and worth inheriting from rather than condemning or morally destabilizing him.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for exploration of memory, grief, inherited habits, and the unsettling humor of loss, but it does not prescribe an affirmative or heroic evaluative stance toward the protagonist. That moral framing is chosen by the writer."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly—grief, loneliness, embarrassment, optimism, sadness, and missing someone—rather than relying mainly on ambiguity or action alone, even though it also includes strong behavioral and sensory cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt requires the story to explore grief, memory, and loss, it does not specify that emotions must be conveyed through explicit emotion words rather than through action, imagery, or suppression. This expressive mode is not directly prompt-mandated."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a few minor cultural references—Dell, National Geographic, Pavarotti, 'Nessun Dorma,' and 'Blackbird'—but they are sparse and not part of a densely allusive texture shaping the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mentions examples of concrete remnants such as old letters, outmoded magazines, and online search history, but it does not require external cultural allusions or determine their density. A low-allusion texture is not directly caused by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

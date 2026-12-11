@@ -1,0 +1,67 @@
+{
+  "story_title": "ಸ್ಯಾನಿಟೋರಿಯಂ",
+  "prompt_id": 2337,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears throughout, with frequent short exchanges in the middle parts (Mackleod/Campbell, Templeton/Miss Bishop). However, long expository narration, descriptive passages, and italicized notebook entries take up a large share, especially in the opening and closing sections. The text is neither dialogue-dominated nor rare dialogue, so a balanced mix fits best."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story names several external cultural references: the lullaby \"Sleep dearie sleep, my ain sweet bairn,\" the composers Brahms, Schubert, and Mozart, the carols \"Silent Night\" and \"O Holy Night,\" and real places such as Edinburgh University, Zurich, Harrogate, and Aberdeen. These recur across the story, so the allusive texture is more than one or two minor touches. However, they serve as background and atmosphere rather than shaping the narrative or relying on the reader's outside knowledge, so the density stops short of 4 or 5."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly all present-tense action takes place at the Cragmore Sanatorium and its immediate grounds: the rooms, balcony, common room, corridors, and the surrounding valley and hills. Distant places such as London, Glasgow, Harrogate, AbERDEEN, and India appear only in backstory and memory, not as settings the story moves through. The sanatorium is the one meaningful physical locale."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to a reader or audience as such (no 'dear reader' or equivalent). The only second-person address comes from characters speaking to one another in dialogue, such as Macleod addressing Campbell or Ashendon addressing Templeton. The closing italicized note is an authorial framing remark about the fictional setting, not a direct address to the reader. The response is 'no' because the binary format allows only 'yes' or 'no', and the story matches the 'no direct address' option."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several interlinked arcs at once: the Templeton and Miss Bishop romance, the Macleod-Campbell feud and its slow thaw, Macleod's decline and reconciliation with his family, and Miss Hastings's death. Ashenden's own recovery and writing frame these, and the ensemble of patients is central to the narrative. This is more than one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is warm toward Ashenden and gives him a quiet arc of acceptance, so it is not critical or subversive. However, it repeatedly frames his detached observing and his notebook as 'ರಕ್ಷಾ ಕವಚ' (armour) and 'ಸ್ವ-ರಕ್ಷಣೆ' (self-protection), and he mostly witnesses others' reconciliations rather than acting. That mix of sympathy and gentle critique of his withdrawal fits a morally mixed stance better than an affirmative heroic one."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in chronological order, from October arrival through the seasons to August departure, with explicit month and season markers that keep the timeline easy to follow. Disruptions are few and mild: brief backstory about Macleod's court case and mother's death, Templeton's and Miss Bishop's pasts, and a section headed 'ಹಿನ್ನೆಲೆ' that actually continues the timeline. None of these sharply breaks the forward flow, so the rating sits at the low end of the scale rather than at 1, since there are a few embedded analepses."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and imagery rather than labels or pure action. Examples include trembling hands, a body that shakes 'not from anger but from illness', a reddening ear, tears gathering in the eye, and a hand clenching into a fist. The narrator also relies on recurring metaphors such as 'crystal' (ಸ್ಫಟಿಕ), the 'grinding stone' of night, and the 'narrow place that deepens'. Explicit labels such as 'ಸಿಟ್ಟು' (anger), 'ನೋವು' (pain), and 'ದುಃಖ' (sorrow) appear only occasionally, and pure behavioral cues without bodily or metaphorical framing are less common."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

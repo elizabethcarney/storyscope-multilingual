@@ -1,0 +1,96 @@
+{
+  "story_title": "A PAIR OF SILK STOCKINGS",
+  "prompt_id": 2641,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story is mostly narrated in descriptive prose, but direct quoted dialogue appears repeatedly at key moments (e.g., with the clerk and waiter), making dialogue frequent though not dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies the plot events Mrs. Sommers must experience, but it does not require any particular balance of quoted speech and narration. The amount of dialogue is a stylistic choice by the writer rather than something directly dictated by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and never speaks directly to the reader or audience with 'you' or similar forms of address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a short story about Mrs. Sommers and outlines the events, but it does not specify narrative address or forbid direct address. Whether the narration speaks to the reader is a separate stylistic choice."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear external allusions to myths, historical events, brands, or other cultural texts. Its references are internal to the story's own social world rather than allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt gives a plot and tone but does not ask for any mythic, historical, brand, or literary allusions. A lack of allusions is therefore not directly required by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly moves through a small set of distinct places: Mrs. Sommers’s home/household, downtown department stores and dressing rooms, a restaurant, a theatre, and the cable car. These are several locales, but they all remain within one city and one day, not a large regional or international span.",
+      "prompt_driven": true,
+      "prompt_basis": "beginning with the purchase of silk stockings. Follow her through a day of luxurious escape—from a fine restaurant to a theatre matinée—as she momentarily reclaims a sense of belonging and pleasure, only to conclude with a poignant longing for that feeling to last indefinitely on a cable car.",
+      "prompt_reasoning": "True. The prompt explicitly requires a sequence of locales: Mrs. Sommers buying silk stockings, going to a fine restaurant, attending a theatre matinée, and ending on a cable car. That naturally constrains the story to a small set of distinct places."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is tightly centered on Mrs. Sommers’s one-day experience of unexpected self-indulgence; there are no substantial secondary arcs interwoven with the main trajectory.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt centers on one main arc involving Mrs. Sommers's unexpected windfall and day of indulgence, but it does not explicitly rule out or specify the presence of secondary arcs. The absence of subplots is a likely result of the prompt's focus, but not directly stated as a requirement."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is sympathetic to Mrs. Sommers and validates her brief reclaiming of self, but it also frames her indulgence as temporary, tinged with sadness and tension between duty and desire rather than purely heroic or purely critical.",
+      "prompt_driven": true,
+      "prompt_basis": "abandoning her frugal plans, yields to an impulse for self-indulgence, beginning with the purchase of silk stockings. Follow her through a day of luxurious escape—from a fine restaurant to a theatre matinée—as she momentarily reclaims a sense of belonging and pleasure, only to conclude with a poignant longing for that feeling to last indefinitely on a cable car.",
+      "prompt_reasoning": "True. The prompt explicitly asks for Mrs. Sommers to 'yield[] to an impulse for self-indulgence' and then experience 'a poignant longing for that feeling to last indefinitely,' which supports a sympathetic but bittersweet or mixed moral stance toward her."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly linear within a single day, but it includes a few backward references to the previous evening and former years, plus some reflective movement between present and remembered past. These shifts are noticeable but not frequent or deeply disruptive, so the temporal jumping is moderate rather than sharp or constant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies a mostly single-day chronological sequence, but it does not require any flashbacks or temporal jumps. Any moderate discontinuity would be the writer's stylistic choice, not a direct consequence of the prompt wording."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mostly through bodily feelings and sensory metaphors, such as trembling hands, warm secret against the skin, silk as a 'caress,' and sensations moving through her blood, rather than explicit emotion labels or only external actions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for Mrs. Sommers's self-indulgent escape and longing, but it does not require that emotion be conveyed through bodily sensations or metaphors specifically. That mode of emotional expression is a stylistic decision beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

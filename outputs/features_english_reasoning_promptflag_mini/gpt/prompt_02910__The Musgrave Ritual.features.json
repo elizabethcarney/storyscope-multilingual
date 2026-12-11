@@ -1,0 +1,96 @@
+{
+  "story_title": "The Musgrave Ritual",
+  "prompt_id": 2910,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial narration and description, but dialogue appears repeatedly in key scenes—especially Rachel and Musgrave’s confession exchange—so speech is frequent though not dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires a short story about Brunton, Rachel Howells, the Musgrave Ritual, and the dark family secret, but it does not specify how much direct dialogue should appear. A high dialogue-to-narration ratio is a stylistic choice by the writer, not something explicitly demanded by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience with second-person reference; it remains third-person and observational throughout.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a narrative about certain events, but it does not require or forbid direct address to the reader. Whether the story breaks the fourth wall is entirely up to the writer."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is primarily a single investigative mystery, with only one substantial secondary arc: Rachel Howells’s relationship with Brunton and her role in his death. Other material supports the main arc rather than developing as separate interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "following the discovery of Brunton, the butler at Hurlstone Manor, whose disappearance is connected to the ancient Musgrave Ritual. Rachel Howells, a housemaid who once loved Brunton, exhibits strange distress and vanishes after throwing a mysterious linen bag into the mere. The narrative explores the motives behind Brunton's secret pursuit of the ritual and Rachel Howells' desperate actions, revealing the dark historical secret protected by the ancient family custom.",
+      "prompt_reasoning": "True. The prompt centers on one main mystery plot about Brunton's disappearance and the Musgrave Ritual, and it only explicitly adds Rachel Howells's relationship to Brunton as a secondary thread. That makes a small number of minor subplots directly prompt-based."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not fully affirm or condemn its protagonist, Reginald Musgrave. It presents him as intelligent and responsible, but also implicated in secrecy and class hierarchy, and the ending is reflective rather than purely heroic. The story’s moral stance is balanced and nuanced rather than celebratory or sharply critical.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt names no protagonist and does not specify the narrative's moral stance toward any central character. An ambivalent or morally mixed evaluation is therefore a writerly choice rather than a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small cluster of places: Hurlstone Manor itself, its underground cellar/undercroft chamber, and the nearby mere/park grounds. These are distinct physical locales, but they all belong to one estate rather than many regions.",
+      "prompt_driven": true,
+      "prompt_basis": "Brunton, the butler at Hurlstone Manor ... Rachel Howells, a housemaid ... throws a mysterious linen bag into the mere ... the ancient family custom",
+      "prompt_reasoning": "True. The prompt explicitly supplies a narrow setting cluster: Hurlstone Manor, the mere, and the ancient family custom tied to the estate, which naturally supports only a small number of locales. The story is also required to stay focused on this estate-centered mystery."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit external references—e.g., the Civil War, Worcester, the Stuarts, Commonwealth, and royalist regalia—but they function as contextual anchors rather than a densely allusive fabric. The allusions enrich the historical backdrop without dominating the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt does require historical material through the Musgrave Ritual and dark family secret, but it does not specifically call for references like the Civil War, Worcester, the Stuarts, or Commonwealth. Those allusions are choices made in the story rather than explicit prompt requirements."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative stays mostly chronological, but it repeatedly jumps across prior days, nights, and earlier family history through flashbacks and retrospective explanation. These shifts are noticeable and sometimes detailed, though the story still largely follows a forward-moving investigation rather than a highly fragmented timeline.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a story following events around Brunton's disappearance and Rachel's actions, but it does not explicitly require flashbacks, retrospective family history, or non-linear chronology. Any timeline jumps are a matter of execution, not a direct prompt constraint."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are mostly shown through actions, gestures, and physical responses—e.g., staring, laughing, fleeing, clenching hands, going silent, and collapsing—rather than direct emotional labels, with only occasional explicit naming of feelings.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt mentions Rachel's strange distress and desperate actions, but it does not require emotions to be conveyed mainly through gestures and physical behavior rather than explicit labels. That mode of emotional expression is a stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

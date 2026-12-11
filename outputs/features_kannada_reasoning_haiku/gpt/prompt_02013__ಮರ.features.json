@@ -1,0 +1,67 @@
+{
+  "story_title": "ಮರ",
+  "prompt_id": 2013,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly expository narration about the grove, the sculptor, and the village's rumors. Quoted speech appears only in a few isolated moments: the recurring 'Oida' refrain, the remembered Kalos–Mussides exchange, the guard's report of Mussides' fragmentary lines, Mussides' 'She knows too' line, and the old woman's extended statement. Because dialogue is sparse and scattered rather than dominant or balanced, it fits 'rare but present' better than 'almost no dialogue' (which would ignore these key quoted moments) or any higher category."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves among several distinct locales (the olive grove at the foot of Mount Menalus, the village, Musides' workshop, the temple of Tyche where the statue stands, mountain paths and valleys, and the hillside cemetery), but all of them sit within the same Arcadian/Menalus region. It does not travel to other regions or worlds. The count of distinct locales exceeds four, so 'two_to_four' fits less well than 'many within one region'."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story draws on a steady stream of Greek references: Mount Maenalus and Arcadia, Parian marble, the goddess Tyche, an Athenian hero, and the Greek word 'oida' ('I know'), which becomes the refrain. These references shape the passage's setting, its sculptural concerns, and its fatalistic theme. They are frequent and structurally important, but they do not reach the very dense, reference-reliant texture of a value 5 text, since the story is largely carried by its own narrative and invented details."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to a 'you' who is the reader or audience. The lone first-person line, 'ನನಗೆ ಗೊತ್ತು' ('I know'), echoes the grove's 'Oyida' refrain and is not aimed at the reader. Generic constructions such as 'ಯಾರೂ ಹೋಗುವುದಿಲ್ಲ' describe townspeople, not the reader. The story also does not ask the reader to act or respond. The binary yes/no format conflicts with the listed values, so I used the listed value 'no direct address', which matches the text."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main arc follows Musides, Kallos, and the tree. Secondary threads exist, such as the merchant who wants to buy the grove, the young woman who postpones her wedding, and the old woman's theory of buried guilt. These are brief, episodic side strands that do not develop into full interwoven arcs, so they fit 'one or two minor subplots' better than 'multiple interwoven subplots or ensemble arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative keeps Musides morally unresolved. He shows obsessive rivalry, envy, and a possible hidden guilt (the 'I did not hold on' confessions, the disturbed grave, the warm bark), yet he is also portrayed as a grieving friend who loved Kallos deeply. The narrator refuses to settle whether he is culpable or innocent-in-grief, and the ending frames both sorrow and cruelty without a clear verdict. This supports an ambivalent stance rather than heroic affirmation, a single tragic flaw, or a subversive antihero reading."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily detail and figurative imagery rather than labels or plain action. Examples include Kalos's and Musides's grief and jealousy, the bark that feels 'warm like a living body,' the 'breath held' of the crowd, the guard's face going 'numb,' and the fear that shows in Musides's face with no sleep or fever in it. Explicit labels such as 'bhaya' (fear), 'asooye' (jealousy) and 'duhkha' (grief) do appear, but far less often than these embodied renderings. Behavior-only and deliberately ambiguous or suppressed emotion are present but are not the dominant mode."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological, with a clear progression from Kallos's life to his death, the tree's growth, the statue's unveiling, Mousides's disappearance, and the present-day frame. It has moderate disruptions: the opening frame sits outside the main timeline, the story announces it begins 'or before' Kallos's death, and there are summary leaps such as 'by the fifth year' and 'years later.' These are noticeable but not sharp or frequent enough to fragment the chronology, so a middle rating fits best."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

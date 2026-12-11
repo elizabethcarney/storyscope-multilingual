@@ -1,0 +1,96 @@
+{
+  "story_title": "Dogwalker",
+  "prompt_id": 1631,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 5,
+      "reasoning": "The story is overwhelmingly narration-driven and interior monologue-heavy, but it also contains repeated, extended quoted exchanges throughout. Because direct dialogue appears frequently in multiple substantial scenes, the best fit from the scale is the highest dialogue-heavy option, though narration still clearly remains dominant overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies a short story in Goo Boy's perspective and asks for a grimy underworld scheme, but it does not require a dialogue-heavy presentation or any particular dialogue-to-narration balance. That proportion is a stylistic choice by the writer."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration generally speaks in first person and second person rhetorically, but it does not directly address the reader or audience as a participant in the story.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires first-person perspective from Goo Boy, but it does not instruct the narration to avoid or include direct address to the reader. Whether the story breaks the fourth wall is up to the writer."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves meaningfully across multiple locales in Greensboro, North Carolina and later to Virginia, including the annex, cemetery, motel, mall, church lot, storage facility, and Hush Arbor. This is more than a few nearby settings, and it crosses state lines, making it multi-regional rather than single-region or single-location.",
+      "prompt_driven": true,
+      "prompt_basis": "in the dark, grimy underworld of Greensboro",
+      "prompt_reasoning": "True. The prompt explicitly places the story in the 'dark, grimy underworld of Greensboro' and requires a dangerous scheme involving Jesse H. Hunt. While it does not specify every locale, the setting and required action naturally drive movement through multiple places in and around Greensboro."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit cultural and institutional references—Greensboro, federal agencies, a civil liberties attorney, congressional committee, local landmarks, and named places like Waffle House and Virginia—but these references mainly anchor the noir realism rather than dominate the prose. The texture is allusive, but not densely saturated with external literary or mythic references.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt includes a few concrete reference points like Greensboro, a federal agent, and 'clean green' ID cards, but it does not require a high density of allusions to external texts, myths, history, brands, or cultural artifacts. That level of allusive texture is a writerly choice."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The plot weaves together several substantial secondary arcs: the hunt for Greenbook, Dogwalker’s rescue and erasure, Lark’s survival and protection, Hunt’s unraveling, and the exposure campaign against the broader system.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore his cynical alliance with the ex-pimp Dogwalker, as they navigate a dangerous scheme to procure high-level \"clean green\" ID cards from a paranoid federal agent named Jesse H. Hunt in the dark, grimy underworld of Greensboro. The story should delve into how their venture's catastrophic failure transforms Dogwalker into a brain-wiped \"goo machine,\" leaving Goo Boy consumed by a desperate desire for vengeance against the powerful, shadowy forces that altered his only friend.",
+      "prompt_reasoning": "True. The prompt explicitly requires several major plot elements and arcs: the alliance with Dogwalker, the scheme to procure ID cards from Jesse H. Hunt, the catastrophic failure, Dogwalker's transformation into a 'goo machine,' and Goo Boy's desire for vengeance. These directly imply multiple interwoven plot threads."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist is morally compromised and violent at times, but the narrative ultimately frames him as sympathetic, driven by loyalty, grief, and justice rather than pure heroism or outright villainy.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore his cynical alliance with the ex-pimp Dogwalker, as they navigate a dangerous scheme to procure high-level \"clean green\" ID cards from a paranoid federal agent named Jesse H. Hunt in the dark, grimy underworld of Greensboro. The story should delve into how their venture's catastrophic failure transforms Dogwalker into a brain-wiped \"goo machine,\" leaving Goo Boy consumed by a desperate desire for vengeance against the powerful, shadowy forces that altered his only friend.",
+      "prompt_reasoning": "True. The prompt frames Goo Boy as pursuing vengeance after a catastrophe, but also emphasizes his alliance with Dogwalker and the tragic consequences of the failure. That setup strongly supports a morally mixed, ambivalent stance toward the protagonist."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The story repeatedly jumps across time—moving from past backstory to present investigation, then into earlier surveillance, then later escalation, then a six-month-later epilogue—using frequent non-linear transitions that strongly disrupt straightforward chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a short story with a particular setup and outcome, but it does not specify any non-linear chronology, flashbacks, or time jumps. The narrative structure is not directly determined by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion through physical reactions and figurative language—e.g., 'the taste like pennies,' 'my whole body went cold and hot,' 'my chest nearly split,' and other visceral sensations—more than through direct emotion labels or only actions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt does require a gritty, noir-inflected story and emotionally charged events, but it does not specify how emotions must be conveyed. Using embodied sensations and metaphors is a stylistic decision rather than something explicitly prompted."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

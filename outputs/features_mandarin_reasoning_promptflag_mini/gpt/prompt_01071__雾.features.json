@@ -1,0 +1,96 @@
+{
+  "story_title": "雾",
+  "prompt_id": 1071,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience; it stays within third-person storytelling and character dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requests a short story about Kurt Belfast, the fog-covered city, the aliens, and his struggle with loyalty, but it does not require any direct address to the reader or audience. So a fourth-wall break is not prompt-specified."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story contains regular quoted speech, but most of the text is narrative exposition, description, and action. Dialogue appears in key scenes and is meaningful, yet it does not dominate the overall composition.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the story topic and approximate length, but not how much dialogue versus narration it should contain. A mostly narrative balance is therefore a writerly choice rather than a direct prompt requirement."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear external references—most notably '晨星' (the Morning Star/Venus) and a brief classical allusion to Venus—but it does not rely on a dense network of literary, historical, or brand references. The allusions are present, but the prose is driven more by original speculative-horror imagery than by external citation.",
+      "prompt_driven": true,
+      "prompt_basis": "一场绝望而私人化的与外星存在的正面冲突。请描写这片浓雾令人不安的本质、外星人微妙的思维控制，以及柯特在揭开维纳斯人针对地球的可怕计划",
+      "prompt_reasoning": "The prompt explicitly names '维纳斯人' and an '外星存在', which makes Venus-related allusion likely. However, the overall density of allusions is not prescribed, only the alien identity and plot premise are."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of places: the protagonist's apartment, the underground office in the old post office building, the city of North Port, the church basement, and the sea-cliff observation tower/sea tunnel complex. These are more than one locale but not a large or multi-regional spread.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives several required locales: a city shrouded in fog, Kurt's assigned city mission, and the broader investigative setting. It does not enumerate exactly how many distinct places the story should use, so the two-to-four-locales scope is a compositional choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one main investigative arc, with only a few secondary threads: the reveal of the protagonist's past, the relationship with the controller figure 'the old man,' and Erin's parallel perspective. These interweave, but they do not form multiple independent subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on one main arc—Kurt being sent to the city, uncovering the alien plan, and confronting the threat—without specifying secondary subplot structure. Any minor side arcs are not directly mandated by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Kurt is ultimately framed as a damaged but resistant protagonist: he is used by authorities, lies in a morally gray covert system, and makes violent choices, yet the narrative treats his final refusal of obedience as meaningful and necessary. The stance is neither purely heroic nor purely critical.",
+      "prompt_driven": true,
+      "prompt_basis": "而他并不知道自己正被他的上司——老头——操纵着，卷入一场绝望而私人化的与外星存在的正面冲突。请描写... 柯特在揭开维纳斯人针对地球的可怕计划和自己在不情愿中扮演的人类最后、阴沉抵抗角色时，对自身忠诚的挣扎。",
+      "prompt_reasoning": "The prompt explicitly frames Kurt as manipulated by his superior and forced into a reluctant resistance role, which naturally supports an ambivalent moral stance toward him. The story is asked to show his '忠诚的挣扎' and '不情愿中扮演的人类最后、阴沉抵抗角色', so this evaluative mixture is prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is mostly chronological, but it includes several notable temporal shifts: references to the past twelve years, a flashback to twenty years earlier, and a brief epilogue after the main events. These jumps are meaningful and somewhat sharp, though they do not dominate the entire narrative, so the disruption is frequent but not maximal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt calls for a short story with a particular investigation and confrontation, but it does not specify flashbacks, time jumps, or epilogue structure. The degree of chronological discontinuity is therefore not directly driven by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters’ emotions are usually conveyed through physical sensations and figurative imagery rather than explicit labels alone: e.g., fear as coldness up the spine, anger as iron poured into blood, the city as a dreaming body, and the fog as something that presses into the mind.",
+      "prompt_driven": true,
+      "prompt_basis": "请描写这片浓雾令人不安的本质、外星人微妙的思维控制，以及柯特在揭开维纳斯人针对地球的可怕计划和自己在不情愿中扮演的人类最后、阴沉抵抗角色时，对自身忠诚的挣扎。",
+      "prompt_reasoning": "The prompt explicitly asks to depict the fog's disturbing nature, subtle mind control, Kurt's struggle with loyalty, and the atmosphere of despair. These elements strongly invite emotions to be conveyed through bodily sensation and metaphor, rather than requiring overt emotion labels, so the mode is reasonably prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

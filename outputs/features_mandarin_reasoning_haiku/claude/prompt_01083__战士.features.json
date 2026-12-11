@@ -1,0 +1,67 @@
+{
+  "story_title": "战士",
+  "prompt_id": 1083,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is written in close third person and never addresses the reader or an audience as such. The second-person forms ('你知道什么让我最怕吗？', '你睡得着吗？') are spoken by Michael to Ava inside the fiction, so they address a character, not the reader. The narration keeps a diegetic frame throughout, with no authorial aside, apostrophe to the reader, or framing commentary."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains only a few explicit external references: the military manual ('手册第七章第四条'), the earlier deployment at 扎甘, the cinematic comparison ('电影里的那种吻'), and the folded flag given to families. These are brief and incidental, and none shapes the passage's texture. The prose relies on its own imagery rather than on allusion, so the density is low, not the several-allusions level of 3."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's present-action spaces are a few distinct spots within one military camp: the medical station, the concrete shower block, the small sleeping cabin, and the open camp grounds under the night lights. The explosion site on the road is only recalled, not inhabited. Because the locales are few and all sit within a single base in one desert region, this fits 'two to four locales' better than 'many within one region', which would imply a more varied set of places. It does not reach multi-regional or multiworld scope."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears in several substantial exchanges, such as the opening with Mike, the conversation in the sleeping quarters, and the closing lines. However, long stretches are devoted to narration and interiority: the explosion's aftermath, the shower scene, the physical description of the barracks, and Ava's unspoken thoughts. Dialogue is neither rare nor dominant, and it is not frequent enough to be called the primary mode, so the balanced option fits best."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single line: Ava's aftermath of the IED blast, her intimacy with Mike, and her night of recovery. Castillo's injury and Mohammed's minor wound are reported in one line and never developed. The mention of the coming investigation and reports is a backdrop, not an arc. No secondary storyline interweaves with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently sympathizes with Ava and validates her emotional honesty, her survival, and her need for connection. It never criticizes her choices, such as the intimacy with Mike, nor presents a tragic flaw. The heroism is understated rather than action-based, since she does not perform a heroic deed and survival is largely luck. Still, the stance is affirmative rather than ambivalent, critical, or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological: it moves from the explosion's aftermath at the medical station, to the shower, to the night conversation, to the later night. Temporal disruption is limited to a few contained moves. The opening recalls the explosion from a retrospective 'afterward' stance, Ava's account of the blast is recounted in dialogue, and Mike's memory of Zagan is a brief analepsis. None of these breaks the forward flow sharply, so the score sits at the low-disruption end rather than the middle or high end."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensations and figurative language rather than named feelings. Ava's fear and shock appear as a cotton-like blankness after the blast, a white silence in her eardrums, and shaking that rises from inside her body as adrenaline fades. Her thought 'I am alive' is described as 'sharp as a blade.' Her pounding heart is noted, and her grief comes out as a voice that cracks 'from the edge.' Explicit emotion words such as 恐惧 or 绝望 occur only occasionally. Behavioral cues like hand-holding and the embrace are present but secondary to the physical and metaphorical rendering. Emotions are not consistently ambiguous or suppressed, since they are rendered vividly through the body."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

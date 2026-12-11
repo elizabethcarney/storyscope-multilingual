@@ -1,0 +1,67 @@
+{
+  "story_title": "Honeymoon",
+  "prompt_id": 1382,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in several short, scattered exchanges (George and Fanny about the waiter, 'You're very quiet tonight,' George's 'George.' and 'Please,' the late-night conversation about luck, the 'thank you, sir' at departure). These are brief and separated by long passages of interior reflection, scene-setting, and description, so dialogue is present but clearly subordinate to narration. It is not rare enough to be almost absent, and it never approaches the balance or dominance described by the higher options."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has almost no explicit allusions to external texts, myths, history, brands, or cultural artifacts. The closest candidates are faint: the 'laying of a cornerstone' echoes a biblical or architectural image, and 'I try not to borrow trouble' echoes a proverb. The 'silk scarf,' 'local dialect,' and 'hotel' are setting details rather than allusions. Because there are only one or two minor echoes and none is dominant, the value is 2 (one_or_two_minor_allusions) rather than 1 (no_clear_allusions), since the cornerstone and proverb are arguably present, and rather than 3 or higher."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close third person, focused on Fanny's perception, and never addresses the reader or an audience as such. The only second-person speech is Fanny's question to George (\"Do you ever think...\") and her self-admonition (\"What is the matter with you?\"), which are addressed to characters, not to readers. This corresponds to the \"no direct address\" option rather than \"yes\" or \"direct address present\"."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built almost entirely around Fanny's inner unrest, with two secondary threads running beside it: Paolo's guarded, unexplained melancholy and the old man's song. Both are suggestive rather than developed, so they count as minor subplots. Neither forms a set of interwoven arcs or an ensemble, so the 'multiple' option does not fit."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathizes with Fanny's awakening to the fragility of her happiness and her tenderness toward George. It also undercuts her: she notices Paolo's distress and says nothing, and she leaves out of what the narrator calls 'cowardice' or 'self-preservation' that 'amounted to the same thing.' She is neither a heroic seeker nor a clearly flawed tragic figure, and the ending leaves her shame and her longing unresolved."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Almost the entire story takes place in one harbour town and its hotel: the terrace, the dining room, the couple's room and balcony, the rocks and sand below the hotel, and the town's streets. The headland tower is only planned, never visited, and the coast road appears only as the transit out at the end. The story stays within one coastal place, so 'single primary location' fits better than 'many within one region', which would require several distinct places being meaningfully inhabited."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often rendered through bodily sensation and figurative language. Fanny's unease is a room with one chair 'half an inch too far from the fire'; her wonder is 'a sensation that was not quite pride and not quite wonder'; her eyes are 'wet' in a way she 'had not authorised'; her tenderness 'almost undid her'; and her sense of happiness is 'vertiginous' and like 'the light on the water.' Explicit labels appear only occasionally ('I'm happy', 'she felt relief'), and behavioural cues such as tearing bread or pressing a napkin to her mouth are secondary. The story is not consistently ambiguous or suppressed, since the narration articulates Fanny's inner states at length, so the embodied and metaphorical mode dominates."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely forward in chronological order, from the arrival at the hotel through the Thursday with the old man to the departure. The few backward or summarizing moves are gentle and do not disrupt the sequence: 'It began, perhaps, with the waiter' reflects on earlier causes, 'The days were very beautiful' summarizes several days at once, and 'Tuesday's' is a passing comparison. There are no sharp flashbacks, forward flash-forwards, or fractured timelines, so the disruption is rare and mild rather than absent or frequent."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

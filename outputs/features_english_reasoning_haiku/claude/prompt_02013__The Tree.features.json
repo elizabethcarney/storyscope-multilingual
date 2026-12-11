@@ -1,0 +1,67 @@
+{
+  "story_title": "The Tree",
+  "prompt_id": 2013,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story is overwhelmingly expository narration and description. Its only quoted speech is the tree's brief refrain, 'Oida. Oida.' and 'I know. I know.', which is italicized and unattributed, not conversation between characters. The priest's remark is reported indirectly, and Musides's denial is summarized rather than quoted. Dialogue is therefore nearly absent, so option 1 fits better than the rare-but-present option 2."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "Nearly all of the story's present action takes place in Arcadia, on and around Maenalus: the workshop and house, the ridge and grave, the olive groves, the village, the lower slopes, and the road to the valley. Athens appears only as backstory (the early workshops), and Syracuse is a destination the image is sent to, not a place the narrative inhabits. Many distinct sites exist, but they all sit within one mountainous region, so the story does not reach the multi-regional scale."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story draws on a steady stream of classical references that shape its world: Tyche, the goddess of fortune, with her blindfold and symbols; the historical Tyrant of Syracuse and his temple; Athenian workshops; Arcadia and Maenalus, mountains tied to Pan and pastoral myth; and the Greek word 'Oida' ('I know'), which evokes Socratic and tragic knowing. The Kalos/Musides pairing and the statue that takes on a beloved's face echo Pygmalion-type myths. These allusions frame the setting and themes, so they shape the passage. They do not reach the level of a very dense allusive texture (5), since the story mostly builds its own mythic atmosphere rather than relying on external texts for meaning."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single linear thread: Kalos's illness and death, Musides's obsessive work on the Tyche, his disappearance, and the tree's emergence. The commission, the priests, and the shepherds serve as frame or witnesses rather than as independent arcs with their own development. The tree's mystery is the main supernatural current, not a separate subplot."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "Musides's fierce, consuming ambition and his possessive devotion to Kalos drive the narrative. His vigils, his vehement denial that the goddess's face is Kalos's, and his disappearance into the grave-tree all frame his obsession as the cause of his ruin. The narrative sympathizes with his grief but evaluates his single-minded fixation critically rather than heroically, or ambiguously, or subversively."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The closing paragraph shifts into second person and speaks to the reader directly: \"if you are close enough, and if the night is quiet enough, and if you have the misfortune to be listening, you can hear what the tree has always known.\" The narrator addresses a \"you\" outside the diegetic scene. The address is generic and framed as a hypothetical listener within the world, not an explicit acknowledgment of the reader as a reader, so the case is borderline. Otherwise the narration stays third-person and does not mention the act of reading. The closing invocation is the strongest evidence, so \"yes\" is the better fit than \"no direct address.\""
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The core sequence runs largely chronologically (Kalos's illness, death, burial, the tree's growth, Tyche's completion, Musides's disappearance). The story does disrupt that flow at a few points. The opening frame flashes forward to the present-day Whispering Tree before explaining its origin, the narrative anticipates later events (the tree 'has always known'), and the coda jumps to Syracuse and to a present-tense description of the grove. These jumps are moderate in number and sharpness, so the story is neither strictly linear (1-2) nor fragmented (4-5)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily imagery and figurative language. Musides's passion is 'a burning thing that sometimes seemed to consume him from within,' his grief surfaces as a 'wound' in his eyes, and Kalos's pallor and thinness are rendered physically. Tyche's face carries 'a grief that was private and recent.' Behavioral cues such as Musides's ferocious working and violent digging are significant, but the narrator most often reaches for embodied metaphor to convey inner states. Explicit labels appear only occasionally ('peaceful, terrified, and expectant' are observers' reports), and the story is not consistently ambiguous, since its emotional content is frequently named or vividly embodied."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

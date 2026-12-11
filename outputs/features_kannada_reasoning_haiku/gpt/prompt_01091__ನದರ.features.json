@@ -1,0 +1,67 @@
+{
+  "story_title": "ನಿದ್ರೆ",
+  "prompt_id": 1091,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in short, scattered exchanges between Louis and Eleanor (e.g., \"ಲೂಯಿಸ್.\", \"ಗಾಳಿ ಇರಬಹುದು,\" \"ಏನಾದರೂ ಇತ್ತೇ?\"). These lines are brief and separated by long passages of interior reflection, description of the house, and backstory. Dialogue is present throughout but makes up only a small share of the text, so it is neither balanced with narration nor dominant."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story contains no explicit allusions to external texts, myths, history, brands, or named cultural artifacts. Its references are generic and domestic: an electric blanket, a clock, a kerosene-era coal stove, a house 'palace' quoted from an estate agent, and ghosts mentioned in general terms. The characters' names (Louis, Eleanor) do not clearly point to any specific external source, so the passage does not rely on allusion for its texture."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and close to Louis, with no direct address to a reader or audience. The second-person 'you' appears only in dialogue between Eleanor and Louis (e.g., 'ನೀನು ಕೇಳಲಿಲ್ಲವೇ?', 'ನೀನು ಚೆನ್ನಾಗಿ ನೋಡಿದೆಯಾ?'). Those are addressed to a character inside the fiction, not to the reader as such. The closing reflection on marriage is general and aphoristic, not an address to the reader."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The present-action story takes place almost entirely within one old, awkwardly expanded house: the upper bedroom, the hall, living room, dining room, kitchen, back door and garden, and the lower study. These are rooms of a single dwelling rather than distinct locales. The northern mining town of Louis's childhood appears only as a remembered backstory, not as a place the narrative inhabits, so it does not raise the count to two to four locales."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around one main thread: Louis's nightly rounds of the house in response to Eleanor's reported sounds. Two secondary strands run alongside it: Louis's childhood memories of cold and poverty, and Eleanor's gradual cognitive decline and her mother's death. These are developed through backstory and reflection rather than as independent arcs with their own climaxes, so they fit 'one or two minor subplots' better than multiple interwoven arcs or an ensemble."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Louis is portrayed with real tenderness and dutiful care, but also with exhaustion, quiet resentment, and a reflexive reassurance ('nothing is there') that is comforting yet not fully truthful. The narrative neither condemns him nor glorifies him, and it ends on a bittersweet note that frames his devotion as both admirable and burdensome. This moral complexity points to ambivalence rather than a heroic affirmation, a flaw-driven critique, or a subversive antihero reading."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensation and metaphor rather than labels. Louis's dread is rendered as cold moving up from his feet, a 'stone weight' on his fatigue, and a heavy weight sitting in his chest. Eleanor's fear appears as a 'certainty with no room for refusal,' and the house is described as 'breathing' and 'thinking while standing.' Explicit emotion words are rare (e.g., 'ಭಯ', 'ದುಃಖಕರ'), and some feelings are suppressed, but those moments are the exception. The dominant mode is embodied and metaphorical."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main line is a largely linear, present-tense account of one repeating night routine. Disruptions are limited to a few clearly signposted analepses (Louis's childhood cold, the house's renovation history, Eleanor's mother's decline) and one brief prolepsis about Louis's old age. These shifts are gradual and marked by transitional phrasing rather than sharp, disorienting jumps, so the disruption is mild rather than pronounced (not 1, and not 3 or higher)."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

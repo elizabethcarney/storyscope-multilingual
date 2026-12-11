@@ -1,0 +1,96 @@
+{
+  "story_title": "ಸತ್ತವರ ಬಳಿಯ ಒಬ್ಬ ವೀಕ್ಷಕ",
+  "prompt_id": 1104,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays third-person and does not directly address the reader or audience with any 'you' or equivalent address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about Jaret trapped alone in a dark room, but it does not require direct address to the reader. So the absence of fourth-wall breaking is a stylistic choice by the writer, not something explicitly demanded by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is dominated by one main survival/fear challenge, with only a small secondary thread about Daniel and Marcus's motives and the later police investigation. These secondary elements support the central plot but do not develop into multiple substantial interwoven arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on one enclosed-horror scenario and does not ask for subplots. The story's minor secondary threads about other characters and later investigation are additions beyond the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Jaret is portrayed largely as rational and ultimately learns humility, but he is not framed as a wholly heroic figure or a tragic-flawed antihero. The story’s ultimate stance is mixed: it validates his caution while emphasizing his error, and the surrounding situation involves deception and wrongdoing by others rather than a simple moral judgment of the protagonist.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a psychological horror story about Jaret's fear and endurance, but it does not dictate a moral stance toward him. An ambivalent or morally mixed evaluation is therefore not directly supplied by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully moves between a small number of distinct places: the bar in San Francisco where the wager is made, the Castro neighborhood/street outside the house, and the third-floor room inside the abandoned residence. These are more than one locale but not many regions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly fixes the central setting as a deserted San Francisco residence and a dim room within it. That supports at least one main locale, but not necessarily the extra locations the story uses, such as a bar or street outside."
+    },
+    "PER_DIA_001": {
+      "value": 5,
+      "reasoning": "The story contains extensive quoted speech throughout the setup and many suspense beats, with dialogue used repeatedly to drive the plot and reveal information. Although there is substantial narration, the quoted exchanges are frequent and often carry the scene, especially in the opening and climax.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require heavy dialogue or specify any dialogue proportion. The story's frequent quoted exchanges are an authorial choice rather than a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a small number of explicit external references, mainly to psychological concepts and one named research figure (Elizabeth Loftus), plus a few cultural/urban references like San Francisco and the Castro district. These allusions are present but do not dominate the prose or structure, so the texture is only lightly allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mentions San Francisco and a specific setting, but it does not require explicit allusions to external texts, myths, history, brands, or cultural artifacts. Any such references are optional stylistic additions."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story conveys emotion mainly through actions, physical reactions, and observable cues—such as trembling hands, held breath, sweating, sighs, and cautious movements—rather than direct labels or elaborate bodily metaphors. While some internal thoughts name emotions like fear, the dominant storytelling method is behavioral and action-based.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore Jaret's mounting psychological anguish and the breakdown of his resolve, but it does not specify that emotions must be conveyed mainly through behavior rather than direct labels or metaphors. That mode of expression is a writing choice."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The story repeatedly jumps forward in hourly segments, marking clear temporal leaps across the night (1:17, 1:32, 2:08, 3:45, 4:30, 5:12, 6:30). These shifts are frequent and noticeably structured, but they remain within a single night and mostly preserve linear progression rather than employing very abrupt multi-era fragmentation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a single night of worsening fear in the locked room, but it does not explicitly require hourly time stamps or repeated chronological jumps. The segmented time progression is an added structural device."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 0,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

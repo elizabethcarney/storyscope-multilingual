@@ -1,0 +1,96 @@
+{
+  "story_title": "多愁善感却真实",
+  "prompt_id": 1068,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage includes multiple explicit external references that shape its texture: named works by Jean Rhys, Robert Louis Stevenson, and Mary Oliver, plus references to The Times, Cornwall/Penzance, and literary quotation. These allusions are frequent and meaningful, though the story remains primarily original rather than dependent on them.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a short story about Mrs. Combe, Rags, Cornwall, and the emotional relationship between them, but it does not ask for literary, historical, or brand allusions. Any references to other texts or cultural artifacts would be the writer's own embellishment rather than something required by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated in descriptive prose with only occasional direct speech in short exchanges between Margaret and Freddie, plus a few brief lines from the dog-related interactions. Dialogue is present but clearly secondary to narration and interior reflection.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires a story about the characters and their emotional journey, but it does not specify how much dialogue to use. A mostly narrated, lightly dialogic style is a choice made beyond the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is retrospective and third-person, and no narrator or character directly addresses the reader/audience as 'you' or otherwise speaks to them as such. The closest moments are character-to-character dialogue and a closing diary entry, but neither is direct address to the external reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt simply requests a short story; it does not call for direct address to the reader or any metafictional narration. So the absence of fourth-wall breaking is not directly caused by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully occupies a small set of connected places: the Cornwall vacation villa in Lafels/Rafels and its garden/terrace, the village of Penzance, and later the couple's London home. These are distinct locales, but they are all within a single country/region and do not expand into many separate settings.",
+      "prompt_driven": true,
+      "prompt_basis": "其中康伯太太在康沃尔的拉菲尔度假时，遇到了那只古怪的流浪狗拉格斯",
+      "prompt_reasoning": "True. The prompt explicitly fixes the setting in Cornwall at Lafels and includes the husband and dog encounter there, which naturally constrains the story to a small number of connected places. The limited locale scope follows from the specified vacation setting and associated spaces."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is structurally centered on one main arc: Margaret’s emotional awakening and marital self-recognition, with only a small secondary thread involving the repeated appearances of the dog Rags. There are no multiple independent plotlines or ensemble arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies one main emotional arc centered on Mrs. Combe and Rags, but it does not require any secondary subplot. A story with one or two minor side threads is a writerly choice, not an explicit prompt requirement."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not present Margaret as purely heroic or antiheroic; instead it treats her with sympathy while acknowledging her passivity, evasions, and delayed confrontation with her marriage. The ending is hopeful and self-aware, but morally complex rather than strongly affirmative or critical.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a nuanced emotional journey and a silent rebellion, but it does not dictate an ultimately ambivalent or morally mixed stance toward Mrs. Combe. That evaluative framing is interpretive rather than directly specified."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly proceeds linearly day by day, but it repeatedly inserts retrospective summaries and memory-based flashbacks (e.g., their marriage history, first meeting, earlier life episodes). These temporal shifts are noticeable and recurring, but they are not so frequent or abrupt that they dominate the story or make chronology hard to follow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires a short story about a vacation encounter and an emotional transformation, but it does not demand retrospective jumps, flashbacks, or disrupted chronology. Temporal discontinuity is a stylistic choice beyond the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story conveys emotion mostly through what characters do, how they move, pause, avoid, or touch rather than through direct emotional labels. Margaret's loneliness, relief, and awakening are shown via actions and physical reactions; the dog's calm is shown through posture and behavior.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for Margaret's emotional journey and her dog's companionship, but it does not specify that emotions must be conveyed mainly through action and bodily cues rather than direct emotional labels. That mode of expression is not directly mandated."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

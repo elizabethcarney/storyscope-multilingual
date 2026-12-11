@@ -1,0 +1,67 @@
+{
+  "story_title": "Tips",
+  "prompt_id": 1374,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in several exchanges (Mindal's phone calls, L's brief instructions, the Arlo/kale recollection, the Laos postcard anecdote), but these are short and scattered. Most of the text is interior reflection, description of the commute and office, and summary of the eight months, so narration clearly outweighs dialogue. That rules out the balanced (3) and dialogue-frequent (4 or 5) options, and the story is not almost dialogue-free (1)."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has few explicit allusions to external texts, myths, history, brands, or cultural artifacts. Its references are mostly real places (Finsbury Park, Holborn, Dalston, Flagstaff, Baja California Sur, Chiang Mai) that set scene rather than allude to anything. The cultural touchpoints are sparse and minor: the mescaline and microdosing trend, a Buddhist monastery, and a faint nod to the 'following the signal' idea. Nothing is a dense, shaping allusive texture, and the passage is not dominated by outside references, so the score sits at the 'one or two minor allusions' level rather than 'several' or higher."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Several substantive threads run alongside the main line: Arlo's disappearance and the camming past, Mindal's pull toward the Baja retreat, L's recorded error and her story of the young man who left and later made partner, and the Hendricks and Marchetti cases that mirror the protagonist's inner state. These threads interweave through the commute, the office, and the phone calls rather than serving as one or two minor asides."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither celebrates nor condemns the protagonist's choices. The camming work is presented with both its money and its hollowness, and the narrator's ending is deliberately undecided: they neither book the flight nor delete Mindal's number. The closing line calls this 'the closest thing I had to' a decision, which holds the protagonist's moral position open rather than resolving it in favour of heroism, tragic flaw, or subversion."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The narrator's physical life stays within London: Finsbury Park platform, the Holborn office, the Dalston flat where the camming happened, the train, and the narrator's home. These are several distinct locales, but they form one region. Arizona, Baja California Sur, Laos, Singapore, and Wiltshire appear only as remote references, photographs, or hypotheticals, and the narrator never inhabits them, so the story does not meaningfully span multiple regions."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator never addresses the reader or an audience as such. The second-person 'you' appears only in generic constructions ('you pressed play', 'you typed what it told you', 'the feeling of remembering a piece of furniture you'd lived with'), which describe typical experience rather than calling out to a reader. Mindal's texts and speech are addressed to the narrator, not to an audience. Nothing like 'dear reader' or a narrator aware of being read appears, so 'yes' and 'direct address present' do not fit. Note that the format rules specify yes/no for binary features, but this feature's allowed values are the three listed strings, so I used the listed value 'no direct address'."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story moves between a linear present-day workday (commute, transcription, the 4:15 conversation with L, the train home) and recurring analepses: the eight months at Dalston, Mindal's early job and sex-work ideas, Arlo's February mescaline episode, and Arlo's disappearance. These shifts recur in nearly every section, so the frequency is moderate to high. However, the transitions are smoothed by pluperfect and reflective framing ('had been,' 'which had seemed, at the time'), and the sequence of events is clear, so the disruption is not sharp. This places it at the middle of the scale rather than at the fragmented or highly disruptive end."
+    },
+    "AGENT_EMO_009": {
+      "value": "consistently_ambiguous_or_suppressed",
+      "reasoning": "The narrator rarely names feelings outright. Emotion surfaces through hedged, deliberately unresolved statements ('I had not been bored, exactly. I had been—unmoored'), through withheld responses ('neither typing nor not typing'), and through a closing ambivalence ('not the same as a decision, but... the closest thing I had to one'). Explicit labels are scarce, and while the story uses metaphor ('like a low current', 'like remembering a piece of furniture'), those figures usually serve to circle an unnamed feeling rather than to render a sensation in the body. Behavioral cues (pressing play, putting the phone face-down) carry some emotional weight, but they mostly reinforce the suppression rather than define the dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

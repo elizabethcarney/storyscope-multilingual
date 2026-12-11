@@ -1,0 +1,96 @@
+{
+  "story_title": "灵魂的滋养",
+  "prompt_id": 3142,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and does not directly address the reader or audience with second-person calls or asides.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the main character, setting, and required events, but it does not ask for direct address to the reader or audience. A third-person narration with no fourth-wall breaking is therefore a storytelling choice rather than something the prompt directly requires."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a small number of explicit cultural and historical references (e.g., Hennessy, Louis Armstrong, Pontiacs, the Vietnam War, New Orleans), but they function mainly as local-color detail rather than a dense allusive network.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names a Louisiana small town, a priest, a drunk-driving incident, a stolen car, and a patrolman, but it does not require the use of external cultural or historical references. Any density of allusions would come from the writer's local-color choices, not from the prompt itself."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial narration and descriptive passage, but dialogue appears regularly throughout key scenes (the phone call, confession-related conversations, police questioning, and the final reflective exchanges). It is not dialogue-heavy enough to dominate, nor sparse enough to be rare.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story following events and moral dilemmas, but it does not specify how much of the story should be dialogue versus narration. The balance of quoted speech is therefore not directly determined by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of recurring places: the Saint Antoine rectory/parish house, the church and confession booth, the Arsenault home, and Highway 82 with the abandoned blue Pontiac. New Orleans and Baton Rouge matter as reference points, but the narrative’s lived action stays concentrated in a few local locales rather than spanning many regions.",
+      "prompt_driven": true,
+      "prompt_basis": "置身于路易斯安那州一个小镇，经历一连串不断升级的道德困境。列代神父在赶去为克莱德·阿森诺临终傅油的途中发生醉驾事故后，发现自己被卷入一个关于一辆被盗汽车的秘密之中，而这个秘密是他在告解中得知的。请展现他如何被迫去做一件“好事”，结果却最终导致当众受辱，并迫使他重新审视自己对信仰、职责和真正赦免的理解，尤其是在维克·加拉福拉巡警介入之后。",
+      "prompt_reasoning": "The prompt fixes a small-town Louisiana setting and explicitly mentions a few key places and scenes: the priest's trip to the dying man, the drunk-driving accident, the stolen car, and the patrolman. That naturally constrains the story to a small set of locales, making the limited location variety prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are mostly shown through what characters do, gesture, posture, silence, and concrete actions (e.g., pauses, crying, looking away, kneeling,握手), rather than direct emotion labels or abstract metaphors.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires moral dilemmas, humiliation, and reconsideration of faith and duty, but it does not dictate that emotions be conveyed primarily through action and gesture rather than explicit labels. That mode of emotional expression is a stylistic choice beyond the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative has one dominant main arc (the confession, disclosure dilemma, and community fallout) plus a small number of supporting secondary arcs, mainly the stolen car investigation and the related family revelations. These interweave with the central plot but do not form a full ensemble of multiple major subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "列代神父在赶去为克莱德·阿森诺临终傅油的途中发生醉驾事故后，发现自己被卷入一个关于一辆被盗汽车的秘密之中，而这个秘密是他在告解中得知的。请展现他如何被迫去做一件“好事”，结果却最终导致当众受辱，并迫使他重新审视自己对信仰、职责和真正赦免的理解，尤其是在维克·加拉福拉巡警介入之后。",
+      "prompt_reasoning": "The prompt clearly requires several story elements beyond the core arc: the dying man Clyde Arsenault, the drunk-driving accident, the stolen car secret from confession, the forced 'good deed,' public humiliation, and the intervention of Patrolman Vic Gallafora. Those required elements naturally support at least a small number of secondary arcs or supporting strands, so the presence of minor subplots is prompt-driven."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The story treats Father Leday as morally earnest but flawed: he acts from compassion and a desire for justice, yet he likely breaches the boundary of confession secrecy. The ending refuses a purely heroic or purely tragic judgment, instead holding his conduct as both understandable and ethically compromised.",
+      "prompt_driven": true,
+      "prompt_basis": "经历一连串不断升级的道德困境……请展现他如何被迫去做一件“好事”，结果却最终导致当众受辱，并迫使他重新审视自己对信仰、职责和真正赦免的理解",
+      "prompt_reasoning": "The prompt explicitly asks for a story in which the priest is forced into a morally difficult chain of choices and is made to rethink his understanding of faith, duty, and forgiveness. That setup strongly supports an ambivalent or morally mixed evaluation of the protagonist rather than a straightforward heroic or villainous one."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across multiple time layers: present action, flashbacks to 25 and 31 years earlier, next-day and later developments, and an epilogue-like set of future outcomes. These shifts are frequent and clearly disruptive to linear chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story about a sequence of escalating dilemmas, but it does not require flashbacks, jumps in time, or a non-linear structure. Temporal discontinuity is therefore a matter of the writer's chosen form, not a direct consequence of the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

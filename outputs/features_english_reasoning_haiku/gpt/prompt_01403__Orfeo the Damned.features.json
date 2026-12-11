@@ -1,0 +1,67 @@
+{
+  "story_title": "Orfeo the Damned",
+  "prompt_id": 1403,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears throughout, in the bookstore exchange with Danai, the kitchen and couch scenes with Jake, and the Ravisher's dialogues. Still, most of the text is long descriptive and interior narration, such as the opening dust passages, the torture and apparatus sequences, and the chamber descriptions. Dialogue is present but sparse relative to narration, so option 2 fits better than the balanced option 3, which would require dialogue to be a comparable share of the text."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in close third person on Lindsay and never addresses the reader ('you' is only used by characters, like Danai and the Ravisher, speaking to Lindsay). The Ravisher's generalizations ('You humans fear excess...') are spoken within the diegesis to Lindsay, not to an audience outside the story. The story has no authorial asides, frame, or reader-directed passages. The allowed values listed ('no direct address', 'direct address present') differ from the binary format rule, so I answered with the required 'yes' or 'no'; the story clearly falls on the no-address side under either wording."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the beige apartment (the home base, returned to at the end), the medical billing office, the secondhand bookshop where the box is received, and the Cenobites' otherworldly realm, which contains many chambers but reads as one dimension. The bus is only a transitional space. Because these are roughly four core locales, all within one city and none across regions or worlds, the best fit is two to four locales rather than many locales within one region or a multiworld structure."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line follows Lindsay's encounter with the box and the Cenobites. Her marriage to Jake runs alongside it as a secondary thread, developed through the opening, the dinner scenes, and the closing 'we need to talk.' Her office job and Jake's clients are brief background details rather than developed arcs. That makes one or two minor subplots more accurate than multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathizes with Lindsay's suffocating self-erasure and her awakening to desire, and it ends on her choosing honesty. It does not punish her, and her revelation is framed as liberating. However, the story also presents her embrace of extremity as dangerous and morally unsettling, with the Cenobites' sadism and her arousal in torment left unresolved. Her transformation is neither clearly heroic nor clearly a tragic flaw, so the stance is mixed."
+    },
+    "STY_ALL_017": {
+      "value": 5,
+      "reasoning": "The story's central premise, its puzzle box, Cenobites, sadomasochistic 'revelation,' and the 'Ravisher' figure, is a direct homage to Clive Barker's Hellraiser. Recognizing the work depends on those external references, which shape the whole narrative. Other allusions appear too, such as 'Brita' filters, Thai food, baseball, fantasy football, and the 'Lament'-style box, though the brand and cultural references are sparse. Because the passage relies so heavily on an external text rather than merely referencing it, a 5 fits better than a 4."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly rendered through the body and figurative language: 'her heartbeat behaving badly,' 'all the muscles in her shoulders pull tight,' 'her knees failed her,' 'skin prickled,' 'a pulse of unease moved through her,' and the recurring beige-dust and 'settled for a permanent surrender' imagery that carries Lindsay's numbness. Explicit labels such as 'She hated it. She feared it.' appear only occasionally, so they are not the dominant mode. Behavioral cues are present but are usually paired with bodily or metaphoric description, and the emotions are not kept consistently ambiguous or suppressed, since the narration openly tracks Lindsay's shifting states."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main narrative proceeds almost entirely in chronological order: Thursday's encounter, the bus ride, Friday, Saturday's opening of the box, and the return to the apartment that evening. Disruptions are infrequent and mild. The opening paragraphs summarize Lindsay's past in general terms, and brief flashback visions occur during the torture sequence (Lindsay at twelve, nineteen, and in a bridal store). The Cenobite realm distorts subjective time (\"Time ceased to be measurable\"), but it is framed as a continuous sequence and does not fragment the story's order. The disruption is real but restrained, so a 2 fits better than a 3."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

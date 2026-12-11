@@ -1,0 +1,67 @@
+{
+  "story_title": "命运",
+  "prompt_id": 1080,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator never addresses an external reader or audience. The second-person 你 appears only inside dialogue, aimed at characters such as 奶奶, 唐, and 陈医生. Generalising reflections like '语言真是太会替人开脱了' are aphoristic statements, not appeals to a reader, so the story keeps its fictional frame closed."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Several scenes are dialogue-driven: the doctor consultation, the kitchen exchange with the grandmother, the dinner argument with Tang, and the late-night talk on the steps. Long stretches of narration also carry the story: the house's history, the grandfather's backstory, the reflective passages on 'replacement' and loss, the diary excerpts, and the sensory description of the device's activation. Dialogue is frequent but not dominant, and it is interleaved with substantial narrative exposition, so the balanced option fits better than either the frequent-dialogue or the narration-heavy option."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of physical places: the family home and courtyard with the hut (the main setting), the 映居 facility visited for a tour, and the doctor's office. The virtual bookstore and the glimpsed 'other side' are not physically inhabited, and the seaside and playground appear only as memories. That makes roughly three real locales, which fits two to four better than a single primary location or a many-locale regional spread."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains very few explicit allusions to external texts, myths, history, brands, or named cultural artifacts. The closest are the faint mythic echo of a face that 'laughed like it had just stolen the sun' and the everyday cultural objects (a enamel basin, a carousel, a film-like 'old film', a Hakubai-style 'sea photo' motif). Its science-fiction apparatus (穿梭机, 相位, VR, 全息) is generic genre vocabulary rather than specific references to particular works, so it does not shape the passage through allusion. That makes this one or two minor allusions, not several or a dense allusive texture."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on the narrator's decision about her grandmother's care and the device. Two secondary threads run alongside it: Tang's VR dependence and the strain it places on the marriage, and the grandfather's hidden journal, which deepens the backstory. Both are substantial, but they remain supporting threads rather than an ensemble of interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is neither clearly heroic nor clearly flawed. She rightly distrusts the comforting replica and the 'painless' language around it, and she reconnects with Tang. But she is also rigid and judgmental: she probes Tang's VR use in a way that provokes him, and she dismisses the grandmother's belief and the replica option with some self-righteousness. The story leaves her choices sincere yet partly compromised, so her stance is morally mixed rather than affirmative or condemnatory."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving from the decision to move the grandmother into the facility through a sequence of days to the grandmother's death and the final scene at the shed. It contains some embedded flashbacks (the grandfather's death, his fever anecdote, the childhood memories of the shed, the carousel memory), but these are clearly signposted by context and do not fragment the sequence. The opening line is a mild prolepsis, and the 'ending' returns to the opening setting, but the disruptions are infrequent and not sharply disorienting. This fits a low-to-moderate level of chronological disruption rather than a 3 or higher."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and figurative comparisons rather than labels. Examples include '\"以为\"两个字，像小石子一样硌在我舌根上', '我鼻子一酸', '我的呼吸停住了', '我替她拉被子的手停住', '耳膜里有压迫感', and '我在胸口合上一道铁闸'. Explicit emotion words such as '害怕' appear only occasionally, and the story does not rely mainly on pure action without interiority or on deliberate ambiguity."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

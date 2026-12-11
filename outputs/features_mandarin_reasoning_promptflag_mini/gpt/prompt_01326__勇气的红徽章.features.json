@@ -1,0 +1,96 @@
+{
+  "story_title": "勇气的红徽章",
+  "prompt_id": 1326,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear external allusions to specific texts, myths, history, brands, or cultural artifacts; it is largely self-contained and refers only to its own narrative world and a few generic war motifs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a Civil War story about Henry Fleming, Jim Conklin, battle, fear, and the \"red badge of courage,\" which strongly suggests some historical and literary allusion. However, the low allusion density value is not directly specified by the prompt; it only constrains topic and subject matter, not how many outside references the writer should include. So this value is not mainly a direct consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is overwhelmingly centered on Henry Fleming's main arc of fear, flight, shame, and his obsession with the red badge. There are only a couple of secondary threads, such as Jim Conklin's fate and Henry's brief interaction with the soldiers, but they function as supports to the main plot rather than fully developed interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "写一个短篇故事，跟随亨利·弗莱明——一位年轻的联邦军士兵——他把战场上的荣光理想化，却在美国内战混乱的首次交火中直面自己压倒性的恐惧。描写他如何在逃离的羞耻中苦苦挣扎，目睹死亡的残酷现实，包括吉姆·康克林的死去，并在战场的硝烟与喧嚣中，纠结于怯懦与对一枚“勇气的红徽章”的绝望渴望这两种相互冲突的情绪。",
+      "prompt_reasoning": "The prompt centers on one main arc: Henry Fleming's fear, flight, shame, and desire for the red badge, plus required event beats like Jim Conklin's death. It does not ask for multiple subplots, so a story with only one or two minor secondary threads follows directly from the prompt's focus."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The story does not present Henry as a straightforward hero or a purely flawed antihero. It treats him with sympathy for his fear and psychological turmoil, while also emphasizing his cowardice and self-deception, ultimately leaving the moral judgment mixed rather than fully affirmative or purely critical.",
+      "prompt_driven": true,
+      "prompt_basis": "他把战场上的荣光理想化，却在美国内战混乱的首次交火中直面自己压倒性的恐惧。描写他如何在逃离的羞耻中苦苦挣扎，目睹死亡的残酷现实，包括吉姆·康克林的死去，并在战场的硝烟与喧嚣中，纠结于怯懦与对一枚“勇气的红徽章”的绝望渴望这两种相互冲突的情绪。",
+      "prompt_reasoning": "The prompt explicitly asks for Henry's fear, shame, cowardice, and conflicting longing for courage, which naturally leads to a mixed moral treatment rather than simple heroization or condemnation. The ambivalent stance is therefore a direct consequence of the prompted characterization."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully moves through a small set of places: the campsite/campfire area, the marching route through woods and muddy roads, the battlefield edge/forest line, and the open grassland where Jim dies. These are distinct but limited locales, not many regional settings or multiple worlds.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the key settings: the battlefield, the first clash, smoke and noise of war, and Jim Conklin's death in the battle scene. That supports a limited set of locales, but it does not explicitly require exactly two to four distinct places. The limited locale scope is mostly a natural outcome of the requested short battle-focused story rather than a directly specified structural constraint."
+    },
+    "PER_DIA_001": {
+      "value": 5,
+      "reasoning": "The text is overwhelmingly narration and description, with only a small amount of quoted dialogue between Henry and Jim. Direct speech appears, but it is brief and sparse compared with the long narrative passages.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for dialogue-heavy scenes or any specific amount of direct speech. It focuses on Henry's internal fear, shame, and battle experience, which makes narration prominent, but the very low proportion of dialogue is a stylistic choice not directly required by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narration directly addresses the audience with phrases like '如果你愿意' and '我下一条就直接开始写', explicitly speaking to the reader as a conversational addressee.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt is written as an instruction to the writer, not as part of the story, and it does not require the resulting story to address the reader directly. Any fourth-wall breaking would be the writer's choice, not something the prompt supplies."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story directly names emotions such as shame, fear, anxiety, anger, pride, and desire, and it does so explicitly rather than mostly implying them through actions or bodily sensations.",
+      "prompt_driven": true,
+      "prompt_basis": "他把战场上的荣光理想化，却在美国内战混乱的首次交火中直面自己压倒性的恐惧。描写他如何在逃离的羞耻中苦苦挣扎，目睹死亡的残酷现实，包括吉姆·康克林的死去，并在战场的硝烟与喧嚣中，纠结于怯懦与对一枚“勇气的红徽章”的绝望渴望这两种相互冲突的情绪。",
+      "prompt_reasoning": "The prompt explicitly names several emotions that must be depicted: fear, shame, cowardice, and desperate desire for the red badge. That makes explicit emotional labeling a direct outcome of the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative includes a few substantial time shifts and zooms: it moves from a framing meta-introduction to the main story, then through earlier memories/anticipations, the sequence of battle, retreat, Jim's death, and aftermath. These shifts are noticeable and disruptive to straight chronology, but the overall structure still largely follows a linear wartime sequence rather than frequent, sharp flashbacks throughout.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires a sequence that includes Henry's idealization, the first battle, his flight, Jim Conklin's death, and his later emotional struggle. That naturally produces a mostly linear wartime sequence, but it does not explicitly require any particular amount of temporal disruption or framing flashbacks. So the specific degree of discontinuity is not directly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

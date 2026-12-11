@@ -1,0 +1,96 @@
+{
+  "story_title": "第二次着陆",
+  "prompt_id": 1100,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains frequent quoted dialogue throughout major scenes, but it is also heavily interwoven with extended narration, description, and interior reflection. Neither dialogue nor narration clearly dominates overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story about an expedition with discovery, pursuit, and revelation, but it does not require any particular balance of quoted speech versus narration. Dialogue frequency is a stylistic choice beyond the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration addresses characters and the reader indirectly through the story world, but there is no direct second-person address to the reader or audience such as 'you' in a meta-narrative sense.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or any fourth-wall breaking. The story can be written entirely within the fictional world without addressing the audience."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit cultural and literary references, especially Greco-mythic names like Helios and Aspasia, plus historical/scientific allusions such as the Rosetta Stone, the digital dark age, and references to archives and diplomacy. However, these allusions support the setting rather than dominate the passage, so the texture is allusive but not heavily dependent on external references.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt itself explicitly supplies culturally and historically loaded names and references, especially the paired planets '塔拉西娅-阿斯帕西娅' and the named figure '布雷特·卡斯泰尔斯', plus the ancient ruins and '远古敌人' framing, which make allusive texture likely. However, the specific density of external allusions is not required by the prompt, so the assigned level is not directly determined by it."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative makes several sharp temporal jumps: it repeatedly shifts from the present expedition to events thousands of years earlier, to the pre-war past, to the three-day underground stay, to later retrospective summaries and an epilogue. These jumps are frequent and sometimes substantial, though the story still maintains a mostly ordered investigative backbone rather than a highly fragmented chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires a story set in ancient ruins, with a present-day expedition discovering a photo and then uncovering a much older truth about the planets' violent history. That necessarily encourages shifts between present action and past history, but the prompt does not specify multiple sharp chronological jumps or the exact narrative structure. The value depends on the writer's handling."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story meaningfully moves through several distinct locales, but all within one connected system/region: the spaceship, Taracia’s surface and ruined city, the interior star-chart building, Aspasia’s orbit and surface, the landing plain, river area, canyon, underground city, trap corridor, and core chamber. These are more than a few rooms, but they are still concentrated within the Taracia-Aspasia dual-planet system rather than spanning multiple regions or worlds.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly mandates several locations within the Taracia-Aspasia system: '塔拉西娅上、千年以前的废墟中' and the twin world '阿斯帕西娅', plus pursuit through traps and aerial hunter fleets. Still, the exact count and distribution of locales are a writerly choice rather than something explicitly fixed by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The plot contains several substantial interwoven arcs: the investigation of the dead world of Tarasia, the discovery and approach to the surviving civilization on Aspasia, the mystery of the girl Tariya and her photo, the decoding of the language and history, and the broader revelation about external actors causing the war. These are not merely minor side threads; they all develop and converge on the central narrative.",
+      "prompt_driven": true,
+      "prompt_basis": "在据称已经死亡的行星塔拉西娅上、千年以前的废墟中，发现了一张看似人类女孩的照片，却随后发现它的双生世界阿斯帕西娅栖息着一个充满敌意、技术落后的种族，他们把他的团队误认为自己的远古敌人，迫使他们一边躲避致命的原子陷阱和不懈追踪的飞艇猎队，一边努力面对关于那个女孩以及这颗行星暴力历史的不可思议真相",
+      "prompt_reasoning": "The prompt explicitly contains multiple substantive narrative threads: the expedition, the photograph of the girl, the hostile species on Aspasia, the mistaken identity as ancient enemies, the lethal traps and aerial pursuit, and the uncovering of the girl's and planets' history. This directly implies multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats Bret as a thoughtful, morally serious protagonist whose curiosity, empathy, and persistence lead to understanding and reconciliation. Although he makes mistakes and faces danger, the story frames his choices positively and ends by endorsing his quest for truth and connection rather than condemning him.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers Bret as the protagonist and frames him as an explorer uncovering truth amid danger, but it does not prescribe whether the story should present him as heroic, flawed, tragic, or morally mixed. The affirmative stance is a result of the writer's interpretation, not a direct requirement of the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently states emotions directly, such as characters being described as shocked, saddened, hesitant, excited, or relieved, rather than relying mainly on body sensations or purely ambiguous cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a perilous investigative adventure, but it does not specify how emotions must be conveyed. Whether feelings are labeled directly or shown indirectly is a stylistic decision beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

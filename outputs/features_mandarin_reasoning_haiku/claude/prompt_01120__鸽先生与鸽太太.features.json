@@ -1,0 +1,67 @@
+{
+  "story_title": "鸽先生与鸽太太",
+  "prompt_id": 1120,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue carries much of the central courtyard scene, with exchanges between Reginald and Annie running in rapid succession. However, large stretches are interior reflection and descriptive narration: the opening on the light and the tea, the description of the cottage and the pigeons, the paragraphs on Reginald's feelings, and the closing night-time reflection. Dialogue is substantial but does not dominate, and it is not rare, so the balanced option fits better than 'frequent with narrative linking' or 'dialogue dominates'."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story's allusive texture is light. It names a few cultural artifacts, such as 伯爵茶 (Earl Grey tea) and 消化饼干 (digestive biscuits), plus place references like Oxford, Bombay/Mumbai, and England. None of these reference external texts, myths, or history in a way that shapes the passage. The narrative relies on its own imagery (the pigeons, the light, the roses) rather than on external reference, so the density sits at one or two minor allusions rather than several or a dense allusive texture."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in close third person on Reginald and never addresses an implied reader. The only second-person address, \"你明白我的意思吗？\", is Annie speaking to Reginald inside the scene, not to the audience. \"（全文完）\" is a conventional end marker, not an address to the reader. The story therefore has no direct address, which corresponds to the \"no direct address\" option. The feature is marked binary, so I used \"no\" rather than the three-way label."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct locales: Reginald's kitchen at the opening, the lane and woodland path he rides, Anne's garden and house on the edge of Oxford where most of the action takes place, and the hotel room where he lies awake at night. These are few, specific, and concrete, all within England. Mumbai is named as the destination but never inhabited, so it does not count. The story is not spread across many locations within a region, nor across multiple regions or worlds."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows one intimate thread: Reginald's confession to Annie and his departure. The pigeons recur and echo the central relationship, but they function as a symbolic motif rather than an independent arc with their own development and resolution. No separate storyline interweaves with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Reginald sympathetically and ends by framing his departure as an honest answer. However, it also shows him as evasive and self-deprecating: he calls himself wholly unworthy, rehearses his confession, avoids Annie's question about what she has waited for, and flees by bicycle. Annie's diagnosis that he is running from himself is never fully refuted, so the stance is mixed rather than heroic, tragic, or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story runs almost entirely in chronological order within a single day, from the morning light through the afternoon visit to the night at the inn. Its only temporal departures are brief, smoothly integrated backward glances: the phone call three weeks earlier, the three years of acquaintance, and the memory of the first visit. The departure from the present is occasional and gentle, and none of the jumps break the sequence of events. That places it at the low end of the scale, above the minimum only because of these recurring memory digressions."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensations and figurative comparisons. Reginald's feelings appear as physical responses: 'something in his throat tightening' (喉咙里有什么东西在发紧), and Anne's gaze pressing on his chest as 'a place squeezed lightly' (胸口像是被人轻轻地拧了一下). Emotional states are often rendered through similes and metaphors, such as the tea 'like amber of an old era', the unpacked suitcase 'like luggage packed but with nowhere to put it', and the laughter as 'a comma' rather than an ending. Explicit labels do appear ('他愣住了', '他爱她'), and the emotions are often ambiguous, but neither is the dominant mode. Behavioral cues such as pauses and not looking back are present but are usually paired with bodily or figurative description, so they do not stand alone."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

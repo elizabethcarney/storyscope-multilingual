@@ -1,0 +1,67 @@
+{
+  "story_title": "命运",
+  "prompt_id": 1080,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is told in first person and never addresses the reader or an audience as such. Second-person 你 appears only in dialogue aimed at characters (the grandmother's '你们年轻人不信这个', Tang's '你得先问她') or in generic statements ('但你不仔细看的话，它很好'). None of these speaks to the reader directly, so 'no direct address' fits better than either 'yes' or 'direct address present'."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Direct speech appears throughout, including the phone calls, the exchanges with Tang, the orchard conversation with grandmother, the dinner scene, and the late-night talk. However, large stretches are given to interior reflection and descriptive narration, such as the doctor's call summarized in indirect speech, the showroom tour, the reflective passages in sections six, nine, and ten, and the closing description. Dialogue is substantial but does not dominate, so a balanced mix fits better than 'frequent with some narrative linking.'"
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story makes few explicit allusions to external texts, myths, history, brands, or cultural artifacts. It has only minor historical markers, such as the 1980s housing estate and the 1970s-80s county town with its supply cooperative and barber shops. The 'shuttle machine' (穿梭机) evokes time-travel fiction only faintly, and the grandfather's moon-as-window poem is internal to the story. Nothing shapes the passage the way a dense allusive texture would, so the rating sits at one or two minor allusions rather than several."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves among several physical locales: the narrator's home, the grandmother's suburban two-story house and courtyard, the Chenxi care center, the rural road past farmland, and the North Hill cemetery mentioned in passing. These all sit within one city and its outskirts, so the story is not confined to a single locale (option 1) and does not span multiple regions. The VR town Yonghe and the 'flying machine' are imaginative spaces rather than physical locales, which keeps the count from reaching option 4 or 5. Its more than four meaningful physical locales also rule out option 2."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The main plot (the grandmother's 'shuttle' and the decision about assisted living) is braided with several substantive secondary arcs: Tang's retreat into the VR world of Yonghe Town and his unresolved grief over his father, the narrator's strained marriage and fear of drifting apart, and the Chenxi care-facility option. These arcs develop across the story and converge in the final chapters (the visit to Yonghe Town, the grandmother's advice to 'go in and find him'). They are more than one or two minor threads, so 'one_or_two_minor_subplots' understates their weight."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator (Xiao Yun) is the protagonist and is treated sympathetically, but the narration does not present her as heroic. She repeatedly deflects, defers decisions, avoids direct confrontation with Tang, and hides behind questions. She also quietly considers the Chenxi facility, and her 'decision' is a tangle she cannot fully name. Yet she eventually admits her fear, enters Tang's world, and chooses presence and care over removal. The story validates her growth without idealizing her, so the stance is mixed rather than affirmative, tragic, or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological. It moves from a single Saturday to a second week, then a night at the grandmother's house, then a month later and late May. Each jump is clearly signposted ('第二周', '大约一个月以后', '五月末'). Backstory arrives through conversation (the grandmother's youth with Grandpa, Tang's father's death) rather than through fragmented flashbacks. The only forward leaps are the closing ones, which are marked and smooth. The disruption is low, though not zero, so a 2 fits better than a 1."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are rendered mainly through bodily sensations and figurative images: the narrator's 鼻酸 and 无法呼吸 after Grandma's remarks, tears falling unnoticed, and Grandma's 'good for a while' compared to a stone sinking into water, with the needle-prick metaphor for the narrator's fear. Behavioral cues such as silence, rubbing eyes, and lowering the head are frequent but usually serve as vehicles for these bodily or metaphorical registers. Explicit labels appear (不安, 心虚, 受伤) but are less dominant than the embodied rendering. Ambiguity and suppression are present but do not characterize the story's overall emotional mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

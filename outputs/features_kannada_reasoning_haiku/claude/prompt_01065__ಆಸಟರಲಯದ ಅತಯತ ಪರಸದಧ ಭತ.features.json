@@ -1,0 +1,67 @@
+{
+  "story_title": "ಆಸ್ಟ್ರೇಲಿಯಾದ ಅತ್ಯಂತ ಪ್ರಸಿದ್ಧ ಭೂತ",
+  "prompt_id": 1065,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to a 'you' outside the fiction. The only addressees are characters: Farley's lines to Constable Thomas and his speech to the children at the end, which are part of the story world. The story also never asks the reader to judge, imagine, or remember anything. The value list is inconsistent with the binary format rule, so I chose the 'no' option, 'no direct address', which matches the text."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in only a handful of places: Farley's aphorism, his single word 'Fred...', the constable's line, Farley's two-part reply to the police, and the closing monologue to the children. Most of the text is narrated description and action, so dialogue is sparse. It is not absent, though, which rules out option 1, and it never approaches the balance or dominance of options 3 to 5."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales (the village tavern, the road home, Farley's house, Fisher's farm and fence line, Fisher's locked house and stable, the police station, the Carramatta Creek bank beneath the banksia tree, and the later storytelling scene), but nearly all lie within Campbelltown and its surrounding countryside. Sydney appears only as a rumored destination, so the story does not inhabit multiple regions or countries."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has only a few explicit external references: the real places Campbelltown, Sydney, and Carramatta Creek, the Banksia tree, and the exclamation 'Swarga!' (heaven), plus the Kannada proverb about silver light and moonlight. None of these is a myth, literary text, or brand that shapes the narrative. The allusions are sparse and mostly serve the historical setting, which fits 'one or two minor allusions' better than 'several allusions but not dominant'."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is a tightly focused mystery with a single line of action: Farley sees the ghost, locates the body, and sees the killer arrested. The suspicion of neighbour Flannegan and the rumours about Fisher's debts or departure are part of the investigation's resolution rather than separate arcs with their own development. No secondary storylines interweave with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative presents Farley as a respected, rational man who overcomes his disbelief, acts on his conscience, and brings a murderer to justice. It frames his actions as seeking truth and justice, and his closing role as a storyteller of that truth reinforces a favourable evaluation. The story does not dwell on any flaw in his character or make him morally compromised, so 'ambivalent' or 'critical' values do not fit."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological: the night encounter, the next morning's decision, the afternoon discovery at the creek, and the weeks-long investigation follow in order. Disruptions are mild and conventional: a brief backstory about Fisher's month-long disappearance, a summarizing jump to 'the following weeks' for the investigation, and a closing jump to 'years later' with the children. These are clearly signposted and do not scramble the sequence, so the score is low rather than middle or high."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through bodily sensations and figurative images rather than labels. Farley's fear appears as trembling hands ('ಕೈಗಳು ನಡುಗುತ್ತಿದ್ದವು'), a breath that stays in his chest, steady legs, and a trembling voice. His relief is rendered as a 'light' heart and a 'strange peace' settling over him. The story does name some feelings (fear, certainty, peace), but these explicit words are less frequent than the physical and metaphorical renderings. Behavioral cues appear too, but they usually come with bodily detail. The emotions are neither suppressed nor ambiguous, since they are shown clearly through the body."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

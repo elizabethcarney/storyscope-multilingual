@@ -1,0 +1,67 @@
+{
+  "story_title": "Desperate Men",
+  "prompt_id": 1809,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears in several scenes (the tinaja argument, the seep confrontation, Rodelo and Isager's exchanges), but most of the text is long descriptive and expository narration, especially Parts Two, Six, Seven, and the Epilogue. Dialogue is well under half the text, so the balanced option fits poorly, and the story is not the near-total narration of option 1. Option 2 is the closest match."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story draws on real places and history (Yuma Territorial Prison, Prescott, Globe, Tucson, the Sea of Cortez, the 1887 and 1895 dates) and mentions Apache identity. These mostly work as setting and period detail rather than allusion to external texts or myths. The clearest explicit intertextual nods are the phrase 'confused the map for the territory,' which echoes a familiar epistemological idea, and perhaps the 'editor' metaphor. The passage has only a couple of minor allusions and none that shape its structure, so it does not reach the 'several allusions' level."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never turns to a 'you' who is the reader or audience. The second-person 'you' appears only in character dialogue aimed at fellow characters (Otteson telling Isager 'You'll die out here without me'; Rodelo telling Rydberg 'You're sweating too much'). The closing passages use generalized statements ('Some men discover...', 'All men discover they are smaller') and a generic third-person frame, not an address to the reader. The story keeps its frame closed and does not acknowledge a reader."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small number of distinct locales: the Yuma Territorial Prison and its immediate wall, the Sonoran Desert (the main setting for Parts Two through Eight, including tinajas, seeps, and dry washes), and the Sea of Cortez coast with the boat and cove. Prescott, Tucson, and Globe appear only as backstory, and Sonora is a destination never entered. Because the prison, desert, and shore are clearly different physical environments, the story exceeds a single location, but it never moves across multiple regions or countries, so the 'two to four locales' option fits better than 'many within one region' or 'multi-regional'."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story follows four men, and each has a distinct, interwoven arc. Otteson's authority erodes through the map and the arrangement, Isager moves from indifference to a forced humility, Rodelo's past at the seep and his revelation to the others run in parallel, and Rydberg's drift toward Rodelo and his death form their own thread. The arcs are braided together through the shared water and gold, so this is more than one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Otteson is the planner and the nominal lead, and the narrative criticizes his arrogance ('confused the map for the territory'). Yet he survives, takes the largest share, and is left 'already becoming the next version of himself' with no reckoning shown. Rodelo is admired but not idealized. Because the closing judgment is that all men are 'smaller' and the desert is impartial, the narrative neither condemns nor redeems its central figures, which fits a morally mixed stance better than heroic, tragic, or antiheroic framing."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main narrative moves forward in a clear day-by-day sequence (Parts Two through Nine count the days from the escape to the shore). Disruptions are mild and infrequent: an opening in medias res followed by brief backstory about Otteson's eleven-month plan, short recollections of Rodelo's childhood and youth, and a closing flash-forward to Rydberg's cairn. None of these jumps scrambles the chronology or makes the reader reconstruct the order of events, so the disruption is occasional rather than sharp or pervasive."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters' inner states are mostly conveyed through bodily sensation and figurative language rather than labels or pure action. Thirst, heat, and exhaustion are rendered physically (Rydberg's 'lips cracking,' 'face the color of old brick,' a body 'conducting a negotiation with itself'). Metaphors carry feeling, such as Rydberg's face 'like wax that hadn't fully set' and Isager's 'patience of a large animal.' Explicit labels appear only rarely ('a quiet, constant tension,' 'relief on his face'), and the story does not rely on ambiguity or suppression as its dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

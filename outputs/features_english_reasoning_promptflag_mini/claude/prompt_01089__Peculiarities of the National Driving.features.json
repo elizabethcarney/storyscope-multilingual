@@ -1,0 +1,96 @@
+{
+  "story_title": "Peculiarities of the National Driving",
+  "prompt_id": 1089,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and conversational, but it never directly addresses the reader or audience as 'you' in a rhetorical or apostrophic way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story in first person with an unnamed narrator, but it does not require any direct address to the reader. So the lack of fourth-wall breaking is not specifically dictated by the prompt; it is just a natural choice for the story form."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story includes frequent quoted exchanges between the narrator and her father, but these are interwoven with substantial narration, reflection, and descriptive passages. Dialogue is prominent but not dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about a family situation and driving lessons, which makes dialogue likely, but it does not specify how much dialogue versus narration there should be. The balance is therefore a writerly choice rather than a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of recurring places: the family home, the streets of Squirrel Hill (Forbes, Murray, Beacon, Shady, Hobart), Office Depot, and nearby neighborhood sites like the park, library, and school. These are distinct locales, but they all remain within one local region rather than expanding into many regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "on the familiar streets of Squirrel Hill, Pittsburgh",
+      "prompt_reasoning": "The prompt explicitly fixes the main setting to Squirrel Hill, Pittsburgh, and also names the familiar streets and places the story should use. That strongly drives a story centered on a small number of recurring local locales."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes a few cultural and institutional references such as Carnegie Mellon, Studio Ghibli, Giant Eagle, Starbucks, and Kansas/Wichita, but these are local or contextual rather than dense literary allusions. They support realism more than an allusive texture, so the density is minor to moderate rather than dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the setting and situation but does not ask for any particular cultural references, brands, or historical allusions. References like Office Depot or neighborhood institutions are plausible additions, but their density is not directly required by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the father's possible move to Wichita and the daughter's discovery of it. There are only minor secondary strands, such as the driving lessons and the family history of immigration, but they primarily support the central arc rather than form separate interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names a central plot about driving lessons, a possible move to Kansas, the father's job search, and the daughter's loyalty, but it does not explicitly require separate subplot structure. Any minor secondary arcs are an implementation choice around the main situation."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The story treats the father with sympathy and recognizes his sacrifice and constraints, but it also shows his controlling, emotionally withholding behavior and the daughter's unease. The ending does not fully vindicate or condemn him; it leaves him morally complex and the situation unresolved.",
+      "prompt_driven": true,
+      "prompt_basis": "her controlling immigrant father",
+      "prompt_reasoning": "The prompt portrays the father as controlling and emotionally complicated while also making him an immigrant parent under pressure. That setup invites a mixed moral treatment rather than a clearly heroic or villainous one, so the ambivalent stance is directly encouraged by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narration mostly follows a continuous present-day sequence of one day, but it includes several retrospective passages and a six-week backstory about the father's Office Depot visits. These jumps are noticeable yet not frequent or highly disruptive, so the temporal shifting is moderate rather than extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes a present-tense narrative situation with driving lessons and family anxiety, plus a hidden job search and possible move to Kansas, which can naturally require some backstory. However, it does not specify any time jumps or retrospective structure, so the degree of chronological discontinuity is not directly imposed."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story conveys emotions mostly through what characters do, say, and how they act in silence or routine (e.g., folded hands, pauses, checking mirrors, cutting cucumbers) rather than by explicitly naming feelings or relying heavily on bodily metaphors.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt emphasizes control, anxiety, loyalty, and independence, but it does not specify how emotions must be rendered. Whether the story uses actions, sensory metaphor, or explicit labels is a stylistic choice rather than something directly supplied by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

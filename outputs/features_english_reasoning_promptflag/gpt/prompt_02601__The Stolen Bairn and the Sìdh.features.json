@@ -1,0 +1,96 @@
+{
+  "story_title": "The Stolen Bairn and the Sìdh",
+  "prompt_id": 2601,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Most of the story is narrated action, description, and interior-oriented exposition, with several important but relatively brief stretches of quoted speech. Dialogue matters structurally, but it does not approach a balanced or dialogue-heavy distribution.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the story's premise, characters, and major quest actions, but it does not require a low-dialogue style or any particular dialogue-to-narration ratio. That proportion is a writing choice."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct locales within a broadly shared Scottish coastal region: the cliff path, blackthorn copse and mushroom ring, village, moor path, Iseabail’s bothan, northern islands/skerries, Bride Ruadh’s inland house, and the fairy hill/court beneath Beinn Nuala. This is more than two to four locales, but it does not span multiple real-world regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "After her child is taken from a cliffside path, she must journey far and create two unique and incomparable objects—a cloak of eiderdown and a harp of golden hair and bone—to bargain her way into the mystical Sìdhean and face the deceitful fairy king.",
+      "prompt_reasoning": "The prompt directly requires a journey across multiple places and entry into the Sìdhean, which supports a story inhabiting several distinct locales rather than a single setting. The assigned value follows from the mandated quest structure and specified locations, though not with exact numerical precision."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage repeatedly draws on identifiable cultural-folkloric material—especially Celtic fairy lore such as the Sìdh/Sìdhean, changeling motifs, Samhainn Eve, fairy rings, and Christian references like saints, ministers, and crossing oneself. These references significantly shape the story’s style and meaning, though the passage does not depend on a very dense network of many different external texts or brand/historical allusions.",
+      "prompt_driven": true,
+      "prompt_basis": "the powerful and ancient Sìdh. After her child is taken from a cliffside path, she must journey far and create two unique and incomparable objects—a cloak of eiderdown and a harp of golden hair and bone—to bargain her way into the mystical Sìdhean and face the deceitful fairy king. The story should explore the limits of a mother's resolve and the true price of her bairn's freedom against a magical, amoral race.",
+      "prompt_reasoning": "The prompt explicitly builds the story around culturally specific fairy lore terms and motifs such as the Sìdh and Sìdhean, so a substantial allusive texture to Celtic/Scottish folklore is directly supplied by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and does not speak to 'the reader' or 'audience,' nor do characters address an audience outside the story world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not instruct the writer to address the reader or to avoid doing so. Whether there is fourth-wall breaking is not determined by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is primarily a single rescue quest for Màiri to recover her stolen child. Secondary material exists, such as obtaining Bride Ruadh’s hair and the ordeal of giving her own rib for the harp, but these function as subordinate quest episodes rather than fully separate interwoven arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story about the lass, a determined young mother, who embarks on a relentless quest to reclaim her stolen bairn from the powerful and ancient Sìdh. After her child is taken from a cliffside path, she must journey far and create two unique and incomparable objects—a cloak of eiderdown and a harp of golden hair and bone—to bargain her way into the mystical Sìdhean and face the deceitful fairy king.",
+      "prompt_reasoning": "The prompt lays out one dominant central plot: a mother reclaiming her stolen child through a quest and bargain with the fairy king. It does not call for multiple ensemble arcs, so a main plot with at most minor subordinate episodes is mainly prompt-driven."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately frames Màiri as courageous, resourceful, and morally justified. Despite her harsh choices and suffering, the ending validates her determination and love, presenting her as a heroic mother rather than criticizing or undercutting her.",
+      "prompt_driven": true,
+      "prompt_basis": "the lass, a determined young mother, who embarks on a relentless quest to reclaim her stolen bairn from the powerful and ancient Sìdh. The story should explore the limits of a mother's resolve",
+      "prompt_reasoning": "The prompt frames the protagonist as a determined mother trying to reclaim her stolen child and asks the story to explore her resolve, which strongly cues a sympathetic, heroic treatment of her struggle."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration repeatedly names emotions directly—'grief,' 'despair,' 'fear,' 'yearning,' 'respect,' and 'relief'—rather than relying primarily on indirect cues or suppressed affect.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks the story to explore a mother's resolve and the price of freedom, but it does not require emotions to be conveyed through explicit labels rather than imagery, action, or ambiguity. That is a stylistic choice."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly told in chronological order, moving from the abduction through preparation and recovery. There are limited disruptions: brief backward references, mention of elapsed months, and non-linear statements about fairy time, but few sharp scene-level jumps that substantially disrupt chronology.",
+      "prompt_driven": true,
+      "prompt_basis": "After her child is taken from a cliffside path, she must journey far and create two unique and incomparable objects—a cloak of eiderdown and a harp of golden hair and bone—to bargain her way into the mystical Sìdhean and face the deceitful fairy king.",
+      "prompt_reasoning": "The prompt presents the story as a sequential quest with ordered events: child taken, journey, object creation, entry into Sìdhean, confrontation. This supports mostly chronological narration with limited discontinuity."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

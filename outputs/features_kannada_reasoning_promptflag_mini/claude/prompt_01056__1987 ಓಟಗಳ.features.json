@@ -1,0 +1,96 @@
+{
+  "story_title": "1987, ಓಟಗಳು",
+  "prompt_id": 1056,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of physical places: the family home in Oklahoma, the Okla racetrack complex, the drive/parking area around it, and the Texas home/bus station as return destination. These are distinct locales, but the narrative does not spread across many regions or countries in a way that would require a higher category.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly situates the story at a racetrack and also requires attention to David and Teresa, but it does not specify a small fixed set of extra locales like a family home, drive/parking area, or Texas return destination. Those locations are story-level choices rather than direct instructions from the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial direct speech throughout many scenes, but it is still anchored by continuous narration, interior observation, and description. Dialogue is frequent and important, yet it does not dominate to the point of minimizing exposition.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue the story should contain; it only requests a short story from Andrew's perspective about specific tensions and an ending action. The dialogue-heavy balance is a stylistic choice by the writer, not a direct requirement."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to the reader or audience directly; it stays within Andrew's perspective without addressing 'you' or an external audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story from Andrew's perspective, but it does not instruct the narrator to address the reader directly. So the absence of fourth-wall breaking is not something the prompt itself determines."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a few minor external references, mainly the setting-specific mention of New York and magazine modeling, plus a brief European/makeup/cultural detail. These allusions are present but not dense or structurally central to the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mentions only the racetrack setting, the characters, and the situation; it does not require any particular allusions to brands, myths, history, or external cultural artifacts. Any allusive density is a writerly choice beyond the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is primarily a single family relationship arc at the racetrack, with only a few minor secondary threads: the mother's absence/divorce background, the father's courtship of Teresa, and Andrew's internal coming-of-age observations. These weave into the main action but do not form multiple independent subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a main arc: Andrew watching David at the racetrack, with tension around Teresa and kharjūrs, ending in Andrew's quiet act of rebellion. It also hints at a few supporting elements like David's anxiety and the performative nature of the bond, but it does not explicitly prescribe one or two minor subplots. That structure is inferred rather than directly mandated."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats David with sympathy for his loneliness and earnestness, but also shows his performative behavior, insecurity, and emotional dependence on Teresa. He is neither condemned as a tragic flaw figure nor fully affirmed as heroic; the ending remains tender but morally mixed.",
+      "prompt_driven": true,
+      "prompt_basis": "the subtle tension between them; revealing his hidden anxieties and the performative nature of their bond",
+      "prompt_reasoning": "The prompt explicitly asks to explore David's hidden anxieties and the performative nature of the bond, which pushes the story toward a sympathetic but complicated view of David. That makes an ambivalent moral stance largely prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story repeatedly moves back and forth within the same race-day frame, with several flashbacks and temporal pointers to prior months/years (divorce, Teresa's past, earlier race days). These shifts are frequent and noticeable, but the overall chronology remains intelligible rather than heavily fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story set during a specific racetrack visit in 1987 and mentions that Andrew's perspective should observe David during that outing. It does not require flashbacks or nonlinearity. The frequent temporal jumps are therefore not directly specified by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters' emotions are most often conveyed through physical details, gestures, posture, smells, and metaphorical descriptions (e.g., tightened shoulders, forced smiles, stomach sensations, dust, and “a knot in the mind”) rather than direct labels or fully explicit statements.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt itself does not specify the mode of emotional expression, but it does emphasize Andrew's perspective, subtle tension, hidden anxieties, and the performative nature of the relationship. Those requirements make embodied, indirect emotional presentation likely, but not explicitly required."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "曼先生有些肉",
+  "prompt_id": 1107,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story alternates between short exchanges of quoted speech (the narrator's questions, Uncle Remus's replies, the rabbit and fox's lines in the tale) and substantial descriptive and narrative passages. The embedded fable is largely told as extended narration in quoted paragraphs, and the frame adds reflective interior passages at the end. Dialogue is neither rare nor dominant, and it is interleaved with description, so the balanced option fits better than 'frequent with narrative linking' or 'dominates'."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is a single episode built around one trick: the rabbit and fox steal the hunter's meat. The uncle's reflections on theft and the narrator's questions are commentary rather than secondary storylines with their own arcs, so no subplots interweave with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The rabbit is admired for cleverness and survival under hunger, but the narration openly admits he knowingly takes what is not his. The uncle says cleverness 'can cook supper or burn down a house,' and the ending leaves the word 'theft' uncertain, so the stance is neither heroic nor condemnatory. It is not tragic, since the rabbit suffers no downfall, and it is not a straightforward antihero portrait."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story's second-person forms ('你想想', '你要是走得急') are addressed to the child listener inside the frame, the nephew-like narrator who is hearing Uncle Remus's tale. Nothing breaks the fictional frame to speak to a reader or audience as such, and the closing reflections are the narrator's own thoughts rather than an appeal to the reader."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits about two or three distinct locales: the courtyard with its pine tree and the narrator's bedroom (the frame), and the forest-edge path, bushes, and deeper woods where the fable unfolds. The town is mentioned only abstractly ('镇上的规矩'), so it is not a real setting. These locales are not spread across regions or worlds, but they are more than a single location, so 'two to four locales' fits better than 'single primary location' or 'many within one region'."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story is a Chinese rendering of the Uncle Remus / Br'er Rabbit folk tradition. Its character names (雷穆斯叔叔, 兔子哥哥, 狐狸哥哥, 曼先生) explicitly borrow from that external source, and the trickster plot draws on it. Other references, such as 法典 (law code) and 金表、银币 (gold watches, silver coins), are sparse. Several allusions are present, but they do not dominate the texture, which is mostly local narrative and sensory description. This fits 'several allusions but not dominant' better than the 'frequent' or 'very dense' options, or the 'one or two minor' option."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is largely chronological. The frame (an evening conversation with Uncle Remus) and the embedded trickster tale both unfold in sequence, with clear markers like '后来' and '等一切都布置好'. The only real temporal shifts are the nested-story framing ('从前哪'), the brief pause before the tale's climax, and the closing jump to 'that night' in bed. These are mild and do not disrupt the reader's sense of order, so the score is low rather than 3 or higher."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and figurative language rather than labels. Hunger appears as '眼睛发绿' (eyes turning green), '肚皮都快贴到脊梁骨上' (belly pressed against the spine), and '口水差点把胸前的毛都打湿了' (drool nearly soaking the fur on the chest). Fear and surprise show up as '吓一跳' and '慌得更厉害了', and the narrator's inner state as '心里却有一点别的东西' (something else stirring inside). Behavioral cues such as smiling, sighing, and fleeing also appear, but the bodily and metaphorical rendering of feeling is the most consistent mode. Explicit emotion labels are used sparingly, and the story is not consistently ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

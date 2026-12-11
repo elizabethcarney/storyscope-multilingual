@@ -1,0 +1,67 @@
+{
+  "story_title": "Sanatorium",
+  "prompt_id": 2337,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator refers to himself in the first person ('at the period of which I write') and uses generic 'one' and 'you' only in impersonal or conditional constructions ('One can imagine...', 'If you write about us'). The one second-person address is Miss Ivors speaking to Ashenden, a character, not to the reader. Nothing in the text turns to the reader or audience as such."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Most of the story is panoramic summary, description, and retrospective commentary on the sanatorium's routines, characters, and social dynamics. Direct speech appears in short exchanges, such as the Templeton-Bishop verse conversation, the McLeod-Campbell sparring, and the Templeton-Ashenden talks. These are vivid and recur, but they occupy a small share of the text. The narration, not the dialogue, carries the story, so the best fit is dialogue as present but rare, not balanced or frequent."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several light allusions: the 'practical giant' and 'priests' imagery, 'border chieftain', 'Christian temper', the 'theology' of doctors' pronouncements, place references like Simla, Ceylon and the Spey, and a wireless and 'episcopal' grace. These are scattered and cultural rather than explicit references to specific texts or myths that shape the passage. The density is more than one or two minor references but well short of an allusive texture that drives the prose, so 'several allusions but not dominant' fits best."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The narrative is anchored almost entirely at one sanatorium on a moor above a firth in northern Scotland, with its verandas, lounge, smoking-room, corridors, annex, and the nearby birch path and bench. Other places (London, Aberdeen, Inverness, India, Africa, Ceylon, Simla, Surrey, Yorkshire, Canada) appear only as the patients' past lives, remembered or reported, and never become settings where the story takes place. The few excursions (the station road, the car down to the road) are transit points rather than inhabited locales, so the story meaningfully occupies a single primary location."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The main Templeton-Bishop romance is braided with several substantial secondary arcs: the McLeod-Campbell feud (deck-chair, wireless quarrel, eventual armistice), Chester's homesickness and letters from his mother, Mrs. Aitken and Miss Ivors's responses, Campbell's wife and McLeod's niece, Penruddock, and Ashenden's own recovery. These arcs recur and affect one another, such as the feud reviving after the death and Ashenden's departure closing the frame, so the story is ensemble-driven rather than having only minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Templeton is the story's most prominent protagonist-like figure, and the narrative ultimately honors his courage, his devotion, and his late turn toward seriousness. The narrator notes his earlier flirtations and carelessness, but these are framed as overcome by his final decency: he chooses to marry Bishop, faces death with composure, and 'had given her that one irrevocable fact.' The ending affirms rather than condemns him, even though his death is tragic and his flaws are acknowledged."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving from arrival in late May through the summer, autumn, winter, and spring to Ashenden's May departure. Its temporal jumps are signposted and smooth ('By November...', 'Time, however, resumes', 'The spring returned almost shyly'). Occasional retrospective notes ('the origin of the feud... had by then become obscured', 'as Ashenden afterwards reconstruct it') and brief prolepses ('Whether there would actually have been a marriage is something no one can say') add mild disruption but do not sharply break the sequence. That places it at the low end of the scale, not at 1, because of these occasional backward and forward glances."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narrator often names feelings directly: Templeton's 'desperate tenderness,' Miss Bishop's 'naked hatred' and 'gratitude,' Mr. Campbell's 'real feeling,' the sanatorium's 'joy' and 'grief,' and Miss Bishop's 'so happy and so frightened.' These labels are usually paired with observable behavior, such as coloring, flushing, or a coughing fit, but the stated emotion is the dominant mode. Embodied metaphors (wind 'moaning,' hatred giving 'contour to time') and pure behavioral cues appear too, but they are less frequent than direct naming. Emotions are not consistently suppressed or ambiguous, since the narrator states them plainly."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

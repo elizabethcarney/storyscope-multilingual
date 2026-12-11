@@ -1,0 +1,96 @@
+{
+  "story_title": "NEVER ROOM WITH A COUPLE",
+  "prompt_id": 2651,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story meaningfully inhabits several distinct places, but they cluster around one broad region: Camp Waukesha/kitchen and dining hall in summer, and the Harlem apartment, alley, and hospital in the city. These are more than two locales, but not multiple regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "the unnamed narrator, a chief dishwasher at a summer camp, hears the second cook, Allie, recount the dramatic events that led to his current plight peeling potatoes. Allie's tale, centered on his ill-fated decision to room with Joe and Fannie Wilkins in their Harlem apartment, reveals how an illicit affair and a missing horseshoe ring forced him to jump from a third-story window, resulting in broken ankles",
+      "prompt_reasoning": "The prompt clearly requires at least two main settings: the summer camp where the narrator is chief dishwasher and the Harlem apartment where Allie's backstory occurs. It also explicitly includes the jump from the third-story window and the fallout, which makes additional locales likely, so the story's multi-locale scope is largely prompted."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator tells the story to the reader indirectly without ever using direct second-person address such as 'you' to speak to the audience as audience. The 'you' in quoted dialogue is a character speaking within the story, not the narrator addressing the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story told about Allie's recounting, but it does not require direct address to the reader. A non-fourth-wall narrative is fully compatible with the prompt, so this feature is not directly prompted."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and does not rely on clear external allusions to texts, myths, history, brands, or cultural artifacts. It includes ordinary place references and period details, but these function as setting rather than allusive texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, setting, and plot events, but it does not require any allusions to external texts, myths, brands, or cultural artifacts. A low-allusion style is therefore a writerly choice rather than a prompt requirement."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial quoted speech, especially in the kitchen framing scenes and in Allie's long account, but it is still dominated by narration and retrospective description. Dialogue is frequent and important, yet not enough to overtake the narrative exposition.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt involves a frame where the narrator hears Allie recount his story, which naturally invites dialogue, but it does not dictate how much of the story must be dialogue versus narration. The exact balance is a compositional choice beyond the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is mostly linear, but it includes a substantial embedded flashback covering events three years earlier, with multiple dated jumps (October, December, January) that interrupt the present-time camp frame. These shifts are notable but not extremely fragmented, so the disruption is strong rather than maximal.",
+      "prompt_driven": true,
+      "prompt_basis": "hears the second cook, Allie, recount the dramatic events that led to his current plight peeling potatoes. Allie's tale, centered on his ill-fated decision to room with Joe and Fannie Wilkins in their Harlem apartment, reveals how an illicit affair and a missing horseshoe ring forced him to jump from a third-story window, resulting in broken ankles",
+      "prompt_reasoning": "The prompt explicitly requires a retrospective tale: the narrator hears Allie recount events that led to his current condition, and those events include a sequence of past incidents culminating in the window jump. That makes some temporal back-and-forth essentially necessary, though the precise degree of discontinuity still depends on execution."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around one main retrospective anecdote about Allie’s disastrous housing arrangement, with only a small secondary thread about the kitchen-frame present-day conversation. There are no multiple interwoven subplots or ensemble arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "the unnamed narrator, a chief dishwasher at a summer camp, hears the second cook, Allie, recount the dramatic events that led to his current plight peeling potatoes. Allie's tale",
+      "prompt_reasoning": "The prompt establishes one main embedded anecdote about Allie's misadventure and a present-day frame at the summer camp, but it does not require any additional subplot structure. The presence of one minor frame narrative is prompted, but the exact subplot density is still a storytelling choice."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Allie as sympathetic but flawed: he is not malicious, yet he participates in a morally compromised situation involving a married couple and self-deception. The ending neither fully condemns nor fully vindicates him, leaving a mixed, nuanced judgment.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt tells us the key events and that the story is about Allie's ill-fated decision and its lesson, but it does not specify the narrative's moral stance toward Allie. Whether the result is sympathetic, condemning, or mixed is up to the writer."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly or through direct emotional descriptors, such as Joe being 'in a mood,' Fannie's 'warmth,' Allie's 'resignation,' and the narrator describing his own understanding in explicit terms. Although there are some physical and behavioral cues, emotions are most often conveyed through direct labeling and narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt supplies emotional content, including an 'illicit affair,' 'ill-fated decision,' and 'life-altering lesson,' but it does not require that emotions be conveyed through explicit labels rather than action or metaphor. That expressive mode is a stylistic choice beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

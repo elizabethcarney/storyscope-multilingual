@@ -1,0 +1,67 @@
+{
+  "story_title": "ಚಾರ್ಲ್ಸ್ ಎಮಿಲ್ ಜಾಕ್ ಮರಗಳ ನಡುವೆ ಕೋಳಿಪಾಲನೆ",
+  "prompt_id": 1800,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits the present-day farm/home space around the coop and kitchen, but it also meaningfully shifts into a remembered childhood setting in Eglish at the father's house. These are a small number of distinct physical locales, more than one but not many."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The text is overwhelmingly reflective first-person narration and description, with only a few short instances of direct quoted speech from the narrator and the father."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit cultural and literary allusions that significantly shape its style and self-understanding: Sherlock, sharpshooter, Ovid, Roman poets, Mughal palaces, epic, and courtly/scribal imagery. These references are recurring and structurally important, though the passage does not fully rely on external reference systems densely enough for the highest level."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly: fear, pride, trust, softness, arrogance, and concentration are explicitly identified rather than left only to gesture or bodily metaphor. While actions and sensory detail also appear, direct emotion labeling is the dominant mode."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main action unfolds mostly linearly over one evening, but it includes clear temporal disruptions through substantial flashbacks to childhood in Eglish and retrospective reflection on an earlier phase when the narrator imagined himself differently. These shifts are noticeable and meaningful, but not extremely frequent or structurally disorienting."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks in first person and reflects inwardly, but nowhere directly addresses a reader or audience with second-person framing such as 'dear reader' or equivalent."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on caring for the injured hen after Sherlock attacks her. Secondary arcs include the father-memory from Eglish and the narrator’s self-reassessment of masculinity and identity; these enrich the main action but do not form multiple fully interwoven ensemble plotlines."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately validates the protagonist’s caregiving, humility, and moral growth. Rather than condemning or ironizing him, it presents his choice to nurture the wounded bird as dignified, meaningful, and ethically admirable."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    }
+  }
+}

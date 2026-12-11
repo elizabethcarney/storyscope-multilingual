@@ -1,0 +1,67 @@
+{
+  "story_title": "燃烧的猫王",
+  "prompt_id": 1101,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in scattered exchanges (the Gloria Swanson conversation, the Peggy Lee record, the Lin Di 'faith' exchange, the phone call, the bonfire and 'who?' confrontation), but these occupy a small share of the text. Most of the story is retrospective first-person narration, descriptive passages, and reflective essay-like commentary on memory, desire, and guilt. Dialogue is therefore present and meaningful but not the dominant or even balanced mode, so 'rare but present' fits better than 'balanced mix'."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story contains many explicit allusions to external cultural material: Gloria Swanson and *Sunset Boulevard*, Rita Hayworth, Joan Crawford, Audrey Hepburn, Peggy Lee, the Hindenburg disaster, a 1940s film yearbook, and Elvis, whose costume becomes the scarecrow central to the climactic ritual. These references shape the characterization of Lintiy, the film-history motifs, and the story's symbolism of fire and performance, so the passage is clearly more than lightly allusive. It stops short of a 5 because the narrative remains comprehensible without catalogue-level knowledge of these figures; the allusions are frequent and structurally important but not so dense that the text depends on them throughout."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The narrator's life stays within one suburban town and its surroundings: the street with its lawns and garages, Lin's house, the school, the supermarket, the library, the second-hand shop, and the abandoned nursery on the town's edge near an old road. These are many distinct sites, but they form one connected region. Out-of-region places such as New Jersey, New York, and Iowa appear only as references in Lin's film and history talk, not as places the story inhabits, so 2_two_to_four_locales undercounts the variety and 4_multi_regional_or_international overstates it."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator is a first-person retrospective voice who speaks about her own past and about Lin Di, not to an audience. The second-person 你 appears in generic statements ('你这一生会遇见极少数人', '你知道在整齐的郊区静音之下…') and in Lin Di's dialogue ('你以后会把这件事记错'), but these are generalizing or addressed to the narrator inside the fiction, not to the reader as such. No passage calls out to 'you, the reader' or acknowledges an audience. The binary format asks for yes/no, so 'no direct address' is the closest allowed value for the negative case."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story stays tightly focused on one arc: the narrator's obsession with Lindy, the fire, and its aftermath. Secondary threads such as Lindy's exhausted mother, her absent father, and the neighborhood glimpses are only brief background touches. None develops its own arc or interweaves meaningfully with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is treated neither as a heroic figure nor as a simple cautionary case. He is sympathetic in his loneliness and longing, and he is critiqued for his blinded judgment and complicity, since he helped build the ritual and kept loving her afterward. He ends with self-reproach and partial understanding, not clear condemnation or vindication, which makes the evaluative stance morally mixed."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are most often rendered through bodily sensations and figurative language: the heart rising to the throat, sweaty palms, a tightening stomach, a burning palm, and metaphors like damp seeping into a wall, a sudden cut in a film, and a door closing silently. Explicit labels such as '恐慌' or '害怕' appear only occasionally. Lin Di's emotions are often suppressed or ambiguous, but the story's dominant mode of conveying feeling, for both narrator and character, is embodied and metaphorical rather than labeled, purely behavioral, or consistently obscured."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story repeatedly leaves the main timeline through signaled prolepses and retrospective jumps: '后来我才知道' (later I learned), '后来我常去她家', '很多年里', '许多年后', and the closing decades-later frame. The core sequence of Lindi's arrival, the friendship, the greenhouse fire and her departure stays largely in order, and the jumps are announced rather than abrupt. That makes them frequent and structurally significant, but not so sharp or disorienting as to warrant the top of the scale."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

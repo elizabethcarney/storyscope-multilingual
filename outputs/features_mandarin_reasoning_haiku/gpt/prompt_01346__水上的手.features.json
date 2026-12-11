@@ -1,0 +1,67 @@
+{
+  "story_title": "水上的手",
+  "prompt_id": 1346,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story contains virtually no quoted speech. The protagonist is deaf and mute, so nearly all communication is rendered as described gestures, lip movements, and sensory perception rather than dialogue. The few standalone lines (\"醒了。\", \"我知道。\", \"滚。\", \"跟上。\") are glossed signs, not spoken dialogue, and the text is almost entirely first-person narration and description of the environment and the character's interior experience."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story centers on the riverside house, but it also meaningfully moves through the town (general store, doctor's clinic, the men's trading posts), the pier and riverbank behind the shack, the county office, and the wooded path and old mill road where the climax occurs. These are numerous distinct places, but all lie within one rural river-and-town region, with no travel to other regions or worlds. That rules out 1 and 2, since the locales are more than a handful, and 4 and 5, since the action never leaves the region."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story is an original work with invented names (Langley, Taylor Barnebo) and no explicit references to external texts, myths, history, brands, or named cultural artifacts. Its details (the kerosene, matches, church, courthouse, and tavern) are generic setting elements rather than allusions. The only meta-reference, the opening refusal about existing characters, sits outside the story itself. Nothing in the narrative functions as an allusion, so 'no_clear_allusions' fits better than the 'one_or_two_minor_allusions' option."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story's narration is a first-person account by a deaf-mute narrator who never addresses the reader as such. Its second-person uses ('让你以为自己看见了', '等你真明白的时候') are generic and free-indirect, not direct appeals to a reading audience. The only explicit 'you' addressed to a listener is in dialogue or gesture with characters, such as Taylor and the county men ('你们挡不住', '你已经死了'). The opening lines, addressed to the user ('我不能直接使用…'), sit outside the story as an AI framing note, not as the narration or a character speaking to readers."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single line: grief over Lonnie's death, the land dispute with Tyler, and the protagonist's revenge. The shopkeeper's note, the store humiliation, and the doctor visit serve the main line rather than running as independent arcs. No secondary storyline develops on its own, so the 'no significant subplots' value fits better than 'one or two minor subplots'."
+    },
+    "PLT_MOR_002": {
+      "value": "subversive_or_antiheroic",
+      "reasoning": "The protagonist becomes a killer: he sets traps, strangles Tyler, and kills a henchman. The narrative does not condemn him. It frames his violence as justified by grief and dispossession and closes by affirming that he has not let them erase Lonnie. That combination of transgressive action and sympathetic endorsement fits an antihero. 'Affirmative_heroic' overstates the moral approval given the murders, and 'ambivalent' understates how fully the ending sides with him."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told almost entirely in chronological order, moving from the early morning routine through Lonnie's meeting, his illness, death, the eviction threat, and the revenge. Disruptions are infrequent and mild. Brief backward glances appear, such as the flashback to the narrator's earlier life with his mother and the men who abused him, the recollection of first meeting Lonnie, and the summary of the years at the river house. A few prolepses also appear, like 'Later I learned that the world has things that don't crash down all at once' and the closing 'I knew this would not end here.' These are short and do not scramble the sequence of events, so the chronology stays easy to follow. A score of 2 fits this low frequency and light disruption better than 1 or 3."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensation and figurative language. Grief and rage appear as physical states: '胸口有什么东西一寸一寸拧紧' (a tightening chest), '心口热得发疼' (a burning, aching heart), 'a thing in the chest that kept hitting until it broke the bone', and a hand trembling 'not knowing whether from cold or something else'. The narrator's perception is also rendered through tactile, vibrational, and olfactory metaphors, such as '像被脚踩烂的玻璃' (like glass crushed underfoot) and 'the grief sits in the chest like a sealed tool'. Explicit labels are rare ('我没哭' is a negation rather than a label), and the behavioral_cues option fails because the story repeatedly explains inner states through body metaphor rather than action alone. Suppression is present but is not the dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

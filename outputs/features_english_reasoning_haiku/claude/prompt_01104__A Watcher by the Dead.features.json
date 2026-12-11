@@ -1,0 +1,67 @@
+{
+  "story_title": "A Watcher by the Dead",
+  "prompt_id": 1104,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is anchored in one upstairs room of the Brentwood house on Geary Street, but it also meaningfully uses Donnelly's parlor (the wager scene), the house's hallway and stairs, and the fog-bound San Francisco streets at the end. That gives roughly three to four distinct locales, which fits 'two to four.' It is not 'single primary location' because the parlor and the city are genuinely inhabited, and it is not 'many within one region' because only a handful of places appear, not a broad sweep of the city."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close third person and never turns to a reader with 'you' or 'dear reader.' The second-person 'you' appears only inside dialogue, where Donnelly ('Try not to go mad') and Dr. Harmon ('You were told...') speak to Jarette, a character within the fiction. No one addresses the audience as such, so the story does not directly address its reader, and 'yes' or 'direct address present' would misdescribe the text."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has almost no explicit allusions to external texts, myths, or history. Its references are mostly to its own setting: San Francisco fog and cable car bells are local cultural artifacts, and the Brentwood house and Donnelly's parlor are fictional. Its figurative language (ferns or hands, a plaster rosette like a broken compass, old piano keys) is original imagery rather than allusion. The story does not rely on outside texts or shared cultural references, so the density is low, but the cable car and San Francisco touches are enough to rule out 'no clear allusions'."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech is sparse across most of the story. Sections I through VII contain only a few short lines ('Try not to go mad,' 'Who's there?', 'Stop,' 'You're taking this rather badly'). Section VIII holds the bulk of the dialogue, a sustained exchange with Dr. Harmon, but the story is otherwise dominated by Jarette's interior perception, rationalization, and descriptive narration. Dialogue is therefore well under half the text and mostly confined to one section, which fits 'rare but present' better than a balanced mix or dialogue-driven structure."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single line of action: Jarette's wager, his night in the Brentwood house, and his encounter with Dr. Harmon. Donnelly, Harker, Prescott, and the estate litigation are only background framing. No secondary arc runs alongside or interweaves with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "Jarette's flaw is his overconfident rationalism and pride: he accepts the wager casually, insists he is not superstitious, and is repeatedly shown to be self-deceiving. The narrative exposes this as a 'performance' and frames his fear as coming from something older within him. He is not condemned outright; his final honesty and his return to the question give him some sympathy. Still, the text's evaluation centers on the flaw being laid bare rather than on heroic vindication, so the stance is critical rather than affirmative, subversive, or simply mixed."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in chronological order, advancing hour by hour through the night (sections I–VIII track the first through third hours, midnight, and two a.m., then six a.m.). The main disruptions are a brief opening analepsis to the wager in Donnelly's parlor, a short recollection of the first-hour room catalogue during the third hour, and a flash-forward at the end to the weeks and months after the night. These jumps are minor, clearly signposted, and do not fragment the sequence, so the narrative's flow is only lightly disrupted rather than sharply or frequently scrambled."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Jarette's fear is mostly rendered through the body and through figurative language. His knuckles ache from gripping the chair arms, he flinches at the chair's creak, he feels 'hot embarrassment,' his voice comes out 'thin and provisional,' and he slides down the door. Metaphors carry much of the emotional weight: courage 'like a well-tailored coat,' a fear-free stance compared to a loose tooth, silence that 'presses against the eardrums like deep water,' and a closeness that moves 'the way a tide is closer.' Explicit labels appear only rarely, in lines such as 'I was frightened' and 'I was very frightened,' and behavioral cues such as pacing and door-pressing are present but usually come with bodily or metaphorical detail. Emotion is not consistently suppressed or ambiguous, since the narration openly tracks Jarette's physical and psychological states."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

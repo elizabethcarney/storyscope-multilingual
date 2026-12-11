@@ -1,0 +1,96 @@
+{
+  "story_title": "如何最好地效力",
+  "prompt_id": 1085,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story does not directly address the reader or audience in the main narration. Its final note is expository and paratextual, but it is not a direct second-person address like 'you' to the reader within the narrative voice.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story about Emma/Frank in third person, but it does not ask for direct reader address or any fourth-wall-breaking device. So this value comes from the writer's stylistic choice, not from the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story is mainly set in Flint, Michigan, but it explicitly moves across multiple regions through Emma’s backstory and service: New Brunswick, Montreal, various parts of Michigan, Charleston/South Carolina, and later Civil War battle locations such as the Peninsula and Fredericksburg. This goes beyond one region or a small cluster of locales.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly anchors the story in Flint, Michigan, and also names broader historical context, but it does not require a wide sweep across New Brunswick, Montreal, Charleston, battlefields, or multiple regions. That geographic spread is extra story construction."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated exposition and interior reflection, with dialogue appearing in intermittent scenes (recruitment, the dinner, the bookshop exchanges). Spoken lines are meaningful but occupy a minority of the text compared with descriptive and psychological narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about a specific historical and emotional conflict, but it does not specify how much dialogue versus narration to use. The low dialogue proportion is therefore a stylistic choice beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story makes frequent explicit references to external texts and cultural artifacts—especially Hawthorne's 'The Scarlet Letter,' Longfellow, Webster's dictionary, Stowe's 'Uncle Tom's Cabin,' and Reid's 'Fanny Campbell'—and these allusions meaningfully structure the narrative, not just decorate it.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly supplies the allusive material by naming the book that inspires the secret identity and by placing the story in the Civil War era, but it does not require the dense use of additional literary allusions such as Hawthorne, Longfellow, Webster, or Stowe. Those extra references are writer choices."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is dominated by a single main arc: Emma/Frank deciding to enlist, passing the medical exam, and departing for war. There are only a couple of secondary threads, mainly the recurring book motif and the supportive, suspicious relationship with McCaffrey, but they do not develop into separate interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies one central storyline: Emma disguised as Franklin Thompson navigating Flint society and the pressure to enlist during the Civil War. It does not require separate substantive subplots, so the presence of only minor secondary threads is not directly dictated by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately endorses the protagonist’s choices. Emma is portrayed as courageous, principled, and morally justified in serving the Union and opposing slavery, and the ending frames her as vindicated by history rather than punished by the story.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks the story to explore Emma's inner conflict about how best to serve the Union and preserve her secret identity. It does not explicitly require an ultimately affirmative or heroic moral stance, though that outcome is compatible with the setup. So the positive moral framing is a writerly decision rather than a direct prompt requirement."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly follows a straightforward chronological line from April 13 to April 25, but it repeatedly interrupts that flow with retrospective backstory, embedded memories, and an epilogue that jumps forward years into the future. These shifts are noticeable and moderately frequent, though not chaotic or constant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story set around the outbreak of the Civil War and centered on Emma's situation in that historical moment, but it does not specify flashbacks, epilogues, or a non-linear timeline. The chronological discontinuity is therefore not directly prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters’ emotions are frequently conveyed through bodily sensations and figurative language, such as heat, tightening, weight, heartbeats, and storm/wave metaphors, rather than being simply labeled or left fully ambiguous.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for Emma's internal conflict and secret-keeping, which may encourage emotionally expressive prose, but it does not specify that emotions should be rendered through bodily sensations and metaphors rather than explicit labels. That mode is a stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 0,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

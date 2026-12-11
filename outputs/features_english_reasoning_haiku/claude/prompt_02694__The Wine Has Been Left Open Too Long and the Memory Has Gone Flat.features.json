@@ -1,0 +1,67 @@
+{
+  "story_title": "The Wine Has Been Left Open Too Long and the Memory Has Gone Flat",
+  "prompt_id": 2694,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct quoted speech appears only in the corridor exchange between Stileen and Orrindath, a few short paragraphs in a story of several thousand words. The rest is interior monologue, italicized thought, and expository narration. The Archivist's communication is rendered in italics rather than as quoted dialogue. Dialogue is therefore present but clearly rare, so option 2 fits better than option 1, which would imply essentially no speech at all."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is a third-person account that never speaks to a 'you' who is the reader or audience. Characters address one another, such as Stileen's silent thoughts to Pellucid and her dialogue with Orrindath, but never the reader. The italicized coda is an in-world record ('Those who visit report...'), not an address to the reader. The story's 'you' appears only inside characters' thoughts or speech, which keeps the text from directly addressing its audience."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is built on an invented cosmology, with invented beings (Orrindath, Pellucid, the Murmuring Archivist), so it rarely points outward to external texts or history. The few explicit external references are minor: 'Vindemiatrix Σ' is a real star's name, 'no undiscovered country' echoes Hamlet's famous phrase, and 'a key turning in a lock' and 'ballast' are passing familiar images. These are sparse and do not shape the passage, which fits one or two minor allusions rather than a denser allusive texture."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The present-day action is confined to one structure on Vindemiatrix Σ: the Maelstrom Labyrinth, including its outer corridors and the Resonance Hall at its heart. The story also meaningfully inhabits a few other locales, namely the unnamed musical civilization's empty cities on a remembered planet and the empty spaces between galaxies where Stileen tested her sound. These are distinct and emotionally weighted, but they are recalled or briefly visited rather than being sustained settings. The cosmic scope (delegates from thirty-one corners of the universe, star systems, galaxies) is mostly backdrop, which rules out the multi-regional and multiworld options. That places the story at two to four locales, not many within one region."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Stileen's plan to sound the Sonority. The secondary threads are brief and serve it: Orrindath's reconsideration of his Unwinding, which ends with him tentatively moving toward her view, and Pellucid's shift from destruction toward transition. The other delegates' presentations are mostly vignettes that frame the Gathering rather than interwoven arcs, so the count stays at one or two minor subplots rather than an ensemble of substantive arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative grants Stileen real sympathy: her exhaustion is rendered with depth, her wish for rest is tied to a remembered, consoling experience, and she is respected for her honesty. It also keeps her morally unresolved. Her plan could end the sound-hearers' existence or the universe's continuation, and she only half-justifies it ('I am not a murderer... I am a musician making an offer'). The ending leaves the outcome and her fate ambiguous rather than endorsing or condemning her, which fits a morally mixed stance rather than a heroic, tragic-flaw, or antiheroic one."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main present-day narrative (arrival, Hall, Orrindath's walk, presentations, Stileen's sound) runs in mostly linear order. Disruptions come from embedded memories of distant eons, such as the musical civilization and the six thousand years spent composing, which are introduced through reflective transitions rather than abrupt cuts. The coda jumps forward eleven thousand years to the Labyrinth's later record. The jumps are frequent and sometimes deep, but they are smoothly signposted and do not seriously fragment the chronology, so a moderate rating fits."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily sensation and metaphor rather than labels. Stileen's weariness is 'soaked through every layer of being,' her joints ache 'like an old tenant,' and her sediment 'pressing down' conveys the weight of the eons. Her feelings are rendered as a 'held breath,' a 'fossil,' and a 'door that might open.' Explicit labels appear ('She had wept,' 'curious and perhaps a little afraid,' 'gratitude'), but they are sparse and secondary to the physical and metaphorical rendering. Behavioral cues are present but do not dominate, and the emotions are not consistently ambiguous or suppressed, since the narration describes them in considerable detail."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

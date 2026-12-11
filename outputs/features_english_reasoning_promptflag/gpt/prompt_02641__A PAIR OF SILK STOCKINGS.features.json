@@ -1,0 +1,96 @@
+{
+  "story_title": "A PAIR OF SILK STOCKINGS",
+  "prompt_id": 2641,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in close third person around Mrs. Sommers and never explicitly addresses the reader as 'you' or otherwise speaks to an audience directly.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any narration style involving direct address or avoidance of it. A story about Mrs. Sommers could have been told with or without fourth-wall breaking, so this value reflects the writer's choice rather than a direct prompt requirement."
+    },
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story is overwhelmingly narrated and descriptive, with only a few brief lines of direct speech such as asking the price and saying she will take the stockings. Dialogue is minimal and does not approach a balanced share of the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks the writer to follow Mrs. Sommers through a sequence of experiences and emotions, which tends to encourage narration-heavy storytelling, but it does not explicitly require minimal dialogue. The low dialogue proportion is therefore not directly specified by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage does not rely on explicit references to external texts, myths, historical figures, brands, or named cultural artifacts. While it mentions ordinary cultural institutions like theatre, magazines, and a cable car, these are generic setting details rather than clear allusions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt requires references to outside texts, brands, myths, or historical material, nor does it require their absence. The lack of allusions is simply not determined by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales—her cramped home, downtown department stores and dressing room, streets, restaurant, theatre, tea shop, and cable car—but all remain within a single city/urban region rather than spanning multiple regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "Follow her through a day of luxurious escape—from a fine restaurant to a theatre matinée—as she momentarily reclaims a sense of belonging and pleasure, only to conclude with a poignant longing for that feeling to last indefinitely on a cable car.",
+      "prompt_reasoning": "The prompt explicitly requires Mrs. Sommers to move through multiple places during 'a day of luxurious escape,' naming a fine restaurant, a theatre matinée, and ending on a cable car. That directly drives a story with many distinct locales within one urban area."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The narrative is tightly centered on one continuous arc: Mrs. Sommers’s unexpected money, her shift from duty to self-indulgence, and her melancholy return toward ordinary life. References to children, past status, and poverty deepen the main arc but do not develop into separate substantive subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a single central arc for Mrs. Sommers, but it does not explicitly forbid adding subplots or secondary characters with their own arcs. The absence of significant subplots is thus a writerly simplification, not a direct consequence of the prompt alone."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The story treats Mrs. Sommers with sympathy and grants emotional legitimacy to her brief reclaiming of self, yet it does not frame her spending as simply heroic or wholly admirable. Her actions are tenderly understood but also shadowed by irresponsibility toward planned family needs, producing a morally mixed final stance.",
+      "prompt_driven": true,
+      "prompt_basis": "Mrs. Sommers, a mother familiar with hardship, finds herself with an unexpected fifteen dollars and, abandoning her frugal plans, yields to an impulse for self-indulgence ... only to conclude with a poignant longing for that feeling to last indefinitely on a cable car.",
+      "prompt_reasoning": "The prompt frames Mrs. Sommers as a mother 'familiar with hardship' who 'yields to an impulse for self-indulgence' and ends in 'poignant longing,' which strongly suggests a sympathetic yet not wholly celebratory treatment. This directly supports a morally mixed stance toward her actions."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological across a single day, with only limited backward glances to the previous evening, former years, and the money’s unexpected arrival. These temporal shifts are clear and brief rather than strongly disruptive.",
+      "prompt_driven": true,
+      "prompt_basis": "beginning with the purchase of silk stockings. Follow her through a day of luxurious escape—from a fine restaurant to a theatre matinée—as she momentarily reclaims a sense of belonging and pleasure, only to conclude with a poignant longing for that feeling to last indefinitely on a cable car.",
+      "prompt_reasoning": "The prompt explicitly structures the story as following her through a single day from the purchase of silk stockings through restaurant, theatre, and cable car. That setup directly favors mostly chronological narration with at most minor temporal interruption."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Mrs. Sommers’s feelings are conveyed primarily through physical sensation and figurative language: the money feels like 'a warm secret against the skin,' fatigue appears as throbbing temples and trembling feet, pleasure comes through the silk’s touch and the wine’s warmth, and sadness 'spread through her' as the cable car carries her on. The narration uses bodily experience and metaphor more than direct emotion labels alone or action-only cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the emotional trajectory of indulgence, reclaimed pleasure, and poignant longing, but it does not require those emotions to be conveyed specifically through bodily sensation and metaphor rather than direct labels or action cues. That expressive mode is a stylistic choice beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

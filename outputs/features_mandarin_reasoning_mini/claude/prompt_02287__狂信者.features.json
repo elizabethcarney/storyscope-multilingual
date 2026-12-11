@@ -1,0 +1,67 @@
+{
+  "story_title": "狂信者",
+  "prompt_id": 2287,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains extensive direct dialogue in many long interrogation and briefing scenes, but it is still regularly interwoven with narration, analysis, and descriptive exposition rather than being mostly speech."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and documentary-like; it never directly addresses the reader or audience as 'you.' Any explanatory asides are framed as story/author notes, not direct audience address."
+    },
+    "STY_ALL_017": {
+      "value": 5,
+      "reasoning": "The passage is saturated with external references from a named sci-fi canon ('Honor Harrington' / '荣耀战场'), plus many recurring institutional and world-specific terms from that setting. These allusions shape the entire narrative frame rather than appearing as occasional nods."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of recurring locales: the super-dreadnought Invincible, especially its seventh compartment and officer areas; the fleet command/bridge spaces aboard the same ship; and the temporary offices/interrogation spaces used during the investigation. It does not meaningfully range across many different regions or worlds, despite brief mentions of headquarters and other systems."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly (e.g., fear, anger, relief, pain, frustration, uncertainty) rather than relying mainly on body sensations or purely action-based cues. Although there are some physical details, the dominant mode is explicit labeling of characters' emotional states."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The main murder investigation is interwoven with several secondary arcs: uncovering the corruption network, the interrogation and fate of multiple suspects, the political tension with Admiral Grigorevich, the higher-level corruption at headquarters through Popov, and Yuri's own ethical and professional reckoning. These are substantial and repeatedly developed rather than minor side threads."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative ultimately portrays Yuri and even Kashat as neither purely heroic nor purely villainous. The story ends with partial justice, but also with executions, administrative punishment, uncertainty about guilt, and acknowledgement of the system's moral compromises. It is neither fully affirmative nor fully critical of the protagonist."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative frequently jumps forward in time across many chapters (hours, days, weeks, months, and even a six-month epilogue), with explicit flash-forwards and cumulative retrospective summaries. These shifts are sharp and recurrent, clearly disrupting linear chronological flow."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

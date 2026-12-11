@@ -1,0 +1,96 @@
+{
+  "story_title": "库尔-阿-伦",
+  "prompt_id": 1096,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated in dense descriptive prose with only intermittent direct dialogue scenes. Quoted speech appears regularly, especially during investigations and confrontations, but narration clearly dominates the text rather than a balanced or dialogue-heavy mix.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story in Gorel's first-person viewpoint, but it does not specify how much dialogue versus narration the piece should contain. The narration-heavy balance is therefore a stylistic choice by the writer, not a direct consequence of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration occasionally uses second person in a general, descriptive way ('you stay here longer...'), but it never directly addresses the reader/audience as 'you' in a metafictional or conversational sense. The text remains internally narrated and immersive rather than audience-facing.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story written from Gorel's perspective, but it does not require direct address to the reader or any fourth-wall breaking. The lack of audience address is a consequence of the writer's execution, not something explicitly supplied by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear external-reference elements—especially mythic/religious and pseudo-historical allusions such as gods, kingdoms, royal houses, and ritual terms—but it does not rely heavily on named outside texts, brands, or specific historical/cultural artifacts. The allusive texture is present, yet it remains part of the invented secondary world rather than a densely referential collage.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt supplies a fantasy setting with gods, an undead law-king, a princess, and an industrial dust source, which naturally invites invented mythic allusions. However, it does not ask for dense references to outside texts, history, brands, or cultural artifacts, so the specific low level of external allusion is not directly prompt-driven."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on several distinct locales within one city-region: the main city of Kur-Ar-Len, the Hundred-Queen Garden, the dead woman’s residence in Thirty-Seven Stair Alley, the West Necropolis/Unblinking Queen area, the Sunless Temple, and the industrial dust factory. These are more than one but still clearly within the same broader city setting, not multiple regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "库尔-阿-伦——那座广袤无垠的雕像花园",
+      "prompt_reasoning": "The prompt clearly establishes one broad setting, Kur-Ar-Len, and names several important locations within it, including the statue garden, the dust factory, and the city itself. This makes a limited multi-local story within one region strongly prompt-based."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The plot weaves several substantial arcs together: the murder investigation, the mystery of the resurrected dead, the political struggle over succession, the secret of the factory and the god beneath it, and the protagonist's own buried royal identity and addiction. These are all interdependent rather than minor side episodes.",
+      "prompt_driven": true,
+      "prompt_basis": "戈雷尔调查这座巨大死城中的一桩谋杀案，揭开了一个错综复杂、古老悠久的冲突：塞拉夫·加达什蒂尔，这位让死者复起的亡灵法王；一位被困在“诸神之尘”工厂里的无名神祇；以及一位神秘的公主。在戈雷尔周旋于这片亡者不安与政治阴谋交织的世界时，他还必须面对自己对这种强效尘埃日益加深的成瘾。",
+      "prompt_reasoning": "The prompt explicitly stacks several plot elements together: a murder investigation, the undead law-king, the god trapped in the dust factory, and the mysterious princess, along with political conflict and addiction. That structure directly encourages multiple interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist as flawed but not condemned: he is violent, addicted, and compromised, yet also protective, perceptive, and ultimately decisive in stopping catastrophe. The ending is neither fully celebratory nor critical, but morally mixed and pragmatic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on Gorel as a worn exile-gunslinger who must investigate murder and confront addiction, but it does not prescribe the moral framing the final narrative should take toward him. An ambivalent or mixed moral stance is plausible from the prompt, yet not explicitly required."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ emotions are often stated directly with labels like fear, anger, regret, fatigue, and contempt, rather than only implied through metaphor or action. The narration frequently names what people feel or what their expressions convey in explicit terms.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions should be conveyed, only that the protagonist must face addiction and political conflict. Whether emotions are labeled explicitly or shown indirectly is a stylistic choice beyond the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across time through flashbacks, revelations of prior events, and layered backward explanations (e.g., past political history, the protagonist's earlier life, and reconstructed scenes of the murder). These shifts are frequent and sometimes sharply interrupt the present investigation, making the temporal flow highly non-linear.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives the story's present-day investigative frame and a backstory-rich conflict, which may encourage flashbacks, but it does not require frequent or sharp temporal jumps. The high level of chronological discontinuity is therefore not directly mandated by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

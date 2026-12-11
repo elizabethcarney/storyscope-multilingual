@@ -1,0 +1,67 @@
+{
+  "story_title": "ಮಂಜು",
+  "prompt_id": 1071,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never turns to a reader or audience as such. The only second-person forms (\"ನೀವು\", \"ನೀನು\") appear in dialogue, mainly Hale speaking to Curt and the entity speaking to Curt. These are characters addressing a character, not the reader. The story's closing section also stays in narrative distance, with no 'you, the reader' framing. The listed options are 'no direct address', 'yes', and 'direct address present', and the binary instruction suggests yes/no, so I used the 'no' option, 'no direct address'."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue recurs throughout the story: the arrival exchange with Merron, the briefing with Lina, the phone calls with Helver, the interview with Simon, and the final conversations. However, large stretches are descriptive or expository, such as the opening account of the fog, the file contents, the vision sequences, and Helver's long monologue. Dialogue is substantial but does not dominate, so a balanced mix fits better than frequent dialogue with narrative linking or dialogue-dominant text."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven mainly by Curt's investigation and his confrontation at the plant. Secondary threads exist: Lina's neurological findings, Meran's account of the strange phrases, Simon Kray's testimony about Dennis, and Heilwer's concealed past. These are supporting strands that feed the main line rather than separate, fully developed arcs, and there is no ensemble structure with multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Curt is a loyal agent who is revealed to be a manipulated instrument: a childhood abductee whose identity was erased and who was summoned to serve Heilwer's old debt. He does close the portal and sacrifices himself in spirit, which points toward heroism. But his actions also cause many deaths, Heilwer's motives are morally compromised, and the ending leaves Curt's pledge and the threat unresolved. The narrative neither endorses him as a clean hero nor condemns him as a tragic flaw case, so the stance is morally mixed."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales (the railway platform, the city streets, the central police station, a hospital, victims' homes, an industrial district, the riverside facility and its underground chamber), but all sit within the single fictional region of Harrow-Vale. Venus is a distant referent and the mind is an inner space, neither of which is physically visited, so the story stays within one region rather than spanning multiple regions or worlds."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several external references: the Cold War-era signal studies and classified files, the planet Venus (named as the source of the 'Venus station' and the entity), and the Belfast name, which evokes a real city. Some of these are developed across the narrative, but none dominates the passage. Most of its texture comes from invented elements (Harrow-Vale, the 'Venerian presence', the fog), so the allusive density is moderate, not very high."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. It moves forward through the dispatch, the train arrival, the house visits, the descent into the facility, and a short coda two weeks later. Disruption is limited to a few retrospective passages: the opening summary of the three-week epidemic, Curt's recollection of the missing childhood days, Hale's account of events 'thirty-two years ago,' and a brief flash of Curt's training memories. These are sharp enough to notice but infrequent and mostly brief, so the disruption is occasional and mild rather than frequent or sharp."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often rendered through bodily sensations and figurative images rather than labels. Examples include Curt's 'hollow drop' in his stomach, 'cold ran through his chest,' his 'heart pounding,' his 'hands going cold,' his 'stomach turning,' and the 'pressure' in his heart when he sees the three circles. Explicit labels such as 'ಭಯ' (fear), 'ಕೋಪ' (anger), and 'ಪಶ್ಚಾತ್ತಾಪ' (remorse) appear only occasionally, and behavioral cues are present but secondary. Characters are not consistently ambiguous or suppressed, since their feelings are generally legible through physical and metaphorical description."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

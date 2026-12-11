@@ -1,0 +1,96 @@
+{
+  "story_title": "Charles Emile Jacque Poultry Among Trees",
+  "prompt_id": 1800,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator reflects inwardly and speaks about the hen and past events, but never directly addresses the reader or audience with a 'you' or similar overt audience address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a reflective short story about the narrator caring for an injured hen and recalling a childhood memory, but it does not require any direct address to the reader or audience. So the absence of fourth-wall breaking is a choice beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains multiple explicit external references that are more than incidental: Ovid and the Metamorphoses, Mughal craftsmen and Jhangiri Mahal, plus classical/literary allusion woven into the narrator's reflection on transformation. These references help shape the texture of the prose, though they do not overwhelm the story enough to count as the densest level.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the shift in the narrator's identity as they navigate the meticulous care of the hen with mash and mush-talk, finding unexpected dignity and connection in the workaday art of nurturing life amidst grand literary and historical allusions.",
+      "prompt_reasoning": "The prompt explicitly asks for \"grand literary and historical allusions\" and names Ovid, Jhangiri Mahal, and the father in Eglish, so a dense allusive texture is directly encouraged by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is structurally centered on one main incident—the injury and care of the hen—with a secondary autobiographical recollection of the narrator's father serving as a parallel thread. There are not multiple fully developed interwoven arcs, just one main plot and one minor reflective subplot.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where the narrator, tending to a \"slash-throat\" hen injured by the pointer Sherlock, reflects on a childhood memory of their father in Eglish expertly sewing up a chicken.",
+      "prompt_reasoning": "The prompt requires one main situation—the narrator tending the injured hen—and one embedded recollection of the father sewing up a chicken, which supports a main plot plus a minor reflective thread rather than multiple substantial subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative presents the protagonist sympathetically, but with irony and self-critique. He is reflective, somewhat vain, and intellectually pretentious, yet ultimately acts with care and humility. The story does not frame him as purely heroic or tragic, but as morally mixed and self-aware.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a shift in identity and the narrator's move from fanciful self-image to practical care, but it does not explicitly prescribe a morally mixed or ironic stance toward the protagonist. That evaluative tone comes from how the story is written."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated in reflective prose with only a few short quoted or speech-like moments (e.g., the brief direct address to Ovid and the recalled fatherly murmur). Dialogue is present but rare, so narration clearly dominates.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt requires much dialogue; it mainly specifies reflection, memory, and narrative events. A mostly narrated story with only rare quoted speech is therefore not directly dictated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story mainly moves among a small set of related places in rural Northern Ireland: the current coop/shed, the house yard and kitchen table in Eglish, and the Dungannon road nearby. These are several distinct locales, but all within one local region rather than multiple regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where the narrator, tending to a \"slash-throat\" hen injured by the pointer Sherlock, reflects on a childhood memory of their father in Eglish expertly sewing up a chicken.",
+      "prompt_reasoning": "The prompt explicitly gives at least two locales, the present care setting and the childhood setting in Eglish, and also mentions the Jhangiri Mahal coop. That supports several related locations within one region, though the exact number and scope are still story-level choices."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narrator directly names emotions for Sherlock and himself, using words like 'remorseful,' 'sorrow,' 'humiliation,' and 'surprise,' rather than relying only on indirect cues or metaphors.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for the narrator to \"reflects on\" and \"navigate\" the situation, but it does not require emotions to be stated explicitly rather than shown indirectly. The choice to name feelings is therefore not directly prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story mostly follows a single present-moment episode, but it intermittently shifts to a memory from thirty years earlier and a brief reflection on a past summer. These are clear temporal jumps, though they are limited and not highly fragmented or frequent.",
+      "prompt_driven": true,
+      "prompt_basis": "reflects on a childhood memory of their father in Eglish expertly sewing up a chicken",
+      "prompt_reasoning": "The prompt explicitly requires a present action and a childhood memory, which necessitates at least one time shift. The exact amount and sharpness of discontinuity remain the writer's choice, but the presence of temporal jumps is prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

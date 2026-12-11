@@ -1,0 +1,67 @@
+{
+  "story_title": "The Cairene Purse",
+  "prompt_id": 2515,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial, not rare. Several extended exchanges (the taxi driver Hamdi, Um Safiya in the widow's house, Yusuf at the tea stall) carry much of the story's information and tension. The opening, the letter, and the long descriptive passages on Aswan's decline and the western quarter are heavily narrated, so narration still leads. Dialogue is not frequent enough to dominate, and it is more than occasional linking, which places the text in the middle of the scale."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "Most of the story's meaningful action takes place in Aswan and its immediate surroundings: the station, the taxi route, the widow's house, the tea stall, the western quarter, the survey station ridge, and the underground passage. Port Said and Alexandria appear only in memory or as brief backdrop, and Cairo and Luxor are mentioned only as distant references. Because the many distinct sites all sit within one region of Upper Egypt, the story fits 'many within one region' better than 'two to four locales' or 'multi-regional.'"
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit external references: an icon of Saint George, a church mural of a blue-eyed Christ holding a globe, Ptolemaic Upper Egyptian ritual architecture, the Alexandria and Cairo settings, a nineteenth-century surveyor's notebook, and the echo of cosmic-horror phrasing in 'those who invite the outer dark.' These are real and recognizable, but they are scattered across a largely invented, science-and-grief narrative and do not shape its texture or structure. That places it above one or two minor allusions and below a passage where allusion drives the prose."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The fictional narration (Adel's first person) never addresses a reader as such. Its only direct address is to Adel from Beatrice's notebook ('If Adel ever reads this...'), which is a character addressing another character. The submitted text, however, opens and closes with an assistant-style frame that speaks directly to the requester ('I can do that...', 'If you want, I can continue immediately with Part II'). Because that frame is part of the story as supplied and explicitly addresses 'you', direct address is present. The fiction proper is metafictionally self-aware in other ways but does not break the fourth wall itself."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Beyond the main quest to find Beatrice, the excerpt develops several threads that bear on the plot: Adel's grief over his stillborn daughter Mariam and his estrangement from Beatrice, which Yusuf's revelation directly activates; the community's panic, police pursuit, and penitent processions; and the ensemble of Hamdi, Um Safiya, and Yusuf, each with their own knowledge and agendas. These interweave with the central mystery rather than serving as brief asides, so they go beyond one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "Adel is portrayed as guarded, self-protective, and emotionally bricked-up. He uses routine to avoid hope, delays answering his sister's plea, and dismisses her world with reflexive rationalism. The narration repeatedly frames these habits as shortcomings: the 'shame' of not having gone when she asked, grief masquerading as discipline, and Beatrice's note that 'if Adel ever reads this' she tried to use proper measurements. The closing line, 'You shouldn't have waited so long,' confirms that his withdrawal is the flaw the story critiques, rather than a morally mixed or subversive portrait."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative moves forward in an essentially linear sequence: arrival in Aswan, the taxi ride, the widow's house, the tea stall, and the descent into the shaft. Temporal disruption is limited to smooth, clearly signposted backstory: Alexandria childhood, Nora and the lost daughter Mariam, Beatrice's two years in Aswan reported by Hamdi, and the 'three nights ago' incident relayed by Um Safiya. These embedded recollections are brief and do not scramble the chronology, so the disruption is occasional and mild rather than frequent or sharp. The opening meta-frame about the story's length sits outside the story itself and does not affect its internal time handling."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Adel's emotions are mostly rendered through bodily sensation and figurative language rather than labels or action alone. His throat goes dry, his 'mouth had gone utterly dry,' his vision pulses, the 'world narrowed with exquisite violence,' and he feels 'a true tremor of unease.' Grief is cast as topography ('grief itself had become topography') and as a masquerade of discipline, and the sea 'draining away' in his dreams externalizes loss. Explicit labels do appear ('angry now in earnest,' 'irritation rising'), but they are less frequent than the embodied and metaphorical rendering. Behavioral cues are present but usually accompany bodily description, and emotions are not consistently suppressed or ambiguous."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

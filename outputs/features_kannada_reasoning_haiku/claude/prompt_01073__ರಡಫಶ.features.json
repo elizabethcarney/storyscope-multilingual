@@ -1,0 +1,67 @@
+{
+  "story_title": "ರೆಡ್‌ಫಿಶ್",
+  "prompt_id": 1073,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The narrative is physically anchored in one place: the Galveston beach by the seawall, including the sand, the parking lot, and the lifeguard tower. The protagonists start from home and then stay on the shore all night. Other places (Sabine Pass, Matagorda Bay, Astroworld, San Antonio, the mother's house) appear only as memories or future plans, not as spaces the story actually inhabits. Those remote references do not make it a multi-locale story."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "No passage addresses the reader as 'you' or as an audience. Dialogue is exchanged only between the narrator and Kirby, and the italicized coda is third-person-like narration of the narrator's walk home. The narration never turns outward to a reader, so the answer is the non-address option. The feature list names 'no direct address' as a value, but the format rules specify yes/no for binary features, so I used 'no'."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is frequent, with many short, clipped exchanges between Kirby and the narrator, especially in the middle sections. However, substantial narrative passages carry much of the text: the opening description of the Galveston shore, the reflections on the red drum's drumming, the memories of Kirby's father and the 'mute' fish night, the description of the sofa and BMW, and the closing dawn passage. Dialogue and narration share the weight roughly evenly, which fits the balanced option better than 'frequent with some narrative linking,' where narration would play only a connective role."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the night of fishing for redfish on Galveston beach. Two secondary threads run alongside it: the narrator's family matter (the sister wants to sell their mother's house, and the car loan is overdue) and Kirby's mother's hospitalization. Both are raised mainly through dialogue and reflection rather than developed as independent arcs, and they never gain their own scenes or resolutions. They are substantive but minor, so this is not 'multiple interwoven' or 'ensemble' arcs, and they are more than none."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is sympathetic but flawed: he avoids the Monday report and the house decision, drinks heavily to escape, and admits he can neither accept nor refuse the sale. The story does not condemn him, and it grants him a quiet moment of clarity and a tentative resolve to speak with his sister. It does not celebrate him as heroic, nor is he framed as a tragic figure undone by a flaw or as a subversive antihero. The stance is therefore mixed."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story runs largely in chronological order, moving from 9 p.m. through midnight to dawn, with the present-tense action in sequence. The disruptions are mild and embedded: brief analepses to high school days, the Sabine Pass catch thirteen years earlier, and the father's Matagorda Bay coffee memory. The closing italicized coda, which revisits the scene after the narrator has left, is the sharpest break, but it is short and reads as a quiet frame rather than a sustained disruption. Frequency and sharpness are low, so 2 fits better than 1 or 3."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage names many external references: real places (Galveston, Sabine Pass, Matagorda Bay, San Antonio), brands and products (Prius, BMW 3-Series, Coca-Cola, Ram rum, Astros cap), a cocktail (Cuba Libre), a historical event (Hurricane Alicia), and an amusement park (Astroworld). These recur throughout and give the Texas coastal setting its concrete texture. They do not form a literary intertext or dominate the emotional core, so the density is frequent and shaping rather than very dense or incidental."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are mostly shown through gestures, actions, and dialogue rather than named. Kirby's grief and worry appear in his tight jaw, his fixed gaze, his refusal to talk about his father, and his shoulder-touch exchange. The narrator's cold, fatigue, and unease are shown through physical acts like pulling his cap down, drinking, and standing at the rod. Explicit labels are rare ('ಭಯ ಮತ್ತು ಸಂತೋಷ ಒಟ್ಟಿಗೆ' is one), and the emotional subtext is often ambiguous. Embodied metaphors such as 'the sea breathes' appear, but the dominant mode is observable behavior. The 'suppressed' alternative is partly plausible, but the story still shows feelings through visible action more than through consistent concealment."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

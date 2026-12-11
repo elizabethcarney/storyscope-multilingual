@@ -1,0 +1,96 @@
+{
+  "story_title": "THE CAMEL'S BACK",
+  "prompt_id": 2683,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted dialogue throughout major scenes (especially the quarrel, the taxi ride, the camel confrontation, and the proposal), but it is still heavily supported by narration, description, and omniscient commentary. Dialogue is frequent, yet it does not dominate enough to make the text mostly conversational.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly pushes the story toward lots of spoken interaction because it requires a quarrel with Betty, a taxi-driver companion, and an absurd social event involving a mock wedding. Those elements make frequent dialogue likely, but the prompt does not explicitly require a dialogue-heavy balance, so the exact proportion is still a stylistic choice."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of recurring physical places: Betty's father's house on Millionaire's Row, the Clement Street bar/alley where Perry and Benny assemble the camel, Perry's apartment in the morning, and most centrally the Tallyho Club. These are multiple locales, but they remain within one city and one night, so it is not multi-regional or international.",
+      "prompt_driven": true,
+      "prompt_basis": "attend a costume ball as a two-person camel, recruiting a cynical taxi-driver as his hindquarters. As the evening at the Tallyho Club's circus ball unfolds",
+      "prompt_reasoning": "The prompt names several concrete settings that naturally limit the story to a few locales: Betty Medill's quarrel scene, the taxi ride and costume assembly, and the Tallyho Club's circus ball. That makes a small set of recurring locations a direct consequence of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration occasionally generalizes to the reader in a broad, aphoristic way, but it does not directly address the reader or audience with a second-person 'you' as such. The closest moments are proverbial remarks in the Epilogue, not direct reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt requires direct address to the reader or audience, only the story events and tone. Whether the narration breaks the fourth wall is entirely up to the writer."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains several explicit cultural and literary references that shape its texture: Pre-Raphaelite painters, jazz, society columns, the Jazz Age, and named venues like the Tallyho Club. These allusions are frequent enough to matter stylistically, though the story remains primarily original rather than driven by external reference.",
+      "prompt_driven": true,
+      "prompt_basis": "the Jazz Age's theatrical folly",
+      "prompt_reasoning": "The prompt explicitly situates the story in the Jazz Age and at a named society venue, and it invokes theatrical costume-ball folly. Those details make period and cultural allusions very likely, though not every specific allusion used in the story is dictated by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one central romantic arc, with only minor secondary arcs: Benny's role as the taxi driver/observer and the mock wedding's social comedy. These support the main plot rather than forming multiple independent subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt supplies one central plotline: Perry's heartbreak, his drunken camel disguise, and the mock wedding that turns real. It does not require additional subplots, so any minor secondary arcs arise from the writer's choices rather than from the prompt itself."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats Perry positively: his absurd but sincere actions are vindicated, his fear is overcome, and the story endorses his emotional honesty and commitment. He is flawed and foolish, but the ending frames him as redeemed rather than critiqued.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for Perry to confront the consequences of his chaotic impulses and the true nature of his affections, but it does not specify whether the ending should vindicate him, condemn him, or remain mixed. The positive or heroic moral framing is a narrative decision beyond the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ emotions are frequently stated directly in the narration and dialogue, such as Perry being 'afraid,' Betty being 'furious,' and explicit references to love, relief, and excitement, rather than being conveyed mainly through purely behavioral cues or ambiguous metaphors.",
+      "prompt_driven": true,
+      "prompt_basis": "Perry Parkhurst, heartbroken after a quarrel with Betty Medill",
+      "prompt_reasoning": "The prompt specifies emotional states and motivations in a direct way: Perry is 'heartbroken' and Betty is part of a quarrel, with the story centered on his 'true nature of his affections' and 'unexpected consequences.' That encourages explicit emotional labeling in the prose, though it does not strictly require it."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story mostly proceeds in a near-chronological line, but it repeatedly jumps forward and backward in time through explicit flashbacks ('four hours ago,' 'two years,' 'three weeks ago,' 'later—considerably later,' and the epilogue spanning years). These shifts are noticeable and recur several times, though they do not create a heavily fragmented nonlinear structure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt itself is a straightforward short-story situation with a single evening's comic escalation. It does not call for flashbacks, epilogues, or other time jumps, so a discontinuous chronology is not directly supplied by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

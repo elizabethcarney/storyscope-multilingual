@@ -1,0 +1,67 @@
+{
+  "story_title": "黑刺李",
+  "prompt_id": 1097,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story draws almost entirely on its own invented world and natural imagery: the blackthorn, snowdrops, the village of Tomai, and the seasons. It makes no explicit reference to external literary works, myths, historical events, brands, or named cultural artifacts. Phrases such as '盲者的手' (a blind person's hands), '祈祷' (prayer), and '羊奶' (goat's milk) are generic comparisons, not allusions. The passage therefore has no clear allusions, which places it at the lowest value on the scale."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story stays almost entirely on one hillside above the village of Tomai, where the blackthorn stands among rocks and snowdrops. The village appears only as a view from below and as the source of human actions, and the mentions of a sea beyond and a mountain pass are brief background, not inhabited locales. The narrative never moves the protagonist to a second place, so a single primary location fits better than a multi-locale or regional option."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The plant narrator speaks throughout to itself and to the reader-as-observer, never to a 'you' who is the reader. Its direct speech targets are the villagers, who appear only in quoted lines ('别让刺丛遮了花', '把这恶东西砍薄些') and in third-person reports ('他们不知道'). The closing lines ('让他们叫我什么都可以。我知道我是谁。') are addressed to no one outside the fiction. Nothing breaks the fictional frame to speak to readers or an audience as such, so the 'yes' and 'direct address present' options do not fit. The label is taken from the allowed list, since the binary rule's 'no' does not match the listed options exactly."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is almost entirely interior narration by the blackthorn bush. Direct speech appears only in a handful of brief quoted lines: the villagers' three-line block ('别让刺丛遮了花', '把这恶东西砍薄些', '这冬天的灌木总压着春天') and a few short embedded quotes such as '瞧这刺丛，活该叫冬天啃成这样'. Most other speech is reported indirectly ('说要给春天清条路', '她说得混乱'). Dialogue is therefore rare but clearly present, which fits better than 'almost none' given the several direct quotations, and far from the frequent dialogue of options 4 or 5."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is largely a single monologue arc: the blackthorn guards the snowdrops and is misjudged by villagers. Secondary threads exist, such as the girl and goat incident after the first cutting, the villagers' growing rumors, and the repeated pruning. These are episodic and subordinate rather than independently developed arcs that weave together, so they fit one or two minor subplots better than an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently sympathizes with and vindicates the blackthorn, presenting its endurance, self-sacrifice, and protective vigilance as moral virtue. It explicitly rejects a conventional heroic posture ('树与灌木的忍耐，从来不是英雄式的'), but the evaluative stance remains affirmative rather than critical, ambivalent, or subversive. The villagers' misjudgment is framed as the failing, not the protagonist."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative moves frequently between timeframes: a general opening about the root's long span, a flashback to the first emergence of the snowdrops, a summary of recurring yearly cycles, a specific severe winter, a single March axing, a later old age, and a return to the present in the final lines. These shifts are often signposted ('那年', '从那以后', '后来', '最后'), and the broad seasonal cycle is recounted iteratively rather than in one linear sequence. The disruption is noticeable but not sharp or confusing, so a middle value fits better than 1 or 5."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's feelings are mostly rendered through bodily sensation and imagery rather than labels. The blackthorn's pain appears as '木质部在痛里发白' (xylem whitening with pain), its body '整株都抽紧了，像一张被猛然拉开的网' (tightening like a stretched net), and its grief as 'the cold binding the branches like a torture device.' Its care for the snowdrops is shown through physical acts: leaning its branches against the wind, holding leaves over their roots, and '把刀轻轻放到我身上' (laying the blade on it gently). Explicit labels do occur ('我替她们害怕', '我比迎接暴雪时更恐惧', '我从未怨过雪滴花'), but they are a minority. Behavioral cues and suppression also appear, but the dominant channel is embodied metaphor, so the other options fit less well."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

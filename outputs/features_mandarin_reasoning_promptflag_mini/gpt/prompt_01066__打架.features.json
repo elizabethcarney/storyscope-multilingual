@@ -1,0 +1,96 @@
+{
+  "story_title": "打架",
+  "prompt_id": 1066,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks in first person and reflects on events, but never directly addresses the reader or audience with a second-person 'you' or equivalent audience address.",
+      "prompt_driven": true,
+      "prompt_basis": "请从叙述者的视角写一个短篇故事。",
+      "prompt_reasoning": "The prompt explicitly requires a first-person narration: '请从叙述者的视角写一个短篇故事。' That makes direct reader address unlikely and supports a narration that does not break the fourth wall."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many quoted exchanges among the narrator, Dan, Percy, and Bevin, especially in the middle sections, but it is still substantially driven by descriptive narration and reflective commentary. Dialogue is frequent, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story involving several enacted scenes—meeting Percy Doctor, singing a duet, exploring their inner world, and dealing with Mrs. Bevin in Wormley—so a dialogue-heavy but still narrated story is a natural consequence. However, the exact dialogue-to-narration balance is not explicitly specified."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits several distinct places, but only a small number: the school playground, the route/corridor into Wormley, the house itself, and specifically the attic/loft. These are multiple locales, yet they all remain within one immediate setting rather than many regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "在操场打架后\n从与珀西医生一起编排精巧复杂的二重唱，到探索他们秘密而奇幻的内心世界，同时还要应对像贝文太太这样的客人在丹那座格外凌乱却美妙的房子“沃姆利”里的古怪行为",
+      "prompt_reasoning": "The prompt names the main settings the story must visit: the playground, Percy Doctor's duet scene, and Dan's house '沃姆利'. It also implies movement through a few connected spaces within that house, but not an exact count of locales."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear external-culture references and allusive names/phrases, such as '交响曲' and '二重唱' as musical-art terminology, plus incidental references like '拉丁文' and '礼仪指南,' but it does not rely on dense, sustained allusion to specific external texts, myths, history, or brands. The allusive texture is light and mainly decorative rather than structurally dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not call for external allusions, historical references, brands, or literary references beyond the named characters and place. Any such allusive density would be a writerly choice, not something directly required by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is mainly a single coming-of-age meeting and friendship arc. There are a few secondary threads—building the song, interacting with Bevan Mrs., and exploring the attic kingdom—but they support the main plot rather than forming separate substantial subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "从与珀西医生一起编排精巧复杂的二重唱，到探索他们秘密而奇幻的内心世界，同时还要应对像贝文太太这样的客人在丹那座格外凌乱却美妙的房子“沃姆利”里的古怪行为",
+      "prompt_reasoning": "The prompt specifies a main sequence of events plus a few secondary elements—Percy Doctor, the secret inner world, and Mrs. Bevin's behavior in Wormley. That supports at most a couple of minor supporting arcs, though the exact subplot structure is still up to the writer."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately celebrates the protagonist as imaginative, resilient, and good-hearted. Although he is bruised and rebellious, the story presents him sympathetically and ends by affirming his growth, friendship, and creative courage.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者是个顽皮的男孩，在操场打架后弄得黑眼圈、鼻子流血，却因此与丹结下了一段意想不到的友谊；丹是他新认识的同伴，同样富有想象力，也同样有艺术天赋。",
+      "prompt_reasoning": "The prompt frames the narrator as a mischievous boy who nevertheless forms an unexpected friendship, and asks for the story from his perspective. That strongly points toward a sympathetic, affirming treatment of the protagonist rather than a critical or antiheroic one."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative mainly proceeds chronologically through one afternoon, but it includes several retrospective remarks and a brief future reflection ('many years later'). These shifts are noticeable but not frequent or highly disruptive, so the temporal jumps are moderate rather than extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly sets the story in '整个下午' and describes a sequence of events that unfolds during that afternoon. But it does not specify flashbacks or future reflections, so the degree of temporal discontinuity is a writerly choice beyond the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ emotions are often stated directly with labels like 'laugh', 'proud', 'annoyed', 'appreciative', 'worried', and 'grateful', rather than only inferred from subtle behavior or purely bodily description.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for an imaginative, artistic friendship and specific social interactions, but it does not prescribe how emotions should be rendered. Whether they are stated explicitly or conveyed indirectly is a stylistic choice not determined by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

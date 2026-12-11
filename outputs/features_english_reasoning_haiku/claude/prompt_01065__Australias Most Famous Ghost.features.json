@@ -1,0 +1,67 @@
+{
+  "story_title": "Australia's Most Famous Ghost",
+  "prompt_id": 1065,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story contains no direct quoted speech. Farley's testimony to the magistrate and his later retellings at the inn are summarized in indirect narration ('He told the story plainly'; 'he would tell it without embellishment'). The only spoken word, 'Frederick,' is italicized and never voiced, and the figure's moan is described rather than rendered as speech. The text is almost entirely narration and description, so the lowest value on the scale fits best."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves among several distinct places, including Farley's barn, house, and south paddock, the fence line, the creek along the lower boundary, Fisher's land, the log crossing where the body is found, the magistrate's office, and the inn. These all sit within the Campbelltown district of colonial New South Wales. The story never leaves that region, so it is not multi-regional or international, and the locales are more than the single primary location or two-to-four cluster would suggest."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is grounded in a real historical setting (Campbelltown, 1826, the convict system, freed convicts, a magistrate's inquiry), and the name George Worrall may echo a real colonial figure. These are light historical touches rather than explicit allusions to external texts, myths, or cultural artifacts. The Gothic revenant motif is not tied to any named source. The allusive texture is therefore minor and does not shape the passage, which fits the 'one or two minor allusions' level better than 'several allusions' or higher."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is written in close third-person past tense and never addresses the reader as 'you' or acknowledges an audience. Its narration stays inside the world of 1826 New South Wales, following James Farley's perception. The closing lines ('He had seen what the dead required of the living. He did not pretend it had been anything less.') are declarative and do not turn toward the reader. The value list gives 'no direct address' as the option for this case, so I used it instead of the plain 'no' named in the binary format rule."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single investigative thread: Fisher's disappearance, the figure's revelation, the discovery of the body, and Worrall's arrest and execution. Worrall's prosperity and the district's unease are details of that same thread, not independent arcs. Farley's later life at the inn is a brief coda, not a subplot."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Farley is presented as a man of unblemished reputation who does not drink, embellish, or seek attention. He reports the uncanny event plainly, at personal cost to his credibility, and his testimony brings a killer to justice. The narrative closes by honoring his steadfastness ('He did not pretend it had been anything less'). No tragic flaw or moral ambiguity in him is shown, so the stance is affirmative rather than critical, ambivalent, or subversive."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Farley's emotional states are mostly rendered through the body: his lantern shakes in a hand that 'made that decision independently,' he is 'shaking from the soles of his feet to the crown of his head,' he feels the moan 'in his back teeth and behind his eyes,' and the dogs 'pressed themselves flat' against the boards. The story rarely names feelings outright (the one 'horror' is attached to the scene, not stated as Farley's emotion). Behavioral cues such as his guarded telling of the story also appear, but the bodily sensations and figurative physical descriptions are the dominant mode, so the other options fit less well."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is almost entirely linear, moving from the night encounter to the magistrate the next morning to the discovery of the body and the trial. Its few temporal departures are brief and clearly signposted: the backstory on Fisher's disappearance 'some months prior', the flash-forward to Farley telling the story 'in later years' at the inn, and the summarized arrest, trial and hanging. These jumps are infrequent and mild, and none of them scrambles the chronology or forces the reader to reconstruct the sequence, so the score sits at the low end of the scale rather than the middle."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

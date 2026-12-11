@@ -1,0 +1,67 @@
+{
+  "story_title": "ಝಾಹ್ನೂರ್‌ನ ಫ್ಯೂರಿಗಳು",
+  "prompt_id": 1064,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears throughout the story in substantial exchanges, such as the Tomsin-Doolni-Roalp scenes and the Yarlyamah conversations. Long passages of descriptive narration, backstory, planetary description, and internal reflection are also substantial, and neither mode dominates. Dialogue is neither rare (option 2) nor dominant with minimal exposition (option 5), so the balanced option fits best."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and never turns to the reader. The second-person forms ('ನೀವು', 'you') appear only in dialogue, where characters address one another (Tomsin to the observers, Yarlyamah to Tomsin, Doolni to Rolpl), not an audience outside the fiction. The story's closing reflections are framed around the observers' inner states and the planet, not around a reader. Under the binary rule, the answer is 'no', which corresponds to the 'no direct address' option."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit allusions to external myth and culture: the Furies (a named Greek mythological reference, used as the entities' name and recurring motif), a Midas-like tradition of greed stories in human mythology, and 'ancient judges' in the opening comparison. Other references are lighter, such as the Earth-based gold-rush anecdote and the 'hasya/kalpane' framing. These allusions recur but do not dominate the texture, which is driven mainly by invented science-fiction vocabulary and atmospheric description. That fits 'several allusions, not dominant' rather than a densely allusive or allusion-shaped passage."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Tomsin's obsession and breakdown. Secondary threads exist, such as the three observers' differing interpretations (Doolni's records, Yarlyamah's philosophical doubts, Rolpl's pragmatism) and Tomsin's childhood gold-panning memory. These are developed but remain subordinate, with no separate arcs that interweave substantively, so 'one_or_two_minor_subplots' fits better than 'no_significant_subplots' or 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "Tomsin's hunger for recognition and wealth, and his need to be 'the one who found it,' is presented as the flaw that drives him to deception, self-harm at the sinkhole, and institutionalization. The narrative shows sympathy for his wounded past (the 'nobody' backstory, the childhood gold dream), but it frames his desire as a destructive weakness rather than heroism or a morally mixed triumph. The ambiguous ending about the planet's 'response' does not overturn this critique of his flaw."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's present action centers on a small set of distinct places on Zahnur: the Tolvian observation center (the main setting), the barren plain around the crash site, and the rock hollow/lava-tube pit where Tom is trapped. Earth appears mainly in memory (the childhood riverbank) and as the destination of the rescue ship, so it is not a sustained locale. Because the core inhabited locales number roughly three and stay within one planet, 'two to four locales' fits better than 'many within one region', which implies a wider spread of places than the narrative actually uses."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological, with a clear day-count structure (Day 7, 8, 9, then 'seventeen days' until rescue). Disruptions are moderate and signalled: analepses such as Tamsin's childhood river-gold memory, prolepses like 'Doolni would recall it many times afterward' and 'Yaryalmah later wrote', and a final flash-forward to 'many months later.' These jumps recur across section breaks but are not abrupt or heavily fragmented, so a mid-range rating fits better than the extremes."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are conveyed mainly through observable behavior: Tomsin laughs, cries, shouts, pushes Rolpl aside, paces, stands at the window for 41 minutes, sways his head as if in conversation, and tries to dig with his hands. The narration rarely names feelings directly, and when it does ('ಕೋಪಗೊಂಡ', 'ನಿರಾಳತೆ') it is sparse. Some embodied sensations appear too (changed breathing, widened eyes, trembling, burning pain), and there are metaphors ('ಖಾಲಿ ಕೈಯ ಹಸಿವು', 'ಮಹಾಸಂಪತ್ತಿನ ತೂಕ'). These are secondary to the action-driven portrayal, so behavioral cues are the most common channel. The alternative 'embodied_sensations_and_metaphors' is a close second, and the ambiguous, suppressed affect of Yarlyamah does not describe the story as a whole."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

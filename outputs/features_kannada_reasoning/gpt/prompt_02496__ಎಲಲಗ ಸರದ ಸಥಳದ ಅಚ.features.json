@@ -1,0 +1,67 @@
+{
+  "story_title": "ಎಲ್ಲಿಗೂ ಸೇರದ ಸ್ಥಳದ ಅಂಚು",
+  "prompt_id": 2496,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial stretches of descriptive and expository narration, but also many extended direct exchanges among Lorraine, Will, and the dogs. Dialogue is frequent and important, yet it does not dominate the text over narration."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits the Very Memorial Library, but also meaningfully includes the western edge/road outside and the hidden lower archive ('Incomplete Objects' collection). These are a small number of distinct physical locales within the same immediate area, not just one room but not a broad regional journey either."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural/textual allusions, most notably the dog name 'Baskerville,' which evokes Sherlock Holmes/The Hound of the Baskervilles. Most of its references are internally generated rather than external, so the allusive texture is present but minor."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are usually shown through pauses, gestures, tone shifts, decisions, and physical reactions—e.g., Lorraine stopping her pen, Will’s shortened voice when afraid, or characters acting tensely—rather than frequent direct emotion labels or sustained metaphorical interior sensation."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly narrated in forward progression, but it includes moderate temporal disruption through iterative summaries ('every morning,' 'for months'), retrospective background exposition, references to not-yet-written future events, and metafictional causal loops where events and writing precede each other. These shifts are noticeable and conceptually sharp, but they do not fragment the chronology constantly enough for the highest levels."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader as 'you' in the sense of an audience address, nor does any character speak to a reader outside the story. Although one book title contains 'you,' it is an in-world title, not direct reader address."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Lorraine confronting the unfinished-story crisis and choosing how to recover Will. Secondary material exists—especially the mystery of the library’s hidden archive and the investigation of the world’s edge—but these function as limited supporting arcs rather than multiple equally developed interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately frames Lorraine as courageous and morally validated: she accepts risk, uses imagination to create a path, and descends to try to save Will and possibly restore the world. The ending clearly admires rather than condemns her choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    }
+  }
+}

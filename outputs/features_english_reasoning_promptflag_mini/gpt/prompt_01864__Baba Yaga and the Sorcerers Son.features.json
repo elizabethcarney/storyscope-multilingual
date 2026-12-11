@@ -1,0 +1,96 @@
+{
+  "story_title": "Baba Yaga and the Sorcerer's Son",
+  "prompt_id": 1864,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct locales—the Underearth cavern, the Market of Echoes, the route back through strange underground terrain, and Johann’s laboratory/tower—yet all of them are connected to one overarching region/world rather than spanning multiple real-world regions or separate worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "Baba Yaga, known for her wisdom and wickedness, finds her spinning house on chicken legs stuck in the Underearth, when the clumsy sorcerer's son, Johann, falls through the roof of the world after a magical experiment gone wrong. Explore their unlikely encounter and the bizarre journey they undertake",
+      "prompt_reasoning": "The prompt directly requires several locales and a journey: Baba Yaga's house is stuck in the Underearth, Johann falls through the roof of the world, and they undertake a 'bizarre journey.' Those instructions make multiple connected locations likely, though not the exact number or specific places."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted dialogue throughout, especially in the middle sections, but it is still interwoven with extensive narration, description, and scene-setting rather than being dominated by speech.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify dialogue amount, but the required encounter and journey are likely to involve conversation. The actual proportion of dialogue versus narration is a stylistic choice rather than something explicitly demanded by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration speaks about Baba Yaga and Johann in third person and never directly addresses the reader or audience with a 'you' in an authorial, reader-facing way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for breaking the fourth wall or direct address to the reader. It requests a story in a fairy-tale mode, but that does not require narration that speaks to the audience."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story contains many explicit external-cultural references and folkloric allusions—especially to Baba Yaga, saints, angels, nursery tales, and a fairy-tale-like market of echoes. These references are frequent and help shape the passage’s atmosphere, though the prose is not built primarily as a web of direct quotation or dense intertextuality.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where Baba Yaga, known for her wisdom and wickedness, finds her spinning house on chicken legs stuck in the Underearth, when the clumsy sorcerer's son, Johann, falls through the roof of the world after a magical experiment gone wrong.",
+      "prompt_reasoning": "The prompt explicitly names Baba Yaga and invokes a folkloric, fairy-tale setting with 'roof of the world,' 'Underearth,' and a 'spinning house on chicken legs,' all of which strongly invite mythic and allusive material. However, the specific density of allusions beyond those required elements is still a writerly choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is driven by one main arc—Baba Yaga and Johann freeing the hut from the Underearth—with only minor secondary threads, such as Johann’s fear of becoming like his father and the exchange in the Market of Echoes. These support the main plot rather than forming separate interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires one main event sequence and a journey, but it does not specify any secondary arcs or subplots. The presence of minor supporting threads, such as Johann's personal fears or side encounters, is not directly mandated."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Baba Yaga is portrayed as dangerous, abrasive, and possibly cannibalistic in reputation, yet also wise, helpful, and ultimately protective. The story does not frame her as purely heroic or purely villainous, but as morally mixed and compellingly ambivalent.",
+      "prompt_driven": true,
+      "prompt_basis": "Baba Yaga, known for her wisdom and wickedness",
+      "prompt_reasoning": "The prompt explicitly characterizes Baba Yaga as 'known for her wisdom and wickedness,' which points toward a morally mixed portrayal. This directly supports an ambivalent stance rather than a purely heroic or villainous one."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters' emotions are often named directly (e.g., Baba Yaga's 'rage,' Johann's 'afraid,' 'astonishment,' 'reverent dismay'), rather than only implied through bodily sensation or action.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for an encounter and journey and hints at blurring reality and dream, but it does not require emotions to be stated explicitly rather than shown indirectly. That mode is a stylistic decision."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative makes several clear temporal jumps: it begins in the middle of an ongoing crisis, then flashes back to 'Three days earlier,' later moves through an extended journey with compressed time, and finally jumps back to the laboratory/afterward. These shifts are noticeable and recurring, though the story still remains broadly intelligible rather than highly fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt supplies a basic narrative situation and requires a story, but it does not ask for flashbacks, temporal jumps, or disrupted chronology. Any discontinuity in time would be an authorial choice, not a direct consequence of the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

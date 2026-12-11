@@ -1,0 +1,67 @@
+{
+  "story_title": "信使",
+  "prompt_id": 2454,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit cultural and place references: the Bighorn Mountains, the town of Sheridan (谢里登), Thanksgiving, the Cheyenne language and Cheyenne owl symbolism, the sheriff's antique pocket watch, and the Western sheriff-deputy genre frame. These are real but scattered rather than structuring the text. Its texture is mainly carried by original imagery and dialogue, not by a dense web of external references, so 'several allusions but not dominant' fits better than the frequent or very dense options."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's physical action centers on one trailhead parking lot and the Forest Service portable toilet beside it. It then moves to a few other meaningful spaces: the mountain road the truck descends, a roadside pullout where Walter makes his phone call, and the distant lights of town. Katie's location in another state is present only as a voice on the phone, not as a place the characters inhabit. That makes roughly two to four distinct locales, all within one region, rather than a single location or many separate regions."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Dialogue is frequent throughout, especially in the rapid back-and-forth exchanges between Walt, Vic, and Henry and in the phone call with Katie, where short quoted lines carry much of the scene. Narration still does substantial linking work, with long descriptive passages (the owl's appearance, the dusk landscape) and interior reflection (Walt's memories of Martha and Katie). Dialogue clearly outweighs narration in the middle and late sections, but the text is not dominated by speech, so the value sits at 'frequent with some narrative linking' rather than 'dominates.'"
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and close to Walt, and no passage speaks to a reader as 'you the reader' or to an audience. The closest candidates are Vicky's remarks such as 'this story's opening is like you' and 'a rhetorical prophecy,' but she speaks to Walt or Henry inside the fiction, not to the reader. The story's self-reference stays within its diegesis, so the 'direct address present' option does not apply. Note that the format rules call for 'yes' or 'no' on binary features, but this feature's listed values are three-way, so I used the listed value that fits."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Beyond the central owl-rescue episode, the story carries several substantive threads that interweave: Walter's daughter Katie's pregnancy and the name 'Lora,' Walter's grief over his late wife Martha, Henry's recurring 'messenger' theory, and Victoria's own ongoing bantering arc. These threads are developed across the story, connect to one another, and reach resolution (Walter's phone call to Katie). The ensemble of three central characters further supports this value over 'one_or_two_minor_subplots.'"
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats Walter sympathetically throughout. His stubbornness, emotional reticence, and difficulty expressing feeling are noted with gentle humor, but they are framed as human limitations he works through. He acts with care toward the owl, confronts his reluctance by calling his daughter, and visibly grows into the role of grandfather. The story ends by affirming his development rather than condemning or undercutting him, which points to an affirmative rather than critical, ambivalent, or subversive stance."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story runs in largely continuous real time, from the evening fishing trip through the owl rescue, the arrival of the septic truck, and the drive down the mountain. Temporal jumps are infrequent and mostly smooth: Katie's pregnancy call is recounted as a brief past-tense memory, Martha is recalled in a reflective passage, and a closing frame gestures toward the future ('if that child asks later...'). These are embedded without disorienting the reader, so the chronology is only lightly disrupted. The score is not 1 because the story does include several distinct analepses and a short prolepsis, but it is not higher because none of them sharply fractures the sequence."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Most emotional states are conveyed through observable actions and expressions: Walt sighs, frowns, stiffens, and glances; Victoria crosses her arms, covers her nose, and laughs; Henry nods and looks away. Explicit labels are rare, and when they appear they tend to be dialogue or narrator observations (\"你害怕\", \"焦躁\"). Embodied sensations such as the throat moving, sweaty palms, or shoulders shaking appear, but only occasionally and not as the dominant mode. The story is not consistently ambiguous or suppressed, since emotions are reasonably legible through action."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

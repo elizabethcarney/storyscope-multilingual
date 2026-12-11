@@ -1,0 +1,67 @@
+{
+  "story_title": "树",
+  "prompt_id": 2013,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears only a handful of times: the refrain \"欧达！欧达！\" recurs about three times as the tree's whispering, and Mushideus speaks one line (\"命运并不从天上降下。它从地下长出来。\"). Otherwise the text is almost entirely omniscient, summarizing narration and description, with no extended exchanges between characters. That makes dialogue rare but present, not absent (option 1), and far from frequent or dominant (options 4 and 5)."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves among several distinct locales: the olive-grove slopes of Mount Mainalos, Carlos's grave beneath the uncanny tree, the sealed sculptor's workshop in the city, the city's public spaces, and the courtyard where the statue stood. These all sit within one geographical region around the mountain and its surrounding city-state. Nothing extends to other regions or worlds, so neither the single-location nor the multi-regional options fit."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The closing section shifts to second person and speaks to the reader directly: \"如今，若你在无月之夜经过麦那罗斯山，仍可听见那棵树的枝杈在风中彼此摩擦\" (\"Now, if you pass Mount Maenalus on a moonless night, you can still hear the branches...\"). The rest of the story is third-person narration with no other direct address, so this single passage is the only instance, but it is enough to count as direct address to the reader."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage has several explicit classical allusions: Tyche, the Greek goddess of fortune, is named and described through her attributes (cornucopia, rudder, city-wall crown). The setting, Mount Maenalus, evokes Arcadian myth. The sculptor who carves a beloved's likeness from stone echoes the Pygmalion myth. These references are real and shape the story's concerns with fate and art, but the text relies mainly on its own invented world and folkloric supernatural logic, not on dense external referencing. That places it at 'several allusions but not dominant' rather than a very dense allusive texture."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story stays tightly focused on one line: Mudesidas, Carlos's grave, the sculpture, and the tree. The secondary material (the olive-merchant's spoiled fruit, the young men at the grave, the townspeople's rumors about Mudesidas's fate) consists of brief, episodic vignettes that do not develop into independent arcs or interweave with the main plot as substantive subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative sympathizes with Mudesidas's love and grief but clearly judges his conduct. His obsessive, unresolved dependence on Carlos, his refusal to accept death, and his willingness to surrender memory, sleep, reason, and body are presented as the flaw that lets the malevolent natural force take him. The ending frames his choices as a catastrophic failure rather than heroism, or a morally mixed sacrifice, or an antiheroic subversion."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story opens with a present-tense image of the tree, a flash-forward that sets up the mystery. It then moves into a mostly chronological backstory (Karlos's death, the sprouting tree, the statue's completion, the theft, the climax at the grave). Time jumps are signposted and moderate: 'third month after burial,' 'a year passed,' 'the following winter,' 'in the years that followed.' The closing section returns to the present ('如今') and speculates about the tree's nature. The disruption is real but bounded, so a middle value fits better than a sharply fragmented or strictly linear narrative."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters' emotions are mostly rendered through bodily signs and figurative comparison rather than direct naming. Examples include Karlos's 'wet, shining fear' in his eyes, Mouside's 'waxen face' like a man who hasn't slept, the chill that runs through observers ('令人心中发冷'), and the extended metaphors of grief and devotion ('像拾一座即将坍塌的神龛', 'as if chiseling a living creature's shell'). Explicit emotion words such as '恐惧', '哀伤', and '怨怼' do appear, but they are sparse compared with the sensory and metaphorical portrayal. The alternatives fit less well: the characters' feelings are not conveyed by action alone, and they are not deliberately ambiguous or suppressed, since the narrator explicitly names the desire, resentment, and dependence that bind Mouside and Karlos."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

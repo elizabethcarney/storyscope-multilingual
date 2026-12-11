@@ -1,0 +1,67 @@
+{
+  "story_title": "ಕಾರ್ ಬಾಂಬ್",
+  "prompt_id": 1941,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The Kannada story is a close third-person narration centered on Nell, with no narrator intrusion, no second-person address, and no characters speaking to the reader or an audience as such. Dialogue is directed only at Alex, and Siyobhan's imagined question is internal reflection rather than address to the reader. The story therefore contains no direct address to the reader, so 'no direct address' is chosen over 'yes, direct address present'."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story opens with extended narration and interior reflection (the rain, the car park, Nell's memories of Alex's lateness, her unspoken resentments). The central confrontation and reconciliation are carried heavily by quoted speech, with short dialogue exchanges and rapid back-and-forth. Dialogue is substantial but not dominant, and descriptive and interior passages recur throughout, so the balance sits in the middle rather than tilting toward frequent dialogue with linking or dialogue-dominated exchanges."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Almost the entire story takes place inside Nell's Ford Focus in one back car park behind a Rathmines supermarket in Dublin. Other locales (the bar where Alex was detained, the mother's home, the Sunday visits, the earlier birthday dinner) appear only in dialogue or memory and are not inhabited, so the story meaningfully occupies one primary location."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story's explicit external references are sparse: the Ford Focus brand name, the Dublin and Rathmines place names, and a passing mention of a 'Dennis' client-boss. None of these shape the passage or rely on outside texts, myths, or history. The rest of the figurative language (rain as 'music', a sword-edge simile, boiling water) is internal imagery, not allusion. That makes this one or two minor allusions rather than a passage that is allusively dense."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has a few secondary threads: Alex's job threat tied to Dennis's project, the mother's knee surgery and Nel's Sunday visits, and the rent burden. These are real, but they serve the central relationship conflict rather than forming separate arcs or an ensemble. No interwoven multi-arc structure is present, so 'multiple_interwoven_subplots_or_ensemble_arcs' is too strong."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is sympathetic to Nel, validating her exhaustion and loneliness. It also shows her own failings: she suppressed her grievances, hid her mother's condition, and lashed out with cutting anger. Her closing line, 'we're both fools,' and Alex's mirrored admissions frame the fault as shared. The stance is neither straightforwardly heroic nor a clear critique of a single tragic flaw, so 'ambivalent_or_morally_mixed' fits best."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and figurative language. Nell's fingers grip the phone until her nails turn white, her chest feels lighter or heavier, her voice breaks and her eyes grow wet, and her anger is likened to water boiling over. Rain drops are described as blows on her patience. The story does sometimes name feelings outright (such as 'ಒಂಟಿ' or lonely, and 'ಅವಮಾನ' or shame), but these labels are less frequent than the embodied and metaphorical cues. Behavioral cues alone would miss the rich interiority, and the emotions are neither ambiguous nor suppressed."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story runs almost entirely in linear real time, marked by clock times (11 pm, 11:30, 11:55, midnight) and continuous action in the car park. Backstory arrives through brief, clearly signposted recollections (the failed promotion meeting, the mother's birthday in December, the bank loan, the 'four months' of lateness). These are summarized and do not sharply break the present-tense flow, so the disruption is occasional and mild rather than frequent or abrupt."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

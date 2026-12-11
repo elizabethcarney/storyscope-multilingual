@@ -1,0 +1,96 @@
+{
+  "story_title": "GOLDEN GLOVES",
+  "prompt_id": 1233,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural or external references—e.g., Golden Gloves, Paramus, Route 4, Newark, a Marine veteran, and the internet—but these are incidental grounding details rather than a dominant allusive framework.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a former Golden Gloves boxer, which directly introduces one explicit cultural reference and helps justify a low-but-present allusion density rather than none. But the broader set of references mentioned in the reasoning are writer-added, and the exact density level is not strongly dictated by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly reflective first-person narration and description, with multiple short stretches of quoted speech scattered throughout. Dialogue is clearly present and meaningful, but it does not approach a balanced mix with narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue the story should contain. It asks for a short story that explores anxiety, vulnerability, and contemplation, but those could be rendered with much more or much less dialogue."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is told in first person and addresses other characters, but it never directly speaks to the reader or audience as 'you' in a reader-addressing way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or audience. First-person narration is implied by 'the narrator,' but that does not determine fourth-wall breaking."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a few key physical settings: the couple’s apartment/home, the hospital during labor and birth, and remembered past locations tied to boxing and recovery (gym/armory/medical spaces). These are more than a single setting, but the narrative does not range across many active locales within a broad region.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt implies at least a present domestic/pregnancy situation and past boxing history, which makes multiple locales plausible, but it does not require exactly two to four meaningful physical settings. That scope is a storytelling choice."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative repeatedly departs from the present pregnancy/labor timeline for substantial flashbacks and retrospective exposition about the narrator’s boxing career, injury, marriage, and later anxieties. These jumps are frequent and clearly disrupt straight chronological progression, though they remain coherent rather than maximally fragmented.",
+      "prompt_driven": true,
+      "prompt_basis": "where the narrator, once a promising Golden Gloves boxer whose career ended abruptly with a brutal knockout punch from Roland Bush Jr., finds his past trauma resurfacing as his wife Annemarie approaches the final days of her pregnancy",
+      "prompt_reasoning": "The prompt explicitly requires the narrator's past trauma to resurface during the wife's final days of pregnancy, which strongly encourages movement between present experience and past boxing trauma. That naturally drives a substantially discontinuous chronology with flashbacks."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the approach to labor, childbirth, and the protagonist’s emotional transformation. A substantive secondary arc follows his past boxing career and concussion trauma, which informs the present conflict; there are not multiple equally weighted ensemble threads.",
+      "prompt_driven": true,
+      "prompt_basis": "where the narrator, once a promising Golden Gloves boxer whose career ended abruptly with a brutal knockout punch from Roland Bush Jr., finds his past trauma resurfacing as his wife Annemarie approaches the final days of her pregnancy",
+      "prompt_reasoning": "The prompt itself builds in a main present-tense pregnancy/birth arc and a secondary past boxing-trauma arc that resurfaces. That supports the presence of one substantive minor subplot rather than no subplot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is sympathetic to the protagonist and ends with growth, but it does not frame him as purely heroic. It repeatedly highlights his fear, controlling impulses, fragility, and occasional self-deception alongside his love and eventual moral insight.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the narrator's profound anxiety and sense of vulnerability, stemming from his own physical history of pain and deformity, as he contemplates the impending birth and Annemarie's willingness to face a pain he believes he can no longer risk.",
+      "prompt_reasoning": "The prompt asks to explore the narrator's anxiety, vulnerability, trauma, and belief that he can no longer risk pain, which pushes toward a psychologically mixed and sympathetic portrayal rather than a straightforward heroic one. This moral stance is substantially shaped by the prompt's framing."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration repeatedly names emotions directly—fear, shame, relief, terror, love, trust, anxiety—rather than leaving them only in gesture or metaphor. Though bodily cues also appear, explicit labeling is the dominant mode.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the narrator's profound anxiety and sense of vulnerability, stemming from his own physical history of pain and deformity, as he contemplates the impending birth",
+      "prompt_reasoning": "The prompt requires exploration of specific inner states such as anxiety, vulnerability, and contemplation, which directly encourages explicit naming of emotions. While a writer could convey these indirectly, the assigned dominant mode is largely prompted by the instruction to 'explore' them."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

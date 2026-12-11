@@ -1,0 +1,67 @@
+{
+  "story_title": "曼先生有些肉",
+  "prompt_id": 1107,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in the frame exchanges and in the fox-rabbit scenes, but most paragraphs are narration or description (the uncle's retelling, the landscape, the child's interior reflection). Dialogue lines are short and sparse relative to the long narrative passages, so the text is narration-dominant rather than balanced. The story is not almost dialogue-free, so option 1 does not fit, and the dialogue is not frequent enough for options 4 or 5."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story has a single through-line: the rabbit and fox plan and carry out the theft of the pork leg. The frame (the narrator and Uncle Remus, the child's question about whether it counts as stealing) reflects on the tale but does not develop a separate arc with its own stakes. No secondary storyline interweaves with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The rabbit is clever and resourceful, and he also cheats his partner by taking a larger share. The narrative does not condemn him or celebrate him as a hero. Uncle Remus refuses a verdict: 'You say he stole, that's right; you say he lived, that's also right.' The story frames the theft as a survival act while keeping its moral cost open, so the stance is ambivalent rather than affirmative, critical, or subversive."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story moves among a small set of distinct places: the narrator's uncle's yard under the old oak (the frame), the dry forest where the fable's animals roam, and Mr. Man's farmyard with its smokehouse and dog. The cornfield and the narrator's bedroom are brief mentions. These are a few meaningful locales, not many spread across a region, and not a single location."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story has a frame in which a child narrator listens to Uncle Remus tell a fable. Every instance of 你 ('you') is addressed to a diegetic character: the uncle to the child ('你昨天被妈妈叫走', '你看', '你要说他偷了'), or the rabbit to the fox. No passage speaks to an implied reader or audience as such, and the narration never breaks the frame to address the reader. Because the binary format requires yes or no, I use 'no', which corresponds to 'no direct address'."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The main explicit external reference is the name 雷穆斯叔叔 (Uncle Remus), which points to Joel Chandler Harris's Brer Rabbit tales, and the folk tale itself (the rabbit stealing meat with a string and a stone) is a known trickster-cycle plot. Beyond these, the text has only light cultural touches, such as the idiom 葫芦里卖什么药 and the folk-style animal names. Those are not allusions that shape the passage. The density is low, with one or two minor allusions rather than several or a dense allusive texture."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. The embedded fable unfolds in clear sequence (drought, the plan, dusk, the theft, the aftermath), and the frame moves forward from afternoon to sunset to night. The only temporal disruptions are a brief reference to yesterday's interrupted telling and the nested storytelling structure, which create mild layering without sharp jumps. This places the narrative at the low-disruption end of the scale, above minimal (1) because of the frame-within-frame arrangement and the callback to the previous day, but well short of the fragmented or sharply non-linear patterns that would warrant 4 or 5."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily sensation and figurative language rather than named feelings. Hunger is rendered as 饿得前心贴后背 and the narrator's inner state as 心里像有什么东西在慢慢展开. Rabbit's excitement shows up as ears standing straight up and two points of light in his eyes, and his tongue-licking and trembling whiskers add to the physical register. Explicit labels such as 心里痒痒 and 狡黠 appear only occasionally, and the story is not consistently ambiguous or suppressed, so the embodied category fits best."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

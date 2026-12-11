@@ -1,0 +1,67 @@
+{
+  "story_title": "网球爱好者",
+  "prompt_id": 1058,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Dialogue is the main engine of the story, with long exchanges in nearly every section. However, the narration is not minimal. It includes an atmospheric opening, backstory about how the characters met, interior reflection (\"她想的不是沈恒说的话\"), and physical staging such as the glasses, the window, and the lamplight. That linking material is substantial enough to rule out option 5, but it is not the balanced or sparse narration that options 1 to 3 would suggest."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Almost the entire story takes place in one hotel room in Wuhan, with a brief shift to the bathroom within that room. Guangzhou, Shanghai, and Barcelona come up only as memories, references, or future possibilities, and the characters never physically move through them. The story meaningfully inhabits one primary location, so the single-location value fits better than the multi-locale options."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person close, focused on Lin Xia's perspective, and never turns to an implied reader or audience. The second-person 'you' appears only inside dialogue, where Lin Xia and Shen Heng address each other ('沈老师', '林夏'). Nothing in the text breaks the frame to speak to the reader as such, so the story's fictional world remains self-contained."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: the WTA and ATP tours, the real player Carla Suárez (named as 卡拉·苏亚雷斯), a named coach-world figure (托马斯·帕奇), real tournament cities (Guangzhou, Wuhan, Shanghai, Barcelona), the book 《网球战术学》, and the concept of the Grand Slam. These recur across the text and add realism, but they are background texture rather than myths, literary texts, or cultural artifacts that drive the passage. The text is not dominated by allusion, so it fits 'several allusions but not dominant' better than 'frequent allusions that shape the passage' or 'very dense allusive texture'. It is more than the 'one or two minor' level given the number of named entities."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told in largely linear, real-time sequence across one hotel night. The main disruption is a single analepsis in section one, which summarizes how the two met in Guangzhou and how the relationship developed over several dinners. Sections three and five briefly recall the afternoon's match points (the seventh-game break point, the fourth-set deuce), but these are short, contained memory inserts rather than sharp jumps. Because the disruptions are few, mild, and never scramble the sequence, the rating is low, but not the minimum, since the opening flashback and recurring match recollections do interrupt the present-tense flow."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story centers on a single dyadic confrontation between Lin Xia and Shen Heng. Secondary threads, namely her strained relationship with coach Alexei, the Barcelona training-program offer, and the Thomas Pachi coaching contact, are raised and then recede without developing into independent arcs. That makes them minor subplots, not multiple interwoven arcs or an ensemble."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Lin Xia sympathetically and admires her self-critical drive, but it also shows her defensiveness, her refusal to listen, and her habit of deflecting criticism. Shen Heng's critique is shown to be partly right without being portrayed as wholly correct, and the ending leaves her ambition and her choices open. The stance is neither straightforwardly heroic nor condemnatory of a fatal flaw, so a mixed evaluation fits best."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is most often conveyed through bodily sensation and figurative comparison. Lin Xia's breath quickens 'not because of anger,' her shoulders ache, and something in her throat 'loosens.' Feelings are rendered through tennis metaphors ('like a ball landing on the baseline, scattering white chalk') and images such as 'something moved very complicatedly in her heart.' Explicit labels are rare ('累了', '愤怒' appears mainly in negation), and behavioral actions (tossing the bag, standing, turning away) are frequent but usually serve as carriers for these bodily or metaphorical registers. Shen Heng's emotions are often ambiguous ('she couldn't define it'), but that ambiguity is itself expressed through physical and figurative description rather than a consistent suppression of all signals, so the dominant mode is embodied sensation and metaphor."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

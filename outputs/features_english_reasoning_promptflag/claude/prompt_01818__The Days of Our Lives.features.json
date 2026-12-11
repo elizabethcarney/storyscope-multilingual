@@ -1,0 +1,96 @@
+{
+  "story_title": "The Days of Our Lives",
+  "prompt_id": 1818,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator never directly addresses the reader as 'reader' or 'audience.' Phrases like 'You know I stayed' use a generalized second person but do not explicitly address an audience as such.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, tone, and approximate length, but it does not require or forbid direct address to the reader. The absence of fourth-wall breaking is therefore a writer choice, not a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered primarily on Lois's house, but it also meaningfully inhabits Marcus's apartment and briefly but significantly includes other nearby physical spaces such as the garage/driveway and the outside city environment. It does not expand into many distinct regions or countries.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt directly anchors the story in at least one major locale by specifying 'their desolate shared house,' and it also implies some additional spaces through references to 'The Movement' and 'unthinkable acts.' But it does not specifically require the story to inhabit exactly two to four distinct locales; that scope is determined by the writer's execution."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains almost no explicit external allusions to texts, myths, history, brands, or cultural artifacts. Place names like Tempe and Portland function as setting details rather than allusive texture, so the prose does not rely on outside references.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt calls for external references, named cultural artifacts, myths, brands, or historical allusions. A low-allusion style is thus not directly specified by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story contains recurring quoted exchanges and a few longer conversations, but most of the text is retrospective narration, description, reflection, and interior recounting. Dialogue is present throughout yet clearly secondary to the narrator's descriptive and psychological exposition.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not prescribe how much dialogue versus narration the story should contain. Although a psychologically focused horror premise may encourage narration, the assigned ratio is not directly mandated by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the narrator's coercive entrapment under Lois and eventual escape. Secondary material exists—Petra's arrival/departure, Marcus as an outside lifeline, and the Garrett/The Movement mystery—but these support the central arc rather than forming many equally developed interwoven plots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a central relationship-horror plot involving Lois, The Movement, the house, memory, and identity erosion, but it does not specify how many subplots should be developed around that core. The presence of one or two minor subplots is therefore an authorial choice."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is sympathetic to the protagonist as an abuse survivor and frames the final escape as meaningful, but it also emphasizes the protagonist's passivity, uncertainty, complicity in the rituals, and unresolved moral unease about the knife-block moment. This is not purely heroic, yet not antiheroic or primarily condemnatory.",
+      "prompt_driven": true,
+      "prompt_basis": "The narrator, increasingly complicit and detached, must navigate their desolate shared house, Lois's brutal acts, and his own unraveling memories, questioning what is real as the constant ticking of Lois's watch marks their disturbing existence. Explore the creeping horror of a relationship where control and identity are systematically eroded, leading to unthinkable acts.",
+      "prompt_reasoning": "The prompt explicitly asks to 'Explore the creeping horror of a relationship where control and identity are systematically eroded' and says the narrator is 'increasingly complicit and detached.' That directly pushes the protagonist away from a heroic framing and toward a morally mixed one."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot proceeds broadly from March through the following March, but it is repeatedly interrupted by retrospective framing, later clarifications ('assembled later'), and reflective shifts between past events and present narration. These disruptions are noticeable and recurrent, yet not so extreme that chronology becomes hard to reconstruct.",
+      "prompt_driven": true,
+      "prompt_basis": "his own unraveling memories, questioning what is real",
+      "prompt_reasoning": "The prompt explicitly includes 'his own unraveling memories' and 'questioning what is real,' which directly encourages temporal instability, retrospective shifts, or disrupted chronology. While not requiring an exact degree, the assigned moderate discontinuity is mainly grounded in that instruction."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are most often conveyed through observable behavior, tone, posture, and actions—Lois breathing evenly through her nose, looking out windows, striking objects, Petra’s clinical watching, the narrator’s hesitation and routines—rather than frequent direct naming of feelings. While some feelings are named, the dominant mode is behavioral indication.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies disturbing events, horror, complicity, and erosion of identity, but it does not dictate that emotions must be conveyed primarily through behavior rather than explicit labels or metaphors. That expressive mode is a stylistic choice beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

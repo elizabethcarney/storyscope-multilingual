@@ -1,0 +1,67 @@
+{
+  "story_title": "蜜月",
+  "prompt_id": 1382,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and close to Fanny throughout, with no narratorial aside or apostrophe to a 'reader' or 'audience.' The second-person 你 appears only in dialogue, where George and Fanny address each other, not the reader as such. The feature is binary, so the answer is 'no', though the listed values ('no direct address' / 'direct address present') do not match the binary format exactly."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in only about a dozen short exchanges, mostly single lines from George and a few from Fanny. Most of the text is interior reflection, scene-setting, and description of the town, the song, and Fanny's perceptions. Dialogue is clearly present and drives key moments, such as George's remarks about the waiter and the old singer, but it is far from balanced with narration, so option 3 does not fit."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many sites (hotel balcony, harbor, market, restaurant terrace, town square, mountain road to the old castle, hotel lobby), but all lie within one seaside town. London and home are only mentioned in passing, so the story never leaves the region. It is not a single location, since the characters cross several distinct spaces, and it is not multi-regional or international."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains almost no explicit allusions to external texts, myths, history, or named cultural works. The main candidates are the recurring 'postcard' (明信片) image, which is a cultural artifact but used generically, and passing references to London (伦敦) and a 'pearl-like' picture-frame motif. These are minor and do not shape the passage's texture, so the rating falls at 'one or two minor allusions' rather than 'several' or 'dense.' The story's imagery is mostly original description, not allusive."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single line: Fanny's growing awareness of George's contempt during their honeymoon, climaxing in the old singer's song. The local people (the waiter, the fishermen, the boys, the singer) are glimpsed as background or as catalysts for Fanny's realization, and none has an independent arc that runs alongside the main plot. There are no secondary storylines to interweave."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathizes with Fanny's awakening and presents her moral recognition as genuine, as when she sees the townspeople as people rather than scenery. It also repeatedly marks her complicity: she 'was willing to believe' George's view, she 'habitually smoothed over' discomforts, and she 'refused to look' at the world's hardship. The ending is open rather than heroic or tragic: she sees more clearly but does not act decisively, and the marriage is left unresolved. That mixture of sympathy and implicit critique fits morally mixed rather than affirmative_heroic or critical_tragic_flaw."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in chronological order: arrival, the first few days, the third morning, the fifth day's hike, the final evening, and the next morning's departure. Disruptions are minor: a brief backstory about the wedding and the couple's earlier life, a summarizing passage about the first few days, and a short forward-looking glance at next year's plans. Nothing sharply breaks the forward flow, so the rating is low but not the minimum."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Most emotion in the story is conveyed through observable behavior: Georg frowns, slams the towel down, and wears a 'faintly pleasurable' smile; Fanny laughs briefly, looks down at the peach, falls silent, grips her hand on her knee. Explicit labels such as '羞惭', '不安', and '轻蔑' appear occasionally, and some feelings are described through metaphor ('像潮气一样', '像一根细针'), but these are less frequent than the gestures and actions that carry the characters' inner states."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "Sleep",
+  "prompt_id": 1091,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story contains repeated quoted exchanges between Louis and Ellen, but most of the text is narrated interiority, description, and memory. Dialogue appears regularly yet occupies a smaller portion than narration overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any amount of dialogue, only that Louis and his wife interact during these nighttime awakenings. A writer could satisfy the prompt with little dialogue or a lot, so the dialogue-to-narration proportion is not directly determined by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few mild external references—e.g., the army barracks in Germany and a calendar with lighthouses—but it is not built around allusion. Its style relies far more on domestic observation, memory, and interiority than on references to external texts, myths, brands, or cultural artifacts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt calls for a domestic story about Louis and his wife in an aging house, but it does not ask for allusions to history, brands, myths, or external cultural references. Any such references would be incidental authorial choice rather than a required consequence of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays third-person and never directly addresses the reader or audience with 'you' or equivalent direct address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader, and the specified premise is a third-person story about Louis. The absence of fourth-wall breaking is therefore a stylistic choice, not something required by the prompt itself."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of connected places: the bedroom upstairs, the hallway/staircase, and the downstairs rooms (dining room, kitchen, living room/front hall) within the same house. It also briefly expands into memory locations from Louis's past, but these are recollected rather than primary present-day locales, so the story does not reach many-regional scale.",
+      "prompt_driven": true,
+      "prompt_basis": "woken by his wife in the middle of the night because she hears phantom noises downstairs",
+      "prompt_reasoning": "The prompt explicitly confines the action to the house and its downstairs investigation, so a small number of locales is directly prompted. The bedroom, the cold house, and the downstairs rooms are all built into the described ritual."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily one continuous domestic/marital plot centered on Louis responding to Ellen's nighttime fears. It includes brief secondary strands—memories of earlier winters, aging, and the daughters’ concern—but these function as background texture rather than distinct interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers one main domestic situation and adds a few thematic background elements like past struggles with extreme cold and the wife's worsening fragility. Those secondary threads are suggested by the prompt, but the exact amount of subplotting is still a matter of the writer's development rather than a strict requirement."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Louis is portrayed sympathetically as dutiful, loving, and exhausted, but the narrative is not purely affirmative or heroic because it emphasizes his helplessness, aging, and the unsettling possibility of Ellen’s decline. The ending is tender and compassionate, yet bittersweet and unresolved rather than triumphantly moral.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore his deep weariness and quiet resignation as he performs the ritual of investigating the empty rooms, illuminating the silence with his flashlight, and returning to a wife whose grip on reality seems increasingly fragile amidst the stillness of their aging home.",
+      "prompt_reasoning": "The prompt asks for a story exploring Louis's weariness, resignation, and his wife's increasingly fragile grip on reality, which naturally encourages a compassionate but unsettled portrayal. That makes a mixed evaluative stance strongly encouraged by the prompt's emotional frame."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story mostly stays in one present-night frame, but it repeatedly interrupts that present with memory passages to earlier winters, marriages, and life stages. These jumps are noticeable and thematically important, though they do not create a highly fragmented or radically nonchronological structure.",
+      "prompt_driven": true,
+      "prompt_basis": "preferring to drift into fragmented dreams and vivid memories of past struggles with extreme cold",
+      "prompt_reasoning": "The prompt explicitly asks for Louis to drift into fragmented dreams and vivid memories of past struggles with extreme cold, which implies interruptions to straightforward present-time narration. The temporal shifting is therefore directly prompted, though the exact degree remains a writerly choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotions mainly through physical sensations and figurative language: cold, warmth, pressure, fatigue, tightening grip, aching nose, and metaphors like weariness as a 'country' and darkness 'settling' over him. Direct emotion labels appear, but they are secondary to this embodied style.",
+      "prompt_driven": true,
+      "prompt_basis": "Louis dreads leaving the warmth of his electric blanket and sinking into the cold house, preferring to drift into fragmented dreams and vivid memories of past struggles with extreme cold. Explore his deep weariness and quiet resignation",
+      "prompt_reasoning": "The prompt specifically asks to explore Louis's weariness, the warmth of the electric blanket, the cold house, and memories of extreme cold, all of which naturally lend themselves to embodied and sensory emotional expression. This strongly drives a physical, metaphor-rich mode of conveying feeling."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

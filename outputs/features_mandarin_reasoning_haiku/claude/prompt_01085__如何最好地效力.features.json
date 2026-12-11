@@ -1,0 +1,67 @@
+{
+  "story_title": "如何最好地效力",
+  "prompt_id": 1085,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue recurs throughout the story, with substantial exchanges in the recruitment scenes (Moore's speech, the dinner party, Mrs. McCafferty's visit, and the farewell with Mrs. McCafferty). Chapters 1, 5, 7, and the coda are dominated by narration, interiority, and historical exposition. Dialogue is neither rare nor dominant, so the mix is balanced rather than frequent or minimal."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has two secondary threads that run alongside the main arc: Willy Sullivan's path toward enlistment against his mother's wishes, and Mrs. McCaffery's probing suspicion of Emma. Both are real but comparatively brief and serve mainly to pressure or mirror the protagonist. They do not form an ensemble of substantive interwoven arcs, so 'multiple' is too strong."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently frames Emma/Frank as brave and principled: she opposes slavery, aids fugitives, and chooses to serve. The ending honors her with a historical record, a congressional pension, and the closing image of the book as a source of courage. Her deception and desertion-related stigma are presented as sacrifices and injustices rather than moral failings, so the stance is admiring rather than critical or ambivalent."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage repeatedly draws on external texts, history, and cultural artifacts that shape its meaning. Fanny Campbell, the female pirate captain novel, is the central intertext, cited and re-read throughout and tied to Emma's choices. Other references include Fort Sumter, Lincoln's call for 75,000 volunteers, Hawthorne's The Scarlet Letter, Longfellow, Irving, Uncle Tom's Cabin, the Star-Spangled Banner, the Bible, the Peninsula campaign, Fredericksburg, and Emma Edmonds's real memoir. These are frequent and structurally important, but many paragraphs rely on ordinary period setting rather than allusion, so the texture falls short of the saturated density of level 5."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The scenes are concentrated in Flint, Michigan, moving among the bookstore on Saginaw Street, the square, the Hayward mansion, the bookseller's upstairs room, and the railway station, with Detroit and the Michigan countryside also in view. The Canadian locales (New Brunswick, Montreal) appear only as backstory, and the Virginia campaigns (Peninsula, Fredericksburg) and Charleston are compressed into summary in the epilogue rather than inhabited. Overall the story's physical world stays within one region, though it has many distinct locales."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving from the April 1861 Fort Sumter news through recruitment, the medical exam, and departure. Disruptions are limited: brief analepses into Emma's youth (leaving home at sixteen, reading the novel at fourteen, earlier aid to fugitives) and one sharp forward jump in the epilogue covering the war's later years, 1875, and 1884. These are few and clearly signposted, so the narrative is mostly linear with only occasional, mild dislocations."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The story is mostly close third-person narration and never addresses the reader in the opening or middle chapters. The closing section, however, shifts to generalized second person: \"书是这样的：它不要求你是什么人，才允许你读它。它只是放在那里，等着你准备好了，来。\" This speaks to an implied reader directly, though only briefly. The other uses of \"你\" (McCaffery's \"把你的书读完\") are spoken by a character to Emma, not to the reader, so they do not count. Because the feature is binary and the closing passage is a clear, if brief, direct address, \"yes\" fits better than \"no direct address.\" I followed the binary yes/no format rule, which conflicts with the feature's listed labels."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through bodily sensations and figurative comparisons rather than labels or bare action. Examples include 'her heart jumped, like someone brushing a hanging bell,' 'something in her began to tighten,' the sense of 'iron meeting water' for her mixed feelings, and Wellie's eyes holding 'fire.' Explicit labels appear only occasionally ('骄傲', '不是恐惧'), and the story is not consistently ambiguous or suppressed, since its emotional states are rendered vividly. Behavioral cues appear too, but they usually sit alongside sensory or metaphorical description."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

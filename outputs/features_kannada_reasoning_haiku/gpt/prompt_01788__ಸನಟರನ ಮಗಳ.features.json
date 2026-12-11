@@ -1,0 +1,67 @@
+{
+  "story_title": "ಸೆನೆಟರ್‌ನ ಮಗಳು",
+  "prompt_id": 1788,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial. The Daniel meeting, the father confrontation, the Geneva conversation, and the reunion after waking all rely on quoted exchanges. But long stretches of narrative exposition carry much of the text: the opening account of the two timekeeping systems, the description of the father's house, the explanation of the bill and the refuge, the procedural accounts of the preparation and cryosleep, and the decade-later society section. Neither mode dominates, so the best fit is a balanced mix rather than frequent dialogue with light narrative linking or narration with rare dialogue."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: the name Daniel Webster, the emperor-like name Augustus, Tolstoy, Arundhati, the real places Washington, Ulaanbaatar, Geneva and Norway, and the cryogenic-refuge concept. These are scattered across the text but do not dominate it. Most of the texture comes from the invented world (the 'vegetarian rights' movement, the 'stable animation act', the Frigorific Refuge) rather than from a reliance on external texts, so the level sits at 'several allusions, not dominant' rather than 'frequent' or 'very dense'."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person throughout and never turns to a 'you' or an audience as such. Clara's recorded message is addressed to her future self, her father and Daniel, all characters within the story, not to the reader. The closing generalizations ('ಜಗತ್ತು ಕಥೆಗಳನ್ನು ತನ್ನ ಅಗತ್ಯಕ್ಕೆ ತಕ್ಕಂತೆ ತಿದ್ದಿಕೊಳ್ಳುತ್ತದೆ') are aphoristic statements, not direct address. The value 'yes' would require the narration or a character to address the reader or audience as such, which does not occur. The feature's instructions call for 'yes' or 'no', but 'no direct address' is the listed option matching this text."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across several countries and continents: Washington, D.C. (the family home and Senate), Mongolia (Ulaanbaatar and the grasslands, mostly through letters and the opening conference), Geneva (the food-policy summit and the reunion), and the Norwegian north coast (the cryogenic refuge). The narrative's political stakes are also international, with a global vegetarian-rights movement and treaties. The count of about four locales sits at the edge of the two-to-four band, but the cross-regional, transcontinental scope points to the multi-regional/international value rather than a small set of local settings."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Beyond the central Clara-Daniel romance, the story develops several substantial, interlocking threads: the father's political arc around the cryonics bill, Daniel's struggle within the vegetarian-rights movement and its global spread, and the later society-wide consequences (the 'ethical food score' laws, the 'Freedom Kitchen' counter-movement, the father's revised politics). These arcs are tied to the main plot and to one another, so they are more than one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathizes with Clara's choice and frames it as an assertion of personal agency, but it does not present her as simply heroic. It repeatedly acknowledges the costs: the lost decade, the father's aging and grief, the social stigma, and the ambiguity of 'the price of the bargain.' The father's and Daniel's positions also receive fair weight, and the ending is reconciliatory rather than triumphant, so the evaluative stance is mixed rather than affirmative or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological, moving from Clara's youth to her meeting Daniel, the letters, the decision, the freezing, and the waking. It disrupts that order at a few points: an opening summary of her two time-measures, a sharp leap of ten years marked by a section break (\"***\") to describe the changed world, and a return to the waking scene afterward. A brief prolepsis in the closing section ('the story's inner truth does not end there') adds a further forward glance. These jumps are notable but limited in number, so the disruption is moderate rather than pervasive."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensations and figurative images rather than labels. Clara's heart 'stops' or races when she hears Mongolia, a 'heart' is said to break 'in layers', eyes fill with tears, and her fingers tremble before the sedative. Feelings are rendered as metaphors such as the 'empty chair', the 'glass of a lock' sound, and the 'winter' of the cold chambers. Explicit emotion words such as 'ನೋವು' (pain), 'ದುಃಖ' (sorrow) and 'ಭಯ' (fear) do appear, but less often than these embodied and metaphorical renderings. Behavioral-only and consistently ambiguous options fit less well, since the narration openly describes inner states through physical and figurative language."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

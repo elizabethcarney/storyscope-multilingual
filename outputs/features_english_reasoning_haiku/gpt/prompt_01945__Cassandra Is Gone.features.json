@@ -1,0 +1,67 @@
+{
+  "story_title": "Cassandra Is Gone",
+  "prompt_id": 1945,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person close on Eli and never turns to a 'you' outside the fiction. Cassandra's second-person lines ('Listen to me, Eli', 'Tell me one last thing') are spoken to a character within the story, not to the reader or an audience as such. Her references to 'audiences' ('That is why audiences are always afraid for us') are generic remarks about spectators inside the fiction, not address to the actual reader. The schema labels this feature binary, but its allowed values are three-way, so I used the closest value to 'no'. The only candidate for 'yes' would be a reading of the final lines as addressing the reader, and that reading is not supported by the text."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is central to the story, especially in the trailer scene, where exchanges between Eli and Cassandra run in quick back-and-forth lines. However, the text also has long narrative stretches: the opening description of the circus breaking camp, the tattoo catalogue, and the closing paragraphs. Dialogue is neither rare nor dominant, and it does not merely link narrated passages, so a balanced mix fits better than option 4 or 5."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story physically inhabits a small number of distinct locales: the village (the lane behind the mill, Eli's house, the field he crosses) and the circus camp on the edge of town, including Cassandra's trailer, which is the main scene. The story ends back in the village, where Eli is left standing. The places Cassandra describes (a sea palace, Budapest, a glass city, a temple pool) are recounted memories, not places the narrative occupies, so they do not raise the count. The story does not range across regions, so the multi-regional and multiworld options do not fit, and the single-location option understates the village-to-camp movement."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several external references: the name Cassandra echoes the Greek prophetess, the mermaid and sea-palace lore draws on folklore, Budapest in 1891 and the Atlantic are historical and geographical touchstones, and the priestess-and-temple-pool passage evokes ancient religious practice. These are real and recurring, but none dominates the texture. The passage is driven mainly by its concrete circus imagery and emotional interiority, so the allusive density sits at 'several, not dominant' rather than 'frequent and shaping' or 'very dense'."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single continuous scene between Eli and Cassandra before the circus departs. The roustabouts, the lion, the mother's belief about the kindling, and the circus's departure are brief background details and do not develop into secondary arcs that interweave with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Eli is sympathetic: his longing is tender and his grief is understood. However, the narrative also shows his flaws, including sneaking out, lying to his mother about the kindling, and his wish to abandon home. He is neither a heroic figure who triumphs nor a character whose fatal flaw leads to downfall. He ends by staying behind, changed but not condemned, which fits a morally mixed evaluation better than heroic, tragic, or subversive readings."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main action runs in clean chronological order, from before dawn through the circus's departure. The story does reach back, but only gently: the two weeks of afternoon visits are summarized in a few sentences, and Cassandra's past lives (mermaid, Budapest trapeze fall in 1891, priestess) arrive inside her dialogue rather than as abrupt cuts. Nothing disrupts the forward flow sharply or often, so the score sits at the low-to-moderate end of the scale rather than the high end."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily sensation and figurative language rather than named feelings. Eli 'forgot to breathe,' feels 'a strange heat in his face,' and is breathless from fear. Cassandra's 'stiffness in the hand' and cool lips signal her state. Metaphors such as 'a coal he could carry home,' a curtain 'thinning,' and time that 'lurched' render feeling physically. Explicit labels appear only occasionally ('grief,' 'tenderness,' 'sorrow'), and behavioral cues such as Eli not waving are secondary to the sensory and metaphorical rendering."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

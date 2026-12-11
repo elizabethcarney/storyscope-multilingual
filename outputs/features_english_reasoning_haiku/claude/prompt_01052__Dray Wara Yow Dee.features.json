@@ -1,0 +1,67 @@
+{
+  "story_title": "Dray Wara Yow Dee",
+  "prompt_id": 1052,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct named places (Landi Kotal, Zarina's village above the Kabul River, Attock, Nowshera, Kohat, the Rawalpindi bazaar and caravanserai, the lane between walls, the Khyber hills), which exceeds the two-to-four range. All of them lie within the northwestern frontier and Punjab region of British India. Afghanistan appears only as a possible future destination, so the story never becomes multi-regional or international."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage has several explicit references to external history and culture: the Pashtunwali code, the Durand Line, the Khyber, the British cantonment and remount system, Attock, Bukhara blankets, and a mission-school-educated scribe. Most of these function as setting and texture rather than as allusions that shape the narrative's meaning, and there are no literary, mythic, or scriptural allusions of note. That makes the texture allusive but not dominant, so 3 fits better than 2 (too few) or 4 (the references do not drive the passage)."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses a listener or audience several times: 'Let me tell you how this began,' 'I want to be clear about this,' and 'I am writing this... or rather, I am telling this.' Its frame, 'Here ends what he told me,' also positions the text as spoken to an audience. The address is explicit rather than merely implied, so 'yes' fits better than 'no direct address.' The format rule for binary features also requires 'yes' or 'no', and 'yes' is one of the listed values."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly first-person reflective narration. Direct speech appears only in a handful of brief, colon-introduced lines, such as the father's 'draw your knife first,' 'I said: not long,' 'He said: I can explain—' and 'I said: no. You cannot.' The text uses no quotation marks, and most exchanges are reported or summarized (the constable's questioning, the tea-house talk). Speech is therefore present but sparse, which fits 'rare but present' better than 'almost no dialogue' because several direct utterances do occur at key moments."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is the revenge pursuit of Daoud Shah. Secondary threads exist but stay subordinate: the British constable who notices the narrator, Daoud Shah's quarrelsome Rawalpindi household, and the frame narration by M.A. None develops into a full independent arc with its own climax. The memory of Zarina functions more as interior reflection than as a subplot, so the count is one or two minor threads rather than multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator kills his wife and her lover and presents this as honor, which the narrative does not condemn outright. It also does not celebrate him as a heroic figure. The ending undercuts his self-justification: he feels an unresolved 'stone' of memory about Zarina's tenderness, his satisfaction is shadowed by emptiness and grief, and he cannot sleep. The story holds his code-bound justice and his human loss in tension, which is a morally mixed stance rather than an affirmation, a critique of a tragic flaw, or a fully subversive antihero portrait."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator often names feelings outright ('I felt empty,' 'I am tired,' 'I do not regret'), but the dominant mode is physical sensation and figurative comparison. Recognition arrives 'like a stone dropped into still water,' he feels 'empty in the way that a vessel feels empty after it has been poured out,' his hand finds the knife 'without my telling it to,' and he weeps until only 'the dry, clean anger' remains. Behavioral cues appear too, but the emotional texture is carried mainly through bodily sensation and metaphor. Explicit labels are frequent but secondary, and the emotions are not consistently ambiguous or suppressed, since he narrates them directly."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. The core plot moves forward in clear sequence: the marriage, the killing, the three-year search, Rawalpindi, the lane, and the return north. The departures from straight order are mild and signposted. The opening aphorism about the horse is a brief prologue, and the 'Let me tell you how this began' transition clearly steps back to the marriage. 'That was three years ago' is a simple summary leap. The frame in the hills, with the amanuensis, is a limited framing device. The late recollection of the lamplight with Zarina is a flashback, but it is presented as a reflective memory rather than a disorienting cut. Disruption is noticeable but not frequent or sharp, so 2 fits better than 1 (which would imply near-strict chronology) or 3 (which would imply regular, jarring jumps)."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

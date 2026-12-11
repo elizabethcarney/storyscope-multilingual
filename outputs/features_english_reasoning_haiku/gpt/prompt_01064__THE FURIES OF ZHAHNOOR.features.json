@@ -1,0 +1,67 @@
+{
+  "story_title": "THE FURIES OF ZHAHNOOR",
+  "prompt_id": 1064,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is abundant, especially in the station scenes, where exchanges between Tawmsin and the Tolvians run for pages. However, the story also has long stretches of pure narration: the opening crash, the description of Zhahnoor's landscape and the station, Doolni's interior reflections, and the closing coda. Dialogue is neither rare nor dominant, and the story alternates between exchanges and extended narrative exposition, which fits a balanced mix rather than frequent dialogue with light linking or dialogue-dominated text."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is set in an invented world and rarely invokes real external texts, myths, history, or brands. The only explicit outside references are minor: Tawmsin's exclamation 'By God' and the generic 'By all stars.' The Edrin/Tawmsin brother relationship has a faint Cain-and-Abel resonance, but it is never signaled as an allusion. The texture is largely self-contained, so the density is at the low end, around one or two minor allusions rather than several or a dense allusive texture."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is set almost entirely on Zhahnoor, but it meaningfully inhabits only a few distinct places: the crash basin and ridge on the Tolvian tundra, and the underground Tolvian shelter station where most of the confinement, confrontation, and collapse occur. Earth, the Tern Belt, the coastal house, and the Bureau appear only as remembered or distant references, not as inhabited locales. This is more than a single primary location because the ridge and station function as distinct settings, but it does not spread across a wide region with many separately developed sites."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is written in close third person and never speaks to a reader or audience as such. Its second-person 'you' is always addressed to characters: Tawmsin to the Tolvians ('Are you blind?'), Tawmsin to the shadows ('Stay still'), and Doolni to Tawmsin ('Tawmsin, listen to me'). The closing paragraphs slide toward generalization ('On practical worlds, people liked to believe…'), but this is free indirect narration, not an address to the reader. The feature's value list reads 'no direct address'; I used the binary 'no' because the format rules require yes/no for binary features."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. It moves through the crash, the shelter night, the second day's expedition, the evening confrontation, the sealing of the station, the morning breach, and the Bureau's arrival. Disruptions are limited to a few mild anachronies: Tawmsin's backstory (his brother Edrin, the freight-record anomaly) surfaces through dialogue rather than in order, Doolni's retrospective asides ('Later she would question whether it was wisdom...') flash forward briefly, and the coda steps forward six hours and then to a later afternoon. These are sharp enough to notice but do not scramble the sequence, so the score sits at the low-middle of the scale."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several secondary arcs alongside Tawmsin's main obsession. Doolni has a substantive private arc: her lost coastal house and the face she has not recalled in twenty years return during the pressure episode, shape her decision to confront Tawmsin, and frame the ending. Yarlyamah and Rholpl each have their own shifts, from Rholpl's procedural certainty breaking into fear to Yarlyamah's embrace of the uncertain. Tawmsin's brother Edrin's backstory is a further thread that interweaves with the climax. These threads are developed across the narrative rather than being incidental, so the story fits the multiple-interwoven option better than one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Tawmsin is portrayed as greedy, deceptive, reckless, and self-deluded, and his choices lead to near-disaster. The narrative does not simply condemn him, though. It reveals his grief for Edrin, his childlike loneliness, and the guilt he has been outrunning, and it lets him acknowledge his own responsibility at the end. Doolni's verdict, 'you are still responsible for what they used,' is judgmental yet humane. The stance is mixed rather than purely critical or purely sympathetic, so ambivalent_or_morally_mixed fits better than critical_tragic_flaw."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is most often rendered through bodily sensation and figurative language: Doolni's 'skin between her shoulder blades tighten[s],' 'a chill unrelated to climate,' 'pressure behind her eyes,' and jaws clenched until they hurt; Tawmsin's 'curtain had fallen behind his eyes' and 'his breath steamed in frantic bursts.' Metaphors such as passions 'walking loose from proper owners' and regrets that 'found weather' carry emotional meaning. Explicit labels ('embarrassed,' 'fear passed through it') appear only occasionally, and behavioral action (pacing, smiling, laughing) is frequent but usually paired with a bodily or metaphorical register, so the embodied category fits best."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "GOLDEN GLOVES",
+  "prompt_id": 1233,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of locales: the couple's home/bedroom and kitchen, medical settings like Dr. Vasquez's office and the hospital delivery room, plus the past boxing venue in Binghamton. These are distinct but limited, fitting two to four locales rather than many regions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story about the narrator's past boxing career and his wife Annemarie nearing childbirth, which naturally implies a small set of relevant places such as home, medical settings, and perhaps a boxing-related memory. However, it does not explicitly require any specific number of locales, so the two-to-four-locale scope is a likely writing choice rather than a direct prompt condition."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is introspective and reflective, but it never directly addresses the reader or audience with second-person commands or commentary.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks the narrator to speak to the reader or break the frame. It specifies subject matter and emotional focus only, so the absence of direct address is not directly determined by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story is mostly narrated prose, but it includes repeated direct quotations and conversational exchanges between David and Annemarie, David and Gus, and David and Dr. Vasquez. Dialogue is frequent and substantial, though narration still clearly dominates overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about a traumatized narrator and his pregnant wife, which makes dialogue between them likely, but it does not specify how much dialogue versus narration the story should contain. The proportion is therefore a stylistic choice beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear external-reference touches, chiefly boxing/medical/cultural specifics like the Golden Gloves, CT scan, Braxton Hicks, and 'Sarasota, Florida,' but it does not rely heavily on allusions to myths, brands, or other texts. The texture is more original and internal than densely allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mentions boxing, trauma, pregnancy, and pain, but it does not require any external allusions, brands, myths, or historical references. Any modest allusive texture comes from the writer's choices, not the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The narrative interweaves at least two substantial arcs: the protagonist's boxing trauma and identity formation, and the present-tense pregnancy/labor storyline, with additional secondary threads about marriage, career, and recurring reflections on trust and bodily vulnerability.",
+      "prompt_driven": true,
+      "prompt_basis": "the narrator, once a promising Golden Gloves boxer whose career ended abruptly with a brutal knockout punch from Roland Bush Jr., finds his past trauma resurfacing as his wife Annemarie approaches the final days of her pregnancy. Explore the narrator's profound anxiety and sense of vulnerability, stemming from his own physical history of pain and deformity, as he contemplates the impending birth and Annemarie's willingness to face a pain he believes he can no longer risk.",
+      "prompt_reasoning": "The prompt explicitly requires two major threads: the narrator's past boxing trauma and Annemarie's final days of pregnancy, with their emotional interaction around impending birth. That directly supports a story with multiple interwoven arcs rather than a single simple plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The story ultimately treats the protagonist sympathetically and affirmatively, but not as a simple heroic figure; it emphasizes fear, limitation, dependence, and unresolved vulnerability alongside resilience and growth, creating a morally mixed but respectful stance.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for exploration of anxiety, vulnerability, and pain, not for a clearly heroic or villainous protagonist. That moral/affective stance is therefore left open by the prompt and depends on the writer's treatment."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across major time periods: the present pregnancy, the 1989 boxing match, the intervening years, memories, dreams, and the labor/delivery sequence. These shifts are frequent and structurally important, with noticeable discontinuities rather than a mostly linear timeline.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires the story to combine the narrator's past boxing trauma with the present approach of childbirth, which invites at least some movement between past and present. But it does not require frequent or sharply discontinuous temporal jumps, so the high degree of chronology disruption is not directly specified."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly shown through bodily states and physical metaphors—belly tightening, headaches, heart racing, knots, gaps, load-bearing, and other sensory imagery—rather than explicit labels or only actions.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the narrator's profound anxiety and sense of vulnerability, stemming from his own physical history of pain and deformity, as he contemplates the impending birth and Annemarie's willingness to face a pain he believes he can no longer risk.",
+      "prompt_reasoning": "The prompt emphasizes physical pain, deformity, anxiety, vulnerability, and the impending birth, which strongly encourages emotions to be rendered through bodily sensation and embodied metaphor. While not a literal requirement, this mode is closely driven by the prompt's insistence on physical history and pain."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

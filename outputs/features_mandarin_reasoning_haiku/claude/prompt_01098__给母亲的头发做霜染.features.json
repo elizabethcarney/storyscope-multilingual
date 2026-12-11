@@ -1,0 +1,67 @@
+{
+  "story_title": "给母亲的头发做霜染",
+  "prompt_id": 1098,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is told in third-person close narration centered on Tom, and it never addresses the reader or an audience as such. Second-person 你 appears only in dialogue between characters (\"你瘦了,\" \"你吃什么?\") or as a generic pronoun in Tom's reflections (\"你可以站在这个空间的不同位置\"). Neither use turns to the reader or acknowledges a listener outside the fiction, so the value is \"no direct address\" rather than \"yes\"."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial throughout: the opening greeting, the lunch-table exchange about the hair dye, the phone call with Barry Wick, the salon exchange with his mother, the dinner conversation about the lemon-lime drink and Sam, and the late-night texts. However, long stretches are narration or interiority, such as the street description, Tom's reflections on his public image, the passage imagining Sam's traits, the meditation on distance and chasm, and the closing descriptions of the house and the clock. Speech is frequent but interspersed with extended narration, so the mix is balanced rather than dialogue-dominant (option 4) or rare (option 2)."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains few explicit allusions to external texts, myths, history, or real cultural artifacts. Its named publications (《消费者周刊》, 《城市镜报》), the salon name 流体, and the company Stream drink brand are invented, and the story's references to 八十年代 typography, a motorcycle magazine, a nature documentary, and a Southeast Asian travel show are generic period or cultural markers, not allusions that shape the passage. The magpie idiom (喜鹊) is a minor figurative reference. The texture is mostly domestic and interior, so the allusive density is low, at about one or two minor instances, rather than several or dominant."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits about three or four physical places: the parents' house on Baiyang Road (with its backyard, living room, and bedroom), the 时光发廊 salon in town, and briefly the library. Tom's city life (his office, the city-center salon, the newspaper) appears only through memory, phone calls, and references, so it is not a fully inhabited locale. The action stays within one small hometown region and does not span multiple regions or worlds, which rules out the higher options. Two to four locales fits best."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in chronological order within a single day, from the parked car to the salon, the drive back, dinner, and bedtime. Disruptions are brief and embedded: the poplar removal recalled in the opening, the 'training session' anecdote, the recollection of what Sam is like, and the return to the four minutes in the car. These are local, quickly resolved backward glances rather than sharp, frequent jumps, so the disruption is low but not absent."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several threads that interweave with the central arc of Tom's visit home: the media threat from Joyce Tanner and Barry Wick about his private life, the hair-dye episode and the parents' ongoing 'magpie' dispute, the father's marine-life documentary and guidebook, and Tom's developing relationship with Sam, which moves toward being acknowledged to the family. These are substantive, not incidental, and they bear on the same theme of public image versus private truth. The ensemble of Tom, Vera, Roy, Sam, Barry and Gina supports this over the 'one or two minor subplots' option."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Tom is shown as both sympathetic and compromised. He has curated a polished corporate public persona, concealed his relationship with Sam from his family, and treats the reporter's threat as a image-management problem. The narrative does not condemn him: it shows his discomfort, his tender moments with his parents, and a tentative step toward honesty ('next time, you come too'). It neither celebrates him as a heroic figure nor frames a tragic flaw that dooms him, nor does it adopt an antiheroic stance, so the evaluation stays mixed."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Tom's emotions are mostly rendered through bodily sensations and metaphors rather than explicit labels or pure action. Examples include a tightening in the chest ('胸腔里收紧了一下'), a stone shifting inside him ('一块原本压在某个地方的石头开始位移'), and a loosening like a loosened screw ('松动感'). The story also uses the recurring phrase 'some indescribable thing' ('某种他无法命名的东西'), which blurs into ambiguity. However, the text does occasionally name feelings directly ('宽慰', '不舒适'), and behavioral cues such as laughing, deleting a draft, or standing up are common. Because the body-located metaphors recur most consistently across the story, this value fits better than the alternatives, though the ambiguity motif is a close second."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

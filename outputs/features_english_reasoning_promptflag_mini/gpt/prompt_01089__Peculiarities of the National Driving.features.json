@@ -1,0 +1,96 @@
+{
+  "story_title": "Peculiarities of the National Driving",
+  "prompt_id": 1089,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is intimate and reflective, but it never directly addresses the reader or audience with second-person apostrophe; any 'you' references are within dialogue between characters, not narration to the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story in a normal fictional mode and does not request any reader address or metafictional framing, so the absence of fourth-wall breaking is a writerly choice rather than something required by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted exchanges between the narrator and father throughout, but narration and description still occupy a large portion of the text. Dialogue is frequent and important, though not dominant enough to make the piece mostly conversational.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about a father-daughter driving routine, which may naturally invite dialogue, but it does not specify how much dialogue versus narration the story should contain. The balance is therefore not directly determined by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains almost no explicit references to external texts, myths, history, brands, or cultural artifacts beyond a few ordinary place names and the company name Office Depot. These are concrete setting details rather than meaningful allusions shaping the prose, so the allusive density is very low.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt contains setting and plot elements, but it does not ask for allusions to outside texts, myths, history, brands, or cultural artifacts. Any low allusive density comes from the writer's stylistic choices, not the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small set of recurring places: the family apartment/building, the Squirrel Hill neighborhood streets in Pittsburgh, and a few nearby destinations like Monroeville, Oakland, Frick Park, Robinson Township, and Office Depot. These are distinct locales, but they remain within one metropolitan region rather than spanning many regions or countries.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly confines the story to familiar streets of Squirrel Hill, Pittsburgh and adds the father's potential move to Kansas, but it does not require the particular number of distinct locales that appear. The exact scope of two to four locales is a consequence of how the story was written, not a direct prompt requirement."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single coming-of-age/parent-child conflict centered on driving lessons and the father's possible job relocation. There are a few secondary threads—Kansas job applications, the mother's reactions, and the daughter's growing independence—but they remain subordinate to the main arc rather than forming multiple interwoven subplot lines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly centers one main plot: daily driving lessons with the father amid family anxiety and a possible move. It mentions a few supporting elements like the job search and independence, but it does not require specific subplot structure or count, so the level of subplot density is not directly dictated by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the father as both controlling and caring: he is testing the narrator and imposing fear, but he is also motivated by survival, sacrifice, and concern for preparation. By the end, the story does not fully celebrate or condemn him; it presents him as flawed, understandable, and morally mixed.",
+      "prompt_driven": true,
+      "prompt_basis": "with her controlling immigrant father",
+      "prompt_reasoning": "The prompt explicitly frames the father as controlling but also as someone preparing for a potential move and testing loyalty, which invites a morally mixed portrayal. The ambivalent stance toward the central figure is therefore substantially grounded in the prompt's description of him."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are conveyed mainly through gestures, tone, posture, silences, and actions—e.g., his rigid stance, hovering hand, controlled voice, and the narrator inferring feeling from behavior—rather than explicit emotional labels or purely metaphorical description.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify the narrative method for conveying emotion. It establishes a tense family situation, but whether emotions are shown through behavior, labels, or metaphors is a stylistic choice not directly required by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is mostly linear and chronological, but it includes several clear time shifts: retrospective backstory about the father's immigration and earlier jobs, forward-looking moves toward potential relocation, and a later leap from summer into fall/winter. These jumps are meaningful and recurring, though they do not fully fragment the narrative into a highly nonchronological structure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt implies a mostly ongoing, present-tense situation of repeated lessons and a possible future move, but it does not require time jumps, backstory insertion, or a later seasonal leap. The degree of chronological discontinuity is therefore not directly supplied by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

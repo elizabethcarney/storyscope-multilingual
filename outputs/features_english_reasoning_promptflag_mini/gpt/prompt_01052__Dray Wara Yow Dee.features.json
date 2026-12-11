@@ -1,0 +1,96 @@
+{
+  "story_title": "Dray Wara Yow Dee",
+  "prompt_id": 1052,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks at length in first person but never directly addresses the reader or audience as 'you'; the discourse remains confessional and retrospective rather than conversational.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story \"from the perspective of the narrator,\" so first-person narration is prompt-driven, but it does not require direct address to the reader. The lack of fourth-wall breaking is therefore not specifically caused by the prompt, only made likely by the requested perspective."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated in first person with extensive reflective exposition, and dialogue appears only intermittently in short quoted exchanges. Direct speech is present but not frequent enough to count as a balanced or dialogue-dominated text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story in the narrator's perspective and specifies a long internal arc of vengeance, which strongly favors narration over dialogue, but it does not explicitly dictate how much dialogue to include. The sparse dialogue is a stylistic choice rather than a direct requirement."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit external references—British administrative terms and places (the Sarkar, Peshawar, Lahore, Delhi, Agra, the Quran, mullahs, jirga)—but they function mainly as setting and social texture rather than a densely allusive web. The texture is anchored in historical-cultural reference, not dominated by literary or mythic allusion.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt places the story on the North-West Frontier and into British India and centers Pathan tribal life, so references to places and institutions like the frontier, British India, tribal justice, or religious terms are natural consequences of that setting. However, the specific density of allusions is a writing choice, not directly specified by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves through many distinct places across a wide geographic span: Kohat, Abazai, Charsadda, Peshawar, Nowshera, Attock, multiple Punjab cities (Rawalpindi, Jhelum, Lahore, Multan), Delhi, Agra, Amritsar, Ambala, Jaipur, and a railway town. This is clearly more than a few locales within one region and extends across several major regions.",
+      "prompt_driven": true,
+      "prompt_basis": "a relentless, arduous journey across the North-West Frontier and into British India",
+      "prompt_reasoning": "The prompt explicitly requires a \"relentless, arduous journey across the North-West Frontier and into British India,\" which directly implies movement through many locales rather than a single setting. The multi-regional scope is therefore strongly driven by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narration repeatedly jumps across large spans of time: from the wife’s killing three months earlier, to years of pursuit across multiple cities, with explicit ellipses like 'Years passed' and 'In the seventh year.' These jumps are frequent and can be abrupt, strongly disrupting linear chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt says the pursuit is \"years-long,\" which requires extended time passage, but it does not explicitly require frequent abrupt flashbacks or temporal jumps. The story's discontinuous chronology is a structural choice beyond the prompt's basic time span."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are usually conveyed through physical reactions and metaphorical bodily imagery, such as bitterness filling the mouth, gripping the mare hard, blood drying on the hands, and rage wrapped like an ember, rather than through direct emotion labels or purely external actions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt calls for a hard, embodied story of vengeance, honor, and arduous travel, which naturally encourages emotion to be shown through physical hardship and action. Still, the specific reliance on bodily metaphors over direct emotion labels is not explicitly required by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is driven overwhelmingly by one main revenge arc: the protagonist kills his wife, swears to kill Daoud Shah, and pursues him across years until the final confrontation. There are a few secondary threads—his interactions with British law, his horse-trading life, and his reflections on honor—but they support the central pursuit rather than developing into substantial interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "driven solely by a consuming desire for vengeance against Daoud Shah",
+      "prompt_reasoning": "The prompt centrally specifies one revenge plot: the narrator is driven by vengeance against Daoud Shah after killing his wife, and the story follows that hunt. It does not ask for substantial secondary arcs, so the presence of only minor supporting threads is a result of the prompt's singular focus."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative is sympathetic to the protagonist's experience, but it ultimately frames him as consumed by honor, vengeance, and obsession. He accomplishes his oath, yet the story emphasizes the moral cost: he kills his wife, loses years of life, and ends in prison. The closing tone is tragic and reflective, not affirming or heroic.",
+      "prompt_driven": true,
+      "prompt_basis": "His pursuit of honor, which led him to brutally kill his unfaithful Abazai wife, now manifests as a desperate, years-long hunt where tribal justice clashes with the ever-present British Law.",
+      "prompt_reasoning": "The prompt already contains morally charged material: the narrator's \"pursuit of honor\" led him to \"brutally kill his unfaithful Abazai wife,\" and the story must involve the clash of tribal justice with British law. That setup strongly points toward a tragic, morally conflicted treatment of the protagonist rather than an unambiguously heroic one."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

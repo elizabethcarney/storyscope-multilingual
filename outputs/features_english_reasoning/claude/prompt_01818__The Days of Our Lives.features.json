@@ -1,0 +1,67 @@
+{
+  "story_title": "The Days of Our Lives",
+  "prompt_id": 1818,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator never directly addresses the reader as 'reader' or 'audience.' Phrases like 'You know I stayed' use a generalized second person but do not explicitly address an audience as such."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered primarily on Lois's house, but it also meaningfully inhabits Marcus's apartment and briefly but significantly includes other nearby physical spaces such as the garage/driveway and the outside city environment. It does not expand into many distinct regions or countries."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains almost no explicit external allusions to texts, myths, history, brands, or cultural artifacts. Place names like Tempe and Portland function as setting details rather than allusive texture, so the prose does not rely on outside references."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story contains recurring quoted exchanges and a few longer conversations, but most of the text is retrospective narration, description, reflection, and interior recounting. Dialogue is present throughout yet clearly secondary to the narrator's descriptive and psychological exposition."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the narrator's coercive entrapment under Lois and eventual escape. Secondary material exists—Petra's arrival/departure, Marcus as an outside lifeline, and the Garrett/The Movement mystery—but these support the central arc rather than forming many equally developed interwoven plots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is sympathetic to the protagonist as an abuse survivor and frames the final escape as meaningful, but it also emphasizes the protagonist's passivity, uncertainty, complicity in the rituals, and unresolved moral unease about the knife-block moment. This is not purely heroic, yet not antiheroic or primarily condemnatory."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot proceeds broadly from March through the following March, but it is repeatedly interrupted by retrospective framing, later clarifications ('assembled later'), and reflective shifts between past events and present narration. These disruptions are noticeable and recurrent, yet not so extreme that chronology becomes hard to reconstruct."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are most often conveyed through observable behavior, tone, posture, and actions—Lois breathing evenly through her nose, looking out windows, striking objects, Petra’s clinical watching, the narrator’s hesitation and routines—rather than frequent direct naming of feelings. While some feelings are named, the dominant mode is behavioral indication."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

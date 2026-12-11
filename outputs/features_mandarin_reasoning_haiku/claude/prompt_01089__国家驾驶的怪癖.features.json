@@ -1,0 +1,67 @@
+{
+  "story_title": "《国家驾驶的怪癖》",
+  "prompt_id": 1089,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is frequent, especially in the driving-lesson exchanges, which are short quoted lines with little narration between them. However, long stretches are interior or descriptive: the Office Depot section, the pros-and-cons list, the Saturday walk, the reflections on the maple tree and the 'anteroom of independence,' and the scenery passages. These narrative blocks are substantial enough that the text reads as balanced rather than dialogue-dominated. Option 4 is the closest alternative, but the reflective narration carries too much weight for that label."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and stays inside the story's world. Its 'you' appears only in dialogue with the father or in generic statements ('当你在某个地方住了很久'), not as an address to a reader or audience. No passage breaks frame to speak to the reader as a reader, so the feature is absent rather than present."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story physically inhabits many distinct locales, all within the Pittsburgh area: Alma Street and the Squirrel Hill streets (Forbes Avenue, Murray Avenue, Coventry Street), the library, the bakery, the Office Depot, Route 376 and the highway, and the Pittsburgh skyline. Kansas appears only as an imagined or prospective destination, never as a place the characters occupy, and Taiwan is only remembered. That makes it a multi-locale story within a single region rather than a single location (1), a handful of locales spread across regions (2), or a multi-regional or multiworld narrative (4, 5)."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story names several real brands, places, and institutions: Toyota, Office Depot (used as a plot device), Google Maps, Kansas City, Pittsburgh, Carnegie Mellon, Pitt, Duquesne, and Route 376. Together these give the text a concrete, culturally specific texture. However, they function mainly as setting and realist detail rather than as allusions to external texts, myths, or history, and the story does not rely on them to generate meaning. That places it above 'one or two minor allusions' but well below 'frequent allusions that shape the passage' or a very dense allusive texture."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is the driving lessons and the family's possible move to Kansas. Secondary threads, such as the mother's overheard phone call, the father's résumé and the job lead, the maple tree, and the narrator's college research, are woven into that line rather than forming separate developed arcs. There is no ensemble of interwoven arcs, so 'one_or_two_minor_subplots' fits better than 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is sympathetic and shows real growth, moving from hesitation to confident driving and facing the family's possible departure. The story does not frame him as a heroic triumph, though. He is self-doubting, evasive (the 'I was researching out-of-state tuition' lie), and avoids confronting the move directly. The ending is open and quiet rather than a clear victory, so the stance is warm but morally and emotionally mixed rather than affirmatively heroic."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving through a sequence of driving lessons (Monday, Friday, Saturday, Monday) with a single linear present-day frame. Disruptions are mild: the Office Depot bag scene is an analepsis that is explained only after the fact, and the 'third time' recurrence of the Kansas remark is set up as a counted series of past instances. Backstory about moving and the father's first driving tests is brief and framed clearly. These jumps are noticeable but do not sharply break the flow, so the score sits at the low-middle of the scale rather than at 3 or above."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotion is conveyed mainly through action and gesture: the father's forward-leaning posture and hands on his knees, the narrator's pauses at turn signals, the long silences, a hand loosening on the table, a look that follows a woman with a stroller. Explicit labels are rare ('他有点窘', 'he was a little embarrassed'). Embodied metaphors appear occasionally ('方向盘在手心里变得轻了一点'), and suppression is a major theme ('我想说：因为我想活着。但我没有。'), but the suppressed feelings are usually shown through what characters do rather than through sustained sensory description or explicit ambiguity."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

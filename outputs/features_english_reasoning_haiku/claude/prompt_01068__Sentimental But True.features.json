@@ -1,0 +1,67 @@
+{
+  "story_title": "Sentimental But True",
+  "prompt_id": 1068,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of locales: the Putney house in London (the opening departure point and the epilogue), and the Cornish village of Rafiel with its cottage, coastal path, headland, and wood. St. Austell is visited once briefly and Paddington is only a transit point. Florence, Edinburgh, Bristol, and Kensington are mentioned but not inhabited. Because the narrative sits mainly in two places (London and Cornwall), the best fit is two to four locales rather than a single location or a set of many locales within one region."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person close on Eleanor and never turns to the reader ('you', 'dear reader', or similar). Every second-person or addressed passage is inside the fiction: Freddie's letter, the postcard, Eleanor's imagined sentence to Freddie ('I think you should try it'), and her letter to Mrs. Trevithick. Those addressees are characters, not the reader, so the story does not directly address the reader or audience as such. The listed values ('no direct address' / 'direct address present') do not match the binary yes/no format, so I used 'no' as the equivalent of 'no direct address'."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears in short, scattered exchanges (Mrs. Trevithick's visits, Mrs. Polkinghorne at the shop, the Freddie letter, the tea scene, the final departure), but long stretches (the headland, the second week, the swim, the Part Eight deliberation, most of the epilogue) contain no quoted speech. Interior reflection, description, and summary dominate the text. The dialogue is present but does not approach a balanced mix, so option 2 fits better than option 3."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains very few explicit allusions to external texts, myths, history, brands, or cultural artifacts. Most named references are real place names (Paddington, Plymouth, Putney, Kensington, St. Austell, Florence, Edinburgh) that set the setting rather than invoke other works or traditions. Florence, as the planned trip abandoned for a proposal, and the 'women's books' Freddie dismisses are the closest to cultural references, and both are minor. The rest of the figurative texture (tuning fork, tectonic shift, key in a lock) is original imagery, not allusion. This fits 'one or two minor allusions' rather than a dense or shaping allusive texture."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is Eleanor's awakening within her marriage. Secondary threads are present but thin: Mrs. Trevithick's account of her own marriage and 'making my own life,' Mrs. Polkinghorne's remarks about strays, and Freddie's Whitmore business as background. These mirror or support the central arc rather than running as independent, substantive arcs, so one or two minor subplots fits better than an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative sympathetically frames Eleanor's arc as a movement toward self-recognition, courage, and agency. It acknowledges her earlier passivity (the 'postcard in which nothing is said') but treats it as something she overcomes. Her final choices (taking Rags home, pursuing art, confronting Freddie with honesty) are presented approvingly, with no ironic distance or moral censure."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving day by day through Eleanor's two weeks in Rafiel. Disruptions are mild and infrequent: brief analepses to her childhood, the proposal at twenty-three, and the Florence plan, plus a single prolepsis to 'Putney, Three Weeks Later' in the epilogue. These are signposted and do not fragment the main sequence, so the disruption is low but not absent."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys Eleanor's inner states mainly through bodily sensation and figurative language rather than labels. Examples include the 'tectonic adjustment' in her body, the 'pressure behind her eyes that preceded tears,' a feeling 'pressing against the inside of her ribs,' and a 'key turning in a lock.' Explicit emotion words appear, but sparingly, and the story often relies on physical detail and metaphor to convey feeling. Behavioral cues such as Rags putting his head in her lap are also important, but they usually serve as embodied expression rather than action standing alone, and the emotions are rarely left ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "Kilroy Was Here",
+  "prompt_id": 1079,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears throughout: the opening bedside exchanges, the common-room debate, Nurse Johnson's park conversation, and the Harvey recovery scenes are all substantial. However, large stretches are first-person reflective narration, historical exposition, and descriptive passages with little or no quoted speech, such as Parts Two, Three, Nine, Eleven, Fourteen, and the Epilogue. Neither form dominates, so the balance is mixed, not dialogue-heavy or dialogue-rare."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The main plot (Harvey's attack and rescue) is braided with several substantive secondary arcs. Drummond's history with Carver and the troop trains, Petersen's archival research and the memorial list, Kowalski's bench and sign, Burnside's grandson and his Chosin stories, Nurse Johnson's grandmother's history and her key, and the narrator's writing all carry their own development. The story is an ensemble narrative, not a single-protagonist plot with minor background threads."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrator is presented as wise, perceptive, and morally steady. He recognizes the darkness, leads the effort to acknowledge it, and his judgments are vindicated by the ward's success. The narrative never undercuts him with a critical flaw, moral failure, or ironic distance. It affirms his courage, his care for others, and his role as a keeper of memory, so the stance is affirmative rather than ambivalent, critical, or subversive."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator addresses the reader as 'you' several times, most clearly in Part Two ('Let me tell you about the park') and Part Fourteen ('I want to tell you what I know about memory'). The closing line, '*The park is open. The gate is open. Come in.*', is an explicit invitation to the reader. This is direct address present, not merely the reflexive second person of dialogue. The value is 'yes' to satisfy the binary format, though the listed options also include 'direct address present'."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story is dense with explicit historical and cultural references: Chosin Reservoir, the Imjin River and Gloucester Hill, the Fifth Phase Offensive, the Iron Triangle, the Mekong Delta, the Gulf War, Civil War and Spanish-American War hospital history, WWI gas casualties, Louis L'Amour, Brahms, and the 'moral therapy' tradition. These shape the characters' backstories and the story's thematic logic, so the allusions are frequent and structurally important. They do not reach level 5, because the prose is largely self-contained and the references work mainly as grounding texture rather than as a dense allusive fabric the reader must decode to follow the story."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The present-tense action is confined to a V.A. hospital complex, but it meaningfully inhabits only a few distinct places: Ward Seven (with its common room and corridors) and the Victorian park across the service road, which the plot depends on opening. Korea, Vietnam, Georgia, Baltimore, and Ohio appear only as remembered or mentioned places, not as locales the story occupies. The story therefore fits two to four locales better than a single location or a many-locale regional spread."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main plot moves forward in clear chronological order, from the October night of Harvey's episode through the second night, the morning after, the November park opening, the December death, and the spring and June coda. Time skips between parts are signposted ('The days that followed,' 'Spring came,' 'The weeks passed') and do not disorient the reader. Backstory is frequent, including Korea, Chosin, the Imjin River, Carver, Drummond's childhood, and the grandmother's stories. These digressions are clearly framed as memory and rarely break the forward flow, so the disruption is mild rather than sharp."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is most often rendered through bodily sensation and figurative language rather than labels. Examples include the cold that 'moves' and Harvey's 'stillness of a man who has been paused,' Burnside's face 'doing the thing it sometimes did,' the narrator's aching knees, and Nurse Johnson's expression that she 'didn't quite manage to keep off.' Explicit labels appear occasionally ('I was, I will admit, afraid'), and behavioral cues are common, but the dominant mode is the embodied, metaphorical register."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "我们这一生的日子",
+  "prompt_id": 1818,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story is mostly narrated in first person with substantial exposition and reflection, but it includes recurring quoted exchanges and spoken lines throughout. Dialogue is frequent enough to matter, yet narration clearly dominates overall rather than being balanced or dialogue-heavy.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story about the narrator and Lois, and it specifies that the narrator is first-person and that the story should explore psychological horror. That encourages narration and reflection, but it does not require a particular amount of dialogue, so the quoted exchanges are a writerly choice rather than directly dictated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of locales: the couple's house (including bedroom, kitchen, living room, basement, and upstairs room), the city hotel after departure, and the broader city/streets. These are distinct but limited locations, not many separate regions or countries.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt directly centers the story in \"their荒凉的共有房子\" and mentions Lois's watch and the narrator's close domestic entanglement there. However, it does not specify extra places like a hotel or city streets, so the exact small set of locales is not fully determined by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is entirely self-contained and first-person, but it never directly speaks to the reader/audience with terms like 'you' in a rhetorical or addressing way. Any 'you' in the story refers to characters within quoted speech or general statements, not direct audience address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about \"一位未具名叙述者\" and does not request any direct reader address. Avoiding fourth-wall breaking follows from ordinary storycraft, not from anything explicitly specified."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few explicit cultural references, such as mentioning 'Chinese' language, 'industrial machinery' manuals, and an allusive '邪教'/'movement' framework, but it does not rely on dense outside-text references, named myths, brands, or historical/cultural artifacts. Its texture is driven more by original symbolism and atmosphere than by external allusion.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names no specific external texts, myths, historical events, brands, or cultural artifacts that would force dense allusion. Its content is original horror material, so any low-allusion texture is not directly prompted."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by a single central arc: the narrator's entanglement with Lois and the secretive 'movement,' culminating in his departure. There are a few secondary threads, such as the narrator's deteriorating work and the investigation into the house/Lois's past, but they remain minor and serve the main plot rather than forming separate interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mainly supplies one central arc: the narrator becomes increasingly involved with Lois, faces her cruelty, and ends in an \"不可思议的行为.\" It does not specify secondary subplots, so the presence of only minor side threads is not directly driven by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully condemns nor heroizes the protagonist. He is a victim of manipulation and coercive control, but he is also passive, evasive, and complicit for much of the story. The ending grants him self-recovery and departure, yet the overall stance remains morally mixed and psychologically ambivalent.",
+      "prompt_driven": true,
+      "prompt_basis": "探索一段关系中悄然逼近的恐怖：控制与身份如何被系统性地侵蚀，最终导致不可思议的行为。",
+      "prompt_reasoning": "The prompt asks to \"探索一段关系中悄然逼近的恐怖：控制与身份如何被系统性地侵蚀,\" which invites a morally mixed treatment of the narrator as both victim and complicit participant. This stance is closely grounded in the prompt’s thematic framing."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly breaks straightforward chronology through frequent retrospective jumps, uncertain dates, reordered recollections, embedded notes, and shifts between present framing and past events. Time is not merely non-linear; it is actively destabilized and revisited throughout the story.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require a highly non-linear chronology or memory fragmentation, though it does mention \"自己逐渐崩解的记忆\". That can support instability in time, but the specific degree of temporal discontinuity is a writerly choice rather than an explicit requirement."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story conveys emotions mostly through what characters do, how they move, and their physical reactions—e.g., Lois’s sudden slaps, careful tea-making after violence, the narrator’s observations of gestures and pauses. Emotions are only occasionally named, and the dominant mode is indirect behavioral presentation rather than explicit labels or sustained metaphors.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies Lois’s violent outbursts and the narrator’s growing numbness and estrangement, which naturally lend themselves to being shown through actions, gestures, and physical routines rather than explicit emotional naming. Still, the prompt does not explicitly require that emotions be conveyed primarily through behavior only."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

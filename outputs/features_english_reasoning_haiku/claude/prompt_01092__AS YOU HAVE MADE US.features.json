@@ -1,0 +1,67 @@
+{
+  "story_title": "AS YOU HAVE MADE US",
+  "prompt_id": 1092,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: the ESSO brand ghost, NHS-issued wheelchair, the Porto meal, a parking warden and mobility badge, sourdough and bread-factory details, and the Master/hospital-bed framing. Allusions to myth or scripture are mostly implicit ('preacher', 'liturgy', 'the Master', 'Thomas's tea'), and none is dense enough to shape the passage as a whole. Several allusions occur, but they are not dominant, which fits level 3 rather than 4 or 5."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly all of the narrative takes place in one setting: the derelict ESSO service station, including its forecourt and the gap where the door was. Other places appear only as memory or passing reference (the bread factory, Porto, the hospital where Ben was seventeen, Ben's route home). None is actually inhabited on the page, so the story does not meaningfully move among several distinct locales."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is central and frequent in sections IV through IX and XIII to XIV, where extended exchanges between Ryan and Ben carry the story. However, the opening sections (I, II), the summary passages (XI), and the closing reflection (XV) rely heavily on extended narrative description, character background, and interiority. Neither mode dominates, so the best fit is a balanced mix rather than frequent dialogue with narrative linking."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to a reader or audience as such. Its generic 'you' ('You could still read the ghost of the brand name...', 'You know it's true') is either free indirect or dialogue, or a general observation within the fiction. Ryan's 'Who's carrying something heavy tonight?' is addressed to the gathering inside the story, not to the reader. The story therefore has no direct address, and the 'yes' and 'direct address present' options do not fit."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story runs almost entirely in linear sequence within a single midnight gathering. Its temporal disruptions are minor: brief backstory passages about Ryan's surgeries, Delia's life, and Ben's thirty years with the Master, plus a short forward jump to 'the following Wednesday' in the epilogue. None of these fractures the chronological flow or disorients the reader, so the score sits at the low-disruption end of the scale rather than the middle."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily detail and figurative language: Ben's hand tightening on the wheel, his jaw working, the 'something that cost him something' phrasing, Delia's hands, the room's 'pressure' releasing, and metaphors such as the face as 'a map of a country that had been through a war' or a sentence 'that had stopped before its conclusion.' Explicit labels appear ('contempt,' 'genuine sorrow,' 'discomfort'), but they are sparse. Pure behavioral description without sensation or metaphor is less dominant, and the emotions are not consistently ambiguous or suppressed, since they are often rendered clearly."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story is structured around an ensemble of Discards, each with a personal thread: Thomas's supervisor and bread, Delia's rain and music, Miriam's daughter and Porto meal, and the parking-warden anecdote. These threads recur and resonate with the main Ben confrontation (Delia's rain returns at the farewell, Thomas's 'same time next week' closes the arc). The threads are brief rather than fully developed, but there are more than two and they interweave with the main plot, so 'one_or_two_minor_subplots' understates them."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Ryan is the protagonist and the narrative consistently endorses his wisdom, humility, and attentive presence. He is never shown with a critical flaw, moral compromise, or ironic distance. Ben is the antagonist-turned-convert, and the story's moral weight falls on Ryan's way of sitting with people, which the text presents as admirable without ambivalence."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    }
+  }
+}

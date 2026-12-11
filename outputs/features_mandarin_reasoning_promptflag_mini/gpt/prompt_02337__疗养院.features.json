@@ -1,0 +1,96 @@
+{
+  "story_title": "疗养院",
+  "prompt_id": 2337,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated in descriptive prose, with only intermittent blocks of direct speech during arguments and conversations. Dialogue is present and significant, but it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story set in a remote sanatorium and asks for medical routine, landscape, conflict, and romance, but it does not specify how much dialogue versus narration to use. The low dialogue proportion is therefore a stylistic choice of the writer, not directly mandated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily centers on Arlenloch sanatorium, but meaningfully includes several distinct physical locales within and around it: the building itself, the surrounding plateau/garden, the patients' rooms, the dining room, the sun veranda, and the nearby road/village in the background. These are more than one or two rooms, but they remain within a single region rather than spanning multiple regions or countries.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly fixes the main setting as a remote sanatorium in northern Scotland and also implies some surrounding landscape, but it does not enumerate multiple locales such as rooms, dining room, veranda, or nearby village. The specific two-to-four-locale scope is an implementation choice beyond the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience with second-person calls like 'you'; it remains descriptive and reflective throughout.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt says nothing about addressing the reader directly, so the absence of fourth-wall breaking is not something the prompt itself requires. It is simply a narration choice."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains almost no explicit references to external texts, myths, history, brands, or cultural artifacts beyond a few generic mentions such as Byron and the Bible-like Christmas hymn atmosphere. These are isolated rather than structurally allusive, so the allusive density is very low.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about sanatorium life and its emotional tensions, but it does not ask for explicit allusions to outside texts, myths, history, or cultural artifacts. A low allusion density is therefore not directly prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is largely chronological, but it repeatedly jumps across weeks and months, with notable time markers like late October, November, winter, Christmas, January, February, March, and mid-April. These shifts are clear and recurrent, though not so fragmented as to be fully disorienting or non-linear.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does require a 'short story' and mentions long-term life in the sanatorium, but it does not specify a time-spanning structure with months or seasonal jumps. The repeated chronological shifts are a storytelling choice rather than a direct consequence of the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story mostly reveals emotions through what characters do, how they speak, and small physical actions rather than explicit labels or elaborate metaphors. For example, grief, affection, irritation, and fear are shown through gestures, tone, silence, and routines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks the story to explore isolation, death's shadow, petty arguments, and an unexpected love, but it does not prescribe how emotions must be conveyed. Showing feeling through behavior and action is a stylistic decision, not explicitly required by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily centered on the main arc of life in the sanatorium, with one clear secondary romantic arc (Templeton and Bishop) and a secondary recurring conflict arc (MacLeod and Campbell). These interweave with the main setting but do not form a large ensemble of independent subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "叙事应探讨这种与世隔绝的环境和死亡逼近的阴影，如何加剧诸如麦克劳德先生与坎贝尔先生之间的琐碎争执，以及像坦普尔顿少校与毕晓普小姐之间意想不到的爱情这样深刻的联结",
+      "prompt_reasoning": "The prompt explicitly includes at least two secondary story lines: the petty disputes between MacLeod and Campbell and the unexpected love between Templeton and Bishop. That makes a small number of interwoven subplots directly prompt-supplied."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Ashenden as observant and sympathetic, but not heroic in a conventional sense. Its final stance is reflective and mixed: it recognizes tenderness, pettiness, pride, courage, and mortality in everyone, including the protagonist, rather than affirming him as a clear hero or condemning him as flawed.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names Ashenden as one of the patients and places him in the sanatorium as an observer, but it does not define him as a protagonist or specify the moral stance the narration should take toward him. An ambivalent or morally mixed treatment is a result of the author's handling rather than a direct prompt requirement."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

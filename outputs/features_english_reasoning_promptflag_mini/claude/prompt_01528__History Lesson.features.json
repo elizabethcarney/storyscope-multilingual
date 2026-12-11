@@ -1,0 +1,96 @@
+{
+  "story_title": "History Lesson",
+  "prompt_id": 1528,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is presented to an in-world academic audience, but it does not directly address the external reader as 'you' or otherwise explicitly break the frame to speak to the audience as such.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies an in-world scientific presentation by the Venusian Historian to his reptilian colleagues, which naturally encourages internal dialogue rather than narration addressed to the external reader. It does not explicitly require or forbid direct address to the audience, so the absence of fourth-wall breaking is a stylistic choice rather than something directly mandated."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is almost entirely original worldbuilding and does not rely on explicit references to real-world texts, myths, history, brands, or recognizable cultural artifacts. Any echoes are generic (e.g., academic presentation, record-keeping) rather than clear allusions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for an original speculative story about Venusian scientists, the Third Planet, and recovered artifacts. It does not call for any specific external myths, texts, brands, or historical/cultural references, so the low allusion density is not directly imposed by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the Venusian Academy hall, the archaeological Site Seventeen on the Third Planet, and multiple reconstructed Third Planet settings shown in the record (open outdoor field and domestic habitation unit). These are more than one locale but not enough to count as many or multi-regional.",
+      "prompt_driven": true,
+      "prompt_basis": "the Venusian Historian presents his findings about the 'Third Planet' to his reptilian colleagues, discussing the enigmatic artifacts recovered from the ice-covered Earth",
+      "prompt_reasoning": "The prompt directly supplies multiple settings: the Venusian Historian presenting findings to his colleagues and the recovered artifacts from the ice-covered Earth. It also requires the story to cover the interpretation of the film and the reconstruction of the vanished civilization, which reasonably implies at least the academy/presentation setting and the Earth excavation/reconstruction context. This makes a small set of locales prompt-driven."
+    },
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story is overwhelmingly narrated exposition and description, with only occasional quoted exchanges during the presentation. Direct dialogue appears in short bursts, but it occupies a small fraction of the total text compared with the sustained narrative voice.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on a historian presenting findings to colleagues, which suggests some dialogue but does not require a particular balance of speech versus narration. The overwhelmingly narrated form is therefore not directly specified by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is structurally centered on one main arc: Sss-Veth-Karal’s presentation and interpretation of the transparent record. There are only minor secondary threads, such as the colleagues’ reactions and the academic debate over the aliens’ behaviors, but no separate interwoven subplot with its own full arc.",
+      "prompt_driven": true,
+      "prompt_basis": "The story should follow the scientists' attempts to interpret the strange two-armed bipeds depicted on an ancient transparent film, grappling with their alien physiology and incomprehensible activities, as they strive to reconstruct the true essence of this vanished civilization before the final, unexpected revelation.",
+      "prompt_reasoning": "The prompt focuses on one main arc: the scientists' interpretation of the transparent film and the final revelation about the vanished civilization. It does not ask for any secondary plotlines or subplots, so the lack of substantive subplots follows directly from the prompt's single-track structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats the protagonist-historian positively and sympathetically. Sss-Veth-Karal is presented as thoughtful, earnest, and morally receptive, and the story ultimately affirms his humane interpretation of the alien record rather than criticizing him or framing him as flawed.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames the Venusian Historian as the central figure and asks for him to present findings in a serious reconstructive effort, but it does not state whether he should be heroic, flawed, or morally ambiguous. The affirmative treatment of the protagonist is therefore a creative choice rather than a direct prompt requirement."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through physical descriptions and bodily reactions—e.g., scales shifting colors, throat-sac swelling, tightened throat-sac, crinkled eyes, and silence in the hall—rather than direct emotion labels, though a few explicit labels appear.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies reptilian colleagues and a scientific presentation, but it does not prescribe how emotions must be conveyed. Using physical and physiological markers such as scale color changes or throat-sac reactions is a stylistic decision, not a direct consequence of the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative includes several clear shifts across time: the presentation frame, the deep past of the Third Planet, repeated references to research history (thirty cycles, forty cycles ago, twelve thousand cycles ago), and a brief forward-looking extinction context. However, these jumps are mostly organized and explanatory rather than chaotic or constantly disruptive, so the temporal movement is moderate.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a historical investigation into an ancient artifact and a final revelation about a vanished civilization, which naturally invites movement between present inquiry and past reconstruction. However, the specific amount and sharpness of time jumps are not dictated by the prompt, so the moderate chronological discontinuity is only loosely encouraged rather than directly required."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "疗养院",
+  "prompt_id": 2337,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story uses frequent external references that shape its emotional structure. Beethoven's Op. 109 is a recurring motif that drives the Bradshaw/Bishop-Templeton romance and gets a dedicated analytic passage. Bach's Goldberg Variations, the Scottish folk song 'Loch Lomond', the Titanic simile, Cairo and Afghanistan campaigns, the Scottish Highland Rifles, and Princes Street history add further allusive layers. The density is substantial, but the references are not so saturating that they overwhelm the passage, so the rating falls short of 5."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears in many chapters, but usually as short exchanges of a few lines. Most of the text is narrative summary, descriptive passages, reflection, and the notebook entries, so narration dominates well beyond a balanced mix. The story does not reach the frequent dialogue of option 4 or the dialogue-dominant option 5, and option 1 is too extreme because quoted speech recurs throughout."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and addresses no reader as 'you' or 'dear reader.' The only second-person address comes from characters speaking to one another (e.g., MacLeod's '如果你付账的话', the Bishop's '你还记得吗？' to Ashenden), which is dialogue within the fiction, not direct address to the audience. The closing epigraph and the final lines are likewise impersonal. The feature's value list is used here because it is the explicit option set for this feature. The generic binary yes/no rule conflicts with it, and I followed the feature-specific list."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several substantive arcs at once: the MacLeod–Campbell feud that moves from the geranium quarrel to a grudging reconciliation, the Templeton–Bishop romance, Templeton's estranged son and the eventual reunion, Campbell's illness and discharge, and MacLeod's estranged daughter. These arcs are braided through the shared ensemble and the narrator's observations, which fits an ensemble structure rather than one main plot with minor side threads."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator-protagonist Ashenden is presented sympathetically but with clear reservations. His cool, observer's detachment is explicitly framed as a defense mechanism ('像乌龟的壳'), and he keeps his distance from others through notebooks and avoidance. The narrative does reward his gradual opening up, including his acknowledgement of what he has learned, but it never presents him as a heroic figure. It holds him in a balanced, mixed evaluative stance rather than celebrating him, critiquing him as a tragic flaw, or subverting him."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "Nearly all of the story takes place at the Yunling sanatorium and its Highland surroundings (terrace, lounge, dining room, the Caledonian hills). The story also meaningfully inhabits a second locale, London (Chelsea flat), in the opening backstory and the final frame, where the narrator remembers the mountain from the city. Edinburgh, Glasgow, Cairo, Afghanistan, and South Africa appear only as remembered or distant places, not as inhabited settings. The sanatorium dominates, so 'single primary location' is the closest alternative, but the London frame makes two locales the better fit."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story follows a largely linear spine, moving from November arrival through winter, spring, summer, and a final coda. Sections are labeled and progress in clear seasonal order. Disruptions are limited: embedded backstory about Macleod's past, Templeton's Cairo years, and Campbell's history is brief and clearly signaled. The notebook passage in section fourteen is a reflective pause rather than a sharp jump. The main departure is the epilogue, which leaps years forward to the published book and the phone call. That single flash-forward is clearly framed and does not scramble the chronology, so the disruption is occasional and mild rather than frequent or sharp."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is conveyed mainly through bodily sensations, facial and physical cues, and extended metaphor. Examples include Agent's chest 'loosening' at the Goldberg aria, Campbell's optimism showing a 'crack' like silk under strong light, Macleod's face showing 'something more complex, like being seen', and Bishop's silence described as a 'ruin' after an earthquake. Explicit emotion labels do appear ('感到不快', '感到一种奇怪的安慰'), but they are less frequent than these embodied and metaphorical renderings. Behavioral-only and suppressed/ambiguous modes are secondary, since the narrator usually interprets the feeling for the reader."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

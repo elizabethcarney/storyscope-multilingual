@@ -1,0 +1,67 @@
+{
+  "story_title": "砰砰，你死了",
+  "prompt_id": 1055,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted exchanges recur throughout, especially in the frame conversations, the Weston house scenes, and the confrontations at the shooting range and the lookout. However, much of the text is extended narration, description, and reflective exposition, such as the colonial background, the analysis of the marriage, and the closing meditation. Dialogue is neither rare nor dominant, so the balance is closest to the midpoint."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across several distinct regions and countries. The frame is a rainy living room in present-day England. The central action takes place in a colonial hill town and plantation estate in the Straits Settlements, with a hunting ground, a jungle observation point, and an offshore island. It also includes a sea voyage, a return to England, and a final meeting in wartime-era Paris, with D. dying in France. Because these locales span multiple nations and continents, the story fits the multi-regional/international value better than the narrower 'many within one region' option."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has only a handful of explicit external references: the named authors Brontë and Conrad (in the conversation about what Desirée asks Sybil to read), the Christmas reindeer-antler game, and passing nods to a 'great white' colonial order and to Europe. Its imagery is largely invented rather than allusive, and no myth, historical event, or cultural artifact shapes the passage. This fits 'one or two minor allusions' better than 'several allusions but not dominant', since the references are brief and do not structure the text."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Neither the narrator nor any character addresses the reader or an audience as such. Dialogue is directed at the friends within the scene, who are watching a home film. The narration stays in close third person and never turns to an implied reader. The story's only audience-like element is internal to the diegesis, so the feature is absent."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several threads that interweave with the central Sybil–Desiree relationship: Barry's marriage arrangements and manipulations, the gun-shooting scandal involving Margaret and the deputy commissioner, the signal-flare affair on the island, the search for Desiree after her disappearance, and the colonial-society gossip about other couples. Each has its own developments and characters, and they feed into the main arc rather than sitting as brief asides."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither glorifies nor condemns Sybil. Her detachment is shown as both protective and limiting, and she is complicit in the affair's power dynamics, which she admits when she recognizes she was 'assigned' a role. The closing reflection grants her a hard-won honesty ('live with as few lies as possible') while explicitly denying her exemption from the hypocrisy she observes. This mix of critique and sympathy points to moral ambivalence rather than a clear heroic, tragic, or antiheroic verdict."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through physical sensation and figurative comparison rather than labels or bare action. Examples include Sibyl's 'nausea' rendered as swallowing cold metal, Desiree's boredom as 'a gilded birdcage' and 'cotton that drains everything,' the 'stiff' pour of her fingers, the trembling hand on the gun, and the 'air of fire powder' that stands for lingering resentment. Explicit labels such as '厌烦' or '恶心' appear only occasionally, and the text does not rely on behavior alone or on consistent ambiguity."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is built on a present-day frame (elderly Sybil and friends watching old home-film) that repeatedly interrupts the past-tense narrative: the screening is paused and resumed in sections three, five, and eight, and the film itself jumps (\"跳帧\"). Within the past timeline there are frequent analepses and prolepses, such as the childhood opening, the 'later she died of lung disease' revelation, and the recurring 'years later she remembered' moments. The jumps are often sharp, with abrupt cuts between screen and room and between decades. The sequence is not fully fragmented, though: the core Pacific-colony storyline moves in mostly forward order, with the frame as a stable anchor. That makes it frequent and clearly disruptive but short of the chaotic, constant shuffling a 5 would indicate."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

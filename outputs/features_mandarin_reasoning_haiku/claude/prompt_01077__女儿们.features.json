@@ -1,0 +1,67 @@
+{
+  "story_title": "女儿们",
+  "prompt_id": 1077,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue carries many key scenes (the Delle-Charlotte confrontation, the drinks conversation with Gene, Pierce and Nicholas, the final talk with Gene), but substantial stretches are narration: backstory about Charlotte's earlier thefts, character sketches of Pierce and Nicholas, Delle's interior reflection, and the description of rain and the elm. Dialogue is not dominant and is not rare, so the balanced option fits better than frequent-with-linking or dialogue-dominant."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story uses third-person close narration centered on Delle and never turns to a reader or audience. Every second-person 'you' appears inside dialogue, aimed at characters such as Charlotte, Jean, or Niko. The narrator makes no asides, no meta-comments on the telling, and no appeals to a reader. The schema lists 'no direct address' and 'direct address present' as options, but the binary format rule requires 'yes' or 'no', so 'no' is the value that matches the absence of direct address."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly the entire story takes place inside and around Gene's house on one rainy afternoon and evening: the kitchen, living room, staircase, Charlotte's bedroom, and front porch. Other places (the library where Gene plays chess, Mark's downtown apartment, the activity where the pin came from, the clockmaker's shop) are only mentioned or planned and never inhabited on the page. The shared, enclosed house setting is what the story meaningfully inhabits, so 'single primary location' fits better than 'two to four locales'."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit cultural references: Impressionist painting (the elm as an 'Impressionist painting'), a rosary image ('像是在数一串念珠'), Latin poetry recitation and a 'Latin recipe', medieval maritime technology, a ship's doctor in the family history, and a Martini and gin ritual. These are real and recurring, but they are brief, mostly simile-level or background detail, and do not drive the narrative or dominate the texture. That places the passage above 'one or two minor allusions' but short of 'frequent allusions that shape the passage'."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The main thread, Delia and Charlotte's handling of the stolen money and the watch, is braided with several substantive secondary arcs: Delia's divorce from Mark and Charlotte's pattern of taking things, Pierce's stalled architecture career, Nicholas's threatened screenplay, Jean's memories of his wife and of hiding his father's coat, and the watch's family history. These arcs recur and touch the main plot, so this is more than one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Delia is the emotional center and is portrayed with warmth and sympathy. She handles a painful situation with patience, honesty, and care for her daughter, and she ends with a commitment to seek child therapy. The narrative shows her avoidance (the delayed therapy, the 'I'm fine' refrain) only lightly and does not treat it as a damning flaw, so it is not critical or tragic, nor ambivalent or antiheroic."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological. It unfolds across one rainy Friday, from afternoon to evening, with a short coda that night. Its temporal departures are few and clearly signposted: the 'yesterday' discovery of the stolen money and broken watch, a brief recollection of Charlotte's earlier thefts, and the three-month backstory of Delle's return. Jean's family anecdotes are embedded in dialogue rather than presented as disruptive jumps. The narrative does not fragment or shuffle its sequence sharply, so the disruption is occasional and mild rather than frequent or abrupt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are mostly conveyed through observable gestures and actions rather than labels or extended bodily metaphors. Examples include Charlotte's shoulders lifting slightly, Pierce's fingers tapping his trousers, Nicholas's smile that 'has something coming through,' Jean's pause and closing of his book, and Delle closing her eyes. Explicit labels are rare ('让她不安', '由衷的喜悦'), and embodied images such as 'throat tightening' or 'something loosening' appear only occasionally. The story's heavy metaphor is mostly reserved for scenery (rain, the elm tree) rather than emotional states. Emotions are not consistently ambiguous, since the narrative usually signals what a gesture means."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

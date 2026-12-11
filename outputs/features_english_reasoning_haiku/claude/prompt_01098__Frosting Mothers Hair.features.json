@@ -1,0 +1,67 @@
+{
+  "story_title": "Frosting Mother's Hair",
+  "prompt_id": 1098,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit cultural references: the Nixon administration, the Delta airline, the 'magnetic poetry' brand, the mythological 'Hydra' name for the campaign, the baseball spring-training comparison, and the 'Cascade Citrus Rush' campaign. These are scattered across the text rather than shaping it. The allusions add texture but do not dominate, so the density fits 'several allusions but not dominant' better than 'frequent' or 'very dense'."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person close on Tom and never turns to an implied reader or audience. Its occurrences of 'you' are either generic ('a weather system you simply moved through', 'Things proceeded without you') or sit inside character dialogue, such as the mother's 'You're late' and Tom's 'I know you know.' None of these address the reader as a reader, so the 'yes' and 'direct address present' options do not apply."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Dialogue runs through most scenes: the mother's and father's exchanges, the Barry Wick calls, the Donna exchange, and the Sam calls. Many of these are short, quick back-and-forths. Narration is substantial but mostly serves to link scenes, with extended passages on the drive, Barry's history, Sam's background, and the closing images. The text is not balanced enough to be a 3, since dialogue clearly dominates the scenes, and it is not dialogue-dominated enough for a 5, since long descriptive and reflective narration recurs throughout."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of physical locales: the parents' house on Clement Street (the primary setting), Donna's Salon on Birch Street, and the car and roads between them, with the airport in the opening only briefly. Asheville (Sam's studio) and Portland (Margot) exist only through phone calls and mentions and are not inhabited. The count is not 1 because the salon and the drives are substantively rendered, and not 3 or higher because the action stays within a few places in one county rather than spanning many distinct sites."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Several threads run through the story and intersect: Tom's work entanglement with Barry Wick and the Hydra/Cascade Flow campaign, his relationship with Sam in Asheville, his parents' marriage and his father's retirement-driven garden project, and his mother's hair-frosting errand, which ties into the family's social world. These are developed across multiple scenes and touch the central question of Tom's happiness, so they go beyond one or two minor asides."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Tom is portrayed sympathetically and with self-awareness, but the narrative does not present him as heroic. He sold corporate messaging he half-believed in, and he remains unsure of his new direction, ending with 'I'm figuring some things out.' The story neither celebrates his professional past nor condemns it, and it treats his growing disengagement as neither triumph nor failure. It is not an antiheroic critique, and the tragic-flaw reading is too strong for the tone."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story follows a largely linear sequence: airport drive, arrival at the house, salon visit, drive back, dinner, and a final porch call. Temporal disruption is minimal and brief. Backstory appears in short, embedded passages (the school photos, the 1987 and 1994 house comparisons, the 1996 Citrus Rush history, Sam's eleven-year relationship, the father's retirement). These are contained and do not disturb the forward flow, so the score is low but not the minimum, since a few retrospective digressions do occur."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Most emotion is conveyed through what characters do and say rather than through named feelings. The mother touches her towel and folds her hands, the father makes precise marks in his moisture notebook, and Tom ignores his buzzing phone. Subtext in dialogue carries the rest, as when the mother says 'He worries...' and then withdraws. Explicit labels are rare ('felt slightly embarrassed', 'I'm figuring some things out'), and the metaphors ('reverse vertigo', 'exhaustion of duration') are sparse enough that they don't define the dominant mode. The emotional register is mostly behavioral, though a few explicit labels keep it from being purely action-only."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

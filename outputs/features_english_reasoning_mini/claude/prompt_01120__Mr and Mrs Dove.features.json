@@ -1,0 +1,67 @@
+{
+  "story_title": "Mr. and Mrs. Dove",
+  "prompt_id": 1120,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains frequent quoted exchanges between Reginald and Anne, especially in the central proposal scene, but there is still substantial narration and description throughout, so dialogue is frequent without fully dominating."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The narrative stays tightly centered on Reginald's emotional decision and proposal to Anne. The doves and the impending departure function as symbolic or supporting elements rather than independent secondary arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Reginald is portrayed sympathetically as sincere but also cowardly and belated; the story neither fully exalts nor condemns him. Its ending is hopeful but deliberately unresolved, leaving the moral stance mixed rather than purely affirmative or tragic."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and does not directly speak to the reader or audience; it only reports thoughts and dialogue between characters."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of distinct places: Reginald's rooms on Clement's Lane, Anne's house on Pembridge Gardens (including the kitchen and conservatory), and the walk through Kensington/streets of London/route toward and from those homes. These are more than one locale but not many, and the action stays within one city and nearby London settings."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few mild cultural references—Thames, Calcutta, Kensington, Portobello Road, and the ship Meridian—but they function as setting details rather than a dense network of external allusions. There are no strong mythic, literary, historical, or brand-dependent references shaping the prose."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear over one morning, but it includes several explicit retrospective jumps: back to their first meeting four years, two months, and seventeen days earlier; references to events three weeks prior, two years apart, and the coming fifteenth. These shifts are noticeable and recurrent, though not so frequent or disorienting as in a heavily fragmented narrative."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story most often names emotions directly ('frightened,' 'angry,' 'relief,' 'hope,' 'unhappy'), and characters also explicitly state emotional states in dialogue, rather than relying mainly on bodily sensations or only on action cues."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

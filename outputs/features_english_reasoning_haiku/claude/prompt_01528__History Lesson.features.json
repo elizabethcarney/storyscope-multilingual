@@ -1,0 +1,67 @@
+{
+  "story_title": "History Lesson",
+  "prompt_id": 1528,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted speech is substantial throughout: Sss-Veth-Karal's presentation, the interjections from Kketh-Saan, Reth-Amal, Ssa-Koth-Veen, and an audience member, and the final remarks all appear as direct speech. However, a large share of the text is descriptive narration of the hall, the images, the creatures' biology, and the emotional atmosphere, and many speech passages are framed by narrative description. Dialogue is neither rare nor dominant, so the balanced option fits better than 'frequent with narrative linking' or 'rare but present.'"
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story contains no explicit allusions to external texts, myths, historical events, brands, or named cultural artifacts. Its references stay within the invented world: the Academy, the Great Ancestors, and the Third Planet. The Earth-like parallels (human-like bipeds, a blue sky, a frozen world, a recording device) are the story's implicit premise rather than explicit allusions. Comparisons such as 'like insects caught in amber' are similes drawn from common imagery, not allusions to specific external works. The alternatives of 'one_or_two_minor_allusions' or higher would require identifiable outside references, which the text does not supply."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is a single continuous presentation with one line of exposition: the historian describes the record, then its revelation. The colleagues' debates over coverings, the sphere-contest, and the linguists' progress are discussion points within that line rather than independent arcs with their own development and resolution. No secondary storyline interweaves with the main thread."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Sss-Veth-Karal is treated sympathetically throughout. He resists the colleagues' condescension, insists 'we should not judge them too harshly,' and closes on a humane reframing that the narrative clearly endorses. He is a thoughtful, empathetic scholar whose final insight is presented as the story's moral center. His admitted uncertainty ('I am not certain conclusions are appropriate') is framed as wisdom rather than a flaw, so the stance is affirmative rather than ambivalent or critical."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The story is framed as a spoken presentation, and the speaker directly addresses his audience as such: \"Colleagues,\" \"I bring you the transparent record,\" and \"I submit to the Academy that we have found...\" The subtitle (\"A Presentation to the Academy\") makes the whole text an address to an audience. The address is diegetic (the Academy hall, not the reader), so the score is less certain than a metafictional break would be, but the direct addressing of an audience as an audience is explicit and recurrent. The third-person narration itself never addresses the reader."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's physical settings are few and clearly bounded: the Academy hall on Venus, where the presentation takes place; Site Seventeen, the subterranean chamber in the Third Planet's northern temperate zone where the record was recovered; and the Third Planet's depicted locales (the gathering room, the open-air sphere-contest field, the habitation unit), which are seen only through the record. The story does span two planets, which pushes toward a broader scope, but the Third Planet is accessed mainly through the record and the excavation site, and the story never moves characters among many distinct regions. That makes two to four locales a better fit than many locales in one region or multiworld scope."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. It follows the presentation in real time, and the record it describes is played back in its own sequential order: the landscape, the gathering, the sphere-contest, the habitation scene, then the final image. The temporal jumps are brief and mostly contained. There are small backward references to the forty-cycle-old discovery and the thirty cycles of research, and a light flash-forward in the 'four thousand times' viewing detail. The sharpest disruption is the withholding of 'the ice came' until the end, which is a pacing device rather than a true dislocation. These elements are occasional and gentle, so the score is low rather than moderate or high."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narrator most often names emotions directly: 'Discomfort. Fascination.', 'They were happy. Unambiguously, unmistakably happy.', 'a state of apparent contentment', 'a positive emotional state', and 'the sound of genuine feeling'. Embodied cues appear too, such as Sss-Veth-Karal's throat-sac tightening, scale color shifts, and the deepening of his voice, but these are usually paired with or interpreted through labeled emotions. Behavioral-only conveyance and ambiguity are not dominant, since the story repeatedly states what its characters feel."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ಆಸ್ಟ್ರೇಲಿಯಾದ ಅತ್ಯಂತ ಪ್ರಸಿದ್ಧ ಭೂತ",
+  "prompt_id": 1065,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has few explicit allusions to external texts, myths, history, brands, or cultural artifacts. Its named references are mostly local place names (Campbelltown) and a mention of England. The ghost-story material (a restless spirit seeking justice, folk speculation that a soul sought its own body) draws on generic folk motifs rather than specific external works. Nothing shapes the passage the way dense allusion would, so the value is 'one or two minor allusions' rather than 'several' or 'frequent'."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story stays within the Campbelltown countryside and its immediate surroundings: wheat fields, the gum-tree road, the marketplace, Fisher's old camp, the fence post above the river, the marshy riverbank where the body is found, Farley's home, and the magistrate's office. These are many distinct spots, but they all belong to one regional area. England is mentioned only as Fisher's false alibi, not as a place the story inhabits, so the story does not reach multi-regional or international scale."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated in descriptive and summary prose. Quoted speech appears only in brief fragments, such as 'ಹೋಗು' (Go), 'ಫಿಶರ್?' (Fisher?), 'ಇಲ್ಲೇ' (Here), and the magistrate-related remarks and closing maxim. Dialogue is present throughout but occupies very little of the text, so it fits 'rare but present' better than 'almost no dialogue' (which would suggest virtually none) or any higher-dialogue option."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by Farley's encounter and the investigation into Fisher's disappearance. The secondary threads, namely Vorrall taking over Fisher's farm, the village gossip, and the murderer's greed and deceit, are brief and serve the central mystery. There is no ensemble of interwoven arcs, so 'one_or_two_minor_subplots' fits better than 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Farley is introduced as honest, steady, and respected, and he is consistently shown as truthful. He reports the apparition despite skepticism and refuses to embellish his account. The narrative closes by affirming his moral courage and the justice his testimony brings about, with no tragic flaw, moral compromise, or subversion of his heroism."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person throughout and never addresses the reader as a reader or audience. The closest candidate is the closing proverb, where elders speak to a child (\"ನಿನ್ನ ಕಡೆ ಸತ್ತ ಕಣ್ಣುಗಳಿಂದ ನೋಡುತ್ತ\"). That is in-story dialogue addressed to a fictional child, not to the reader, so it does not count as direct address of the reader or audience. The binary rule calls for exactly \"yes\" or \"no\", so \"no\" corresponds to the \"no direct address\" option."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. The night encounter, the next-morning report to the magistrate, the evening search, and the discovery of the body follow in clear sequence. The disruptions are mild: a brief backstory about Fisher's disappearance 'a few weeks earlier,' a forward jump to 'many years' of retelling in the aftermath, and a closing frame of elders speaking to children in winter. These jumps are few, brief, and do not fragment the main timeline, so the score is low but not minimal."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensations and figurative images rather than labels. Farley's 'heart tumbled' (ಹೃದಯ ಉರುಳಿತು) and 'a chill ran through his spine' (ಬೆನ್ನೆಲುಬಿನೊಳಗೆ ಚಳಿ ಹರಿದಿತು) express fear physically, the horse's trembling and raised ears show dread, and the wind 'holding its breath' is a metaphor for tension. Explicit labels such as 'ಭಯ' (fear) and 'ದಿಗಿಲು' (dread) appear only sparingly, and behavioral cues like the constable's face turning white or Farley's silence are secondary. The emotion is not consistently ambiguous or suppressed, since fear and resolve are clearly rendered."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

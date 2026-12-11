@@ -1,0 +1,67 @@
+{
+  "story_title": "Redfish",
+  "prompt_id": 1073,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is frequent, with many short back-and-forth exchanges between Kirby and the narrator, but long reflective and descriptive passages (the refineries, the Gulf, the couch, the tower, Kirby's character) carry substantial weight throughout. Dialogue does not dominate and is not rare, so the balanced option fits better than frequent-with-linking or dominant-dialogue."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: named brands (Bacardi, Coke, Yeti, BMW, Academy), the Platonic ideal of fishing, the 'general surveying the battlefield' image, and 'evangelical' and 'gospel' echoes in the title and prose. These are real and recognizable, but they function mainly as concrete setting detail and are not dense enough to shape the passage as a whole. That places it above one or two minor allusions and below a frequent, structurally important allusive texture."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly the whole story takes place on one stretch of Galveston beach near the seawall and jetty, with the fire, couch, lifeguard tower, and parked BMW all in that area. Houston, the I-45 drive, the causeway, Kirby's place, and the narrator's home appear only briefly in transit or memory, so they do not meaningfully form separate locales. The story does not reach the two-to-four locale range because those other places serve as background rather than settings the narrative inhabits."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the fishing trip and the escalating tower-and-BMW episode. Secondary threads, namely the narrator's strained marriage, Kirby's divorce and job, and the looming quarterly review, are touched on but never developed into substantive arcs of their own. They are minor threads rather than interwoven ensemble arcs, and there are only about two of them."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator views Kirby with affection and exasperation. The story praises his pursuit of the 'next cast' and his genuine laughter, yet it repeatedly exposes his irresponsibility: he has 'half-assed his marriage,' endangers his job and car, and vandalizes municipal property. The narrator is also complicit and admits his own stuck, sensible life. The closing lines ('the whole point of Kirby') affirm the pursuit while leaving its costs unresolved, so the stance is morally mixed rather than heroic, tragic, or fully subversive."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator tells the story to no one in particular, and no character addresses the reader or an audience as such. Second-person 'you' appears only in generic or conversational uses: Kirby's dialogue ('You can't half-ass a Cuba libre,' 'Do you ever think...'), the narrator's remarks to Kirby ('You know what this beach needs?'), and generalizing asides ('the kind of pull that makes your heart do something involuntary'). None of these breaks the fictional frame to speak to the reader. The schema lists 'no direct address' as an allowed value, though the binary format rule asks for 'yes' or 'no'; I used the listed value."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in linear chronological order, from the drive down I-45 through the fire, the couch, the tower incident, the late-night fishing, and the pre-dawn drive home. Temporal jumps are minimal and mild: brief references to earlier events (July, the divorce three years ago, the Academy advice), a retrospective narrator ('in retrospect,' 'I have come to understand'), and a forward glance at Kirby calling in sick and the wife waking. None of these disrupt the flow of the main sequence, so the score is low but not the lowest, given the occasional retrospective framing and backstory insertions."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story mainly conveys emotion through action and dialogue. Kirby's feelings show in his walking toward the tower, his 'big, stupid, genuine laugh,' his escalating drinking, and his offhand remarks about his divorce. The narrator's feelings surface through silence, sarcasm, and actions like helping drag the couch and pushing the bumper. Explicit labels are rare ('devastating,' 'genuinely appeal'), and embodied sensations appear only occasionally (the heart's involuntary response, the springs pressing into his thighs). Emotion is therefore mostly inferred from behavior rather than named or consistently suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

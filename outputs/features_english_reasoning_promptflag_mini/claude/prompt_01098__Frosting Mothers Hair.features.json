@@ -1,0 +1,96 @@
+{
+  "story_title": "Frosting Mother's Hair",
+  "prompt_id": 1098,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story is mostly narrated in a reflective third-person voice with frequent stretches of dialogue. Conversations are substantial and recurring, but narration and description still dominate overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story and requires several concrete events and characters, including Tom, his parents, his mother’s hair frosted, and a phone call from Barry Wick. That setup makes dialogue likely, but it does not specify the amount of quoted speech versus narration, so the assigned dialogue-heavy balance is a writing choice rather than a direct prompt result."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience as 'you'; it stays in third person and only has characters speaking to each other.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for any reader address or metafictional framing; it only describes story content and characters. A lack of fourth-wall breaking is therefore a default stylistic choice, not something explicitly supplied by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of physical places: the parents' house on Clement Street, Donna's Salon on Birch Street, and the drive/back-and-forth between them. Other references (airport, Asheville, Raleigh, Cascade office contexts) are mentioned but not substantially inhabited.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names only the childhood home and implies the visit there, plus the phone call from Barry Wick. It does not require the additional specific locales such as a salon or a drive scene, so the limited location scope is not directly dictated by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Tom's return home and his emotional reassessment, with two minor interwoven threads: his mother's hair appointment and Barry's work call. They support the central arc but do not develop into major independent subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "his mother’s insistence on having her hair frosted and receiving a bizarre phone call from Barry Wick",
+      "prompt_reasoning": "The prompt does explicitly require two secondary elements alongside the main homecoming plot: Tom's mother insisting on having her hair frosted and the bizarre phone call from Barry Wick. That supports a story with one or two minor interwoven subplots rather than a single-threaded plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Tom is presented sympathetically, but the story is less about heroic action than about uncertainty, aging, and quiet compromise. The narrative neither condemns him nor frames him as a clear hero; it ends with acceptance and inward transition.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up a reflective, emotionally fraught situation about Tom grappling with family, public persona, and domestic strangeness, but it does not prescribe whether the story should judge him sympathetically, critically, or heroically. The mixed moral stance is therefore not directly prompted."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit allusions to external cultural artifacts and references—commercials, brand names like Cascade Beverage Group and Delta, the Nixon administration, and a baseball-player analogy—but they are used sparingly and do not dominate the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not request any explicit allusions to brands, history, culture, or external texts. References such as a soft drink executive, specific named people, or any brand-like context are implied, but the density of allusions is largely a matter of authorial choice."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely linear within a single day, with only a few brief retrospective references (e.g., 1987, 1994, mid-nineties, past routines). These are occasional but not sharp or frequent enough to create major temporal disruption.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a single short story about Tom returning home for a visit and encountering specific events. That naturally suggests a largely linear chronology, but it does not require only light flashbacks or occasional retrospection, so the precise low level of temporal discontinuity is not directly specified."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ emotions are often directly named or plainly stated, e.g., Tom feels 'exhaustion,' his mother asks if he is 'happy,' and the text explicitly says his mother is 'satisfied' or relieved. While some feelings are also shown through behavior, the dominant mode is direct labeling and narration of emotions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires Tom to grapple with tensions in his life, but it does not specify how emotions should be conveyed. Whether the story uses explicit emotional labels is a stylistic decision rather than a direct consequence of the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

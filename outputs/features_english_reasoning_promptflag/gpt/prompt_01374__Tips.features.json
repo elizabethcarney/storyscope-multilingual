@@ -1,0 +1,96 @@
+{
+  "story_title": "Tips",
+  "prompt_id": 1374,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly reflective first-person narration and description, with some direct quoted speech from L, Mindal, Arlo, and text messages. Dialogue appears regularly but occupies a relatively small share of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, characters, and conflict, but it does not require a mostly narrational treatment or a low amount of direct quoted speech. A story about these events could have been written with much more or much less dialogue."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator reflects on events and occasionally says things like 'I should explain,' but never addresses the reader explicitly as 'you' in the sense of a reader or audience being directly invoked.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or forbids it. The absence of fourth-wall breaking is therefore a stylistic choice rather than a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes only a few minor external references—e.g., the Vatican, Victorian poisonings, European film, mescaline, Taos, Penn Station—used ornamentally rather than as a sustained allusive framework. The prose does not rely on dense cultural or literary reference.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does mention some specific proper nouns and culturally marked details, but it does not call for external allusions as a stylistic feature. The assigned low allusion density reflects how the writer handled the material, not a requirement of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story meaningfully inhabits several physical locales within the same broader urban/upstate regional sphere: L’s office, the narrator’s apartment, the rented Bushwick camming apartment, warehouse-party settings, trains/Penn Station/city streets, and the implied upstate cabin. These are multiple distinct places, but not truly multi-regional or international.",
+      "prompt_driven": true,
+      "prompt_basis": "the unnamed narrator's return to a mundane office job after attempting an alternative, online sex work lifestyle with her best friend Mindal and their \"director\" Arlo",
+      "prompt_reasoning": "The prompt directly supplies multiple meaningful settings: the narrator must return to a mundane office job, has a past in an online sex-work/camming life with Mindal and Arlo, and must weigh rejoining Mindal versus embracing her former life. Those requirements naturally entail more than one physical locale and support the assigned multi-location scope."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ feelings are usually inferred from what they do, say, and notice—e.g., the narrator staring at texts, resuming typing, wanting to smash her phone, feeling relief and shame through described reactions—rather than through direct emotion labels as the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks the story to 'explore' conflicted feelings and 'capture' subtle tension, but it does not dictate that emotions be conveyed mainly through behavior rather than explicit labels or metaphor. That mode of emotional presentation is the writer's choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the narrator’s movement between precarious digital labor and return to office work, with one clear secondary arc in the changing friendship with Mindal and another smaller arc around Arlo’s rise and disappearance. These support the main conflict rather than forming a large ensemble structure.",
+      "prompt_driven": true,
+      "prompt_basis": "after attempting an alternative, online sex work lifestyle with her best friend Mindal and their \"director\" Arlo. The story explores the narrator's conflicted feelings as she tries to reconcile the allure of their \"camming for kale\" existence, symbolized by Arlo's mescaline-fueled disappearance and Mindal's continued pursuit of \"leaving society,\" with the monotonous reality of typing legal documents for L",
+      "prompt_reasoning": "The prompt explicitly builds in a main arc plus at least two secondary relational strands: the narrator's return to office work, Arlo's disappearance, and Mindal's continued pursuit of leaving society. That directly supports a structure with one or two minor subplots rather than no subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither celebrates nor condemns the protagonist outright. It presents her as thoughtful and self-aware but compromised, torn between stability and freedom, and ends without a heroic vindication or a tragic moral judgment.",
+      "prompt_driven": true,
+      "prompt_basis": "The story explores the narrator's conflicted feelings as she tries to reconcile the allure of their \"camming for kale\" existence ... with the monotonous reality of typing legal documents for L ... as the narrator considers whether to rejoin Mindal or fully embrace her former life.",
+      "prompt_reasoning": "The prompt frames the protagonist as conflicted and torn between competing forms of work and freedom, and asks her to consider whether to rejoin Mindal or embrace office life. That setup directly encourages an ambivalent, morally mixed stance rather than a clearly heroic or condemnatory one."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narration is anchored in the present return to L’s office but repeatedly jumps backward into extended recollection about Mindal, Arlo, camming, and the narrator’s prior departure from office work, then returns to the present timeline. These shifts are frequent and structurally important, though still intelligible rather than radically fragmented, so the disruption is strong but not maximal.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story about the unnamed narrator's return to a mundane office job after attempting an alternative, online sex work lifestyle ... The story explores the narrator's conflicted feelings as she tries to reconcile the allure of their \"camming for kale\" existence ... with the monotonous reality of typing legal documents for L ... as the narrator considers whether to rejoin Mindal or fully embrace her former life.",
+      "prompt_reasoning": "The prompt explicitly requires a return to office work after an earlier alternative lifestyle and asks the story to juxtapose those periods while considering a possible future choice. That inherently calls for substantial movement between present and past, making strong chronological back-and-forth prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

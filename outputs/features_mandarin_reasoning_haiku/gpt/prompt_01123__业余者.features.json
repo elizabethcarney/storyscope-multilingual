@@ -1,0 +1,67 @@
+{
+  "story_title": "业余者",
+  "prompt_id": 1123,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears regularly throughout: the first meeting, the early conversations about plants and food, the night of the name question, the stairwell exchange about leaving, the battle-day confrontation, and the psychological evaluation. Much of the text is still long descriptive and expository narration, including the operation's background, the rooftop-style action sequences, and the closing reflections. Dialogue is more than rare but does not dominate, so the mix sits in the middle of the scale rather than at either extreme."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains very few explicit allusions to external texts, myths, history, brands, or cultural artifacts. The clearest are the brand 'Škoda' (斯柯达), which names a car, and a passing reference to European fairy-tale books ('童话书') and tourist brochures. Other cultural details, such as Vietnamese food, Prague street names, and place names like Chomutov and South Bohemia, are setting and texture rather than allusions. Because these references are sparse and none shapes the passage, the density fits 'one or two minor allusions' better than 'several allusions but not dominant'."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small number of distinct places, all within the Czech Republic. The main locale is the Prague-outskirts grow house and its backyard wasteland. The decoy warehouse, a few hundred meters away, is the second key site of the climax. The closing South Bohemian lake town is a third, brief locale. Brno and the Vietnamese shop are only mentioned or passing. Because the core action stays within two or three sites rather than ranging across many locales, 'two to four locales' fits better than 'many within one region', which implies a broader sweep of places."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and stays inside the fiction. Nothing addresses the reader or audience as such. The only second-person forms are generic or aphoristic ('提醒你曾在某个错误而真切的时刻', the closing lines), which describe no reader-directed frame and do not break the fictional world. Dialogue is between characters, and no metafictional framing appears. Per the binary format rule, the answer is 'no', though the listed value wording ('no direct address') is what this corresponds to."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main operation (the sting on Emil's gang) is the spine. The romance between Hukvald and Su and the leak investigation with Su's divided loyalties run alongside it as two secondary threads. They are substantive and intertwined with the main plot, but there is no broad ensemble of independently developed arcs, so 'multiple_interwoven_subplots_or_ensemble_arcs' overstates the structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Hukvald is a deceptive undercover officer who lies about his name and past and abandons the operation's logic when he chooses Su. He also protects her, tries to save her, and reflects with real regret. The ending, with its unfulfilled promise and his ambiguous reckoning, neither condemns nor celebrates him. That moral mixture points to 'ambivalent_or_morally_mixed' rather than heroic, tragic-flaw, or antiheroic framing."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological, moving from the first meeting through the weeks of undercover work to the June raid. Disruption is limited to a brief opening frame that anticipates the first meeting and a series of forward jumps in the coda (days later, autumn, the later lake visit). These jumps are signposted and do not fragment the main timeline, so the disruption is occasional and mild rather than frequent or sharp."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters' emotions are mostly conveyed through bodily sensations and figurative images rather than labels or action alone. Examples include Hu's heart tightening ('心猛地一紧'), his blood going cold ('血一下凉了'), his throat constricting, a blow to the chest ('胸口像被什么钝器狠狠砸了一下'), and the image of standing on melting ice. Su's fear appears as a grip on his wrist and her voice becoming that of someone 'truly afraid.' Explicit labels such as '失望' and '疲惫' appear occasionally, and behavior carries some weight, but the dominant mode is embodied sensation and metaphor. Emotions are not consistently ambiguous or suppressed, since they are rendered vividly."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

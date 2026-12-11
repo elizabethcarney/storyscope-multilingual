@@ -1,0 +1,96 @@
+{
+  "story_title": "ಚಾರ್ಲ್ಸ್ ಎಮಿಲ್ ಜಾಕ್ ಮರಗಳ ನಡುವೆ ಕೋಳಿಪಾಲನೆ",
+  "prompt_id": 1800,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial narration and reflective exposition, but also repeated direct quoted speech and some dialogue-like remembered speech, making it a fairly balanced mix rather than dialogue-heavy or dialogue-sparse.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story centered on care-taking and reflection, and it includes some implied speech/mush-talk with the chicken, but it does not require a particular amount of direct dialogue. A balanced mix could result from the scene, yet the exact dialogue-to-narration ratio is a writerly choice rather than something explicitly specified."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains self-contained and does not directly address the reader or audience with second-person apostrophe; it reflects inwardly instead.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about the narrator caring for a chicken and reflecting on memory; it does not ask the narrator to address the reader. So the lack of fourth-wall breaking is not directly supplied by the prompt, only compatible with it."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully moves between a few distinct physical settings: the current kitchen with the wounded chicken, the remembered village/homeyard in Eglish, and the imagined literary space of Jangiri Mahal. These are several locales, but not enough to count as many regions or international settings.",
+      "prompt_driven": true,
+      "prompt_basis": "ಶಾರ್ಪ್‌ಶೂಟರ್ ಶೆರ್ಲಾಕ್‌ನಿಂದ ಗಾಯಗೊಂಡಿದ್ದ \"ಸ್ಲ್ಯಾಶ್-ಥ್ರೋಟ್\" ಕೋಳಿಯನ್ನು ನೋಡಿಕೊಳ್ಳುತ್ತಾ, ತಮ್ಮ ಬಾಲ್ಯದ ನೆನಪನ್ನು ಪರಾಮರ್ಶಿಸುವ ಒಂದು ಚಿಕ್ಕ ಕಥೆಯನ್ನು ಬರೆಯಿರಿ; ಆ ನೆನಪಿನಲ್ಲಿ ಎಗ್ಲಿಷ್‌ನಲ್ಲಿದ್ದ ಅವರ ತಂದೆ ಪರಿಣಿತವಾಗಿ ಒಂದು ಕೋಳಿಯನ್ನು ಹೊಯ್ದು ಹೊಲಿಯುತ್ತಿರುವುದು ಕಾಣಿಸುತ್ತದೆ. ಒಮ್ಮೆ ತಾವು ಓವಿಡ್ ಆಗಿ, ಜಂಗಿರಿ ಮಹಲ್ ಕೋಳಿ ಕೂಟವನ್ನು ನಿರ್ಮಿಸುತ್ತಿದ್ದೆವೆಂದು ಭಾವಿಸಿದ್ದ ಕಥೆಗಾರರು",
+      "prompt_reasoning": "The prompt explicitly supplies multiple settings: the present-time chicken-care scene, the childhood memory in Eglish, and the imagined/jocular literary space of Jangiri Mahal. That naturally supports a small set of distinct locales, so the assigned scope follows from the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotions mainly through bodily and sensory detail—heartbeat, wound, touch, warmth, blood, hunger, sleep, and the chicken's gaze—rather than direct emotion labels. Even the narrator's reflections are framed through physical acts like feeding, stitching, and touching.",
+      "prompt_driven": true,
+      "prompt_basis": "ಮ್ಯಾಶ್ ಮತ್ತು ಮಷ್-ಟಾಕ್‌ನೊಂದಿಗೆ ಕೋಳಿಯನ್ನು ಅತ್ಯಂತ ನಿಖರವಾಗಿ ನೋಡಿಕೊಳ್ಳುವಾಗ, ಕಥೆಗಾರರ ಗುರುತಿನ ಬದಲಾವಣೆಯನ್ನು ಅನ್ವೇಷಿಸಿ; ಮಹತ್ತರ ಸಾಹಿತ್ಯಿಕ ಮತ್ತು ಐತಿಹಾಸಿಕ ಉಲ್ಲೇಖಗಳ ನಡುವೆ ಜೀವವನ್ನು ಪೋಷಿಸುವ ದೈನಂದಿನ ಕಲೆಗೈಯುವ ಕೆಲಸದಲ್ಲಿ ಅನಿರೀಕ್ಷಿತ ಗೌರವ ಮತ್ತು ಸಂಪರ್ಕವನ್ನು ಕಂಡುಕೊಳ್ಳಿ.",
+      "prompt_reasoning": "The prompt strongly emphasizes practical chicken care, precise handling, and the bodily work of feeding and stitching, along with a reflective emotional arc discovered through those actions. That makes embodied sensation and metaphor the most prompt-driven mode of emotional expression."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative repeatedly moves back and forth between the present with the injured chicken, the past childhood memory of the father stitching another chicken, and the earlier imaginative/literary fantasy about Ovid and the Mughal court. These shifts are noticeable and recur several times, but the story still retains a clear present-time frame, so the disruption is frequent but not maximally chaotic.",
+      "prompt_driven": true,
+      "prompt_basis": "ತಮ್ಮ ಬಾಲ್ಯದ ನೆನಪನ್ನು ಪರಾಮರ್ಶಿಸುವ ಒಂದು ಚಿಕ್ಕ ಕಥೆಯನ್ನು ಬರೆಯಿರಿ; ಆ ನೆನಪಿನಲ್ಲಿ ಎಗ್ಲಿಷ್‌ನಲ್ಲಿದ್ದ ಅವರ ತಂದೆ ಪರಿಣಿತವಾಗಿ ಒಂದು ಕೋಳಿಯನ್ನು ಹೊಯ್ದು ಹೊಲಿಯುತ್ತಿರುವುದು ಕಾಣಿಸುತ್ತದೆ. ಒಮ್ಮೆ ತಾವು ಓವಿಡ್ ಆಗಿ, ಜಂಗಿರಿ ಮಹಲ್ ಕೋಳಿ ಕೂಟವನ್ನು ನಿರ್ಮಿಸುತ್ತಿದ್ದೆವೆಂದು ಭಾವಿಸಿದ್ದ ಕಥೆಗಾರರು",
+      "prompt_reasoning": "The prompt explicitly requires the story to move between the present care scene, a childhood memory, and an earlier imaginative self-conception involving Ovid and Jangiri Mahal. Those required temporal layers necessarily create non-straightforward chronology, so this is prompt-driven."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit allusions that shape its texture: Sherlock, Ovid and Metamorphoses, Pliny the Elder and Natural History, Rome, and Mughal/Jungiri Mahal imagery. These references are not merely incidental; they structure the narrator’s comparisons between domestic care and literary-historical imagination.",
+      "prompt_driven": true,
+      "prompt_basis": "ಮಹತ್ತರ ಸಾಹಿತ್ಯಿಕ ಮತ್ತು ಐತಿಹಾಸಿಕ ಉಲ್ಲೇಖಗಳ ನಡುವೆ ಜೀವವನ್ನು ಪೋಷಿಸುವ ದೈನಂದಿನ ಕಲೆಗೈಯುವ ಕೆಲಸದಲ್ಲಿ ಅನಿರೀಕ್ಷಿತ ಗೌರವ ಮತ್ತು ಸಂಪರ್ಕವನ್ನು ಕಂಡುಕೊಳ್ಳಿ. ಒಮ್ಮೆ ತಾವು ಓವಿಡ್ ಆಗಿ, ಜಂಗಿರಿ ಮಹಲ್ ಕೋಳಿ ಕೂಟವನ್ನು ನಿರ್ಮಿಸುತ್ತಿದ್ದೆವೆಂದು ಭಾವಿಸಿದ್ದ ಕಥೆಗಾರರು",
+      "prompt_reasoning": "The prompt explicitly demands major literary and historical references, naming Ovid and invoking a broader literary-historical frame. It also includes the named figure Sherlock and the Mughal/Jangiri Mahal imagery, so a dense allusive texture is directly encouraged by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has one main narrative thread, but it also interweaves a smaller secondary arc about the narrator's childhood memory of the father sewing up a wounded chicken and the earlier imagined literary project about Ovid and the Mughal chicken court. These remain subordinate to the central present-day healing scene.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt supplies a main scene plus a childhood memory and an imagined literary self, which can function as minor interwoven arcs. But it does not explicitly require subplot structure as such; that is an available but not strictly mandated narrative choice."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately affirms the protagonist/narrator as compassionate, reflective, and morally awakened rather than flawed or ironic. His shift from abstract literary ambition to practical care is presented positively, with the ending endorsing his new understanding of authorship and kinship.",
+      "prompt_driven": true,
+      "prompt_basis": "ಮಹತ್ತರ ಸಾಹಿತ್ಯಿಕ ಮತ್ತು ಐತಿಹಾಸಿಕ ಉಲ್ಲೇಖಗಳ ನಡುವೆ ಜೀವವನ್ನು ಪೋಷಿಸುವ ದೈನಂದಿನ ಕಲೆಗೈಯುವ ಕೆಲಸದಲ್ಲಿ ಅನಿರೀಕ್ಷಿತ ಗೌರವ ಮತ್ತು ಸಂಪರ್ಕವನ್ನು ಕಂಡುಕೊಳ್ಳಿ.",
+      "prompt_reasoning": "The prompt frames the narrator's practical caregiving as a site of unexpected dignity and connection, and asks the story to find 'unanticipated respect' in the ordinary work of sustaining life. That strongly points toward an affirmative stance toward the protagonist rather than a critical or antiheroic one."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

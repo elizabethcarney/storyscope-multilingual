@@ -1,0 +1,96 @@
+{
+  "story_title": "WARRIOR",
+  "prompt_id": 1083,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story is mostly narrated prose with a substantial amount of direct dialogue, especially in the middle and later scenes, but quoted speech does not dominate overall. Narration and interior description remain slightly more prominent than dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story centered on Ava and Mike and asks for a \"physical and emotional connection\" plus intimate scenes in the shower and sleeping quarters, which makes dialogue likely, but it does not require any particular amount of quoted speech. The balance between narration and dialogue is a stylistic choice left to the writer."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and does not directly address the reader or audience; it stays within the characters' experience and dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies story content and tone but does not ask for any direct address to the reader. A third-person narration without fourth-wall breaking is a writerly choice, not something explicitly supplied by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains essentially no explicit external allusions. References to a cartoon, military equipment, and generic cultural objects are concrete details rather than recognizable allusions to outside texts, myths, history, brands, or artifacts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for myths, historical references, brands, or other external allusions. The military and combat setting may include concrete details, but the density of allusions is not dictated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small number of distinct places: the blast site on the southern road by the irrigation canal, the base/barracks room, and the shower building. These are more than one locale but clearly fewer than five, with all action staying within the same military base area and nearby desert road.",
+      "prompt_driven": true,
+      "prompt_basis": "the stark intimacy within the military base's shower and sleeping quarters",
+      "prompt_reasoning": "The prompt explicitly names the military base's shower and sleeping quarters as key settings, and also implies the combat aftermath before the base. That naturally supports a small number of locales, though the exact count is still an implementation choice rather than a direct requirement."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single emotional arc centered on Ava's trauma and her connection with Mike. There are only minor secondary threads, such as memories of Reyes, Torres, and family recollections, but they do not develop into separate plotlines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt calls for a story focused on Ava's desperate connection with Mike and on the aftermath of combat trauma. It does not request additional subplots or secondary arcs, so the presence of only one or two minor side threads is a result of the writer's structuring rather than an explicit prompt requirement."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Ava as sympathetic and courageous, but it does not frame her in purely heroic terms. Instead, it emphasizes trauma, grief, uncertainty, and survival, ending with a nuanced, human affirmation rather than a simple moral triumph.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for Ava to be a traumatized survivor seeking connection amid death and destruction, which pushes the story toward sympathy and nuance, but it does not specify a moral evaluation of her as purely heroic, mixed, or otherwise. The ambivalent framing is an interpretive choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story moves mostly linearly through the aftermath of one explosion, but it includes a few clear shifts in time: references to earlier events (the blast, last week, eight months of acquaintance) and some brief anticipation of tomorrow and the future. These are noticeable but not frequent or highly fragmented, so the temporal disruption is moderate rather than extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt implies a story about immediate aftermath and present-moment trauma, but it does not require any specific amount of temporal jumping. Moderate discontinuity comes from the writer's narrative handling, not directly from the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story directly names emotions and emotional states repeatedly, such as 'tired and frightened,' 'desperate, aching gratitude,' 'grateful,' and 'afraid,' rather than relying mainly on metaphor or purely behavioral cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly asks to explore \"the raw aftermath of combat trauma\" and the \"desperate, physical and emotional connection\" between the characters. That strongly invites direct emotional articulation, but it does not explicitly require emotions to be labeled in the prose rather than shown indirectly."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

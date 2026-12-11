@@ -1,0 +1,67 @@
+{
+  "story_title": "The Empress's Ring",
+  "prompt_id": 1075,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story contains no quoted speech. Its only voiced material is reported indirectly, such as the mother's purchase and the father telling the narrator to stop digging. Everything else is first-person reflection, memory, and description, and the few italicized lines are thought rather than spoken dialogue. This fits the lowest point on the scale better than 2, which requires some present direct dialogue."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves among several distinct locales: the Piggly Wiggly parking area, the childhood backyard and sand pile, Mimi Callahan's yard, the Lambeths' dining room, the narrator's kitchen, the care facility, and the old neighborhood streets. These all sit within one small hometown region, linked by short drives ('two miles away,' 'three houses down'). The count exceeds the two-to-four range, but none of the places are in another region or a different world, so 'many within one region' fits better than multi-regional or multiworld."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains very few explicit allusions. The main one is the brand name Piggly Wiggly, which anchors the setting without shaping the passage. A second, looser reference appears when the narrator mentions having 'read enough' about desire, lack, and the social construction of taste, a nod to critical theory that is never named. The 'Empress' title is a generic word, not a specific allusion. The text has no myths, historical events, named literary works, or cultural artifacts that drive its meaning. That makes it more than none but clearly below the frequent or dense allusive texture of levels 4 and 5, so one or two minor allusions fits best."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator uses generic second person ('the way you know things,' 'you cannot protect a person from desire') and speaks in a reflective first-person voice, but never addresses the reader or audience as a reader or listener. There is no 'dear reader' gesture, no 'you, the reader' framing, and no narrative move that acknowledges an audience outside the story. The generic 'you' reads as idiom rather than direct address. The response format asks for yes/no, but the allowed values here include three options, so 'no direct address' is the closest match to the text."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story's central thread is the narrator's lifelong search for the lost ring. Secondary threads, including the playhouse comparisons, the Lambeths' silver, her mother's care-facility stay, and the daughter's blue bracelet, recur and deepen the theme. None of them develops into a fully independent arc with its own climax or resolution, and none interweaves with the main plot as an ensemble. That makes them minor subplots rather than multiple interwoven arcs or no subplots at all."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator shows clear self-awareness and admits the futility of her pursuit ('the self I am trying to prove does not exist'), which rules out a fully affirmative portrait. The narration does not frame her desire as a fatal flaw to be condemned, though, and it treats the wanting sympathetically ('is not nothing at all'). The narrative holds both the critique and the tenderness toward her longing, so the stance is ambivalent rather than critical, heroic, or subversive."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are rendered mainly through bodily sensation and figurative language rather than bare labels. Examples include the 'cold press of that cheap metal band against my palm,' a 'faint static, a frequency of lack,' a weariness 'so specific it had a shape,' and the feeling of 'weather: a low pressure system.' Explicit labels such as 'hunger,' 'loss,' 'grief,' and 'ache' do appear, but they are secondary to these sensory and metaphorical renderings. The story is not behavioral-only, since its emotional content is heavily interior, and it is not consistently ambiguous, since the narrator names and analyzes her feelings directly."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story moves across time often: it opens in the present (age fifty-three), jumps back to the age-seven ring, then to age eight (Mimi's playhouse), then to the narrator's thirties (the Lambeths), then to last spring, then to the daughter at nine, and returns to the present. Each section is clearly anchored by a dated marker or a section break, so the shifts are frequent but not disorienting. The 'here is what I think happened' section is reflective rather than chronological. The jumps are not sharp enough to scramble the sequence, so the score sits at the middle of the scale."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

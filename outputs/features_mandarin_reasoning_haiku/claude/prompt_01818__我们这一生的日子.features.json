@@ -1,0 +1,67 @@
+{
+  "story_title": "我们这一生的日子",
+  "prompt_id": 1818,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story relies almost entirely on invented imagery and private metaphor (the cracked ceiling as a dry riverbed, the 'movement' and its 'guide', the ticking watch). It names no real texts, myths, historical events, brands, or cultural artifacts in a way that shapes the passage. The closest candidates are generic (a 'train' memory, a 'Chinese' sentence, an 'industrial machinery manual'), and none functions as an explicit allusion. The allusive texture is essentially absent, so the lowest value fits."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never addresses an audience as readers (no 'dear reader', no 'you who read this'). The second-person 'you' appears only in characters' speech to the narrator (Lois's lines) and in the generic imagined passage ('想象你在一栋房子里住了很久'), which is hypothetical rather than a direct address to the reader. The story's closing is first-person reflection, not a turn toward the audience. Because the format rules require 'yes' or 'no' for this binary feature, I used 'no', which corresponds to the 'no direct address' option in the value list."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story contains only about a dozen short quoted lines across roughly ten thousand characters, such as \"你拿着它一直在看\", \"这是一种提醒\", and \"喝吧，对血液循环好\". Most of Lovia's speech is reported in narration (\"她说过：...\") or paraphrased, and the text is dominated by first-person reflection, description, and memory. That makes dialogue rare but clearly present, rather than almost absent (option 1) or a regular feature of the narrative (options 3-5)."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven mainly by the narrator's relationship with Lois and his gradual entrapment in the movement. Secondary threads exist: the decline of his translation work, the visiting figures such as the man from the West and the white-haired woman, and the 'in progress' photo. These are real but peripheral and do not form a set of interweaving arcs or an ensemble structure, so the count is one or two minor subplots rather than multiple interwoven ones."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is a sympathetic victim of abuse and psychological manipulation, but the narration also exposes his passivity: he avoids opening the door, stays silent, and at the climax meekly returns the gesture of the cult. The story does not condemn him as a tragic flaw alone, nor cast him as heroic or purely antiheroic. His final escape is partial and uncertain, with lingering doubt about whether his withdrawal was cowardice or self-preservation, which makes the evaluative stance morally mixed."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is anchored in the suburban two-storey house, which contains several distinct spaces: the bedroom, kitchen, living room with the red-cloth ritual, the blue-doored basement, and the sealed upstairs corridor room. The narrative then moves to a hotel in another district of the city in the final section. The house dominates, but the hotel is a meaningfully inhabited second locale. Vague references to 'the west' and to the movement spreading to other cities do not count as inhabited locales, so the count stays within two to four rather than reaching multi-regional."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is most often conveyed through bodily sensation and figurative language: the narrator's left cheek burns after the slap, his hand trembles when he touches the table, and he feels 'the house is larger than it is, or I am smaller.' Metaphors carry much of the affect, such as the 'cracked brick wall' of memory, the screen 'weeping,' and a water droplet suspended mid-fall. Explicit labels appear only occasionally ('感到受伤,' '嫉妒'), and the ambiguity theme is expressed mainly through these bodily and metaphorical images rather than as the dominant mode."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story frequently departs from straightforward chronology. It opens in an unspecified present of insomnia, then moves into retrospective summaries ('后来我明白'), undated episodes ('一月份，或者二月份，或者是下一年的某个寒冷月份'), and a found note whose timing is uncertain ('周二，或周三'). Section 6 uses 'before I lost my memory' as a pivot, and the epilogue leaps to a later encounter and a present-tense frame. The narrator repeatedly admits he cannot order events ('我已经不确定了'), which disrupts flow. The jumps are rarely abrupt cuts, though. Most transitions are signposted and the overall progression stays largely sequential, so the score falls short of 5."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

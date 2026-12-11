@@ -1,0 +1,67 @@
+{
+  "story_title": "Burning Elvis",
+  "prompt_id": 1101,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story contains some direct dialogue, especially in key scenes with Lindy, but most of the text is narration, description, and reflective commentary. Dialogue is present enough to matter, yet it does not approach a balanced or dialogue-driven distribution."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of distinct places: the narrator’s house and street, Lindy’s house/room next door, the derelict nurseries, and later the school/festival and Devlins’ house. These are several locales, but they all remain within one suburb rather than expanding regionally or internationally."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear external references—especially to classic film stars, titles, and cultural items like Garbo, Joan Crawford, Elvis, Graceland, and old movie magazines—but these allusions are concentrated around Lindy’s obsessions rather than woven densely throughout the whole narrative. They shape some imagery and motif, yet the texture is not predominantly allusive."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks in a reflective first-person mode and sometimes generalizes to 'you' impersonally, but never directly addresses the reader or audience as such."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by one main arc— the narrator’s fascination with Lindy and the escalation toward the fire/arson event— with only a small number of secondary strands (school gossip, the neighborhood’s reaction, the family tensions) that support rather than independently develop into major subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "subversive_or_antiheroic",
+      "reasoning": "The narrative does not ultimately affirm Lindy as heroic or merely flawed; it treats her as charismatic, destructive, and morally destabilizing, emphasizing her obsession, manipulation, and the arson that kills a woman. The stance is fascinated but finally condemnatory and unsettling, fitting a subversive or antiheroic evaluation."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across time: it begins before Lindy arrives, then moves through weeks, autumn, winter, spring, the burning incident, and later years, with frequent retrospection and commentary from the adult narrator. These shifts are not just occasional flashbacks but a core structural device, often interrupting linear flow with memory-based leaps and reflective digressions."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story usually shows emotion through what characters do, how they speak, and physical gestures rather than direct emotion labels. Lindy's feelings are conveyed via actions, tone, posture, facial expression, and ritual behavior; explicit labels appear only occasionally and are not the dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "杯与圣杯",
+  "prompt_id": 2064,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial direct speech in many scenes, especially between Aelfrida and Leoni, but it is still mostly carried by narration and description rather than dialogue alone.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires a short story about Aelfrida and Leoni traveling together to seek a sacred object, but it does not specify how much dialogue versus narration the story should contain. Frequent dialogue is a stylistic choice made by the writer."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is narrated in the third person and never directly addresses the reader or audience with 'you' or similar second-person address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt does not require or imply direct address to the reader; it only specifies the characters, quest, setting, and conflict. Avoiding fourth-wall breaking is a narrative choice rather than a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct locales within one kingdom and border region: the initial village and monastery area, the western borderlands near marsh and old forest, the ancient wood, King's Hill, the river crossing, and the lost subterranean priory. These are meaningfully different settings, but they all remain within the same regional landscape rather than spanning multiple countries or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "故事中，艾尔弗丽达，一名疗愈师学徒，和莱奥妮，一名见习修女，被迫寻求一件神秘神器，以拯救她们濒死的土地。艾尔弗丽达的异教幻象指向塞里德温的大釜，而莱奥妮的基督教启示则指向圣杯。这片土地被无休止的雨水和致命的霜冻所摧残，动物死去，人们挨饿。她们被迫结伴穿越危机四伏的森林并躲避强盗，必须在王国崩溃之前，调和她们对这件神圣之物真正本性的对立信仰。",
+      "prompt_reasoning": "True. The prompt explicitly supplies several settings within one region: the cursed land, the dangerous forest, the need to travel, and specific sacred destinations ('塞里德温的大釜' and '圣杯'), which naturally support multiple locales but not multiple worlds or countries."
+    },
+    "STY_ALL_017": {
+      "value": 5,
+      "reasoning": "The passage is densely shaped by explicit external references: Christian liturgy and scripture (圣母赞歌, 圣餐杯, 主受难之夜, 亚利马太的约瑟), Arthurian/Grail tradition (圣杯, 渔王, 荒芜之地), and Celtic myth (塞里德温, 大釜, 德鲁伊). These allusions are not occasional decoration; they structure the entire plot and symbolic system.",
+      "prompt_driven": true,
+      "prompt_basis": "艾尔弗丽达的异教幻象指向塞里德温的大釜，而莱奥妮的基督教启示则指向圣杯。",
+      "prompt_reasoning": "True. The prompt explicitly asks for a story built around Celtic and Christian sacred-object traditions by naming '塞里德温的大釜' and '圣杯', and by mentioning '异教幻象' and '基督教启示'. Those required references make dense allusion a direct consequence of the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story often directly names emotions and mental states such as fear, anger, shame, relief, exhaustion, and sorrow, rather than relying mainly on indirect bodily cues or actions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies a conflict between beliefs and a desperate journey, but it does not prescribe whether emotions must be explicitly labeled or shown through behavior. Using direct emotion words is a stylistic decision by the writer."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is driven by one main quest—finding and restoring the sacred vessel—with only a small number of secondary threads, chiefly the friction and eventual reconciliation between the two protagonists' religious interpretations.",
+      "prompt_driven": true,
+      "prompt_basis": "被迫寻求一件神秘神器，以拯救她们濒死的土地... 必须在王国崩溃之前，调和她们对这件神圣之物真正本性的对立信仰。",
+      "prompt_reasoning": "True. The prompt mainly defines one central quest—seeking a mysterious artifact to save the land—with one secondary tension, the protagonists' opposing beliefs. That naturally supports one or two minor subplots rather than many, so the story's limited subplot structure is prompt-based."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The story ultimately endorses its protagonists as compassionate, courageous agents of renewal. Though they begin in conflict, the narrative resolves by affirming their shared purpose, their moral growth, and their success in healing the land and community.",
+      "prompt_driven": true,
+      "prompt_basis": "故事中，艾尔弗丽达，一名疗愈师学徒，和莱奥妮，一名见习修女，被迫寻求一件神秘神器，以拯救她们濒死的土地。",
+      "prompt_reasoning": "True. The prompt frames Aelfrida and Leoni as protagonists acting to save their land, which strongly points toward an ultimately affirmative heroic treatment. Their success and moral worth are directly encouraged by the rescue mission in the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across time: it opens with a seven-month drought timeline, then moves through repeated month markers (third, fifth, sixth, seventh month), then shifts to specific same-day and next-day events, followed by multi-day travel, a return over weeks, and then a future epilogue many years later. These frequent and noticeable temporal shifts strongly disrupt straightforward chronological flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires a short story with a quest and crisis, but it does not require extensive temporal jumps, month markers, or epilogue structure. The complex chronology is a choice made by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

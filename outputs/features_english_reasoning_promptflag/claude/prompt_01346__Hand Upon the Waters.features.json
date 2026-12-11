@@ -1,0 +1,96 @@
+{
+  "story_title": "Hand Upon the Waters",
+  "prompt_id": 1346,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage does not rely on explicit references to outside texts, myths, historical events, brands, or named cultural artifacts. Its resonances are archetypal rather than allusive, so there are no clear external allusions shaping the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for any references to external texts, myths, history, brands, or cultural artifacts. A lack of allusions is therefore not directly specified by the prompt; it is simply a writerly choice compatible with it."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration does not directly address the reader or audience as such. Although it briefly uses 'you' in generalized similes and expository phrasing ('Here is how...', 'you did the work'), these are rhetorical/general usages rather than direct reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies first-person perspective from Joe, but it does not explicitly require or forbid direct address to the reader. The absence of fourth-wall breaking is thus not directly determined by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits the riverside hut and dock, but it also meaningfully includes the nearby town/churchyard and occasional upstream river areas reached by boat. These are a small set of distinct locales within the same general region, not a single place and not many dispersed settings.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of Joe, the deaf-and-dumb youth, detailing his life with Lonnie Grinnup in their riverside hut and the wordless bond they shared. Explore Joe's acute sensory awareness and his unique way of perceiving the world, particularly in the days following Lonnie's death. The story should build towards his desperate, primal retribution as figures like Tyler Ballenbaugh threaten to erase the last vestige of Lonnie’s presence from his life by the river.",
+      "prompt_reasoning": "The prompt explicitly anchors the story in Joe's life 'with Lonnie Grinnup in their riverside hut' and in threats to 'the last vestige of Lonnie’s presence from his life by the river.' This directly constrains the setting to a small riverside world, making a limited number of locales a prompt-driven outcome."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often rendered through physical sensation, environmental resonance, and metaphor: fear as a tightening, grief settling like silt, anger gathering like a river above a falls, peace through vibrations and stillness. While some behavioral cues appear, the dominant mode is embodied and metaphorical rather than explicit labeling.",
+      "prompt_driven": true,
+      "prompt_basis": "detailing his life with Lonnie Grinnup in their riverside hut and the wordless bond they shared. Explore Joe's acute sensory awareness and his unique way of perceiving the world, particularly in the days following Lonnie's death. The story should build towards his desperate, primal retribution",
+      "prompt_reasoning": "The prompt explicitly asks to 'Explore Joe's acute sensory awareness and his unique way of perceiving the world' and emphasizes a 'wordless bond' plus 'desperate, primal retribution.' That strongly drives emotion to be conveyed through bodily sensation, perception, and metaphor rather than ordinary verbal labeling."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Joe's bond with Lonnie, Lonnie's death, and Joe's defense of the hut. Secondary material exists—especially Joe's coming-of-age through learning the river and his grief/understanding of death—but these remain minor supporting arcs rather than multiple fully interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mainly specifies a single central arc: Joe's bond with Lonnie, Lonnie's death, and Joe's retaliation when that life is threatened with erasure. It does not require additional subplots, so the exact presence of one or two minor subplots is not directly dictated."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative clearly aligns the reader with Joe, presenting his loyalty, grief, and defense of Lonnie's memory as justified and dignified. Even his physical resistance to Ballenbaugh is framed as morally necessary rather than condemned, leading to an ultimately validating stance.",
+      "prompt_driven": true,
+      "prompt_basis": "particularly in the days following Lonnie's death. The story should build towards his desperate, primal retribution as figures like Tyler Ballenbaugh threaten to erase the last vestige of Lonnie’s presence from his life by the river.",
+      "prompt_reasoning": "The prompt frames Joe's action as defending 'the last vestige of Lonnie’s presence' and calls the climax 'desperate, primal retribution,' which encourages reader alignment with Joe's grief and retaliation. That setup directly pushes the narrative toward an affirmative or heroic stance toward the protagonist."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological overall, but it includes notable temporal shifts: extended retrospective background on Joe and Lonnie, summary movement across years and seasons, and reflective returns to earlier moments. These jumps are clear and meaningful but not highly fragmented or radically disorienting.",
+      "prompt_driven": true,
+      "prompt_basis": "detailing his life with Lonnie Grinnup in their riverside hut and the wordless bond they shared. Explore Joe's acute sensory awareness and his unique way of perceiving the world, particularly in the days following Lonnie's death.",
+      "prompt_reasoning": "The prompt explicitly requires both Joe's ongoing life with Lonnie and focus on 'the days following Lonnie's death,' which naturally entails movement between earlier shared life and the post-death present. That directly motivates at least moderate chronological shifting."
+    },
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story is overwhelmingly narrated through descriptive and reflective prose. There is virtually no quoted speech; even interactions are paraphrased through gesture, lip-reading, and summary rather than direct dialogue.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of Joe, the deaf-and-dumb youth, detailing his life with Lonnie Grinnup in their riverside hut and the wordless bond they shared.",
+      "prompt_reasoning": "The prompt centers a deaf-and-dumb narrator and a 'wordless bond,' directly encouraging a story told mostly through narration, sensation, gesture, and description rather than quoted speech. That makes very low dialogue a prompt-driven result."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "Walkdog",
+  "prompt_id": 1087,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks directly to the reader or audience; all second-person language is general or proverbial ('you') rather than an explicit address to the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about Yolanda Price in South Orange, New Jersey, but it does not require fourth-wall breaking or direct address to the reader, so this value comes from the writer's choices rather than the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of places: Yolanda's neighborhood on Turrell Avenue/Scotland Road, the Bookman house, the reservation woods/creek, and the school/library references. These are more than one primary locale but not many; the action repeatedly returns to the same few interconnected locations.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt directly supplies one main setting, South Orange, New Jersey, and a few specific plot elements that naturally suggest nearby associated places (Andrew's disappearance, local folklore, the conjure mat), but it does not specify a limited set of locales or a particular number of locations, so the exact scope is not directly prompted."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear cultural/allusive references, such as folklore-like Walkdog, Seton Hall mythology, and a named self-published local-history source, but it does not rely heavily on external texts or dense intertextual reference.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes folklore and a named creature, which may invite some allusive texture, but it does not instruct the story to use external literary, historical, or brand references. The density of allusions is therefore a stylistic choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted conversation in multiple scenes (Yolanda with Eunice, Yolanda with Andrew), but it is still carried by extensive narration, description, and interior reflection, so dialogue is frequent rather than dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify dialogue density or require any particular amount of quoted speech. Frequent dialogue would be a creative choice made while fulfilling the story concept, not something directly dictated by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is tightly centered on Yolanda’s search for Andrew and the meaning of the conjure mat/Walkdog. The only secondary arc is her emotional realization about human cruelty versus supernatural explanation, which supports the main plot rather than functioning as a separate substantial subplot.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly centers the story on Yolanda's emotional and investigative arc around Andrew's disappearance and the possible role of Walkdog and the conjure mat. That supports a tightly focused main plot, but it does not explicitly require any secondary subplot structure, so this value is not directly prompt-specified."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative ultimately treats Yolanda as sympathetic and brave, but not in a purely heroic or triumphant way. It emphasizes her flawed wish for a supernatural explanation, the painful ambiguity of reality, and a mature acceptance of a morally complicated world.",
+      "prompt_driven": true,
+      "prompt_basis": "The narrative explores her desperate hope that the local folklore, including tales of Walkdog's abductions and Andrew's grandmother's conjure mat, offers a magical explanation or even a way to retrieve him, rather than facing the brutal truth of a world that hurt him.",
+      "prompt_reasoning": "The prompt explicitly frames Yolanda as someone 'grapples with the traumatic disappearance' and 'desperate hope' versus 'facing the brutal truth of a world that hurt him,' which encourages a sympathetic but conflicted, morally mixed treatment of her perspective. However, the exact evaluative stance is still an interpretive choice rather than a required label."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ emotions are often directly named and discussed (e.g., 'afraid,' 'furious,' 'sad,' 'ashamed,' 'terrible'), rather than only shown through body language or suppressed ambiguity. The narration also frequently states what characters feel or think they feel.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt emphasizes Yolanda's trauma, desperation, hope, and the brutal truth she fears, which makes explicit emotional naming likely and thematically appropriate. Still, it does not require that emotions be expressed primarily through direct labels, so the dominant emotional mode is not directly dictated by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative repeatedly interrupts the main present-tense investigation with extended retrospection: the police visit, prior memories of Andrew, the backstory of Walkdog and the conjure mat, and later a return to the aftermath after Andrew comes home. These jumps are frequent and sometimes substantial, but the story still returns to a mostly linear arc, so the disruption is strong rather than constant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about Yolanda grappling with Andrew's disappearance, but it does not specify a non-linear structure, flashbacks, or chronological jumps. The degree of temporal discontinuity is therefore a writing choice beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

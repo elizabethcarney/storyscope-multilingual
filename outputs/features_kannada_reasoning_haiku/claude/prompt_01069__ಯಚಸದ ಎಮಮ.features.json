@@ -1,0 +1,67 @@
+{
+  "story_title": "ಯೋಚಿಸಿದ ಎಮ್ಮೆ",
+  "prompt_id": 1069,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves between the Camargue delta in southern France (the Vayron manade, the marshes, the Mistral) and Catalonia in Spain (Sant Pere d'Or, its plaza arena, the village near it, and Barcelona as a nearby reference). The cross-border, two-country movement, with the bullfighting traditions of both regions, fits multi-regional/international better than a small cluster of locales within one region."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and never addresses the reader as 'you' or as an audience. The only second-person address is in Christo's letter, which is addressed to Albert Vayron, a character, so it is a character-to-character address rather than a direct appeal to the reader. The crowd is described from outside and never addressed. The prompt's binary format asks for 'yes' or 'no', but the allowed values are 'no direct address', 'yes', and 'direct address present'; I used 'no direct address' as the closest match to the 'no' sense."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears only in short, scattered lines (Vayron's and Mir's remarks, Cristo's warnings, the dinner conversation, and the letter). Long stretches, including most of the arena sequences, are pure narration and description of the bull's movements, so dialogue is clearly subordinate to narration. It is more than almost none, though, since exchanges recur across the sections and the final dinner scene is extended, so 'rare but present' fits better than 'almost no dialogue'."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story draws constantly on external cultural referents: the Camargue and Rhône delta, Spanish corrida and Catalan nobillada traditions, the Provençal course camarguaise, flamenco, Catalan food (pa amb tomàquet, allioli), Barcelona as a 'smart city,' and the bullfighting vocabulary of capes, banderillas and muleta. These shape the passage's setting and meaning. Most are cultural artifacts and terminology rather than explicit allusions to specific texts or myths, and the story has no sustained literary intertextuality. That keeps it below the very dense level of 5."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is Apis's arena performance across the three fiesta days. Secondary threads, such as Cristo's history with Apis, Pako's relationship to his father's legacy, Torr's shift in view, and Vayron's patience, run alongside it but stay subordinate and mostly serve the central event. That fits a small number of minor subplots better than an ensemble of interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently frames Apis admiringly: he is 'extraordinary,' a 'director' rather than a 'player,' and he ends as a dignified equal who is honored with handkerchiefs and remembered. The story does not undercut him with tragic flaw or antiheroic irony, and its ending affirms his stature rather than questioning it."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving day by day through the three days of the festa and then forward to departure and the letter. Disruptions are few and mild: the opening's birth scene sets up the later narrative, Kristo recalls the Simon rescue from three years earlier, and the letter at the end summarizes events already shown. These are brief analepses and summaries rather than sharp, frequent jumps, so the scale sits at the low end."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotion is conveyed mainly through observable action and gesture: Apis stands still, sniffs, turns his head, and chooses a line of charge; Pako's hands and cape shift; Torres nods and bows his muletа. Explicit emotion labels are rare, and the few embodied touches (\"ಬೆವರಲು\", a \"ಅಡ್ಡಲಾದ ನಗು\") are brief. The story is not consistently ambiguous, since the narrator and characters state what the actions mean (\"ಅವನು ನೋಡುತ್ತಿದ್ದಾನೆ\", \"ಅದು ಸತ್ಯ\")."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

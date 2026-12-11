@@ -1,0 +1,67 @@
+{
+  "story_title": "ಅಮೆಚ್ಯುರ್ಸ್",
+  "prompt_id": 1123,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to a reader. The second-person address appears only inside dialogue between Huk and Suong, and the coded messages are addressed to Suong as a character, not to an audience. The closing italic passage describes the empty greenhouse in impersonal third person. The story therefore does not directly address the reader or audience as such. The listed options ('no direct address', 'direct address present') do not match the binary yes/no format, so I used 'no' per the response rules."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: Prague, Žižkov, Smíchov-style place names, Vltava river, Charles Bridge, Ha Long Bay, Hanoi, Adidas tracksuit, baseball cap, Cabernet-branded store, and the Czech phrase 'Není špatné'. Some are cultural or geographic anchors, but none is an extended myth, literary quotation, or historical event that structures the whole passage. Several allusions exist without dominating, so the density fits 'several allusions but not dominant' rather than frequent or very dense allusive texture."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological, with clearly signposted transitions. The main disruptions are the opening flashback to the file written 'six months ago' and the first meeting in the café, plus brief skips such as 'three days later' and 'a week later.' Chapter 9 reflects on the past without disturbing the sequence. Jumps are infrequent and mild, so the score is low rather than middling or high."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears regularly in key scenes: the café exchange, the confrontation with Emil, the Vráblík handshake, the bench conversation, and the interview room. Several sections (two, four, nine, eleven, thirteen) are mostly narration and interior reflection, though. The dialogue is short and clipped, so it does not dominate. It is not rare, and it is not the main mode of the text, so a balanced mix fits best."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotion is mostly carried by observable action and gesture: Suong's hands trembling, Huk's handwriting shaking, his touching her hand without explanation, her head resting on his shoulder, and his choosing which direction to run. Explicit emotion labels are rare (fear, satisfaction, contempt appear only occasionally). Embodied sensations such as the cold reaching the bones and the burning in the throat appear but are less central. The story does withhold interiority at key moments, but the dominant mode is behavioral rather than consistently suppressed or ambiguous."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main arc is Huk's infiltration, his relationship with Suong, and the raid. Secondary strands exist: Huk's withheld intelligence and the report he struggles to write, Suong's visa status and her mother, and Emil's gang as a parallel criminal thread. These are substantive but thin and subordinate to the central arc. There is no ensemble structure, so 'multiple_interwoven_subplots_or_ensemble_arcs' overstates them."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Huk deceives Suong and misuses her as an informant, and he withholds the Emil threat from his superior, which the story presents as a conscious choice. He is also shown choosing Suong over the operation during the tear-gas chaos, and the narrative refuses to resolve whether this redeems or compounds his betrayal. Lines like 'enough, and not enough' and 'the middle is what happened in the middle' keep the moral verdict open rather than heroic, tragic, or antiheroic."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story physically moves among several Prague-area locales: the greenhouse on the city's outskirts, a café, the greenhouse staff room, a police station, and Huk's apartment in Smíchov overlooking the Vltava. Brno, Olomouc, and Moravia are named as other sites, and Hanoi and Ha Long Bay appear only as memory and backstory. Because the bulk of the physical action stays within the Czech region, the best fit is 'many within one region' rather than multi-regional or international. The Vietnamese locales are remembered, not inhabited, so they don't shift the category."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

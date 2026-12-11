@@ -1,0 +1,67 @@
+{
+  "story_title": "ಜಿ-ಮಗು",
+  "prompt_id": 2221,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story stays within one region, the ruined South Chicago neighborhood, but moves among several distinct locales: the street with collapsed houses, the small ruined church, the campfire site in a cleared lot, the collapsed house where the boy is trapped, and the streetlamp. Remembered locations such as the Psionics institution's white walls and the family home add depth, but the present action never leaves the city. This makes it many locales within one region rather than a single location or multi-regional travel."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears mainly in the flashback fragments and the campfire scene with Miss Loretta, Devin, and Nia, plus a few short lines in the chapel. Most of the text is descriptive narration and extended interior reflection on memory, guilt, and the city's ruins. Dialogue is present in substantial exchanges but makes up a minority of the text, so '2' fits better than the balanced option."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: the named city (South Chicago), the Bible (a water-damaged copy on the altar), the 'Gamma' classification and Psionics institution, and the 'WE WERE HERE' graffiti. These recur but do not dominate. The prose relies mainly on its own invented world and interior emotion rather than on external texts or cultural artifacts to create its texture, so the score is above minimal but well below dense allusive texture."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to a reader or audience as such. Second-person 'ನೀನು' appears only in dialogue (Kee-Kee, Miss Loretta, Iesha's internal speech) and in the generalized reflections on 'ಮನೆ' near the end, which are addressed to Iesha within the fiction, not to the reader. The story also has no 'dear reader' or frame-breaking gestures. The feature's listed values include 'no direct address', which matches this reading, but the binary format requires 'no', so I used that."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around one central arc (Iesha's guilt and tentative redemption). Secondary threads exist: her strained relationship with her parents, the memories of Kee-Kee and Ray-Ray, and the rescue of the trapped boy. These are substantive but subordinate. The side characters (Miss Loretta, Devin, Nia) serve the main arc rather than running independent storylines, so this is not an ensemble of interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither glorifies Iesha as a heroic figure nor condemns her outright. It acknowledges her culpability in the destruction caused by Ray's rage, and Devin's anger is portrayed as justified. It also presents her self-punishment as unsustainable and her guilt as something she must work through. The ending affirms her capacity for growth and repair without fully absolving her, which keeps her moral standing mixed."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main line moves forward chronologically from evening through night to dawn. Analepses recur at a moderate rate: the Kee-Kee memory triggered by the ribbon, the account of Rage's attack, the parents and the Psionics intake, the fragmentary echoes from the church, and the nighttime memories of the three friends. These jumps are usually signposted by a trigger object, a sensory cue, or a memory-recall sentence, so they interrupt the flow without disorienting the reader. The disruption is noticeable but not sharp or frequent enough to warrant a higher rating."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through bodily sensations and figurative language: a 'hum' rising in Iesha's head, a 'stone of ice' dropping into her stomach, her hands trembling, a blood drop from her nose, a heart being 'pierced', and metaphors such as Ray's anger as a storm or a 'mind turned outward'. Explicit emotion labels (ದುಃಖ, ಭಯ, ಅಪರಾಧಭಾವನೆ, ಕೋಪ, ಪಶ್ಚಾತ್ತಾಪ) also appear, but they are less frequent than the embodied and metaphorical rendering. Behavioral cues are present but secondary, and the emotions are not consistently suppressed or ambiguous."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

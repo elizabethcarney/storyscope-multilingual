@@ -1,0 +1,96 @@
+{
+  "story_title": "1987, ಓಟಗಳು",
+  "prompt_id": 1056,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader/audience as 'you'; it remains in first-person retrospective narration and direct dialogue between characters only.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story from Andrew's perspective, but it does not require any direct address to the reader or audience. So the absence of fourth-wall breaking is a writing choice, not something specified by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the home/bedroom/kitchen, the car, the race track/lounges/paddock, and the parking lot or exterior areas of the track. These are more than one primary location but far fewer than many regional or international settings.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt fixes one main setting—the Oklahoma racetrack visit in 1987—and implies the story may include the trip context, but it does not specify a particular number of locales or require the home, car, paddock, or parking lot. The location variety is therefore a consequence of the writer's scene construction, not an explicit prompt requirement."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains frequent quoted dialogue between Andrew, David, and Therese, but it is still heavily interwoven with long stretches of narration, reflection, and description. The balance is close to mixed rather than dialogue-dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a narrative about Andrew observing David and their tension, but it does not specify the amount of dialogue versus narration. The mix of quoted speech and narration is a stylistic choice beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear external allusions to myths, history, brands, or specific cultural artifacts beyond the story’s own setting and invented details. References like the race track, songs, or the model photos are part of the narrative world rather than explicit allusions to outside texts or cultural touchstones.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt contains no instruction to include or avoid allusions to outside texts, myths, history, brands, or cultural artifacts. Any low allusive density is not directly demanded by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is driven by one main father-son conflict, with only a couple of secondary threads: the father's interaction with Teresa and the stalled search for dates. These support the central arc rather than developing into fully separate subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly supplies the main conflict—David, Teresa, the search for dates, and Andrew's culminating act of rebellion—but it does not require exactly one or two minor subplots. That level of subplot density is a result of how the story was written."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the father with both sympathy and criticism. He is controlling, performative, and emotionally constraining, yet also vulnerable, ashamed, and capable of partial self-recognition. The ending does not fully condemn or celebrate him, but presents him as morally mixed.",
+      "prompt_driven": true,
+      "prompt_basis": "ಅವರಿಬ್ಬರ ನಡುವಿನ ಸೂಕ್ಷ್ಮ ಒತ್ತಡವನ್ನು ಅನ್ವೇಷಿಸಿ; ಇದರಿಂದ ಅವನ ಗುಪ್ತ ಆತಂಕಗಳು ಹಾಗೂ ಅವರ ಬಂಧದ ಪ್ರದರ್ಶನಾತ್ಮಕ ಸ್ವಭಾವ ಬಯಲಾಗುತ್ತದೆ.",
+      "prompt_reasoning": "The prompt asks for David's hidden anxieties, the performative nature of the bond, and the tension between sympathy and exposure, which strongly encourages a morally mixed portrayal. The ambivalent stance toward the father is therefore directly rooted in the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story mostly follows a linear, scene-by-scene chronology within one day, but it contains a clear opening retrospective framing, then later jumps forward to 'several weeks later' and briefly references earlier memories (the mother's past, old photos). These shifts are noticeable and meaningful, though not constant or highly fragmented, so the temporal disruption is moderate rather than extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a period setting in 1987, a particular visit, and a story structure centered on that event, but it does not require any temporal jumps or retrospective framing. The chronology disruption comes from the writer's chosen structure rather than the prompt itself."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story conveys emotions mostly through what characters do, how they speak, and physical reactions—e.g., David's tight grip, silences, forced smiles, and shifted posture—rather than explicit emotion labels. Even when feelings are clear, they are typically inferred from behavior and scene dynamics instead of directly named.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt directs the story to explore tension, hidden anxieties, and the performative bond between David and Teresa, which naturally lends itself to conveying emotion through gestures, silences, and behavior rather than explicit naming. However, it does not explicitly require that emotional expression be primarily behavioral, so this remains a likely but not direct prompt effect."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

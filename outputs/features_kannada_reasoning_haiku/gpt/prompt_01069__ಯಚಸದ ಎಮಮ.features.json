@@ -1,0 +1,67 @@
+{
+  "story_title": "ಯೋಚಿಸಿದ ಎಮ್ಮೆ",
+  "prompt_id": 1069,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in several scattered exchanges, such as the townspeople's gossip, the Chisto and Vayron conversation in the stable, the final talk between the two men, and the child's remark. Most of the text, however, is descriptive and reflective narration about the arena, Api's movements, and the town's reactions. Dialogue is present but makes up a small share of the whole, so the 'rare but present' option fits better than a balanced mix."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story draws on several external cultural references: the Spanish bullfighting tradition (suerte de luces, muleta, verónica, banderilleros, picadors, matador), Catholic elements (the priest, the 'Santa María' exclamation), Camargue and Arles place names, and the Spanish poster text. These are real and recurring, but they mostly serve as scene-setting vocabulary rather than dense, plot-shaping allusions to specific external texts or myths. The passage is not dominated by allusion, so the middle value fits best."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's present action moves among a few distinct physical places: the arena (plaza de toros), the town of Sainte-Rome-de-la-Mar with its streets, market and church, and the enclosure where the bull Api is kept. Camargue and Arles appear only as remembered or referenced places, not as settings the narrative inhabits. The core action therefore spans roughly two to four locales rather than a broader regional or multi-regional sweep."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is almost entirely third-person and does not address the reader as such. Second-person forms appear only in characters' dialogue aimed at other characters (for example, 'ನೀವು ನೋಡಿದೆಯಾ?' and 'ನೀನು ಏನು ಬಯಸುತ್ತೀಯ?'). The one passage with a rhetorical 'you' ('ನೀವು ನನ್ನನ್ನು ಅರ್ಥ ಮಾಡಿಕೊಂಡಿದ್ದೀರಿ ಎಂದುಕೊಳ್ಳುತ್ತೀರಿ') is an interpretive gloss on the bull's gestures within the story world, not an address to the reader or audience. The story therefore lacks direct address to the reader. Note that the allowed values here are 'no direct address' and 'yes, direct address present', but the binary format rule requires 'yes' or 'no'; I used 'no' to follow that rule."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the bullfight between Chisto and Apio. Several secondary threads run alongside it: the Vairon-Chisto backstory and dialogue, the town officials' alarm, the priest's moral commentary, the town dividing into camps, and the child's remark. These are real strands, but they are brief and mostly serve the central confrontation, so they fit 'one or two minor subplots' better than 'multiple interwoven subplots'."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathetically frames Chisto's break from the bullfighting script as a moment of moral awakening. It also shows his fear, his defiance of the rules, and the town splitting over whether he is a traitor to art or a man who finally listened. It does not clearly celebrate him as a heroic figure, nor condemn him as a tragic flaw, and it ends on an open question, so the stance is mixed rather than affirmative, critical, or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. The main event (the bullfight) unfolds in sequence, with only a few clear temporal displacements: a backstory flashback to the earlier meeting of Vayron and Chisto at Arles, and a closing coda that jumps forward years to an interview and later town legends. These jumps are signposted and smooth rather than sharp or frequent, and the core narrative flow stays straightforward. That makes the disruption noticeable but mild, so 2 fits better than 1 (which would mean almost no jumps) or 3 (which would mean frequent or abrupt disruption)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily sensations and figurative language rather than named feelings. Chistô's fear and resolve appear as a sweat-soaked sword hand, a cold chill running through his body, a pounding heart, and a 'weight' felt in the hand that cannot be seen. Crowd and arena states are rendered metaphorically, as when the arena 'holds its breath' or the silence is described as a wave. Explicit labels such as 'fear' or 'shame' occur only occasionally, and behavior alone (the bull's ear turning, its lowered head) is less dominant than these embodied and metaphorical renderings. The emotions are not consistently ambiguous or suppressed; they are usually legible through the body."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

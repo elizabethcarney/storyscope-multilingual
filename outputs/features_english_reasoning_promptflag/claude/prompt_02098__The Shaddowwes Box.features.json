@@ -1,0 +1,96 @@
+{
+  "story_title": "The Shaddowwes Box",
+  "prompt_id": 2098,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains many stretches of direct quoted speech, especially in the confrontation scenes, but substantial space is also devoted to descriptive narration, exposition, and summary. Neither dialogue nor narration clearly dominates.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies key revelations and confrontations, which make dialogue likely, but it does not require any particular dialogue-to-narration ratio. A balanced mix is a storytelling choice rather than a direct consequence of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never explicitly addresses 'the reader' or 'audience' with a direct second-person appeal. The closing 'we' in 'than we can imagine' is inclusive reflection, not a direct address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for direct address to the reader or audience, nor does it specify a metafictional style. The absence of fourth-wall breaking is therefore not directly driven by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits the drawing room at No. 14 Grosvenor Crescent in London, but it also meaningfully includes the Valley of the Kings / tomb of Amenhotep-Nefru in Egypt through extended narrated recollection. A brief museum epilogue appears, but the main meaningful locales still fit the two-to-four range rather than a single setting or a broader multi-regional travel narrative.",
+      "prompt_driven": true,
+      "prompt_basis": "operating as Mr. Trenton in his elegant London drawing room... fulfilling a macabre justice for his past abandonment in an Egyptian tomb",
+      "prompt_reasoning": "The prompt explicitly anchors the story in an elegant London drawing room and also requires revenge tied to past abandonment in an Egyptian tomb, which directly entails at least these distinct meaningful locales."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is tightly centered on Salteri’s revenge-justice against the three betrayers. Secondary material exists—especially the recovery/provenance of the stolen scrolls and Minchin’s partial moral shift—but these remain minor arcs serving the main revenge structure rather than creating multiple interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a single central revenge plot with required revelations and punishments, but it does not specify whether minor subplots should be added. The presence of one or two minor subplots is therefore the writer's choice."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative grants Salteri strong sympathy and frames his actions as proportionate 'justice,' yet his punishment is extralegal, psychologically cruel, and unsettling. The ending neither fully condemns nor straightforwardly glorifies him, producing a morally mixed stance.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames the revenge as 'macabre justice' and describes the betrayers and past abandonment, which encourages moral complexity, but it does not require the narrative to take an ambivalent stance specifically. That evaluative posture remains an authorial choice."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage frequently invokes Egyptian antiquity, the Valley of the Kings, Ramesses II, funerary objects, museum culture, Victorian London settings, and the British Museum. These references strongly shape the atmosphere and plot, though the story remains understandable without specialized external knowledge, so it is not fully reliant on allusion.",
+      "prompt_driven": true,
+      "prompt_basis": "in his elegant London drawing room... his mummiform automatons... the terrifying fate of the \"Shaddowwes Box,\" a sealed casket... for his past abandonment in an Egyptian tomb",
+      "prompt_reasoning": "The prompt explicitly invokes Egyptian tomb imagery, automatons, and the 'Shaddowwes Box,' along with London and named characters, so a high density of historical and cultural reference follows directly from the required material."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is not told in straight chronology: it begins in 1891, then shifts back to the 1887 expedition and Salteri’s eleven days in the tomb, then returns to the present revenge sequence, with summary references to the intervening three years and an epilogue looking beyond the main action. These jumps are clear and controlled rather than radically fragmented, so disruption is strong but not maximal.",
+      "prompt_driven": true,
+      "prompt_basis": "The story follows Salteri as he reveals his true identity... fulfilling a macabre justice for his past abandonment in an Egyptian tomb",
+      "prompt_reasoning": "The prompt requires present-time revenge in the drawing room and also a past abandonment in an Egyptian tomb that the revenge fulfills, which directly motivates movement between present and past rather than simple straight chronology."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and inner states directly—fear, surprise, mild surprise, horror, satisfaction, regret, comfort, and being unafraid—rather than relying mainly on body language alone or leaving feelings ambiguous.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a menacing revenge scenario and terrifying fate, but it does not require emotions to be conveyed through explicit labels rather than action, metaphor, or ambiguity. That mode of emotional expression is a stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

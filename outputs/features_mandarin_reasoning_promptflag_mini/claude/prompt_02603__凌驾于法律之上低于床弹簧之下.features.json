@@ -1,0 +1,96 @@
+{
+  "story_title": "凌驾于法律之上，低于床弹簧之下",
+  "prompt_id": 2603,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small number of recurring places: the Washburn house, the restaurant(s), the Sweet Words Motel, and the county courthouse. These are more than one but not many enough to count as a broad multi-local or regional itinerary.",
+      "prompt_driven": true,
+      "prompt_basis": "跟随福特本家的女管家康福特·托拜厄斯，她发现沃什伯恩家里的床垫上那些非法的“请勿拆除”标签竟然被人以一种离奇的方式割掉了。详细描写之后由霍默·普赫警长展开的调查；他追捕罪魁祸首博·斯塔布斯和多克西·纳什——这对搭档的车牌是杏仁糖做的，而且还爱用床垫标签来结餐馆账单",
+      "prompt_reasoning": "The prompt requires several specific places and situations that naturally create a small set of locales: the Washburn house, the sheriff's investigation, the pursuit of the two suspects, and the restaurant bill-paying gag. That makes a 2-to-4-location story the most directly prompted outcome."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to the reader or audience directly; it remains third-person and descriptive throughout.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not request direct reader address, a metafictional frame, or any fourth-wall breaking device. The story's lack of direct address is therefore not specifically mandated by the prompt, only made compatible with it."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story is mostly narrated prose, but it contains many substantial quoted exchanges in the investigation, arrest, and courtroom scenes. Dialogue appears frequently enough to shape several scenes, though narration still dominates overall rather than direct speech.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifically asks for detailed investigation scenes and the pursuit of named characters, which strongly invites dialogue-heavy procedural exchanges. But it does not require a particular amount of quoted speech, so the exact dialogue-to-narration balance is still a writing choice."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story includes several explicit cultural and legal references—consumer protection laws, a 1931 textile-marking statute, courtroom procedures, and named institutions—but these allusions serve the comic premise rather than dominating the prose. It is allusive, yet not densely intertextual.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly supplies unusual legal and cultural details such as the illegal mattress tags, the sheriff investigation, the restaurant-bill joke, and the absurd legal world, all of which encourage several concrete allusions. Still, the density of those allusions is not fixed by the prompt; it only establishes the material to allude to."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is largely chronological, but it makes several noticeable jumps: from the initial discovery to the police response, then forward three weeks to the trial, and later back two years to the 'sweet donut case.' These shifts are clear and somewhat disruptive, though they do not create a heavily fragmented timeline, so a high-but-not-maximum score fits best.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story that follows discovery and then investigation, and it also specifically calls for the later uncovering of a wider world. That gives chronological movement, but not the explicit time jumps the story uses, so the degree of discontinuity is not directly dictated."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative centers on one main case—the theft of mattress labels—with only a few brief secondary digressions, such as the earlier 'donut case' and the legal oddities of the town. These add color but do not develop into full interwoven subplot arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on one main case, the cut mattress labels, and then mentions one broader world-building digression about the absurd legal order. It does not ask for multiple interwoven subplots, so the limited subplot structure is only loosely suggested rather than directly required."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The story treats the protagonists, especially the label thieves, with comic indulgence rather than outright condemnation. They are clearly guilty, yet the narrative frames them as eccentric, oddly sympathetic figures in a morally absurd world, so the stance is mixed rather than purely heroic, tragic, or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "追捕罪魁祸首博·斯塔布斯和多克西·纳什——这对搭档的车牌是杏仁糖做的，而且还爱用床垫标签来结餐馆账单——并由此揭开一个世界：在这里，法律荒诞得像一匹马会回嘴，而一个面包店小偷仅仅因为吸吮甜甜圈里的果酱就被枪击。",
+      "prompt_reasoning": "The prompt explicitly frames the suspects as the '罪魁祸首' while also building a comic absurd world, which invites a morally mixed, lightly sympathetic treatment rather than straightforward condemnation. That tonal ambivalence is a direct consequence of the required setup."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story mostly conveys emotion through actions, reactions, and physical behavior: characters pause, sigh, clap hands, stare, close mouths, and use tone or movement to signal feelings rather than explicit emotional labels. While a few emotions are named, the dominant mode is observable behavior.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a comic criminal chase and an absurd legal world, but it does not specify how emotions should be rendered. Whether the story leans on gestures and action rather than explicit feeling words is therefore a stylistic choice rather than a prompt requirement."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

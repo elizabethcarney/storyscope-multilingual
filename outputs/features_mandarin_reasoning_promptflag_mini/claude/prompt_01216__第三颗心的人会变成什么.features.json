@@ -1,0 +1,96 @@
+{
+  "story_title": "第三颗心的人会变成什么",
+  "prompt_id": 1216,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narration directly addresses the reader/audience in a few places by using a generalized second-person framing such as 'we' and by speaking in a self-aware, explanatory mode that acknowledges the story's own telling, indicating direct address-like audience orientation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "True. The prompt explicitly asks for a story where the narrator is \"在一个悄然走向终结的世界里艰难前行\" and searches for the reader-adjacent companion figures, which makes the story naturally likely to use direct audience-oriented or self-aware narration, but it does not explicitly require breaking the fourth wall. Still, the prompt's instruction to write a short story in a reflective, surreal style about the narrator's journey makes this feature more a consequence of authorial choice than a direct requirement."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the glass-sand shoreline under collapsing sky, the abandoned factory area with singing walls, and the deeper coral forest/stone-like wall where Shelby is found. These are more than one locale but not many, and they all seem within the same strange region.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly supplies multiple distinct locales: a dying world, a landscape where \"沙子化作玻璃，天空崩塌\" and a surreal environment of \"珊瑚般增生物和会歌唱的墙壁\". That said, it does not specify how many separate places the story must move through, so the exact scope of 'two to four locales' is a storytelling choice rather than a mandated structure."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story is mostly narrated in reflective prose, but it includes repeated direct conversations with the mysterious woman, Tara, and Shelby. Dialogue appears regularly and shapes key revelations, though narration still clearly dominates overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not mention dialogue at all. It asks for a surreal quest narrative with specific characters and imagery, but the balance of quoted speech versus narration is entirely up to the writer."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage has a few minor external-reference-like touches (e.g., 'Bible-like' apocalyptic cadence, mythic phrasing, and the mention of stars/sky as cosmic imagery), but it does not rely on explicit references to named texts, myths, history, brands, or cultural artifacts. Its allusiveness is atmospheric rather than dense.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes mythic and symbolic imagery, but it does not request explicit allusions to external texts, myths, history, brands, or cultural artifacts. Any low level of allusion is therefore not directly prompt-specified."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is dominated by one main arc: the father’s journey through a collapsing world to reunite with Shelby and Tara. There is a small secondary thread about the mysterious woman and the explanation of the third heart, but it functions as exposition and guide-post rather than an independent subplot.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mainly gives one central plot: the narrator struggles through a collapsing world searching for Shelby and Tara, with the mysterious woman and third-heart secret as supporting elements. This can encourage a main arc plus a minor secondary thread, but it does not explicitly require subplots, so the exact subplot density is not directly dictated."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The story ultimately frames the protagonist positively: despite grief and existential collapse, his love, persistence, and reunion with his family are validated. The ending treats his choices as meaningful and fulfilling rather than flawed or morally compromised.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly centers the narrator's love, grief, and determination to reach \"自己的挚爱\", which encourages a sympathetic and affirmative framing of the protagonist. However, the prompt does not explicitly state an evaluative moral stance, so the positive heroic treatment remains a writerly choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story has clear temporal movement and several retrospective insertions (e.g., memories of Shelby and Tara), but it does not frequently fragment into abrupt, disorienting time jumps. The main action stays mostly linear in the present journey, with occasional flashbacks and a brief forward-looking ending.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt implies a journey through a decaying world and a secret to be revealed, but it does not ask for flashbacks, time skips, or nonlinear structure. The degree of chronological discontinuity is thus not directly prompted."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotions through physical and metaphorical imagery, such as the 'third heart' as 'sorrow refined into essence,' hearts 'low humming,' and the body-based sensations of grief, love, and direction. Emotions are rarely labeled directly; instead they are externalized through sensation and symbolic description.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者在一个悄然走向终结的世界里艰难前行：沙子化作玻璃，天空崩塌，他们拼命寻找自己的伴侣雪尔比和继女塔拉。探索这片充满珊瑚般增生物和会歌唱的墙壁的超现实景观，同时，一位神秘的女人以雕刻般的星光眼睛注视着他们，暗示叙述者第三颗心的秘密——那是一种隐喻性的罗盘，引领他们穿越悲伤与正在消融的现实，走向自己的挚爱。",
+      "prompt_reasoning": "The prompt explicitly asks for \"叙述者在一个悄然走向终结的世界里艰难前行\" while \"走向自己的挚爱\" through \"悲伤与正在消融的现实\" and with \"第三颗心的秘密\" as an emblematic guide. That strongly invites emotion to be conveyed through bodily and metaphorical imagery rather than plain labels."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

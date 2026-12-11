@@ -1,0 +1,96 @@
+{
+  "story_title": "Honeymoon",
+  "prompt_id": 1382,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and never addresses the reader or audience as 'you' or otherwise; dialogue is between characters only.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, setting, themes, and ending, but it does not require any particular reader-addressing strategy or forbid direct address. A lack of fourth-wall breaking is therefore a writerly choice rather than a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage does not rely on explicit references to external texts, myths, historical events, brands, or named cultural artifacts. It is richly evocative, but its effects come from original description and thematic development rather than overt allusion.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt calls for or rules out explicit allusions to outside texts, history, brands, or cultural artifacts. The low allusion density reflects how the story was written, not a direct prompt requirement."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits the seaside honeymoon town and hotel, but it also meaningfully includes an inland village excursion and the departure/station-road transition at the end. These are a small number of distinct physical locales, not a single place and not a broad multi-regional sweep.",
+      "prompt_driven": true,
+      "prompt_basis": "in a sun-drenched European seaside town ... culminating in their hasty departure",
+      "prompt_reasoning": "The prompt directly establishes a primary setting in 'a sun-drenched European seaside town' and also requires movement toward 'their hasty departure.' That naturally constrains the story to a small number of meaningful locales rather than a broad multi-regional scope."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by narrated description and Fanny-centered reflection, with occasional short stretches of quoted speech from George, Fanny, and others. Dialogue matters interpretively, but it occupies a relatively small proportion of the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much of the story should be told through direct speech versus narration. A low-dialogue, narration-heavy balance is not directly required by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is primarily a single honeymoon-centered arc of Fanny’s disillusionment, but it includes a few minor secondary threads: the breakfast waiter incident and the terrace singer scene, plus recurring glimpses of local suffering. These deepen the main arc rather than creating multiple fully separate interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "following Fanny and George on their honeymoon, where their carefully constructed world of blissful contentment in a sun-drenched European seaside town begins to fray. Explore Fanny's growing unease as George's trivial concerns and dismissive attitude towards the \"foreign fellows,\" culminating in the unexpected, melancholic song of an old man on the hotel-restaurant terrace, force her to confront questions about suffering and the depth of their own happiness. The story should capture the delicate balance between their romantic ideal and the encroaching realities of the outside world, culminating in their hasty departure.",
+      "prompt_reasoning": "The prompt lays out a single central arc: honeymoon bliss fraying, Fanny's unease growing, the old man's song triggering confrontation, and a hasty departure. That structure directly encourages one main plot with at most minor secondary threads, rather than multiple interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Fanny sympathetically and affirms her awakening moral perception, but it also shows her complicity in preferring insulated happiness and her retreat through leaving rather than confronting the issue. She is neither purely heroic nor condemned as tragic or antiheroic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks the story to explore Fanny's unease and her confrontation with suffering versus happiness, which pushes toward complexity rather than simple heroization or condemnation. Still, the exact moral stance toward Fanny is not explicitly dictated, so this mixed evaluation remains a writerly interpretive choice."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story proceeds mostly in linear order across several honeymoon days: 'by the third day,' 'one afternoon,' 'the next morning,' 'that night,' and 'at dawn they left.' There are small summary compressions and reflective references to earlier days, but no major flashbacks, flash-forwards, or sharply disruptive chronological breaks.",
+      "prompt_driven": true,
+      "prompt_basis": "where their carefully constructed world of blissful contentment in a sun-drenched European seaside town begins to fray. Explore Fanny's growing unease ... culminating in the unexpected, melancholic song of an old man on the hotel-restaurant terrace ... culminating in their hasty departure",
+      "prompt_reasoning": "The prompt describes a progression from honeymoon contentment, to growing unease, to a culminating song, to departure. That sequence directly supports a mostly chronological narrative with limited discontinuity."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and inner states directly—e.g., Fanny feels happiness, discomfort, shame, gratitude, heartsickness, restlessness, and George shows annoyance, satisfaction, and affectionate exasperation. While imagery and behavior also appear, explicit labeling is the most common mode.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore Fanny's growing unease ... force her to confront questions about suffering and the depth of their own happiness ... the unexpected, melancholic song",
+      "prompt_reasoning": "The prompt emphasizes inner states and thematic confrontation—'growing unease,' 'questions about suffering,' 'depth of their own happiness,' and a 'melancholic song'—which directly steers the story toward naming emotions and psychological states explicitly."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

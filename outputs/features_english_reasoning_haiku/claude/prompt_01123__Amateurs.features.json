@@ -1,0 +1,67 @@
+{
+  "story_title": "Amateurs",
+  "prompt_id": 1123,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears throughout, including sustained exchanges (the Horáčková calls, the Suong-Huk conversations, the standoff, and the final scene). Long stretches of narration and summary carry much of the text, especially the expository Parts Two and Three, the action sequence, and the epilogue's reflections. The text is neither dialogue-dominated nor sparse on speech, so the balanced option fits better than the 'frequent with narrative linking' or 'rare but present' alternatives."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of locales: the Letňany warehouse (the dominant setting across Parts One, Two, and Four), the Kaufland parking lot where Huk's secure calls with his handler take place, and Suong's father's restaurant on Wenceslas Square in the epilogue. The Horní Počernice decoy, Huk's balcony, Brno, and Hanoi appear only as references or brief mentions rather than as inhabited settings. Because the story stays mostly within Prague and a few sites, 'many within one region' is a plausible alternative, but the number of places the narrative actually occupies falls within two to four."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: real brands (Kaufland, Škoda, SIG Sauer), a named Czech novel (*Případ pro exorcistu*), and real places and institutions (Wenceslas Square, Letňany, Horní Počernice, CTU). It also has a few cultural artifacts (phin filter, bún bò Huế). These add local texture and realism, but they are scattered and do not shape the passage's structure or meaning. The story's imagery and metaphor come mostly from the author's own language, not from allusion, so the density is more than minimal but well short of frequent or dominant (values 4 or 5)."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close third person and never turns to an audience. The second-person 'you' appears only in generic figurative usage ('the way you fill a wound with gauze') or inside dialogue ('You understand what that means?'), not as an address to a reader. The story also has no metafictional framing. Note that the feature is labeled binary but lists three values; I chose the value that matches the clear absence of reader address, which corresponds to 'no' under the binary rule."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main thread is Huk's infiltration and his relationship with Suong. Two secondary threads are substantive: Emil Šrámek's decoy raid, which drives the climax, and Suong's debt to her cousin and the obligations of her family. Minh's student subplot is marginal. Because only about two threads run alongside the main plot and none forms an ensemble, 'one_or_two_minor_subplots' fits better than 'multiple_interwoven_subplots_or_ensemble_arcs.'"
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Huk is sympathetically rendered and grows emotionally, and the ending offers him a hopeful second chance. The narrative nonetheless makes his deception of Suong a real moral cost: he withholds his identity, omits the kiss from reports, and the text states that 'he had manipulated her enough.' He is neither a clean hero nor a subversive antihero, and the story leaves his culpability unresolved, which points to a morally mixed stance rather than a critique of a tragic flaw."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving through Parts One to Four and an Epilogue in clear sequence, with time markers like 'fifth week,' 'third week of October,' and 'Friday arrived.' Disruptions are mild and local: Part Two's iterative 'grammar' summary, brief prolepses such as 'what Huk would later reconstruct for his report,' the 'in retrospect' comment, and the Epilogue's flash-forward to the tomatoes 'months later.' Nothing fractures the main timeline, so the disruption is occasional and gentle rather than sharp or frequent, which fits a 2 rather than a 1 or 3."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story mostly conveys feeling through bodily sensation and figurative language rather than labels. Huk's stress is rendered as \"something cold move through him,\" \"a stone in deep water,\" and an impulse that rises \"with a physical force, the way a sneeze rises.\" Grief and tension appear as \"filling a wound with gauze\" and \"a room with the furniture rearranged.\" Explicit labels like \"he felt sad\" are rare, so that option fits poorly. Behavioral cues are frequent but usually sit alongside sensory or metaphorical framing rather than standing alone. Suppression is a recurring theme, but the emotions are not consistently ambiguous; they are clearly rendered through the body and imagery."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

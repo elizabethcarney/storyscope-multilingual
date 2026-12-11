@@ -1,0 +1,96 @@
+{
+  "story_title": "甜蜜丝线",
+  "prompt_id": 1054,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to the reader as 'you' or otherwise explicitly addresses an audience; it remains third-person and story-internal throughout.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story in third person about specific characters and events, but it does not ask the narrator to speak to the reader or break the fourth wall. So the absence of direct address is a writerly choice rather than something imposed by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained fantasy prose and does not rely on recognizable external texts, myths, historical episodes, brands, or cultural artifacts. It contains invented magical concepts and place names, but these are internal to the story rather than external allusions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for an original short fantasy story with named invented characters, not for references to outside texts, myths, brands, or historical/cultural artifacts. The low allusion density is therefore not something the prompt specifically supplies."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains frequent quoted exchanges between characters, especially between Orgren and Thalbin, but it still includes substantial narration, scene-setting, and explanation, so dialogue is frequent without fully dominating.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue versus narration the story should contain. It only asks for a short story about the characters and events, so the frequent dialogue level is a stylistic choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small cluster of places: the honey farm/beehives, the village of Scott Village, the old orchard on the village edge, and specific village sites like the well, riverbank, and market area. These are multiple locales, but they all belong to one connected rural region rather than many separate regions or worlds.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies one main village setting and implies nearby surrounding places, but it does not require exactly a small cluster of two to four locales. That scope is an implementation choice, not directly mandated."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story mostly conveys emotions through what characters do, how they speak, and their physical reactions (e.g., clenched hands, tone shifts, silence, reluctance, smiles) rather than directly labeling feelings. Explicit emotion words appear, but the dominant mode is behavioral and action-based.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for emotional conflict and friendship under strain, but it does not require emotions to be conveyed mainly through action and behavior rather than explicit labels. That mode of expression is a stylistic choice."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly chronological, but it includes a notable jump back to events from one month earlier when the letter from the village is introduced, and it also uses a small number of retrospective explanations and mentions of prior days. These shifts disrupt linear flow somewhat, though not constantly or in a highly fragmented way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any flashbacks or temporal jumps. A story could be told strictly linearly, so the degree of chronological discontinuity is not directly driven by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily one central investigative/resolution arc about the village’s emotion-affecting magical plague. There are only minor secondary threads, such as the strained relationship between the two protagonists and the villagers’ individual quarrels, but no multiple independent subplot lines.",
+      "prompt_driven": true,
+      "prompt_basis": "他们如何设法查明这种怪异灾祸的源头——一种蔓延的魔法“瘟疫”——并恢复和谐，同时他们彼此之间的友谊也在他们试图击败的魔法之下受到考验。",
+      "prompt_reasoning": "The prompt strongly centers one main investigative plot about a magical plague and includes only a few supporting elements like the friendship strain, so having only one or two minor subplots is a direct consequence of the requested story structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately presents the protagonist positively: he is compassionate, attentive to the bees, helps solve the crisis, learns from conflict, and is reaffirmed as a worthy partner and protector. The ending clearly endorses his character growth rather than condemning him.",
+      "prompt_driven": true,
+      "prompt_basis": "讲述一位名叫奥尔格伦的开朗蜂行者，他能与蜜蜂交谈；以及他那一丝不苟的同伴瑟尔宾，一位编织魔法丝线的大师。\n\n请展开他们独特而互补的才能如何受到考验；他们如何设法查明这种怪异灾祸的源头——一种蔓延的魔法“瘟疫”——并恢复和谐，同时他们彼此之间的友谊也在他们试图击败的魔法之下受到考验。",
+      "prompt_reasoning": "The prompt frames Orgren as a sympathetic protagonist whose talents are tested and who helps restore harmony. That setup naturally points toward an affirming, heroic treatment of the central protagonist."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

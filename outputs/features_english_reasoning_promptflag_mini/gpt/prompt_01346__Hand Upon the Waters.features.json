@@ -1,0 +1,96 @@
+{
+  "story_title": "Hand Upon the Waters",
+  "prompt_id": 1346,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never addresses the reader or audience directly; it remains in third-person narration and character-centered description throughout.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires the story to be written \"from the perspective of Joe,\" which makes direct reader-address unlikely and supports a character-centered narration. However, the absence of fourth-wall breaking is not specifically required, so this value is only indirectly related to the prompt and not guaranteed by it."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is almost entirely original in its imagery and characterization, with no clear references to specific myths, historical events, brands, or other external cultural texts. It uses evocative natural imagery and metaphor, but not allusive density.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about Joe and Lonnie, their hut, and Joe's sensory awareness, but it does not ask for references to external texts, myths, history, brands, or cultural artifacts. So the low allusion density reflects the writer's choices rather than something explicitly supplied by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of locations: the hut by the river, the riverbank/river itself, the nearby town upstream, and the grave behind the hut. These are distinct locales, but they all stay within one local region rather than expanding across multiple regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "their riverside hut\n\nLonnie’s presence by the river",
+      "prompt_reasoning": "The prompt explicitly centers the story on \"their riverside hut\" and \"the river,\" and also mentions the threat posed by figures like Tyler Ballenbaugh and the loss of Lonnie's presence by the river. That strongly suggests a small cluster of local settings, though the exact count of locales is still a narrative choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is dominated by Joe’s relationship with Lonnie, Lonnie’s death, and Joe’s defense of the hut. There are only a couple of secondary arcs interwoven with that core: the town’s intrusion and Tyler Ballenbaugh’s attempt to dispossess Joe, but no large ensemble of separate subplot lines.",
+      "prompt_driven": true,
+      "prompt_basis": "detailing his life with Lonnie Grinnup in their riverside hut and the wordless bond they shared. Explore Joe's acute sensory awareness and his unique way of perceiving the world, particularly in the days following Lonnie's death. The story should build towards his desperate, primal retribution as figures like Tyler Ballenbaugh threaten to erase the last vestige of Lonnie’s presence from his life by the river.",
+      "prompt_reasoning": "The prompt supplies a main arc—Joe's life with Lonnie, Lonnie's death, and Joe's retribution against Tyler Ballenbaugh—and only a small number of additional elements. That naturally leads to one or two secondary threads at most, so the limited subplot structure is mainly prompt-driven."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately presents Joe as worthy, loyal, and courageous. Although he is initially vulnerable and later violent in defense of his home, the story frames his actions as morally justified resistance, not a fatal flaw or antiheroism, and ends by affirming his perseverance and bond with Lonnie.",
+      "prompt_driven": true,
+      "prompt_basis": "from the perspective of Joe\n\nhis desperate, primal retribution as figures like Tyler Ballenbaugh threaten to erase the last vestige of Lonnie’s presence from his life by the river",
+      "prompt_reasoning": "The prompt frames Joe as the sympathetic center of the story and asks for his \"desperate, primal retribution\" in response to threats against Lonnie's memory. That encourages an ultimately affirmative, heroic treatment of Joe rather than a critical or antiheroic one."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial narration and description, but direct dialogue appears repeatedly in key scenes (especially with Lonnie, townspeople, and Tyler). Dialogue is frequent, though not dominant enough to outweigh the heavily descriptive narrative voice.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue there should be, only that the story is from Joe's perspective and concerns his wordless bond with Lonnie. Frequent dialogue is therefore a stylistic choice, not something directly required by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed mostly through physical sensations, bodily reactions, sensory imagery, and metaphorical descriptions (for example, grief as labor, panic thudding in his throat, pressure going out of the hut, tears as convulsions) rather than direct emotion labels or purely external actions.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore Joe's acute sensory awareness and his unique way of perceiving the world",
+      "prompt_reasoning": "The prompt explicitly asks to \"Explore Joe's acute sensory awareness and his unique way of perceiving the world,\" which naturally points toward emotions being conveyed through bodily and sensory description. This makes the embodied-emotion mode directly prompt-supported."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly linear and scene-based, but it includes a few clear time shifts: recollections of earlier life with Lonnie, references to seasons repeating over years, and a focused stretch on Lonnie’s sickness, death, and the aftermath. These shifts disrupt chronology somewhat, but not so sharply or frequently as to make the narrative heavily fragmented.",
+      "prompt_driven": true,
+      "prompt_basis": "detailing his life with Lonnie Grinnup in their riverside hut\n\nparticularly in the days following Lonnie's death",
+      "prompt_reasoning": "The prompt specifically asks for the story to cover Joe's life with Lonnie and then \"the days following Lonnie's death,\" which inherently requires at least some movement across time. The extent of discontinuity is still a writerly choice, but the presence of temporal shifts is directly prompted."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 3
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "Amateurs",
+  "prompt_id": 1123,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears throughout in short, quick exchanges (the propagation room, the café, the office confrontations, the interview room), giving the scenes a conversational texture. However, substantial stretches are given to narration: the opening backstory, the growhouse description, the operational planning, the extended raid sequence, and the epilogue. Dialogue is neither rare nor dominant, so a balanced mix fits better than frequent dialogue with narrative linking or dialogue dominance."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales: the growhouse, police headquarters, a safe apartment in Žižkov, the Smíchov café and embankment, the interview room, the Vršovice apartment, and the police greenhouse. Nearly all of them sit within Prague and its immediate outskirts. Places such as Vietnam, Hải Phòng, the German border, Cheb, Kladno, and Brno appear only as background or remote references, not as places the story inhabits. The count exceeds the two-to-four range, but the story never leaves one region, so it does not reach multi-regional or international."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person close, centered on Huk, and never turns to the reader as 'you' or 'dear reader.' Generalizing statements such as 'There are moments in violence when time does not slow' and 'There are confessions that liberate' are impersonal observations, not address. The second-person 'you' appears only in dialogue between characters (Suong to Huk, and the anonymous note to Huk), which is character-to-character address rather than address to the audience. No passage addresses the reader or audience as such."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story rarely invokes external texts, myths, history, brands, or cultural artifacts. Its references are mostly geographic and setting details (Smíchov, Žižkov, Kladno, Cheb, Hải Phòng, the Vltava) rather than allusions. Cultural touches are sparse and minor: the 'Christ' exclamation, Emil having 'read too many stories about harder men,' the 'Suong of films' and 'cinematic' kiss, and the 'Czech magazines' scavenged from a waiting room. The texture is grounded in realism and figurative language rather than dense intertextual reference, so 'one or two minor allusions' fits better than 'several allusions' or a dominant allusive texture."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several substantive secondary lines alongside the undercover operation: the romance with Suong, which carries its own arc of trust, betrayal, and cooperation; Emil's criminal crew, whose independent plan the sting is built around; and the workers Pham, Tuan, and Auntie Lan, whose fates are followed through the raid. Kuneš's institutional pressure is a further thread. These lines are tightly interwoven rather than incidental, so the ensemble-arc option fits better than one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Huk is neither affirmed as a heroic officer nor condemned as a tragic flaw-driven figure. He deceives Suong for months, initiates a relationship against orders, and admits 'you were using me,' yet he also returns into the hot zone to save her, and the narrative closes on his enduring, costly attachment. Bureaucracy's mixed verdict on him ('deviation' balanced against 'effective crisis response') mirrors this moral ambivalence. The story presents his conduct as both betrayal and genuine tenderness, without a clear evaluative verdict."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narration most often conveys feeling through bodily sensation and figurative language rather than direct labels. Examples include lies that 'settle in him like a second skeleton,' a kiss that 'went through him like a confession,' a pulse that 'kicks' or 'jumps,' a jaw muscle that moves, a body that 'stiffened' under his hands, and attachment that 'swell[s] in the room like a gas.' Explicit labels appear ('amused him,' 'fear so naked'), and behavior is described too, but these serve the sensory and metaphorical mode rather than replacing it. Emotions are not consistently suppressed or ambiguous, since the narration usually makes them legible through the body."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological, moving forward from the infiltration through the courtship, the February raid, the interrogation, and the spring coda. Its disruptions are occasional and mild rather than sharp. The opening line is a prolepsis that summarizes Huk's later state, and a few forward glances ('To this day Huk never knew...', 'Later, in statements and internal reviews...', 'Years later he would still remember...') briefly leap ahead. The ending jumps to months afterward, but it is a clean, marked coda. Nothing is fragmented or nonlinear, so the score sits at the low-middle of the scale."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

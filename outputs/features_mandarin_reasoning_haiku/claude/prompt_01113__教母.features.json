@@ -1,0 +1,67 @@
+{
+  "story_title": "教母",
+  "prompt_id": 1113,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Direct dialogue is substantial in sections one through four, six, eight, and ten, with extended exchanges between Elodie and Gabriel. However, sections five, seven, and nine are mostly narrated summary and interior reflection, and much of the text consists of long narrative passages about Elodie's thoughts and the story's events. Dialogue is therefore significant but not dominant, which fits a balanced mix better than the frequent-dialogue or narration-heavy options."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has few explicit allusions to external texts, myths, history, or brands. Its main outside references are the card game Cribbage, which is a game rather than a cultural text, and a vague, unattributed recollection of a book ('忘了是哪本书里的'). Religious elements such as confession, prayer, and the church recur as setting and theme, but they are not explicit allusions to particular texts. Brands are generic (超市, 打火机, 煤油). Because the references are few and minor, the passage does not reach the 'several allusions' or 'dense allusive texture' levels."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves among many distinct places, but all are in the small town of Saint-Colombe and its surroundings: Ellodie's house (living room, kitchen, backyard), Gabriel's home, the Nigel-Luc cabin on the mountain foot, Old Thomas's house, the butcher's shop, the church and confessional, and the hospital. These are numerous locales, but they stay within one regional setting, so the story is neither confined to a single location nor spread across multiple regions or worlds."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never addresses a reader or audience as such. The second-person 你 appears only in dialogue between characters (Elodie and Gabriel) and in Elodie's prayer to God. The closing italic passage is a generalized, impersonal observation about the town's seasons, not an appeal to the reader."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story stays tightly focused on one thread: the cover-up of the killing and its aftermath for Élodie and Gabriel. Secondary strands exist, including Gabriel's gambling debt and past life, the police inquiry shifting toward smugglers, Clément's lingering suspicion, and the sickness chapter. These are minor and serve the central moral question rather than forming multiple substantive, interwoven arcs, so they fit 'one or two minor subplots' better than an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Élodie is the central protagonist, and the narrative neither celebrates nor condemns her outright. It gives her a sympathetic motive (love for her godson, memories of his childhood) and renders her complicity with real moral weight: she destroys evidence, fabricates an alibi, and doubts Gabriel's account. The text repeatedly shows her knowing the choice is wrong while accepting its cost, and the ending presents the secret as a 'weight' she carries, with no redemption or clear punishment. This balance of sympathy and moral indictment points to an ambivalent stance rather than a clearly critical or affirmative one."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. Section one moves forward through the confession, and sections two through ten advance through the cover-up, the police visit, the weeks of waiting, the illness, and the final game. The time jumps are mostly forward summaries ('调查持续了三个星期', '第二年春天', 'two years later') that are clearly signposted and do not confuse the sequence. Brief analepses appear, such as the five-year-old memory, Elodie's background, and the 'she remembers later' prolepsis in section two, but they are short and anchored. There is no fragmented or non-linear structure that sharply disrupts chronological flow, so the rating is low-moderate rather than high."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often conveys emotion through bodily sensation and figurative language: Elder Elodie's chest 'tightens,' her stomach churns with 'a deep nausea,' her spine cracks, and Gabriel's body is 'like a soaked garment.' Metaphors carry much of the inner state, such as the 'bird that cannot find a branch,' the 'wedge driven into wood,' and the 'transparent wall' between them. Explicit labels appear only occasionally, and behavioral cues like hiding her face or weeping are secondary. Suppression is a strong theme, with calm voices and steady hands masking feeling, but the emotional content is still mainly rendered through the body and imagery rather than held consistently ambiguous."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

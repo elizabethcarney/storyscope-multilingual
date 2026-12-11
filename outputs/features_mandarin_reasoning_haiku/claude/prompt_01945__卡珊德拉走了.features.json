@@ -1,0 +1,67 @@
+{
+  "story_title": "卡珊德拉走了",
+  "prompt_id": 1945,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is a substantial, recurring element: Thomas's repeated '再讲一个' and Cassandra's answers drive several exchanges, and her account of her past lives runs through multiple spoken lines. It is not rare (option 2). Yet long descriptive and interior passages, such as the tattoo descriptions, the circus-departure reflection, and the closing meditation, carry much of the text, so it does not reach the dialogue-frequent or dialogue-dominant levels (options 4 and 5). The result is a roughly even blend, with narration slightly more prominent."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story's central images are allusions. Poseidon's chariot, Icarus's melting wings, the deep-sea mermaid, and the Qin-dynasty weaver all come from myth, legend, and history, and the tattoos carry the emotional weight of the passage. The name Cassandra adds another layer. However, the references are concentrated in the tattoo passages rather than spread through every paragraph, and the surrounding prose (the circus, the boy, the departure) is largely self-contained. That makes the texture frequently and substantively allusive without being so dense that it relies on external references throughout, which rules out a 5."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "No narrator or character addresses the reader or an audience as such. The second-person 你 appears only within the diegesis, in Thomas's and Cassandra's dialogue. The narration is close third person on Thomas and never turns to the reader. The closing lines ('也许有一天他会明白这句话是悲的还是美的') speculate about Thomas's future without invoking a reader. The value list is inconsistent here: it offers 'no direct address', 'yes', and 'direct address present', but the binary format rule requires 'yes' or 'no', so I used 'no' to mean that no direct address occurs."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's present action moves among a few distinct locales: the lamplit trailer where most scenes unfold, the surrounding field with the dismantled tents and the dirt road north, and the village with the boy's home kitchen. Places such as the Aegean, Qin-dynasty China, and Europe appear only as Cassandra's past-life memories, not as spaces the characters inhabit. The story is not confined to one single location, but it also does not range across regions or worlds, so the two-to-four-locale option fits best."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single thread: Thomas's last evening with Cassandra before the circus leaves. Other performers (the elephant Sara, the triplet acrobats, the fortune-teller) appear only as background details in the departure, not as arcs with their own development or resolution. The 'one_or_two_minor_subplots' option would require at least some secondary storyline with its own movement, which is absent."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narration treats Thomas warmly and without irony or judgment. He is perceptive, accepts the painful truth that Cassandra will leave, and walks home without looking back, a quiet act of growth. The narrative never critiques a flaw or undercuts him, so 'critical_tragic_flaw' and 'subversive_or_antiheroic' do not fit. The ending's ambiguity concerns the meaning of Cassandra's words, not Thomas's worth, so 'ambivalent_or_morally_mixed' is less apt. The stance is affirming, though his heroism is emotional and understated rather than conventional."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story rarely names feelings outright. Instead it renders them through bodily sensation and figurative language: Thomas curls up to make himself small, the hammer blows feel like clock ticks, 'can't be said where' an empty space opens in his chest, and the word 'tomorrow' is heavier than he expected. Behavioral cues such as reaching for the lamp or stepping off the trailer appear too, but they usually carry the emotion through metaphor and physical sensation, not through action alone. Explicit emotion labels are largely absent, and the emotions are not consistently ambiguous or suppressed."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main narrative moves in clear chronological order through a single evening, from lamplight to the walk home at night. Its only sharp temporal leaps come from Cassandra's account of her past lives (the Poseidon, Icarus, mermaid, Qin weaver, and tightrope lives), which the narration presents as dialogue rather than as disruptive shifts in the narrative present. The story also has a brief forward-looking close ('也许有一天他会明白') and a reference to 'next year.' These are mild and do not fragment the sequence, so the disruption is low but not zero."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

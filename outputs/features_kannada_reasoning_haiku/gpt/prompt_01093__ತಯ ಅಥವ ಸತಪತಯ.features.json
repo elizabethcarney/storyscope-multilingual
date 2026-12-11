@@ -1,0 +1,67 @@
+{
+  "story_title": "ತಾಯಿ ಅಥವಾ ಸ್ತೇಪ್ತಾಯಿ",
+  "prompt_id": 1093,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly all of the action takes place on the third platform of a large junction station, where the confrontation, the mediation, and the train departure all occur. Other places are only mentioned in passing: the temple behind the station, the outside colony where Ramaa works, the village where the officer's family lived, and Miraj as a destination. The story never physically moves to them, and the closing scene returns to the station's women's rest room and the platform. Its meaningful spatial world is one station platform, so the single-primary-location option fits better than the multi-locale options."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains only one or two minor explicit allusions to external cultural texts: the folk lullaby 'Jojo maga, mallige suga' (a traditional cultural artifact), and possibly the passing reference to a 'law book.' It has no mythic, historical, or brand references that shape the passage. Its figurative language is mostly metaphorical and internal (e.g., 'ಅಸ್ಥಿರ ಸಂಗೀತ,' 'ಕತ್ತಿಯಂತೆ ತಾಗಿತ್ತು'), not reliant on outside texts. This rules out 1 (the lullaby is a clear, if small, allusion) and 3 or higher (the allusions are too sparse to be 'several' or 'frequent')."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Most of the middle section is driven by exchanges between Shivanayak, Sona, and Rama, with long quoted speeches in nearly every scene. Narration mainly links these exchanges and adds gestures, setting, and interior reflection, such as the opening description, Shivanayak's memories, and the closing coda. That narration is substantial but mostly serves the dialogue, so the balance tips toward frequent dialogue rather than an even mix or dialogue-dominant text."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never addresses an audience as such. Imperatives like \"ಕೇಳಿ\" and \"ನೋಡಿ\" are spoken by characters to other characters (the officer, the women), not to the reader. Rhetorical questions such as \"ಆದರೆ ಯಾವಾಗಲೂ ಸರಿಯೇನಾ?\" are internal reflection, not direct address. The closing generalizations (\"ಜಗತ್ತು ಯಾವ ಕಥೆಗಾಗಿಯೂ...\") speak about the world, not to a reader. The format rules call for \"yes\" or \"no\" on this binary feature, so I used \"no\", which corresponds to the \"no direct address\" option."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the custody dispute over the child at the station. Secondary threads are Shivnayak's memory of his own dead child, Sona's nomadic tola and the train she must catch, and Rama's new domestic job. These are supporting threads that inform the central conflict rather than multiple substantial interwoven arcs or an ensemble structure, so 'one_or_two_minor_subplots' fits best."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Rama is treated with both sympathy and accountability. She abandoned the infant in desperation, admits she is a 'sinner,' yet insists she is still a mother, and her remorse is presented alongside the harm she caused. Sona's kindness is complicated by her taking the child. The narrative does not heroize Rama, cast her as a villain, or frame her act as a single tragic flaw. It holds her guilt and her claim in tension, which matches a morally mixed stance."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main action unfolds in a continuous present-tense scene at the station, with events moving forward in order. Disruptions are limited to a few embedded analepses delivered through dialogue (Ramaa's account of the abandonment, Sona's account of finding the child) and Shivanayak's brief memory of his own dead child. These are clearly signposted and do not scramble the sequence, so the narrative jumps are infrequent and mild rather than sharp, which places the rating at the low end of the scale."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensations and figurative images rather than labels or bare action. Examples include 'ಉಸಿರು ಮುರಿದುಹೋಯಿತು' (breath broke), 'ಕಣ್ಣು ತಕ್ಷಣ ತುಂಬಿತು' (eyes filled), 'ತುಟಿಗಳು ನಡುಗಿದುವು' (lips trembled), 'ಮುಖ ಕಲ್ಲಿನಂತೆ ಗಟ್ಟಿಯಾಯಿತು... ಮಣ್ಣಿನಂತೆ ಕುಸಿದುಬಿಟ್ಟಿತು' (face hardened like stone, then crumbled like earth), 'ಸತ್ಯ ಕತ್ತಿಯಂತೆ ತಾಗಿತ್ತು' (truth struck like a sword), and 'ಹೃದಯ ಕದಡಿತು' (heart was stirred). Explicit labels such as 'ಕೋಪ' and 'ಭಯ' appear only occasionally, and behavioral cues alone or deliberate ambiguity are not the dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

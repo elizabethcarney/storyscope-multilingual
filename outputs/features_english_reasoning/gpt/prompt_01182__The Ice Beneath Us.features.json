@@ -1,0 +1,67 @@
+{
+  "story_title": "The Ice Beneath Us",
+  "prompt_id": 1182,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator recounts events to an unspecified audience but never explicitly addresses 'the reader' or an audience directly with second-person appeals or asides."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear explicit allusions to outside texts, myths, brands, or major cultural artifacts. References are largely generic and local (priests, Montana, courthouse, hardware store), so the style does not rely on external allusive texture."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial direct quoted speech across many scenes, especially between Nate and Claude, but narration, description, reflection, and retrospective exposition clearly occupy at least as much space. Dialogue is prominent without dominating the text."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—fear, anger, guilt, regret, panic, hatred, misery, and softened recognition—rather than relying mainly on implication alone. While there are also bodily and behavioral cues, explicit labeling is the most common mode."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the return to Bent Iron Lake and the unraveling of guilt over Jimbo’s death. Secondary material exists—Claude’s growing paranoia about the crow, the immediate survival crisis with the shifting lake/cabin/blizzard, and Nate’s later confession—but these function as limited supporting arcs rather than a broad ensemble or many interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative centers Nate sympathetically, but ultimately judges him through guilt, cowardice, complicity, and delayed confession. He is not framed as heroic; his moral failure helps drive the tragedy, even though the story allows remorse and self-awareness."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narration repeatedly shifts between the present trip to Bent Iron Lake, the prior year’s fatal incident, the year after Jimbo vanished, and the later aftermath/confession. These temporal jumps are substantial and frequent enough to disrupt simple chronology, though the transitions remain intelligible rather than maximally fragmented."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits Bent Iron Lake and its immediate sublocations (road in, cabin, shore, lake surface), but it also meaningfully includes the nearby road/ditch where Claude dies and the later town/courthouse/sheriff contexts in the aftermath. This is more than a single primary location, but not many locales across a broad region."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

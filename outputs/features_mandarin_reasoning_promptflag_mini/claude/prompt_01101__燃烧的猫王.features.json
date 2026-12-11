@@ -1,0 +1,96 @@
+{
+  "story_title": "燃烧的猫王",
+  "prompt_id": 1101,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story is dominated by narration and reflective exposition, but it contains many sustained dialogue scenes between the narrator and Lin Di, with quoted speech recurring throughout multiple sections. Dialogue is frequent enough to be a major structural element, though it does not outweigh the narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story told from the viewpoint of an unnamed narrator, but it does not specify how much dialogue there should be. Frequent dialogue is a stylistic choice in the story rather than something directly imposed by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is retrospective and self-reflective, but it does not directly address the reader or audience with second-person appeals. The closest moments are general statements about memory and meaning, not direct reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story from an unnamed narrator's perspective, but it does not call for direct address to the reader. So the absence of fourth-wall breaking is not specifically prompted, only compatible with the requested POV."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of recurring physical places: the narrator’s home on Maple Leaf Road, Lin Di’s house at 17, the abandoned nursery, and the nearby park/route between them. These are more than one single location, but the narrative does not expand into many distinct regions or international settings.",
+      "prompt_driven": true,
+      "prompt_basis": "住在安静郊区\n隔壁林迪\n在废弃的苗圃里点燃一个猫王稻草人",
+      "prompt_reasoning": "The prompt specifies the main settings: the narrator lives in a quiet suburb, Lindy lives next door, and the ritual happens in an abandoned nursery. That supports a small set of recurring locales, even if the exact count of two to four places is still a story-level choice."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit external references—old Hollywood figures and concepts, Elvis Presley, Graceland, a sun recording studio, and folk/anthropological references—but these allusions remain part of the narrative atmosphere rather than dominating it. The texture is allusive, yet the story is still driven primarily by character, memory, and metaphor rather than by external reference density.",
+      "prompt_driven": true,
+      "prompt_basis": "痴迷于旧好莱坞、冷僻知识，以及通过“燃烧”来获得救赎这一概念的女孩\n在废弃的苗圃里点燃一个猫王稻草人",
+      "prompt_reasoning": "The prompt explicitly asks for Lindy's obsessions with old Hollywood and the concept of redemption through burning, and it names Elvis Presley and the burning straw effigy event. Those required references make a moderate density of allusion directly prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narrator and Lindy’s emotions are often stated directly with labels such as 'fear,' 'sadness,' 'guilt,' 'gratitude,' and 'loneliness,' rather than relying mainly on metaphor or purely behavioral description.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires the story to explore the narrator's infatuation, Lindy's worldview, their emotional aftermath, and the narrator's struggle with memory and shock. However, it does not require emotions to be expressed mainly through explicit labels rather than metaphor or action, so that stylistic mode is not directly mandated."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on the narrator’s relationship with Lindy and the burning ritual. There are only a couple of secondary threads, mainly the mystery of Lindy’s mother’s death and the narrator’s reflective adult framing, but they do not develop into fully separate interwoven plotlines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers the story on the narrator's fixation on Lindy, their ritual act, and the aftermath, but it does not require separate secondary arcs. Any minor subplot density is therefore a writerly elaboration beyond the prompt itself."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully endorses nor condemns the protagonist. He is sympathetic and emotionally vulnerable, but also complicit in a disturbing, possibly harmful ritual and in passively enabling Lindy’s fixation. The ending remains reflective and uncertain rather than clearly heroic or tragically judgmental.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for the lasting emotional aftermath of a horrifying, meaningless act and the narrator's struggle with it, but it does not dictate a moral stance toward the narrator. An ambivalent evaluation is a consequence of the story's handling, not a direct prompt requirement."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative frequently disrupts straightforward chronology through extended retrospection, framing present reflection around a past summer, then repeatedly jumping to later years, the final departure, university, and much later adulthood. These shifts are sharp and recurring, though the story remains anchored by one main flashback line rather than constant fragmentation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not explicitly require a heavily non-linear chronology. It asks for a story from the narrator's perspective with emotional aftermath and memory, which may encourage retrospection, but the frequency and sharpness of the time jumps are still a structural choice by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 2
+    }
+  }
+}

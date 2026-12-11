@@ -1,0 +1,67 @@
+{
+  "story_title": "The Education of a Witch",
+  "prompt_id": 1057,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct locales: Lizzy's bedroom (the dominant setting), the kitchen and sofa, nursery school (cloakroom, art corner, book corner, outdoor climbing-frame area), the grandmother's house forty minutes away, the hospital, the garden behind the shed, and the pavement outside nursery. These sites are all part of one English suburban or town region, with London mentioned only as a distant origin of the puppet. That is more than the two-to-four locales of option 2, but the story never leaves its home region, so option 4 does not fit."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted speech is substantial throughout, especially in the Mal conversations, the family exchanges in Part Six, and the Mrs. Dickens scenes. However, many sections are largely interior reflection or descriptive narration, such as the opening room description, the Part Three displacement passage, and the Part Five butterfly and clouds sequence. Dialogue is neither rare nor dominant, so the balanced option fits better than the 'frequent with narrative linking' option."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit cultural references: the Maleficent puppet, a named Disney villain and a central object in the plot; Marmite; the surname Mrs. Dickens, which may nod to Dickens; and the unicorn backpack. Together these make more than one or two minor allusions. However, they are scattered and not dominant. Most of the prose relies on invented images and domestic detail rather than external texts, myths, or brands, so the texture is not densely allusive."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven mainly by Lizzy's displacement by Rosemary and her developing power. Several secondary threads run alongside it: the strained parental attention and the Saturday pancake routine, the conflict with Mrs. Dickens and Marcus at nursery school, and the father's late reconciliation. These are real but subordinate, with no independent arcs that interweave substantially with the main plot, so they fit 'one or two minor subplots' better than a multiple-interwoven or ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Lizzy is sympathetically rendered, and the narrative shows her hurt and need for attention. Yet she deliberately uses her power to harm Rosemary, and the story frames this as a moral failure she must repair. Her redemption through the healing gesture and the father's approving conversation is affirming, but the text stresses that power without kindness is damage and that the power's nature remains uncertain. The stance is therefore neither straightforwardly heroic nor a clear tragic flaw, and it is not subversive or antiheroic. It holds her accountable while still endorsing her growth, which matches a morally mixed evaluation."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person close throughout and never turns to a 'you' who is the reader. The second-person 'you' appears only in generalized free indirect speech ('you say things you want to be true') or in dialogue between characters (Mal to Lizzy, Lizzy to her mother). No character addresses an audience as such, and there is no framing or breaking of the fourth wall. The story is a self-contained diegetic world, so the 'no direct address' value fits. The instruction's binary rule says 'yes' or 'no', but the feature's own value list defines 'no direct address' as the negative option, so I used that."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in linear chronological order, progressing day by day from Rosemary's arrival through the displacement, the nursery incident, the Saturday argument, the experiment, and the Thursday climax to that night. The main deviations are mild: Part One opens with a retrospective backdrop ('Before Rosemary'), Part Three offers summary compression ('gradually and then all at once'), and recurring references to pre-Rosemary Saturdays and days are brief analepses that do not disorient the reader. The ending's coda returns briefly to the butterfly, but it stays in the same night. The temporal jumps are gentle and clearly signposted, so the score sits at the low-disruption end of the scale without reaching 1, since the opening frame and summary passages are noticeable."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often rendered through bodily sensation and figurative language: territoriality is 'a hand closing around something small and warm' in the chest, Lizzy's 'heart was doing something large and irregular', the 'complicated dark feeling' is held 'like something that might break or might burn', and fury is 'a coat' she wears. Explicit labels appear too ('she felt terrible', 'peace', 'cold fury', 'sad'), and behavioral cues such as withdrawing to her room or hugging her knees are common, but the story's signature mode is the embodied metaphor. Emotions are not consistently ambiguous or suppressed; they are named or felt openly, if figuratively."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

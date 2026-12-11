@@ -1,0 +1,67 @@
+{
+  "story_title": "公开听证会",
+  "prompt_id": 1223,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across several countries and regions: the Senate hearing room in Washington, the Nevada ranch in Elko County, a Reno university flashback, a federal facility in Virginia, a Bangalore rooftop workshop, and a Geneva summit. Its global consequences are shown through Moscow, Beijing, London, Tel Aviv, Islamabad, Central America, Brazil, Germany, and the Philippines. This goes well beyond a single locale or a handful of nearby places within one region, so the best fit is multi-regional or international, not 2 or 3."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story names real institutions and places (the Pentagon, NSA, FBI, Kremlin, Geneva, Nevada, Bangalore) and mentions the invention of the internet, but these work mainly as setting and realism rather than as allusions to external texts, myths, or cultural artifacts. Its only near-allusion is the faint echo of a historical figure-like exchange and the proverb-like 'stone in still water' image. Since these references are sparse, minor, and not shaping the passage, 'one_or_two_minor_allusions' fits better than 'several_allusions_but_not_dominant' or higher."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never addresses a reader as a reader. Caster addresses the senators in their diegetic role as committee members ('参议员先生', '你们'), not the reader or audience as such. The closing italic coda uses a generic '你' ('取决于你问谁'), which is rhetorical rather than a direct appeal to the reader, so 'yes' and 'direct address present' fit less well."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several parallel threads: Karst's personal history and family, the Senate hearing and its aftermath, the Pentagon, NSA, and Moscow/Beijing/London responses, Rajesh Mehta's independent verification and the copycat verifications, the Central American official's resignation, and the Geneva summit. These interweave around the central device and form an ensemble of reactions. They are often brief vignettes rather than fully developed arcs, which keeps this from being a stronger fit, but 'one_or_two_minor_subplots' understates how many threads there are."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither canonizes nor condemns Karst. He is sympathetically drawn, a humble rancher with a principled rationale rooted in Perera's warning about concentrated power. But the text keeps his act uncertain and costly: he admits he may have caused future deaths, calls himself 'a fool,' and the ending states the world is 'changed shape' and that whether it is better 'depends who you ask.' Because the story holds his moral standing open rather than affirming him as a hero, 'affirmative_heroic' is too strong."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is consistently present throughout the story, not rare. Sections one through three are built largely on the hearing exchanges, and quoted exchanges recur in the Linda kitchen and porch scenes, the interrogation, and the reporter interview. However, sections four and five and much of section six are summary-style exposition with little or no quoted speech, so narration dominates those stretches. That places the overall balance between option 2 (dialogue rare) and option 4 (dialogue frequent with narrative linking), with option 3 the closest fit."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological within the hearing scene, but it has several clear, signposted jumps: the prolepsis 'later many people described that moment' in Section 1, the 22-year backstory told in one block, the 47-second silence timed afterward, the flash-forward 'news spread in twenty minutes,' the nine-month skip before Cardus returns home, the Geneva winter summit, and the years-later interview with a coda. These jumps are frequent and sometimes large, but they are orderly and never disorient the reader, so the disruption is moderate rather than sharp or fragmented."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is most often rendered through bodily detail and figurative language. Tibert's legs trembling, Cast's hands described as 'two weathered maps,' the stillness 'like a stone sinking,' and the room 'holding its breath' all convey feeling through the body and metaphor. The story also uses behavioral cues (rubbing eyes, pushing papers aside, Linda's silent embrace), and it names some emotions outright ('平静的悲伤', '解脱'). But the physical-sensory and metaphorical register is the most consistent mode, so behavior-only, explicit labels, and suppression are less dominant."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ಇದಕ್ಕೆ ಯಾವುದೇ ಶೀರ್ಷಿಕೆ ಇಲ್ಲ",
+  "prompt_id": 1078,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is introspective and self-addressed internally, but it does not directly speak to the reader/audience with second-person address such as 'you' in a direct, rhetorical way."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated interior monologue and descriptive reflection, with only occasional direct quoted speech (e.g., the mother’s message, the manager’s line, the large man’s phone call). Dialogue appears, but it is sparse compared with the extensive narration."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains virtually no explicit allusions to external texts, myths, history, brands, or recognizable cultural artifacts. Its references are internal and experiential rather than allusive."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully moves across a bus stop, the bus interior, the street outside the protagonist's home, and the protagonist's home itself. These are a small number of distinct locales, not just one, but also not many or spread across regions."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story mostly conveys emotions through small actions and physical behavior—e.g., tired posture, yawning, silence, looking out the window, sending a heart emoji—rather than direct emotional labels. There are some explicit feelings named, but the dominant mode is observed behavior."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single internal journey on one bus ride home, with only a few light secondary threads: the woman across the aisle, the man beside him, and the call/text with his mother. These function as thematic echoes rather than fully developed subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not frame the protagonist as purely heroic or flawed; instead it presents him as exhausted, isolated, and self-aware, with a subdued but compassionate interior life. The ending is gently affirmative, yet the overall stance remains mixed and reflective rather than strongly judgmental or celebratory."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear within one bus ride and one night, but it repeatedly interrupts that present-time flow with reflections, backstory, and abstract time-shifts (e.g., memories of earlier workday events, thoughts about the past self, and imagined future/return scenarios). These jumps are noticeable and recurring, though not highly fragmented or nonchronological enough for the maximum value."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

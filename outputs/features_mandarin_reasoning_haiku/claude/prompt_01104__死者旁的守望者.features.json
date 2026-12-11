@@ -1,0 +1,67 @@
+{
+  "story_title": "死者旁的守望者",
+  "prompt_id": 1104,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in short, scattered exchanges: the opening negotiation with Marco, a few lines in Section Six, and the closing exchanges with Marco and the unseen voice. Most of the text is interior monologue, sensory description, and external narration, so dialogue is clearly rare. It is not almost absent, though, since the exchanges are present and carry plot information, which rules out option 1. Option 3 overstates the dialogue share."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in close third person on Jared and never turns to the reader. Every second-person 'you' belongs to a character speaking to another character: Marco's dialogue ('你不需要知道', '相信我，你不会的') and the unnamed voice behind the door. Jared's internal self-addresses ('贾雷特，你……', '好，贾雷特') are self-directed, not addressed to an audience. The story keeps a closed fictional frame with no address to the reader or audience as such."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly all of the story takes place in one dilapidated Victorian house in San Francisco's Sunset district, and most of that in a single locked upstairs room. The street, the foyer, and the parking lot appear only briefly at the opening and closing frame, so the story meaningfully inhabits one primary location rather than several distinct locales."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story draws on almost no explicit external texts, myths, history, brands, or cultural artifacts. Its San Francisco and Victorian-house setting is scene-building rather than allusion, and its references (forensic physiology, evolutionary psychology, the drowning-man-and-flotsam image) are generic or universal. Nothing clearly points to a specific external source, so 'no_clear_allusions' fits better than 'one_or_two_minor_allusions'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is the all-night vigil, the corpse, and the hidden briefcase. Secondary threads exist but stay peripheral: the debt owed to Blair, the house's rumored past and vanished owner, and the unseen 'they' behind Marco. None of these is developed into a full arc that interweaves with the main plot, so 'multiple_interwoven_subplots' overstates them, and 'no_significant_subplots' understates the sketched debt and house history."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Jared is arrogant and greedy at the start, and he survives by sheer will. His pride and rationalizing are criticized: the closing line says reason is merely fear 'domesticated.' Yet he is not punished tragically, nor is he cast as a heroic figure. He wins the money and is left complicit in unknown costs, so the narrative judges him morally mixed rather than affirming or condemning him outright."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in chronological order, from the signing of the bet through the night in the room to dawn. The narrative stays inside the protagonist's continuous experience, and the time-skips are minor: the jump from the sealed room to the 'tail' scene at dawn is a simple elision, and the brief backstory about the house and the father's funeral is a small, localized flashback. Nothing sharply disrupts chronological flow, so the rating sits at the low end of the scale rather than at 1, since the brief retrospective material and the cut to the morning scene give it a slight temporal irregularity."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Jared's fear and tension are conveyed mainly through bodily sensations and figurative comparisons. His heart seems to try to escape his chest, his stomach cramps, his knees tremble, a chill crosses his neck, and his nails dig into his palms. Metaphors such as the darkness being 'like a huge invisible animal' and clutching a 'piece of driftwood' like a drowning man carry the emotion. The story does name feelings occasionally ('害怕', '恐慌'), but explicit labels are a minority of the emotional rendering. Behavioral cues are present but usually paired with bodily or figurative description, and the emotions are not ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

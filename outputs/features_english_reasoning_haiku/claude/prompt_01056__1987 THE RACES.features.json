@@ -1,0 +1,67 @@
+{
+  "story_title": "1987, THE RACES",
+  "prompt_id": 1056,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears throughout the story, especially in the exchanges with Dad, Therese, and Andru at the track and in the car. However, long interior passages, descriptive set pieces, and retrospective reflection make up a substantial share of the text. Dialogue is neither rare (option 2) nor dominant (options 4 and 5), and the narration is not so dominant that dialogue is nearly absent (option 1). The mix is closest to balanced, with narration carrying somewhat more of the text."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: brands (Old Spice, Buick, Coke), the Razorbacks, the scripture comparison for racing forms, the New York and Paris modeling reference, and the band-like name 'Tangerine Dream.' It also uses real local places (Oaklawn Park, Central Avenue, Malvern Avenue, Lake Hamilton, Texarkana). These references add regional and cultural texture, but the passage relies mainly on its own images and interiority rather than allusion, so the density is not high enough to shape the passage as a whole or reach level 4 or 5."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is anchored at Oaklawn Park, with the grandstand, rail, concession area, produce stand, and parking lot all forming sub-areas of that one racetrack. The Buick ride through Hot Springs, Lake Hamilton, and the road home forms a second meaningful locale. Little Rock (the mother) and Texarkana (the grandfather's farm) are mentioned but not inhabited. Because the story moves between a racetrack and the car on the road home, rather than across many distinct places in one region, two to four locales fits better than a single location or a many-locale regional setting."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly structured around one afternoon at the track. Secondary threads, including the persimmon memory and grief over the grandfather, the unnamed man watching Therese, the parents' divorce, and Therese's own unexplained 'what came next,' recur and support the main father-son story. They are minor and do not form an ensemble of interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "David Calloway is portrayed with both affection and judgment. He is a self-deceiving gambler who performs charm, tries to impress Therese, and loses steadily, yet the narrator also shows his grief, his loneliness, and a moment of genuine tenderness. The ending neither condemns nor redeems him outright. Andru's own choices, such as dropping the program and speaking hard truths, are similarly complicated, which supports a morally mixed evaluation rather than heroic, tragic-flaw, or subversive readings."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Neither the narration nor any character addresses the reader or an audience as such. Andru's retrospective first-person voice speaks to himself or the story's events ('I'll say that,' 'I kept it carefully'), and generic 'you' constructions ('the way you might understand that a building is tall,' 'the way you hold a thing') are general observations, not direct appeals to a reader. No 'dear reader,' no second-person framing of the audience, and no character speaks to the reader. The feature's listed value 'no direct address' corresponds to this 'no' under the binary format rule."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative runs almost entirely in chronological order within a single April day at Oaklawn Park. Its temporal disruptions are few and gentle: brief recollections of the February meeting with Therese, a passing memory of Dad's father eating persimmons, and a forward glance to October at the end. These are embedded smoothly in the present action rather than sharply displacing it, so the flow is only lightly disrupted. Values 3 to 5 would require frequent or abrupt jumps, which the story does not use."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily sensation and figurative language rather than labels or pure action. Examples include 'something loosening in my chest,' 'a muscle releasing,' 'his jaw set,' 'the way water wears away at something,' and the sunset and persimmon imagery. Explicit labels such as 'grief,' 'love,' and 'pity' appear only occasionally. Behavioral cues like hands at ten and two and the patted shoulder are frequent but usually paired with interior or bodily description. The story is not consistently ambiguous, since the narrator often names what it feels, even when it hedges."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

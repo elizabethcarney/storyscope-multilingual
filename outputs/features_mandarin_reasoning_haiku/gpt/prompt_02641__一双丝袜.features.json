@@ -1,0 +1,67 @@
+{
+  "story_title": "一双丝袜",
+  "prompt_id": 2641,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales, including her home by the window, the street, a large department store, a women's restroom, a flower kiosk, a high-end restaurant, a theater, and a tram. These are too numerous for the 2-to-4 option, but they all sit within one city on a single day, which rules out multi-regional or multiworld options."
+    },
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story contains only three brief quoted utterances: 'Zhège duōshao qián?' (How much is this?), the clerk's reply 'Yī měiyuán jiǔshíbā fēn, fūrén' (One dollar ninety-eight cents, madam), and 'Wǒ yào zhè shuāng' (I'll take this pair). Everything else is interior reflection, description of city scenes, the restaurant, the theatre, and the tram, along with Mrs. Sommers's thoughts and feelings. Dialogue is essentially absent, so the text is overwhelmingly narrative and descriptive rather than dialogue-driven."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and stays inside Mrs. Sommers's perception throughout. It never uses second-person address, rhetorical questions to a reader, or phrases like 'dear reader' or 'you may imagine.' The only 'you' appears in the shopkeeper's courteous 'madam,' which is dialogue within the fiction, not an address to the audience."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no explicit allusions to named external texts, myths, historical events, brands, or specific cultural works. Its references are generic: silk stockings, a magazine, a theater, a tram, violets, and a high-end restaurant. Its figurative language is drawn from everyday domestic and sensory life (a machine's hum, a metal coin, a spell-like metaphor) rather than from outside literary or historical sources. Because there are no clear allusions at all, the lowest value fits better than a minor-allusion rating."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single thread: Mrs. Sommers's one day with fifteen dollars. Her shopping, lunch, and theatre visit are episodes of one arc, with no secondary plotlines or ensemble arcs interweaving with it."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator sympathizes with Mrs. Sommers's long-suppressed desire for beauty and pleasure and never condemns her indulgence outright. The text also calls the day 'short and dangerous luxury' and ends with her knowing she must return to her children and her labor. That combination of sympathy and qualification fits a morally mixed stance better than heroic celebration, a tragic-flaw critique, or an antiheroic subversion."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Mrs. Sommers's emotions are mostly rendered through bodily sensation and figurative language rather than labels. The fifteen dollars feel like warm metal that makes her palm tingle, the silk stockings feel cool and smooth against her fingers, and wine brings a faint dizziness. Her heart pounds at the restaurant door, her hand stays steady, and a longing rises like a sigh caught in her throat. Explicit labels do appear occasionally (\"惊住了\", \"愉悦\", \"幸福\"), and some behavioral cues occur, but the dominant mode is embodied sensation and metaphor, so the alternatives fit less well."
+    },
+    "TMP_ORD_010": {
+      "value": 1,
+      "reasoning": "The story moves almost entirely in linear chronological order, following Mrs. Sommers from morning shopping through lunch, the theatre, and the evening tram ride. The only temporal departures are brief, non-disruptive memory evocations, such as the 'years ago' image of her younger self and the sense of 'returning to an earlier time' in the theatre. These are a few sentences within a continuous present-tense flow and do not reorder events or break the sequence. A higher score would require frequent or sharp analepses, prolepses, or fragmented sequencing, which the text lacks."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

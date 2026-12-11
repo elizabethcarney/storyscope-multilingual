@@ -113,6 +113,34 @@ def get_provider(
             api_key=api_key,
             **{**stage_config, **overrides},
         )
+    elif pname == "openrouter":
+        from storyscope.providers.openai_provider import OpenAIProvider
+
+        api_key = os.environ.get(provider_config.get("api_key_env", "OPEN_ROUTER_KEY"), "")
+        if not api_key:
+            raise ValueError("OPEN_ROUTER_KEY not set. Add it to .env.")
+        return OpenAIProvider(
+            model=mname,
+            max_tokens=max_tokens,
+            api_key=api_key,
+            base_url=provider_config.get("base_url", "https://openrouter.ai/api/v1"),
+            **{**stage_config, **overrides},
+        )
+    elif pname == "deepseek":
+        # DeepSeek served behind an OpenAI-compatible endpoint (see scripts/modal_deepseek.py)
+        from storyscope.providers.openai_provider import OpenAIProvider
+
+        base_url = os.environ.get(provider_config.get("base_url_env", "DEEPSEEK_BASE_URL"), "")
+        if not base_url:
+            raise ValueError("DEEPSEEK_BASE_URL not set. Deploy scripts/modal_deepseek.py and put its URL (ending in /v1) in .env.")
+        api_key = os.environ.get(provider_config.get("api_key_env", "DEEPSEEK_API_KEY"), "")
+        return OpenAIProvider(
+            model=mname,
+            max_tokens=max_tokens,
+            api_key=api_key,
+            base_url=base_url,
+            **{**stage_config, **overrides},
+        )
     elif pname == "vertex":
         from storyscope.providers.vertex_provider import VertexProvider
 
@@ -133,4 +161,4 @@ def get_provider(
             **{**stage_config, **overrides},
         )
     else:
-        raise ValueError(f"Unknown provider: {pname}. Use: openai, anthropic, vertex, huggingface")
+        raise ValueError(f"Unknown provider: {pname}. Use: openai, anthropic, openrouter, deepseek, vertex, huggingface")

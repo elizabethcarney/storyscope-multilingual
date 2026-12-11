@@ -1,0 +1,67 @@
+{
+  "story_title": "Amateurs",
+  "prompt_id": 1123,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial narrative exposition and scene-setting, but dialogue appears regularly throughout key scenes and often drives the emotional and plot developments. Quoted speech is frequent, though it does not dominate over narration."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small cluster of Prague locations: the Letňany warehouse, Kaufland parking lot, Horní Počernice decoy warehouse, Wenceslas Square restaurant, and briefly an apartment balcony. These are multiple locales, but all within one city/region rather than spanning many regions or countries."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or an audience with 'you' in an interpellating way; any second-person usage is within dialogue or reported speech, not narrator-to-reader address."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few mild external references, such as the Czech crime novel title, Kaufland, and a specific police/organizational context, but it does not rely heavily on allusion. These references support realism more than an allusive texture."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one main undercover-operation plot, with a small number of secondary arcs: the growing romantic relationship between Huk and Suong, and the decoy-warehouse/police-operation complication. These interweave with the central plot but do not form multiple independent ensemble threads."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Huk sympathetically but does not present him as purely heroic: he lies for his job, manipulates Suong, and withholds the truth, while Suong is both a criminal-adjacent insider and an informant with understandable motives. The ending is humane and hopeful, but morally nuanced rather than fully affirmative or clearly critical."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story repeatedly names emotions directly (e.g., 'shock,' 'calculation,' 'cold clarity,' 'patient skepticism,' 'focused attention'), rather than relying mainly on body sensations or only on actions."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly chronological, but it includes several noticeable time shifts: a backstory introduction, a five-week discovery, an earlier three-month planning period, a mid-story acceleration to Friday, and an epilogue that jumps ahead weeks and then months. These shifts are frequent enough to disrupt linear flow, though not so extreme or constant as to make the story highly fragmented."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

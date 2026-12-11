@@ -1,0 +1,96 @@
+{
+  "story_title": "Kilroy Was Here",
+  "prompt_id": 1079,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many extended narration passages, but dialogue appears regularly and meaningfully throughout, especially during the ward scenes and climactic confrontation. Quoted speech is frequent, though not dominant enough to outweigh the narrative exposition and description.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story centered on the unnamed narrator and his fellow veterans confronting darkness together, which strongly invites recurring conversation among characters. However, it does not explicitly require a dialogue-heavy style or any particular dialogue-to-narration balance, so the assigned frequency is a writing choice rather than a direct prompt requirement."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration occasionally uses a generalized, rhetorical 'you' ('You may think...', 'if you should ever visit...'), but it does not directly address a specific reader or audience as a present interlocutor in a conversational way. It remains primarily narrative and reflective rather than directly apostrophic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies an unnamed narrator in a short story but does not ask for direct reader address or fourth-wall breaking. Any 'you' usage would be optional and stylistic, not mandated by the setup."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story mainly takes place within one VA hospital complex and its connected grounds, but meaningfully moves among several distinct locales inside that region: Ward C, the day room, nurses’ station, hallway, solarium exit, radiology junction, service elevator area, chapel basement references, archive/supply closet, and especially the old park outside. It is not multi-regional or international.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly anchors the story in a VA hospital geriatric ward and mentions the forgotten Victorian park, which supports multiple locales within one setting cluster. Still, the exact spread of places inside the hospital complex is not explicitly listed, so the precise scope value is not directly dictated by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely original and self-contained, with only a few light references to cultural/historical elements like the V.A., Korea, Normandy, and institutional history. These are embedded in the setting rather than used as explicit external allusions shaping the prose, so the density is low.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes a few historical and institutional markers like the VA hospital, veterans, Nurse Johnson, and the Victorian park, but it does not require dense external allusion. The low allusion density is therefore not a direct consequence of the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently states emotions directly through labels like 'fear,' 'terror,' 'relief,' 'grief,' and 'shame,' rather than leaving them mainly implicit or relying only on bodily signs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for grim humor, a confrontation with darkness, and a defense of spirits and memory, but it does not specify how emotions should be conveyed. Whether emotions are stated directly or shown indirectly is a stylistic choice beyond the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story’s main supernatural conflict is interwoven with several secondary arcs: the hospital’s history, the old park restoration, the group’s collective resistance, Harvey’s personal arc, Burnside’s role, and the broader institutional memory theme. These are not merely incidental; they develop in parallel and converge in the resolution.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt supplies several story elements beyond the central conflict: Corporal Harvey, Burnside, the hospital's ghosts, Nurse Johnson, and the forgotten Victorian park. These can readily generate multiple arcs or subplots, but the prompt does not expressly require interwoven subplot structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Although the protagonist group is morally mixed and battered by age, the narrative ultimately affirms Harvey and the ward’s collective resistance as courageous and right. The story’s final stance is celebratory toward their fight against forgetting, framing their actions as heroic and worthy of remembrance.",
+      "prompt_driven": true,
+      "prompt_basis": "The narrator and his fellow aging veterans, including the boisterous Burnside, must leverage their unique connection to the hospital's ghosts and their own grim humor to make a final stand. The goal is to protect not just their own remaining lives, but the very memory and spirit of history itself",
+      "prompt_reasoning": "The prompt frames the narrator and the aging veterans as defenders who must make a final stand to protect lives and memory, which strongly points toward an affirmative heroic stance toward them. The moral evaluation is thus directly supported by the prompt's protective, resistance-oriented setup."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across time through analepsis and layered historical recollection: it moves from the present Tuesday night to prior nights, 1969, earlier wars, the hospital’s Victorian origins, and then forward into later aftermaths and recurring annual rites. These shifts are frequent, explicit, and often abrupt, clearly disrupting linear chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for non-linear chronology, flashbacks, or temporal layering. Frequent jumps across wars, hospital history, and aftermath are an authorial structural choice rather than something explicitly required by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

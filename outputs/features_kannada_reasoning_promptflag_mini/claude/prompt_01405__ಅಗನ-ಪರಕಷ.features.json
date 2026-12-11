@@ -1,0 +1,96 @@
+{
+  "story_title": "ಅಗ್ನಿ-ಪರೀಕ್ಷೆ",
+  "prompt_id": 1405,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains frequent quoted speech and back-and-forth exchanges among the characters, but these are still framed by substantial narration and descriptive setup, so dialogue is frequent rather than dominant.",
+      "prompt_driven": true,
+      "prompt_basis": "ಅಂಕಲ್ ರಿಮಸ್ ಬಗ್ಗೆ ಒಂದು ಚಿಕ್ಕ ಕಥೆ ಬರೆಯಿರಿ, ಅದರಲ್ಲಿ ಅವರು ಚಿಕ್ಕ ಹುಡುಗನಿಗೆ, ಆಂಟ್ ಟೆಂಪಿಗೆ, ಮತ್ತು ಡ್ಯಾಡಿ ಜ್ಯಾಕ್‌ಗೆ ಬ್ರರ್ ರ್ಯಾಬಿಟ್‌ನ ಹೊಸ ಕಥೆಯನ್ನು ಹೇಳಲು ಸಿದ್ಧರಾಗುತ್ತಾರೆ.",
+      "prompt_reasoning": "The prompt requires a short story in a storytelling scene, with Uncle Remus telling a new Br'er Rabbit story to the boy, Aunt Tempy, and Daddy Jack. That setup strongly encourages substantial quoted speech and back-and-forth dialogue, so the frequent dialogue is mainly prompt-driven."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration and characters speak to each other, but there is no direct address to the external reader/audience as such.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the characters and the storytelling situation, but it does not ask for narration that addresses the reader directly. So the absence of fourth-wall breaking is not something the prompt specifically requires."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage mainly relies on the Uncle Remus/br'er rabbit tradition as a single clear cultural-literary reference, with a few related folkloric allusions, but it is not densely packed with external references.",
+      "prompt_driven": true,
+      "prompt_basis": "ಅಂಕಲ್ ರಿಮಸ್ ಬಗ್ಗೆ ಒಂದು ಚಿಕ್ಕ ಕಥೆ ಬರೆಯಿರಿ, ಅದರಲ್ಲಿ ಅವರು ಚಿಕ್ಕ ಹುಡುಗನಿಗೆ, ಆಂಟ್ ಟೆಂಪಿಗೆ, ಮತ್ತು ಡ್ಯಾಡಿ ಜ್ಯಾಕ್‌ಗೆ ಬ್ರರ್ ರ್ಯಾಬಿಟ್‌ನ ಹೊಸ ಕಥೆಯನ್ನು ಹೇಳಲು ಸಿದ್ಧರಾಗುತ್ತಾರೆ.",
+      "prompt_reasoning": "The prompt explicitly asks for Uncle Remus and Br'er Rabbit, which are the central folkloric/literary references in the story. That makes the story's allusive texture directly prompt-based, though not necessarily dense beyond that."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is mainly confined to Uncle Remus’s cabin front yard/porch area, with the characters sitting in the yard and the tale being told there. The inner Brer Rabbit story is narrated as a story-within-a-story rather than a separately inhabited primary locale, so the narrative meaningfully centers on one physical setting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives the storytelling scene and implies a single setting where Uncle Remus is preparing to tell the tale, but it does not specify a cabin porch or any particular locale. A one-location structure is therefore more a writerly choice than a direct prompt requirement."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has one main arc about the misunderstanding between the characters, with a secondary embedded folktale about Br'er Rabbit, Fox, and Bear. That secondary tale supports the main theme but does not develop into multiple independent subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "ಅಂಕಲ್ ರಿಮಸ್ ಬಗ್ಗೆ ಒಂದು ಚಿಕ್ಕ ಕಥೆ ಬರೆಯಿರಿ, ಅದರಲ್ಲಿ ಅವರು ಚಿಕ್ಕ ಹುಡುಗನಿಗೆ, ಆಂಟ್ ಟೆಂಪಿಗೆ, ಮತ್ತು ಡ್ಯಾಡಿ ಜ್ಯಾಕ್‌ಗೆ ಬ್ರರ್ ರ್ಯಾಬಿಟ್‌ನ ಹೊಸ ಕಥೆಯನ್ನು ಹೇಳಲು ಸಿದ್ಧರಾಗುತ್ತಾರೆ.",
+      "prompt_reasoning": "The prompt requires one main frame story and one embedded new Br'er Rabbit story, which naturally yields at least a minor secondary arc. So the presence of one or two minor subplots is directly tied to the prompt's requested story-within-a-story form."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats the protagonist figure, especially Br'er Rabbit and the reflective speaker role he parallels, positively: cleverness, self-possession, and speaking one's own truth are affirmed. The ending resolves toward wisdom and reconciliation rather than condemnation, so the stance is supportive rather than critical or antiheroic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story that tests Uncle Remus's skill in giving wisdom while navigating conflict, but it does not require that the overall moral stance toward the protagonist be affirmative and heroic. That evaluative ending is a choice made in the story rather than something explicitly dictated."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters' emotions are mostly shown through actions, gestures, and dialogue cues (e.g., sighing, shifting, silence, tone, pipe handling) rather than direct emotion labels or heavy bodily metaphors. While a few explicit labels like 'angry' appear, the dominant mode is behavioral and action-based expression.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mentions a prior argument and that the story should subtly address or resolve the conflict, but it does not specify how emotions should be conveyed. Behavioral, action-based emotional expression is therefore not directly required by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story mostly unfolds chronologically, but it includes a clear shift to 'last night' conflict, then returns to the present evening and moves through the earlier event via embedded flashback narration. These time jumps are noticeable and occur more than once, though they do not create a heavily fragmented structure.",
+      "prompt_driven": true,
+      "prompt_basis": "ಹಿಂದಿನ ರಾತ್ರಿ ನಡೆದಿದ್ದ ದೀರ್ಘವಾದ ಚರ್ಚೆ, \"ಅಗ್ನಿ-ಪರೀಕ್ಷೆ\" ಮುಂತಾದ ಒಂದು ವಿವರದ ಸತ್ಯಾಸತ್ಯತೆ ಅಥವಾ ಒಂದು ಹಾಡಿನ ನಿಖರವಾದ ಪದಗಳ ಕುರಿತು, ಹೇಳಿಕೆಯನ್ನು ಸಂಕೀರ್ಣಗೊಳಿಸುವ ಒತ್ತಡವನ್ನು ಸೃಷ್ಟಿಸುತ್ತದೆ.",
+      "prompt_reasoning": "The prompt explicitly refers to a prior dispute from 'the previous night' and asks for a new story told in the present, which encourages a temporal shift from present storytelling to flashback conflict and back again. That makes the discontinuity directly prompt-based."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

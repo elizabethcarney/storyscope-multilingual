@@ -1,0 +1,96 @@
+{
+  "story_title": "The Education of a Witch",
+  "prompt_id": 1057,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small set of recurring places: the family house (especially kitchen, bedroom, living room, nursery), the nursery/daycare, and briefly the garden/front street. These are several distinct locales, but all within one domestic neighborhood rather than many regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "Lizzy, an untidy child who feels increasingly displaced after the birth of her baby sister, Rosemary. Follow Lizzy as she clings to her Maleficent puppet, finding solace and validation in the witch's \"kind\" voice and powerful image, especially as her parents and nursery school teacher, Mrs. Dickens, seem to dismiss her burgeoning magical identity.",
+      "prompt_reasoning": "The prompt specifies a domestic family story centered on Lizzy, her baby sister, her parents, and nursery school teacher Mrs. Dickens, which strongly implies a small cluster of home and school locations. It does not explicitly require the exact number of locales, but the setting scope is largely built into the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story contains substantial narration, description, and interior reflection, with quoted speech used regularly but not overwhelmingly. Dialogue appears in many scenes, yet it is clearly secondary to the first-person narrative exposition and introspection.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story in Lizzy's perspective and emphasizes internal experience, fantasy, and emotional development. It does not specify dialogue amount, so the narrative/dialogue balance is a writerly choice rather than directly prompted."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent and structurally important allusions to a recognizable cultural artifact, especially Maleficent and the fairy-tale register surrounding her. These references shape the story’s imagery and self-understanding, though they do not extend into a very dense web of many different external references.",
+      "prompt_driven": true,
+      "prompt_basis": "clinging to her Maleficent puppet, finding solace and validation in the witch's \"kind\" voice and powerful image",
+      "prompt_reasoning": "The prompt explicitly centers Maleficent and her witch-like image and voice, making a strong external cultural reference required. That directly supports a high allusion density."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and introspective, but it never directly addresses the reader or audience with second-person language such as 'you.'",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requests a story from Lizzy's perspective but does not ask for direct address to the reader. The absence of fourth-wall breaking is therefore not specifically driven by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative moves across time repeatedly and distinctly: it starts at Rosemary's homecoming, then jumps back months before Rosemary to the puppet's origin, then advances through weeks and later autumn/winter. These shifts are frequent enough to disrupt strict chronology, though the story still remains broadly linear rather than heavily fragmented or nonlinear.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires the story to trace a developmental arc around Rosemary's birth and Lizzy's growing powers, but it does not require time jumps or discontinuous chronology. The nonlinear structure is a choice beyond the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is driven by one main arc—Lizzy’s reaction to Rosemary’s arrival and her growing sense of power—with only a small number of secondary threads, mainly nursery conflicts and the parent-child dynamics.",
+      "prompt_driven": true,
+      "prompt_basis": "feel increasingly displaced after the birth of her baby sister, Rosemary. Follow Lizzy as she clings to her Maleficent puppet, finding solace and validation in the witch's \"kind\" voice and powerful image, especially as her parents and nursery school teacher, Mrs. Dickens, seem to dismiss her burgeoning magical identity. Explore the unsettling convergence of Lizzy's vivid fantasy world and her burgeoning, inexplicable powers, culminating in an act that suggests her wishful thinking might be manifesting in reality.",
+      "prompt_reasoning": "The prompt lays out one main arc: Lizzy's displacement after Rosemary's birth, her attachment to Maleficent, dismissal by adults, and culminating manifestation of power. It does not ask for multiple subplots, so a small number of secondary threads is a consequence of the core story material, though still not explicitly dictated as such."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully condemns nor wholly celebrates Lizzy. It treats her as hurt, imaginative, and increasingly dangerous: sympathetic in her neglect and loneliness, but ethically compromised by escalating magical retaliation and the final near-harm to Rosemary.",
+      "prompt_driven": true,
+      "prompt_basis": "an act that suggests her wishful thinking might be manifesting in reality",
+      "prompt_reasoning": "The prompt asks for an unsettling convergence of fantasy and power culminating in a suggestive act, and it emphasizes Lizzy's displacement and dismissal, which encourages sympathy without fully exonerating her. That mixed moral treatment is substantially built into the requested arc."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story conveys emotions mostly through what characters do, how they speak, and physical reactions (e.g., looks, pauses, changes in tone, tears, laughter) rather than explicit emotion labels. Feelings are often implied through actions and scene details instead of being directly named.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions should be rendered stylistically. It asks for perspective, fantasy, and conflict, but not whether feelings should be shown through actions, labels, or metaphors."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 2
+    }
+  }
+}

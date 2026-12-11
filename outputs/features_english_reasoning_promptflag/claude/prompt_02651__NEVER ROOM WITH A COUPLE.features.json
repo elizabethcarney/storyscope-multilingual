@@ -1,0 +1,96 @@
+{
+  "story_title": "NEVER ROOM WITH A COUPLE",
+  "prompt_id": 2651,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage does not rely on explicit references to outside texts, myths, historical events, brands, or cultural artifacts. There are period details and setting markers like Harlem, 145th Street, the post office, and baseball, but these function as context rather than clear allusions shaping the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, setting elements, and plot events, but it does not require or forbid explicit allusions to outside texts, history, brands, or cultural artifacts. A low allusion density is therefore a writerly choice rather than a direct consequence of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator tells the story to an implied listener within the fiction, but neither the narrator nor any character directly addresses the reader or audience as such with phrases like 'reader' or 'you' meant extradiegetically.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for an unnamed narrator who hears Allie recount events, which implies a first-person or close framing setup, but it does not require directly addressing the reader or audience. The absence of fourth-wall breaking is not directly specified by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits the Camp Waukesha kitchen and adjacent camp area in the 1952 frame, and Allie’s remembered Harlem apartment/building setting on 145th Street, including the kitchen, room, fire escape, alley, and brief hospital aftermath. These are a small number of distinct locales rather than one single place or many across regions.",
+      "prompt_driven": true,
+      "prompt_basis": "an unnamed narrator, a chief dishwasher at a summer camp, hears the second cook, Allie, recount the dramatic events that led to his current plight peeling potatoes. Allie's tale, centered on his ill-fated decision to room with Joe and Fannie Wilkins in their Harlem apartment, reveals how an illicit affair and a missing horseshoe ring forced him to jump from a third-story window",
+      "prompt_reasoning": "The prompt directly constrains the story to a camp frame and to Allie's tale about rooming with Joe and Fannie Wilkins in their Harlem apartment, plus the forced jump from a third-story window and its aftermath. That naturally yields a small set of meaningful locales rather than a wide geographic spread."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by first-person narration, scene-setting, and extended reported backstory. There are several direct quoted exchanges, but they are brief and intermittent rather than sustained, so dialogue is present but clearly not a balanced or dominant component.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Because the prompt requires that the narrator hears Allie recount events, it encourages some spoken narration by Allie, but it does not determine the overall proportion of direct dialogue versus narration. The specific low-dialogue balance is a compositional choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotional states directly, such as Allie’s 'mechanical resignation,' Joe’s dangerous mood, and descriptions of warmth, fear, and resignation, rather than relying mainly on bodily metaphor, pure action cues, or suppression.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies dramatic events and a lesson, but it does not require emotions to be conveyed through explicit labels rather than action, embodiment, or ambiguity. This mode of emotional expression is not directly dictated by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The frame narrative proceeds mostly linearly through one evening in the camp kitchen, but it contains one substantial flashback spanning events from three years earlier across several months. This is a clear disruption of chronology, though not a highly fragmented or repeatedly time-jumping structure.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where the unnamed narrator, a chief dishwasher at a summer camp, hears the second cook, Allie, recount the dramatic events that led to his current plight peeling potatoes.",
+      "prompt_reasoning": "The prompt explicitly sets up a frame narrative in the present at summer camp, where the narrator hears Allie recount earlier events that led to his current situation. That inherently requires a significant flashback and thus some chronological discontinuity."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The piece is built around one primary anecdotal arc: Allie recounting the past affair-and-escape incident that explains his ankles and yields the story's lesson. The camp-kitchen frame supports that main arc but does not develop into a substantive secondary plot.",
+      "prompt_driven": true,
+      "prompt_basis": "Allie's tale, centered on his ill-fated decision to room with Joe and Fannie Wilkins in their Harlem apartment, reveals how an illicit affair and a missing horseshoe ring forced him to jump from a third-story window, resulting in broken ankles and a life-altering lesson: never room with a couple.",
+      "prompt_reasoning": "The prompt is tightly focused on one explanatory anecdote: Allie's backstory about rooming with Joe and Fannie Wilkins, the affair, the missing ring, and the jump, culminating in a lesson. That strongly constrains the story toward a single main arc without substantive subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Allie is neither treated as heroic nor condemned in a fully tragic-moralizing way. He is sympathetic and reflective, but he knowingly entered an affair with his friend's wife, so the narrative presents him as flawed and human rather than affirmatively admirable or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "reveals how an illicit affair and a missing horseshoe ring forced him to jump from a third-story window, resulting in broken ankles and a life-altering lesson: never room with a couple.",
+      "prompt_reasoning": "The prompt itself makes the protagonist morally mixed by requiring both an illicit affair and a life-altering lesson, which builds in wrongdoing alongside reflection and consequence rather than straightforward heroism or villainy."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

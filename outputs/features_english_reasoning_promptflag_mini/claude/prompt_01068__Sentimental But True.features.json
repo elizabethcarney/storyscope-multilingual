@@ -1,0 +1,96 @@
+{
+  "story_title": "Sentimental But True",
+  "prompt_id": 1068,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and does not directly speak to the reader or audience; any second-person-like phrasing is absent.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for any direct address to the reader or audience. It specifies the characters, setting, emotional arc, and approximate length, but nothing about breaking the fourth wall, so the absence of direct address is a writerly choice rather than a prompt requirement."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story is mostly narrated prose with substantial quoted exchanges sprinkled throughout (e.g., with Mrs. Trevithick, Mrs. Polkinghorne, and Freddie). Dialogue is frequent enough to matter, but narration and interior reflection still dominate overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story with an emotional journey, but it does not specify how much dialogue versus narration to use. A balanced mix is therefore not directly dictated by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains a few light cultural references (e.g., Paddington, Putney, St. Austell, Kensington, Florence, Bristol, Edinburgh), but these are place names and everyday markers rather than dense literary or historical allusion. The prose relies far more on original imagery and emotional description than on external references.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names a few locations and characters but does not request external literary, historical, or cultural allusions. Any low allusive density comes from the author's stylistic choices, not from the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: chiefly Gull's Reach/Rafiel in Cornwall, plus Putney in the epilogue, with additional but secondary movement to the coastal path/headland/cove and St. Austell. This is more than one primary setting but not a broad regional or international sweep.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly centers the story in Rafiel, Cornwall, and also mentions Freddie Comber's conventional life, but it does not require additional locales such as Putney or St. Austell. The limited set of places is a consequence of the story's selected implementation of the prompt rather than something the prompt strictly mandates."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly told in straightforward sequence over about two weeks, with a clear linear progression from arrival to departure and epilogue. It does include some temporal shifts (brief backstory about marriage, letters, and the later epilogue), but these are moderate and not sharply disruptive or frequent enough to rate high.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story about an encounter and an emotional journey, but it does not specify a time structure, flashbacks, or epilogue. A mostly linear chronology is a storytelling choice, not an explicit prompt constraint."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is structurally centered on Eleanor's personal awakening and relationship with Rags. There are only minor secondary threads, mainly Freddie's delayed arrival/absence and the question of whether Rags can be kept, but no fully developed interwoven subplots or ensemble arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly supplies a central plot about Mrs. Comber meeting Rags and undergoing an emotional change, but it does not require any secondary subplot structure. The presence of only minor side threads is not directly mandated."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately endorses Eleanor's growth, self-assertion, and decision to reclaim her identity and make her own life. Freddie is not demonized, but the story clearly treats Eleanor's choice as a positive, emancipatory resolution rather than a tragic flaw or morally mixed ending.",
+      "prompt_driven": true,
+      "prompt_basis": "whose unexpected companionship offers her the deep affection and understanding her conventional husband, Freddie Comber, denies. Explore Mrs. Comber's emotional journey as her bond with Rags challenges her long-held loneliness and prompts a quiet rebellion against the stifling expectations of her life.",
+      "prompt_reasoning": "The prompt explicitly frames the story as Mrs. Comber's companionship with Rags offering affection and understanding that her husband denies, and it asks for her bond to prompt a quiet rebellion against stifling expectations. That setup strongly directs a sympathetic, affirmative treatment of her self-assertion."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story repeatedly states characters' feelings directly, such as Eleanor feeling lonely, sad, relieved, and content, rather than mostly implying emotions through actions or bodily metaphors.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore Mrs. Comber's emotional journey, which encourages explicit presentation of feelings, but it does not require emotions to be stated directly rather than shown through action or imagery. So the specific mode of emotional expression is not directly determined by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

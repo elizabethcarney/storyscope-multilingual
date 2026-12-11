@@ -1,0 +1,96 @@
+{
+  "story_title": "ಝಾಹ್ನೂರ್‌ನ ಫ್ಯೂರಿಗಳು",
+  "prompt_id": 1064,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration speaks to the reader only indirectly with occasional 'we' and explanatory asides, but no character or narrator directly addresses the reader or audience as 'you'.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about Tamsin and the Tolvian observers, but it does not request any direct address to the reader or audience. So a no-direct-address value is not specifically caused by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many quoted exchanges, especially in the Tolevian sections and the final report, but it also includes substantial narration, description, and interior access. Dialogue is frequent, though it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify the amount of dialogue versus narration. A frequent-dialogue structure is an authorial choice rather than something directly required by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story meaningfully spans multiple locales across at least two countries/regions: the alien planet Zhahnur, orbiting space, Scotland in the protagonist's backstory, and Massachusetts on Earth in the epilogue. These are not just mentions but important settings for key events and framing.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires the main setting to be the planet Zhahnur and names the Tolvian observers, but it does not require additional locales such as Scotland, orbit, or Massachusetts. The multi-local scope goes beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear external allusions to specific texts, myths, historical events, brands, or cultural artifacts beyond its own invented world and generic references (e.g., Scotland, Massachusetts). The style is allusive in a worldbuilding sense, but not densely intertextual.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for allusions to external texts, myths, history, brands, or cultural artifacts. A lack of such allusions is therefore not directly prompted."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ emotions are often named directly, such as fear, hope, surprise, frustration, and relief, rather than being shown only through indirect bodily cues or left ambiguous.",
+      "prompt_driven": true,
+      "prompt_basis": "ಅವನನ್ನು ಸಂತೋಷಪಡಿಸಲು ಟೋಲ್ವಿಯನ್ಸ್‌ಗಳ ಪ್ರಾಯೋಗಿಕ ಪ್ರಯತ್ನಗಳ ನಡುವಿನ ಘರ್ಷಣೆಯನ್ನು ಅನ್ವೇಷಿಸಿ, ಅವನ ಹುಚ್ಚುತನ ಸಂಪೂರ್ಣವಾಗಿ ಆಂತರಿಕವೇ ಅಥವಾ ಝಾಹ್ನೂರ್‌ನ ವಿಚಿತ್ರ, ಅদೃಶ್ಯ ನಿವಾಸಿಗಳಿಂದ ಪ್ರಭಾವಿತವಾಗಿದೆಯೇ ಎಂಬುದನ್ನು ಪ್ರಶ್ನಿಸಿ.",
+      "prompt_reasoning": "The prompt specifies the emotional and psychological conflict, including Tamsin's fear, greed, obsession, and the Tolvians' attempts to understand him. That makes explicit emotional labeling a natural consequence of the required premise."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot mainly follows Tamsin’s survival and temptation, with a secondary arc involving the Tolvian observers and their ethical dilemma. There are not multiple major interwoven subplots or an ensemble structure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers one main plot: Tamsin's crash, delusion, and the Tolvian observers' efforts to manage him. It does not require extra subplots, so having one or two minor secondary arcs is not directly dictated by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative ultimately treats Tamsin as sympathetic and resilient, but not purely heroic; he is driven by greed, fear, and desperation, and the story also shows his growth and emotional truth. The moral stance is mixed rather than fully affirmative, tragic, or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "ಅವನ ಹುಚ್ಚುತನ ಸಂಪೂರ್ಣವಾಗಿ ಆಂತರಿಕವೇ ಅಥವಾ ಝಾಹ್ನೂರ್‌ನ ವಿಚಿತ್ರ, ಅদೃಶ್ಯ ನಿವಾಸಿಗಳಿಂದ ಪ್ರಭಾವಿತವಾಗಿದೆಯೇ ಎಂಬುದನ್ನು ಪ್ರಶ್ನಿಸಿ.",
+      "prompt_reasoning": "The prompt sets up a morally ambiguous situation around Tamsin's greed, delusion, and possible external influence, which naturally supports an ambivalent treatment of him. The mixed evaluative stance is therefore prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The story repeatedly jumps across time in sharp, disruptive ways: it moves from the crash to the first night, second day, third day, fourth morning, then an epilogue two months later. It also intercuts the present action with frequent back-and-forth explanatory flashes about the past and about the Tolvian observers, making the chronology highly non-linear and frequently interrupted.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about a sequence of events on Zhahnur, but it does not require sharp time jumps, flashbacks, or a highly discontinuous chronology. That structure is a writing choice beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

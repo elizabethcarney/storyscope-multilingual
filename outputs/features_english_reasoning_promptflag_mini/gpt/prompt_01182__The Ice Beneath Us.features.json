@@ -1,0 +1,96 @@
+{
+  "story_title": "The Ice Beneath Us",
+  "prompt_id": 1182,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses the reader multiple times, most clearly in lines like 'Do I think Jimbo rides in black feathers now?' and 'If you like,' which explicitly involve an audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a story about guilt, paranoia, the cabin, the crow, and the frozen lake, but it does not require the narrator to address the reader directly. Any fourth-wall breaking would be an extra stylistic choice by the writer."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the road to Bent Iron Lake, the cabin, the frozen lake/ice, and later the road/ditch during the escape. These are several locales but all within one region, not many separate regions or countries.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt clearly requires Bent Iron Lake and the cabin, and implies the frozen lake/ice, but it does not specify the road or ditch, nor does it constrain the story to a particular number of locales. The number of physical settings is a writerly choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story contains substantial narration, description, and interior reflection, with direct dialogue appearing regularly but not dominating the text. Conversations are important in several scenes, yet most of the narrative space is taken by retrospective exposition and psychological detail.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies the situation and themes, but it does not dictate how much dialogue versus narration the story should contain. The dialogue proportion is an implementation choice."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps between the present-night frame, a year-ago incident, and later aftermath/recounting, with several embedded flashbacks and returns to the present. These shifts are frequent, explicit, and strongly disrupt straightforward chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt establishes a present frame and mentions events a year earlier, but it does not require frequent or sharply disruptive time jumps. The degree of chronological discontinuity depends on how the writer structures the story."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is dominated by one main arc: the return to Bent Iron Lake, the resurfacing of the hidden death, and the final confession/consequences. There are a couple of secondary threads—the crow hauntings and Claude’s increasing paranoia—but they function as extensions of the central conflict rather than separate interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt provides a central plot and a few thematic elements like the crow and paranoia, but it does not specify the presence or number of subplots. Any minor subplot structure would be the writer's choice."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative presents the protagonist as culpable and complicit in concealing Jimbo’s death, yet also deeply remorseful and ultimately confessing. It neither fully condemns nor fully redeems him, leaving him morally compromised but not purely villainous or heroic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks to explore guilt and whether their secrets can hold, but it does not prescribe the narrator's ultimate moral framing as ambivalent rather than condemning or redemptive. That evaluative stance is a result of the story's execution, not a direct prompt requirement."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage does not rely on named external texts, myths, brands, or historical/cultural references. It is richly atmospheric and symbolic, but its allusions are internal to the story world rather than explicit outside references.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt contains no demand for outside allusions, myths, brands, or historical references. A low density of explicit allusion is not something the prompt itself requires."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed mainly through bodily reactions and metaphorical physical states—e.g., numb fingers, pulse in the throat, sweat, shaking, tightness in the chest, and the recurring sense of gravity, pressure, and cold—rather than through direct emotion labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt calls for paranoia, suffocating tension, and guilt, which may encourage embodied emotional writing, but it does not explicitly require emotions to be conveyed through bodily sensations and metaphors rather than labels or dialogue."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 0,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "The Cartoonist",
+  "prompt_id": 1180,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story stays within one city, but it moves through many distinct spots: the cold third-floor office, Fried's glass-walled office on the fourth floor, the break room, the bathroom, the corridor, the alley view, Allington's former apartment, the park where Allington feeds pigeons, Stein's home, and the sidewalk outside the building. The office is the dominant locale, and the rest are a cluster of city sites rather than separate regions or worlds, so 'many within one region' fits better than a two-to-four count or a multi-regional scope."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in most parts, mainly in short exchanges between Stein, Fried, and Clara. However, most of the text is interior reflection, descriptive passages, and the sketchbook and letter excerpts, which are set off as italics rather than quoted speech. Dialogue is clearly present but makes up a minority of the text, so the story fits better with 'rare but present' than with a balanced mix or dialogue-dominant text."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story has almost no explicit allusions to external texts, myths, history, brands, or cultural artifacts. Its references stay within its own invented world: Blubby, Gerald, the Christmas sequence, and the syndicate. Generic comparisons such as the filing cabinets 'standing in a row like sentinels' and the buildings leaning 'like conspirators' are ordinary figurative language, not allusions. Mundane objects like donuts, turpentine, and Bristol board are texture, not cultural references. Nothing reaches toward a recognizable outside text, so the passage fits 'no_clear_allusions' rather than even the 'one_or_two_minor_allusions' level."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The third-person narration never speaks to the reader as 'you' or acknowledges the act of reading. The one candidate, Allington's letter to 'Whoever Draws Blubby Next,' addresses a fictional successor within the story world, not the actual audience, so it does not count as direct address of the reader. The story's own closing paragraphs also stay in narrative distance, with the final 'for now, was enough' remaining an internal observation. The value list offers only 'yes' or 'direct address present' as alternatives, and neither fits. The binary format rule asks for 'yes' or 'no,' which conflicts with this value list, so I followed the listed value set."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven mainly by Stein's struggle with the strip and the mystery of Allington's fate. Secondary threads exist, including Clara's guarded history with Allington, Fried's management pressure and his talk with Allington in year nine, and Stein's negotiation for a transition term. These are substantive enough to matter but remain minor and subordinate to the central line, so they do not amount to multiple interwoven arcs or an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently sympathizes with Stein's growing self-awareness. He recognizes the strip's consuming pull, refuses to let it erase his identity, negotiates an end-date for his role, and resolves to return to his own creative work. The ending affirms his choice to preserve himself. Qualifications remain, since he still works on the strip 'for a while' and the entity is left waiting, but the story's evaluative stance toward him is positive rather than tragic, satirical, or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main Stein timeline moves mostly forward, from his first morning through the production weeks, the Christmas sequence, and the epilogue, with clear time markers such as 'By the end of his second week' and 'December came.' Disruption comes from embedded past material: Allington's sketchbooks, Clara's recollections of his decline, and the letter from mid-December. Parts Five and Eight also overlap slightly in December. These shifts are signposted and gentle rather than sharp or frequent, so the narrative is only mildly non-chronological."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily detail and figurative language. Stein's emotional state shows in his thinning face, shadowed eyes, and fixed expression in the mirror. Blubby's hollow eyes and painted-over smile express trapped feeling. The office's 'organic and faintly sweet' smell, the radiator's 'useless tick,' and the 'hunger that wears the shape of a character' carry mood through sensory imagery and metaphor. Behavioral cues (staying late, working through the night) support this, but the text rarely stops at action alone. Some explicit labels appear, such as 'he was afraid' in Allington's notes and the phrase 'mild, experienced disappointment,' but they are less common than the embodied and metaphorical rendering. Emotions are not consistently suppressed or ambiguous, since Allington's letter and the sketchbooks state fear and despair directly in places."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

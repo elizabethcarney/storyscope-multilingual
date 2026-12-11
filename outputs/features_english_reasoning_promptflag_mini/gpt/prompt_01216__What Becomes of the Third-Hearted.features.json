@@ -1,0 +1,96 @@
+{
+  "story_title": "What Becomes of the Third-Hearted",
+  "prompt_id": 1216,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted speech in multiple scenes, but narration and reflective description still dominate overall. Dialogue appears frequently, though it does not take over the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue the story should contain, only the setting, characters, and some required images. Frequent dialogue could be a writerly choice rather than something directly required by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and original in its imagery. It uses a few broadly recognizable cultural details (e.g., church, museum, planetarium, presidents) but no explicit references to external texts, myths, brands, or specific historical events dominate the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for specific surreal elements, but it does not require allusions to outside texts, myths, history, brands, or cultural artifacts. Any such references would be optional rather than prompt-mandated."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully moves through a small set of distinct places: the seaside/town neighborhood, the road/highway, and the museum/planetarium where the reunion happens. Other locations are mentioned in passing, but these few locales carry the main action.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names a collapsing world with coral growths, singing walls, and a search for Shelby and Tara, but it does not specify a fixed number of locales. The story's movement through a few places is a choice made by the writer."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains first-person and reflective but never directly addresses the reader or audience with 'you' in a reader-facing way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for any direct address to the reader; it only requests a first-person narrator navigating the world. So whether there is fourth-wall breaking is not prompted."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is dominated by one central arc: the protagonist’s search for Shelby and Tara amid the world’s collapse. There are a few secondary threads, such as the mysterious Woman and the concept of the third heart, but they function as part of the main journey rather than as separate interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "desperately searching for their partner Shelby and stepdaughter Tara. Explore the surreal landscape filled with coral growths and singing walls, while a mysterious Woman with sculpted starlight eyes watches, hinting at the secret of the narrator's third heart",
+      "prompt_reasoning": "The prompt centers on one main plot: the narrator searching for Shelby and Tara in a dying world. It does mention the mysterious Woman and the third heart, but these are part of the same central arc rather than separate subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist is not framed as a conventional hero or antihero; instead, the story treats him as a grieving, love-driven figure whose understanding deepens over time. The ending is affirming, but the narrative remains morally and emotionally mixed, emphasizing loss, uncertainty, and imperfect growth rather than pure heroism or clear flaw-driven condemnation.",
+      "prompt_driven": true,
+      "prompt_basis": "desperately searching for their partner Shelby and stepdaughter Tara. Explore the surreal landscape filled with coral growths and singing walls, while a mysterious Woman with sculpted starlight eyes watches, hinting at the secret of the narrator's third heart, a metaphorical compass guiding them through grief and a dissolving reality towards their loved ones",
+      "prompt_reasoning": "The prompt frames the narrator as a grieving searcher moving through a dissolving reality toward loved ones, which supports an emotionally mixed, not purely heroic, moral stance. The ambivalent evaluation follows from the search-and-grief setup and the hinted secret of the third heart."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly leaps forward and backward across time: it moves from the opening collapse into 'later' phases, then to a jump to their departure, then to an aftermath described as scattered memories, and finally to a reunion scene that recontextualizes prior events. These shifts are frequent, abrupt, and clearly disrupt straightforward chronological flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt itself does not require any flashbacks, time jumps, or nonchronological structure. Those discontinuities are a stylistic choice beyond the prompt's explicit requirements."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters’ emotions are conveyed mostly through sensory imagery and metaphorical bodily language: grief as a 'center' with a 'sound,' fear arriving with bags, the 'third heart,' and the sky/floor/walls mirroring inner states. Direct emotion labels appear, but the dominant mode is embodied and metaphorical.",
+      "prompt_driven": true,
+      "prompt_basis": "the secret of the narrator's third heart, a metaphorical compass guiding them through grief and a dissolving reality towards their loved ones",
+      "prompt_reasoning": "The prompt explicitly points toward metaphorical, embodied emotional expression by invoking the narrator's 'third heart' as 'a metaphorical compass guiding them through grief.' That strongly encourages emotions to be rendered through bodily and metaphorical imagery rather than direct labels."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ಕ್ಯಾಸಾಂಡ್ರಾ ಇಲ್ಲ",
+  "prompt_id": 1945,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and stays inside the fictional world. Its only second-person forms ('ನೀವು', 'ನೀನು') belong to dialogue between Divakara and Cassandra, who address each other inside the story. Nothing in the text speaks to the reader or audience as such, so the 'yes' and 'direct address present' options do not apply."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story alternates between extended quoted exchanges between Divakara and Cassandra and substantial narration. The opening scene, the detailed descriptions of the trailer and tattoos, and the closing reflection run long without dialogue. The central section is dialogue-heavy, but the narrative passages carry comparable weight, so the balance is neither dialogue-dominated (5 or 4) nor sparse (2)."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story is built around allusions to the Cassandra myth: the protagonist's name, the Troy wall, the unheeded prophecy, and the Trojan horse ('ಮರದ ಕುದುರೆ' with hidden warriors). Mermaid lore, the wandering-circus tradition, and the star-and-rope imagery add further external references. These shape the passage's meaning and the dialogue about truth and belief. The texture is not so saturated that it could be called very dense (5), since much of the narrative is carried by sensory description and the village setting."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's present action moves among a few connected places: the damp fairground with the tent and trailers, the inside of Casandra's trailer, and the walk home through Divakara's village. Earlier locations, such as a harbor where the tattoo was made and the three towns the circus has played, appear only as backstory. The story does not inhabit many distinct locales, and it does not range across regions, so 'single primary location' undercounts the village-to-fairground movement while 'many within one region' overstates the number of places actually dramatized."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single continuous thread: Divakara's visit to Cassandra's trailer, their conversation, and his return home. The Troy myth, the tattoo origin, and Cassandra's past are embedded anecdotes that illuminate the central exchange rather than running as independent arcs with their own development, so no substantive subplots interweave with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist, Divakara, is sympathetically drawn in his longing for wonder, but his wish to abandon his village is presented as childlike and naive, and Cassandra refuses to take him. He ends up returning home carrying her lesson, without heroic achievement and without a clear condemnation. The narrative holds his yearning and his resignation in a bittersweet balance rather than affirming a heroic triumph, condemning a tragic flaw, or subverting him as an antihero."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative moves forward in a largely linear sequence through a single evening at the circus grounds, ending with the protagonist walking home. Disruptions are mild and mostly confined to embedded dialogue: Cassandra's Troy myth, the tattoo backstory, and brief anticipations of the next morning's departure. None of these sharply break chronological flow, so the score sits at the low end of the scale rather than the middle."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensations and figurative language rather than labels. Divakara's heart 'beat loudly,' he holds his breath, bites his lip to keep tears back, and feels the locket as 'cold' yet 'heavy.' Cassandra's exhaustion appears as her 'heavier breathing' and the lines around her eyes, and her sorrow is expressed through metaphors like the sparrow's warning chirp and the smoke before fire. Explicit labels such as 'sorrow' (ದುಃಖ) and 'longing' (ಹಂಬಲ) occur only occasionally, and the story never uses behavioral-only or consistently suppressed emotion as its dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

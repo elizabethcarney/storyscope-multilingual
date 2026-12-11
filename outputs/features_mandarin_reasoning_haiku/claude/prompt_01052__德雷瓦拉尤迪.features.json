@@ -1,0 +1,67 @@
+{
+  "story_title": "德雷·瓦拉·尤·迪",
+  "prompt_id": 1052,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in several scenes: the spice seller, the British official at Attock, the old imam, Commissioner McRae, Daud's whispered accusation, and the final brief exchange with McRae. However, these exchanges are short and scattered. Most of the text is first-person narration, interior reflection, and expository commentary on Pashtunwali and British law, so dialogue is present but clearly not a balanced or dominant mode."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks in first person about his own experience and never turns to a 'you' who is reading. Lines such as 'I will say this only once' and 'I will say no more' are addressed to no one in particular. The second-person forms that appear are generic or quoted: the elder's 'Child, where do you come from?', the proverbs passed down by his father, and the unnamed 'you' in the Englishman's warnings. The closing italic lines ('People call me the horse trader. That is enough.') are self-referential rather than an appeal to an audience. Because the binary format allows only 'yes' or 'no', and no direct address to the reader occurs, 'no' is the correct value."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story makes several explicit historical and cultural references: Alexander the Great and the Mughals crossing the Khyber Pass, the Pashtunwali code and its terms (nang/namus, badal), the British legal apparatus, and the Sikh and Punjabi trade context. These recur across the text but do not dominate it. The narration is mostly grounded in lived detail and interiority rather than dense intertextual reference, so the level sits above 'minor' but below 'frequent and shaping'."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves among several named places: Swat (origin), Peshawar and its market, the Khyber Pass, the Attock crossing into British India, and Landi Kotal, where most of the action takes place. These are all within the North-West Frontier region, and the narrative never leaves it for a distant country or another world. Landi Kotal dominates, so the count is not a simple single-location story, but the locales belong to one connected borderland rather than spanning multiple nations. Options 2 and 4 fit less well: the list of places is longer than two to four meaningfully inhabited locales, and the story does not become multi-regional or international."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is the narrator's pursuit of Dawood Shah. Two secondary strands run alongside it: the British fraud and smuggling investigation that exposes Dawood (which the narrator feeds with information), and the bribed shop apprentice and the old mullah's encounter. These are substantive but subordinate, so they fit one or two minor subplots rather than an ensemble with multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator killed his wife under the Pashtun honor code, which the story treats as a real moral transgression, yet it also shows him as a man shaped and hollowed by that code. The narrative does not affirm him as a heroic avenger, nor simply condemn him as a tragic flaw. It ends on his unresolved question of whether he was 'maintaining honor or destroying it,' and his pursuit leaves him a shell. The stance is sympathetic but judgmental and morally unsettled, not heroic or antiheroic."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological. It moves forward through the pursuit, the arrest-and-trial arc, and the final departure. The main disruption is the opening section, which states the murder before the pursuit begins, and a few retrospective summaries such as 'the first year' and 'three years of chase.' These jumps are brief and well signposted rather than sharp or frequent, so the score is low but not minimal."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's feelings are most often rendered through bodily sensations and figurative comparisons rather than named emotions. Examples include the heartbeat quickening at the sight of the target, a feeling of nausea, the hand tightening on the knife hilt, Gulnaz's sigh read as release, and Dawud's words likened to a blunt knife cutting into the chest. Some explicit labels appear ('恐惧', '恨', '羞耻'), but they are sparse next to these physical and metaphorical renderings. Behavioral cues alone, or consistent ambiguity, would not account for how regularly the text grounds emotion in the body and in imagery."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "这没有标题",
+  "prompt_id": 1078,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story is overwhelmingly interior narration and description. Actual quoted speech is minimal: the fat man's single line \"下车啊？\", the narrator's whispered \"嗯\", a brief \"小心\", and a few hypothetical or remembered phrases such as \"辛苦啦\" and \"你还好吗？\", which are imagined rather than spoken in the scene. Dialogue is far too sparse for option 2 or higher."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story relies almost entirely on original imagery and avoids named external texts, myths, history, or brands. The only cultural references are generic ones: the 'silent short film' simile ('像一部静音短片') and the comparison to what happens 'in movies' ('电影里那样'). Both are passing, unnamed mentions. Nothing shapes the passage the way a dense allusive texture would, so the best fit is one or two minor allusions rather than a higher value."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator talks to herself or himself in the second person ('你又不是病了', '起来。快到了'), and generalizing 'you' appears in passages like 'you know what you should do.' None of this addresses an implied reader as a reader. The story never breaks the frame to speak to an audience, comments on its own telling, or asks the reader to respond. The listed values do not include a plain 'no', so 'no direct address' is the closest match, though the response-format note calls for yes/no."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct locales, including the night bus (the main setting), the stops and streets outside, the station platform, the stairwell and apartment at the end, and remembered places such as the office washroom and a childhood shopping mall. These are all within one city, with no international or multiworld scope. The bus is dominant, so 'single primary location' undercuts the story's movement from the bus to home, and 'two to four locales' underestimates the number of distinct spaces it inhabits."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single interior experience: the narrator's exhaustion on a night bus and the struggle to get off at his stop. The brief encounters with the heavyset man and the dark-haired woman serve the main arc rather than developing independent storylines. The childhood memory of getting lost in a mall is a flashback that reinforces the theme of home, not a subplot. No secondary arc interweaves with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently sympathizes with the protagonist and affirms his endurance. Although he is shamed by his own paralysis and harshly judges himself, the story frames his struggle as worthy and ends on his survival and return home ('我回来了'). It does not present him as tragically flawed or morally compromised, nor does it subvert or mock him. The heroism is modest and ordinary, but the evaluative stance is affirming rather than critical or ambivalent."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told largely in chronological order, following one continuous bus ride from the narrator's fatigue through to his stop and his arrival home. The few temporal departures are mild and clearly signposted: a retrospective opening frame ('那一夜之后'), a brief 'I remember that night' recollection, and one childhood flashback at the mall ('小时候，有一次在商场里跟母亲走散'), which is introduced smoothly and returns to the bus without disorienting the reader. Some internal digressions about home and memory slow the flow, but they do not sharply break chronological progression, so the score sits at the low-to-moderate end of the scale rather than the high end."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotional states are conveyed mainly through bodily sensation and metaphor: sinking shoulders 'like two bags of wet sand hung on my bones', legs 'poured with cement', a spine like 'a grass stalk with its tendons pulled out', and the self as 'a hollow house whose walls still stand while the inside has collapsed'. Some emotions are named (shame, fear, grievance, anger), but these labels are sparse and usually follow the physical experience. Behavioral cues appear but are secondary to the somatic and figurative rendering, and the emotions are not kept ambiguous or suppressed, since the narrator articulates them clearly."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

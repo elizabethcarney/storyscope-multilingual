@@ -1,0 +1,67 @@
+{
+  "story_title": "ಜ್ವಲಿಸುತ್ತಿರುವ ಎಲ್ವಿಸ್",
+  "prompt_id": 1101,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted exchanges appear regularly, especially in the scenes with Lindy at the door, the library, the canal, and the nursery. However, most of the text is reflective first-person narration, descriptions of the suburb, and retrospective commentary. Dialogue is present throughout but does not approach half the text, so it is better described as sparse relative to narration than as balanced."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator is a retrospective first-person voice who reflects on memory, but never addresses the reader as 'you' or as an audience. Its reflections are inward ('ನನಗೆ', 'ನಾನು') and the lone 'ನೀನು' appears only in dialogue between Lindy and the narrator, not in narrative address to the reader. The listed values do not match the binary yes/no format exactly, so I used the closest listed option, 'no direct address'."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage repeatedly invokes external cultural references: Marilyn Monroe and Audrey Hepburn are named, Elvis is central as a statue that is burned, and the old Hollywood studio system, film stills, and a fictional actress (Teresa Dane) recur throughout. Hollywood imagery and the Elvis figure shape the narrative's imagery and the protagonist's understanding of Lindy. The allusions are not so dense or reliant on outside texts that they constitute a very dense allusive texture (5), since the story's own imagery, suburban detail, and interiority carry much of the weight. They are more than several incidental touches, however, so 4 fits better than 3."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales (the suburban street and homes, the school and its library, the shopping strip, the canal path, and the derelict nursery beyond the city boundary), but all of them sit within one suburban region. Off-page places like Mexico or the sea appear only as rumor about the actress, so they are not meaningfully inhabited. This rules out a single location and a multi-regional or international setting."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story stays tightly focused on the narrator's relationship with Lindy and the Elvis burning. The side threads (the parents' reaction to the missing statue, school gossip about Lindy, the search for Teresa Dane) are brief and do not develop into substantive arcs that run alongside the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The retrospective narrator admits he was complicit: he went along with the burning, chose not to refuse, and was driven partly by a wish to be chosen. He also softens this with self-protective framing, such as 'she used my love' and 'I was just a watcher.' The narrative neither condemns him as a tragic flaw figure nor exonerates or celebrates him, so the stance is mixed."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator most often conveys feeling through bodily sensation and figurative comparison rather than naming emotions. Examples include 'a cold line ran down my spine', 'emptiness in my stomach', 'my heart was pounding', and memory described as water slipping through the hands. Explicit labels appear only occasionally ('I was afraid', 'I loved her'). Lindy's inner states are largely withheld or ambiguous, so 'consistently_ambiguous_or_suppressed' fits only her, not the dominant pattern. Behavioral cues alone are less frequent than the sensory and metaphorical rendering."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story's core summer narrative runs mostly in chronological order, with clear signposts such as month names and sequential days. Disruptions are frequent but signposted rather than jarring: an opening retrospective frame, recurring prolepses ('ಕೆಲವು ವರ್ಷಗಳ ನಂತರ ಅರ್ಥವಾಯಿತು', 'ನಂತರ ತಿಳಿದುಕೊಂಡಿದ್ದು'), a brief time-skip ('ಕೆಲ ವಾರಗಳ ನಂತರ'), and a years-later epilogue that revisits the nursery site. These are moderate in frequency and sharpness, which fits a mid-range score rather than a fragmented one."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

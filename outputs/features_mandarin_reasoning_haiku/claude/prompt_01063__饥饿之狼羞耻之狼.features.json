@@ -1,0 +1,67 @@
+{
+  "story_title": "饥饿之狼，羞耻之狼",
+  "prompt_id": 1063,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in short, scattered exchanges, such as the opening question, Luper's self-introduction, the offer of松木油, and the closing lines about leaving. Most of the text is interior and descriptive narration: the wolf's physical state, the clockwork city, the 'repair' doors, and the final reflection. Dialogue is present but clearly subordinate to narration, so 'rare but present' fits better than 'balanced mix'."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small number of distinct places: the snowy forest where the wolf nearly dies, the clockwork city Vicks Tracilia (with its copper inn, streets, and the hidden 'winding house' in a west alley), and the moonlit forest he returns to at the end. These are two core settings, with the city subdivided into a few sites. It does not span many regions or worlds, and the city's sub-locations are not numerous enough to suggest a 'many within one region' sprawl."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and close to the wolf, and it never turns to the reader with second-person address or an explicit audience. The only 你 (\"you\") forms are dialogue between characters, such as Lupe's \"你要死在这里，还是跟我走？\" and \"你也去吗？\", which address fellow characters rather than the reader. The listed value \"no direct address\" fits, though the feature's binary format rule (yes/no) and its explicit value list conflict slightly; I followed the explicit list."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is almost entirely self-contained, building its own invented world of Vex Trasilia, clockwork citizens, and the 'house of shame.' There are no explicit references to real texts, myths, history, or brands. The closest candidates are minor: the name 'Lupe/卢珀' echoes the Latin 'lupus' (wolf), which reinforces the wolf motif, and the wolf and clockwork tropes faintly evoke fable and steampunk conventions without naming any source. That amounts to one or two minor allusions rather than several or a dense allusive texture."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single line: the wolf's near-death, his time in the city, his discovery of the hidden maintenance door, and his departure. The door and Lupe's shame are developments of the central theme rather than separate arcs with their own goals and resolutions. Nothing like one or two distinct secondary plotlines, let alone interwoven ensemble arcs, appears."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative clearly endorses the wolf's moral stance. He recognizes that the city's enforced 'perfection' turns natural need into shame, and he chooses the messy, hungry, authentic life over artificial order. The ending, with his 'crooked, real' footsteps that 'need no protractor,' presents his choice as admirable. The story does not treat him as tragically flawed, morally mixed, or antiheroic."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. It opens at the moment of collapse in the snow, then moves forward through the rescue, the stay in the city, the discovery of the door, and the departure the next morning. Its jumps are mild: a summary skip ('他在城里住下，慢慢学会了钟族的规矩'), a brief elision of how he entered the city ('不知道自己是怎么进城的'), and a short retrospective explanation of the repair house. None of these sharply disrupts the forward flow, so the rating is low but not the minimum, given the in medias res opening and the summary transitions."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is conveyed mainly through bodily sensation and figurative language: the wolf's lungs leak 'like a worn bellows,' his stomach 'echoes' with emptiness, his teeth chatter, his ribs show like door handles, and his heartbeat is a drumbeat. The clockwork citizens' tension is shown through mechanical metaphors and micro-timing (a pause long enough to count three heartbeats). Explicit emotion labels such as 'anger' and 'shame' appear only sparingly, and behavioral cues like pauses and the slowing of hairsprings support the body-centered mode rather than replacing it. Alternatives fail: explicit labels are not the dominant mode, action-only description is too limited, and the emotions are not consistently ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

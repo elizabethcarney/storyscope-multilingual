@@ -1,0 +1,96 @@
+{
+  "story_title": "ತಾಯಿ ಅಥವಾ ಸ್ತೇಪ್ತಾಯಿ",
+  "prompt_id": 1093,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration and dialogue are entirely directed between characters in the story; there is no moment where the narrator or a character speaks to the external reader/audience as 'you'.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story about a custody dispute on a railway platform, but it does not ask for narrator-to-reader address. So the absence of direct address is not specifically driven by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story meaningfully unfolds almost entirely on one main locale: the third platform of a large railway junction station. Other referenced places (depot/colonial area, temple area, women’s waiting room, station office) are mentioned only as backstory or brief adjacent spaces, not as distinct sustained settings.",
+      "prompt_driven": true,
+      "prompt_basis": "ಗದ್ದಲಮಯವಾದ ರೈಲು ನಿಲ್ದಾಣದ ವೇದಿಕೆಯಲ್ಲಿ ನಡೆಯುತ್ತಿರುವ",
+      "prompt_reasoning": "The prompt strongly centers the action on a single place: a noisy railway station platform. That makes a single-primary-location setting directly prompted."
+    },
+    "PER_DIA_001": {
+      "value": 5,
+      "reasoning": "The story contains extensive quoted speech and back-and-forth exchanges among the three main characters, with dialogue driving the conflict, revelations, and resolution. Narration and description are present, but they mainly frame and link the spoken exchanges rather than dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for the efforts and struggle to be shown in a dramatic custody dispute, but it does not specify how much dialogue versus narration to use. A dialogue-heavy execution is a writerly choice."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains virtually no explicit allusions to external texts, myths, historical events, brands, or cultural artifacts. Its references stay within the immediate story world, so the allusive density is minimal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for external allusions, mythic references, or historical/brand material. The low allusion density is therefore not a direct consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one central plot—the dispute over the baby—with only a small secondary arc about the policeman Shivanayak's personal memories and moral reflection. There are no multiple interwoven subplot lines competing with the main conflict.",
+      "prompt_driven": true,
+      "prompt_basis": "ಬಂಜಾರಿನ್ ಮಹಿಳೆ, ಆಕೆ ಏಳು ತಿಂಗಳುಗಳ ಕಾಲ ಒಂದು ಶಿಶುವನ್ನು ಸಾಕಿ ಬೆಳೆಸಿದ್ದಾಳೆ, ಮತ್ತು ಅದನ್ನು ಒಮ್ಮೆ ತ್ಯಜಿಸಿದ್ದರೂ ಈಗ ಅದನ್ನು ಮರಳಿ ಬೇಡುವ ಮಗುವಿನ ಜನ್ಮತಾಯಿ ಇವರಿಬ್ಬರ ನಡುವೆ ಗದ್ದಲಮಯವಾದ ರೈಲು ನಿಲ್ದಾಣದ ವೇದಿಕೆಯಲ್ಲಿ ನಡೆಯುತ್ತಿರುವ ತೀವ್ರವಾದ ಪಾಲನೆ ವಿವಾದವನ್ನು ಪರಿಹರಿಸುವ ಪ್ರಯತ್ನಗಳ ಬಗ್ಗೆ",
+      "prompt_reasoning": "The prompt supplies one main conflict—the custody dispute and the effort to determine true motherhood—with no request for additional subplots. A mostly single-plot structure is therefore prompt-based."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist figures, especially the mother and the caretaker, as morally complicated rather than purely heroic or villainous. The story acknowledges abandonment and deception, but ultimately emphasizes compassion, shared responsibility, and the blurred ethics of survival.",
+      "prompt_driven": true,
+      "prompt_basis": "ಆಕೆಯು ಏಳು ತಿಂಗಳುಗಳ ಕಾಲ ಒಂದು ಶಿಶುವನ್ನು ಸಾಕಿ ಬೆಳೆಸಿದ್ದಾಳೆ, ಮತ್ತು ಅದನ್ನು ಒಮ್ಮೆ ತ್ಯಜಿಸಿದ್ದರೂ ಈಗ ಅದನ್ನು ಮರಳಿ ಬೇಡುವ ಮಗುವಿನ ಜನ್ಮತಾಯಿ",
+      "prompt_reasoning": "The prompt explicitly builds moral complexity into both women: one has raised the child, the other abandoned and later reclaims it, and the story must explore a resolution between them. That naturally supports an ambivalent moral framing."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters' emotions are conveyed mostly through actions, gestures, tone changes, and physical reactions (crying, gripping the baby, lowered voices, glances, pauses), rather than explicit emotion labels or sustained metaphorical interiority.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a tense public dispute and a struggle over custody, which encourages emotion shown through actions and reactions, but it does not require that specific mode of emotional expression. This is mainly a stylistic choice."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is mostly linear, but it includes a few notable temporal shifts: repeated references to earlier events (the baby being left behind, past months of searching) and short analeptic reflections by the characters. These jumps are significant enough to disrupt straightforward chronology, but they are not frequent or highly fragmented, so a high-moderate score fits best.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires the story to include past events relevant to the dispute, such as the baby being left and then later reclaimed, which likely invites some backstory and temporal shifts. However, the exact degree of chronological discontinuity is not directly specified."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

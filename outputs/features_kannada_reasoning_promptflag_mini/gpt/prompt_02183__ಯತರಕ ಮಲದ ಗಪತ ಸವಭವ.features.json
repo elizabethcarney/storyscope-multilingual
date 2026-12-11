@@ -1,0 +1,96 @@
+{
+  "story_title": "ಯಾಂತ್ರಿಕ ಮೊಲದ ಗುಪ್ತ ಸ್ವಭಾವ",
+  "prompt_id": 2183,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains frequent quoted exchanges between characters (especially the girl, Buddy, and Little Pig), but these are interwoven with substantial narration and descriptive passages. Dialogue is common and important, yet it does not fully dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly asks for a story about Buddy Gun and requires multiple narrated elements: Buddy's internal struggle, the girl's warning, handing over two puppies, and contrasting his realism with the mechanical rabbit at the dog track. It also does not require a dialogue-heavy form, so a frequent but not dominant amount of dialogue is a likely storytelling choice rather than a direct prompt constraint."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly speaks to the reader/audience as 'you'; it remains third-person and character-centered, with no direct audience address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story but does not request any direct address to the reader or audience. Nothing in the prompt requires fourth-wall breaking, so the absence of direct address is not specifically prompt-driven."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is almost entirely self-contained and does not rely on explicit references to external texts, myths, history, brands, or recognizable cultural artifacts. 'Moloch' appears as a name and symbolic resonance within the story, but it is not developed as a clear external allusion dominating the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mentions 'ಮೊಲಾಕ್' and 'ಕಟುವಾದ ಹೋರಾಟದ ನಾಯಿ,' but it does not require explicit literary, historical, or cultural allusions beyond the story's own invented names and setting. A low allusion density is therefore not directly supplied by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a few distinct places: the racing track, the isolated shed/kennel area on the town’s edge, the Doyle Block neighborhood, and later the rehabilitation/community setting. These are more than one but not a wide regional or international spread.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt directly supplies at least two key locales: the dog-racing track and Moloch's kennel/area where the antifreeze jug sits. Other places like a neighborhood or rehab setting are not specified, so the number of locales is a result of the writer's expansion rather than the prompt itself."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story usually conveys emotion through physical imagery and metaphorical language (e.g., coldness in the stomach, heaviness in the air, shame as a smell, fear as a tremor), rather than directly labeling feelings. Some explicit labels appear, but they are less common than the embodied, symbolic style.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires exploring Buddy's 'inner struggle' and contrasting his realism with his lingering idealism, which encourages emotion to be shown indirectly through bodily or metaphorical language. However, it does not explicitly specify the style of emotional presentation, so this is only loosely prompted."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The main arc about Buddy’s moral awakening is interwoven with several secondary arcs: Elisa’s warning and reappearance, the dog-fighting investigation, the fate of Molock, and Buddy’s legal/rehabilitative aftermath. These are more than one or two minor subplots and structurally interlock with the central plot.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly requires the central arc about Buddy's conflicted participation in delivering puppies to Moloch, the girl's warning about dog collectors, and the antifreeze near Moloch's pit, but it does not require additional subplots such as legal aftermath or rehabilitation. Multiple interwoven subplots therefore go beyond the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Buddy as deeply complicit in cruelty, but ultimately capable of remorse, confession, and partial redemption. It does not present him as purely heroic or purely condemned; instead it maintains a morally mixed, tragic, and self-aware stance.",
+      "prompt_driven": true,
+      "prompt_basis": "ಅವನು ಮೊಲಾಕ್‌ಗೆ ಆಹಾರವಾಗಿ ನಾಯಿಮರಿಗಳನ್ನು ಒದಗಿಸುವಲ್ಲಿ ಇಚ್ಛೆಯಿಲ್ಲದ ಸಹಚರನು",
+      "prompt_reasoning": "The prompt establishes Buddy as an 'unwilling accomplice' and asks to 'explore Buddy's inner struggle' as he helps send two puppies to their fate. That setup strongly points to a morally mixed or tragic treatment of the protagonist rather than a purely heroic or purely villainous one."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The story repeatedly jumps across time: it opens in the present, then moves back to Buddy's teenage years at the racing track, returns to the present, shifts to the afternoon and evening of the rescue operation, then jumps months ahead to the court and rehabilitation center. These are sharp, disruptive transitions that significantly break straight chronological flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies several events that can naturally force temporal shifts: Buddy's present-day act, a warning that motivates reflection, and a broader contrast with his earlier idealism at the dog-racing track. But it does not require flashbacks, time jumps, or a non-linear structure, so the degree of discontinuity is not directly dictated."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

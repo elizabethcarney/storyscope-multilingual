@@ -1,0 +1,67 @@
+{
+  "story_title": "历史课",
+  "prompt_id": 1528,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to a 'you' who is the reader. Characters address each other (Arvu and Shelock), which is interlocutor dialogue, not direct address to an audience. The annotation Arvu appends to his report is written within the fiction and is not aimed at the reader. The note to Emma is an artifact inside the story, addressed to a fictional child. The story never breaks the frame to address the reader or audience as such, so the binary value is 'no' (the story's metafictional content operates through its theme of fiction-making, not through reader address)."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue carries much of the story: the central exchanges between Arru and Serloc, with short quoted lines and attributions, make up a large share of the text. However, substantial narration remains, including the opening setting, the long catalogue of the footage's activities, the physical descriptions of the species, and the closing reflections. Dialogue is neither rare nor dominant, and it does not merely link lengthy exposition, so the balanced mix fits better than frequent dialogue with narrative linking or dialogue-dominant text."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage has several explicit external references: the Ishtar plateau (a Mesopotamian goddess name, applied to a Venusian landform), the Earth-cinema frame (cinema, popcorn, a film night), the invented title 《雨中之歌》, which echoes the 'singing in the rain' cultural artifact, and the 'blue ocean' motif of Earth. These shape the story's twist and ending, but they do not form a dense allusive texture. The narrative mostly relies on invented worldbuilding and its own imagery rather than sustained external reference, so 'several allusions, not dominant' fits better than 'frequent allusions that shape the passage'."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is built around a single investigation: the scientists examining one film reel and interpreting it. The banter between Arvu and Thrloc is characterization rather than a secondary arc. The final discovery of the note to Emma is a brief coda that reframes the main theme and never develops into its own storyline, so it does not count as a substantive subplot."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Arvu is the protagonist, and the narrative endorses him. He corrects his own early misreading, shows generosity toward his colleague, and reaches a humane conclusion that the lasting value of a civilization lies in its imagination and in its tender, ordinary moments. The text frames his insight as admirable and ends on his affirmed vision. It does not present him as flawed, morally compromised, or subversive."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The characters physically occupy one place: the Seventh Dome of the Venus Archaeology Institute on the Ishta Plateau. The other locales (the Antarctic ice sheet where the film was found, the streets, homes, and cinema shown on the film, and the Third Planet itself) appear only as viewed or recovered artifacts, never as places the characters enter. The story does span two worlds in its imaginative scope, which argues against a purely single-location reading, but the meaningful physical inhabitation stays within the dome, so the one-location value fits better than the two-to-four-locale or multiworld options."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative moves almost entirely in chronological present-tense order. The scholars view the film reel frame by frame, and the story follows their investigation step by step. The only real disruptions are a single rewind to an earlier scene (\"将画面倒回\"), brief reflections on the deep past (the 2.7-million-year freeze, the 740-meter burial depth), and a final coda where a discovered note is read after the report is saved. These shifts are few and mild, and they do not fragment the sequence, so the score is low but not minimal."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story mostly conveys emotion through physical signs tied to each species' anatomy: Thirsu's neck frill opens and his pupils narrow, Ar-wu's dorsal sail flushes cold colors and its violet pulse-light rises, and its heat-exchange fins fully unfold. Sensory and figurative language reinforces this, as when Ar-wu's delight is described as the dancer 'receiving the whole world's permission.' Explicit labels such as '兴奋', '困惑', and '喜悦' appear only occasionally. Pure behavioral cues would omit the bodily-sensation detail that dominates the text, and the emotions are not consistently ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

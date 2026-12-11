@@ -1,0 +1,96 @@
+{
+  "story_title": "ಎರಡನೇ ಇಳಿಜಾರು",
+  "prompt_id": 1100,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story includes several explicit external references, especially Greek-derived names and meanings (Thalasia, Aspasia), plus scientific/cultural genre markers like 'Andromeda-Xi-7' and standardized historical-tech terminology. However, these allusions are present mainly as worldbuilding details rather than driving the passage, so the allusive texture is noticeable but not dominant.",
+      "prompt_driven": true,
+      "prompt_basis": "ಥಲಾಸಿಯಾ-ಅಸ್ಪಾಸಿಯಾ ದಂಡಯಾತ್ರೆಯಲ್ಲಿನ ಪುರಾತಂತ್ರಜ್ಞ",
+      "prompt_reasoning": "True. The prompt itself supplies several allusive elements: the names \"Thalasia\" and \"Aspasia\" are explicitly Greek-derived, and the setup centers on an archaeologist, ancient ruins, and a lost world, all of which naturally encourage an allusive texture."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is expository and third-person throughout; it does not directly address the reader or audience with second-person appeals or instructions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requests a story but does not specify whether the narration will directly address the reader or break the fourth wall."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains frequent quoted exchanges throughout nearly every chapter, with dialogue often driving the plot and investigation, but it is still interwoven with substantial narration and description rather than being mostly dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt includes characters and action, but it does not require a dialogue-heavy style or specify the ratio of dialogue to narration."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story meaningfully moves across multiple distinct locales: the planet Thalasia, the planet Aspasia, orbiting spacecraft, and later a new ship traveling toward a distant coordinate. These are more than a few nearby settings within one region, but not a multiverse.",
+      "prompt_driven": true,
+      "prompt_basis": "ಥಲಾಸಿಯಾ-ಅಸ್ಪಾಸಿಯಾ ದಂಡಯಾತ್ರೆಯಲ್ಲಿನ ಪುರಾತಂತ್ರಜ್ಞ, ಮೃತವೆಂದುಕೊಂಡಿದ್ದ ಥಲಾಸಿಯಾ ಗ್ರಹದ ಮೇಲೆ\n\nಅದರ ಜವಳಿ ಜಗತ್ತು ಅಸ್ಪಾಸಿಯಾದಲ್ಲಿ",
+      "prompt_reasoning": "True. The prompt explicitly requires at least two planets, Thalasia and Aspasia, plus expeditionary travel and dangerous pursuits across those settings, which directly supports a multiworld scope."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across large spans of time: from the present expedition to events 12,000 years earlier, then back to the present, then forward one year and two years later. These shifts are frequent and central to the plot, sharply disrupting straightforward chronology.",
+      "prompt_driven": true,
+      "prompt_basis": "ಸಾವಿರಾರು ವರ್ಷಗಳ ಹಳೆಯ ಅವಶೇಷಗಳಲ್ಲಿ\n\nಗ್ರಹದ ಹಿಂಸಾತ್ಮಕ ಇತಿಹಾಸದ ಅಸಾಧ್ಯ ಸತ್ಯವನ್ನು ಎದುರಿಸುತ್ತಾ",
+      "prompt_reasoning": "True. The prompt explicitly mentions ancient ruins and a violent history on the one hand, and on the other hand requires the story to uncover the truth about the girl and the planet's past, which naturally entails temporal movement between present investigation and ancient backstory."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story has several substantive intertwined arcs: the archaeological discovery on Thalasia, the decoding of Aya-ri's tablet, the Thalasia-Asaspia conflict, the contact and negotiation with the As, and the later archival/legacy arc. These are more than one or two minor subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt establishes a central adventure plot with discovery, mistaken identity by the local species, and escape from traps and airship chases, but it does not explicitly require multiple substantive subplots or ensemble arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately presents Brett as a morally constructive protagonist: he seeks understanding, prevents violence, preserves truth, and helps bring reconciliation. Although he operates under danger and uncertainty, the story closes by affirming his role and the ethical value of his choices.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt does not specify the protagonist's moral framing or whether the ending should affirm him; it only asks for the events and conflicts to occur."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story usually conveys emotions through actions, gestures, pauses, tone shifts, and physical reactions (e.g., silence, lowered voices, staring, hesitation) rather than explicit emotion labels or abstract metaphors.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt does not dictate how emotions should be rendered stylistically; it only specifies plot events and dangers, not whether feelings are shown through action, labels, or metaphor."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 2
+    }
+  }
+}

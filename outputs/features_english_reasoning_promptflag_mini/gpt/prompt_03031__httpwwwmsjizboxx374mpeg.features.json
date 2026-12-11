@@ -1,0 +1,96 @@
+{
+  "story_title": "httpwww.msjizboxx374mpeg",
+  "prompt_id": 3031,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is entirely internal and reflective; it never directly addresses the reader or audience with second-person language or overt apostrophe.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require direct address to the reader, and nothing in it implies a second-person or audience-facing narration. A reflective first-person story is requested, but not fourth-wall breaking, so the absence of direct address is not specifically prompt-driven."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of connected physical places: the mother’s house (especially kitchen, study, attic, den), the car on the drive, and briefly the father’s former domestic spaces within the same house. It does not expand into many distinct regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "returns to her mother’s house",
+      "prompt_reasoning": "The prompt strongly suggests a limited set of connected locales by placing the story in the mother’s house and around her practical tasks there. It also mentions the narrator returning there, which naturally keeps the action within a small number of places, so a two-to-four-locale scope is mainly a consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 5,
+      "reasoning": "The story contains a large amount of quoted dialogue throughout, including an opening phone conversation, repeated exchanges between mother and daughter, and short lines embedded across the narrative. Although there is substantial description and reflection, direct speech is frequent enough that dialogue strongly shapes the text, approaching dominance in several scenes.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify dialogue quantity or conversational structure. It asks for a story about returning home, helping with tasks, and uncovering private remnants, but the high proportion of quoted speech is a stylistic choice beyond what is required."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains almost no explicit allusions to external texts, myths, history, brands, or cultural artifacts beyond ordinary proper nouns and a few generic references (e.g., National Geographics, Federal Reserve). These do not form a significant allusive network or shape the prose in the way stronger allusive writing would.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly points toward ordinary household objects, old letters, and search history, but it does not ask for dense allusions to texts, myth, history, brands, or other external references. The low allusive density is therefore not directly dictated by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main arc is the daughter processing her father's death through his computer and hidden history. A small secondary arc involves the revelation of Celia and the parents' earlier engagement, but it remains tied directly to the main emotional plot rather than forming multiple independent subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "returns to her mother’s house in the wake of her father’s death, attempting to help with mundane tasks like fixing the computer, but instead uncovers surprising, private remnants of his life, such as old letters or an unexpected online search history",
+      "prompt_reasoning": "The prompt requires a primary plot of returning after the father's death and uncovering hidden remnants of his life, and it specifically includes examples like old letters and search history. It also invites some secondary material by mentioning inherited habits and the reshaping of grief, but it does not require separate substantial subplots. A one-or-two minor-subplot structure is a natural result of the prompt's main scenario."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The story does not judge the protagonist in a purely heroic or tragic-flaw way; instead it presents him, through the daughter's discovery, as complex, practical, loving, fearful, and imperfect. The narrative stance is nuanced and mixed, emphasizing both his tenderness and his evasiveness.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how the narrative should morally frame the protagonist; it only asks for the narrator's emotional confrontation with grief and memory. An ambivalent stance toward the central figure is a writerly choice, not something directly prescribed."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are mostly conveyed through what characters do, say, and the practical details around them—e.g., the mother’s clipped phone call, the father’s search history, the narrator’s handling of objects and routines—rather than through direct emotion labels or sustained metaphorical interiority.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt emphasizes mundane tasks, concrete details, and digital remnants, which can encourage emotion to be shown through action and objects rather than explicit declaration. Still, it does not explicitly require that emotional expression be conveyed mainly through behavior, so this is only indirectly suggested, not directly driven."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narration is mostly linear, but it includes several noticeable temporal jumps and embedded flashbacks: to the father's death four days earlier, childhood memories, the father's past engagement to Celia, and earlier family scenes. These shifts are meaningful and recurrent, though not so fragmented that the story becomes heavily non-chronological.",
+      "prompt_driven": true,
+      "prompt_basis": "returns to her mother’s house in the wake of her father’s death",
+      "prompt_reasoning": "The prompt explicitly asks the story to move from the present return home into memories and discoveries about the father's past, including old letters and inherited habits. That setup almost requires some temporal movement between present grief and earlier life, making moderate chronological discontinuity prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

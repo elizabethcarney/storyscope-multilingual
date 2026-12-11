@@ -1,0 +1,67 @@
+{
+  "story_title": "ಜ್ವಲಿಸುತ್ತಿರುವ ಎಲ್ವಿಸ್",
+  "prompt_id": 1101,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted exchanges recur across many chapters (the first meeting, the walk to the park, the nursery scene, the late-night talk on the steps, the mother and nephew exchanges). However, long stretches of reflective, interior narration, such as the memory-theory passages, the 'archipelago' section, and the closing chapters, take up much of the text. Dialogue is substantial but not dominant, so the balanced option fits better than either 'rare' or 'frequent with narrative linking'."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story repeatedly invokes external cultural references that shape its meaning: Elvis Presley and his memorabilia (central to the plot and symbolism), Hollywood Babylon, Greta Garbo, Jean Harlow, Rudolph Valentino, Rita Hayworth, Las Vegas, Blue Ridge Moving, Home Depot, and the Buddhist monk photo and sand mandala. These allusions drive the Elvis-as-icon theme and the fire ritual, so they shape the passage. The density is high but not overwhelming. The narrative is mostly interior and memory-driven, so it does not rely on external references throughout, which keeps it below the top score."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The closing italic note addresses the reader directly: 'ಅವನ ಕಣ್ಣಿನ ಕಡೆಯಿಂದ ನೀವು ಒಂದು ರಾತ್ರಿ ಒಂದು ಬೆಂಕಿ ನೋಡಿದ್ದೀರಿ' ('from his eyes, you have seen a fire one night'). This is a direct second-person address to the audience as reader/viewer, not just generic 'you' in aphoristic statements about memory. The binary format requires 'yes' or 'no', so 'yes' corresponds to the 'direct address present' option. The rest of the narration is first-person and does not address the reader."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The core plot (May to September) runs mostly in order, but the narration is frequently interrupted by prolepsis and retrospective commentary. The opening already flags hindsight ('ಈಗ ಅನ್ನಿಸುತ್ತದೆ'). Later chapters jump years ahead: the nursery is demolished 'a year later', the narrator reflects on 'years' before understanding the act, and the boy's question in Chapter 20 leads to a closing frame. The narrator also states that the summer's sequence is 'not linear' but 'like scrapbook pages'. These jumps are frequent and sharp, though the central events remain fairly chronological, so the score is 4 rather than 5."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are mostly rendered through bodily sensations and figurative language rather than labels or bare action. Examples include the heart pounding 'unnecessarily', a heart that 'stopped', something stuck at the throat, and Lindy's hands described as waves on water. Feelings are also carried by extended metaphors such as the archipelago of islands, the 'bent' water surface for attraction, and the sand mandala. Explicit labels do appear ('ನಾಚಿಕೆಯಾಯಿತು', 'ನಿರಾಳ', 'ನೋವು'), and Lindy's inscrutability adds ambiguity, but neither is the dominant mode."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The present-tense action is confined to a few concrete places: the Stratford Lane neighborhood (the narrator's house and the Calvert/Lindy house), Fair Oaks Park, and the abandoned Flore nursery. Other places (Cleveland, Ohio, Michigan, Detroit, Las Vegas, Hollywood) appear mainly as backstory, mental 'islands,' or the destination of the move, not as places the story meaningfully inhabits. That makes the physical footprint two to four locales rather than many within one region or multi-regional."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is built around one thread: the narrator's relationship with Lindy, the arson, and its aftermath as remembered. Secondary elements such as Sandra's job change and move, the sister's remarks, and the Mayers boy in the coda are peripheral. None develops as an interwoven arc with its own rising and falling action, so 'one_or_two_minor_subplots' overstates them."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is neither affirmed as a hero nor condemned as a tragic figure. He admits he knew the arson was wrong, went along with it out of fascination and desire to please Lindy, and then reflects with unresolved regret and some relief. He also builds a compensating self-image as a witness and a 'keeper of memory.' That mix of complicity, self-justification, and self-awareness fits a morally mixed evaluation better than an antiheroic or critical stance."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    }
+  }
+}

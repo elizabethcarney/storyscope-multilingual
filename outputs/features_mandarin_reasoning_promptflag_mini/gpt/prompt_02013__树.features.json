@@ -1,0 +1,96 @@
+{
+  "story_title": "树",
+  "prompt_id": 2013,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is predominantly narrated in descriptive prose, with only a few brief quoted utterances (e.g., '欧达！欧达！' and a short line from Mucides). Direct dialogue appears, but it is sparse compared with the much longer narrative exposition and commentary.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story about a creepy olive tree, Musides, the statue of Tyche, and the bond with Carlos, but it does not ask for dialogue or a dialogue-heavy style. A low dialogue proportion is therefore a writing choice rather than a direct requirement of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience with second-person appeals. The final 'if you...' phrasing is generic and hypothetical, but it does not function as a direct audience address in the story's narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about specific events and atmosphere, but it does not require fourth-wall breaking or direct audience address. Any absence of direct address is incidental to the prompt rather than dictated by it."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily centers on the mountainside olive grove and Carlos’s grave, but it also meaningfully moves to Musices’ workshop/courtyard and the city, with brief references to the mountain road and town below. This is more than one locale but not a broad multi-regional range.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly establishes the mountain olive grove and the grave of Carlos as key locations, and also implies Musides's world of sculpture. However, the exact count of distinct locales is not specified, so choosing a two-to-four locale structure is a story-level decision beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several clear mythic and classical references—e.g., Mount Maenalus, Charon-like underworld imagery, the sculptor Mucius/Muse-related classical naming, and the goddess Tychē/\"Tekhē\"-like figure Trich? specifically 'Tykhe' (提喀) as Fortune—but these references support the atmosphere rather than dominating the narrative as a direct retelling of a specific myth.",
+      "prompt_driven": true,
+      "prompt_basis": "麦那罗斯山上那棵令人不安的橄榄树，它畸形的枝杈在夜风中低语着“欧达！欧达！”。请探究雕塑家穆西德斯失踪背后那诡异的情形，以及他那尊精妙绝伦的提喀像，并思索穆西德斯与他已故的朋友卡洛斯之间那种深厚而又复杂的羁绊；那棵异常巨大、形如人身、长着奇异根须的树，正是从卡洛斯的坟墓中长出的。这个故事应当唤起橄榄园中悄然逼近的恐惧，在那里，一种恶意的自然力量似乎掌握着人类事务的可怕秘密。你的故事必须大约 2000 字长。",
+      "prompt_reasoning": "This is strongly prompt-driven because the prompt itself names a specific mountain and figure from classical mythology, along with Musides, Carlos, Tyche, and a haunting olive-tree setting. Those elements naturally require classical and mythic allusion density in the story."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mostly through bodily and material imagery: fear appears in wet, shining eyes; grief and desire are expressed through roots, stone, mud, breath, and tree-body metaphors. Characters' inner states are rarely labeled directly and are instead embedded in physical descriptions and symbolic transformations.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt demands a haunting, fear-laden story about loss, obsession, and an uncanny natural force, but it does not specifically require that emotion be conveyed through bodily sensation and metaphor rather than direct labels. That mode is a stylistic execution choice."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly proceeds chronologically, but it repeatedly jumps across time to recount past friendship, death, burial, later discovery of the tree, and then years afterward. These shifts are noticeable and disruptive enough to create a non-linear temporal structure, though not so fragmented as to be constant or highly disorienting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires several time-spanning elements: the dead friend Carlos, the tree growing from his grave, Musides's statue, and Musides's disappearance. These naturally encourage retrospective jumps, but the precise amount of chronological disruption is not explicitly specified."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one main arc: the death of Carlos, the growth of the strange tree, and Musides' obsession culminating in the theft of the statue and his disappearance. There are a couple of secondary threads, such as the townspeople's rumors and the explanation of the tree's meaning, but they serve the central plot rather than forming independent interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives a central plot framework and a few required elements, but it does not ask for subplots. Any minor side threads, such as rumors or secondary explanations, are additions made by the writer rather than something directly demanded by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative ultimately treats Musides with sympathy but also frames his devotion as a fatal excess—his inability to accept loss and his obsessive love help lead to his downfall. The ending is tragic and morally cautionary rather than wholly affirmative or antiheroic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about Musides's disappearance, his masterpiece, and his bond with Carlos, but it does not specify the moral evaluation of Musides. A tragic or cautionary stance is a narrative interpretation, not an explicit prompt requirement."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

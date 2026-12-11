@@ -1,0 +1,67 @@
+{
+  "story_title": "The Fire-Test",
+  "prompt_id": 1405,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted speech is substantial throughout: the frame exchanges among the boy, Aunt Tempy, Daddy Jack, and Uncle Remus, plus Uncle Remus's long embedded tale, which is rendered as quoted paragraphs. However, the text also has extensive descriptive and interior narration (the opening scene-setting, the account of the earlier dispute, the closing reflections), so it is neither dialogue-dominated nor rare dialogue. The balance sits in the middle of the scale."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage draws on the Brer Rabbit folk-tale tradition and its cast (Brer Fox, Brer Terrapin, Brer Buzzard, Brer Robin, Daddy Mole), and echoes proverbs such as 'tail ter ketch up wid de head' and 'put salt on hit.' These references are recognizable and recur, but they are not dense enough to dominate the texture. The story's own original narrative, dialogue, and frame drive it, so the allusions are several rather than frequent or shaping."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The frame stays in one place, the cabin doorway in the quarter beside the big house yard. The embedded tale moves through several sites (the clearing, the piney woods, the creek, the swamp and canebrake, the far side of the fire line), but all of them lie within one rural woodland region. The story does not leave that region for any other part of the world, so it is neither a single location nor a multi-regional or multiworld setting."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around one embedded tale of Brer Rabbit and the fire. A frame arc runs alongside it: the quarrel among Aunt Tempy, Daddy Jack, and the boy over the song, and the boy's learning of the work-song at the end. These secondary threads are substantive and interweave with the main tale, but there are only a few of them, and they do not form a large ensemble of separate arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative explicitly identifies Brer Rabbit's flaw as vanity and boastful reliance on 'smartness' and 'tongue' over sense and truth. His boast fails under the fire, and the story presents this as the cause of the danger. He is not condemned outright: he admits the failure, turns to the plain work of clearing the ground, and learns humility, though the narrator still treats his pride as the defining weakness rather than granting him unqualified heroism."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "Uncle Remus directly addresses his listeners as listeners within the telling. He says \"mark me\" to the audience during the embedded tale, and he uses \"honey\" and \"suh\" to the child (\"Smoke, suh, long befo' any blaze show\"). These are explicit second-person addresses to the audience as audience, not just characters speaking to one another. The option \"no direct address\" does not fit because such forms appear several times, and the story's frame is built around oral address to a listening audience."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. The frame moves forward in one evening, and the embedded tale unfolds in clear sequence: the dry spell, the gathering of creatures, the fire, the failed song, the work, and the aftermath. The only disruptions are a brief flashback to the previous night's quarrel, a summary prolepsis ('From dat time on...'), and a speculative look toward Brer Rabbit's future. These are signposted and do not scramble the order of events, so the disruption is mild rather than sharp or frequent."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Most emotion in the story is shown through physical action and gesture rather than named feelings. Uncle Remus worries his hat brim and lets his pipe go out unnoticed. Aunt Tempy's fingers tighten and loosen, her lips set, and she gives a small sniff. Daddy Jack draws lines in the dust and gives sidelong looks. The boy leans in, edges nearer, and draws a breath he seems not to know he held. Explicit labels such as 'anxious,' 'unsatisfied,' and 'relieved' appear, but only occasionally. Embodied metaphors like 'the very air look skeered' and 'brag turn thin' are rare, so the dominant mode is behavioral."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

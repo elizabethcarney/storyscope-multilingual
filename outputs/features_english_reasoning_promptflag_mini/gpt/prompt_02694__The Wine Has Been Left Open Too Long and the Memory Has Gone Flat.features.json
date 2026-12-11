@@ -1,0 +1,96 @@
+{
+  "story_title": "The Wine Has Been Left Open Too Long and the Memory Has Gone Flat",
+  "prompt_id": 2694,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: Vindemiatrix Σ’s atmosphere/planetary exterior, the Maelstrom Labyrinth and its chambers/amphitheaters, a quieter corridor/rest cell, and an exterior ledge. These are more than one locale but not a broad regional, international, or multiworld traversal.",
+      "prompt_driven": true,
+      "prompt_basis": "Stileen attends the Sonority Gathering in the Maelstrom Labyrinth on Vindemiatrix Σ",
+      "prompt_reasoning": "The prompt specifies a single event location, the \"Sonority Gathering in the Maelstrom Labyrinth on Vindemiatrix Σ,\" and does not require broader travel. A story could plausibly stay mostly in that one setting with a few adjacent spaces, so a small set of locales is a direct consequence of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never directly speaks to the reader or audience; all apostrophes are to in-story characters, not the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct reader address or metafictional commentary. A no-direct-address narration is a general stylistic choice, not something explicitly supplied by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by long stretches of narration, description, and interior reflection, with dialogue appearing in intermittent exchanges between Stileen, attendants, Orujen, the registrar, and Enhedu. Quoted speech is important but not frequent enough to balance the narrative, let alone dominate it.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue the story should contain. It requires a short story about Stileen and other delegates, which may imply some exchanges, but the predominance of narration over dialogue is a writerly choice rather than a direct prompt requirement."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes a few explicit external references—most notably the star name Vindemiatrix, the mythic/classical-sounding title Enhedu, and some cosmology-like allusions—but the prose is largely worldbuilding-driven rather than densely dependent on outside texts, brands, or historical artifacts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names \"Vindemiatrix Σ\" and the setting \"Maelstrom Labyrinth,\" which can encourage a mythic or astronomical feel, but it does not require explicit external allusions beyond those names. Any additional allusive density is mostly a stylistic choice."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly leaps across immense spans of time: five thousand suns, three hundred empires, seventeen eons of searching, two million years of solitude, a gathering that occurs once every eleven hundred years, and references to worlds and beings long dead. These jumps are frequent and sharply discontinuous, constantly breaking linear present-time narration.",
+      "prompt_driven": true,
+      "prompt_basis": "Stileen, an ancient being seeking the \"sweet sleep\" of final death after eons of existence in a universe plagued by ennui",
+      "prompt_reasoning": "This is strongly supported by the prompt, which explicitly asks for an ancient being seeking death after eons of existence and frames the story across vast temporal scales. The temporal jumps and discontinuity follow naturally from \"ancient being,\" \"eons of existence,\" and the event's long-lived cosmic context."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story repeatedly names emotions directly—e.g., Stileen is described as 'exhausted,' 'weary,' 'angry,' 'hope,' and 'despair'—rather than mainly implying them through only action or bodily detail.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore Stileen's profound weariness and her mission to bring about the ultimate end",
+      "prompt_reasoning": "The prompt explicitly asks to \"Explore Stileen's profound weariness,\" so direct emotional labeling is clearly invited. The story's use of named emotions is therefore a direct consequence of the prompt's emotional focus."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by one main arc: Stileen’s attempt to use the Sonority Gathering to impose universal release/death. The only clear secondary thread is the counterpoint introduced by Enhedu, who challenges her plan and complicates the climax. There are not multiple independent subplots or ensemble arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "even as other delegates present sounds of both destruction and rebirth",
+      "prompt_reasoning": "The prompt requires the protagonist's main mission and also says \"even as other delegates present sounds of both destruction and rebirth,\" which establishes at least a countervailing secondary thread. That supports one or two minor secondary arcs, though not a more complex ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully condemns nor fully endorses Stileen. It frames her as exhausted, sincere, and motivated by a form of mercy, yet also dangerous, overreaching, and willing to end all existence without consent. The ending preserves this tension rather than resolving it into a simple heroic or tragic judgment.",
+      "prompt_driven": true,
+      "prompt_basis": "intending to present a sound that she believes will release everyone from the coil of mortality",
+      "prompt_reasoning": "The prompt sets up a morally complex premise: Stileen wants to \"bring about the ultimate end\" and believes her sound will \"release everyone from the coil of mortality.\" That combination strongly invites an ambivalent treatment rather than a purely heroic or purely condemnatory one."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

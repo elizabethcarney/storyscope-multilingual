@@ -1,0 +1,67 @@
+{
+  "story_title": "1987，赛马",
+  "prompt_id": 1056,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears throughout, with short exchanges between Andrew, Dad, Theresa, and Carol in nearly every section. However, much of the text is long interior narration, observation, and reflection on Andrew's perception (the racetrack smell, the 'place' where he stores his father's words, the sections on the horses and the setting). Dialogue is neither rare nor dominant, and its exchanges are often separated by extended narrative passages, so option 3 fits better than option 4, which implies narration mainly linking dialogue, or option 2, which implies rare dialogue."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in close third person on Andrew and never addresses the reader as 'you' or as an audience. The closing italicized coda describes the city and the car from an external vantage but does not speak to a reader. Characters speak only to each other, and 'you' appears only in dialogue between them (e.g., Andrew's advice to his father). Nothing in the text breaks the fictional frame to address the reader directly. The value is 'no' under the binary format, which corresponds to the 'no direct address' option."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: real brands and places (Oreo cookies, Coca-Cola, the Volvo, WBBM radio, I-90, Evanston, Martindale), the real magazine 《少年科学》, and the horse name Autumn Frost. These recur and add concrete texture, but they are functional scene-setting rather than a dense allusive fabric. The passage's figurative language and interior reflection carry it, not allusion, so the density is more than minor but well short of shaping the whole text."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's main setting is the Oak Lawn racetrack, with its seats, concourse, and exit stalls. The father's car, the I-90 drive, and the parking lot are also meaningfully inhabited at the opening and closing, so the story uses more than one locale. Evanston, Martindale, and the southern market are only mentioned offstage, so they do not count. The story stays within one region (Chicago area) and never reaches a multi-regional or international scope, so the count is two to four locales rather than many or multi-regional."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Dave's effort to win Terese through the persimmon gesture. Secondary threads exist: Andrew's mother Linda and her oil painting (brief, mostly offstage), the injured horse that is led away, the knitting old woman, and the Autumn Frost race. These are substantive enough to color the story but remain minor and do not form an ensemble of interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative's moral center is Andrew, a nine-year-old whose honest, perceptive observations expose his father's performance and push him toward authenticity. The story frames Andrew's candor ('真实') as admirable and rewarded: the father finally acts sincerely and buys the persimmons, and the closing mood is warm. Andrew is not given a tragic flaw, and the story does not treat him ironically or as antiheroic. The stance is clearly affirmative, though 'heroic' is a generous label for a quiet, observant child."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological within a single Saturday at the racetrack, from arrival through the final race and the drive home. Disruptions are brief and mild: background summaries such as Teresa's six-month presence, the mother's 'ah' from earlier, Teresa's account of her first visit two years ago, and the narrator's occasional 'later he understood.' These are short, embedded retrospectives that do not scramble the main sequence, so the score sits at the low-to-mild end rather than 1 only because of these recurring embedded flashbacks."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is most often conveyed through bodily sensation and figurative comparison. Examples include the 'tightening' in Andrew's chest, Weidi's knuckles going pale, his Adam's apple moving, and his voice 'like dough rolled by a rolling pin' or 'like a rubber band' pulled taut. Explicit emotion labels are rare, and the story does not rely mainly on action alone or on consistently ambiguous suppression, though some feelings stay partly hidden."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

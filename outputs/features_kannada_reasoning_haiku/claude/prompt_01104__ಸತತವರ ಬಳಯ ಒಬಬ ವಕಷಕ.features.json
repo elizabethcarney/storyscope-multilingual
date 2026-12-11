@@ -1,0 +1,67 @@
+{
+  "story_title": "ಸತ್ತವರ ಬಳಿಯ ಒಬ್ಬ ವೀಕ್ಷಕ",
+  "prompt_id": 1104,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears mainly in Part 1, where Daniel and Marcus explain the deal, and briefly in Part 2 with the keys and candle instructions. After that the story is almost entirely interior monologue and narration. The few later lines, such as Jarrett's 'ಕೇಳುತ್ತಿದ್ದೀಯ?', the patient's 'ನೀರು...', and the exchange with the officer, are sparse. Dialogue is therefore rare but clearly present, not frequent or dominant, and far from absent."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: the Castro neighborhood and San Francisco State University, Netflix, the 911 emergency service, Elizabeth Loftus's memory research (named directly), and the Victorian architectural style. Scientific concepts such as amygdala, fight-or-flight, and pareidolia also recur. These references are numerous enough to be more than one or two minor touches, but they serve mainly as grounding and do not form a dense allusive texture. The passage's weight rests on its own psychological narration rather than on external texts or myths, so the density falls short of 'frequent allusions that shape the passage.'"
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in close third person on Jarret and never addresses the reader as 'you' or as an audience. The only second-person address ('ನೀನು', 'ನೀನು ಒಳಗೆ ಹೋಗಿ') comes from Markus speaking to Jarret inside the story, which is character-to-character dialogue, not direct address of the reader. The closing italic paragraph about Thomas Ellis is an external summary, but it does not speak to the reader. The binary value is therefore 'no'."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "Nearly all the action takes place in one building, the derelict three-story Victorian house in the Castro district. The story also opens in a San Francisco bar where the bet is made, and it recalls Jarrett's apartment on California Street and the university. The bar and house are both physically depicted and drive the plot, and the apartment and street appear as remembered or glimpsed places. That makes roughly two to four distinct locales. They all sit within a single city, so the story is not spread across a region, and the house, not the bar, carries the narrative weight, which rules out the single-location option."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is essentially a single thread: Jarett's bet, his night in the room, and the discovery that the man is alive. The only other strand, Daniel and Marcus's motive and the owner Thomas Ellis's backstory, appears only in the closing italicized coda and is not developed as a substantive secondary arc."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "Jarett is characterized by an overconfident rationalism. He dismisses his fear as mere chemistry, rationalizes away the moving corpse and the breathing, and only acts on the living man after a delay. The closing lines explicitly critique this stance: ignoring fear that tells the truth is 'the most dangerous foolishness.' He is not a heroic exemplar, nor is he fully subversive, and his eventual rescue is a corrective rather than a vindication of his method."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Jaret's emotions are conveyed mainly through bodily sensations and figurative language. Examples include his heart rate rising, adrenaline entering his blood, sweat on his body, his stomach twisting or sinking, trembling fingers, and a 'hollow' stomach. The story also personifies his brain as an 'amygdala screaming: run' and a 'cortex' saying 'this is normal'. Explicit emotion labels appear only occasionally ('ಭಯ' is mostly denied or analyzed rather than named as a feeling), and the emotions are not consistently suppressed or ambiguous. Behavioral cues such as moving toward the sound or kicking the door appear, but they are secondary to the body-and-metaphor rendering of fear."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is almost entirely chronological, moving hour by hour from 1:00 AM to dawn, with explicit clock timestamps in nearly every part. Disruptions are minor: brief backward references (the unpaid meal 'from a few days ago,' the first-glimpse memory the protagonist re-examines) and a short ending coda that reveals the victim had lain unconscious for three days. These are sparse and do not fracture the linear flow, so the score is low but not the minimum, given the coda's sharp retrospective shift."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

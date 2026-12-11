@@ -1,0 +1,67 @@
+{
+  "story_title": "西迪",
+  "prompt_id": 1948,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in several scenes, including the station master's warning, Yang's invitation to the frog spawn, the Abyssinia exchanges in the storehouse, the farewell, and the reunion. However, most of the text is extended narration and summary: the three-week summer, the war years, Xidi's wanderings, and the Ethiopia period are told in long expository passages with little or no quoted speech. Dialogue is present but clearly a minority of the text, so the story does not reach a balanced mix."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across many real places in several countries: Brussels, Liège, Antwerp, and Bruges in Belgium; Paris, Lyon, Marseille, and France in general; Geneva; Alexandria in Egypt; and Ethiopia (Abyssinia), where Xidi spends over half a year. It also covers a long span of wartime Europe. This is clearly more than a few locales or a single region, but it is still one realistic world rather than a multiverse, so option 4 fits better than option 2 or 3 and better than option 5."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: the historical name Abyssinia and the Italian war against its emperor, Alexandria, Marseille, Belgian cities such as Liège, Antwerp and Bruges, Latin grammar, and the WWII setting with its signals, ration coupons and borders. Abyssinia becomes a recurring symbol that shapes the story's emotional arc. However, the references are mostly geographic and historical rather than dense intertextual or mythic allusion, and the text does not rely on external works or cultural artifacts to carry its meaning. That places it at 'several allusions but not dominant' rather than frequent or very dense."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and close to Sidi, and it never turns to a reader or audience as 'you' or 'dear reader.' Every second-person 'you' is spoken by a character (Yang, the stationmaster, Sidi herself) or is generic free-indirect phrasing, such as '哭泣只会让大人们更慌乱…把你交给另一个大人', which is not an address to the reader. The allowed values are inconsistent (the list gives 'no direct address' and 'direct address present' alongside 'yes'), so I used the binary 'yes'/'no' format required by the response rules. Under that format, 'no' is the correct answer."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily sensation and figurative language rather than labels or bare action. Examples include the chest that 'moved' and then 'grew quiet', the nose that 'stung' (鼻子一酸), the news that 'fell like a hammer', and the 'tightening' of the heart at the sight of the栗树. Explicit labels like '她想哭' appear only occasionally, and behavior such as holding the compass or refusing to cry is usually paired with an embodied or metaphorical image. Suppression and ambiguity are present but do not dominate, so 'consistently_ambiguous_or_suppressed' fits less well."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized around one central thread: Xidi's childhood bond with Yang and their shared dream of Abyssinia, which returns at the end. Secondary strands, including her parents' estrangement, the wartime displacement and refugee years, her unfinished romance, and the Dewitt family's aging, run alongside it as background or brief arcs. They do not form several substantial, interwoven storylines or an ensemble, so 'one or two minor subplots' fits better than 'multiple interwoven subplots'."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats Xidi sympathetically throughout. Her endurance as a displaced child, her persistence through war, and her eventual journey to Abyssinia are presented as admirable, and the ending affirms her as having found a true home. Her restlessness and emotional guardedness are described with understanding rather than framed as a flaw she must overcome, and the story does not critique her or undercut her arc, so the stance is affirmative rather than critical, ambivalent, or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological, moving from the eight-year-old's first arrival through the three-week stay, the August departure, the war years, the Ethiopia trip at thirty, and the return to the station. It has several sharp leaps: 'after many years' skips, a war-era summary, and proleptic glimpses such as 'she would later recall that look countless times.' These disrupt flow noticeably, but they are signposted and the overall sequence stays clear, so the score is moderate rather than high."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

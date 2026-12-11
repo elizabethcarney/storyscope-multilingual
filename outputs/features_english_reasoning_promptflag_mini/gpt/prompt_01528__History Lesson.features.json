@@ -1,0 +1,96 @@
+{
+  "story_title": "History Lesson",
+  "prompt_id": 1528,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience as 'you'; it remains in third-person exposition and dialogue among characters.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require direct address to the reader or audience. It specifies a story about the Venusian Historian presenting findings to reptilian colleagues, which fits ordinary third-person narration and dialogue among characters, but nothing in the prompt asks the narrator to break the fourth wall."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial direct speech throughout the lecture and discussion—many quoted exchanges between Tzsk and the faculty—but it is still dominated by narration, description, and extended exposition, so dialogue is frequent rather than dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story centered on a presentation of findings to colleagues, which naturally encourages dialogue and discussion, but it does not specify how much of the final text should be dialogue versus narration. The proportion is a stylistic choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits the Hall of Stratigraphic Memory on Venus, but it also meaningfully includes the buried vault/excavation site on the Third Planet and the film’s reconstructed interior scenes from that world. These are distinct physical locales, but not many enough to count as 'many within one region' or 'multi-regional.'",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly supplies a small set of places: the Venusian setting of the historian presenting to colleagues, and the recovered artifacts from the ice-covered Earth. That supports a limited number of meaningful locales, but the exact count of two to four locales is still an interpretive choice rather than something directly specified."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit references to external cultural material and historical imagination—e.g., Venusian academia, the Third Planet/Terra, archival archaeology, and later mentions of textbooks and memorial mosaics—but it does not rely heavily on named real-world texts, brands, myths, or dense quotation. The allusive texture is substantial yet remains secondary to the original worldbuilding.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt itself includes some built-in allusive material such as the 'Third Planet,' 'Venusian Historian,' and 'ice-covered Earth,' but it does not ask for frequent external allusions to myths, history, brands, or named cultural artifacts. Any moderate allusive density is more a consequence of the speculative setup than a directly required feature."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by one main investigative/academic plot about interpreting the recovered film and artifacts. There are a few secondary strands—especially the lecture’s accumulating hypotheses and the later revelation about the pets—but these function as developments of the central arc rather than multiple independent subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a main investigative arc about interpreting artifacts and the film, plus a final unexpected revelation. It does not ask for multiple independent subplots, so any minor secondary strands are optional additions rather than direct prompt requirements."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative ultimately treats Tzsk as intellectually earnest and sympathetic, but also fallible, overconfident, and subject to ironic reversal. The story is not a simple heroic triumph or a tragic moral failure; instead it is a mixed, self-correcting revelation that gently critiques the protagonist’s assumptions while remaining broadly appreciative of him.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for scientists striving to reconstruct the truth before a final revelation, but it does not specify how the narrative should morally frame the Venusian Historian. An ambivalent or mixed evaluation of him is a writerly choice, not a direct instruction from the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it includes several clear temporal shifts: the framing present of the lecture, historical exposition about the Third Planet's past, references to prior expedition work and prior generations, and a major jump to a future epilogue about how the discovery will be remembered. These shifts are noticeable and sometimes abrupt, though not so frequent or fragmented as to make the story highly discontinuous.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires historical investigation, the artifacts' recovery from the ice-covered Earth, and a final unexpected revelation, which implies movement from present-day discussion to past events and then to a concluding twist. However, the exact degree of temporal discontinuity and the use of future epilogue material are not explicitly mandated."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story conveys emotions mostly through actions, posture, tone shifts, and ritualized behavior rather than direct labels; for example, scholars hiss, laugh, bristle, and grow silent, and the bipeds' feelings are inferred from smiles, touch, and communal activity.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not prescribe how emotions should be conveyed. It mentions scientists interpreting alien physiology and incomprehensible activities, but not the specific narrative technique of showing emotion through behavior rather than explicit labels."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 0,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

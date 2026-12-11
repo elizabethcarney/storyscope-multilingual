@@ -1,0 +1,67 @@
+{
+  "story_title": "The Senator's Daughter",
+  "prompt_id": 1788,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is central in key scenes: the breakfast confrontation, the carriage conversation, the Refuge registrar exchange, the Newton-Wanlee corridor clash, and the recovery-room reunion. Large stretches of exposition still carry the story, including the Vegetarian movement history, the Refuge description, the decade-long time skip, and the reflective closing passages. The balance sits in the middle rather than tipping toward either pole."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct sites, including the Newton residence and dining room, the Senate and its committee anteroom, the Frigorific Refuge and its cryonic theatre, Daniel's lodgings, the conservatory, and the recovery room. Nearly all of them lie within one city, Washington, so the story stays in one region rather than crossing into multiple regions or worlds. The distinct locales are numerous, which rules out the two-to-four option."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several identifiable allusions: Daniel Webster, the name of Daniel's full name, which evokes the nineteenth-century American statesman; the Sleeping Beauty fairy tale, invoked in the press illustrations of Clara; the 'future Egypt' image of sarcophagi; and the mythic-allegorical mural of Winter, Memory, and Civic Patience. These are scattered across the text, but the story's allusive texture is not dominant. Most of its world-building (the Vegetarian movement, the Suspended Animation Act, the Frigorific Refuge) is invented rather than drawn from external sources, so the allusions do not shape the passage as a whole. That places it at 'several allusions but not dominant' rather than the denser levels."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to a 'you' who is the reader. Second-person forms appear only inside dialogue (Clara to Elsie, Daniel to Clara, Clara's lecture line 'Do not praise me'), and those are addressed to characters or an in-story audience, not to the reader. The phrase 'Ten years can be crossed quickly in narrative' refers to narrative time in general and does not address the reader. The story's self-positioning is reflective but not directly interpellative. Note: the format rules specify yes/no for binary features, but this feature's listed values include 'no direct address', which is the closest match to the text."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several substantial arcs alongside Clara's romance: Daniel's political career (commission work, the Family Concord revisions, the Vegetarian movement's evolution), Senator Newton's decline and reconciliation with his daughter, the amendment of the Suspended Animation Act, and Elsie's loyal presence. These arcs are braided together rather than serving as minor background, so 'one or two minor subplots' understates their weight."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Clara is framed as a figure of courage and self-determination who refuses to be bartered by her father and insists on her own will. The narrative ends by honoring her, with her father's reconciliation and a marriage on her terms. It does complicate heroism by critiquing the need for such sacrifice ('Do not praise me for surviving an indignity'), but it does not treat her as a tragic flaw or antihero. The overall evaluative stance is affirmative."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily sensation and figurative language: Clara's 'heartbeat was clear as a clock in her ears,' 'tears rose so fast she felt anger at her own body,' 'a pulse flickered at his temple,' and 'the body has arguments the spirit cannot conclusively defeat.' Weather and frost metaphors track inner states throughout. Explicit labels appear ('she felt suddenly tired,' 'Clara felt the cut'), but they are less frequent than embodied or metaphorical rendering. Behavioral cues carry some weight, but the narration usually reaches for the body or the weather rather than action alone, so the other options fit less well."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is largely chronological. Its main disruption is the sharp ten-year suspension ellipsis, which is clearly signposted, followed by summary leaps such as 'In the fourth year of Clara's suspension,' 'In the seventh year,' 'By then he was forty,' and the years-later coda. The story also briefly moves to Daniel's perspective and makes some prolepsis, such as the 'Clara in legal effect had not yet turned thirty' line. These jumps are frequent enough and sharp enough to be noticeable, but they are cleanly marked and never reorder events, so the flow stays largely straightforward. That places it at a moderate level rather than a high one."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

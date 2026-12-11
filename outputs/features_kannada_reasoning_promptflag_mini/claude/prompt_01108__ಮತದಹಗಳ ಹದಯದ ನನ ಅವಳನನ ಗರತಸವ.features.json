@@ -1,0 +1,96 @@
+{
+  "story_title": "ಮೃತದೇಹಗಳ ಹಾದಿಯಿಂದ ನೀನು ಅವಳನ್ನು ಗುರುತಿಸುವೆ",
+  "prompt_id": 1108,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration occasionally uses the second person only in quoted dialogue or generic internal reference, but it does not directly address the reader/audience as 'you' in an explicit narrator-to-reader mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about Rai entering a VR system to retrieve Rack and surviving the journey, but it does not require the narration to address the reader directly. So the absence of fourth-wall breaking is not something the prompt explicitly determines."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few recognizable external/cultural references and genre artifacts—most notably cyberpunk terms and a few named concepts like 'ICE,' 'VR network,' and 'cybernetic' conventions—but it does not rely on a dense web of specific allusions to external texts, myths, history, or brands. Its references are mostly worldbuilding vocabulary internal to the story rather than sustained allusive texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a cyberpunk premise with a virtual reality system, a gang boss, and digital danger, which can encourage genre vocabulary, but it does not call for explicit external allusions or a particular allusive density. The low allusion level is therefore a choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains frequent quoted exchanges throughout the plot, especially in the middle sections (with Mexzjin, the ICE-rack dialogue, and the final extraction), but it still includes substantial narration and description. Dialogue is prominent without fully dominating the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a narrative about Rai's journey and conflicts, but it does not specify how much dialogue versus narration the story should use. Frequent dialogue is a stylistic choice rather than a direct prompt requirement."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct physical locales: Rai’s apartment, the Scrapyard 7/bar entrance, the undercity market, and the Catacomb layers, which are all part of the same city-region rather than many separate regions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does specify one major physical setting and a journey through a virtual system, but it does not fix the exact number of distinct locales. Choosing two to four locales is an authorial structural decision beyond the prompt's explicit instructions."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Rai’s rescue/heist mission. Secondary arcs are limited to a small number: her evolving relationship with Rack and the data-leak/police corruption thread, but they are tightly integrated rather than multiple independent subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly gives a main plot—Rai entering the VR system to retrieve Rack after his body is destroyed—and mentions some secondary pressures, but it does not require only one or two minor subplots. The limited subplot structure is not directly dictated."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The story ultimately frames Rai positively: she risks herself to recover the data, expose corruption, and honor Rack’s sacrifice. Although she is cynical and morally rough-edged, the narrative closes by endorsing her growth, loyalty, and courage rather than condemning her.",
+      "prompt_driven": true,
+      "prompt_basis": "ತನ್ನ ಅಪ್ರತೀಕ್ಷಿತ ನಿಷ್ಠೆ ಮತ್ತು ರ್ಯಾಕ್ ಹಾಗೂ ಡೇಟಾವನ್ನು ರಕ್ಷಿಸುವ ಬೆಲೆಯೊಂದಿಗೆ ಹೋರಾಡಬೇಕು",
+      "prompt_reasoning": "The prompt frames Rai as a central protagonist whose mission is driven by loyalty and danger, and it asks to explore her unexpected loyalty and the cost of protecting Rack and data. That strongly supports a positive or heroic framing of her, making this value largely prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The story frequently and sharply disrupts chronological flow through large temporal leaps: it opens in medias res after Rack's death, then moves back through several days of preparation, shifts into a long virtual-reality sequence, returns to the physical aftermath, and ends with a three-month epilogue. These are substantial, repeated jumps rather than a mostly linear progression.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires several chronological elements that invite large time shifts: Rack's body has already been destroyed, Rai must then enter the VR system, and the story should follow her journey and aftermath. However, it does not explicitly demand frequent sharp discontinuities or an epilogue jump, so the extreme temporal fragmentation is not directly specified."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story primarily conveys emotion through bodily and sensory language, such as tight throat, dry eye, blood taste, pressure in the head, and physical reactions during fear, grief, and love. While some emotions are named explicitly, the dominant style is embodied and metaphorical rather than direct labeling.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for Rai's journey, her struggle with loyalty, and the cost of protecting Rack and data, which may encourage emotionally intense prose, but it does not prescribe how emotions must be rendered stylistically. Embodied, sensory emotion is an authorial choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

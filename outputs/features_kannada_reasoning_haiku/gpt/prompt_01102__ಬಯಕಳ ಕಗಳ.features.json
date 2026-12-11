@@ -1,0 +1,67 @@
+{
+  "story_title": "ಬಿಯಾಂಕಾಳ ಕೈಗಳು",
+  "prompt_id": 1102,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in short, scattered exchanges (Biyanka's 'ಉಪ್ಪು, ದಾರ...', Mrs. Valerie's warnings, the brief 'ನೀನು ಭಯಪಡ್ತೀಯಾ?' exchange). Most of the text is interior narration, sensory description of hands, and summary of Ran's devotion and the ritual. Dialogue is present at key turning points but makes up a small share of the whole, so it is rare rather than balanced or frequent."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and never addresses a reader or audience as such. Characters speak to one another (Ran, Biyanka, Mrs. Valerie), and their 'you' is always directed at a fellow character within the fiction, never at the reader. The story's closing section stays in the diegetic frame, with no authorial aside or direct appeal to the reader. The allowed values list also includes 'no direct address' and 'yes, direct address present', but the response-format rules require a binary yes/no, so 'no' is used here."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains few explicit allusions. The shop name 'Merro and Sons' and the name Bianca carry faint literary or cultural echoes, and the household's hand-lore resembles folk and Gothic traditions without naming any specific text, myth, or history. That amounts to one or two minor allusions rather than a dense or shaping allusive texture."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of places: the shop 'Merro & Sons' on the town's edge, Rann's small room, and the Gray House on the hill outside town, with its library, main room, and back room. The main action shifts between two core locales (the shop and Gray House), and the town and market appear only briefly. The story never leaves the one region, so it doesn't fit the broader 'many within one region' category as strongly as it fits a two-to-four locale pattern."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told almost entirely in chronological order. Section breaks (***) and summary transitions such as 'ಒಂದು ವಾರ... ಮೂರನೇ ವಾರ' and 'ಕಾಲ ಕಳೆದಂತೆ' compress time, but they move forward without disrupting the sequence. The opening routine summary and the closing morning image are mild departures from strict linearity, not sharp jumps. A low score fits better than a middle or high one."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is built around a single line of action: Ran's fixation on Bianca's hands, his move into Grey House, and his surrender to the hands' rule. The town gossip about Mrs. Valerie and the shop routine are background texture rather than secondary arcs with their own development or resolution, so no substantive subplot interweaves with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not simply celebrate Ran's self-abnegation as heroic, nor does it fully condemn him. It describes his final state as both 'terrifying and noble' (ಭಯಾನಕವೂ ಉದಾತ್ತವೂ) and ends with him content while acknowledging that 'his hands are no longer his.' The moral valuation of his surrender to the hands is deliberately held in tension, so the evaluative stance is mixed rather than clearly affirmative, critical, or subversive."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often rendered through bodily sensations and figurative images rather than labels. Ran's reactions appear as a chill that 'ran through him like lightning' when Biyanka touches him, a dry throat, a pounding heart, tears filling his eyes, and a tightened breath. The hands act as a metaphorical emotional channel throughout. Explicit labels such as 'ದಿಗಿಲಿನಿಂದ ನಡುಗಿದ' (trembled with dread) and 'ತೃಪ್ತನಾಗಿದ್ದ' (he was content) appear only occasionally, and behavioral cues are secondary to the physical imagery. The emotional state is not consistently ambiguous or suppressed, since the narration does name feelings and renders them vividly."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

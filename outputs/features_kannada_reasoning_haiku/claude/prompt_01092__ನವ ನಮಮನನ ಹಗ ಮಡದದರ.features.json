@@ -1,0 +1,67 @@
+{
+  "story_title": "ನೀವು ನಮ್ಮನ್ನು ಹೇಗೆ ಮಾಡಿದ್ದೀರಿ",
+  "prompt_id": 1092,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly all of the present-tense action takes place in one site: the Traveler's Chapel at the Starlight Rest Stop on Highway 47, with its benches, altar, and single bulb, and the wall outside where Daniel's song is written. The other places (a former church, a friend's sofa, Thomas's home) appear only as backstory told in dialogue. They are remembered rather than inhabited, so they do not make the story span multiple locales."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Dialogue appears throughout, especially in the later sections (Bens confrontations, Ryan's replies), and most scenes are built from exchanged speech. Substantial descriptive narration remains, mainly in the opening setting and character introductions, and short tags and summaries link the exchanges. The balance tips toward frequent dialogue rather than an even mix, and the dialogue never dominates to the point of minimal narrative exposition, so option 4 fits better than 3 or 5."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several secondary arcs alongside Ryan's: Maya's painting and her hands, Daniel's song on the wall, the Marcus and Lil stories, and the Tamas flashback. These interweave with Ben's confrontation and the group's ensemble dynamics, so more than one or two minor subplots are present."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Ryan is sincere, humble, and self-aware, and the ending affirms his small, persistent ministry. The narrative does not fully absolve him, though. Ben's accusation about Tamas, whose mother wept for three days and whose son vanished, is conceded rather than dismissed, and Ryan admits he still carries that guilt and has limited power. He is neither a clean hero nor a villain, which fits a morally mixed evaluation."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to a reader or audience as such. Characters address each other (Ryan to Ben, Ben to Maya and Daniel, Maya to Ryan), and the closing lines ('ಅಷ್ಟು ಸಾಕು' / 'That is enough') are narrative observation, not an appeal to the reader. The story's wording is also ambiguous on the binary rule, since the allowed values here are three rather than yes/no. I chose the value that matches the story's content."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has few explicit allusions to named external texts, myths, history, brands, or artifacts. The most concrete references are the Christian ritual objects (the wooden cross, the altar, the prayer for 'eyes to see human suffering') and the generic 'Starlight Rest Stop' sign. The 'Master' tempter and the sea-and-stream metaphor echo biblical and parabolic material only faintly and without naming a source. Because the external references are minor and do not shape the passage, this fits 'one_or_two_minor_allusions' better than 'several_allusions_but_not_dominant'."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotion is mostly carried by observable gesture and action: Ryan's hand tightens on the cross, Daniel's fist clenches, Maya presses her backward fingers together and lowers her face, Marcus's body stiffens, and Ben's green eyes pause or flicker. Some interiority appears through explicit statements ('ಅಳುತ್ತಿದ್ದೆ', 'ಸಾಯಲು ಬಯಸಿದ್ದೆ') and occasional embodied metaphors ('ಬಿಸಿ ನೀರು ಹಾಕಿ ತೊಳೆದ ಹಾಗೆ', 'ಮಾಸಲಾರದ ಗಾಯಗಳಂತೆ'), but these are less frequent. Embodied sensation is a secondary mode, and the suppression theme does not describe the dominant pattern, so behavioral cues fit best as the most common channel."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological, organized as numbered consecutive Wednesday nights. Disruptions are mild: a few analepses (Ryan's past church collapse, the sofa years, Tamas's letter) are delivered through dialogue, and the narrative skips ahead over absent nights (\"ಹನ್ನೊಂದನೆಯ ರಾತ್ರಿ ಬೆನ್ ಬರಲಿಲ್ಲ\" and the three-week gap). These elisions are smooth and do not fracture the forward flow, so the score sits at the low-disruption end of the scale."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

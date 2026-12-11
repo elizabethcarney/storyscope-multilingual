@@ -1,0 +1,96 @@
+{
+  "story_title": "花，仁慈，针，锁链",
+  "prompt_id": 2800,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and does not speak to the reader or audience directly; it only reports events and dialogue between characters.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for direct reader address, a second-person stance, or any fourth-wall device. It specifies a story about Xi Long, her mission, and the cosmological setting, but not narration that speaks to the audience."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial narration and description, but it also includes recurring direct dialogue between characters (e.g., between Xi Long and A Xin, Yi-Ma, and Ge Mai). The dialogue is meaningful and repeated, yet narration clearly remains dominant overall, making it a balanced mix rather than dialogue-led.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story about Xi Long and her mission, but it does not specify how much dialogue versus narration the story should contain. A balanced mix is a stylistic choice by the writer, not something directly dictated by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a small number of external-culture or symbolic references, such as Ω, but it does not rely heavily on allusions to myths, brands, historical events, or other texts. Its style is more original and internally world-built than allusive.",
+      "prompt_driven": true,
+      "prompt_basis": "在这个宇宙里，所有可能的过去都汇流向同一个固定的终点，Ω",
+      "prompt_reasoning": "The only explicit allusive element in the prompt is the symbol Omega, mentioned as a fixed end point. That supports some limited allusion density, but the prompt does not require broader mythic, historical, or literary allusion."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is overwhelmingly centered on one main arc: Hiron's assignment to eliminate Aliche's bloodline and her moral struggle over that duty. There are a couple of secondary threads, such as the investigation of Omega by Iterma and the recurring motif of different worlds, but they support rather than interweave as independent subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "希龙是阿里汗之花的古老守护者，她离开黑轮站，踏上了一项冷酷的使命。希龙必须在不同的世界中细致地找到并消灭阿里汗血脉的后裔，这是她所做出的选择，为的是防止那朵花本身被抹除。请探索她独特不死之身所背负的沉重重担，以及伴随她这必要暴力而来的静默悲伤",
+      "prompt_reasoning": "The prompt clearly centers one main arc: Xi Long leaving Black Wheel Station and carrying out the mission to locate and destroy descendants of the Aliche bloodline. It also asks to explore her burden and silent sorrow, which can function as minor secondary threads, but no multiple independent subplots are specified."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Hiron as both necessary and tragic. She commits repeated killings, which are morally painful and questionably justified, yet the story also reveals her actions as part of an impossible cosmic role. The ending neither fully condemns nor celebrates her, but frames her as a burdened, morally mixed figure.",
+      "prompt_driven": true,
+      "prompt_basis": "这是她所做出的选择，为的是防止那朵花本身被抹除。请探索她独特不死之身所背负的沉重重担，以及伴随她这必要暴力而来的静默悲伤",
+      "prompt_reasoning": "The prompt explicitly frames Xi Long as someone who must carry out necessary violence to prevent the flower's erasure, and asks to explore the burden and silent sorrow of that choice. This directly supports a morally mixed, tragic treatment rather than a purely heroic or purely condemnatory one."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative moves across many distinct time periods and worlds: from the origin of the flower, to thousands of years of waiting, to repeated mission episodes, then back to the station’s present. These shifts are frequent and sometimes abrupt, but the story still maintains a mostly coherent overarching chronology rather than a fully fragmented time structure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt establishes a cosmology of converging possible pasts and a mission across different worlds, but it does not explicitly require frequent time jumps or a non-linear chronology. Temporal discontinuity is a likely storytelling choice, not a directly specified feature."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across many distinct locales in multiple worlds and regions: Black Wheel Station, Salt Mirror World, Floating Whale Archipelago, the eternal-night mechanical city, the coral cathedral, the Red Wastes, the hospital, and Qingyan/Blue Ash world. This goes beyond a few local sites or a single region and clearly spans multiple worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "希龙必须在不同的世界中细致地找到并消灭阿里汗血脉的后裔",
+      "prompt_reasoning": "The prompt directly requires the story to move through different worlds, which strongly implies multiple locales rather than a single setting. The exact extent of location variety is not specified, but multiworld movement is explicitly demanded."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are mostly shown through actions, posture, and implied reactions rather than direct emotion labels. For example, grief, fatigue, doubt, and resolve are conveyed by what Xi Long does, how she stands, hesitates, kills, or remains silent, rather than by explicit emotional naming.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore Xi Long's burden and silent sorrow, which encourages emotions to be shown indirectly through restraint, action, and implication rather than explicit naming. However, the exact mode of emotional expression remains a stylistic choice, so it is only partly grounded in the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ಯೋಧ",
+  "prompt_id": 1083,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears regularly in exchanges, especially in the medic-tent, bathroom, and bedroom scenes, with short lines between Ava and Mike. However, long passages of lyrical narration, interior reflection, and sensory description take up much of the text, and the closing sections are almost entirely narrative. This makes dialogue substantial but not dominant, so a balanced mix fits better than frequent dialogue with narrative linking or dialogue-dominant text."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct spaces: the blast site, a medical tent, women's quarters, a shared bathroom, and Mike's room, with the window view of the base. These are all within one military base in an unnamed conflict region, with no travel to other regions or worlds. That makes it more than two to four locales but still one region, so 'many_within_one_region' fits better than 'two_to_four_locales' or 'multi_regional_or_international'."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story contains no clear allusions to external texts, myths, historical events, brands, or named cultural works. Its references are generic: military terms (IED, medic kit, convoy), everyday objects (coffee mug, fluorescent light), and a broad mention of 'ದೇವರು' among coping mechanisms. Its imagery (ash, fire, the phoenix-like sense of ember beneath ash) is figurative and self-contained rather than allusive. This is no clear allusion, which rules out the 2–5 options."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The fiction itself never addresses a reader. Its narration is third-person close on Ava, and the characters speak only to each other. The collective 'we' in the closing passages ('ನಾವು ಇಲ್ಲಿ ಇದ್ದೆವು') is a thematic generalization, not an address to an audience. The only 'ನೀವು' appears in the preamble and closing offers, which are the assistant's framing for the user rather than narration or dialogue. Because the instruction allows only 'yes' or 'no' for this binary feature, I answered 'no', though the meta-frame is a borderline case."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single thread: Ava's aftermath of the IED blast and her tentative reconnection with Mike. Secondary elements such as the medics, the reports, and the base routine serve as backdrop rather than developing independent arcs that interweave with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats Ava sympathetically throughout. Her attempted rescue is framed as a courageous impulse, her survivor's guilt is presented as understandable rather than culpable, and the ending affirms her choice to keep living. The text critiques neither her judgment nor her character. It does not frame her as tragically flawed, morally mixed, or antiheroic."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. It opens in medias res with the IED blast, and the sensory fragments of the blast and its aftermath are presented out of order, but the narrative then proceeds linearly: the two days after, the third night, the bathroom, the bedroom, and the following morning. A brief proleptic passage ('ಮುಂದಿನ ಎರಡು ದಿನಗಳು'; the later summary of shared moments) and the opening jump add some disruption, but these are mild and never sharply scramble the timeline, so the rating is low, not 1."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensation and figurative language. Ava's grief and trauma appear as the blast entering her bones, trembling hands, a dry tear-track on her chin, and a body that 'still doesn't know' it is safe. Her suffering is described as 'a fracture cracking' and a 'bright, unforgiving light.' Explicit emotion labels such as 'fear' (ಭಯ) and 'grief' appear occasionally, and the story relies on behavioral cues like touch and breathing. But embodied sensation and metaphor is the dominant mode, so the other options fit less well."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

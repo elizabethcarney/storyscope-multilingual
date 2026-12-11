@@ -1,0 +1,67 @@
+{
+  "story_title": "ಧೈರ್ಯದ ಕೆಂಪು ಬ್ಯಾಡ್ಜ್",
+  "prompt_id": 1326,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story stays within one battle region but moves through several distinct locales: the misty forest edge where the regiment forms, the woods where Henry flees, a sunlit clearing with a decaying corpse, an open meadow where Jim dies, and the rear area of retreating wounded. These are sub-locales of a single battlefield, not separate regions or worlds, so the many-within-one-region option fits better than a single location or multi-regional scope."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears only in a handful of short exchanges: the soldier's 'Something may happen today,' Jim's reply, Henry's question about running, Henry's calls to Jim, and a wounded man asking 'Are you hurt?' Dialogue is a small fraction of the text, which is dominated by free indirect narration and interior reflection. Because real exchanges do occur, option 1 (almost no dialogue) fits less well than option 2."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows almost entirely Henry Fleming's internal experience. Jim Conklin's death and the passing wounded are brief episodes that serve Henry's arc rather than forming independent secondary storylines with their own development. No substantive parallel arc interweaves with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither glorifies Henry's heroism nor condemns him outright. It shows his flight, his self-deception, and his shame, and it stresses his craving for a false 'red badge' of courage. It also presents his fear sympathetically and ends with him resolving to move forward despite his cowardice. The stance is therefore mixed rather than affirmative, tragic, or subversively antiheroic."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story draws on few explicit external references. Its main intertextual markers are the borrowed character names (Henry Fleming, Jim Conklin), the 'red badge of courage' motif, and the framing mention of Stephen Crane, which sits outside the narrative proper. Within the body, allusions are sparse and minor, such as the 'golden gates of glory' and the passing mention of a victory anthem. Its imagery relies mainly on original metaphor (theatre curtain, machine wheel, blood-red sunset) rather than on external texts, myths, or history. This fits 'one or two minor allusions' better than 'several allusions' or a dense allusive texture."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrated story never addresses the reader or an audience. Its narration is close third person on Henry Flemming, with no second-person address and no character speaking to a listener. The only 'you' appears in the framing text before and after the story (\"ನೀವು ಬಯಸಿದರೆ...\"), where the assistant addresses the user about continuing the work. That is outside the narrative itself, so the binary feature is 'no'. The listed options include 'no direct address' and 'direct address present', but the format rules require 'yes' or 'no' for binary features, so 'no' is used here."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story mostly conveys Henry's emotions through bodily sensations and figurative language: his heart 'turns cold and shrinks,' fear is 'a stone falling into the stomach,' his legs decide for him, his hands tremble, and tears and sweat appear. Explicit labels such as 'ಭಯ' (fear), 'ಲಜ್ಜೆ' (shame), and 'ಅಸೂಯೆ' (envy) occur, but only occasionally. Emotions are not consistently suppressed or ambiguous, and behavior alone does not carry most of the emotional content."
+    },
+    "TMP_ORD_010": {
+      "value": 1,
+      "reasoning": "The narrative moves almost entirely in chronological order: morning fog, the first attack, the second assault, Henry's flight, the wandering, finding Jim's body, and the evening close. The only departures are brief recollections of his village dreams of glory, which are reflective rather than disruptive jumps. The preface about word counts is meta-commentary outside the story's timeline. Because such jumps are rare and mild, the lowest rating fits."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

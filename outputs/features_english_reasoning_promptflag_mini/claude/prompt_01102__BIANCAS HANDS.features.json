@@ -1,0 +1,96 @@
+{
+  "story_title": "BIANCA'S HANDS",
+  "prompt_id": 1102,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays third-person and never directly addresses the reader or audience with 'you' in an invitational or rhetorical way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the story should follow Ran in a straightforward way, but it does not ask for direct reader address. A no-direct-address narration is therefore a writerly choice, not something explicitly required by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes a small number of explicit external references, mainly the Roman household spirits (lares) and a few broad classical/philosophical terms, but it is not densely allusive or dependent on external cultural material.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mentions no external myths, texts, brands, or historical references, so any allusions in the story would come from the writer's own stylistic choices rather than the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story is mostly narrated in prose, but direct dialogue appears regularly at key moments of interaction and exposition (e.g., exchanges with Madame Voss and Ran). Dialogue is frequent enough to stand out, though narration and description still dominate overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story about Ran, Bianca, and her mother, but it does not specify how much dialogue the story should contain. A frequent but not dominant amount of dialogue is an implementation choice."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: Ran’s shop in town, Madame Voss’s house and garden, and briefly the road/treeline approach and town for supplies. These are more than one locale but not enough to count as many or multi-regional.",
+      "prompt_driven": true,
+      "prompt_basis": "Ran, a simple shop assistant, becomes enthralled by the otherworldly beauty and uncanny sentience of Bianca's hands. Following Ran as he moves into the isolated house of Bianca and her mother",
+      "prompt_reasoning": "The prompt explicitly gives the isolated house of Bianca and her mother and Ran as a shop assistant, which naturally supplies at least the shop and the house. It does not explicitly require the additional road, garden, or town excursions, though those are strongly implied by the setup."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on Ran's fascination and transformation. There are a couple of secondary arcs—Madame Voss's backstory/explanation and the earlier previous visitors who failed—but these function as background to the main possession/recognition arc rather than interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out one central arc: Ran's enthrallment, move into the house, escalating devotion, and culminating possession. It does not ask for secondary subplots, so any minor side arcs are not directly prompt-specified."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative frames Ran's surrender to the hands as both terrifying and sublime, treating his transformation as meaningful and fulfilling without fully endorsing it as purely heroic. The ending is affirmative in tone, but morally it remains mixed because the 'possession' involves loss of self and an unsettling supernatural force.",
+      "prompt_driven": true,
+      "prompt_basis": "The story should culminate in the terrifying and sublime 'possession' Ran yearns for, revealing the true nature of their strange connection and the ultimate sacrifice demanded for such a bond.",
+      "prompt_reasoning": "The prompt explicitly asks for a terrifying and sublime 'possession' that Ran yearns for, and says to reveal the ultimate sacrifice demanded for such a bond. That framing strongly suggests an ambivalent moral stance toward Ran's fate."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story mostly conveys feelings through what characters do, how they move, and bodily reactions—staring, touching, trembling, losing weight, settling, watching—rather than direct emotion labels or consistent metaphors.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify the emotional style of the prose, but it does emphasize Ran's escalating devotion and the uncanny sentience of the hands. Conveying emotion through gestures and bodily reactions is a likely but not required stylistic consequence."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story moves mostly linearly, but it includes several clear leaps across time: repeated Thursdays, 'the seventh Thursday,' 'three months,' 'fifteen years ago,' and a jump from initial meetings to weeks of obsession and then later to after the transformation. These are noticeable disruptions to straightforward chronology, though not constant or highly fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a progression from initial enthrallment to escalating devotion and then a culminating possession, which implies a linear temporal development. However, it does not require specific time jumps like repeated Thursdays, a seven-week structure, or flashbacks."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

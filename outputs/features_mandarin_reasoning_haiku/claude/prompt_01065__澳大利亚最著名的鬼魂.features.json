@@ -1,0 +1,67 @@
+{
+  "story_title": "澳大利亚最著名的鬼魂",
+  "prompt_id": 1065,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story contains only one line of direct speech, Fa Li's hesitant \"费……费舍尔？\". The ghost does not speak, and the later events are told through reported narration, detailed description, and summary with no quoted exchanges. Nearly the whole text is narration, which rules out the more dialogue-heavy options."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never addresses the reader as 'you' or as an audience. The third-person narrator stays inside the Campbell town story, and the closing lines ('没有人说得清为什么。但大家心里都明白。') refer to the townspeople, not to the reader. Characters such as Farley speak only within the fiction, and their dialogue is not addressed to a listening audience outside the story. The story keeps its distance from the reader throughout, so 'yes' and 'direct address present' do not apply."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct sites: the night road and fence rail where Farley sees the apparition, the stream and reed bed where the remains are found, Donnelly's barn and farm, the sheriff's office in town, and the jail cell. These are all within the rural area around Campbell town, not across regions or worlds. The count runs past the four-locale range of option 2, so 'many within one region' fits better than 'two to four locales' or a single primary location."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story contains no explicit allusions to external texts, myths, named historical events, brands, or cultural artifacts. Its references stay within the fictional world: the 1826 date, Campbell Town, and the named characters set the setting without invoking real works or events. The sound of wailing compared to a woman crying or autumn wind through a barn, and the 'two dry wells' image, are generic folkloric or descriptive comparisons rather than identifiable allusions. Because no clear external reference is present, the scale sits at the lowest value rather than 'one or two minor allusions'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has two secondary threads: Dunlevy's concealment, guilt, and imprisonment, and Farley's post-discovery withdrawal from night travel. Both are brief and serve the central mystery and its moral weight rather than forming a richly interwoven ensemble, so 'one_or_two_minor_subplots' fits better than 'no_significant_subplots' or 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Farley is introduced as a grounded, honest, 'least superstitious' man who trusts his own perception, and the narrative vindicates him: he reports the apparition despite likely ridicule, and his report leads to the discovery of the murdered body and the exposure of Dunlevy. The story gives him no tragic flaw or moral compromise. His closing withdrawal from night roads is framed as a sober acknowledgment of trauma rather than cowardice or moral failure, so the stance remains affirmative rather than ambivalent."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is conveyed mostly through bodily sensation and figurative comparison. James Farley's blood 'froze' (血液凝固), he sweats through his shirt (冷汗浸透衬衫), his temples ache (太阳穴发疼), and his chest feels wrung tight until he can barely breathe. The eyes are likened to 'two dry wells' (两口枯井), and the wail to 'autumn wind through a ruined barn' (秋风穿过破败的谷仓). Explicit labels such as '悲切' and '绝望' appear only occasionally, and the story's one mention of fear is a negation ('不是因为恐惧'). Behavioral cues (the horse stopping, Farley gripping the reins) and ambiguity are present but secondary to the embodied and metaphorical rendering."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told almost entirely in chronological order: the night encounter, the next-morning visit to the constable, the search, and the arrests. Disruptions are few and mild. Brief retrospective references occur ('法利后来一遍遍回想', '事后对着治安官描述时'), and the closing section makes several forward leaps (Donnelly's sleepless nights in jail, Farley's later avoidance of night roads, the years-long weathering of the crossbar). These are short, signposted, and resolve into an epilogue rather than scrambling the sequence, so the disruption is occasional and gentle rather than frequent or sharp. That places it at 2 rather than 1 (some jumps exist) or 3 (not frequent or disorienting enough)."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

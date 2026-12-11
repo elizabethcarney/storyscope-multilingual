@@ -1,0 +1,67 @@
+{
+  "story_title": "ಅಗ್ನಿ-ಪರೀಕ್ಷೆ",
+  "prompt_id": 1405,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains frequent quoted speech and back-and-forth exchanges among the characters, but these are still framed by substantial narration and descriptive setup, so dialogue is frequent rather than dominant."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration and characters speak to each other, but there is no direct address to the external reader/audience as such."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage mainly relies on the Uncle Remus/br'er rabbit tradition as a single clear cultural-literary reference, with a few related folkloric allusions, but it is not densely packed with external references."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is mainly confined to Uncle Remus’s cabin front yard/porch area, with the characters sitting in the yard and the tale being told there. The inner Brer Rabbit story is narrated as a story-within-a-story rather than a separately inhabited primary locale, so the narrative meaningfully centers on one physical setting."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has one main arc about the misunderstanding between the characters, with a secondary embedded folktale about Br'er Rabbit, Fox, and Bear. That secondary tale supports the main theme but does not develop into multiple independent subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats the protagonist figure, especially Br'er Rabbit and the reflective speaker role he parallels, positively: cleverness, self-possession, and speaking one's own truth are affirmed. The ending resolves toward wisdom and reconciliation rather than condemnation, so the stance is supportive rather than critical or antiheroic."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters' emotions are mostly shown through actions, gestures, and dialogue cues (e.g., sighing, shifting, silence, tone, pipe handling) rather than direct emotion labels or heavy bodily metaphors. While a few explicit labels like 'angry' appear, the dominant mode is behavioral and action-based expression."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story mostly unfolds chronologically, but it includes a clear shift to 'last night' conflict, then returns to the present evening and moves through the earlier event via embedded flashback narration. These time jumps are noticeable and occur more than once, though they do not create a heavily fragmented structure."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

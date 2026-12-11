@@ -1,0 +1,96 @@
+{
+  "story_title": "To Make a Stand",
+  "prompt_id": 1832,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and never speaks to 'the reader' or 'audience'; dialogue is only between characters within the story world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, setting, conflict, and approximate length, but it does not require or forbid direct address to the reader. A lack of fourth-wall breaking is therefore a stylistic choice rather than a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear explicit allusions to external texts, myths, historical events, brands, or named cultural artifacts beyond its own fictional setting and generic Western conventions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for references to outside texts, myths, history, brands, or other cultural artifacts. The low allusion density reflects the writer's execution, not an explicit prompt requirement."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by third-person narration, description, backstory, and interior reflection. There are several dialogue scenes, especially with Benton and the Talbots, but quoted speech occupies a minority of the total text rather than balancing or dominating it.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt includes characters who could converse and a confrontation-based plot, it does not specify how much of the story should be dialogue versus narration. The assigned proportion is therefore not directly dictated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: Borden Creek/the Meridian Saloon in recollection, the sod house during the storm, and Hurley’s farm (house, barn, creek area) for the climax. These are more than a single setting but not many locales across a broad region.",
+      "prompt_driven": true,
+      "prompt_basis": "flees a small Western town after accidentally killing Jake Talbot, one of five notorious brothers. As a relentless snowstorm descends, Hurley seeks refuge in a remote sod house, finding himself trapped with the enigmatic, injured old man, Benton, who challenges Hurley’s deep-seated fear and philosophy of constant retreat. Explore Hurley's internal battle against his own cowardice and the looming threat of the vengeful Talbots, culminating in a moment where he must decide whether to make a stand for what is his.",
+      "prompt_reasoning": "The prompt directly requires several core locations or location types: a small Western town, a remote sod house, and what is Hurley's own property that he may need to stand for. That strongly drives the story toward a small set of distinct locales rather than a single place or a wide-ranging geography."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Hurley’s flight, moral reckoning, return home, and standoff with the Talbots. Secondary material exists—especially Benton’s life story as a cautionary parallel and Hurley’s backstory about earlier acts of avoidance—but these support the central arc rather than forming multiple equally developed interwoven plotlines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out one main arc—flight, refuge, internal struggle, and final decision to stand—but it does not require distinct secondary plotlines. Any minor subplot structure comes from the writer's elaboration beyond the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately endorses Hurley’s transformation from habitual avoidance to courageous rootedness. Although it acknowledges his fear and past failures, the ending frames his decision to stand his ground and remain on his land as morally right and redemptive rather than tragic or morally compromised.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore Hurley's internal battle against his own cowardice and the looming threat of the vengeful Talbots, culminating in a moment where he must decide whether to make a stand for what is his.",
+      "prompt_reasoning": "The prompt asks for Hurley's internal battle against cowardice and a culminating decision about making a stand for what is his. That setup strongly steers the story toward endorsing his eventual stand as morally right or redemptive, supporting an affirmative heroic stance."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot is mostly linear over several days, but it is repeatedly interrupted by retrospective material: the saloon incident, background on the Talbots, Hurley's earlier life in Ohio, Sarah, Cord, and Benton's past. These are clear but manageable temporal shifts rather than constant or highly disorienting jumps.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt implies a largely forward-moving sequence of events—killing, fleeing, taking refuge, being trapped, and culminating in a decision—but it does not require flashbacks or temporal disruptions. The moderate chronological discontinuity comes from the writer's chosen handling of backstory."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—fear, guilt, sorrow, defensiveness, agitation, surprise, and grief—rather than relying mainly on bodily metaphor or action alone. Although behavior and physical cues also appear, explicit labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires exploration of Hurley's internal battle and fear, but it does not specify that emotions must be conveyed through explicit labels rather than action, metaphor, or ambiguity. That mode of emotional expression is a stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "Mr. and Mrs. Dove",
+  "prompt_id": 1120,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated in exposition and interior reflection, with only a few extended dialogue scenes between Reginald and Anne. Quoted speech is present and important, but narration clearly dominates the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story centered on Reginald's inner turmoil and hopeless devotion, which encourages a lot of narration and interior reflection rather than dialogue. It also specifies a marriage proposal to Anne, so some direct speech is likely, but the exact dialogue-to-narration balance is not fixed by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience with second-person commentary; it stays in third person and does not break the frame to speak to 'you'.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for any reader address or frame-breaking device. It simply requests a story about Reginald, Anne, and their future, so the absence of direct address is a writerly choice rather than something required by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: Reginald’s English house and lane, the vicarage garden, Clara’s house, the station platform, and later distant locations in South America that are mentioned in retrospect. This is more than one or two locales, but not an expansive regional or international travel narrative.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names only the broad setting of England and the key situation of Reginald's last day there, plus Anne and the proposal. It does not specify several distinct locales, so the particular count of places inhabited is not directly determined by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely original and self-contained, with only mild cultural markers like Buenos Aires, South America, and a few generic institutional references (church, railway, vicarage). It does not rely on explicit literary, mythic, historical, or brand allusions in a way that shapes the style.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not request any allusions to external texts, myths, history, brands, or cultural artifacts. It only supplies characters, emotional themes, and the dove symbol, so a low allusion density is not directly mandated."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single romantic-psychological arc centered on Reginald and Anne. The only secondary thread is the repeated dove motif and its later correspondence, which functions more as symbolic reinforcement than as a separate subplot.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers one main arc: Reginald's last day in England and his desperate proposal to Anne, along with the symbolic role of the doves. It does not ask for any additional subplot, so a small amount of secondary action is not specifically required beyond the main romantic plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Reginald sympathetically, but it does not endorse a triumphant or purely heroic resolution. Instead, it presents his love, restraint, and eventual growth as poignant yet incomplete, with Anne also framed as understandable rather than condemnable, producing an ultimately mixed, bittersweet evaluation.",
+      "prompt_driven": true,
+      "prompt_basis": "Reginald on his last day in England, as he undertakes a desperate, ill-fated marriage proposal to Anne. Explore his inner turmoil and hopeless devotion despite his awareness of his unsuitability, and how Anne's inexplicable laughter and the symbolic relationship of her doves, Mr. and Mrs. Dove, ultimately define their future.",
+      "prompt_reasoning": "The prompt explicitly asks for Reginald's 'inner turmoil and hopeless devotion' and frames the proposal as 'desperate' and 'ill-fated,' which naturally supports a bittersweet or mixed moral-emotional stance toward him. The story is also supposed to explore Anne's laughter and the relationship's future rather than end in simple triumph, so this evaluative tone is prompt-supported."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story repeatedly jumps across time: it begins on the morning of Reginald's last day, moves forward through the day to the train departure, then skips years ahead to his life in Buenos Aires and Anne's later life. These shifts are substantial and recurrent, but they are still clearly organized around a main chronological thread rather than constant fragmentation, so the disruption is strong but not maximal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt itself establishes at least one major temporal anchor by specifying 'his last day in England,' and it also asks that Anne's laughter and the doves 'ultimately define their future,' which implies some movement beyond the immediate day into later consequences. However, it does not explicitly require the story to jump years ahead or use sharp chronology shifts, so the degree of discontinuity is not directly dictated."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly (e.g., 'fear,' 'relief,' 'pity,' 'amusement,' 'hurt,' 'devoted'), rather than relying only on bodily sensation or purely external behavior. Even when subtler moments appear, the narration repeatedly states the characters' emotional states outright.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore his inner turmoil and hopeless devotion despite his awareness of his unsuitability, and how Anne's inexplicable laughter and the symbolic relationship of her doves, Mr. and Mrs. Dove, ultimately define their future.",
+      "prompt_reasoning": "The prompt directly asks the story to explore Reginald's 'inner turmoil and hopeless devotion' and Anne's 'inexplicable laughter,' which strongly invites explicit naming of emotions. Because the emotional states are central to the requested story, this mode of emotional expression is prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

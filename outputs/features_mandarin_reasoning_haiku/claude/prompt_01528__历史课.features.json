@@ -1,0 +1,67 @@
+{
+  "story_title": "历史课",
+  "prompt_id": 1528,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is mostly original worldbuilding about Venusian scientists and an alien human-like species, with few explicit external references. The clearest allusions are the unattributed quote 'we are just the universe's short way of thinking' (which echoes popular science writing about the cosmos thinking through us) and the human 'wave' gesture as a cultural artifact. These are minor and do not shape the passage's texture, so the level sits at one or two minor allusions rather than several or frequent ones."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is a major part of the story, especially in the interpretive exchanges between Krys and Holm, where short quoted lines alternate with tags and reactions. However, long stretches are descriptive narration: the opening laboratory scene, the detailed visual descriptions of the film frames, and the closing reflections. The decoded message is a block-quoted document rather than spoken dialogue. Dialogue and narration therefore occur in roughly comparable amounts, which fits 'balanced' better than 'frequent' or 'dominant'."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small number of locales: the Venus laboratory, where nearly all the present-day action takes place, and the Third Planet (Earth), reached through the excavation site, the ancient human settlements shown in the film, and the frozen city where the seventeen-year-old recorded the message. That is more than one place, so 'single primary location' fits poorly. The story never moves through many regions or worlds, so 'many within one region' and the multiworld options also fit poorly."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single line: the discovery of the film and metal plate, the decoding, and Krys's response. The human boy's recorded story and the film sequence are the same thread, not separate arcs with their own development. No secondary plot runs alongside the main one."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The central human figure, Li Mingyue, is presented sympathetically and his message is framed as a meaningful, loving act of existence ('这次思考是美好的', 'It was a beautiful thought'). The narrative admits humanity's cruelty ('有时候残忍'), but it treats that as part of a complex, worthy whole rather than as a fatal flaw. Its closing judgment, 'This is a letter,' affirms rather than condemns or undercuts him."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narration itself never addresses the reader, but the embedded text explicitly speaks to an unknown finder: '如果有一天，这些东西被某个存在找到了，请允许我用…' and '如果你能看到这些，我想说：你好。' The story's closing line, '这是一封信,' frames the whole text as a letter to whoever encounters it, which mirrors the reader's position. The addressee is diegetic, so this is a moderate rather than unambiguous case, but the 'you' is explicitly an encountering audience, which is the closest match to direct address rather than 'no direct address.'"
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative moves almost entirely in chronological order within the lab session. The film is viewed frame by frame in sequence, and the present-tense scene advances steadily. The only real temporal disruptions are the nested film content (the ancient civilization's past) and the late revelation that the message is about 10,000 years old, which reframes the scene. These are infrequent and not abrupt enough to fragment the flow, so the score sits at the low-disruption end of the scale rather than the midpoint."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mainly conveyed through physical bodily signals that stand in for feeling: the scale color shifts (deep purple for excitement, silver-white for calm at the end), trembling fingers, contracting pupils, a tightening brow ridge, and the 'emotional secretion' from the eyes. The narrator sometimes names feelings directly (e.g., '急迫', '不适', '不稳'), but these labels are sparse compared with the bodily cues. Behavioral cues alone would miss the consistent somatic detail, and the emotions are not ambiguous or suppressed, since they are openly visible on the body."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

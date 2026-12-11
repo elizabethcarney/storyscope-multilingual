@@ -1,0 +1,96 @@
+{
+  "story_title": "THE FURIES OF ZHAHNOOR",
+  "prompt_id": 1064,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays third-person and does not directly speak to the reader or audience; any mentions of 'you' are within quoted dialogue or general instructions, not reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the story should be about Tawmsin on Zhahnoor and the Tolvians, but it does not require any direct address to the reader or audience. A no-direct-address narration is therefore a writerly choice, not something dictated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly moves among a small set of physical settings: the crash site/riverbank, the Tolvian monitoring station, the upper basin of the river, and briefly the arriving Earth freighter. These are distinct locales, but they all remain within one planetary region, not many locales or multiple regions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly requires at least the crash site on Zhahnoor and implies the setting stays on that planet, but it does not specify a fixed number of distinct locales such as a monitoring station, riverbank, or freighter arrival. The exact count of two to four locales is a story-specific choice."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial quoted conversation throughout, especially in the investigative and argumentative scenes, but it is also heavily supported by narration, scene-setting, and internal/expository passages. Neither dialogue nor narration clearly dominates overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story involving Tawmsin and the Tolvians and their struggle to understand his behavior, which supports some dialogue, but it does not dictate the dialogue-to-narration balance. The assigned proportion is therefore not directly supplied by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains a few explicit external references—most notably Earthmen, Tolvian xenopsychology terms, and a small number of cultural/genre-coded references like 'Earth freighter' and 'white dwarf sun'—but it does not rely heavily on named myths, brands, historical events, or dense allusive layering. Its texture is more original speculative-worldbuilding than allusion-driven.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt contains a few specific speculative-world elements, like Earthmen, Zhahnoor, and Tolvians, but it does not call for explicit allusions to outside texts, myths, history, brands, or cultural artifacts. The low allusion density is not a direct consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story weaves together several substantive arcs: Tawmsin’s crash and recovery, the mineral-deposit mystery, the nature of the furies, the Tolvians’ mandate and ethical debate, and Tawmsin’s emotional reckoning with his wife and life choices. These are interdependent rather than merely incidental.",
+      "prompt_driven": true,
+      "prompt_basis": "Earthman Tawmsin, who crash-lands on the chilly, blue planet Zhahnoor and believes it holds a vast fortune in gold and uranium, visible only to him. The Tolvian observers Doolni, Yarlyamah, and Rholpl, tasked with aiding Earthmen, struggle to understand Tawmsin's increasingly erratic behavior and his interactions with unseen \"furies\"—faint blue shadows that seem to manifest his deep desires. Explore the clash between Tawmsin's delusions and the Tolvians' pragmatic efforts to humor him, questioning whether his madness is purely internal or influenced by Zhahnoor's strange, invisible inhabitants.",
+      "prompt_reasoning": "The prompt requires several substantive elements that can naturally become interwoven arcs: Tawmsin's crash-landing, his belief in hidden gold and uranium, the Tolvians' efforts to aid and interpret him, and the question of whether the 'furies' are real or delusional. That makes multiple overlapping plot threads prompt-driven."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Tawmsin sympathetically but not simply as a hero: he is driven by obsession and self-deception, yet his longing is understandable and ultimately redirected toward self-knowledge. The ending is reflective and corrective rather than fully affirmative, tragic, or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the clash between Tawmsin's delusions and the Tolvians' pragmatic efforts to humor him, questioning whether his madness is purely internal or influenced by Zhahnoor's strange, invisible inhabitants.",
+      "prompt_reasoning": "The prompt frames Tawmsin as a deluded but understandable figure and asks the story to explore the clash between his madness and the Tolvians' pragmatic responses, while questioning the source of his condition. That setup encourages an ambivalent or morally mixed stance toward him."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ emotions are often named directly in the narration and dialogue, such as shock, calculation, longing, unease, uncertainty, and gratitude, rather than being left only to gesture or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the characters and conflict, but it does not require that emotions be conveyed primarily through explicit labels rather than action or metaphor. The story's emotional expression mode is therefore not directly determined by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative includes several clear temporal jumps and shifts: from arrival to earlier survey history, then forward across days one through twenty-one, plus an epilogue and later archive note. The story generally remains sequential, but it repeatedly leaps over spans of time and uses section breaks to advance the timeline.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story about a crash-landing and ensuing struggle, but it does not specify any temporal jumps, flashbacks, section breaks, or epilogue structure. The story's chronological discontinuity is a separate authorial choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

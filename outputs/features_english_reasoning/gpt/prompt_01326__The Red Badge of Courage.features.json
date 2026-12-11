@@ -1,0 +1,67 @@
+{
+  "story_title": "The Red Badge of Courage",
+  "prompt_id": 1326,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story does not address the reader as 'you' or otherwise speak directly to an audience within the narration; even the framing note offers options to the user but does not function as in-story direct address."
+    },
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The text is overwhelmingly composed of narrated action, description, and Henry’s interior experience. Direct quoted speech appears only occasionally in brief exchanges, so dialogue is minimal rather than balanced or dominant."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only limited explicit cultural/textual reference: the title-concept 'red badge of courage' and indirect Civil War framing. It does not build its style through frequent named allusions to myths, history, brands, or external texts."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is dominated by Henry’s central arc of imagined heroism, panic, flight, shame, and partial moral awakening. Secondary material exists mainly in minor supporting arcs such as Jim Conklin’s death and Wilson’s changed demeanor, but these remain subordinate rather than forming multiple fully interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither celebrates Henry straightforwardly nor condemns him as purely fallen. It presents his cowardice, vanity, and self-deception critically, yet also grants him psychological complexity and the possibility of growth, ending in unresolved but genuine moral development."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly chronological, moving from pre-battle expectation through one day of combat and its aftermath. There are a few retrospective references to Henry’s earlier imaginings and farm-field memories, but these are brief and do not sharply disrupt the forward temporal flow."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration repeatedly names emotions directly—fear, anxiety, shame, joy, relief, self-contempt, horror, panic—rather than leaving them mainly to implication or ambiguity."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through multiple meaningful locales—camp, marching fields, battle lines, woods, roads with wounded men, a dying field, and return to camp—but all remain within the same wartime regional theater rather than spanning distant regions or worlds."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

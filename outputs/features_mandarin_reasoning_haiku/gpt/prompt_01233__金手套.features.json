@@ -1,0 +1,67 @@
+{
+  "story_title": "金手套",
+  "prompt_id": 1233,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears throughout, mostly as short exchanges with Anne-Marie, the coach's remark, and the newborn's cry, but it makes up a small share of the text. Most of the story is first-person interior reflection, memory of the fight, and physical description. That is far from the balanced mix of option 3, so 'rare but present' fits best."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales: the couple's home (kitchen, bedroom, balcony, bathroom), the boxing arena where the narrator was knocked out, the community coffee shop and youth gym where he met Annemarie, the hospital prenatal classroom, the car crossing empty streets, and the delivery room. These all sit within one city and its surroundings, with no travel to other regions or countries, so the setting is many locales in one region. The count exceeds the four-locale ceiling of option 2, and the story never leaves a single urban region, ruling out option 4."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains only a few explicit external references: 'Golden Gloves champion' (金手套冠军, a real boxing competition), 'like incense in a church' (教堂香火), a 'war-era shell casing' (战争时期的弹壳), and a passing mention of movie-style flashbacks and cinematic conventions. These are minor and scattered rather than shaping the passage. The main textures are invented names, bodily detail, and original metaphor, so the density is well below 'several allusions not dominant' (3) and far from 'frequent allusions that shape the passage' (4) or higher."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and past-tense, addressing no one beyond the story's characters. The second-person 你 appears only in dialogue between Anne-Marie and the narrator (\"你又没吃午饭\", \"你会在旁边吧\") or in generalized statements (\"拳击里最危险的往往不是挨打，而是你以为自己占了上风的时候\", \"拳头你可以挡、可以闪\"). None of these marks the reader as an audience or addresses them as readers. The story never breaks frame to speak to a reader or listener outside the fiction, so the value is \"no direct address\" rather than \"direct address present.\" Because the format rules require a binary yes/no, this is a reasonable reading of the option list, which offers three choices."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are mostly rendered through bodily sensation and figurative language rather than labels. Fear and dread appear as a tightening stomach, cold sweat down the back, a pendulum ticking in the skull, a left hand that cramps and fails to close, and a 'black bird' of dizziness. Metaphors carry the emotional weight: the 'thick glass' of numbness, boxing ropes as boundaries, and pain as a 'debt collector.' Explicit emotion words such as '害怕' and '羞耻' appear occasionally, but they are sparse next to the embodied and metaphorical rendering. Behavioral cues and suppression are present too, but the dominant channel is the body and its metaphors."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built mainly around the pregnancy and birth, but several secondary threads run alongside it: the narrator's boxing career and injuries, the coach's hospital visit, the mother and friends who drift away, and the recurring Roland Bush II memory. These are substantive but subordinate and mostly serve as backstory and emotional context. They do not form an ensemble or a set of interwoven arcs, so 'one_or_two_minor_subplots' fits better than 'no_significant_subplots' or 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist with warmth and ends by affirming his decision to stay, which argues against a critical or subversive stance. It does not present him as heroic, though. The text openly shows his cowardice, his fear of the unknown, his earlier arrogance, his cruelty and self-destruction after the injury, and his avoidance of his partner's pain. His growth is partial and earned through humility, and the story says outright that he is not a hero ('我不是英雄' is implied by 'the requirement was only to stay'). Affirmation mixed with candid acknowledgment of flaws fits 'ambivalent_or_morally_mixed' best."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story frames a present-tense kitchen scene at 38 weeks of pregnancy and periodically breaks into analepses: the fight with Rowland Bush II, the earlier meeting with Annemarie, the coach's hospital visit. These jumps are clearly signposted ('那是…的那个晚上', '我认识安妮玛丽，是在…'), and the pregnancy and labor sections otherwise proceed in close chronological order. The disruption is real and recurring but moderate rather than fragmented, so a middle score fits better than either extreme."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

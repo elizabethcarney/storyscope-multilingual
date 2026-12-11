@@ -1,0 +1,67 @@
+{
+  "story_title": "ಪಾಲ್ ಮತ್ತು ಬ್ರೇಡಿ ವೂಡೂ ಜೊತೆ ಹೂಡೂಗೆ ಸಿಲುಕುತ್ತಾರೆ",
+  "prompt_id": 1053,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to the reader. The second-person 'ನೀವು' and imperatives like 'ಯಾರಿಗೂ ಹೇಳಬೇಡಿ' and 'ಬನ್ನಿ' occur only inside characters' dialogue, where they address other characters (Paul, Brady, the recruits). None of this breaks the fictional frame to address the audience as such, so the value is 'no' (no direct address)."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is frequent in the hostel room, cafeteria, and lane scenes, with rapid back-and-forth exchanges. Large stretches, however, are descriptive narration: the opening campus atmosphere, the assembly room and its maps, the cemetery exhumation, and the reflective passages about Mary and the semester. Neither mode clearly dominates, so the balanced option fits better than 'dialogue is frequent with narrative linking,' which would suggest narration is subordinate."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct places, including the Oak Hall dorm room, the cafeteria, the Ethics Hall sublevel, the Theology building archive, and the Muenster cemetery two miles from campus. The statewide map references (Madison, Milwaukee, Green Bay, Oshkosh, Burnett County) stay within Wisconsin. Since the locales are numerous but confined to one region, not multiple countries or worlds, 'many within one region' fits better than the two-to-four option or the multi-regional option."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several interlocking threads at once: Paul's unresolved history with Mary, Brady's developing arc from detached style-focus to protective engagement, the Assembly's ensemble of members, the David and Bell subplot, and the glyphs in the Ethics Hall that trace a separate hidden conflict. These are woven together rather than being minor or absent, so the multiple-interwoven option fits best."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Paul is portrayed sympathetically as frightened and grieving, but the narrative also shows his self-doubt, avoidance, and his impulse to act on anxiety, and he never fully becomes a heroic figure. Denise's closing verdict that he is only 'partially reliable' captures a mixed, non-condemnatory evaluation rather than heroic affirmation, tragic critique, or subversion."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage has several allusions to external cultural material: voodoo and zombie-film conventions (Voodoo Vicky, the zombie dog, the 'zombie management' framing), Wisconsin geography (Madison, Milwaukee, Green Bay, La Crosse, Burnett County), the 'Ghost-bro' nickname, the cinema references, and the Münster cemetery and German immigrant history. Most of these are brief or light touches rather than sustained reference-based texture, and the story's own invented world (WUSS, the People's Assembly, Ethics Hall) carries most of the weight. That makes it more than one or two minor allusions but not a passage that depends on external references throughout, so 3 (several allusions, not dominant) fits best."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in linear order: a Tuesday morning, that day's classes, the evening summons, the cemetery exhumation, then a time-skip to 'the next few weeks' and the December assignment. Its temporal disruptions are mild. Brief analepses recall the voodoo night with Giji, Mary's history, and the Tuesday-to-Thursday routine summary. The opening also briefly flags that the day is already compromised. None of these jumps scrambles the sequence, and the narrative reliably returns to the present. A 2 fits: occasional, gentle backward glances without sharp chronological disruption."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed mostly through bodily sensations and figurative language. Paul's stomach tightens, a chill runs up his spine, his hands tremble, and he vomits after the burning. The room 'grows colder' at the mention of Mary, and fear is rendered through metaphors like 'the door was locked from inside' and 'the hum of unease.' Explicit labels such as 'ಭಯಪಟ್ಟ' (was afraid) or 'ಆತಂಕ' (anxiety) appear only occasionally, so they are not the dominant mode. Behavioral cues are present but usually paired with physical sensations, and the emotional states are not consistently ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

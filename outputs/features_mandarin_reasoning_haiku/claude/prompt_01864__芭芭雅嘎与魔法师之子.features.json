@@ -1,0 +1,67 @@
+{
+  "story_title": "芭芭雅嘎与魔法师之子",
+  "prompt_id": 1864,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial throughout, especially in sections two through five, where Baba Yaga, John, and the house exchange lines in extended back-and-forth. However, the narration is dense and descriptive: the opening section, the depiction of the underworld layers, the 'between' space, and the closing forest scene run long without quoted speech. Dialogue is neither rare nor dominant, and the narration does more than link exchanges. That makes a balanced mix a better fit than frequent dialogue with light narrative linking (4) or dialogue-dominated text (5)."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story is built on folklore allusions: Baba Yaga and her chicken-legged hut, the skull gateposts and bone fence, the 'fool' hero Ivan (the narrator even jokes that every fool hero is named Ivan), and the Russian folk-tale motif of the fool's luck. These references shape the premise and characterization, so the density is more than incidental. It stops short of a 5 because the passage mostly draws on one tradition and otherwise relies on its own invented cosmology ('the Between', the moon's shadow in a bottle) rather than a heavy web of external texts, history, or brands."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits about three distinct locales: the underground hut stuck in a crack on the seventh layer of the underworld, the liminal 'Between' drifting between the fourth and fifth layers, and the snowy pine-forest clearing on the surface. The world's roof and the father's laboratory appear only briefly or in memory, so they do not count as inhabited locales. Three falls within the two-to-four range, not the 'many within one region' option, because the locales are narratively distinct spaces with different rules rather than many sites within a single region."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is written in a third-person, storytelling voice with no appeal to a reader as a reader. Nearly all second-person usage ('你') occurs in dialogue between Baba Yaga and John ('你从哪里来的', '你们年轻人的问题'). The one narrative 'you' ('但如果你仔细看，它还在') is a generic conditional rather than an address to the reader or audience as such, so it does not meet the threshold for 'yes', though it comes close."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is the stuck house escaping the underworld. Secondary threads include the boy's father and the torn half-map, the moon-shadow experiments, and Baba Yaga's recounted past (the death trick, the fish seller, the forgotten weeping memory). These are real but subordinate, serving mostly as digressions and thematic support, so they are neither absent nor a densely interwoven ensemble."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Ivan (John) is framed as a fool-hero archetype, and the narrative warmly endorses his unconventional method: naming the house and speaking a single 'between' sentence succeeds where Baba Yaga's power fails. The ending presents his curiosity and choice to continue his search affirmatively. His reckless damage to his father's labs and the moon-shadow mishap are treated lightly and comically rather than as moral failings, so the stance is not critical or tragic. Some mild ambivalence about his carelessness is present but does not drive the evaluation."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main action moves in a largely linear sequence: the house gets stuck, John falls in, the house is freed, they drift in the 'between' space, and they land in the pine forest. Temporal disruption is limited to brief backstory references, such as Baba Yaga's 'three hundred years' and the 'several hundred years ago' memory, and to the three stories she tells in part five, which are summarized rather than dramatized. The text also notes that time in 'between' is uneven, but this is description, not a narrative jump. Because the disruptions are infrequent and mild, the score is 2 rather than 1 (the embedded memories do interrupt the flow a little) or 3+ (no sharp, frequent jumps)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried by physical detail and figurative comparison rather than by named feelings. Chapter 6 shows this clearly: 'then the thing she wanted to let out really came out' conveys a shift in feeling through the body, and 'a grin that was not the kind that makes people shiver' describes emotion through its quality. Chapter 1's 'like a molar biting into taffy' and Chapter 3's 'her voice... light as falling bone' work the same way. Explicit labels are rare. Behavioral cues like nods and gestures also appear, but they are usually paired with a sensory simile. The suppression motif ('the thing at her mouth pushed back down') recurs, but it is not consistent enough to make ambiguity or suppression the dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

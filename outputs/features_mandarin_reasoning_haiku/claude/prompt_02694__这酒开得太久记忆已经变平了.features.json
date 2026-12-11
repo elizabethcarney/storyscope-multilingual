@@ -1,0 +1,67 @@
+{
+  "story_title": "这酒开得太久，记忆已经变平了",
+  "prompt_id": 2694,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Neither the narration nor any character addresses the reader or audience as such. The second-person lines (e.g., 'you have already walked far enough') are sung by Stillin within the story to the assembled cosmic beings, not to the reader. The closing italic coda is third-person and speculates about a future conscious entity finding the trace, not a reader. The story therefore fits the 'no direct address' option. The binary format requires 'yes' or 'no', so 'no' is used."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly interior narration and cosmic description. Direct speech appears only sparingly, mainly as short italicized transmissions between beings (\"呈现你的声音。\", \"你们已经走得足够远了。\", \"我还没见过。\") plus a few indirect reports of what Zhugundia, Sofite, and Zhunuwaha say. It is not conventionally quoted dialogue, so option 1 (almost no dialogue) is a close alternative, but the presence of these direct utterances, especially the exchange with Sofite, makes 'rare but present' the better fit over 'almost none'."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct locales, including the vortex maze Wendimiyatrix Σ, the remnant of the Aurev planet's tropical troposphere, the battlefield ruins of the seventh epoch, the third-epoch remnants, and the nebula near the young star. These all sit within one cosmos across its epochs, and none is a separate world or universe. The story never leaves that single cosmic frame, so the value is 'many within one region' rather than 'two to four' or 'multiverse'."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story is built around a gathering of several ancient consciousnesses, each with its own song and stance: Zhuangkundiya (cycles), Sofit (first-ness, the young being whose 'I haven't seen yet' shifts Stilin), Vernaha (destruction as creation), plus the Aurev memory. These voices interweave with Stilin's main arc and directly alter its course, so this is more than one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither glorifies Stilin's wish for 'sweet sleep' as heroic nor condemns it as a fatal flaw. It treats her exhaustion as real and understandable, gives weight to the counterarguments of Sofit and Zhuangkundiya ('neither is more real'), and ends with her hesitation and an unresolved ember. The evaluative stance is deliberately open rather than affirming or damning."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story's references are almost entirely invented: the cosmic names (Stilin, Wendimiatrix Σ, Aurev, Vernaha, Shankundia, Sophite) and the 'Resonance Assembly' are original constructs, not allusions to real texts, myths, or history. Its real-world touchpoints are scientific concepts (helium burning, supernova nucleosynthesis, background radiation, gravitational waves), which are exposition rather than allusion. Similes like 'wind through dry bones' and 'a recipe read by someone who never got hungry' are generic images, not cultural references. No brands, myths, or historical events are explicitly invoked, so the texture is self-contained, with no clear allusions."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main present-tense action (journey to the vortex, the assembly, the songs, the departure) moves forward in clear sequence, so the story is not heavily disrupted. Still, it repeatedly shifts into memories across epochs: the Aurev chorus in the third epoch, the seventh-epoch war, the eleventh-epoch song collection, and the Sophite-related recollections. The opening and closing frames also reach forward to a later coda. These jumps are regular and noticeable but mostly signposted and brief, so a moderate rather than sharp level fits better than 4 or 5, and the story is not fully linear enough for 1 or 2."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Stilin's inner states are mostly rendered through bodily-style sensations and extended metaphors rather than labels. Her exhaustion is felt as something loosening in her marrow, her density contracting or expanding, a clenched fist slowly opening a finger, an ember left in ash, and a thread of incense smoke. Her hesitation is described as a star hanging between gravity and centrifugal force. The story does name some feelings ('疲惫', '犹豫', '不安'), but these are sparse and usually followed by an image. Explicit labels are therefore not dominant, and the emotions are not left ambiguous or suppressed, since they are clearly conveyed through imagery."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

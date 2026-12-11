@@ -1,0 +1,67 @@
+{
+  "story_title": "青春之泉",
+  "prompt_id": 1088,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in substantial exchanges, especially the guard confrontation and the reunion with Dalia, but these scenes are interspersed with long stretches of first-person reflection, backstory, and descriptive exposition about Sequinn, the clinic, and the city. Narration and interiority account for most of the text, so dialogue is present but not dominant. The balance is not even enough for a 3, since many sections, such as the opening, the flashbacks, and the closing meditation, contain no speech at all."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator repeatedly addresses an implied reader in the second person as a listener or observer: '别笑。你这种人总会先笑' (Don't laugh. People like you always laugh first), '你若在地表听到它' (If you hear the name on the surface), and '别拿那副看不起人的嘴脸看我' (Don't look at me with that contemptuous face). These are explicit appeals to a 'you' outside the diegetic scene, not just generic second-person narration. The prompt's binary framing conflicts with its three listed values, so I chose the most specific match for the presence of such address."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales, including the Alpha Port eel shop, the Old Yano Seventh Dome slum, the Second Dome clinic, the Ninth Dome launch port, and several areas of the Sequinn orbital station (garden, guest room, service levels, medical wing, archive). These are not a single location, so option 1 fails. They are not spread across several regions or worlds, though. Nearly all the action stays within one terrestrial city-system and its orbital extension, so the story fits 'many within one region' better than the 2–4 locale option, which implies only a handful of places, and better than the multi-regional or multiworld options."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is set in an invented future world (Sequinn, Yano City, the Alpha port) and mostly avoids real external references. Its few allusions are light and do not shape the texture: the 'golden goose' image (会下金蛋又不准死的牲口), a passing church/sanctuary comparison in the medical wing, the 'shared book of poetry,' and an oblique nod to a 'Viagra'-style market and 'capitalist medicine.' These are minor touches rather than several or dense references, so 'one_or_two_minor_allusions' fits better than 'several_allusions_but_not_dominant'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one central arc: the narrator's pursuit of Daliya and his reckoning with the past. Secondary threads exist but stay minor and mostly serve that arc: the robot dog episode that breaks the ring, the neighbor's daughter who bookends the story, the exploitation of Daliya by the D-treatment institute, and the library custodian and young doctor as brief auxiliary figures. None of these develops into a fully independent, interwoven arc of its own, so this is not the ensemble or multiple-interwoven category."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither glorifies nor simply condemns the protagonist. He is a con artist whose motives are self-serving, and Daliya's sharp criticisms expose his self-deception, which supports a critical reading. He also gains some self-awareness, takes partial responsibility, and is granted a quiet, qualified redemption through the final note and the sprouting mint. Because the moral verdict stays split between condemnation and sympathy, 'ambivalent_or_morally_mixed' fits better than 'critical_tragic_flaw' (which would frame his failing as the decisive tragic force) or 'affirmative_heroic'."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narration mostly conveys feelings through bodily sensations and figurative comparisons: the narrator's throat tightens (\"喉咙里堵着什么\"), his hands tremble when he receives the book, his chest aches (\"胸口闷得发疼\"), his eyes sting, and Daliya's breath shortens. Metaphors carry much of the emotional weight, such as Daliya as \"a worn-down porcelain piece\" and the narrator's aging as \"a rusted door hinge.\" Explicit labels appear only occasionally (\"我火气一下窜上来\", \"累\"), and pure action-only or consistently suppressed emotion is not the dominant mode."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main narrative moves forward in mostly linear order: the ring is destroyed, the protagonist undergoes rejuvenation, travels to Sequinn, sneaks into the medical wing, meets Daria, and returns. Disruptions are moderate rather than sharp. The opening 'first death / second death / third death' sequence sets up a non-chronological frame. There are several extended analepses signposted by cues like 'I first met Daria' and the greenhouse memory, which are integrated smoothly into the present scene. A brief prolepsis appears at the end (the sprouting mint 'days later'). Taken together, the jumps are frequent enough to be noticeable but do not fundamentally scramble the chronology, so the midpoint of the scale fits best."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "散步狗",
+  "prompt_id": 1087,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly expository and descriptive: long passages on the town, the Scatter Dog legend, the investigation, and Yolanda's interior state. Quoted speech appears only in short, scattered bursts, such as Esther's lines about the blanket, Andrew's recollection of the dream, Yolanda's calls to the creature, and the final whispered name. Because dialogue is present but clearly subordinate to narration, option 2 fits better than option 1 (which would require virtually no speech) or option 3 (which would require a rough balance)."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves among many distinct places (the Scott Road route, a café, the hardware store, the Buckman house, the apartment, the library, the church basement, the wooded path behind the old train station, a clearing deep in the woods) but keeps them all within the fictional town of Nanjiao and its immediate surroundings. Newark and Millburn appear only as remembered or reported places, so the story does not become multi-regional. It also does not reach the level of a single primary location, since its movement across the town is central to the plot."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a few explicit external references: real place names (New Jersey, Newark, Milburn), a generic nod to the late-summer New Jersey setting, and the folk practice of 'calling back the soul' (招魂). Most of the mythic material, including the 'Walking Dog' legend, the 'calling mat,' and the note from Esther, is invented rather than drawn from named external texts, myths, or cultural artifacts. Because the allusions are sparse and do not shape the passage's texture, they fit one_or_two_minor_allusions better than several_allusions_but_not_dominant."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological in its main line: the search, the night on the mat, the forest visit, and the coda follow in order. It has a few signposted analepses, namely the opening account of the disappearance, Andrew's childhood assault, and the grandmother's ritual, which interrupt the present-day thread. These jumps are clearly marked and do not confuse the sequence, so the disruption is mild and infrequent rather than sharp or constant, which rules out 3 through 5."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in close third person on Yolanda and never addresses a reader or audience as such. The second-person \"你\" appears in generic or hypothetical uses: folklore descriptions (\"它会在人视线边缘跟着你走\"), the grandmother's advice, and Yolanda's speech to the creature. The closing aphorism (\"哪怕你终其一生也走不到路的尽头\") comes closest to stepping outside the story, but its \"you\" is generalized rather than an explicit address to the reader, so the feature is coded no. This is a borderline case."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by a single main thread, Yolanda's search for Andrew. Secondary strands exist, including the police investigation, Andrew's past assault, Esther's ritual legacy, and the testimonies of Flynn and Miriam. These are substantive but subordinate and short, and they do not run as independent interwoven arcs or an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative is sympathetic toward Yolanda but explicitly frames her core flaw: she prefers a supernatural myth (the 'walking dog') to the human violence that actually harmed Andrew, and she calls this wish 'terrible.' Her escapism and self-deception lead to a collapse, and the closing epiphany ('finding someone does not erase harm') corrects that flaw. The stance is critical of the flaw, even though it stays compassionate toward her, so it is not a purely affirmative or ambivalent portrayal."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensation and figurative language. Joanda's distress is rendered as \"一层湿布，捂住了她的口鼻\" and \"心像被细针扎了一下\"; her hope is \"胸口发紧\" and \"心脏在肋骨后面撞得发疼\"; her calming is \"心跳一点点慢下来\". Andrew's trauma appears as bodily tension (\"全身用力\", \"本能绷紧\"). Explicit emotion labels such as 绝望 or 恐惧 appear only occasionally. Behavioral cues are present but usually paired with physical or metaphorical description, and the emotions are not consistently ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "ಶ್ರೀ ಮನ್ ಬಳಿ ಸ್ವಲ್ಪ ಮಾಂಸವಿದೆ",
+  "prompt_id": 1107,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial direct speech from Uncle Remus, the narrator, Brer Rabbit, Brer Fox, and Mr. Man, but it is still framed and extended by descriptive and reflective narration. Dialogue is frequent and important, yet not dominant enough to replace narrative exposition.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story in which a child narrator listens to Uncle Remus tell another Br'er Rabbit tale, and that setup strongly encourages substantial quoted storytelling and framed narration. However, the exact dialogue-to-narration balance is still a stylistic choice by the writer, not strictly specified."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narration includes direct address to the reader/audience through the frame narrator speaking to the child listener and using second-person address such as 'ನಿನಗೆ' ('to you'), making the story explicitly audience-aware.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires a child narrator and a storytelling frame, which makes direct address to the listener/reader likely, but it does not itself require breaking the fourth wall or addressing the audience directly."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small number of distinct places: the old house/backyard where the frame narrative occurs, the bamboo path in the woods where the trick takes place, and the open area by the dry gully where the rabbits stop afterward. This is more than one location but not a broad regional or multiworld spread.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names only the general setting elements that must appear, such as the bamboo path and the rock used in the trick, but it does not specify a precise count of locales. The number of distinct physical places is a downstream storytelling choice."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes a few clear external-cultural references, especially to the Br'er Rabbit / Uncle Remus tradition, but it does not rely on a dense network of allusions. The allusion is prominent as a frame, yet most of the texture is original scene-setting and dialogue.",
+      "prompt_driven": true,
+      "prompt_basis": "ಅಂಕಲ್ ರಿಮಸ್ ಮತ್ತೆ ಬ್ರೆರ್ ರ್ಯಾಬಿಟ್‌ನ ಚಾಣಾಕ್ಷ ನಡೆಗಳ ಇನ್ನೊಂದು ಕಥೆಯನ್ನು ಹೇಳುವುದನ್ನು ಕೇಳುವಂತಹ ಒಂದು ಚಿಕ್ಕ ಕಥೆಯನ್ನು ಬರೆಯಿರಿ",
+      "prompt_reasoning": "The Br'er Rabbit/Uncle Remus tradition is explicitly named in the prompt, so the story's allusive texture is at least partly prompt-supplied. Still, the exact density of additional cultural references is not required by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is structurally centered on one main anecdote: Brer Rabbit and Brer Fox tricking Mr. Man for food. There are only slight secondary elements, such as the frame narration with Uncle Remus and the reflective moral discussion, but no truly separate subplot arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies one main episode: Uncle Remus tells a story about Brer Rabbit, Brer Fox, the bamboo path, the changed rock, and Mr. Man. That strongly implies a single central plot with at most a frame narrative, but the exact presence of minor subplot-like material remains a writerly choice."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not fully condemn or praise the protagonist-like figures. Brer Rabbit is clever and resourceful, but he also steals food through deception. The story explicitly leaves the moral judgment unsettled, weighing hunger against property and suggesting both wrongdoing and understandable necessity.",
+      "prompt_driven": true,
+      "prompt_basis": "ಕಥೆಯು ಬದುಕುಳಿಯುವಿಕೆಯ ಮತ್ತು ಸಂಪನ್ಮೂಲಪ್ರಯೋಗದ ವಿಚಿತ್ರ ನೈತಿಕತೆಯನ್ನು ಅನ್ವೇಷಿಸಬೇಕು; ಇದರಿಂದ ಆ ಪುಟ್ಟ ಹುಡುಗ ಕಾಡಿನಲ್ಲಿ 'ಕಳ್ಳತನ'ದ ವ್ಯಾಖ್ಯಾನವನ್ನು ಕುರಿತು ಆಲೋಚಿಸುವಂತೆ ಆಗಬೇಕು",
+      "prompt_reasoning": "The prompt explicitly asks the story to explore the strange morality of survival and resourcefulness, and to make the boy think about the definition of 'theft' in the woods. That directly supports an ambivalent or morally mixed stance toward the protagonist figures."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly linear: it frames a present evening, then recounts one embedded past episode in chronological sequence, with only a brief return to the storytelling frame at the end. There are no frequent or sharp temporal jumps, so the disruption to chronological flow is low.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a single short story framed by a listener hearing Uncle Remus tell a tale, which naturally suggests a mostly linear embedded narrative. But the prompt does not explicitly require a particular chronology or limit time jumps in the way the story is actually arranged."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters' emotions are often directly named or stated, such as being hungry, surprised, frightened, amused, and cautious. The narration also explicitly labels feelings like 'happiness,' 'hunger,' and 'fear,' rather than relying mainly on body-language-only cues or sustained ambiguity.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly foregrounds a child narrator thinking about theft and a moral lesson about survival, but it does not require emotions to be named rather than shown. The choice to use explicit emotion labels is a stylistic decision."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

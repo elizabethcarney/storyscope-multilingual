@@ -1,0 +1,67 @@
+{
+  "story_title": "How Best to Serve",
+  "prompt_id": 1085,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in several scenes (Comstock, Morse's recruiting talks, Reid's walk home, Mrs. Hartwell in the churchyard, Dr. Bonine's exam), but these exchanges are short and separated by long stretches of narration, interior reflection, and historical exposition. Dialogue likely makes up well under half the text, so it is present but not a balanced or dominant share."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The present-day action stays in Flint, Michigan, but moves through many distinct sites: Thompson's Books on Saginaw Street, the courthouse square and hall, the Exchange Hotel, the Congregationalist church on Fifth Street, the telegraph office, and the milliner's across the street. Earlier locales (New Brunswick, Nova Scotia, Hartford, Detroit) appear only as backstory or in letters, so they do not meaningfully inhabit the narrative. That makes this a cluster of many locales within one region, not two to four separate locales or multi-regional movement."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story has frequent explicit allusions that shape its meaning: Fort Sumter, Lincoln's call for volunteers, McGuffey's primer, Tennyson's Idylls of the King, The Federalist Papers, Dickens, Marcus Aurelius's Meditations, Romans 8:28, and the real Civil War figure Emma Edmonds. The most important is Lieutenant Murray's novel Fanny Campbell, the Female Pirate Captain, which functions as a recurring structural touchstone that drives Emma's decision. Because these references are woven through the plot and not just decorative, the passage is clearly frequent and shaping. It falls short of a 5 because much of the prose relies on its own narrative and interiority rather than on external references throughout."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Several secondary arcs run alongside Emma/Frank's main line and feed into it. James Reid has a full arc of hesitation, decision, and enlistment, with a closing exchange over Marcus Aurelius. Captain Morse's recruiting and his perception of Frank form a parallel thread that culminates in the enlistment. Mrs. Hartwell's grieving son and the minister's nephew add further ensemble strands, and the shop-management arrangement with Mrs. Carey is a further thread. These are substantive and interwoven rather than a single minor subplot, so the ensemble option fits better than one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently validates Emma's choice to live and serve as Frank. It presents her deception as an expression of freedom and principle, aligns her with Fanny Campbell's heroism, and ends on an affirming note ('Franklin Thompson closed the shop. Emma Edmonds shouldered the pack.'). Her risks and the possibility of discovery are acknowledged, but the text frames them as worth bearing rather than as flaws to be judged, so the stance is affirmative rather than critical, ambivalent, or subversive."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narration is third-person and never addresses the reader as 'you.' The direct address comes from Emma's letter, which includes 'If you find this, keep it. Or burn it' and 'I do not know if anyone will ever read this.' The letter is addressed to an imagined finder and explicitly reflects on its own readability, so the story contains direct address to a reader, though it is contained within a character's written text. Because the format requires a yes/no answer, I chose 'yes'. 'No direct address' would fit if the letter were treated as an in-story document rather than an address to a reader."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensation and figurative language: Frank's 'stomach tighten[s]', the parcel that 'grew heavy in his arms', 'a pressure in the chest that had no comfortable resolution', 'Frank's heart stopped', and the decision that settles 'like ballast into a ship's hold'. Explicit labels appear (e.g., 'I am afraid of what is coming', 'He wanted to fight'), but they are less frequent than the physical and metaphorical renderings. Behavioral cues are present but usually paired with bodily detail, and the emotions are not consistently ambiguous or suppressed."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story runs almost entirely in chronological order, from April 12 through May 1, 1861, with dated headers and clear transitions such as 'Thursday came,' 'The next two weeks,' and 'Monday morning.' Disruptions are infrequent and mild: brief analepses into Emma's past (the hayloft at fourteen, the route from New Brunswick to Detroit, the earlier ledger note 'three weeks ago') are signposted and do not scramble the sequence. The time-skips are gentle summaries rather than sharp dislocations, so the disruption is occasional and low in intensity rather than frequent or abrupt."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

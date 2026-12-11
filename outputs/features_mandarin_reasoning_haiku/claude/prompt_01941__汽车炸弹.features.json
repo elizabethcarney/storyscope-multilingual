@@ -1,0 +1,67 @@
+{
+  "story_title": "汽车炸弹",
+  "prompt_id": 1941,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Almost the entire story takes place inside one car in one parking lot on Grand Canal Street in Dublin. The office, the sandwich shop, and the Cork trip appear only as remembered or mentioned places, so the story does not meaningfully inhabit several locales. The alternatives fail because the other locations are backstory rather than settings the narrative occupies."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains only a few explicit external references: the real Dublin brand/shop 'Milgrams' (米格拉斯), which appears once as the source of the sandwich, and the real place names Grand Canal Street, Dublin, and Cork. These are setting markers rather than allusions that shape meaning, so the texture is not dense or allusive. Nothing in the text invokes myths, literary works, or history in a way that carries interpretive weight. This fits 'one_or_two_minor_allusions' better than 'no_clear_allusions', since the brand and named places are clear external references, and better than 'several_allusions_but_not_dominant', since there are too few to form a pattern."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story's middle section, a confrontation between Nell and Alex, is built from rapid exchanges with short narrative tags and gestures. The opening (the rain, the car park, Nell's waiting and breathing exercises) and the closing (the rain, the sandwich, the city at night) are largely narration and interior description. Dialogue is substantial throughout but never dominates, and the narration carries significant interior and atmospheric weight. That makes a balanced mix a better fit than frequent dialogue with linking narration, which would suit a story where speech carries most of the text."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is written in close third person, focalized through Nell, and no narration or character speaks to the reader or an audience as such. Dialogue is addressed only to Alex within the scene, and the closing lines ('雨，还在下。') are atmospheric rather than addressed to anyone. The second-person 你 appears only in characters' speech to each other, so the feature is not met. The value is taken from this feature's own list because the instructions for binary features ('yes' or 'no') conflict with the value list given here."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is the confrontation in the car. Several secondary strands are present: the missed restaurant booking, the abandoned Cork visit with her mother, and Alex's undisclosed burden from that period (his avoidance of the trip and his struggle with his work). These are developed mainly through recollection and dialogue, not as independent arcs with their own rising and falling action. That makes them minor subplots rather than an ensemble or no subplots at all."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative stays close to Nell's perspective and treats her grievances as legitimate: she has waited, been let down repeatedly, and carried emotional labour alone. Her candour about her hurt and her willingness to name her needs ('是我需要你在的问题') are framed positively, and the story rewards her with a sincere reconciliation. Nothing in the text critiques her as a flawed or morally compromised figure. The stance is sympathetic and affirming rather than ironic or subversive, though the story is not heroic in any grand sense."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story runs almost entirely in chronological order, moving from the wait at 9:23 through Alex's arrival at 9:31 to the reconciliation. Disruptions are limited to brief analeptic recollections (the forgotten restaurant, the Cork trip, the mother's questions) that Nell summons while waiting. These are signposted, short, and return smoothly to the present scene, so they do not sharply break the linear flow. Alex's later account of Cork is also a mild backward step. Because the jumps are frequent but gentle, a 2 fits better than a 1 (fully linear) or a 3 (noticeably disruptive)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensation and figurative language rather than labels. Nell's cold comes from 'the chest's depths' rather than air temperature, her anger is described as a 'crust shifting' and 'a thread stretched taut,' and her softening is 'a string slowly lowering in pitch.' Her eyes grow hot, and Alex's Adam's apple moves and his hand tightens on his knee. Explicit labels do appear ('愤怒', '疲惫', 'she hated this feeling'), but they are sparse next to these sensory and metaphorical renderings. Behavioral cues are present but usually paired with bodily or metaphorical description, so the story is not action-only. Emotions are also not consistently ambiguous: the story resolves toward clarity, and the characters voice their feelings openly in dialogue."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

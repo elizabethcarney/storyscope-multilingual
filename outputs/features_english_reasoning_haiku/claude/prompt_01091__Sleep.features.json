@@ -1,0 +1,67 @@
+{
+  "story_title": "Sleep",
+  "prompt_id": 1091,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The present-day action is confined to one 1940s colonial house (bedroom, hallway, kitchen, basement door, dining room). The story also moves to a second meaningful locale: a survey crew's truck in northern Minnesota during an early November storm, forty years earlier. That flashback is developed with specific sensory detail and carries thematic weight, so the story inhabits two locales rather than one. Nothing spans multiple regions or worlds, so the count stays in the two-to-four range."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears in several short exchanges, mainly in the bedroom opening and closing, with lines like \"Louis, wake up,\" \"I heard something in the kitchen,\" and \"Go to sleep.\" Most of the text, however, is interior reflection, memory (Halvorsen, the 1980s survey crew), and descriptive narration of the house and cold. Speech is therefore present but makes up a small share, which fits 'rare but present' better than a balanced mix or dialogue-dominated text."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close third person focused on Louis and never turns to the reader. Its second-person constructions are generic ('the way you notice the small surrenders', 'the way you can be honest with yourself at two in the morning') and do not address a reader or audience as such. The only dialogue addressed to someone is Margaret, within the fiction. The allowed values include 'no direct address' but the response rules say binary features take 'yes' or 'no'. I used the listed value, since the story's narration does not address the reader."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story has almost no explicit allusions to external texts, myths, history, brands, or cultural artifacts. Its references are either generic (electric blanket, thermostat from a pharmacy, a neighbor's security light) or period markers rather than allusions (a 1940s colonial house, a 1987 craft fair ceramic rooster, a survey job in northern Minnesota). Its figurative language draws on everyday or bodily comparisons (a hook, a diver's breath, a musician's note) rather than on named external works. Nothing rises to the level of an allusion that shapes the passage, so the rating is the lowest value."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single continuous thread: one night of patrolling the house after Margaret hears noises. The Halvorsen winter is a retrospective memory that reflects on cold and endurance, not a parallel plotline with its own development. The marital strain and Margaret's growing fear are the same thread viewed from another angle, not separate subplots that interweave with the main action."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Louis is portrayed with warmth and sympathy: he is patient, dutiful, and tender toward Margaret, and his stoicism is presented with understanding. The narrative also exposes his shortcomings. He dismisses her perceptions, skips the basement out of private rule rather than investigation, reassures her with a claim he has not verified, and withdraws into his own circuits as she slips away. The story neither celebrates him as a heroic figure nor condemns him outright. It holds his devotion and his emotional limits in tension, ending with him drifting rather than resolving anything."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The night's action runs in clean chronological order, from waking to the kitchen search to the return to bed. The only sharp temporal jump is the embedded flashback to the Minnesota survey-crew winter forty years earlier, which is signposted ('There had been a winter, forty years ago') and closed by a return to the present ('Now it just seemed like cold'). Other backward references, such as the flashlight kept there 'eighteen months ago' and the rooster from 1987, are brief and do not disturb the flow. Occasional, mild disruption fits a 2 better than a 1 (no disruption) or a 3 (recurring disruption)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Louis's and Margaret's emotions are most often rendered through bodily sensation and figurative language rather than named feelings. Louis's tiredness is traced through his knees' 'small complaints,' the cold 'moving into his lungs with a faint mineral bite,' and his hands 'deciding to stop participating.' Metaphors carry the emotional weight: warmth is 'a finite resource, something to be hoarded and mourned,' the wind-chill memory is 'broken glass moving through his veins,' and Margaret's grip is 'the way a person grips something they're afraid of losing.' Explicit labels such as 'afraid,' 'grateful,' or 'sorry' appear only occasionally, and behavioral cues (checking doors, the flashlight routine) are present but serve mainly as vehicles for the bodily and metaphoric register. Some restraint is also visible, but the story does not consistently keep emotion ambiguous or suppressed, so that option fits less well."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

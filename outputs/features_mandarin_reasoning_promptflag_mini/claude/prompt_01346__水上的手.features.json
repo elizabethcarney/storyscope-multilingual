@@ -1,0 +1,96 @@
+{
+  "story_title": "水上的手",
+  "prompt_id": 1346,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is almost entirely original and self-contained, with no clear references to external texts, myths, brands, or historical/cultural artifacts shaping the prose. Any mentions (e.g., a Bible-associated church setting) are incidental, not allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for any external references, allusions, or cultural artifacts, and it frames the story as an original river-life narrative centered on Joe and Lonny. So a low allusion density is not directly specified by the prompt; it is just a natural consequence of writing a self-contained short story."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and does not directly address the reader or audience. There are reflective statements and quoted internal notes, but no explicit 'you' or audience-facing address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires the story be written from Joe's point of view, but it does not ask him to address the reader. A lack of fourth-wall breaking is therefore not directly specified."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by narration, description, and interior reflection, with only occasional direct quoted speech or written dialogue inserted (e.g., handwritten notes, brief quoted phrases). Dialogue appears, but it is sparse compared with the extensive narrative exposition.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about Joe's life and inner experience, which suggests narration more than dialogue, but it does not explicitly require sparse dialogue or a particular dialogue ratio. The low amount of direct speech is therefore not directly dictated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is overwhelmingly centered on one main place: the river bend/riverbank cabin and its immediate surroundings (dock, yard, willow tree, grave, and river). Other locations like the town bookstore or clinic are mentioned briefly, but they are incidental and do not become meaningful separate locales in the narrative arc.",
+      "prompt_driven": true,
+      "prompt_basis": "在河畔小屋中的生活",
+      "prompt_reasoning": "The prompt clearly centers the story in one main place: the riverbank cabin and Joe and Lonny's life there, so a single-primary-location structure is directly prompted."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are primarily shown through bodily and sensory experience: trembling shoulders, chest loosening, the feel of the ground, river vibrations, temperature, and metaphors like 'a silent, immense grief' or 'something rose from the marrow.' The story rarely labels emotions directly and instead lets physical sensations and environmental imagery carry them.",
+      "prompt_driven": true,
+      "prompt_basis": "描写他敏锐的感官意识，以及他感知世界的独特方式",
+      "prompt_reasoning": "The prompt explicitly asks for Joe's sensory awareness and unique way of perceiving the world, which naturally supports emotions being conveyed through embodied sensation and metaphor rather than direct labels."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is driven by one main arc—Joe's life with Lonny, Lonny's death, and Joe's fight to remain on the land. There are a couple of secondary threads, such as the cat Mabel's death and the legal challenge over the property, but they function as supporting elements rather than fully separate plotlines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the central arc: Joe and Lonny's life together, Lonny's death, and Joe's desperate revenge against a threat to Lonny's memory. It does not explicitly require secondary subplots, so a one-or-two-minor-subplots structure is not directly specified."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The story ultimately frames Joe positively: his resilience, loyalty, and refusal to surrender the place that defines him are presented as morally admirable. Although his struggle is quiet and painful, the ending affirms his dignity, agency, and moral strength rather than exposing a tragic flaw or condemning him.",
+      "prompt_driven": true,
+      "prompt_basis": "他们之间无言的羁绊。故事应逐步走向他绝望而原始的复仇；像泰勒·巴伦博这样的角色威胁要抹去朗尼在他河边生活中留下的最后一丝痕迹",
+      "prompt_reasoning": "The prompt strongly frames Joe's trajectory toward revenge as tragic and sympathetic, and it emphasizes his bond with Lonny and the threat to the last traces of Lonny's life. This makes an affirmative, sympathetic treatment of Joe directly prompted."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it contains several notable temporal jumps: it moves from Joe's adolescence to age twenty, then to the winter of Ronnie's illness and death, then to the period after death, and finally to an epilogue in the following winter. These shifts are not constant scene-to-scene disruptions, but they are recurring and clearly mark changes in time across the story.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for events spanning Joe's life with Lonny, Lonny's death, and the days after, which implies some time progression, but it does not explicitly require sharp chronological jumps or discontinuous structure. The degree of temporal shifting is therefore not directly dictated."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 2
+    }
+  }
+}

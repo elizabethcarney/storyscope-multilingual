@@ -1,0 +1,63 @@
+{
+  "story_title": "ಪಾತ್ರೆ ಮತ್ತು ಕಲಶ",
+  "prompt_id": 2064,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is frequent throughout, especially in the exchanges between Elfrida and Leonie in the forest, on the bridge, and on the hill. However, substantial narration carries the story: the opening description of the dying land, the forest and river settings, the bandit ambush, the miracle at the spring, and the closing coda. Dialogue is not dominant enough for level 4 or 5, and narration is not so extended that level 1 or 2 fits."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct landscapes, all within the single realm of Brynmar: the town of Kildrost (market square, abbey, Merdin's hut, outskirts), the Nettletan forest, the Trys river crossing, and the hill with the rock and Mist Rose. It never leaves the region, so it is not multi-regional or multiworld. The count of meaningfully inhabited locales is closer to five than to two to four, which points to 'many within one region' rather than 'two to four locales'."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story repeatedly invokes external texts and myths: the Holy Grail (named directly and treated as a central object), the Celtic goddess Cerridwen (rendered as Serideswen), the Merlin-like figure Merdin, the mustard-seed parable, and the 'Look within' and 'kingdom of God is within' sayings. These allusions shape the plot and the interfaith dialogue, but the story builds its own invented world (Brynmawr, Kildrost, Nettletan, Mist Rose) rather than relying on dense external reference throughout. That places it at 'frequent allusions that shape the passage' rather than the very dense level of 5."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Beyond the main quest, the story runs several substantive secondary threads: the bandits' hunger and their resolution (the son's schooling, the ending where they stay in Kildrost), Leonie's crisis of faith and eventual vows, Elfrida's grief and her mentor's seed, and Agnes's dreams and guidance. These interweave with the central quest and are resolved in the closing chapters, which fits an ensemble structure better than one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently endorses its protagonists, Elfrida and Leonie. Their interfaith cooperation, their compassion toward the starving bandits, and their shared prayer are rewarded with the restoration of the land. Their moments of anger or stubbornness are brief and are resolved in mutual respect, so the text does not frame their flaws as tragic or their heroism as ironic."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and never speaks to a 'you' outside the fiction. Every instance of direct address ('ಒಳಗೆ ನೋಡು', 'ನೀವು ಹೋಗಬೇಕು', 'ಬನ್ನಿ') is spoken by one character to another within the story world. Nothing addresses the reader or an audience as such. The 'no direct address' option is the closest match, but the binary format rule requires 'no' here."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological, moving through numbered parts in sequence. Disruptions are infrequent and mild: backstory arrives through dialogue (Elfrida's parents' deaths, Lioni's mother), the opening gestures at a blurred sense of time ('nobody remembered when the last summer was'), and the coda makes clear forward leaps ('two weeks later', 'next year', the following year's Mist Rose). None of these fragment the main line of events, so the disruption is occasional and gentle rather than frequent or sharp."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 7,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "error": "Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': \"This request would exceed your organization's rate limit of 10,000,000 input tokens per minute (org: 1d4e64aa-38ea-4201-8936-9edcbd7fb401, model: claude-haiku-5-5). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. You may also contact sales at https://claude.com/contact-sales to discuss your options for a rate limit increase.\"}, 'request_id': 'req_011ChtyB7QGquLMANxpi4Vfw'}"
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "玫瑰",
+  "prompt_id": 2061,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains frequent quoted dialogue between the narrator, Joedy, the veterinarian, and the antagonist, but it is still dominated by substantial narration, description, and interior reflection. The dialogue is important and recurring, yet not enough to outweigh the long narrative passages.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "True in a general sense, because the prompt requires a short story in first-person narration and includes several required encounters and confrontations that naturally invite dialogue, but it does not explicitly require a particular dialogue-to-narration balance. The assigned proportion is therefore more a storytelling choice than a direct prompt constraint."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small cluster of places: the warehouse/dog-fighting site, the veterinary clinic, the motel, and the old butcher shop with its basement. These are distinct locales, but they remain within one city/region rather than expanding across multiple regions or worlds.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly suggests several locales by naming the riverbank warehouse area, the illegal dogfighting ruins, and the confrontation with the Butcher and the shadow entity, but it does not specify an exact number of distinct settings. A two-to-four locale structure is plausible, yet still chosen by the writer."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience with second-person forms; it remains a first-person retrospective account and speaks only to in-story characters.",
+      "prompt_driven": true,
+      "prompt_basis": "请从叙述者的视角写一篇短篇故事",
+      "prompt_reasoning": "This is directly prompt-driven because the story is required to be told from the narrator's perspective, which naturally implies in-story narration rather than direct address to the reader. The prompt never asks for breaking the fourth wall."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes a few minor cultural/historical references, such as the mention of Saint John's Wort, a report on 19th-century local port workers, and religious/occult terminology, but it is not built around dense or sustained external allusion. Its texture is primarily original and atmospheric rather than heavily referential.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not demand any specific allusions to myths, history, brands, or cultural artifacts. The presence of a few minor references is a stylistic choice not dictated by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on rescuing and avenging Rose, with one clear minor thread involving the earlier cat case (and a brief aside about Doug), but there are no multiple fully developed secondary arcs woven throughout.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "This is partly prompted by the required main arc: discovering Rose, learning her past, and confronting the Butcher and the shadow entity. However, any secondary arc such as an earlier cat case or Doug is not specified, so the exact presence of one or two minor subplots is not directly required by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately endorses the protagonist’s actions as morally right and courageous: she protects the abused dog, confronts the villain, and ends by affirming care, resistance, and the preservation of life and identity against exploitation.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者和他们的室友乔迪必须直面残暴的“屠夫”以及他所侍奉的阴影实体，冒着一切风险保护玫瑰，并阻止更多暴行",
+      "prompt_reasoning": "The prompt clearly pushes an affirmative heroic stance by requiring the narrator and Jodie to protect Rose, face the brutal Butcher, and stop further atrocities. That makes a morally endorsing treatment of the protagonist strongly prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often shown through bodily and sensory imagery rather than direct labels: fear appears as a tightening stomach, shaking hands, cold air, pressure, nausea, and invasive sensations from the dog's memories. Although some explicit emotion words appear, the dominant mode is metaphorical and embodied.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes an emotionally intense supernatural revelation and danger, but it does not specify how emotions must be rendered. Embodied sensation and metaphor are a writerly choice rather than a direct requirement."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is mostly linear, but it contains several sharp temporal disruptions: the protagonist’s touch triggers flashbacks into Rose’s past, there are repeated memory intrusions, and dream/vision sequences that cut away from present action. These jumps are frequent enough to disrupt straightforward chronology, though the main plot still advances in order, so the highest score is not warranted.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does require a supernatural memory revelation when Rose is found, which can encourage flashbacks or temporal disruption, but it does not specify the frequency or sharpness of time jumps. The degree of discontinuity is therefore not directly fixed by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

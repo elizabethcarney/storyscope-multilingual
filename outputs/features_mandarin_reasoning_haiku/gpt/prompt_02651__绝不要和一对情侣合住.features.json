@@ -1,0 +1,67 @@
+{
+  "story_title": "绝不要和一对情侣合住",
+  "prompt_id": 2651,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct quoted speech appears only in brief lines, such as Ali's opening question, 'Women,' he said, and 'I jumped.' Most of Ali's account is reported in indirect speech ('阿利说，…') or summarized, and the frame is largely descriptive narration by the dishwasher. Dialogue is present but clearly subordinate to narration, so it is not balanced (3) or frequent (4)."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit cultural references: Harlem as a named place, the 'Christmas ham' simile, the 'tragic hero' (悲剧英雄) framing, the 'Oh God' exclamation, the pastor's sermon register, and the 'play' (戏) comparison. These are more than the one or two minor allusions a score of 2 would imply. However, none of them is dominant or shapes the passage's texture, which relies mainly on original imagery such as the kitchen, the tin pot, the potato peels and the horseshoe ring. That places it at 3, not 4 or 5."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator speaks only within the story's world, and Ali's dialogue is addressed to the narrator (\"你知道我为什么只能干这个吗？\"). Nobody turns to an audience as an audience. The closing maxim, \"别和一对情侣合住。永远别。\", is a moral Ali has drawn from his experience, not an address to the reader. The value list includes \"yes\" and \"direct address present\" but the binary format rule calls for yes/no, so I used the listed value that means no direct address."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales: the mountain summer camp kitchen, lake, and back door, plus the Harlem apartment (kitchen, living room, window ledge), the courtyard below, a city diner, and the hospital and ambulance. Most of the narrative weight sits in Harlem, so the locales cluster in one urban region. The camp frame is arguably a separate region, which keeps this from being a clean fit for a single-region reading, but the Harlem locales dominate and the story does not span multiple distant regions or countries."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has one central thread (Ali's affair with Fannie, the ring, and the fall) and a frame in the camp kitchen. Secondary strands such as Jo and Fannie's marriage, Fannie's manipulative behavior, and the neighbor's remark about earlier falls are present but serve the main arc rather than running as independent, substantive arcs. That fits one or two minor subplots better than none or multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative attributes Ali's downfall to a specific flaw: he sees himself as 'the exception' to the rules, and he responds to fear with a foolish, theatrical leap. The narrator treats him with sympathy and a degree of pity (the crippled feet, the lost career), but also presents his self-deception and bad judgment as the cause of his ruin. The closing lessons confirm that the story judges his choices critically rather than heroically, or as purely sympathetic or antiheroic."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters' emotions are mostly conveyed through bodily sensations and figurative comparisons rather than named feelings. Arlo's pain is rendered as 'a needle drilling into the bone seams' and 'two crisp snaps like breaking biscuits.' Fear and dread come through 'a chill in the heart,' a 'buzzing in the head,' and 'a current running through.' Qiaoyu's and Joe's anger and shame appear as 'the face sinking inch by inch,' 'the face as black as a cold stove,' and 'black fire in the eyes.' Explicit emotion labels appear only rarely (e.g., 'frightened,' 'pain'). Behavior-only and ambiguous/suppressed readings do not fit, since the narrator makes the physical emotional signals vivid and interpretable."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story has one major temporal jump: the frame (the summer camp kitchen, 'that July') gives way to Ali's account of events 'several years earlier,' marked by a section break. Within that account, events mostly unfold in chronological order (moving in, the first month, the affair, the lost ring, the fall, recovery). The disruptions are few and mild: brief retrospective asides ('阿利说，事情到了这里...'), a short prolepsis about the police and ambulance, and a closing return to the frame ('从那以后'). These are clearly signposted and do not scramble the sequence, so the narrative is mostly straightforward. A 3 would overstate the frequency of disruption, and a 1 would ignore the clear nested frame shift."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "扎诺尔的怒灵",
+  "prompt_id": 1064,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and never directly addresses the reader or audience with a 'you.'",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the story content and characters, but it does not ask for direct reader address or a metafictional mode. A third-person, non-addressing narration is a writerly choice rather than something required by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial direct dialogue throughout, especially in the middle and later sections, but narration and description remain equally prominent. Speech is frequent, yet the text is not dominated by quoted conversation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt says nothing about how much dialogue versus narration the story should contain. It requires a short story about the named conflict, but the balance of quoted speech is left to the writer."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear cultural/external references—e.g., Hermes/Hermes 9, allusions to classical and scientific-cultural vocabulary, and the use of mythic-sounding names—but it does not rely heavily on explicit outside texts or a dense web of citations. The allusions are present, yet the story remains primarily original worldbuilding rather than reference-driven.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not request allusions to external texts, myths, history, brands, or cultural artifacts. Any such references in the story are optional stylistic additions, not direct consequences of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is dominated by one main arc: Taurmsin's crash, obsession with the apparent mine, and the observers' attempt to prevent him from being lured away. There are only a couple of secondary threads, mainly the Torvian observers' differing reactions and the backstory of Taurmsin's losses, but they support rather than interweave as separate substantive subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "请探讨陶姆辛的妄想与托尔维亚人务实地配合他的努力之间的冲突，质疑他的疯狂究竟纯属内在，还是受到了扎诺尔奇异而隐形的居民的影响。",
+      "prompt_reasoning": "The prompt mainly defines one central plot: Taurmsin's crash, his belief in hidden gold and uranium, and the observers' attempts to help him while struggling with his behavior. It does not require additional subplots beyond that main conflict."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not fully affirm or condemn Taurmsin. He is driven by greed and delusion, but also by grief, trauma, and desperate hope, and the ending leaves him neither redeemed nor utterly damned. The story treats him as morally and psychologically mixed rather than simply heroic, tragic, antiheroic, or purely flawed.",
+      "prompt_driven": true,
+      "prompt_basis": "请探讨陶姆辛的妄想与托尔维亚人务实地配合他的努力之间的冲突，质疑他的疯狂究竟纯属内在，还是受到了扎诺尔奇异而隐形的居民的影响。",
+      "prompt_reasoning": "The prompt explicitly frames Taurmsin as deluded and asks the story to explore his conflict and possible influence from strange unseen residents, which supports an ambivalent moral/psychological treatment. This does not force a purely heroic or purely condemnatory stance, but it does set up a morally mixed protagonist."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story mostly unfolds linearly, but it repeatedly jumps backward to earlier events (the first and second falls, previous history on Earth and Mars, past family trauma) and later forward to the rescue and aftermath. These shifts are noticeable and recurrent, though not so fragmented or abrupt as to fully disrupt comprehension.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt itself requires a backstory and a main present-tense conflict, but it does not require the narrative to use repeated flashbacks or temporal jumps. The discontinuous chronology is therefore a storytelling choice rather than a direct prompt requirement."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly, such as fear, anger, disgust, suspicion, disappointment, greed, and fatigue. Characters' emotional states are often stated in explicit terms rather than only implied through metaphor or action.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly centers emotional and psychological states like delusion, conflict, and desire, but it does not specify that emotions must be labeled directly. Whether emotions are named or implied is up to the writer."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: Earth/near-Earth space in the protagonist's backstory, the planet Zanor (its atmosphere, surface, crash site, observation station, and裂谷), and the return/recovery context aboard the rescue ship or back to Earth. These are more than one single locale, but not a broad multi-regional sweep across many unrelated settings.",
+      "prompt_driven": true,
+      "prompt_basis": "写一个关于地球人陶姆辛的短篇故事，他坠毁降落在寒冷的蓝色行星扎诺尔上，并相信那里蕴藏着一笔巨大的财富——黄金和铀，而且只有他自己能看见。托尔维亚观察员杜尔尼、亚利亚玛和罗尔普，奉命帮助地球人，却难以理解陶姆辛日益古怪的行为，以及他与看不见的“怒灵”之间的互动——那些若隐若现的蓝色影子，似乎在显现他内心最深的欲望。",
+      "prompt_reasoning": "The prompt explicitly supplies multiple locations and frames the story across Earth, Zanor, and the Torvian observers' involvement there. That makes a small set of distinct locales a direct result of the prompt rather than an independent choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

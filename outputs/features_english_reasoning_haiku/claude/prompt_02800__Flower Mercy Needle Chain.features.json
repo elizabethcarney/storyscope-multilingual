@@ -1,0 +1,67 @@
+{
+  "story_title": "Flower, Mercy, Needle, Chain",
+  "prompt_id": 2800,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in close third person on Shiron and never speaks to a 'you' who is the reader or audience. The generic 'you' in lines like 'you can witness a river's direction' and 'you know a wall is there in the dark' is aphoristic rather than addressed to the reader. Characters speak to each other (Teshet to Shiron, Pethara to Shiron), not to an audience, so the story does not directly address the reader as such."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by interior reflection, summary, and descriptive narration. Quoted speech appears only in a few brief exchanges: Teshet's farewell, Shiron's short lines with Orveth, and the longer conversation with Pethara, which is the only sustained dialogue. Because speech is present but sparse relative to the narration, option 2 fits better than option 1 (which would require almost no dialogue at all) or option 3 (a balanced mix)."
+    },
+    "SET_LOC_011": {
+      "value": "5_multiworld_or_multiverse",
+      "reasoning": "The story moves across fourteen separate worlds (Ammat-Sorrow, a water-world of archipelagos, a cold world, and others), plus the orbiting Blackwheel Station and transit ships between them. Because these are distinct planets rather than regions of one world, the story's spatial canvas is multiworld. It stops short of a true multiverse, though, since the worlds share one cosmos and the Ω-driven stakes stay within it, so the other options fit less well."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story is built on invented names and a self-contained cosmology (Ammat-Sorrow, Arighan, Blackwheel Station, the Flower, the fixed point Ω). It has no explicit references to real texts, myths, history, brands, or cultural artifacts. Ω may faintly echo the 'Omega point' idea, but the story never names or signals any external source, so it does not qualify as a clear allusion. Its figurative language draws on general natural and domestic imagery (rivers, gardens, tapestries, driftwood, barnacles) rather than on specific outside texts, which keeps the score at the lowest level."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is structured as a sequence of world-by-world vignettes rather than a set of interwoven arcs. A few secondary threads recur, such as Teshet's farewell and 'keep the light on' line, Caralle's daughter and the arrangements made for her, and Pethara's conversation about necessity and meaning. These are substantive but brief and do not form an ensemble that interweaves with the main quest. That places the story between 'no significant subplots' and 'multiple interwoven subplots.'"
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Shiron systematically kills fourteen innocent descendants to prevent an unexplained cosmic catastrophe, which makes her an agent of serious harm. The narrative does not celebrate her as a heroic figure, and it never condemns her as a villain or frames her arc as a tragic flaw. It presents her as sympathetic, self-aware, and burdened, and it explicitly rejects the monstrous reading ('She did not enjoy it'). Her necessity is asserted but never fully justified, so the stance is morally mixed rather than affirmative, critical, or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves mostly in straightforward chronological order: departure from Blackwheel Station, a sequence of worlds visited one after another (Ammat-Sorrow, the water-world, the seventh through ninth worlds, the fourteenth), and the return transit. Temporal jumps are infrequent and mild. The most notable is the analepsis about Arighan giving Shiron the guardianship of the Flower, which is a brief backward reflection placed inside the journey. Other backward references, such as the three hundred years of deliberation and 'since before your ancestor was born,' are brief summary rather than disruptive flashback. Because these shifts are rare and do not scramble the sequence of events, the score is low but not minimal."
+    },
+    "AGENT_EMO_009": {
+      "value": "consistently_ambiguous_or_suppressed",
+      "reasoning": "Shiron's emotions are mostly withheld, negated, or left unnamed. The narration repeatedly defines feelings by what they are not ('Not joy, exactly. Not relief.'; 'not grief and not relief but lived in the neighborhood of both'), and she is described wearing a deliberate stillness to hide her state. Her grief is acknowledged as something she 'felt' without being specified. The story does use embodied sensations (the breath that stops, the warmth of the cup), but these are brief and mostly describe the world around her, not her own emotional states. The dominant pattern is suppression and ambiguity, so this value fits better than embodied_sensations_and_metaphors or explicit_emotion_labels."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

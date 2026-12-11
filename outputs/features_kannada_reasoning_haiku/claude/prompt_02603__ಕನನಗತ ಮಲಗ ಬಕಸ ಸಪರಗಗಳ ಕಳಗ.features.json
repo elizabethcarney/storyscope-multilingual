@@ -1,0 +1,67 @@
+{
+  "story_title": "ಕಾನೂನಿಗಿಂತ ಮೇಲಾಗಿ, ಬಾಕ್ಸ್ ಸ್ಪ್ರಿಂಗ್‌ಗಳ ಕೆಳಗೆ",
+  "prompt_id": 2603,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person throughout and never addresses the reader with 'you' or an audience-directed aside. The only imperative, 'ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ ತೆಗೆಯಬೇಡಿ' ('Do not remove under penalty of law'), is quoted printed text from the mattress tag, not a direct appeal to the reader. The closing italic coda is an authorial summary, not a direct address."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales (Washburn's staircase, the police station, Bew's apartment in an old city-centre building, the restaurant La Mesa de Banks, the interrogation room, the courtroom, the mattress shop, and Ballard's bakery), but all sit within one unnamed city. That exceeds the four-locale ceiling of option 2, and nothing suggests travel between regions or worlds, so option 3 fits best."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue and narration are roughly interleaved. Part one is mostly narration with a few quoted lines, Parts two, three and five are dialogue-heavy exchanges (the Homer and Fred back-and-forth, the interrogation), and Part four is largely narrated action with little speech. Neither mode dominates the whole text, so the balanced option fits better than 'frequent with narrative linking' or 'dominates'."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story is built on recurring external references that shape its meaning. The Homer Simpson-style figure (Homer, the donut and strawberry jelly motif, the 'donut thief' case) recurs across several parts. Real-world artifacts such as the mattress tag warning 'DO NOT REMOVE UNDER PENALTY OF LAW,' the 'quantum' jargon, and the marzipan license-plate law add further external texture. Because these allusions drive the plot and the closing payoff rather than appearing as isolated nods, the passage fits 'frequent allusions that shape the passage' better than 'several but not dominant.' It does not reach level 5, since much of the invented material (the courts, the horse Kusumisuta, the fictional laws) is original rather than borrowed."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line follows the tag-cutting investigation. Secondary threads, such as Fred's donut-and-jelly motif, the Ballar Bakery jelly-thief backstory, and Kusumisuta the law-horse's memory, run alongside it but are brief and mostly serve comic texture. They are not fully developed arcs, and none is a multi-strand ensemble, so 'no_significant_subplots' underweights them and 'multiple_interwoven_subplots' overstates them."
+    },
+    "PLT_MOR_002": {
+      "value": "subversive_or_antiheroic",
+      "reasoning": "Homer Pew is the investigating protagonist, and his zeal for absurd legal technicalities is mocked rather than celebrated. The narration deflates his heroic pursuit, and the closing line 'Law was upheld' is undercut by the image of him eating a jelly donut whole. The story satirizes rigid legalism, so the stance is subversive rather than affirmative, tragic, or simply ambivalent."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story runs mostly in straightforward chronological order: Comfort's discovery, Homer's investigation, the week of surveillance, the restaurant scene, the interrogation, and the aftermath. Disruptions are light and brief. The opening gives a backstory about Comfort's eleventh-birthday keychain ('two decades had passed'), the 1983 and 1985 ordinance references are explained retrospectively, the Ballar Bakery case is recalled through Fred's memory, and the closing italic coda steps forward to a general, unanchored future. These are mild, contained jumps rather than a scrambled or non-linear sequence, so the score is low but not the minimum."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are mostly shown through actions and gestures rather than named. Comfort twists a button, Homer strokes his mustache and tilts his hat, Fred keeps eating his donut, and Kusumisuta makes a 'satisfied sound.' The story rarely uses explicit emotion labels. The few that appear are mostly ironic (\"ಭಾವನಾತ್ಮಕ ವಿಷಯ\" about a keychain). The characters' feelings are not consistently suppressed or ambiguous, since the narrator often gives plain physical cues such as lowered voice, widened eyes, or a calm face, so 'suppressed/ambiguous' fits less well. Embodied metaphors are sparse, so 'embodied_sensations_and_metaphors' is weaker."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

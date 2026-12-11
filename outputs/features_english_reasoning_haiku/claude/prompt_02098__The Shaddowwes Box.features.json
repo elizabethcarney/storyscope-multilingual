@@ -1,0 +1,67 @@
+{
+  "story_title": "The Shaddowwes Box",
+  "prompt_id": 2098,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's present action takes place almost entirely in one London drawing room at No. 14 Grosvenor Crescent. The past is set in the Valley of the Kings, with the sealed tomb, the desert camp, and the robbers' shaft. The coda adds the British Museum. That makes about two to four distinct locales across two countries. The story does not move through many regions or invoke multiple worlds, so the single-primary-location and multi-regional options fit less well."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted speech is substantial throughout: the opening exchanges, Salteri's extended explanations of the Shaddowwes Box and the 1887 betrayal, and the Minchin confrontation all appear as direct speech. Long stretches of description (the invitation, the drawing room, the automatons), summarized backstory, and the closing reflection are pure narration, so neither mode dominates. Dialogue is not rare, and it does not crowd out the narrative exposition."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story draws on a steady stream of external references that shape its world: the Valley of the Kings, Ramesses II, the British Museum, Egyptian funerary practice (canopic jars, shabtis, cartonnage, mummiform figures), and the 1880s Egyptomania of the period. Together these make the setting and the story's sense of ancient, dangerous knowledge depend on outside cultural material. The references are not dense enough to be a level 5, because the central figures (Amenhotep-Nefru, Salteri, the Shaddowwes Box) are invented, and the allusions serve atmosphere more than an intertextual web. Level 3 would understate how much the Egyptological frame governs the passage."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in third person and never addresses a reader or audience as 'you' or as a listener. The closing italic coda ('Here ends the account...') is a frame statement, not an address. The only inclusive 'us' ('whose names need not detain us') is a mild narratorial convention, not direct address. No character speaks to the reader as such. Salteri's remarks ('You left me in the dark...') are addressed to the diegetic Kray, Bendeck, and Minchin, not to an audience beyond the story. Since the binary format requires yes or no, and the story does not directly address the reader, the answer is no."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around a single revenge plot. Its secondary threads are limited: Minchin's confession and his return of the scrolls is the most substantial, while the changes in Kray and Bendeck are brief sketches. These are minor arcs that run alongside the main plot rather than an ensemble of interwoven storylines."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathizes with Salteri's victimization and closes by affirming his sense of justice, which argues against a critical stance. However, it keeps his cruelty visible: he tortures three men in a sensory-deprivation casket, reasons about 'proportion' with chilling calm, and Minchin's 'Are you going to put me in the box?' frames him as a potential oppressor. The protagonist is neither a clear hero nor a plainly condemned villain, so the evaluative stance is morally mixed."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main present-day scene moves forward in order, but the story has several clear temporal disruptions. Salteri's account of the 1887 expedition is an embedded analepsis, and the tomb days are recalled in a non-linear way during the reflective passage about the casket. The story also doubles back to 'the day that Minchin went into the casket' and then to the tomb memories. The closing italic coda jumps forward to 1891 and to the scrolls' present location in the British Museum, which is a flash-forward. These are significant but not constant or sharply fragmenting, so a moderate score fits better than low or high."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly rendered through physical sensation and figurative language rather than labels. Examples include the room's 'dry, pressing, ancient' warmth, the November wind's 'cold fingers' on the windows, Salteri's sense of 'a long calculation finally resolved,' and the darkness that 'leaned against him with a weight.' Explicit labels do appear ('he was not afraid,' 'afraid of you,' 'involuntary horror'), but they are sparse. Behavioral cues such as sitting, turning to the window, or extinguishing lamps are frequent but usually carry emotional meaning through bodily or metaphoric framing. The story is not consistently ambiguous or suppressed, since Salteri's and Minchin's inner states are stated fairly directly."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

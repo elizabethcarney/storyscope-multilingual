@@ -1,0 +1,96 @@
+{
+  "story_title": "ಕೆಂಪಿನಲ್ಲಿ, ಮುತ್ತುಗಳೊಂದಿಗೆ",
+  "prompt_id": 1112,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story is mainly set across the Tri-Cities area in Washington, but it explicitly expands beyond one locality to Seattle through the Ath Mor Circle’s central office and broader board response, making it multi-regional rather than confined to a single region.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly locates the story in Tri-Cities and adds that Warren works to protect Kyle from threats in that world, but it does not require any move beyond that region. The expansion to Seattle and a broader board response is a writerly choice, not something directly specified by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains frequent quoted exchanges between Warren and Kyle, but these are interwoven with substantial narration, description, and action sequences. Dialogue is important, yet narration remains equally prominent overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story about specific characters and events, but it does not specify how much dialogue versus narration the story should use. The balance of quoted speech and description is therefore a stylistic choice rather than a direct prompt consequence."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration does not speak to the reader or audience as 'you'; it remains third-person and story-internal throughout.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct reader address or fourth-wall breaking. Since the story remaining third-person and story-internal is just a default narrative choice, this value is not directly prompted."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few explicit external references, mainly to Norse runes/Old Norse lettering and a named supernatural organization, but it does not rely heavily on mythic, historical, brand, or literary allusion. The allusive texture is present yet secondary to the original urban-fantasy plot.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mentions a werewolf private investigator, supernatural threats, zombies, and a magical killer, but it does not call for explicit external allusions, mythic references, or cultural artifacts. Any light use of such references is optional rather than required."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The main necromancer plot is interwoven with several secondary arcs: the investigation into the six suspicious deaths, the zombie attacks on Kyle, the Ath Mor Circle conspiracy, the Thorn House operation, and the ongoing relational arc between Warren and Kyle.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does specify a main plot and several required story events: a zombie attack on Kyle, the revelation of a dangerous magical killer, and Warren’s struggle to protect Kyle while moving through the dark corners of his world. However, it does not explicitly require multiple interwoven subplots or ensemble arcs, so that level of subplot density goes beyond the prompt’s direct demands."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately presents Warren as a morally justified protector who fights corruption, saves victims, and acts with restraint and responsibility. Although he struggles with his werewolf nature, the story closes by affirming his role as a heroic guardian rather than condemning him.",
+      "prompt_driven": true,
+      "prompt_basis": "ವಾರನ್ ಸ್ಮಿತ್, ಟ್ರೈ-ಸಿಟೀಸ್‌ನಲ್ಲಿರುವ ಒಬ್ಬ ವೇರ್‌ವುಲ್ಫ್ ಖಾಸಗಿ ತನಿಖಾಧಿಕಾರಿ, ಹೆಚ್ಚುತ್ತಾ ಹೋಗುತ್ತಿರುವ ಅತೀಂದ್ರಿಯ ಬೆದರಿಕೆಗಳಿಂದ ತನ್ನ ಮಾನವ ಸಂಗಾತಿ ಕೈಲ್ ಬ್ರೂಕ್ಸ್‌ನನ್ನು ರಕ್ಷಿಸಲು ಕೆಲಸ ಮಾಡುವ ಒಂದು ಕಿರು ಕಥೆ ಬರೆಯಿರಿ.",
+      "prompt_reasoning": "The prompt strongly frames Warren as a protector and centers his effort to defend Kyle from supernatural threats, which supports a heroic moral stance. The final affirmative treatment of the protagonist follows directly from that protective framing."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative frequently and sharply jumps across time: it opens in the present, then shifts to prior months of deaths, then to 'the next day,' 'two o'clock in the morning,' 'the following morning,' 'a week later,' and later 'that evening' and 'midnight.' These repeated temporal leaps interrupt straightforward chronological flow throughout the story.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story but does not ask for a non-linear structure or time jumps. The frequent chronological discontinuities are a storytelling choice rather than something explicitly supplied by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are mostly shown through what they do, say, and physical reactions (e.g., shaking hands, nuzzling danger, sighing, taking action) rather than direct emotion labels or extensive bodily metaphor. Explicit feelings do appear occasionally, but the dominant mode is behavioral cue and action-based conveyance.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story about Warren balancing predatory nature and loyalty, but it does not specify how emotion must be conveyed. Showing feelings primarily through action and behavior is therefore not directly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

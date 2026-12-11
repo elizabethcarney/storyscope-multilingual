@@ -1,0 +1,67 @@
+{
+  "story_title": "ಹೂವು, ಕರುಣೆ, ಸೂಜಿ, ಸರಪಳಿ",
+  "prompt_id": 2800,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears only sporadically: a few brief exchanges with Tahval (\"ಚಹಾ ಬೇಕೇ, ಮೇಡಮ್?\", \"ಮತ್ತೆ ಬನ್ನಿ\"), a few lines from Serin, Arigan's remembered words in chapters nine and ten, and a short closing exchange in chapter thirteen. Most of the text is interior reflection, description, and lyrical narration. Dialogue is present but rare, so option 1 (almost none) overstates its absence, and options 3 through 5 overstate its frequency."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narration mostly stays in close third person, but section eight uses generic second person ('ನೀನು ಬಡವ ಆಗಿ ಹುಟ್ಟಿದರೂ...', 'you were born poor, rich, a king, a beggar'), and section eleven uses 'ನೀನು' again ('ಹಿಂದೆ ನಿಲ್ಲಿಸಿಬಿಡುತ್ತೀಯ'). This explanatory 'you' speaks to the reader as such rather than to a named character. The Arigan quotes are addressed to Shiran within the story, so they do not count. The address is borderline, which lowers confidence somewhat."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is Shiran's mission along the list of names. Two secondary episodes, the tea-shop encounter with Tahval and the island encounter with Serin, carry their own small arcs and consequences, such as the unfinished mark and the crossed-out name. They are brief and episodic rather than an ensemble of interwoven arcs, so 'one or two minor subplots' fits better than 'no significant subplots' or 'multiple interwoven arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Shiran with deep empathy: her burden, grief, and sense of duty are foregrounded, and she is framed as the guardian of existence. It does not present her as an unambiguous hero, however. She openly accepts that her actions 'hurt' and may be 'unjust', the 'justice' she invoked dissolves, and her mission requires ending people's lines. The stance is sympathetic yet morally unresolved, which matches 'ambivalent_or_morally_mixed' better than 'affirmative_heroic' or 'subversive_or_antiheroic'."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is almost entirely self-contained. Its world, lineage (Arigan), station (Sangama-7), ship (Neela Sandhya), and characters are all invented. The only plausible external reference is the Greek letter Ω, a real mathematical and cosmic symbol repurposed as an in-world term for the end. The concepts of 'fate' (ವಿಧಿ) and 'justice' (ನ್ಯಾಯ) are generic rather than allusions to specific texts or myths. That makes one or two minor allusions, not a passage shaped by external references."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits three locales: the Sangama-7 station (chapters 1, 3, 7), the spaceship Neela Sandhya (chapters 7, 9, 14, 15), and the sea-world island where Serin lives (chapters 12-13). The multiverse is a strong backdrop, with references to 'many worlds' and a 'first world' and 'second door', but those worlds are mostly gestured at rather than inhabited. The 642-year-old Arigan royal past is a flashback rather than a physical locale the protagonist occupies. This makes the count two to four rather than a full multiverse."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main journey moves forward in clear chronological steps: station, Tahaval, ship, first world, next morning. The story does include a few backward jumps, such as the flashback to the first night 642 years earlier in chapter four, the recollection of Arigan's invitation in chapter nine, and the reflective return in chapter fourteen. These are clearly signposted and do not scramble the sequence, so the disruption is mild rather than sharp or frequent."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensations and imagery rather than labels. Shirans's hand 'stopped' (ಕೈ ನಿಂತಿತ್ತು), her tattoo grows warm, her face is 'stone-steady' while her heart is 'as restless as the sea,' and the weight of her memories is rendered as a bottomless well. Explicit emotion labels are rare, and the character's feelings are not so consistently suppressed or ambiguous that that option fits better, since the text repeatedly gives physical and metaphorical access to them. Behavioral cues alone would miss the frequent interior sensation and figurative language."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

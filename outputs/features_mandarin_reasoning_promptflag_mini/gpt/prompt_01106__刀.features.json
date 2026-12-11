@@ -1,0 +1,96 @@
+{
+  "story_title": "刀",
+  "prompt_id": 1106,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains almost no explicit external allusions to texts, myths, history, brands, or cultural artifacts. Its imagery is original and internally generated, with only ordinary objects and experiences rather than reference-heavy allusive writing.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the main scenario, characters, and required themes, but it does not ask for any explicit references to outside texts, myths, history, brands, or cultural artifacts. So the low allusion density is not directly caused by the prompt; it is a stylistic choice within the story."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story has a substantial amount of direct quoted speech, especially during the robbery and police interview, but it is still dominated by extended narration, reflection, and interior commentary. Dialogue and narration are fairly balanced overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story from Harriet's perspective and asks for psychological conflict, but it does not specify how much dialogue versus narration the story should contain. The balance of quoted speech and narration is therefore up to the writer."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is retrospective and does not directly address the reader or audience as 'you' or otherwise invoke them.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a first-person perspective from Harriet's point of view, but it does not instruct the narrator to address the reader directly. So the absence of fourth-wall breaking comes from the story's execution, not the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of connected domestic locations: the kitchen, hallway/front door, living room, upstairs bedroom, and briefly the dining room. These are distinct locales but all within one house, so it is more than a single location yet far from regional or international scope.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly places the action in and around a house during an intrusion, with Bonnie in the house and Harriet moving through domestic spaces. That makes a small set of house-based locales likely, but the exact count of distinct locales is not explicitly specified."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by one main home-invasion arc. There are only minor secondary threads, such as the mother's reflections on social conditioning and the later framing of the trauma, but no substantial parallel subplot lines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on one main event: a home invasion with escalating threats and Harriet's efforts to protect Bonnie. It does not explicitly require any secondary subplot or separate arc, so the presence of only minor secondary threads is not directly prompt-determined."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative ultimately treats the protagonist compassionately and as a survival-driven mother, but it also acknowledges her fear, self-deception, compromise, and shame. She is not framed as purely heroic or purely flawed, resulting in a morally mixed stance.",
+      "prompt_driven": true,
+      "prompt_basis": "请探讨哈丽特在竭力保护邦妮的绝望尝试，与她在卧室里面对那个拿着刀的男人时所进行的心理自我辩解之间的深层内心冲突。",
+      "prompt_reasoning": "The prompt explicitly asks to explore Harriet's desperate attempt to protect Bonnie and her deep inner conflict in the bedroom when facing the knife-wielding man. That setup invites a morally mixed, compassionate-but-compromised portrayal, making this stance strongly prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear within one evening, but it repeatedly pauses to zoom in on micro-moments, then later jumps forward to reflections from years later and brief anticipations. These shifts are noticeable and somewhat disruptive, though not chaotic or constantly fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story in Harriet's voice about a single home invasion, but it does not ask for time jumps, flashbacks, or later reflections. The story's chronological discontinuity is therefore not directly dictated by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion through bodily reactions and vivid metaphors: fear is described as physical stillness, trembling hands, a 'layer of cloth' of wet cold, and the emotional state is repeatedly rendered through sensory imagery rather than direct labels alone.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires Harriet's perspective during escalating threat and psychological conflict, which can support embodied fear and sensory detail, but it does not specifically require that emotions be conveyed through metaphors and bodily sensations rather than explicit labels. That mode is a stylistic choice, not an explicit prompt instruction."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

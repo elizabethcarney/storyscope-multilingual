@@ -1,0 +1,67 @@
+{
+  "story_title": "The Ice Beneath Us",
+  "prompt_id": 1182,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is a first-person account addressed to no one in particular. It never says 'you' to a reader or speaks to an audience as such. The second-person 'you' appears only inside dialogue, where Claude or the narrator speaks to the other man (e.g., 'Ask me when we leave'), and in generalized phrasing ('the mind builds its worst structures'). Nothing in the text acknowledges a reader, so the binary value is no. The rubric's three-label list (no direct address / yes / direct address present) conflicts with the binary format rule, so I used 'no' per the response format rules."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's present action moves among a few distinct physical locales: the ice-fishing shanty over the holes, the cabin 40 yards away, and the lake itself. A flashback parking garage scene adds another meaningful location. These are more than one place but all sit within a single rural area, so the count is small rather than many or regional. The shanty and cabin are separate enough to count as distinct locales, which rules out the single-location option."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is frequent in the middle exchanges between the narrator and Claude, especially the argument over the outboard motor and the crow. However, long stretches are given to narration: the backstory of the killing and its investigation, the cabin description, the narrator's private memories of the doorway, and the closing descriptive passages. Speech is substantial but does not dominate, and it is not rare, so the balanced option fits better than frequent dialogue with narrative linking or dialogue-dominant text."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story contains almost no explicit allusions to external texts, myths, history, brands, or cultural artifacts. Its references are concrete and local: a Jon boat, a walleye, a loon mounted on the wall, a county assessor's office, Deputy Harrelson, and a 1958 cabin. The only candidate is the passing mention of the Milky Way, which is a descriptive image rather than a pointed allusion. The crow's folkloric associations (omen, messenger) are present only implicitly and are never named or invoked, so the passage does not rely on external references in any meaningful way."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven mainly by one line: the cover-up of Jimbo's death and the guilt it produces. The Harrelson investigation and the outboard motor thread form one secondary strand that interweaves with it, and the crow motif adds a supernatural layer. There are no independent arcs or ensemble threads, so 'multiple_interwoven_subplots_or_ensemble_arcs' overstates the structure, while 'no_significant_subplots' ignores the investigation strand."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is sympathetic in his self-awareness, his grief, and his loyalty to Claude, yet he is clearly complicit: he chose not to hurry back and then helped cover up a killing. The narrative neither celebrates him as heroic nor fully condemns him as a tragic figure undone by a single flaw. It presents him as culpable but human, living with guilt that he himself calls the correct punishment, which fits a morally mixed stance better than a critique of one flaw or an antiheroic subversion."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The present-day action moves in mostly chronological order across one trip (morning, afternoon, dusk, night, next morning, the fishing day). The story still makes regular, sometimes sharp, leaps into the past: the long analepsis recounting the killing and its cover-up, the 'six months ago / six months before that' passage, the 'a year ago' references, and the investigation timeline. The disruption is substantial but contained, so a moderate rating fits better than a high one."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensation and figurative language. The narrator feels the cabin 'contracting around me like something alive' and the ceiling 'pressing down,' and the cold 'works at me through my coat' into 'my bones.' Claude's distress appears as gripped knuckles and a face 'coming apart.' Explicit labels appear only occasionally ('I was proud of how steady my voice was,' 'I was afraid of losing you too'), and pure behavioral cues or total suppression are less dominant than this pattern of sensory, metaphorical rendering of feeling."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

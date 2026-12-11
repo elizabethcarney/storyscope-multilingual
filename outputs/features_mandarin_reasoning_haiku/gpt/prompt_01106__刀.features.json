@@ -1,0 +1,67 @@
+{
+  "story_title": "刀",
+  "prompt_id": 1106,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in short, scattered exchanges, mainly during the home invasion and the closing police call. Most of the text is first-person narration, description, and extended interior reflection, so dialogue is present but clearly subordinate. It is not so sparse as to count as almost none, which rules out option 1, and it is not balanced with narration, which rules out option 3."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story almost entirely takes place inside one family home: the kitchen, hallway, living room, staircase, and bedroom are all rooms of the same house. The outside world appears only as the front door, the garden beneath the window, and the arrival of police and neighbors. Because the rooms belong to a single dwelling, the story stays in one primary physical location rather than moving across multiple distinct locales or regions."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks in first person and addresses only the story's characters: the robber ('你要钱有钱'), Bonnie ('宝贝'), and the police officer. Generic second-person and gnomic statements ('人总以为灾难发生时…', '你宁肯相信狼还有一瞬间可能变成狗') describe general human experience rather than addressing the reader as a reader or audience. The closing reflections are framed as the narrator's own memory and reflection, not as an appeal to a listener outside the fiction."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story relies almost entirely on original imagery and interior reflection rather than external references. The few cultural touches are minor and generic: the reference to '电影里的女人' (women in movies) and the passing image of the room as 'a badly rehearsed play' ('一出排练得很差的话剧'). The proverb-like line about a wolf that might become a dog is a loose saying rather than a specific allusion. No myths, historical events, named texts, or brands function structurally in the passage. This fits 'one_or_two_minor_allusions' better than 'no_clear_allusions', since the film reference and the theatre image are explicit enough to register, but neither shapes the passage."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is a single, continuous home-invasion sequence centered on the narrator's choices in one night. Its secondary material (the daughter's counting, the stolen silverware, the police aftermath, and the later reflective years) serves the same central crisis and does not form independent arcs that interweave with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither celebrates the protagonist as a hero nor condemns her. It presents her compliance, bargaining, and self-persuasion as understandable survival under extreme threat, and it defends her against self-blame. Yet it also dwells on her shame, self-deception, and willingness to trade her dignity, and her account to the police is explicitly partial. The text explicitly rejects the heroic framing ('英雄主义通常由幸存者书写'), so 'affirmative_heroic' does not fit, and the stance is too sympathetic to be 'critical_tragic_flaw' or 'subversive_or_antiheroic'."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are mostly rendered through bodily sensation and figurative comparison rather than labels or bare action. Examples include the hands that shake so badly the key teeth miss the lock, the knees that nearly give way, the cold 'like a cloth on the window glass', the knife-blade image 'like a folding knife snapping open', and the 'wet cold' that settles on the neck. Explicit emotion words such as 恐惧 and 羞耻 appear occasionally, and the narrator does not stay suppressed or ambiguous throughout, so the other options fit less well."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The core action (doorbell, intrusion, upstairs search, the bargain, the police call) runs in strict chronological order, so the main line is not disrupted. The narrator does repeatedly step out of that line with moderate flash-forwards and retrospective asides ('后来我知道', '我永远不会知道', '很多年后'), and the coda jumps years ahead to the adult Bonnie. These jumps are frequent but brief and framed as reflection rather than scrambled sequence, which places them in the middle of the scale rather than at the high end."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

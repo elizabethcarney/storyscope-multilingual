@@ -1,0 +1,96 @@
+{
+  "story_title": "刀",
+  "prompt_id": 1106,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains inward and retrospective, speaking to no reader or audience directly. Even the closing italicized reflection is self-addressed and hypothetical, not an explicit address to 'you' or the audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires the story to be written from Harriet's perspective, but it does not require direct address to the reader. A no-direct-address narration is therefore a writer's choice rather than something explicitly demanded by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "There are a few explicit external references, mainly to Norse mythology (the Norns, world tree, fate), but they are limited and do not dominate the passage's texture. The prose remains primarily grounded in immediate domestic suspense rather than allusive writing.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for mythological or literary allusions. Any references such as Norse mythology would be extra stylistic choices beyond the prompt's required home-invasion scenario and inner conflict."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits one house, but meaningfully moves across several distinct locales within it: the kitchen, dining room, living room/entry area, upstairs hallway, the protagonist’s bedroom, and Bonnie’s bedroom. These are more than one but far fewer than many regional or international settings.",
+      "prompt_driven": true,
+      "prompt_basis": "哈丽特是一名女子，在一场入室抢劫中，试图维持平静与配合的表象；闯入者是一名身材瘦长、红头发的男人，身边还有他的同伙。哈丽特在不断升级的威胁中周旋，拿出银餐具和一台相机之类的贵重物品，同时她年幼的女儿邦妮也在屋里。请探讨哈丽特在竭力保护邦妮的绝望尝试，与她在卧室里面对那个拿着刀的男人时所进行的心理自我辩解之间的深层内心冲突。",
+      "prompt_reasoning": "The prompt specifies a house intrusion and mentions particular rooms only indirectly through the action, such as Harriet facing the man \"在卧室里面\" and Bonnie being \"在屋里.\" That supports movement across several rooms within one house, though the exact number of locales is still an implementation choice."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains many extended narrative passages and interior reflections, but also repeated direct exchanges between the narrator and the intruders, plus the child’s dialogue. Dialogue is substantial and recurring, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue the story should contain, only that it should be a short story from Harriet's perspective about the robbery. The balance between quoted speech and narration is therefore not directly dictated by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is tightly centered on the home invasion and the mother's efforts to protect her child. There are a few secondary threads, such as the narrator's reflections on the Norse book, the meaning of silence, and the retained cutting tool, but they do not develop into separate substantive arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers the story on one main event: the home invasion, Harriet's attempts to placate the intruders, and her effort to protect Bonnie. It does not require secondary arcs, so the presence of only minor subplots is a product of the writer's structuring choice rather than an explicit prompt demand."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist is presented sympathetically as a mother acting under extreme fear and protecting her daughter, but the narrative also emphasizes her self-justifying fear, shame, and moral ambiguity. The story neither fully celebrates nor condemns her, instead leaving her stance ethically mixed and humanly conflicted.",
+      "prompt_driven": true,
+      "prompt_basis": "请探讨哈丽特在竭力保护邦妮的绝望尝试，与她在卧室里面对那个拿着刀的男人时所进行的心理自我辩解之间的深层内心冲突。",
+      "prompt_reasoning": "The prompt explicitly asks for exploration of Harriet's \"deep inner conflict\" between protecting Bonnie and her psychological self-justification in the bedroom. That invites a morally mixed, sympathetic-yet-conflicted portrayal rather than a purely heroic or condemnatory one."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps between present-tense crisis action and extended flashbacks/explanations, then returns to the present, with abrupt shifts in time and layered retrospection. These disruptions are frequent and sometimes sharp, though still anchored by a largely coherent frame.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requests a story about a robbery and internal conflict, but it does not require extensive flashbacks or non-linear chronology. Frequent time jumps are thus not directly supplied by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narrator frequently names emotions directly—e.g., fear, shame, worry, fatigue, and relief—rather than relying only on gestures or metaphors, so emotions are most commonly conveyed through explicit labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly asks to explore Harriet's inner conflict and desperate attempts to protect Bonnie, which naturally encourages explicit naming of emotions such as fear, shame, and desperation. Still, the prompt does not mandate a particular emotional-reporting style, so this remains only indirectly supported."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "《影箱》",
+  "prompt_id": 2098,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted speech is regular and important, including the guests' exchanges in section one and Sartre's long quoted monologues in sections two and three. However, large stretches are descriptive or interior narration: the opening room description, the painting, the summary of Sartre's ten years, and the closing coda. Dialogue is neither rare nor dominant, so the balanced option fits better than 'frequent with narrative linking' or 'dialogue dominates'."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to a reader as such. The only candidate is Sartre's conventional greeting, \"女士们先生们，抱歉让各位久候\" (Ladies and gentlemen, sorry to keep you waiting). That line is a diegetic courtesy addressed to the guests inside the fiction, not an address to the reader or to an audience as such. Otherwise the second-person \"你们三位\" is directed at characters. The story keeps its frame closed, so neither \"yes\" nor \"direct address present\" fits."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The present action is confined to one London house: the sitting room and its adjoining side chamber. The story also meaningfully evokes a few other places: the 1887 Theban tomb and its sealed chamber, the fishing village where Sarteri was rescued, and the Egyptian canyon he climbed out into under the stars. These are substantive, emotionally central locales, though they appear mainly in recollection. That puts the story at two to four locales rather than a single location, and well short of a multi-regional or international itinerary."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: shabti funerary figures (沙布提俑), Thebes and Egyptian tomb-robbing history, Egyptian medical papyri, Swiss automaton craftsmanship, Madeira wine, Cambridge academic publishing, and a Victorian London setting. These are concrete and specific, but they function mainly as period props and background texture rather than as a dense allusive web. The central 'Shaddowwes Box' is an invented artifact, not a real allusion. The passage therefore has several allusions that are not dominant, so it fits level 3 better than the denser level 4 or 5."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around a single revenge arc, with Saltri's confrontation and the matching of the three guests. Each guest has a minor thread: Clark's improper prescriptions, Bendick's questionable publications, and Mingchin's fund flows and visible unease. These are brief and serve the main arc rather than running as independent, interwoven storylines, so 'one_or_two_minor_subplots' fits better than 'no_significant_subplots' or a multi-arc ensemble."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Saltri is a real victim of a betrayal and his suffering is rendered sympathetically. The narrative, however, shows him inflicting psychological torture (forcing the guests' hands into the box) and blackmailing them with evidence, and it leaves his moral standing open. His closing words, 'It is not hatred, it is accounts settled,' and his ongoing crawl toward the light don't resolve whether his vengeance is justified. That combination points to moral ambivalence rather than heroism, a tragic flaw, or a fully antiheroic stance."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological within a single evening. Its main temporal departures are one clearly signposted analepsis (the 1887 tomb expedition told in Section Two), a brief compressed account of Saltri's ten-year recovery in Section Three, and a short forward-moving coda after the guests leave. Each jump is marked by explicit dates or phrases like '过去的十年' and is handled smoothly, without fragmentation or sharp disorientation. The disruption is occasional and mild rather than frequent or abrupt, which fits a 2 rather than a 3 or higher."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often rendered through bodily sensation and figurative comparison: Clay's face goes white, Mingqin's hand stiffens, Bendik's glasses frame trembles, 'a sinking feeling in the stomach,' 'pinned in place as if nailed,' and Saltieri's voice carries something 'like coal touching fire.' Explicit emotion labels such as fear, anger, and shame appear only rarely, and the story does not rely on action alone (behavioral_cues_and_action_only) or on sustained ambiguity (consistently_ambiguous_or_suppressed). The somatic and metaphorical rendering is the dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

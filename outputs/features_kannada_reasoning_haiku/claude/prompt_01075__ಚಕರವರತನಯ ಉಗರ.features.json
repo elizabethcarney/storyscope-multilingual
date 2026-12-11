@@ -1,0 +1,67 @@
+{
+  "story_title": "ಚಕ್ರವರ್ತಿನಿಯ ಉಂಗುರ",
+  "prompt_id": 1075,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person throughout and never addresses the reader with 'you' or an explicit reader-directed aside. The only audience-facing moment is Savita answering the young writer and the hall at the literary event, but that is an in-story exchange, not direct address of the reader as such. The allowed value list includes 'no direct address' and 'direct address present', which does not match the binary yes/no format; I used 'no' per the response format rules, and it corresponds to 'no direct address'."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears only in brief, scattered quotations: the former student's remark, the grandmother's lines about the ring, Mimi's 'it's my house,' Stella Lambeth's comment on the silver tumblers, Savita's advice to Preeti, and the answer at the literary event. Most of the text is interior reflection, description, and diary excerpts, which are not dialogue. The speech is present but sparse, so 'rare but present' fits better than 'almost no dialogue' (which would ignore the several spoken lines) or any option describing frequent or dominant dialogue."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: the Mysore Palace (the queen allusion), the Sahitya Akademi Award, the IAS as a career category, Jayanagar and Bengaluru as real locations, and the 'Mysore milk glass.' Literary allusions are limited, though, and most of the density comes from the story's own invented motifs (the ring, the sand pile, the glass house). Because the references are real but not dominant and do not shape the whole texture, this fits 'several allusions but not dominant' better than 'frequent' or 'very dense.'"
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is built as a cycle of reflective vignettes rather than plot arcs. The Lambeth silver-glasses episode, Preethi's story, the 'sorrowful collection' cabinet, and the young writer's question are brief digressions that echo the central theme of lost objects. None develops its own conflict or progresses independently, and none interweaves with the main line in a way that changes outcomes, so they do not count as substantive subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Savitha with evident sympathy. Preethi's rejected 'real house replaces the toy house' view implicitly validates her attachment to lost childhood. The text also shows her paralysis: the temporary-feeling flat, the unfinished moves, the ring she never buys, and the empty cabinet slot. It neither condemns her as a tragic flaw leading to ruin nor celebrates her as heroic. It holds admiration and critique together, which fits a morally mixed stance."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story moves between time frames fairly often: the 1978 Mysore summer, the present-day Jayanagar flat, the undated Lambeth neighbour period, diary entries, Preethi's manuscript, and a 'last week' conference scene. Each section is set off by a '---' break, and the sharpest jumps are signposted ('೧೯೭೮ ರ ಬೇಸಿಗೆ', 'ಕಳೆದ ವಾರ'). The frame returns to the present at the end, and memory is layered with 45-year gaps. However, the sections are linear within themselves and the shifts are clearly marked, so the disruption is moderate rather than fragmented or sharply disorienting, which places it at the middle of the scale."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily sensation and figurative language. Savita's fingers unconsciously touch the ring finger, the 'breath stops' when she sees the dollhouse, her smile is 'small and inward,' and the grief is rendered as a 'bitter smile' and a 'scratch' (ಕೊರೆ) that deepens slowly. Metaphors like 'a sand palace' and 'a weight of a finger' carry the affect. Explicit labels appear only occasionally (e.g., 'ಬೇಸರ ಪಡಲಿಲ್ಲ', 'ನಿದ್ದೆ ಬರಲಿಲ್ಲ'), so explicit labeling is not the dominant mode. Behavioral cues alone and consistent ambiguity or suppression do not describe the text as well, since the bodily and metaphoric rendering is the most frequent channel."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct locales: the 1978 Mysore outskirts with the sand heap and Mimi's teak house, the present-day Jayanagar flat in Bengaluru, and a literary event hall. Mysore and Bengaluru are both within Karnataka, so the story does not span multiple regions. The number of meaningfully developed locales is about two to three, so the two-to-four category fits better than the 'many within one region' option, which implies a much more densely drawn map."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "SIDI",
+  "prompt_id": 1948,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to 'the reader' or 'you' as an audience; quoted dialogue is between characters, not an address to readers.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, setting, themes, and approximate length, but it does not require or suggest direct address to the reader. Whether the story breaks the fourth wall is a stylistic choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story meaningfully inhabits multiple countries and regions: Vlodz in Poland, Vienna and Kraków, Zurich, Lyon, the Dordogne, Paris, Warsaw, and travel across Europe. Although Vlodz is the emotional center, the plot substantially spans several international locales rather than one region.",
+      "prompt_driven": true,
+      "prompt_basis": "constantly moved between her divorced parents in pre-war Europe, forms an immediate and profound connection with Jan, the station-master’s son, at the idyllic and forgotten train station of Vlodz. Explore how this brief childhood idyll, and their shared dream of a distant \"Abyssinia,\" becomes a powerful, enduring force that guides Sidi through years of separation and the turmoil of war, until her true home is revealed in an unexpected reunion.",
+      "prompt_reasoning": "The prompt explicitly requires movement across multiple places and years: Sidi is 'constantly moved between her divorced parents in pre-war Europe,' begins at 'the forgotten train station of Vlodz,' then must be guided through 'years of separation and the turmoil of war' until 'an unexpected reunion.' This directly supports a multi-regional/international scope rather than a single-location story."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Sidi's long arc of displacement, attachment to Vlodz, wartime separation, and reunion with Jan. Secondary material exists—especially her difficult parental situation and her wartime resistance/displaced-persons work—but these support rather than rival the central arc.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt establishes a central arc—Sidi's bond with Jan, separation, war, and reunion—but it does not dictate how many subplots the writer must include. The density of subplots is therefore a matter of execution rather than a direct consequence of the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats Sidi with deep sympathy and admiration, emphasizing her resilience, loyalty, courage during the war, and ultimate arrival at home. It does not frame her as morally compromised or undone by fatal flaws.",
+      "prompt_driven": true,
+      "prompt_basis": "Sidi, a lonely young girl constantly moved between her divorced parents in pre-war Europe, forms an immediate and profound connection with Jan ... Explore how this brief childhood idyll, and their shared dream of a distant \"Abyssinia,\" becomes a powerful, enduring force that guides Sidi through years of separation and the turmoil of war, until her true home is revealed in an unexpected reunion.",
+      "prompt_reasoning": "The prompt frames Sidi sympathetically as a 'lonely young girl' whose connection and dream 'guides' her through hardship toward 'true home.' That strongly steers the story toward an affirmative stance toward the protagonist rather than a critical or antiheroic one."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by descriptive and reflective narration, with occasional stretches of quoted speech. Dialogue is meaningful and recurring, but it occupies a clearly smaller proportion of the text than narration and interior exposition.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not prescribe how much dialogue versus narration the story should use. A mostly narrated treatment is compatible with the prompt, but not required by it."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative frequently skips across substantial stretches of time: six-week summers are condensed, multiple years are summarized, the war years are telescoped, and the reunion occurs after a seven-year gap. The overall chronology remains intelligible and mostly forward-moving, but the jumps are regular and pronounced enough to strongly disrupt scene-by-scene continuity.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore how this brief childhood idyll, and their shared dream of a distant \"Abyssinia,\" becomes a powerful, enduring force that guides Sidi through years of separation and the turmoil of war, until her true home is revealed in an unexpected reunion.",
+      "prompt_reasoning": "The prompt explicitly requires the story to cover a long span: a childhood meeting, 'years of separation,' 'the turmoil of war,' and a later reunion. That naturally entails major chronological jumps and condensed time rather than continuous scene-by-scene narration."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often rendered through physicalized inner sensations and metaphorical imagery: Sidi feels 'a small, painful opening' in her chest, Jan's face 'opened, like a window,' and major feelings are conveyed through bodily and imagistic language rather than direct labels or action alone.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a profound connection and enduring emotional force, but it does not specify that emotions must be conveyed through bodily sensation and metaphor. That mode of expression is the writer's stylistic choice."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit cultural and geographic allusions—Vienna, Kraków, Leipzig, Gdańsk, Zurich, Lyon, Dordogne, Spain, the Red Cross, the King of Sweden, Germany’s invasion of Poland, and especially Abyssinia—but these references support the narrative rather than dominate its style.",
+      "prompt_driven": true,
+      "prompt_basis": "pre-war Europe ... the idyllic and forgotten train station of Vlodz ... their shared dream of a distant \"Abyssinia\" ... the turmoil of war",
+      "prompt_reasoning": "The prompt directly supplies several historical and geographic referents—'pre-war Europe,' 'Vlodz,' and 'Abyssinia'—which make at least some explicit allusion density a consequence of the assignment. The exact number of additional references is a writerly choice, but the presence of several allusive elements is prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

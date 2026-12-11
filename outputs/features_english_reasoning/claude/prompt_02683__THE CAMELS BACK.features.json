@@ -1,0 +1,67 @@
+{
+  "story_title": "THE CAMEL'S BACK",
+  "prompt_id": 2683,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains abundant direct quoted speech across nearly every section, including extended conversations between Perry, Benny, Betty, and others. However, substantial narration, scene-setting, and descriptive exposition remain prominent, so dialogue is frequent but does not fully dominate."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent cultural and historical allusions that help shape its texture: Jazz Age ambience, Pre-Raphaelite painters, Fifth Avenue, Scotland, Georgian architecture, society-column language, and circus-ball social iconography. These references are recurrent and stylistically important, though the story remains understandable without deep outside knowledge, so it is not maximally allusion-dependent."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never addresses 'you' as the reader or invokes an audience directly. Although the epilogue comments on 'the moral of the story,' this remains reflective narration rather than explicit reader-address."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places within one city: Betty's family house, the Clement Street bar and alley, the taxi/in-transit city streets, the Tallyho Club, and briefly Perry's apartment/phone scene. This is more than a single setting but not broad enough to count as many locales across a region."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Perry overcoming his fear of commitment and winning Betty back. Secondary material exists—especially Benny's participation and reflective perspective, plus brief social-party threads—but these support the central romance rather than forming multiple equally developed interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Although Perry begins flawed and avoidant, the narrative ultimately rewards his vulnerable, courageous action. His absurd gesture is treated as sincere and transformative, ending in successful engagement and explicit moral approval of taking emotional risks."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear across a single evening into the next morning, with only mild temporal disruption. It includes brief retrospective references ('That had been four hours ago,' mentions of the past two years, and later summary of future years in the epilogue), but these do not sharply fracture chronology."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly: Perry says he loves Betty and is afraid; Betty is described as furious and in love; Benny is described with sympathy and later as moved. While actions and metaphors also appear, direct labeling is the dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

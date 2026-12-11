@@ -1,0 +1,67 @@
+{
+  "story_title": "青春之泉",
+  "prompt_id": 1088,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator repeatedly addresses the reader as 你 in the manner of a storyteller: '我应该向你解释我为什么哭' ('I should explain to you why I cried'), '我应该给你足够多的背景信息，以便你理解' ('I should give you enough background so you understand'), and '我应该告诉你，因为它是整个故事的一个重要节点' ('I should tell you, because it is a key node of the whole story'). This is direct address of the reader as such, so the answer is yes, which corresponds to the 'direct address present' option. The binary format rule required 'yes' or 'no', so I used 'yes'."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves through many distinct places across continents and even into orbit: Brussels dome, St. Petersburg, Prague, Warsaw, Vienna, Sintra, Lisbon, a West African launch island, the space elevator, and the Sequoia orbital station. The narrative meaningfully inhabits several regions and an orbital environment, which exceeds a few locales but is not a multiverse. The 'all possible worlds' phrase is metaphorical, so option 5 does not apply."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears in substantial scenes, especially the Sequan encounters and the DCR conversations (sections 4, 15-21, 26-29), but it is interleaved with long passages of first-person reflection, exposition about the D-treatment, the rejuvenation process, and the station, and extended descriptions. Dialogue likely makes up roughly a quarter of the text, so narration dominates. That fits 'present but not dominant' better than a balanced mix or frequent dialogue."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is set in an invented future, and its texture rests on its own world-building rather than external references. The only explicit allusions are minor: real place names (Prague, St. Petersburg, Lisbon, Sintra, Granada, Lyon), a passing mention of Greenwich Mean Time, the 'Tsarist era' furniture, and a Czech inscription that is a generic romantic line, not a cited work. The epigraph is an invented quotation. No myths, literary works, historical events, or recognizable brands shape the passage, so the allusive density sits at 'one or two minor allusions' rather than a several-allusions level."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Several secondary threads run alongside the main quest to recover Dalia. Kaspar has his own arc, from intelligence officer to whistleblower who resigns. Elodie's grief and her petition, Karim's Parkinson's and his art, and Vito's facelift business each have their own episodes. Maryam and the dog incident also feed into the opening. These threads interweave with the central plot, most clearly in the ethics petition and the contract dispute, which is more than one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is a lifelong con artist who manipulates Kaspar, takes advantage of Dalia's trust in the past, and dismisses her in their earlier conversation. The story also gives him real remorse, a sincere confession, and a genuine act of moral engagement in helping expose the DCR contract. The narrative neither condemns him as a villain nor celebrates him as a hero. It presents a flawed man whose redemption is partial and whose past harms remain acknowledged, which fits a morally mixed stance better than affirmative_heroic or subversive_or_antiheroic."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensation and metaphor rather than labels or bare action. The narrator's bones 'send a bill' of aches, the knee makes a dry click, fingers swell like sausages full of others' pain, and grief sits as a stone in the chest. Anger is rendered as a basin of charcoal, 'no flame but heat that never fades,' and regret as a stone needing thirty years to ferment. Explicit labels such as '愤怒' and '遗憾' appear occasionally, and behavior (crying, pausing, turning away) carries feeling too, but the dominant channel is embodied imagery. Explicit labels alone are not dominant, and the story is not consistently suppressed or ambiguous, since feelings are openly rendered."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is built on a mostly chronological present-day frame (the dog incident, the rejuvenation, the trip to the station, the petition) with frequent analepses to the Prague and St. Petersburg past. The jumps are frequent, since nearly every section reaches back to the 30-31 year-old history of Daliya and the ring. They are also clearly signposted with time markers ('三十一年前', '三个月前', '在布拉格的一个夜晚'), so they seldom disorient. The epilogue and the forward-looking closing sections loosely overlap the present. That makes the disruption moderate rather than sharp or pervasive, so 3 fits better than 2 or 4."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

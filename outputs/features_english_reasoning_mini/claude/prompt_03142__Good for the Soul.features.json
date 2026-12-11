@@ -1,0 +1,67 @@
+{
+  "story_title": "Good for the Soul",
+  "prompt_id": 3142,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial narration and description, but direct dialogue appears regularly throughout in multiple key scenes (confession, bishop meeting, parish council, police station, and final encounter). The balance is fairly even rather than dialogue-dominant."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and no character or narrator speaks to the reader/audience as a 'you' or directly addresses them."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains a few clear external references—Armagnac, LSU, New Orleans, the Catholic sacramental framework, and local place names—but these are not dense or dominant allusions in the sense of relying on myths, literature, or many cultural artifacts. The texture is mainly original and regional rather than heavily allusive."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a limited set of recurring physical places: the rectory/parish complex, Pelican Road/the bayou roadside, the sheriff's office/diocesan office, the Arceneaux home, the parish hall/church spaces, and later the Minnesota retreat house. These are more than one, but not a wide regional or international sweep."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters' emotions are often directly named or plainly stated (e.g., crying, regret, disappointment, fear, relief, shame), rather than mainly inferred from metaphor or only behavior."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across days, weeks, months, and even an epilogue time shift, with frequent flashbacks and forward moves that interrupt straightforward chronology. Temporal progression is highly segmented across ten parts plus epilogue, making the time structure strongly non-linear."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is primarily a single moral/relational arc centered on Father Ledet’s drinking, the accident, confession, and restitution. The main secondary thread is Danny Arceneaux’s confession and its consequences, with Garafola’s family history as a supporting thread, but there are not multiple fully interwoven subplot lines."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Father Ledet as fundamentally decent but flawed, and it does not end with simple vindication or condemnation. He is shown as responsible for real wrongdoing, yet also capable of honesty, growth, and partial redemption, leaving the stance morally mixed rather than purely heroic, tragic, or antiheroic."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "德雷·瓦拉·尤·迪",
+  "prompt_id": 1052,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial direct speech in key confrontational scenes and legal dialogue, but it is still mostly carried by retrospective narration and reflection. Dialogue is frequent, though not dominant enough to outweigh the narrative exposition.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a first-person short story about a long revenge journey, but it does not specify how much dialogue to include. Frequent dialogue could fit the confrontations and legal encounters implied by the plot, yet the exact dialogue-to-narration balance is a stylistic choice by the writer."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage has almost no explicit references to external texts, myths, brands, or recognizable cultural artifacts beyond its own setting-specific names and institutions. Its allusions are internal to the story world rather than externally referential, so the allusive density is minimal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names a setting and characters, but it does not ask for external allusions, myths, brands, or intertextual references. The minimal allusive density is therefore not directly caused by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct places, but they are concentrated in one broad border region: mountain villages, border crossings, markets, prisons, and cities such as Peshawar, Kohat, Bannu, Nowshera, Rawalpindi, and Lahore. This is more than two to four locales, but not truly multi-regional or international.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires a journey '穿越西北边境并进入英属印度', which strongly implies multiple locales across the border region. However, the exact number and variety of places visited are not specified, so 'many within one region' is only partly constrained by the prompt and remains a writerly choice."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and reflective, but it does not directly address the reader or audience as 'you' or otherwise call them into the text.",
+      "prompt_driven": true,
+      "prompt_basis": "从叙述者的视角写一篇短篇小说。",
+      "prompt_reasoning": "The prompt says to write '从叙述者的视角' and makes no request for direct address to the reader. A first-person narrative without fourth-wall breaks follows naturally from that, so the absence of direct address is prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across large spans of time: from youth to the wife’s killing, then to years of pursuit, a seven-year gap, prison aftermath, and final impending execution. These shifts are sharp and frequent, clearly disrupting linear chronological flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly calls for a story about a long journey and revenge that has already lasted years, and it mentions the historical collision between tribal law and British law. That setup naturally invites non-linear recollection across different periods, but the prompt does not require sharp chronological jumps or a fragmented structure. Those discontinuities are a writerly choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion through physical and metaphorical imagery—'a fire in my chest,' 'blood was ringing in my ears,' 'the heart... like embers under ash'—rather than through direct emotion labels or purely external actions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the protagonist's consuming desire for revenge and his honor-driven past, which can support emotionally charged, embodied description. But it does not dictate that emotions must be conveyed through metaphors and physical sensations rather than explicit labels or actions, so this mode of expression is not directly prompt-specified."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The narrative is tightly centered on one main revenge arc: the protagonist's killing of his wife, the betrayal by Daud Shah, and the prolonged pursuit and murder of Daud. Other episodes, such as imprisonment or travel, function as extensions of that central conflict rather than independent subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "他唯一的驱动力，是对达乌德·沙阿的复仇之欲，已吞噬了他的全部心神。他对荣誉的追逐曾使他残忍地杀死了不忠的阿巴扎伊妻子，如今则化作一场绝望的、历时多年的追猎，在这场追逐中，部族法与无处不在的英国法律正面碰撞。",
+      "prompt_reasoning": "The prompt centers the story on one main arc: the narrator's revenge against Daud Shah, including the wife's killing and the long pursuit. It does not ask for secondary plots, so a lack of substantive subplots follows directly from the prompt's singular focus."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The story ultimately judges the protagonist's worldview critically and tragically. He is not framed as heroic; his devotion to honor and revenge leads to murder, ruin, and execution, and the ending explicitly recognizes his moral error and the barren consequences of his choices.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes the narrator's honor obsession, the killing of an unfaithful wife, and a revenge pursuit that collides with British law, which can lead to a tragic and critical moral framing. Still, whether the narrative ultimately judges the protagonist as morally flawed rather than heroic is an interpretive tonal choice, not something explicitly required by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -15,6 +15,12 @@ providers:
     api_key_env: OPENAI_API_KEY
   anthropic:
     api_key_env: ANTHROPIC_API_KEY
+  openrouter:
+    api_key_env: OPEN_ROUTER_KEY
+    base_url: https://openrouter.ai/api/v1
+  deepseek:                          # self-hosted on Modal, OpenAI-compatible (scripts/modal_deepseek.py)
+    base_url_env: DEEPSEEK_BASE_URL  # e.g. https://<workspace>--storyscope-deepseek-serve.modal.run/v1
+    api_key_env: DEEPSEEK_API_KEY    # any shared secret; must match the Modal secret
   vertex:
     project: null          # set to your GCP project ID
     location: us-central1

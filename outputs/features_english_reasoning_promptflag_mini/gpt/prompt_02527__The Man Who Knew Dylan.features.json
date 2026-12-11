@@ -1,0 +1,96 @@
+{
+  "story_title": "The Man Who Knew Dylan",
+  "prompt_id": 2527,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of places: Crosswaithe's yellow rented room, the town/northern district streets, and Carmie's house on Wren Road. Other spaces (the depot/office, petrol station) are mentioned only briefly and do not dominate the action.",
+      "prompt_driven": true,
+      "prompt_basis": "awakens in a yellow room before setting out into a bleak, snow-dusted landscape to reclaim a projection TV. Follow his journey to a dilapidated house where he encounters Carmie and discovers a horrifying secret: her deceased father stored in a freezer.",
+      "prompt_reasoning": "The prompt explicitly fixes several core locales: Crosswaithe awakens in \"a yellow room,\" travels through \"a bleak, snow-dusted landscape,\" and reaches \"a dilapidated house\" where he meets Carmie. That supports a small set of meaningful locations, with only those required spaces likely to dominate."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to the reader or audience directly; it stays in third person and only reports characters' speech and thoughts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies story content and tone, but not any direct address to the reader. A no-direct-address narration is a stylistic choice rather than something required by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Crosswaithe's repossession visit and his decision about reporting Carmie. The only substantial secondary arc is the discovery of her father in the freezer and the brother's intervention, which complicates but does not form multiple separate interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "awakens in a yellow room before setting out into a bleak, snow-dusted landscape to reclaim a projection TV. Follow his journey to a dilapidated house where he encounters Carmie and discovers a horrifying secret: her deceased father stored in a freezer. Explore Crosswaithe's moral apathy and the surreal events that unfold as he grapples with this macabre situation",
+      "prompt_reasoning": "The prompt requires a single main journey and a specific horrifying discovery. It does not ask for multiple secondary arcs, so having only one or two minor subplots follows naturally from the specified plot focus, especially the freezer secret and Crosswaithe's moral response."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Crosswaithe as neither hero nor villain. He is emotionally detached and bureaucratic, yet he shows restraint, delays punishment, and chooses a limited mercy. The ending neither fully condemns nor celebrates him, instead presenting a morally mixed stance.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore Crosswaithe's moral apathy",
+      "prompt_reasoning": "The prompt explicitly tells the writer to \"Explore Crosswaithe's moral apathy,\" which strongly points toward a mixed or ambivalent treatment of the protagonist rather than a purely heroic or purely condemnatory stance."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few recognizable cultural and historical references—e.g., Magnavox, cathode/television-era nostalgia, county agencies, and generic institutional references—but it does not rely on dense allusive layering. Its texture is primarily original and atmospheric rather than externally referential.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not request any particular allusions, brands, myths, or historical references. Any level of allusive density would be a matter of the writer's execution, not a direct requirement."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by narrated description, interior reflection, and scene-setting, with dialogue appearing in intermittent exchanges between Crosswaithe, Carmie, the landlord, and Dale. Quoted speech is substantial but clearly secondary to narration rather than balanced or dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires specific events and mood, but it does not dictate how much dialogue versus narration the story should use. A low-dialogue, heavily narrated approach is a stylistic choice beyond the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly linear and scene-by-scene, but it contains a few notable temporal shifts: references to Crosswaithe's uncertain past, an overnight progression from first visit to next morning, and a brief move into dream imagery and memory. These jumps disrupt chronology somewhat, but not aggressively or frequently enough to rate at the highest levels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt outlines a mostly linear sequence: awakening, setting out, journeying, arriving, encountering Carmie, and discovering the freezer secret. It does not require temporal jumps or flashbacks, though it does invite \"echoes of his own fabricated past,\" which may encourage some temporal disruption but not a specific degree."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often conveys emotions through physical sensation, atmosphere, and metaphorical description rather than direct labels—for example, exhaustion as 'the exhausted smoothness of a stone,' fear as a room going 'white,' and grief through cold, snow, and bodily tension.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore Crosswaithe's moral apathy and the surreal events that unfold as he grapples with this macabre situation, facing the harsh realities of the forgotten world he inhabits and the echoes of his own fabricated past.",
+      "prompt_reasoning": "The prompt asks for surreal events, moral apathy, a macabre discovery, and \"echoes of his own fabricated past,\" all of which naturally encourage emotional expression through atmosphere, bodily sensation, and metaphor rather than straightforward labels."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

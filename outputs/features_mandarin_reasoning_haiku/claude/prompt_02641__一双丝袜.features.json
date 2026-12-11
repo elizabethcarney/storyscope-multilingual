@@ -1,0 +1,67 @@
+{
+  "story_title": "一双丝袜",
+  "prompt_id": 2641,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech is very sparse. The story has only about three or four short quoted lines: the clerk's \"两双一块钱，太太。\", Mrs. Sommers's \"我要两双。\", and her later \"我要这双，\" plus \"还有——那双黑色的。\" Almost everything else is interior narration and description, so the text is not 'almost no dialogue' only because these lines are present. Dialogue is clearly not balanced, frequent, or dominant."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct sites: a fabric shop, a street, a shoe shop, a restaurant, a theater, and a streetcar, plus remembered sites like home and her parents' house. That is more than the two-to-four locales of option 2. All of them sit within one city and its streets, with no travel beyond a single urban region, so option 3 fits better than the multi-regional or multiworld options."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains almost no explicit allusions to named texts, myths, history, or brands. Its cultural references are generic: a light opera (轻歌剧) with no named work, a vaguely European town, and a leather-bound menu. The only near-allusion, 'read it like a poem' (像读一首诗), is a simile, not a reference. That makes one or two minor allusions, not a texture that relies on external references, so the score is 2 rather than 1."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is told in close third person and never addresses the reader as 'you' or acknowledges a reader or audience. Mrs. Sommers's inner thoughts stay within the fiction, and the theater audience appears only as onlookers within the diegesis, not as an addressed audience. The answer corresponds to 'no direct address'. I used the binary yes/no format from the general rules rather than the feature-specific label."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is a single, continuous episode following Mrs. Sommers's one day. The children, the socks, the coal prices, and the household budget are background pressures rather than developed secondary arcs with their own trajectories. No parallel storyline interweaves with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathizes with Mrs. Sommers's hunger for beauty, dignity, and self-recognition, and it never condemns her. It also shows her spending money meant for her children's needs (the worn socks, the winter coat, the coal) and presents this as a stolen, guilt-tinged indulgence, so the stance is neither affirmative_heroic nor clearly critical. Its evaluation holds sympathy and unease together."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is almost entirely chronological, following a single Tuesday from the morning discovery of the money through the store, shoe shop, lunch, matinee, and dusk tram ride. The disruptions are minor: the opening frame ('她后来想起来总觉得有些不真实') is a light prolepsis, and one paragraph flashes back to her years as a twenty-two-year-old before marriage. Neither jump is sharp or frequent enough to break the linear flow, so the score sits at the low end, above the minimum because of these two brief temporal departures."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily sensation and figurative language rather than labels or bare action. Examples include the urge to cry that comes '莫名其妙，又来得准确无误', the hand gripping the armrest during the love scene, the sense of something 'loosening in the chest' when the singer's voice lands, the straight back and light step in the mirror, and metaphors like the stockings being '光滑得像是一小片凝固的夜晚' and bread crumbs peeled 'from dry crust'. Explicit labels appear occasionally ('满意', '没有妒忌'), and behavior is described, but these are secondary to the embodied and metaphorical rendering. The emotions are not ambiguous or suppressed; they are openly rendered through the body."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

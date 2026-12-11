@@ -1,0 +1,67 @@
+{
+  "story_title": "雾",
+  "prompt_id": 1071,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story's second-person uses are all directed at characters within the fiction: the old man speaking to Cole ('起来，柯特', '你一小时后到局里'), Elin warning Cole ('你最好不要独处太久'), and the traumatized policeman's speech. The narration's generic 'you' ('当你多看一会儿，就会怀疑…') describes a general experience rather than addressing a reader or audience as such. Nothing breaks the fictional frame to speak to the reader, so the value is 'no direct address'."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial and recurring throughout: the opening phone call, the briefing with the old man, the exchanges with the police officer, Aileen, and the colonel, and the creature's messages. It is not rare. However, long descriptive and interior passages (the fog, the city, the tunnel, Kurt's memories and reflections) take up much of the text, so narration does not clearly yield to dialogue. The mix is closest to balanced, not dialogue-dominated."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "Nearly all of the present-day action takes place in and around North Port City: the military camp at its edge, the B-zone medical tent, the streets within the fog, a church basement, the Observation Tower, and the sealed sea-defense tunnels and cave beneath it. These are many distinct locales, but they sit within one coastal region. The opening underground office is in the same region or nearby. Past missions abroad (desert, rainforest, islands) are only recalled, not inhabited. The Venus and Arctic references are conceptual or remembered rather than physically visited, so they do not make the story multi-regional or multiworld. Because the locales far exceed four, '2_two_to_four_locales' does not fit."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has few explicit external references. The main one is the Venus/morning star thread (金星, 维纳斯, 晨星, with the closing 'morning star' image), which recurs but is essentially one allusive cluster. Other touches, such as the 'Venusian' name, 'training manual,' and 'Most Secret' stamp, are generic genre furniture rather than specific texts, myths, history, or brands. The passage relies on invented world-building, not an allusive texture, so the density is low rather than several or frequent."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Cole's investigation of the fog and the alien source. Several secondary threads run alongside it: Elena's grief over her brother and her later archival work, Cole's betrayal by his old partner and his childhood abduction, and Lao Tou's manipulation. These are substantive and woven in, but they are mostly backstory or supporting threads rather than several full independent arcs, so 'one or two minor subplots' fits better than 'multiple interwoven subplots or ensemble arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "subversive_or_antiheroic",
+      "reasoning": "Cole is a state operative who has killed and obeyed without question. The narrative does not frame him as a heroic paragon. It presents his final act as a bleak, unglorified refusal: he rejects Lao Tou, the state, and the alien pull toward death, and sacrifices himself on his own terms. The ending explicitly describes this as 'not glory, not victory,' which marks him as an antihero who subverts his system rather than an affirmed hero, a critical tragic-flaw reading, or a fully ambivalent figure."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensations and figurative comparison. Examples include a chill running up Kurt's spine, a tightening in his stomach, 'a heavy sinking in his heart,' a headache 'splitting' his skull, eyes described as 'cracked porcelain,' and anger that 'pours like molten iron into his veins.' Explicit labels such as 'weariness' and 'anger' appear occasionally, but they are secondary to the physical and metaphorical rendering. Behavioral cues are present but are usually paired with bodily description, and the emotions are not suppressed or ambiguous."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological, moving from the 4 a.m. call through the briefing, the city entry, the night in the chapel crypt, the next morning at the tower, and the climax. Disruptions are sparse and mostly clean. The main ones are brief memory flashes (the partner in the snow, the father's deathbed, the Arctic recovery revealed late), which interrupt the present but are short and do not scramble the sequence. The two epilogue jumps (three days later, nineteen days later) are clearly marked. Because the jumps are infrequent and the core order is preserved, the score sits at the low-moderate end rather than the sharply non-linear end."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

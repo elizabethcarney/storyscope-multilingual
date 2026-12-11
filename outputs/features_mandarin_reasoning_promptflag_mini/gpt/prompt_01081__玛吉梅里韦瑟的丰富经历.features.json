@@ -1,0 +1,96 @@
+{
+  "story_title": "玛吉·梅里韦瑟的丰富经历",
+  "prompt_id": 1081,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a few distinct places: the Paris background, the main setting at Maganamont Manor in Chantilly, and the nearby garden/orchard/greenhouse area. These are more than one locale but not a large regional sweep.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt directly requires the story to take place at the Maganamont estate in Chantilly and also places Maggie there as part of a Sunday gathering. That strongly implies a primary locale plus some nearby estate spaces, but it does not explicitly require multiple distinct settings beyond the manor itself."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many extended quoted exchanges and spoken lines between Maggie, Baron, Serge, and others, but these are interwoven with substantial narration, description, and interior reflection rather than dominating the text completely.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue the story should contain, only the subject, setting, and emotional arc. Frequent dialogue is a stylistic choice by the writer rather than something directly mandated."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit cultural references and artifacts—e.g., Shakespeare, the Blue Danube, a church hymn, tarot cards, opera, and named places like Paris, Cannes, Florence, and Riviera—but these allusions support the scene rather than dominate it. The texture is more socially and emotionally descriptive than allusion-heavy.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names only a few concrete cultural markers, mainly the French setting and the social gathering. It does not require Shakespeare, the Blue Danube, tarot, opera, or other external references, so the allusive density is not directly prompt-supplied."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is primarily linear and centered on Maggie's social humiliation and self-acceptance at the gathering. The only secondary arc is the developing rapport with Serge, which supports the main emotional journey but does not function as a fully separate subplot.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly specifies the main emotional plot: Maggie feels out of place, becomes socially uncomfortable, connects briefly with Serge, and finally finds her voice and belonging. That leaves room for only a small secondary arc, but the exact subplot structure is still a writing choice, not explicitly dictated."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately endorses Maggie’s growth and self-assertion. She overcomes insecurity, embraces her roots, and is presented sympathetically and triumphantly, with the ending clearly affirming her stance rather than critiquing it.",
+      "prompt_driven": true,
+      "prompt_basis": "描写玛吉不断加深的社交不适、她与古怪的谢尔日短暂建立的联系，以及她最终找到自己的声音和文化归属感的胜利。",
+      "prompt_reasoning": "The prompt explicitly asks for Maggie's \"victory\" in finding her voice and cultural belonging, which clearly frames her in an ultimately affirmative way. The story's favorable moral stance toward her is therefore directly driven by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays third-person and never addresses the reader or audience directly; it describes characters and events without using second-person apostrophe.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt says nothing about breaking the fourth wall or directly addressing the reader. A standard third-person narration without direct address is a writerly choice, not prompt-derived."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story directly names emotions repeatedly (e.g., fear, shame, sadness, relief, pride, gratitude), and characters often state what they feel rather than only implying it through action or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires Maggie to feel out of place, homesick, and eventually triumphant, which implies emotional content, but it does not require emotions to be stated explicitly rather than shown. The prevalence of named emotions is therefore not directly determined by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it includes several noticeable time shifts and retrospections: backstory about Maggie’s upbringing, past months in Paris, the previous week’s tea, and occasional references to earlier family memories. These are disruptive enough to interrupt straightforward chronology, though not so frequent or fragmented as to make the story heavily non-linear.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives a single event frame around one Sunday party and a character arc within it, but it does not require flashbacks or time jumps. Any chronological discontinuity comes from the writer's chosen backstory and structural handling."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "给母亲的头发做霜染",
+  "prompt_id": 1098,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and does not rely on external texts, myths, major historical events, brands, or cultural artifacts beyond a few invented or generic references. It mentions magazines, company roles, and a few named places/products, but these function as setting details rather than true allusions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt names the characters and situation but does not require any outside literary, historical, brand, or cultural references. A low allusion density is therefore a stylistic choice by the writer rather than something directly demanded by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and never directly speaks to the reader or audience. Characters address each other, but there is no direct readerly address such as 'you' aimed outward.",
+      "prompt_driven": true,
+      "prompt_basis": "写一个短篇故事，讲述汤姆——一位半退休的软饮料公司高管——在长期缺席后重返童年故居探望父母韦林厄姆夫人和韦林厄姆先生，却发现自己被母亲坚持要把头发做成霜染这件事缠住，又接到巴里·威克一通古怪的电话，这迫使他直面自己公开形象、与山姆之间古怪的私人生活，以及他重新踏入其中的那种奇特家庭日常之间不断扩大的鸿沟。你的故事长度必须大约为4000词。",
+      "prompt_reasoning": "True: the prompt explicitly asks for a story in ordinary narrative form about Tom and does not call for any reader address or metafiction. A 'no direct address' value follows directly from the requested story setup."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single character-driven arc about Tom’s return home and the crisis over his public/private identity. The only secondary threads are minor: the mother’s insistence on giving him a frost-highlight dye job and the photo-based scandal involving his partner Sam, which functions more as part of the main conflict than as a separate subplot.",
+      "prompt_driven": true,
+      "prompt_basis": "却发现自己被母亲坚持要把头发做成霜染这件事缠住，又接到巴里·威克一通古怪的电话，这迫使他直面自己公开形象、与山姆之间古怪的私人生活，以及他重新踏入其中的那种奇特家庭日常之间不断扩大的鸿沟",
+      "prompt_reasoning": "True: the prompt specifies a single main scenario with a few required complications: Tom's return home, his mother's fixation on frosting his hair, and Barry Wick's strange phone call. That setup naturally supports only one or two minor secondary threads rather than many independent subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Tom is portrayed sympathetically, but the narrative does not frame him as purely heroic or purely flawed. It presents him as a successful, image-conscious man wrestling with concealment, vulnerability, and self-acceptance. The ending is affirming of his growth, yet morally mixed because his avoidance and self-curation are also critiqued.",
+      "prompt_driven": true,
+      "prompt_basis": "却发现自己被母亲坚持要把头发做成霜染这件事缠住，又接到巴里·威克一通古怪的电话，这迫使他直面自己公开形象、与山姆之间古怪的私人生活，以及他重新踏入其中的那种奇特家庭日常之间不断扩大的鸿沟",
+      "prompt_reasoning": "True: the prompt explicitly frames Tom as a returning, conflicted man whose public image and private life are in tension, which invites a sympathetic but mixed moral portrayal. The ambivalent stance is directly grounded in the prompt's emphasis on '公开形象' versus '古怪的私人生活' and the widening gap with family life."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct locales: the Wellingham family home/interiors and yard, Tom’s car/on the road, and his city apartment/world via calls and references. It does not expand into many separate regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "重返童年故居探望父母韦林厄姆夫人和韦林厄姆先生",
+      "prompt_reasoning": "True: the prompt explicitly situates the story in Tom's childhood home with his parents and in the broader context of his return there after a long absence. It also implies some outside-world/contact space through the phone call and his public life, which supports a small number of locales."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is primarily narrated prose with substantial description and interior reflection. Direct dialogue appears regularly, but it does not dominate the text or approach a balanced conversation-heavy structure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt requires a short story about a specific situation, but it does not specify how much dialogue versus narration the story should contain. A mostly narrated, lightly dialogic execution is a writerly choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative mostly follows a clear present-day sequence over one short visit, but it includes several temporal shifts: memories of childhood, references to past career milestones, and a brief report of events from the previous Saturday. These jumps are noticeable yet not frequent or highly disruptive, so the time flow is moderately non-linear rather than strongly fragmented.",
+      "prompt_driven": true,
+      "prompt_basis": "在长期缺席后重返童年故居探望父母……这迫使他直面自己公开形象、与山姆之间古怪的私人生活，以及他重新踏入其中的那种奇特家庭日常之间不断扩大的鸿沟",
+      "prompt_reasoning": "True: the prompt itself establishes the story as mainly about a present-day return visit, while also explicitly invoking '长期缺席后' and the relation between his current visit and his past/private life. That naturally produces some limited flashback or temporal reference, though the exact amount remains a writer choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly and explicitly through dialogue and narration, such as 'afraid,' 'annoyed,' 'hurt,' 'frustrated,' 'relieved,' and 'shame.' While there are some embodied cues, the dominant mode is clear emotional labeling rather than metaphorical or purely behavioral expression.",
+      "prompt_driven": true,
+      "prompt_basis": "这迫使他直面自己公开形象、与山姆之间古怪的私人生活，以及他重新踏入其中的那种奇特家庭日常之间不断扩大的鸿沟",
+      "prompt_reasoning": "True: the prompt explicitly asks for a story about emotional and identity conflict, including a widening gap between public image, private life, and family life. That strongly supports direct naming of emotions such as shame, frustration, and relief, even though the exact wording remains up to the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 6,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

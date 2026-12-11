@@ -1,0 +1,67 @@
+{
+  "story_title": "Cassandra Is Gone",
+  "prompt_id": 1945,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many stretches of direct quoted speech between Eli and Cassandra, but these exchanges are consistently framed by descriptive narration, scene-setting, and Eli’s perceptions rather than being almost all dialogue."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits the village fairground/circus, especially Cassandra's trailer, but it also meaningfully includes Eli's route across the field and return toward home/the village. Other places like the port city and coastal town are only mentioned in recollection, not directly inhabited by the narrative."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and never speaks to the reader as 'you' in an audience-addressing way; the second-person lines are general reflective phrasing, not direct address to the audience."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of recognizable external/cultural references or mythic figures—most notably the mermaid/sea-serpent imagery and the circus/trapeze world—but these function more as embedded motifs than as dense, explicit allusive scaffolding. The prose does not rely heavily on named texts, historical events, brands, or overt cultural references."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly linear within a single evening, with only mild temporal disruption through brief references to earlier visits and Cassandra's past stories. These shifts do not sharply break chronology, so the level of temporal jumping is low rather than moderate or high."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single farewell encounter between Eli and Cassandra, but it includes a few minor secondary arcs woven into that scene: Cassandra's hinted past in the circus and Eli's emerging self-conception as a 'cartographer' of memory and stories."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Eli sympathetically and tenderly, but not in a heroic frame. His role is contemplative rather than morally triumphant, and the story's stance is reflective and emotionally affirmative without casting him as a clear hero or criticizing him for a tragic flaw."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names feelings directly, such as Eli not wanting Cassandra to go, Cassandra's fondness, and her face being described as honest, tired, and kind. While there are also sensory and behavioral cues, direct emotional labeling is the most common mode."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

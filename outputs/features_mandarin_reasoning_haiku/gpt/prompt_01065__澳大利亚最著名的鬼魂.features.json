@@ -1,0 +1,67 @@
+{
+  "story_title": "澳大利亚最著名的鬼魂",
+  "prompt_id": 1065,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and omniscient, describing events and characters without speaking to a 'you' or acknowledging a reader or audience. Phrases like '人们这才明白' and '后来，人们常在冬夜的炉火旁讲起' refer to the townspeople within the story, not to the reader. The closest moment, '像他这样的人，若说见了什么，那多半就是真的,' is a generalization about Farley's reliability, not an address to the reader. No character addresses an audience directly either."
+    },
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story contains virtually no direct quoted speech. The only quoted phrase is the single term “见鬼” (seeing a ghost) in the trial passage, and reported speech is handled through indirect summary (for example, 法利坚持要带人去看, and 有人说…). Nearly all of the text is narration and description: the night setting, Farley's character, the apparition, the discovery of the body, and the trial. This fits 'almost no dialogue, mostly narration' better than 'dialogue is rare but present,' since even that rare quoted word is a quoted term rather than spoken dialogue."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story contains no clear allusions to external texts, myths, history, brands, or cultural artifacts. The only outside references are incidental setting details: the eucalyptus trees (桉树), the mention that a missing man might have 'returned to England' (回英国去了), and the town's name. These establish the setting rather than invoke external works or traditions. Its ghost-story motifs (the apparition pointing to the stream, the wail from the earth) are generic and self-contained, so the passage does not rely on outside references, and no value above 1 fits."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct sites: the night road and fence rail by Fisher's old land, Farley's home by the stove, the town where he reports to the constable, the creek bank where the body is found, and the courtroom. All of these are within the single rural town of Campbell and its immediate surroundings, with no movement to other regions or worlds. That makes it more than the two to four locales of option 2, but not multi-regional."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven mainly by one line: Farley's encounter with the ghost, the discovery of the body, and the investigation. Secondary threads exist, such as the village rumors about Fisher's disappearance and the caretaker's lies and greed, but they stay subordinate to the main plot and are not developed as interwoven arcs or an ensemble. That fits one or two minor subplots better than multiple interwoven arcs or none."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative presents Farley as the moral center: he is respected, honest, modest, and never frivolous in speech. He reports what he saw despite the risk of ridicule, insists on bringing others to the site, and avoids boasting or exaggerating after the trial. The story closes by honoring his integrity, with no tragic flaw, moral compromise, or subversive framing of him. Affirmative_heroic is therefore preferred over ambivalent or critical readings."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological: the night encounter, the next-morning report, the stream excavation, the investigation, and the trial follow one another in order. The narrative makes only minor leaps. It opens with a brief backstory summary of Fisher's disappearance, compresses the investigation into a summary paragraph, and ends with a short flash-forward to later retellings by the fireside. These jumps are brief and do not disrupt the reader's sense of sequence, so the score is low but not the minimum."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensations and figurative language rather than labels. Fear appears as 'his blood ran cold' (他的血便冷了), 'his throat felt blocked by ice' (喉咙像被冰堵住了), trembling, and 'hands shaking as he sat by the stove' (双手发颤). Emotional states are rendered through metaphor, such as the ghost's eyes 'like two wells without water' (像两口没有水的井) and Farley as 'a stone worn by wind and rain' (像一块被风雨磨旧的石头). Explicit labels like 震惊 (shock) and 愤怒 (anger) appear only occasionally, for crowd reactions, so they do not dominate. Behavioral cues alone would miss the strong sensory and metaphorical rendering, and the emotions are not consistently ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

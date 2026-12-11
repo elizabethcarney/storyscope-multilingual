@@ -1,0 +1,67 @@
+{
+  "story_title": "参议员的女儿",
+  "prompt_id": 1788,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in a few concentrated scenes (the forum question, the Newton father-daughter confrontation, the farewell at the facility, the father's watch exchange, the press remarks). Most of the text, though, is expository narration: political background on the Suspension Act, the vegetarian bloc, Wanli's biography, and time-skip summaries of the decade. Dialogue is therefore present but a minority of the text, which fits 'rare but present' better than 'balanced' or 'frequent'."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several identifiable allusions: the explicit comparison of Clara to 'the Antigone of ice' (冰中的安提戈涅), the name Daniel Webster with its nod to American oratory, the Newton surname evoking natural philosophy and the 'Isaac Newton' lineage, and the reference to a 'classic maxim' from an older era. However, these are sparing and do not shape the passage's texture. Most of the story builds its own invented world (cryogenic suspension, the 'green key' coalition, vegetarian citizenship) rather than relying on external texts or artifacts. That places it above minor allusion but well below a dense allusive texture, so 3 fits better than 2 or 4."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never addresses the reader as 'you' or 'dear reader.' It describes events, public perceptions ('人们私下里称它为...'), and media coverage in the abstract. The second-person 你 appears only inside character dialogue, such as Klara speaking to her father, Wanli to Klara, and Klara to the doctor. None of these is aimed at the reader. The story never breaks the fictional frame to speak to an audience."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across several distinct places: the capital's government quarter, a mansion dining room, a museum, a botanical greenhouse, and a remote cryogenic facility north of the bay. It also spans regions, since Wanli's roots and political career are in Mongolia, where he returns and rises after Clara's sleep. The Mongolian and American political systems and the international forum frame the story. The capital remains the main setting, so the choice is not 5, and a narrower regional reading would also be defensible, but the cross-national scope best fits."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily detail and figurative imagery. Examples include Clara's eyes reddening, Wanli's composure cracking 'like a young man struck by a winter night,' the father's stillness described as 'a stone statue,' and emotion rendered as cold, ice, and frost. Explicit labels such as '不安' or '悲悯' appear occasionally, and some reactions are shown only through action, but the dominant mode is embodied sensation and metaphor."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Several substantive arcs run alongside the central Clara–Wanli romance and the hibernation law: the father Matthias Newton's political trajectory and private grief, the rise of the vegetarian 'Green Key' bloc and its internal dispute over dietary-certification privileges, Wanli's political career in Mongolia, and the public reaction to Clara's protest. These arcs interweave and affect one another, so this is more than one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative frames Clara's self-suspension as a deliberate act of witness that exposes state coercion, and its closing passages credit her sacrifice with changing how society understands time, love, and power. The tone is reverent (the 'Antigone in ice' comparison, the 'stone-cold witness' imagery). Some ambivalence appears in her father's warnings and Clara's own admission of a 'crime,' but the overall evaluative stance is admiring rather than critical or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is largely chronological, moving from the autumn crisis to the courtship backstory, the confrontation, the cryogenic sleep, and the ten-year awakening. It has no real flash-forwards or mid-scene returns that scramble order. Disruption comes from the large time-skips, especially the decade-long sleep, which is handled through summary passages anchored by markers like '在克拉拉睡去的第四年' and '第七年冬天'. The opening also summarizes the law and the characters before the scene-level narration begins. These jumps are sharp in scope but signposted and forward-moving, so the score sits in the middle rather than at the high end."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

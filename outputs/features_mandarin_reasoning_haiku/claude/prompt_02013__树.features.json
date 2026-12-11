@@ -1,0 +1,67 @@
+{
+  "story_title": "树",
+  "prompt_id": 2013,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech is sparse. It appears in a short exchange with the landlady (\"那棵树。\" / \"是的，我看见了。\" / \"不要在夜里出门。\" / \"好。\"), in the recurring chant \"欧达……欧达……\", and in a few quoted inscriptions. Most of the text is third-person narration and description of the olive grove, the tree, Karlos, and Musideus's interior states. That rules out option 1, since there is clearly some dialogue, and options 3–5, since dialogue never approaches parity with narration or dominates the text."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits only a few distinct places: the olive grove on Mount Mainalon (with its hilltop tree and grave), the sculptor's hut at the edge of the village, and Athens, where the statue ends up in a small chapel. The village and the earlier Athenian workshop appear mostly as background. Because the locales are few and clearly separated, the count fits two to four better than the 'many within one region' option, which would require a richer web of named or lived-in places."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never addresses a reader or audience as such. It contains no 'reader,' 'listener,' or apostrophe to the audience, and no metafictional frame. The generic 'you' appears only inside the story's world: the viewer's experience before the statue ('站在那尊雕像面前，你会有一种强烈的感觉'), and a simile about recognizing a lost face in a crowd. These are generalized second-person constructions describing characters or hypothetical viewers, not direct address of the reader. The closing lines are third-person description of the grove. The story's situatedness rests on its mythic-tragic register, not on any acknowledged reading relationship."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story draws on several external references: the Greek setting (Mount Mainalos, Athens, the sculptor Polykleitos as a name), the goddess Tyche (Fortune), the Oedipus-like pun on 'odos' (road/way) in the 'Oda' refrain, and an implied echo of the Oedipus myth's riddle of the road. These allusions are real and give the story its cultural texture, but they are not dense or explicit enough to dominate. The main weight rests on the invented narrative, the eerie atmosphere, and the fictional sculptor and Carlos, so the allusive layer is substantial but not the primary mode."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line follows Musidus's commission, his grief for Karlos, and his disappearance. The secondary threads are brief episodes rather than developed arcs: Polykrates quits his job, the landlady warns Musidus, the watchman's son finds the sandals, and the patron and philosopher report on the statue. None of these threads develops over time or interweaves substantively with the main plot, so they fit 'minor subplots' better than an ensemble of interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Musidus's grief-driven fixation, his disregard of warnings, and his vanishing into the tree can be read as a tragic flaw, but the narrative does not condemn him. It presents his transformation as a kind of creative completion, and its closing line, that the artist 'lost something or gained something, and the two possibilities are indistinguishable,' withholds a clear moral verdict. The stance is ambiguous rather than heroic, subversive, or condemnatory."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story moves across time in a moderately disruptive way. It opens with the watchman's night, then jumps back to the sculptor's arrival and his three-year-old backstory with Karlos, which is a clear analepsis. It returns to the third night, then jumps forward to the villagers' search after the harvest, and closes with a timeless present-tense coda and the later fate of the statue. These shifts are signposted by section breaks and temporal markers such as 'three years ago' and 'twelve days after the harvest', so the flow is disrupted but remains followable. That places it above a strictly linear narrative (1-2) but short of fragmented, repeatedly looping time (4-5)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and figurative comparison rather than labels or action alone. Examples include Mu Sideisi's stomach tightening at the tree's shadows, the 'tremor' of recognition, tears that come without his knowing when they started, and the lion-and-flea metaphor for the anger over Carlos's death. Explicit labels such as '愤怒', '不安', and '悲伤' appear only occasionally, and behavioral cues such as kneeling in prayer or smashing sculptures are present but less dominant than the embodied and metaphorical rendering."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

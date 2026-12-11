@@ -1,0 +1,67 @@
+{
+  "story_title": "The Ape's Wife",
+  "prompt_id": 1116,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in only a few scenes: the guard's exchange in Part Two, the lobby conversation with Jack in Part Five, Denham's brief lines, and the confrontation speech in Part Eight. Most of the text is interior monologue, memory, and description of Ann's shifting states. Dialogue is present and meaningful but clearly a small share of the whole, so it is not balanced (3) or frequent (4)."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "In Part Eight, Ann speaks directly to the sideshow audience as an audience: \"I want you to understand that,\" \"I want you to understand that the decisions I made...\", and \"I could tell you the truth.\" She also addresses a specific woman in the third row. This is direct address of the audience within the fiction, which fits the 'yes' option. The story's other sections are close third-person and do not address the reader. The allowed-value list mixes labels, so I used the binary 'yes' required by the response format rules."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story is built on explicit references to external texts and history: the 1933 film King Kong (Kong, Ann Darrow, Carl Denham, Jack Driscoll, the Venture, Skull Island, the V. Rex and pterodactyls), the Empire State Building, the Great Depression, Macy's, and the catechism comparison. These references shape the premise and plot. They are not so dense that the prose depends on them at nearly every turn, so the value falls short of 5. Its main texture is interior and psychological rather than a constant stream of allusion."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized around one protagonist's fragmented consciousness. Its secondary threads are few and mostly serve that core: Jack Driscoll's lost relationship, Denham's exploitation and the contract, and the white-room doctors. None is developed as a fully independent arc with its own resolution, and there is no ensemble structure. That makes one or two minor subplots a better fit than multiple interwoven arcs or none."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is deeply sympathetic to Ann, presenting her as a victim of exploitation, grief, and dissociation who finds a measure of agency in speaking the truth. It never clearly casts her as heroic, though: her memories and even the reality of her circumstances remain uncertain, and the ending leaves her 'still becoming' rather than triumphant. She is neither condemned for a tragic flaw nor celebrated without reservation, so an ambivalent stance fits better than affirmative_heroic or critical_tragic_flaw."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves between Skull Island, a fictional island reached by ocean crossing, and several mainland settings: New York City (the Empire State Building, the boarding house on West 47th Street, the Central Park West museum), Dayton, Ohio (her birthplace), and a touring circuit of towns across Ohio, Pennsylvania, and upstate New York. That spans an ocean and multiple regions, so it fits better than the narrower 'many within one region' option, which would cover only the mainland touring circuit."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The story repeatedly and sharply disrupts chronology. It alternates among the Skull Island aerie, the museum alcove, and the sideshow tent without clear transitions, and Part Four explicitly describes sudden, involuntary shifts between these 'lives.' Memories are unreliable and recovered out of order (the Empire State Building fall, the theater encounter with Jack, the night before departure), and the narrator questions whether the island or the New York settings are real or dreamed. Only the final sections move in a comparatively linear way, so the disruption is pervasive rather than occasional."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is most often rendered through bodily sensation and figurative language rather than bare labels. Ann feels her pulse 'quick and frightened' against her sternum, presses her fingers to her temples, and describes memory as 'pressing on a bruise.' Feelings are given physical form: something 'loosens in her chest,' her hands 'stop being real,' she 'puts her face in her hands,' and she is 'a moth landing on a mountain.' Explicit labels such as 'terrified' and 'grief' appear, but less often than these bodily and metaphorical renderings. The story is not consistently ambiguous or suppressed about emotion, since feelings are frequently and directly felt, even though the memories themselves are unreliable. Behavioral cues alone would miss the sensory and metaphorical texture, which is the story's dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

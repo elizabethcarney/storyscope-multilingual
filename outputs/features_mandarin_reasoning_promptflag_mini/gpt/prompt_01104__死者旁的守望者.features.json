@@ -1,0 +1,96 @@
+{
+  "story_title": "死者旁的守望者",
+  "prompt_id": 1104,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to the reader or audience using second person; it remains in third person and does not directly address an implied listener.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story about Jarrett's ordeal, but it does not ask the narrator to speak directly to the reader or audience. A no-direct-address narration is therefore not specifically mandated by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is predominantly narrated exposition and interior description, with only occasional quoted speech at key moments (the wager explanation, warnings, and final revelations). Dialogue is present but occupies a small proportion of the overall text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a suspenseful short story centered on Jarrett's psychological ordeal, which strongly implies mostly narration and internal description rather than heavy dialogue. However, it does not explicitly specify how much dialogue there should be, so the exact low-dialogue balance is a writerly choice rather than a direct requirement."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is structurally centered on one main ordeal: Jarrett's overnight vigil in the house. There are a few secondary threads—his debt, the mysterious prior watchman, and the implication of repeated rituals—but they function as background revelations rather than fully developed interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "讲述贾雷特的经历：他被独自锁在旧金山一处无人居住的房屋里一间昏暗的房间中，和一具据称是尸体的东西关在一起，这一切都是一场阴森可怖的赌局的一部分。",
+      "prompt_reasoning": "The prompt centers on one main ordeal: Jarrett being locked in the room with the supposed corpse and enduring escalating terror. It does not call for multiple subplots, so a story with only minor background threads is mainly a consequence of the prompt's single-core premise."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative ultimately frames Jarrett's downfall as driven by his own choice to enter the wager, his pride, and his underestimation of danger. While he is also victimized by manipulation, the ending is not affirming or heroic; it treats his fate as a tragic consequence of flawed judgment and vulnerability.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt emphasizes Jarrett's 'decision to enter the wager' only indirectly by making the wager central to the setup, but it does not explicitly frame him as flawed, prideful, or morally judged. The tragic-critical stance is an interpretive choice, not something the prompt directly specifies."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small number of meaningful physical locales: the North Beach back room where the wager is arranged, the old house/room where most of the action occurs, and briefly the surrounding San Francisco street/exterior. These are distinct but limited, fitting two to four locales rather than many or multi-regional travel.",
+      "prompt_driven": true,
+      "prompt_basis": "他被独自锁在旧金山一处无人居住的房屋里一间昏暗的房间中",
+      "prompt_reasoning": "The prompt explicitly supplies the main locations: San Francisco, an uninhabited house, and a dim room inside it. This naturally supports a small number of meaningful locales rather than many, and the story's setting scope is largely dictated by those place details."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes a few clear external references, mainly to San Francisco places and cultural details such as the Bay, cable cars, North Beach, Oakland, and Alaska, but these function as setting texture rather than a web of allusions. There are no dense mythic, literary, or brand-based references shaping the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies San Francisco as the setting, which can invite place-based references, but it does not require any explicit allusions to external texts, myths, history, brands, or cultural artifacts. The low allusion density is therefore not directly prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed mostly through bodily reactions and metaphorical physical descriptions: chills, trembling, tightness, sweat, rising fear, chest pressure, and the room’s temperature and darkness acting as emotional mirrors. Direct emotion labels appear, but the dominant mode is somatic and atmospheric.",
+      "prompt_driven": true,
+      "prompt_basis": "描写他坚定的决心如何在令人窒息的沉默与愈发浓重的黑暗中逐渐崩溃，在理性的头脑与原始恐惧之间展开激烈搏斗。故事应深入刻画他不断升级的心理折磨，以及接连发生的恐怖事件",
+      "prompt_reasoning": "The prompt explicitly asks for the gradual collapse of Jarrett's resolve under suffocating silence and growing darkness, and for his psychological torment to be deeply depicted. That strongly points to emotions being shown through bodily sensations and atmosphere."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly proceeds chronologically, but it repeatedly jumps backward to earlier events (the gambling setup, the signing of the contract) and then forward to the next morning, with a major end jump to the aftermath. These shifts are noticeable and disrupt linear flow, though they are not constant or highly fragmented enough for the highest score.",
+      "prompt_driven": true,
+      "prompt_basis": "这一切都是一场阴森可怖的赌局的一部分。描写他坚定的决心如何在令人窒息的沉默与愈发浓重的黑暗中逐渐崩溃，在理性的头脑与原始恐惧之间展开激烈搏斗。故事应深入刻画他不断升级的心理折磨，以及接连发生的恐怖事件",
+      "prompt_reasoning": "The prompt itself requires a sequence of events: Jarrett's confinement, the erosion of his resolve, escalating psychological torture, and successive horrors. It also implies a background setup for the wager and the nature of the imprisonment, which makes some backward-looking shifts likely. The resulting non-linear chronology is therefore largely a consequence of the prompt's structure."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

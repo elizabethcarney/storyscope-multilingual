@@ -1,0 +1,67 @@
+{
+  "story_title": "你将从死者之迹认出她",
+  "prompt_id": 1108,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales (the 17th-district data center, the Ghost Tower in the 3rd district, the 9th-district clinic, the 'Rust' bar, the 5th district job site, and several virtual spaces such as the Furnace's maze and data forest). However, nearly all of them lie within one city, New Qidong, so the range is many locales within a single region rather than multi-regional or multiworld settings."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Dialogue appears in nearly every chapter and dominates several scenes, especially the Reflection confrontation, the Core Tree exchange with Luck, the hospital scene, and the closing bar conversation. Narration still carries substantial stretches, such as the opening rooftop, the Furnace's digital landscape, the 'lobster-like' interiority of Lei's memories, and the closing reflections. Dialogue is therefore frequent but interleaved with extended narrative linking, which fits better than 'balanced' (the dialogue is more pervasive) or 'dominates' (narration still occupies large blocks)."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains almost no explicit allusions to external texts, myths, history, brands, or real cultural artifacts. Its world is invented: fictional districts, the Red Snake corporation, the Ghost Tower, the Furnace. The few possible allusions are faint: the 'Raven Protocol' may faintly echo Poe's raven, the chapter title 'Easter' (复活节) suggests resurrection imagery, and whisky and neon are generic rather than specific cultural references. These amount to one or two minor allusions, not the several or dense allusive texture that would score higher."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "No narration or character addresses the reader or audience as such. Second-person 'you' appears only in dialogue between characters (Lei and Lak, Lei and Ayan, Yu Laoliu), such as '你记住了，不是吗'. The closing 'author's note' explains the story's themes in third person ('这个故事探索了...') and never speaks to the reader directly. The text stays within its fiction and does not break the fourth wall, so 'direct address present' and 'yes' do not apply. The value list here has three options, while the format rules say binary features take 'yes' or 'no'. I used the feature's own listed value, which matches the evidence."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is the rescue of Lak. Secondary threads exist: Lei's debt and the black-market body purchase, the confrontation with Guo Jiucheng, Yu Laoliu's brokering, and the 3% memory-loss motif tied to their shared history. These are real but minor and mostly serve the central rescue. The story has no ensemble of interwoven arcs, so 'multiple_interwoven_subplots_or_ensemble_arcs' overstates it, and 'no_significant_subplots' understates the body-acquisition and memory threads."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative endorses Lei's loyalty and attachment, which the doppelgänger frames as a fatal weakness. It reframes this as her 'ballast' (压舱石) and 'the thing that never rusted,' and she finally chooses to acknowledge her bond. Her cold alter ego is portrayed as hollow. She remains a mercenary with morally gray acts, but the story ultimately affirms her heroic choice rather than critiquing a tragic flaw or subverting her as an antihero."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story runs mostly in chronological order. Chapters advance in clear steps, and time skips are signposted ('three days later', 'eleven hours', 'three weeks later'). Backward reference is occasional and contained: Lak's guidance route 'three years ago', the simulated bar scene from 'six years ago', and the closing recollection of the first drink. These are brief and clearly marked, so they do not sharply disrupt the forward flow. The score is not 1 because the bar sequence and the closing recollection are real analepses, not just passing mentions. It is not higher because no jumps are abrupt, fragmented, or hard to place."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Lei's feelings are mostly shown through action rather than named. She pats Lake's shoulder as her closest form of farewell, does not answer questions, sips whiskey and turns the glass, and only smiles through a small breath. Her affection surfaces in choices like rescuing him and paying for the transfer. Embodied sensations and metaphors appear too (the cold glass, 'a stone that keeps its ballast'), but they are secondary to observable behavior. Explicit labels are rare and the feelings are not consistently suppressed, since the ending states affection openly."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

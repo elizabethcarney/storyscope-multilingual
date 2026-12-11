@@ -1,0 +1,96 @@
+{
+  "story_title": "Honeymoon",
+  "prompt_id": 1382,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no explicit references to specific external texts, myths, historical events, brands, or named cultural artifacts. Its meanings are developed through original imagery and observation rather than allusive framing.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any external texts, myths, historical references, brands, or cultural artifacts to mention. A lack of allusion is therefore not directly required by the prompt; it is simply compatible with it."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in close third person around Fanny and never speaks to 'the reader' or 'audience'; no character directly addresses an audience either.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for 'a short story' about Fanny and George but does not explicitly require direct address to the reader or forbid it. The absence of fourth-wall breaking is thus a stylistic choice rather than a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by narrated description and Fanny's reflections, with only occasional short stretches of quoted speech from George, Fanny, and others. Dialogue is present and meaningful, but it occupies a small minority of the text.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore Fanny's growing unease as George's trivial concerns and dismissive attitude towards the \"foreign fellows,\" culminating in the unexpected, melancholic song of an old man on the hotel-restaurant terrace, force her to confront questions about suffering and the depth of their own happiness. The story should capture the delicate balance between their romantic ideal and the encroaching realities of the outside world",
+      "prompt_reasoning": "The prompt emphasizes exploring Fanny's growing unease and the delicate balance between romantic ideal and reality, which strongly pushes the story toward reflective narration rather than dialogue-heavy exchange. While not strictly mandated, this assigned low-dialogue proportion mainly follows from the prompt's introspective and atmospheric requirements."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits the seaside hotel and its terrace/balcony, but also meaningfully includes the nearby town streets, the rocks/sea below the hotel, and the coast road as they depart. These are a small set of connected locales within one vacation area, not a single location and not many locales across multiple regions.",
+      "prompt_driven": true,
+      "prompt_basis": "on their honeymoon, where their carefully constructed world of blissful contentment in a sun-drenched European seaside town begins to fray... culminating in the unexpected, melancholic song of an old man on the hotel-restaurant terrace... culminating in their hasty departure",
+      "prompt_reasoning": "The prompt directly fixes a fairly narrow setting range: a honeymoon in 'a sun-drenched European seaside town,' including 'the hotel-restaurant terrace,' and ending in 'their hasty departure.' That naturally yields a small cluster of related locales rather than a single room or many regions."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly linear over the honeymoon period, with only minor temporal shifts such as brief references to earlier moments ('on their second day,' 'They were three weeks married,' 'when they were courting'). These do not sharply disrupt chronology, so temporal jumping is present but limited.",
+      "prompt_driven": true,
+      "prompt_basis": "where their carefully constructed world of blissful contentment in a sun-drenched European seaside town begins to fray. Explore Fanny's growing unease... culminating in the unexpected, melancholic song of an old man on the hotel-restaurant terrace, force her to confront questions about suffering and the depth of their own happiness... culminating in their hasty departure",
+      "prompt_reasoning": "The prompt lays out a sequential arc: honeymoon contentment, growing unease, culmination in the old man's song, confrontation with suffering, and hasty departure. This encourages mostly straightforward chronology with limited disruption."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Fanny's inward awakening about marriage, happiness, and moral awareness. Secondary threads exist around Paolo and the old singing man, but they function as brief supporting arcs rather than fully separate, interwoven plotlines.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore Fanny's growing unease as George's trivial concerns and dismissive attitude towards the \"foreign fellows,\" culminating in the unexpected, melancholic song of an old man on the hotel-restaurant terrace, force her to confront questions about suffering and the depth of their own happiness",
+      "prompt_reasoning": "The prompt centers one main arc—Fanny's unease and confrontation with suffering—while also specifying secondary elements such as George's trivial concerns, the 'foreign fellows,' and the old man's song. That setup supports one main plot with a small number of minor supporting threads rather than multiple large subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is sympathetic to Fanny and treats her sensitivity as meaningful, but it does not frame her as heroic or fully decisive. She gains insight yet also retreats by leaving, so the ending presents her as morally perceptive but unresolved rather than clearly affirmed or condemned.",
+      "prompt_driven": true,
+      "prompt_basis": "force her to confront questions about suffering and the depth of their own happiness. The story should capture the delicate balance between their romantic ideal and the encroaching realities of the outside world, culminating in their hasty departure",
+      "prompt_reasoning": "The prompt asks Fanny to confront difficult questions about suffering and happiness and ends with a hasty departure, which points toward complexity and unresolved tension rather than a clearly heroic or condemnatory stance. This makes an ambivalent moral framing mainly prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often rendered through physicalized feeling and metaphorical description: Fanny's feeling is 'not quite pride and not quite wonder,' the 'yet' enters like a chair half an inch from the fire, the song is described through weather and landscape metaphors, and happiness is compared to light on water. While some explicit labels appear, the dominant mode is embodied, figurative conveyance.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies emotional and thematic content—growing unease, melancholic song, questions about suffering, delicate balance—but it does not require that emotions be conveyed specifically through embodied sensations and metaphors rather than labels or actions. That mode of expression is a writerly choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

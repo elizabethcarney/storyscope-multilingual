@@ -1,0 +1,96 @@
+{
+  "story_title": "Orfeo the Damned",
+  "prompt_id": 1403,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear external references, but they are limited rather than dense: the overt Hellraiser/Cenobite framework, plus a few cultural markers like Portugal, Atlantic Ocean, and community college. These allusions help set the story's intertextual horror mode, but the prose mainly builds its own world instead of relying on a web of external references.",
+      "prompt_driven": true,
+      "prompt_basis": "a mysterious puzzle box by Danai. This box promises an alternate reality, but instead unleashes a realm of Cenobites, led by the Ravisher",
+      "prompt_reasoning": "The prompt explicitly requires a mysterious puzzle box, a realm of Cenobites, and the Ravisher, which strongly points to the Hellraiser-like allusive framework. That makes some external-reference density prompt-driven, even if the exact extra references are not named in the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story uses a balanced mix of narration and direct dialogue. There are substantial narrated passages describing Lindsay’s inner life and the realm, but key scenes—especially the exchanges with Danai, the Ravisher, and Jake—are built around quoted speech.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the main characters and events, but not how much dialogue versus narration to use. A balanced mix is a stylistic choice rather than something required by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience with second-person address; it stays in third person and dialogue among characters.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader; it only specifies the subject matter and broad story arc. No fourth-wall breaking is implied by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct locales: Lindsay’s beige apartment/bedroom/kitchen, the college faculty lounge, and the box’s otherworldly realm. Although the realm contains multiple chambers, they function as parts of one larger location rather than many separate locales.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt implies a few key locales by naming the mundane life with Jake and the box's alternate reality, but it does not require exactly two to four locations. The specific scope of locales is a structural choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is overwhelmingly centered on Lindsay’s internal transformation through the box and the Ravisher. There are only minor secondary threads, such as the relationship with Jake and the brief setup around Danai, but they function as supports to the main arc rather than independent subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers one main plot about Lindsay, the box, and the Cenobites, with only supporting roles for Danai and Jake. Whether that becomes one or two minor subplots is not explicitly dictated, though the prompt does suggest those secondary relationships."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the central protagonist sympathetically and frames her as awakening to authenticity, but it also presents her journey through a morally unsettling, painful supernatural system. The ending is affirming of her growth, yet the story remains morally mixed because the means involve coercive, extreme harm and the protagonist’s liberation is tied to a disturbing realm.",
+      "prompt_driven": true,
+      "prompt_basis": "subject her to unimaginable torment, pushing her to discover a profound and terrifying truth about her own identity and the nature of pleasure through extreme pain, before she is unexpectedly returned to her mundane existence",
+      "prompt_reasoning": "The prompt explicitly requires a disturbing supernatural ordeal that is both horrific and revelatory, and it also says Lindsay discovers a terrifying truth about herself and pleasure through pain. That naturally supports an ambivalent or morally mixed stance toward her."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The story repeatedly jumps across time and layers it nonlinearly: it moves from the Tuesday morning present to remembered past events (Portugal, earlier poems, years of compromise), then compresses an apparently long otherworldly experience into twenty minutes, and finally returns to the aftermath and epilogue. The temporal shifts are frequent and strongly disruptive to straightforward chronological flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes some temporal markers such as Lindsay's current trapped life and the later return to mundane existence, but it does not require repeated flashbacks, compressed duration shifts, or nonlinear chronology. The discontinuity is a writing choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story directly names emotions and feeling states throughout, such as Lindsay being 'afraid,' 'crying,' 'not afraid,' 'awake,' and the Ravisher describing emotional and psychological states explicitly rather than only implying them through action or bodily cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt directly asks for Lindsay to discover a terrifying truth and for the story to emphasize pleasure, pain, and torment, but it does not require that emotions be stated explicitly rather than shown through sensation or behavior. The dominance of explicit emotion labels is stylistic, not required."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

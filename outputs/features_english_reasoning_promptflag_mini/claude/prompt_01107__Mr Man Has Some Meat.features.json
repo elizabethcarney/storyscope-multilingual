@@ -1,0 +1,96 @@
+{
+  "story_title": "Mr. Man Has Some Meat",
+  "prompt_id": 1107,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks to an in-story listener ('Uncle Remus' and the child narrator), but there is no direct address to the external reader or audience as such.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a first-person child narrator who is listening to Uncle Remus recount a tale, but it does not ask for direct address to the external reader or audience. So the absence of fourth-wall breaking is not explicitly mandated by the prompt; it is just a natural consequence of the chosen framing."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story has a substantial amount of quoted speech between the child narrator and Uncle Remus, but it is still interwoven with a larger amount of narration and descriptive framing, making it a balanced mix rather than dialogue-dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt says the story should be a short story with the narrator listening to Uncle Remus recount another tale, which strongly encourages dialogue-heavy framing between those two characters. However, it does not specify a precise dialogue-to-narration ratio, so the balanced mix is a writing choice rather than something directly required."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit cultural references, especially to the Uncle Remus/Brer Rabbit folklore tradition, plus a few idiomatic and proverbial references such as 'thick as thieves' and 'dead as a doornail.' However, it does not rely on a dense web of outside texts or historical/brand references, so the allusive texture is noticeable but not dominant.",
+      "prompt_driven": true,
+      "prompt_basis": "a curious little boy, listens to Uncle Remus recount another tale of Brer Rabbit's wily ways",
+      "prompt_reasoning": "The prompt explicitly names the Brer Rabbit/Uncle Remus folklore tradition, so that core allusion is prompt-driven. But the exact density of additional allusions is not specified; the story could include more or fewer cultural references than it does."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully moves among a small set of distinct places: the porch where the frame story is told, the road by the river, the riverbank, the smokehouse/market-related setting, and the market itself. These are more than one but not many regions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the main frame situation and the required events, such as Uncle Remus telling the story and Brer Rabbit/Brer Fox acquiring Mr. Man's meat. Those elements imply some setting, but they do not prescribe how many distinct locales the story should meaningfully inhabit, so the number of places is a writerly choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by a single main scam plot, with only a small secondary layer of tension about whether Brer Rabbit and Brer Fox trust each other and how the narrator interprets the theft.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires one central plot: Brer Rabbit and Brer Fox conspiring to get Mr. Man's meat by deception. It does not call for any secondary arcs or subplots, so the presence of even minor subplot layering is not directly dictated by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully condemns nor fully celebrates the protagonists. It presents their actions as theft by ordinary standards, but also frames their cleverness with folk-tale amusement and leaves the moral judgment unsettled.",
+      "prompt_driven": true,
+      "prompt_basis": "The story should explore the peculiar ethics of survival and resourcefulness ... leaving the little boy to ponder the definition of 'stealing' in the wild",
+      "prompt_reasoning": "The prompt explicitly asks the story to 'explore the peculiar ethics of survival and resourcefulness' and to leave the boy pondering the definition of 'stealing' in the wild. That directly supports an ambivalent moral stance rather than a simple heroic or condemnatory one."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly told in a straightforward chronological frame, with one embedded anecdotal flashback to the prior Friday and a few retrospective summary lines. The temporal jumps are present but limited and not sharply disruptive, so the narrative only lightly departs from linear flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story centered on Uncle Remus recounting a tale, which naturally supports a mostly linear narrative frame, but it does not specify the exact amount of flashback or chronological discontinuity. The limited time jumps are therefore not directly required by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ emotional states are mostly stated directly or named through labels like 'lonesome,' 'practical,' 'fearful' implied by 'dead as a doornail,' and Uncle Remus’s 'smiled,' 'chuckled,' and 'considered' reactions rather than being shown only through pure action or heavily metaphorical bodily description.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names a curious little boy and asks for Uncle Remus recounting a tale, which implies some emotional perspective, but it does not require that feelings be expressed through explicit labels rather than actions or metaphors. The mode of emotional expression is a stylistic choice not fixed by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

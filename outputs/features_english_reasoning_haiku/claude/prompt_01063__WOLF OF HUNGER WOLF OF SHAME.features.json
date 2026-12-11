@@ -1,0 +1,67 @@
+{
+  "story_title": "WOLF OF HUNGER, WOLF OF SHAME",
+  "prompt_id": 1063,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to a reader or audience. The second-person 'you' appears only in dialogue between characters: Luper to Kael ('You will die before morning,' 'Come to Vex Trassilia') and Kael to Luper ('You built a whole city...'). These are addressed to fictional interlocutors, not to the reader, so the story does not directly address the reader as such."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story moves through a small number of distinct physical locales: the snowy forest and treeline where Kael is found, the city of Vex Trassilia (with its eating hall, market, and watchmaker's room), and the underground House of Shame beneath the city. That is more than one locale but fewer than five. The city's internal sites are not varied enough to count as 'many within one region,' and the story never leaves this one world for any regional or international setting."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech is limited to about 15 short exchanges, roughly 150 to 200 words of a text of about 2,000 words, or around 10%. Most of the story is interior and descriptive narration, including the forest, the city, the market, and the House of Shame. Dialogue is present at key turning points but does not structure the text, so it is neither balanced with narration nor frequent. That rules out option 1, which would require virtually no dialogue, and options 3 to 5, which require far more."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story is almost entirely self-contained. Its world (Vex Trassilia, clock-folk, Luper Kyphrian, Kael) is invented, and it makes no explicit references to real texts, myths, history, brands, or cultural artifacts. Phrases like 'a fever dream made permanent' and 'negotiates with a war' are generic figures of speech, not allusions. The 'House of Shame' and 'the beginning of enough' echo ordinary moral and philosophical vocabulary rather than identifiable external sources. This points to no clear allusions, not the one or two minor ones that would justify a 2."
+    },
+    "TMP_ORD_010": {
+      "value": 1,
+      "reasoning": "The narrative moves almost entirely in straight chronological order, marked by clear transitions such as 'It was Luper Kyphrian who found him,' 'In the morning,' and 'On the third night.' The only backward movement is a brief, unobtrusive reference ('He had noticed it the previous evening'), and the dawn/dusk reflection is a thought, not a timeline disruption. Such jumps are rare and never sharp, so the lowest value fits best."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows essentially one line: Kael's hunger and his encounter with Luper's secret need. The market scene with the woman buying new eyes and the description of the clock-folk's daily life serve as atmosphere or thematic illustration rather than independent arcs that interweave with the main plot. No secondary storyline develops, resolves, or affects the central plot."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative sympathetically endorses Kael. It presents him as the figure who sees clearly: he names the clock-folk's denial of need, accepts his own hunger and vulnerability, and ends with self-knowledge ('He knew what he was. He knew what it cost'). The text frames his perspective as the one that is vindicated and even transforms Luper. The stance is not ambivalent, since the city's denial is clearly critiqued, and not subversive or tragic, since Kael's arc resolves in self-acceptance rather than failure or ironic undercutting."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily sensation and figurative language rather than named feelings. Kael's hunger is rendered as ribs that 'had become a xylophone' and a sense of being 'negotiated with' like a war. Luper's distress shows as a 'half-beat hesitation' in speech and a slowing escapement that 'almost like a heartbeat.' Kael's resolution is felt as something 'lean and true as bone, sharp as the cold.' Explicit emotion labels are rare (Kael's 'I know' and the one-word 'Vulnerability. Need.' are the closest), and behavioral cues such as Luper's paused hands appear but are secondary to the embodied imagery. Ambiguity and suppression are present in the clock-folk's polite expressions, but they are not the story's consistent mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

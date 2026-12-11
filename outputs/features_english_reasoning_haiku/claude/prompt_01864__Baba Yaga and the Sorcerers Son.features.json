@@ -1,0 +1,67 @@
+{
+  "story_title": "Baba Yaga and the Sorcerer's Son",
+  "prompt_id": 1864,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial throughout, especially in the Johann and Baba Yaga exchanges at the table and the question-and-answer passage. However, long stretches of narration carry the story without speech: the opening description of the cracked sky and stuck house, the walk through the Underearth with its ice library and upward river, and the emergence into the birch wood. Speech is neither rare nor dominant, so the balance sits in the middle of the scale rather than at either extreme."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person throughout and never speaks to a 'you' who is the reader or audience. Every second-person address ('Stupid legs,' 'Hold this,' 'Johann') is spoken by Baba Yaga to Johann inside the fiction, and the house's refrain is a folk incantation, not a message to readers. The story's own 'Once upon a time' style is never invoked, so no narrator-to-reader or character-to-audience address appears. The 'yes' and 'direct address present' options don't apply. The format rules call for a binary yes/no, but the allowed values here are three-way, so I used the listed value that fits."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits only a few locales: the birch wood above, the Underearth below, and Baba Yaga's house, which moves between them as a mobile space. The grandmother's valley and the father's study are only referenced, not visited. The Underearth shows many strange sights (ice library, upward river, lone doors), but these are glimpses within a single region rather than distinct locales, so the count stays in the two-to-four range rather than 'many within one region.'"
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story is built on a single folkloric source: Baba Yaga, the house on chicken legs, and the traditional 'Little house, little house, turn your back to the forest' formula recur throughout and shape the plot. The text also makes meta-allusions to 'the stories' and 'what you do with boys who come to my house,' and it borrows a folk-tale logic of trials, bargains, and eating. The allusions are frequent and structurally central, but they draw mostly on one tradition rather than a dense web of myths, histories, brands, and artifacts, so the texture stops short of the 'very dense' level 5."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is the stuck house's escape with Johann and Baba Yaga. Secondary threads, such as Johann's father and the failed door experiment, the grandmother's valley, and Baba Yaga's stubborn inability to command the house, are real but minor. They support the central escape without forming multiple interwoven arcs or an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Baba Yaga, the central figure, is impatient, threatening, and has a real flaw: she forgets to listen to the house she knows best. She also shows dry warmth, helps Johann, and is ultimately redeemed through a moment of insight. The narrative never settles on pure heroism or condemnation, keeping her 'at the edge of categories' and 'neither' fully good nor bad. This makes the stance morally mixed rather than critical of a fatal flaw, affirmative, or subversively antiheroic."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves mostly in straight chronological order: the fall, the conversation, the night negotiation, the walk, and the return to the birch wood. Its temporal disruptions are mild. Time is elastic in the Underearth ('three days. Or three centuries'; 'hours or years'), and there are brief retrospective glances ('Longer ago than I remember'), but the narration never makes sharp, disorienting leaps. The scale therefore sits at the low-disruption end, above the minimum because of the deliberately blurred durations."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensation and figurative comparison rather than naming. Baba Yaga's shifts are rendered as a 'held breath' and 'like the moment before a door opens,' and Johann's grief is 'the particular grief of almost.' The thread 'hums faintly against his palm, the way a cat hums.' Explicit labels do appear ('relief,' 'grateful,' 'satisfied'), but they are sparse next to the sensory and metaphorical rendering. Behavior-only conveyance is also present but secondary, and the emotional states are not consistently ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ಮ್ಯಾಗಿ ಮೆರಿವೆದರ್‌ನ ಶ್ರೀಮಂತ ಅನುಭವ",
+  "prompt_id": 1081,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted exchanges occur throughout, especially in the scenes with Mme Floquet, Serge, and the Baron, but long passages of description, backstory, and interior monologue (the opening taxi ride, the garden description, the closing reflection) make up a substantial share of the text. Dialogue is neither dominant nor rare, so the balanced option fits better than the frequent-dialogue option."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a few distinct places: the Magnumont estate in Chantilly (the main setting for most of the story), Paris (the taxi arrival, Maggie's apartment, and the closing ride), and Nashville (recalled through memory and family life). The Amsterdam shop, Lourve, and other references are only mentioned in passing. Three locales fit within the two-to-four range, and the story never spreads across multiple regions or worlds."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never addresses the reader as 'you' or 'dear reader.' The only second-person address is within the story: the invitation's handwritten note ('Do come, darling') and characters' dialogue with one another. These are addressed to Maggie or other characters, not to the audience, so the story fits 'no direct address' rather than 'direct address present.'"
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is Maggie's struggle to find her voice in French. Secondary threads, including Madame Floquet's gatekeeping, Serge's encounter on the steps, Mrs Preston's presence, the Baron's welcome, and the mother and home memories, are real but subordinate. They serve the central arc rather than forming multiple interwoven ensemble arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative sympathizes with Maggie throughout and frames her arc as growth: she moves from paralysed insecurity to self-acceptance, asserts her 'Nashville French' and her mother's necklace, and earns Madame Floquet's grudging respect. The ending presents her as triumphant rather than tragically flawed, mocking, or morally compromised."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensations and figurative language. Maggie's anxiety appears as a stomach 'tightness' that grows and then lifts, shame reddens her cheeks, and her blocked speech is described as 'an invisible hand' pushing the words back. Her detachment is rendered through the metaphor of a fish swimming in water while being elsewhere, and her sense of home becomes a 'root' or 'ground'. Explicit labels such as 'fear' or 'shame' appear only occasionally and do not dominate, and the story is not ambiguous or suppressed in its emotional presentation."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told almost entirely in chronological order, moving through the afternoon and evening of one event. Disruptions are minor and smooth: brief memory flashbacks to Nashville Sundays, Claude's phone call, and the university years, which are woven into the present scene without breaking its flow. The only sharp break is the final 'Epilogue' set three months later, which is clearly marked as a separate section and does not scramble the main timeline. Jumps are infrequent and gentle, so the score sits at the low-disruption end of the scale."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story repeatedly invokes real institutions, brands, and places: Vanderbilt University, the Sorbonne, Van Cleef & Arpels and Arpels jewelry, the Tate, the Louvre (Mª Deuce at the Louvre), Nashville's country music identity, Amsterdam, Bali, and Cannes. The jewelry-house allusions are central to Maggie's dissertation and to the thematic argument about cultural memory and social language, so the allusions shape the passage rather than merely decorating it. The texture is not extremely dense or reliant on external references for its meaning, which keeps it below the top value of 5."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

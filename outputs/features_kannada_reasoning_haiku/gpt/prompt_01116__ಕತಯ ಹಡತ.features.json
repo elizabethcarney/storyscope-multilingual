@@ -1,0 +1,67 @@
+{
+  "story_title": "ಕೋತಿಯ ಹೆಂಡತಿ",
+  "prompt_id": 1116,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "Near the end the narrator steps forward and addresses the reader as 'you' (ನಿಮಗೆ): 'ಆದರೆ ನಾನು ನಿಮಗೆ ತಿಳಿಸಬಹುದಾದದ್ದು ಇದು' ('But what I can tell you is this'). This is an explicit narrator-to-reader address rather than a second-person address to Ann, Jack, or the ape, so the binary feature is 'yes'."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story centers on a small set of distinct physical locales: the gale tower on Skull Island, the museum room, and the sideshow tent, with the New York streets, a rail-side town, and a library as secondary sites. The narrative explicitly frames these as 'three rooms' that recur and blur. That is more than a single location but well short of many regions or multiple worlds, so 'two to four locales' fits best."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Most of the text is interior reflection, description, and summarized memory, with frequent passages of narrative exposition. Quoted speech appears in bursts: the opening 'Ann.', the exchanges with Jack in the museum and the library, the tambu barker and the carnival crowd, and the curator's conversation near the end. These scenes are real but short and scattered, so dialogue is present yet clearly subordinate to narration. It is not balanced with narration and does not dominate."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story is a reworking of the King Kong narrative and repeatedly invokes its external source. It uses the names Skull Island, Kong, Ann Darrow and Jack Driscoll, along with New York, airplanes, the 'Eighth Wonder' poster and tabloid headlines, and the museum and sideshow settings of the 1933 film. These references frame the plot and the protagonist's identity, so they shape the passage. The text stays readable without outside knowledge, so it does not reach the 'very dense' level of 5."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized around one central thread: Ann's fragmented memory and her shifting identity across the three 'rooms' (the Skull Island tower, the museum, the carnival). Secondary threads, namely Jack's decline and disappearance, the Kong-captivity storyline, and the archivist's file, support that thread without forming several independent, interwoven arcs or an ensemble. That makes one or two minor subplots the closest fit, rather than multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither glorifies nor condemns Ann. It sympathetically renders her exploitation and trauma (the carnival, the museum, the labels), yet repeatedly calls her choices into question: she asks whether she truly wanted to flee, admits to having 'betrayed' Kong, and is told that she 'chose' to leave. Her survival and self-definition are presented as morally complicated, with both victimhood and complicity held together, so the stance is ambivalent rather than heroic, tragic-flawed, or antiheroic."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The story repeatedly and sharply breaks chronological flow. It moves between the gale tower, the museum, and the carnival, and each space is presented as one of several competing 'versions' with no fixed order. Flashbacks, prolepses (such as 'a thousand times later'), and the alternate-timeline framing ('ಆವೃತ್ತಿ') disrupt sequence throughout. The narrator also questions which events came first, and the ending refuses to settle the timeline. This is the maximum level of disruption."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensation and metaphor: Ann's hands tremble, she holds her breath, her chest tightens, the glass turns warm, tears don't come, and her voice is likened to broken glass. Ann's grief, fear, and betrayal are rendered physically and figuratively rather than through a steady stream of labels. Explicit labels appear occasionally (e.g., 'ದ್ರೋಹದ ನೋವು', 'ಭೀತಿ'), and emotional states are often ambiguous, but the dominant mode is embodied imagery, not explicit naming, action-only description, or consistent suppression."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

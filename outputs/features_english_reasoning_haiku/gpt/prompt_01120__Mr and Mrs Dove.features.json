@@ -1,0 +1,67 @@
+{
+  "story_title": "Mr. and Mrs. Dove",
+  "prompt_id": 1120,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial in the central vicarage scene, with rapid exchanges between Reginald and Anne. However, the opening, the lunch at Clara's, the station scene, and especially the long epilogue are dominated by narration, free indirect interiority, and summary. Dialogue is neither rare nor dominant, so the balanced option fits best, rather than option 2 (rare), option 4 (frequent dialogue linked by narration), or option 5 (dialogue-driven)."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is told in close third person past tense and never speaks to a reader or audience as 'you' or 'dear reader.' The 'you' forms appear only in dialogue between Reginald and Anne, such as 'You are abroad indecently early,' so they address a character, not the reader. Generalizing statements like 'Human beings are nowhere more superstitious...' are authorial commentary, not direct address. The story also contains no explicit metafictional frame, so direct address to the reader is absent."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The core action unfolds across several English locales: the lane, the vicarage garden with its dove cote, the common, Clara's house, and the station. The epilogue then moves the narrative across the Atlantic to Rio, Buenos Aires, and the Río de la Plata, and Reginald's adult life is set there. Because the story meaningfully spans England and South America, not just varied sites within one region, 'multi_regional_or_international' fits better than 'many_within_one_region', even though the English village is the dominant setting."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Reginald's proposal to Anne. Secondary threads exist: his failed careers and emigration to Buenos Aires, his sister Clara's household, and the epilogue sketching Anne's later life and Reginald's years abroad. These are real but subordinate and do not interweave into a multi-arc ensemble. The doves function mainly as a symbolic motif rather than a separate arc, so the count falls in the one-or-two minor range rather than multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator both sympathizes with and gently critiques Reginald. He is sincere and devoted, and the closing passage honors the durability of his love. But the text also shows his self-abasement, his 'weak self-respect,' his tendency to 'make of her a climate, a theology, a daily ache,' and his pressuring of Anne on her departure day, which she calls ungenerous. Anne's judgment that he loves in a way that 'asks to make destiny of a person' is treated as accurate. Because the stance neither condemns him as a tragic flaw-driven figure nor affirms him as heroic, the evaluation is mixed."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains only a handful of explicit allusions: place names with cultural weight (Bath, Buenos Aires, Río de la Plata), the 'sentimental novels' reference, and faint echoes such as 'like saints' and 'serene as an empress.' Its dove imagery and 'altar' and 'candles' language carry biblical and religious resonance, but these are implied rather than explicit, and no myth, historical event, or named literary text is invoked. The texture is mostly native to the story's own symbolism. That is more than none, but not the several or frequent allusions that would fit a higher value."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly rendered through bodily sensation and figurative language rather than labels or bare action. Reginald's feelings appear as a flush climbing his throat, knuckles whitening, nicking himself while shaving, and his heart giving 'its old foolish leap.' Anne's laughter is 'like water tipping from a glass.' Love is 'a climate, a theology, a daily ache,' and Reginald's rejection lands 'with the cold precision of a knife.' The story does use some explicit labels ('the relief was shameful and immense,' 'Hope... leapt in him'), and behavioral cues are frequent, but the dominant mode is embodied imagery and metaphor. Ambiguity is present but not the consistent mode."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main action unfolds in a largely chronological sequence, from the dawn of Reginald's last day through the vicarage visit, the luncheon, and the station departure. Disruptions are few but noticeable: brief flashbacks to his father's funeral, Anne's return from Bath, and the poem three years earlier; a prolepsis at the station ('For years afterward'); and a substantial closing coda that jumps years ahead to his letters, his life in Buenos Aires, and Anne's later life. These jumps are sharp in the coda but infrequent, so the score sits at a moderate level rather than a highly fragmented one."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

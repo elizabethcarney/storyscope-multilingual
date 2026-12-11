@@ -1,0 +1,96 @@
+{
+  "story_title": "甜蜜丝线",
+  "prompt_id": 1054,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial direct dialogue throughout, especially in exchanges between the two protagonists and with villagers, but it is still clearly interwoven with descriptive narration and exposition. Dialogue is frequent and drives many scenes, though it does not fully dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt asks for a short story about these characters and events, but it does not specify how much dialogue versus narration to use. A dialogue-heavy or narration-heavy execution would be the writer's stylistic choice."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and world-internal. It uses a few named elements like 'magic silk threads' and 'bee language,' but there are no clear external-text, mythological, historical, brand, or cultural allusions shaping the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt names original characters and a village setting, but it does not require any external allusions to myths, history, brands, or other texts. The lack of allusions comes from the writer's choice to keep the story self-contained."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly takes place in a small set of connected places: the mountain road, the village of Scortt, the inn/客栈, the village square and side alley, and the nearby farmland/edge of village. These are distinct locales, but all within one region and not many enough to count as 'many' or multi-regional.",
+      "prompt_driven": true,
+      "prompt_basis": "他们来到一个看似宁静的村庄，像斯科特一样。",
+      "prompt_reasoning": "True: the prompt requires the story to center on the characters' arrival at a village and the investigation of the strange blight there, which naturally constrains the story to a small number of related places. That supports a story inhabiting only a few locales."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is primarily a single investigation and repair arc centered on the purple flowers and the villagers' conflict. The only secondary arc is the backstory of the old man and his daughter, which explains the antagonist's motive; it supports the main plot rather than functioning as an independent subplot.",
+      "prompt_driven": true,
+      "prompt_basis": "请展开他们独特而互补的才能如何受到考验；他们如何设法查明这种怪异灾祸的源头——一种蔓延的魔法“瘟疫”——并恢复和谐，同时他们彼此之间的友谊也在他们试图击败的魔法之下受到考验。",
+      "prompt_reasoning": "True: the prompt explicitly supplies the main plot and only one clearly secondary backstory element, namely the origin of the magical plague and the villagers' trouble, plus the requirement to explain the source. That makes a single main arc with at most a minor supporting subplot likely."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The story ultimately frames the protagonist duo as compassionate problem-solvers who restore balance, help a harmed community, and learn to trust each other more. Although there is a brief moment of vulnerability and conflict, the overall stance toward the central protagonist is affirming and heroic.",
+      "prompt_driven": true,
+      "prompt_basis": "请展开他们独特而互补的才能如何受到考验；他们如何设法查明这种怪异灾祸的源头——一种蔓延的魔法“瘟疫”——并恢复和谐，同时他们彼此之间的友谊也在他们试图击败的魔法之下受到考验。",
+      "prompt_reasoning": "True: the prompt frames the protagonists as problem-solvers who restore harmony, and asks for their efforts to defeat the magical plague. That strongly points toward an ultimately affirmative, heroic treatment of them."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly linear and chronological, but it includes a few brief temporal shifts: a morning-to-afternoon progression, a flashback to the girl's past and the father's history, and a short ellipsis over the two-hour cleansing process. These jumps disrupt the flow somewhat, but not frequently or sharply enough to be a high score.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt does not require any flashbacks, time skips, or specific temporal structure. A mostly linear story with a few temporal shifts is a later compositional choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often described through bodily feelings and metaphorical language, such as a 'needle' or 'thorn' in the chest, 'burning' irritation, a '锥子' turning into a physical sensation, and warmth/layered imagery for relief. Direct emotion labels appear, but the dominant mode is sensory-metaphoric.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt requires emotional conflict and friendship under strain, but it does not specify that emotions must be conveyed through bodily sensations or metaphor rather than explicit labels or actions. That mode is a stylistic choice."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration and characters speak to each other, but they never directly address the reader or audience as 'you' in a reader-facing way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt does not ask for second-person narration or direct address to the reader. Whether the story breaks the fourth wall is entirely up to the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "金手套",
+  "prompt_id": 1233,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story's allusions are few and minor. It names IKEA (宜家) once, in passing, as the style of the crib's instructions, and mentions Instagram once. It refers to the real Golden Gloves tournament (金手套系列) as a setting, and the boxing idiom 'glass jaw' appears in the title. Real places (Cleveland, St. Louis, the Bronx) serve as setting rather than allusion. Mythic, literary, or historical allusions are absent, and the story's texture relies on its own invented world rather than external references. This fits 'one or two minor allusions' better than 'several allusions' or a dense allusive texture."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in short, scattered exchanges (Anne Marie's remarks about the baby's name and the bag, the coach's 'magnetic' line, the doctor's brief lines, the final exchange with the narrator), but these make up a small share of the text. Most paragraphs are first-person interior reflection, memory, and description, so dialogue is present but not frequent or dominant. The balanced-mix option overstates how much of the story is spoken."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and never addresses an audience as such. Its generic second-person uses ('你的眼睛', '你躺在那里') describe boxing and parenthood in general and are not direct appeals to a reader. The only direct address is dialogue between characters (Annemarie and the narrator). The schema lists three options ('no direct address', 'yes', 'direct address present') but the binary format rule requires 'yes' or 'no'. I followed the format rule, and 'no' corresponds to the 'no direct address' option."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The present-tense action is confined to two main physical settings: the couple's home kitchen and apartment, and the hospital (car ride, delivery room, hallway, and window overlooking the parking lot). The Cleveland arena is a significant past location but is recalled rather than inhabited. Other places, such as the Bronx gym, St. Louis gym, and the neurologist's office, are only mentioned. This keeps the meaningful locales within the two-to-four range rather than making the story a many-locale or multi-regional one."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are most often rendered through bodily sensation and metaphor rather than labels or action alone. Fear is shown as 'a block of ice on the chest' that melts and seeps between the ribs. Grief and tension appear as a stone cracking in the throat, a tremor in the right index finger, and the 'glass jaw' figure that frames his vulnerability. Anne-Marie's pain is conveyed through her breathing, her gripping hand, and the image of a cloth pulled taut from its center. Explicit labels such as '我怕' and '恐慌' do appear, but they are less frequent than the physical imagery. Behavior alone (the dishwashing, the window scene) and deliberate ambiguity or suppression are secondary, although the narrator does suppress tears for a while before letting them fall."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is built around one thread: the narrator's post-injury life and his fear as his child is born. The secondary material (the mother's absence, the later life of Rowland Bush II, the wife's nursing perspective) appears only in brief memories and reflections. None of it develops into an independent arc that interweaves with the main plot, so it does not meet the bar for even minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathizes with the protagonist without presenting him as heroic. He is haunted by brain damage, fixated on his opponent, and still anxious at the end, and he ends by admitting the crack in him will not heal. His growth is partial: the shaking stops and he weeps at the birth, but the text refuses to resolve his fear or grant him a triumphant closure. It is neither an affirmation of his strength nor a condemnation of a fatal flaw, so the stance is mixed."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story alternates between a present-tense delivery night and recurring analepses: the 2011 Cleveland fight (section two), the five-years-later life (section three), Roland Bush's later career (section five), and the mother's memory (section nine). These jumps are frequent, roughly every other section, but each is clearly signaled and the present-day timeline advances in linear order from the 3:20 a.m. opening through the morning after the birth. The disruption is real but moderate, so it sits at the midpoint rather than at the high end of the scale."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

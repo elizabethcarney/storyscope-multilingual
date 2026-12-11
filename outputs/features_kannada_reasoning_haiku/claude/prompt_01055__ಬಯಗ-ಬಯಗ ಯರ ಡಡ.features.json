@@ -1,0 +1,67 @@
+{
+  "story_title": "ಬ್ಯಾಂಗ್-ಬ್ಯಾಂಗ್ ಯೂರ್ ಡೆಡ್",
+  "prompt_id": 1055,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted speech is substantial, especially Sybil's long monologues in the middle parts and the back-and-forth among the four friends. However, large stretches are narration: the film-reel descriptions, the opening frame, and the closing sections (the bedtime reflection, the morning scene, and the light-leak epilogue) are mostly description with little or no quoted speech. Dialogue is neither rare nor dominant, so the balanced option fits better than the frequent-dialogue option."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits about two to four places: the present-day Mumbai apartment in Bandra, the St. Thomas Club and its surrounding Anglo-Indian town near Mysore (the past world of the films, wedding, and marriage), and the mela visit. Australia, where Dejire and Barry later live, is only reported in summary and never inhabited, so it does not raise the count to multi-regional. The spread is across two regions of India, but the locales are few and clearly delineated."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person throughout and never uses second-person address to the reader. Sybil's 'ನಿಮಗೆ' (to you) lines are spoken to her friends inside the scene, not to the reader. The closing author's note describes the story in the third person and uses only inclusive 'ನಮ್ಮ' (our), which is not direct address. No 'you' is aimed at the reader or audience as such, so the value is 'no' rather than 'yes'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main arc is Sybil's reckoning with her past, told through the film reel. Secondary threads exist but are limited: Degire's marriage and abuse, which is the core of the backstory rather than an independent arc; Preeti's and Lucy's reactions, which stay as chorus; Anita's film-recovery thread; and Megha's music-lesson coda. None of these is a substantive, independently developed ensemble arc, so 'one or two minor subplots' fits better than 'multiple interwoven subplots'."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Sybil is neither affirmed as heroic nor cast as a simple villain. The story is explicit about her complicity: she chose her own protection over Degire's, accepted euphemisms like 'she fell', and let the 'first mistake' stand. Yet the ending offers partial redemption and understanding, with her admitting her guilt, seeking a wider reckoning, and reaching a tentative peace. Her moral standing is mixed: culpable, self-aware, and still sympathetic."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit cultural references: Mysore, the Keladi Mela, Hindi cinema and its stars, Santa Claus, the 'Domestic Violence' term, and the 'Light leak' photographic term. However, these mostly serve as period and setting texture rather than dense allusive layering, and the story does not rely on external texts or myths to carry its meaning. That fits 'several allusions but not dominant' better than 'frequent' or 'very dense'."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story repeatedly interrupts its present-day frame (a single Sunday afternoon into evening, then the next morning) with film-reel flashbacks from 1969, 1971, 1973, 1974, and 1976. Some of these, such as the unlabeled reel of Dejire on Sybil's veranda and the 1983 letters, are sharply embedded in the present-tense talk. The jumps are frequent and often abrupt, and Sybil's memories fold into the reels. However, the present-day scenes stay in chronological order, and each reel is introduced by the viewing, so the disruption is organized rather than chaotic, which keeps it below the maximum."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensation and metaphor, not labels. Sybil's feelings appear as warmth spreading to her fingertips, eyes becoming wet, and a hand gripping a chair until the knuckles whiten. Her inner life is rendered through images such as the glass wall on her forehead, the paperweight, the well whose contents are feared, the rainwater trapped in a pit, and the light leak at the frame's edge. Behavioral cues (holding the teacup in both hands, standing and sitting again) are frequent but usually serve as carriers of feeling rather than standing alone. Explicit labels such as 'hedhike' or 'apharadha prajne' appear only rarely, and suppression is a theme but is more often expressed through the body and imagery than kept consistently ambiguous."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

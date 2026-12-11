@@ -1,0 +1,67 @@
+{
+  "story_title": "《比安卡的双手》",
+  "prompt_id": 1102,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in third person about Lan En and never turns to a 'you' or 'dear reader' addressed to the audience. The second-person 你 appears only in dialogue between characters: Lan En to the old woman, the mother's warnings to Lan En, and Bianca's 别看 ('don't look') to Lan En. These are character-to-character exchanges, not direct address of the reader. The narration's asides ('不是幻觉，也不是比喻', '是的，爬行。') are assertive but do not address the reader as such."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story contains a steady but sparse set of short quoted exchanges, such as Bianca's '这些', the mother's lines about the house and the hands, and the final exchange at the ritual. Most of the text is narration and description of the hands, the house, and Lan's interior states. Dialogue is clearly present but far from frequent, so it fits 'rare but present' better than 'almost no dialogue', which would require far fewer quoted lines, or 'balanced mix', which would require substantially more speech."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story moves between a few distinct, named places: the village grocery store where Lan works and first meets Bianca, and the isolated old house on the mountain where most of the action unfolds (kitchen, attic room, hallway with the mirror, woodshed, well). The village and the mountain house are contrasted, but the narrative never leaves this small local cluster and has no multi-regional or otherworldly settings. Because the store and the house are clearly separate and both matter, it is more than a single location, but it stays within a few locales rather than many or across regions."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains no named external texts, myths, historical events, brands, or identifiable cultural works. Its cultural touches are generic and mostly embedded in imagery: 古代祭器 (ancient ritual vessels), the 冬至 (winter solstice) setting, and the folk ritual of tying wrists with red thread and using a silver scissors. These are minor, atmospheric references rather than allusions that shape the passage, so the density sits at the low end, above none only because of these few cultural markers."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line follows Lan's entanglement with the hands, the possession ritual, and his surrender. Secondary threads are present but slight: Bianca's life after losing her hands (learning to live with her stumps, her 'late self'), the mother's family history and the village's rumors about the household. These are brief and serve the central arc rather than forming multiple interwoven arcs or an ensemble, so 'one_or_two_minor_subplots' fits better than 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "Lan's defining flaw is a compulsive fixation on the hands, which leads him to court his own dispossession: he deliberately wounds himself, envies Bianca, and welcomes the possession. The narrative does not celebrate this. It frames his 'sublime' surrender as a loss of selfhood, with his will gradually ceded and his own desires replaced by the hands' needs. The ending, in which he is consumed while feeling 'calm', presents his tragic weakness as the cause of his fate. The text is critical of him rather than heroic, subversive, or morally balanced."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told almost entirely in chronological order, moving from the first sighting to the move-in, the night incident, the ritual, and the coda. Disruptions are few and mild: a brief dream that foreshadows the ending, a backstory paragraph about the village and the family, and a short forward summary ('数日后', 'the later life of Bianca'). These shifts are smooth and do not break the straightforward flow, so the score is low but not the minimum."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensation and figurative language rather than labels. Lan's attraction is rendered as cold sensation spreading through his skin, his pain as 'white fire' bursting open, his anticipation as a heart beating like a drum, and his unease as a cold coin sinking into a well. Bodily sensations and metaphors recur throughout. Explicit labels appear only occasionally (e.g., 'he felt a sudden shame'), and behavioral cues are present but secondary. The emotional states are not consistently ambiguous or suppressed, since they are rendered vividly."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

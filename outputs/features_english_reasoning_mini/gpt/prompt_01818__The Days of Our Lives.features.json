@@ -1,0 +1,67 @@
+{
+  "story_title": "The Days of Our Lives",
+  "prompt_id": 1818,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated rather than spoken. Direct dialogue appears throughout, but it is intermittent and brief compared with the long stretches of first-person reflection, description, and retrospective analysis."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is retrospective and reflective, but it never directly addresses the reader or audience with second-person address such as 'you' in a direct, invocative way."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story centers on the narrator and Lois, but it also weaves in several substantial secondary arcs: The Movement’s rituals and hierarchy, the boy in the cellar, the child in the white room, Mrs. Haskell’s disappearance, and the narrator’s recurring memory failures and notes. These are not mere side scenes; they interlock with and deepen the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not end by fully affirming or condemning the protagonist. The narrator is clearly complicit in Lois’s cruelty, yet is also victimized and psychologically dominated. The final stance is morally mixed: he is both harmed and implicated, with no clean heroic or antiheroic resolution."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of physical places: the grocery store, the protagonist’s house (including kitchen, cellar, and back room), and briefly the station concourse/yard. These are distinct locales but not a large regional or international range."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few external-reference-like elements, such as The Movement, a church, a convent school, and a Victorian novel, but these are mostly generic or internal to the story-world rather than dense allusions to outside texts, myths, history, or brands. The prose relies far more on original imagery and recurring motifs than on explicit allusive texture."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly disrupts chronological flow with abrupt jumps across years, memory gaps, nested recollections, and uncertain reconstructions (e.g., 'three weeks or three months,' 'for three days after,' later flashbacks, and disputed versions of events). These shifts are frequent, sharp, and central to the story’s structure rather than occasional or mild."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are usually shown through actions, posture, tone shifts, and bodily reactions (e.g., smiling, trembling, slamming, silence, breathing, violence), rather than direct emotion labels. Explicit emotion words appear occasionally, but they are not the dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

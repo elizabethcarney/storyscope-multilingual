@@ -1,0 +1,96 @@
+{
+  "story_title": "战士",
+  "prompt_id": 1083,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and does not directly address the reader or audience with second-person address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the story should be a short story about Ava and Mike in a military aftermath setting, but it does not require or suggest breaking the fourth wall. A no-direct-address narration is therefore a writer choice rather than something directly supplied by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and does not rely on overt references to external texts, myths, historical events, brands, or cultural artifacts. It uses military setting details and procedural language, but these function as scene realism rather than explicit allusion.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a realistic, trauma-focused military short story and mentions specific settings like the shower and sleeping quarters, but it does not ask for mythic, historical, literary, or other external allusions. A low allusion density is not directly determined by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on Ava's aftermath of the explosion and her emotional connection with Mike. Aside from the main trauma-and-recovery arc, there is only a slight secondary thread about the other injured soldiers and the pending official report, not multiple interwoven subplot lines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on one main arc: Ava surviving an IED attack and seeking physical and emotional connection with Mike amid trauma. It does not explicitly require any subplots, though the setting makes minor side threads possible. So the presence of one or two minor subplots is not directly mandated."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats Ava sympathetically and affirmatively. Although she is traumatized and vulnerable, the story frames her endurance, honesty, and ability to reconnect with another person as meaningful rather than morally compromised or tragic.",
+      "prompt_driven": true,
+      "prompt_basis": "讲述阿娃中尉在一场简易爆炸装置袭击中侥幸生还、其装甲车辆被焚毁后，急切地寻求与迈克上尉之间一种绝望的、身体与情感上的连接。叙事应深入描写战斗创伤的赤裸余波，探讨军营淋浴间和睡眠舱室中的那种严峻亲密，如何在死亡与毁灭无处不在的阴影之下，成为对生命与感受的一种深刻肯定。",
+      "prompt_reasoning": "The prompt frames Ava sympathetically, focusing on her survival, trauma, and desperate need for human connection, and it invites an affirming treatment of life and feeling under death's shadow. That makes an affirmative stance toward the protagonist strongly prompt-driven."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains several substantial dialogue exchanges between Ava and Mike, but they are interwoven with extensive narration, interior reflection, and descriptive passages. Dialogue is frequent, yet narrative exposition still clearly dominates enough to prevent it from being dialogue-led.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not explicitly ask for dialogue, but the required focus on Ava and Mike's desperate bodily and emotional connection, plus the intimate camp settings, makes substantial dialogue quite likely. Still, the exact dialogue-to-narration balance is a stylistic choice not directly specified by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully moves through a handful of distinct physical places: the blast site/roadside, the camp medical station, the shower facility, and the sleeping quarters. These are more than one but clearly not many or region-spanning.",
+      "prompt_driven": true,
+      "prompt_basis": "军营淋浴间和睡眠舱室",
+      "prompt_reasoning": "The prompt explicitly names several locales that the story should inhabit: the aftermath of the IED attack, the barracks shower area, and the sleeping quarters. That supports a small set of distinct locations, making this value directly prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly linear and bounded within a single post-explosion aftermath, but it includes several moderate temporal shifts: a flashback to 'two years ago, Zagan,' brief references to prior months/years of service, and movement from the explosion moment to later medical care, shower, night, and sleep. These jumps disrupt chronology somewhat, but not frequently or sharply enough for a high score.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story about the aftermath of a specific attack and the trauma that follows, which naturally implies some movement through immediate aftermath scenes, but it does not explicitly require flashbacks or temporal jumps. The moderate discontinuity is therefore only indirectly encouraged, not directly specified."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed mainly through bodily sensations, physical reactions, and metaphorical language (e.g., trembling, heartbeats, burning smell, 'white silence,' 'existence' as a physical feeling) rather than direct emotion labels.",
+      "prompt_driven": true,
+      "prompt_basis": "叙事应深入描写战斗创伤的赤裸余波，探讨军营淋浴间和睡眠舱室中的那种严峻亲密，如何在死亡与毁灭无处不在的阴影之下，成为对生命与感受的一种深刻肯定。",
+      "prompt_reasoning": "The prompt explicitly asks for deep depiction of combat trauma's bare aftermath and the stern intimacy of showers and sleeping quarters, which strongly invites emotions to be shown through bodily sensation, physical aftermath, and metaphor rather than simple labels. This emotional mode is strongly grounded in the prompt's wording."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

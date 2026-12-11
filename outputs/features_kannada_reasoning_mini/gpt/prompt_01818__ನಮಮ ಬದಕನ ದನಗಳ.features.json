@@ -1,0 +1,67 @@
+{
+  "story_title": "ನಮ್ಮ ಬದುಕಿನ ದಿನಗಳು",
+  "prompt_id": 1818,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated in retrospective prose with long descriptive and reflective passages. Direct quoted speech appears regularly but occupies a minority of the text, so dialogue is present but not frequent enough to be balanced or dominant."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is richly figurative and literary, but it does not rely on explicit references to external texts, myths, historical figures/events, brands, or recognizable cultural artifacts. Its imagery is internal to the story world, so allusive density is minimal."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is introspective and confessional, but it never directly addresses the reader or audience with second-person engagement."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly disrupts chronological flow through major flashbacks, fragmented recollection, missing time, and multiple competing versions of key events. It jumps across periods frequently and sharply, making the temporal sequence highly non-linear and unstable."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of distinct physical locales: the deteriorating house, the community bookstore basement where Lois is first encountered, and the surrounding town/streets/bus station used for attempted departures. These are more than one single location, but not many enough to count as a broad regional or international span."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by one central arc: the narrator's psychological and moral entanglement with Lois and the Movement. There are a few secondary threads—his failed attempts to leave, the missing dog, and his work collapse—but they function as supporting episodes rather than fully developed interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully condemns nor fully vindicates the protagonist. He becomes complicit in violence and silence, yet he is also manipulated, frightened, and gradually coerced. The ending leaves him morally compromised but not straightforwardly villainous or heroic."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotions mainly through bodily sensations, environmental metaphors, and physical details like the ticking watch, tightness, blood taste, nausea, shaking, and the house behaving like a body. Characters' feelings are rarely stated directly and are instead rendered through these sensory and metaphorical cues."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

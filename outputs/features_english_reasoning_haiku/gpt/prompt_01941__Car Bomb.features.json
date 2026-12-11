@@ -1,0 +1,67 @@
+{
+  "story_title": "Car Bomb",
+  "prompt_id": 1941,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story alternates between long narrative passages (the opening rain description, Nell's memories of past waits, and her interior reflections on love) and a long, rapid exchange of quoted dialogue in the car. The dialogue is dense and dominant in the middle section, but the opening and closing stretches are mostly narration. Neither narration nor dialogue clearly dominates across the whole text, so a balanced mix fits better than option 4, which would suggest dialogue is the main structure, or option 2, which would suggest dialogue is sparse."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close third person on Nell and never turns to the reader with an address such as 'you' or 'dear reader'. The second-person 'you' appears only in dialogue, where Nell and Alex address each other. Nothing in the text acknowledges a reader or audience as such, so the answer is 'no' rather than 'yes'. The feature's listed values ('no direct address', 'direct address present') do not match the binary yes/no format, so I followed the format rule."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a few faint allusions: 'biblical' (describing the rain), the 'trial I don't know I'm in' that echoes Kafka's legal-nightmare motif, and the Liffey and Ranelagh as local cultural references. None of these shapes the passage. Its texture comes from direct emotional realism, idiom, and interiority rather than external texts, myths, or artifacts. That places it at one or two minor allusions rather than several or a dense allusive texture."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly all of the present-tense action takes place in one parked hatchback in the office car park in Dublin. The office building is only seen from outside, and the restaurant in Ranelagh, Nell's kitchen, and the bed are recalled in memory rather than inhabited. The story ends with the pair driving away from the car park, so no second locale is meaningfully dramatised. A two-to-four locale reading would be defensible only if the brief flashbacks and the imagined home are counted as locales the story inhabits."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is a single, continuous car-park scene centred on one relationship conflict. Alex's job pressures, the boss, Maeve and the pitch are mentioned only as context for the lateness. None of them develops into a separate arc or interweaves with the main plot, so the narrative has no substantive subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Nell, the focal character, is treated with sympathy: her hurt, waiting and fear are rendered with empathy, and the narrative affirms her love. The text also shows her failings clearly. She is called 'cruel' by Alex, she 'goes for the throat', she 'weaponizes' Alex's vulnerabilities, and she acknowledges she is 'terrifying when I'm wrong'. Alex is likewise shown as both careless and sympathetic. The ending neither vindicates nor condemns Nell, presenting a mutual, unresolved moral picture, which fits ambivalence better than heroic, tragic or antiheroic framing."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story runs in an almost strictly linear sequence, anchored by dashboard clock times (22:07, 22:16, 22:31, 22:43) and the text messages sent at nine, half nine, and ten. Temporal disruption is limited to a few clearly signposted flashbacks: the morning request to be picked up ('Pick me up after? Alex had asked at seven that morning') and the brief list of earlier waits ('She remembered other waits'). These are short, introduced with explicit cues, and return cleanly to the present, so they do not meaningfully fracture chronological flow. This points to a low-to-mild level of disruption rather than none (1) or frequent, sharp jumps (3 or higher)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensation and figurative language: Nell's chest floods with heat, her knuckles pale on the steering wheel, her pulse pounds, and her anger is described as 'static in the air' and 'the match to dry tinder.' Alex's hurt shows as a 'dangerous nearness' to tears and a 'rain-damp' face. Explicit labels appear too ('I was so angry,' 'Alex's bewilderment'), but they are less frequent than the embodied descriptions. Behavioral cues such as the hand-slap on the window and the kiss are also common, but they usually come paired with a bodily or metaphorical rendering of feeling. The emotions are not suppressed or ambiguous; they are stated clearly, just through the body."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

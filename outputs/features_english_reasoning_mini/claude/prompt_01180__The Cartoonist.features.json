@@ -1,0 +1,67 @@
+{
+  "story_title": "The Cartoonist",
+  "prompt_id": 1180,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on one primary office, but also includes a few additional distinct locations that matter to the plot: Fried's glass-walled office, the break room, the corridor/bathroom area, and the city park where Allington is seen. These are more than one locale, but not many or multi-regional."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience; even the letter to 'Whoever Draws Blubby Next' is a character document within the story, not the story's narration speaking to the reader."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story is largely self-contained and does not rely on named myths, historical events, brands, or other external cultural references. It has almost no explicit allusions beyond the internally invented comic strip and publishing world."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial narration and description throughout, but also regular direct dialogue in many sections (office conversations with Clara and Fried, the letter, and key exchanges). Dialogue is important and recurring, yet it does not dominate the text."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has a clear main plot about Samuel Stein inheriting and continuing the Blubby strip, with only a small number of secondary arcs: his discovery of Allington's sketchbooks/letter and the brief workplace relationship with Clara. These support the main arc but do not form multiple independently developed subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative ultimately treats Stein neither as purely heroic nor as a flawed tragic figure. It validates his choice to continue the work while also questioning the strip's consuming demands and the ethics of production, leaving the stance toward him mixed and nuanced."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly linear and chronological, but it periodically interrupts the present with embedded retrospective material: Allington's sketchbooks, Clara's recollections, and the letter create clear backward-looking shifts. These jumps are meaningful but not frequent or sharply destabilizing enough to rate higher."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mostly through physical sensations and metaphoric atmosphere: cold office, shadowed eyes, fixed smile, a sound like contentment, and characters feeling weight, warmth, or depletion. Explicit feeling labels appear, but they are secondary to the embodied, sensory mode."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

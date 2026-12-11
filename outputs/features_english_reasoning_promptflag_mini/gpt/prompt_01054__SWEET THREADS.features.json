@@ -1,0 +1,96 @@
+{
+  "story_title": "SWEET THREADS",
+  "prompt_id": 1054,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience as 'you'; it remains third-person and dialogic between characters.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a third-person short story but does not specify direct address to the reader. So the absence of fourth-wall breaking is not forced by the prompt; it is a stylistic choice by the writer."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small cluster of connected places: the road into Scoter, the village green/inn area, the north meadow and orchard/ditch, and the beekeeper’s cottage/hive yard. These are distinct locales, but all within one village region rather than many separate regions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt fixes only one main setting, a village like Scoter, plus implied nearby places for the investigation. It suggests a compact local range, but it does not specifically require exactly two to four locales, so the precise scope is not directly prompt-determined."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial direct speech throughout, especially in conversations during arrival, investigation, conflict, and resolution, but it is still interwoven with extensive narration and description. Dialogue is frequent, though not dominant enough to make the text mostly quoted speech.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about the characters' arrival, investigation, and restoring harmony, but it does not require a particular amount of dialogue. The frequent dialogue is a writing choice, not an explicit prompt requirement."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has one central plot—the village-wide magical plague—and only a small number of secondary arcs, mainly the investigation into its source and the strain in Therbin and Olgrun's partnership. These support the main action rather than forming multiple independent subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore how their unique, complementary talents are tested as they work to uncover the source of the strange affliction—a spreading magical \"plague\"—and restore harmony, all while their own friendship is strained by the very magic they seek to defeat.",
+      "prompt_reasoning": "The prompt does require a central plot about uncovering and defeating a spreading magical plague, with the friendship strain as a supporting thread. That naturally suggests one main plot with at most a small secondary arc, so this feature is largely prompt-driven."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately presents Therbin and especially Olgrun as capable, principled rescuers who overcome conflict, restore the village, and act for the common good. Their flaws are temporary and corrected; the ending clearly affirms their heroism rather than treating them as morally mixed or tragic.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore how their unique, complementary talents are tested as they work to uncover the source of the strange affliction—a spreading magical \"plague\"—and restore harmony",
+      "prompt_reasoning": "The prompt frames Olgrun and Therbin as protagonists who uncover the source, restore harmony, and work together. That strongly points toward an ultimately affirming, heroic evaluation rather than a critical or subversive one."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is richly figurative and allusive in texture, but it does not rely on explicit references to external texts, myths, history, brands, or recognizable cultural artifacts. Any references are internal to the story world (e.g., local customs, maypole, vicar, baron Leth) rather than clear external allusions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, magical elements, and a village setting, but it does not ask for outside literary, mythic, historical, or brand allusions. A low allusion density is therefore not directly dictated by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological and scene-by-scene, but it does make a few noticeable jumps: from arrival to evening, then to morning, then to late afternoon, and briefly to later aftermath. These shifts are moderate and mostly support the investigation rather than sharply fragmenting the timeline.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt calls for a short story with a clear sequence of events: arrival, discovery of the flowers, investigation of the plague, and restoration of harmony. That implies mostly straightforward chronology, but not the exact degree of temporal jumping, so the assigned value is only loosely related to the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story conveys emotions mostly through what characters do, say, and how they react physically—snapped off laughter, tightened jaws, faltering smiles, pacing, temper flares, and calming gestures—rather than by explicitly naming feelings or relying mainly on metaphors.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt emphasizes conflict, strain, and restoration, but it does not require emotions to be shown mainly through action rather than explicit naming. This is a stylistic decision by the writer, not a direct consequence of the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

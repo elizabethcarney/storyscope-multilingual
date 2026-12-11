@@ -1,0 +1,67 @@
+{
+  "story_title": "挺身而出",
+  "prompt_id": 1832,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial, especially in sections three through seven (the exchanges with Benton, the Prices, and the Talbot brothers), but it is regularly interrupted by long stretches of narration. These include the opening flight, the description of the farm and the geraniums, Benton's backstory about the horse 'Huoyan', and extended interior monologue about Hurley's fear and resolve. Dialogue is neither rare nor dominant, so a balanced mix fits better than the frequent-dialogue or dialogue-dominant options."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a few distinct locales: the dusty main street of Kopton (the opening shooting), the open snowy plains Harley flees across, and the mud hut where most of the narrative unfolds. The hut is the primary setting, and the town and plains bracket it. Ireland, Ohio, Montana, Colorado, and Stoneville appear only as backstory or destinations, not as places the story actually occupies. That rules out the single-location option and the multi-regional option."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains only a few explicit allusions: two Chinese proverbs ('识时务者为俊杰', '好汉不吃眼前亏') and a faint nod to a Chinese idiom ('全尸'). It draws on Western frontier conventions, such as the feuding clan, the outlaw, and the frontier homestead, but these are genre setting rather than named external texts, myths, or historical references. The Irish, Ohio, Montana, and Colorado place names are geographic setting, not allusions. The texture is therefore not allusive enough to score 3 or higher, and the allusions present are minor rather than shaping the passage."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in close third person throughout, and no line speaks to the reader as 'you' or 'dear reader.' The second-person 'you' appears only in dialogue between characters (Bentón to Hersey, Hersey to Cole). The italicized closing aphorism ('手发抖，不代表怯懦……') is a generalized moral statement about Hersey, not an address to the audience. The feature's listed options do not include a plain 'no,' so 'no direct address' is the closest match to the binary rule."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is Harley's flight, his encounter with Ben, the Price couple's arrival, and his decision to return. Secondary material exists: Ben's backstory about the stolen horse 'Flame' and his son in Colorado, the Price couple's offer to testify, and Harley's father's history. These are substantive but subordinate, with no ensemble arcs. That fits one or two minor subplots rather than none or multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is sympathetic to Harley's arc from flight to resolve to return and face the law, and its closing line affirms his upright stance. It does not grant him full heroism, though. The opening states the shot 'was not out of courage,' Harley wavers between 'not intentional' and 'intentional,' and he admits he does not regret the shot. Killing Jack is never fully justified or condemned, so the stance is morally mixed rather than affirmative_heroic or critical."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily sensations and figurative images rather than labels or bare action. Hely's fear is a heart 'like a sparrow caught in a fist' and a trembling hand; his decision is 'a string that loosened'; grief is 'a stone pressed on the chest' and a 'thorn' that stays lodged. Benton's steadiness is rendered as eyes like 'pebbles in muddy water'. Explicit labels appear occasionally ('he was ashamed', 'his voice was hoarse'), and some emotion is shown through action alone, but the dominant mode is embodied imagery and metaphor, so the other three options are less common."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. Chapters advance in a clear sequence from the shooting, through the blizzard, the shelter, the arrival of the Pryces, the second pursuit, the standoff, and the dawn epilogue. The main disruptions are gentle. The opening line is a brief hook that points at the shooting before the narrative backs up to its causes, and the farm, father, and Montana-horse memories are embedded in present-tense scenes rather than cutting sharply away. The story never leaps across time in a way that seriously scrambles its order, so the disruption is occasional and mild rather than frequent or sharp."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

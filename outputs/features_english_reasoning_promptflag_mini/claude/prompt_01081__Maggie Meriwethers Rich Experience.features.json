@@ -1,0 +1,96 @@
+{
+  "story_title": "Maggie Meriwether's Rich Experience",
+  "prompt_id": 1081,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience as 'you' in a way that breaks the frame; any second-person usage is absent, and the prose remains externally narrated.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story about Maggie at a social gathering, but it does not ask for reader address or any fourth-wall breaking. A normal third-person or close third-person narration would be a writerly choice, not something dictated by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated prose with extended description and interior reflection, while direct dialogue appears regularly but occupies a smaller share of the text. Conversations are important, but narration clearly dominates overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the story’s subject, setting, and arc, but not how much dialogue it should contain. Whether the piece is mostly narration with some dialogue is a stylistic choice left to the writer."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: Magnamont estate/grounds (especially the garden), Maggie’s apartment in the Marais, the Institut Franco-Américain/kitchen, and brief references to Nashville. These are more than one or two, but the narrative remains centered on a limited cluster rather than many locales or multiple regions in a broad travel sense.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly fixes the main location as Magnamont, M. le Baron Karl von Bubnoff's estate in Chantilly, and it also implies possible references to Maggie as a young American from Nashville. However, it does not require multiple additional locales such as Paris or an apartment, so the specific count of two to four locales is not directly supplied by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several clear cultural and literary references—Flaubert, Proust, Faulkner, O'Connor, Welty, the Parthenon in Nashville, the Ryman Auditorium, the State Department, and French social/cultural markers—but these allusions support the scene rather than dominate it. The texture is intertextual, yet the story remains primarily original and character-centered rather than built around external references.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt calls for a story about an international high-society gathering, which may encourage cultural references, but it does not explicitly require allusions to particular authors, myths, or historical figures. Any specific density of allusion is a writerly choice beyond the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single character-centered social-psychological arc, with only a few light secondary threads: Serge's translation work, Mme Floquet's diplomatic background, and the Baron’s rationale for his gatherings. These interweave with the main plot but do not develop into major independent subplot lines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does specify one main arc for Maggie and mentions a few supporting figures like Serge, Mme Floquet, and Mrs. Preston, but it does not explicitly require any secondary subplot structure. The presence of one or two minor subplots is therefore an inferred storytelling choice rather than a direct prompt requirement."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately presents Maggie positively: her anxiety is real, but she grows, reconnects with her language, and finds belonging. The ending is affirming rather than tragic, critical, or antiheroic, and it frames her as someone who has successfully moved toward confidence and self-acceptance.",
+      "prompt_driven": true,
+      "prompt_basis": "her eventual triumph of finding her voice and cultural belonging",
+      "prompt_reasoning": "The prompt explicitly asks for Maggie's 'eventual triumph' and 'finding her voice and cultural belonging,' which strongly signals an affirming, positive treatment of the protagonist. The narrative stance toward her is therefore directly driven by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely linear and unfolds over one Sunday, with only limited temporal shifts: brief backstory insertions about Maggie's past, Céleste's invitation two weeks earlier, and a concluding next-morning call. These are present but do not strongly disrupt the main chronological flow, so the narrative jumps in time are occasional rather than frequent or sharply disorienting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives the basic story situation and implies a single Sunday gathering, which encourages a mostly linear chronology, but it does not specify how much backstory or time shifting should occur. The exact degree of discontinuity is therefore not directly mandated."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through bodily and metaphorical imagery—e.g., language locking in a room, fear as a physical reaction, gravel crunching, feeling the size of a walnut, and the room in her mind opening/closing—rather than direct labels or purely external actions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly emphasizes Maggie's homesickness, discomfort, and struggle to speak French, but it does not dictate the narrative method of expressing emotion through bodily sensations and metaphors. That mode of emotional presentation is a stylistic choice, not a direct prompt requirement."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

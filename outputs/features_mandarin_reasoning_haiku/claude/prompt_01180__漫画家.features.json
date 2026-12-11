@@ -1,0 +1,67 @@
+{
+  "story_title": "漫画家",
+  "prompt_id": 1180,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears in short, scattered exchanges, mainly in sections one, three, eight and eleven, where Stein, Friedrich and the editor speak in brief lines. Most of the text is interior reflection, descriptive passages, diary excerpts and sketch descriptions. Several sections (four, six, seven, nine, ten, twelve) contain no dialogue at all. Dialogue is therefore present but clearly subordinate to narration, which rules out the balanced and dialogue-frequent options."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains only a couple of explicit external references: Morandi and Rembrandt, both named once in Arlington's diary (the Morandi painting in the museum and the Rembrandt he meant to copy). Everything else is fictional (the Bubi comic, the newspapers, the magazine) or generic (instant coffee, a painting in a gallery, a newspaper poll). Without any dense or shaping allusive texture, one or two minor allusions fits better than several or frequent allusions."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly all of the story takes place in one office in the Morning Herald building. The corridor, the south-facing window, and the street below appear only briefly as glimpses. Other places, such as John's empty apartment, Stein's home, and Arlington's imagined cityscapes and seascapes, are mentioned or drawn but not inhabited by the narrative. The story therefore meaningfully occupies a single primary location rather than two to four distinct locales."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is third-person close throughout and never speaks to a reader or audience as such. The second-person 你 appears only in dialogue, where Fred addresses Stein (\"你看过往期漫画吗？\", \"你看第三行\"). The journal entries are private writing, and the closing lines are addressed to no one outside the fiction. The story's metafictional moves (the comic within the story, the cat drawings, the 'consumed' creator) operate inside the diegesis and never break frame to address the reader."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is centered on Stein's single arc of working on Bubi and his growing self-discovery. The secondary threads are Arrington's diary and disappearance, the reader survey about the eyes, the interview request, and Stein's negotiated schedule change. These are substantive enough to matter, but they are minor and mostly serve the main arc rather than forming multiple interwoven ensemble arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not celebrate Stein as a heroic figure, nor does it condemn him as a tragic flaw case. He avoids Arrington's fate by carving out time for his own art and drawing a real cat, but he keeps producing Bubi on schedule, and the ending explicitly says the line toward disappearance still exists and he may approach it. The evaluation stays open and balanced, so the stance is ambivalent rather than affirmative or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main narrative moves forward in a clear chronological sequence, marked by numbered sections that track weeks, months, and finally a June coda. The only real disruptions are the diary excerpts, which reach back four years and to earlier years of Arlington's career, along with a few brief recollections such as the sketchbook's earlier pages. These are embedded and clearly framed, so they do not seriously scramble the story's order. Dreams and the diary's fragmented final entries add some texture, but the overall flow stays straightforward, which places the story at the low-disruption end of the scale."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensation and figurative language: Stein's hands tremble, his right index and middle fingers bear pencil marks, a callus forms on his ring finger, and he feels himself sinking into the chair's hollow. Setting metaphors carry mood too, such as the radiator pipe as a 'creature breathing in the wall' and the chair as a small boat. Explicit labels such as '恐慌', '高兴', and '悲伤' appear only occasionally, so they are not the dominant mode. Behavioral cues (drawing, reading the diary) are frequent but usually carry emotion through the body or imagery, and the story is not consistently ambiguous, since its feelings are readable through these physical and metaphorical channels."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

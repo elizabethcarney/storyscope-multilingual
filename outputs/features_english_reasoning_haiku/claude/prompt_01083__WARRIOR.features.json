@@ -1,0 +1,67 @@
+{
+  "story_title": "WARRIOR",
+  "prompt_id": 1083,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close third person and never speaks to a reader or audience as such. The second-person 'you' appears only inside dialogue between characters ('You should be sleeping,' 'Thank you for coming to find me'), which is not addressed to the reader. The closing lines ('Outside, the desert was dark and vast and indifferent. Inside, two people breathed together...') are impersonal and keep the reader at a distance. The feature's value list offers 'no direct address' rather than a plain yes/no, so I used that label."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows one continuous thread: Ava's response to the blast, her night with Mike, and her resolve to keep working. Torres's daughter and the grandmother's chess game are memories that support Ava's emotional arc rather than independent storylines with their own development, so no substantive subplot interweaves with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative regards Ava with sympathy and respect. It presents her grief, fear, and need for connection as humane and admirable, and it ends with her affirming that she will 'do my job anyway.' It does not frame her as flawed in a way that is critiqued, nor as morally compromised or antiheroic. Her endurance is affirmed, though the story's focus is on emotional truth rather than heroic action."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story has almost no explicit allusions to external texts, myths, history, brands, or cultural artifacts. Its only referents are generic or unnamed: the 'miracle' the medics repeat, a 'cartoon' whose name Ava cannot recall, the MRAP and IED as military terms, and the grandmother's chess game. None of these functions as a literary or cultural allusion, and the story's imagery (the burning vehicle as 'a small, terrible sun') is original rather than borrowed. The passage relies on its own language rather than outside references, so 'no clear allusions' fits better than 'one or two minor allusions.'"
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears in several exchanges, but most of the text is interior reflection, sensory description, and scene-setting. Quoted lines are brief and often separated by long narrative passages, so narration clearly dominates. Dialogue is present but does not approach a balanced share, and it does not dominate."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story moves among a few distinct physical spaces: the southern road beside the irrigation canal (the blast site), the base's sleeping quarters and shared room, and the plywood shower building, with the surrounding desert as backdrop. The remembered homes (the mother's backyard garden, the grandmother's house) add a few more places, but they are brief recollections rather than inhabited locales. Most of the present-action drama stays within the base, so the count is more than a single location but not many across a region."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. It opens six hours after the blast, briefly recounts the explosion and its immediate aftermath in a short retrospective passage, then moves forward through 22:00, the shower, and the later night in one continuous sequence. Other temporal shifts are small, embedded recollections (Torres's daughter's video, the grandmother's chess, the mother's tomato sauce) that do not displace the main timeline. The disruption is real but mild and infrequent, so a 2 fits better than a 1 (strictly linear) or a 3 (regular, noticeable jumps)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensation and figurative language. Ava's trauma appears as a phantom heat on her back, a 'trembling in her chest that had nothing to do with cold,' and water stinging her raw palms. Mike's feelings show up in his unsteady breathing, his arms holding her 'like something that might be taken away,' and his face turning into her palm 'like a person leaning toward warmth.' Metaphors such as 'a small, terrible sun' and the ground that 'might at any moment open up' carry much of the emotional weight. Explicit labels appear only occasionally ('frightened,' 'grief'), and the story does not rely on behavioral cues alone or on consistent ambiguity."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

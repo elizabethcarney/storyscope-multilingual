@@ -1,0 +1,96 @@
+{
+  "story_title": "ತಾಯಿ ಅಥವಾ ಸ್ತೇಪ್ತಾಯಿ",
+  "prompt_id": 1093,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is meaningfully centered on one main place: the Hubballi railway station platform. Other places are only mentioned in passing (e.g., the nearby village, police station, and court) and are not substantially depicted as active locales in the narrative.",
+      "prompt_driven": true,
+      "prompt_basis": "ಗದ್ದಲಮಯವಾದ ರೈಲು ನಿಲ್ದಾಣದ ವೇದಿಕೆಯಲ್ಲಿ",
+      "prompt_reasoning": "The prompt explicitly requires the story to unfold on a \"ರೈಲು ನಿಲ್ದಾಣದ ವೇದಿಕೆ\" (railway station platform), and nothing else is required as a major setting. So a single primary location is directly prompted."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely original and self-contained, with no clear external literary, mythic, historical, brand, or pop-culture allusions shaping the prose. Its references remain internal to the story’s railway setting and social context.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the situation and characters but does not ask for myths, history, brands, or other outside references. A low-allusion style is therefore not directly imposed by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration and characters do not directly address the reader or audience; all speech is between characters within the story world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks the narration to address the reader directly, so the absence of fourth-wall breaking is a writerly choice rather than a prompt requirement."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains frequent quoted exchanges and sustained narration/description in roughly comparable amounts. Dialogue drives key confrontations, but substantial narrative passages, reflections, and scene-setting remain throughout.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt demands a heated custody dispute and the havildar's attempts to resolve it, which strongly suggests dialogue, but it does not specify a dialogue-to-narration balance. The exact proportion is not directly dictated."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one main conflict over the child, with only a small secondary arc about the police officer's decision-making and official custody procedure. There are no multiple interwoven subplots or ensemble storylines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on one main conflict: the dispute between the two women over the child. It does not explicitly require any subplot, though it does mention the havildar's efforts and the resolution."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist figure(s) as morally complex rather than purely heroic or villainous. Both women are shown as flawed but sympathetic, and the story ultimately emphasizes compassion and shared grief over clear moral judgment.",
+      "prompt_driven": true,
+      "prompt_basis": "ಕಳ್ಳತನ ಮತ್ತು ತ್ಯಜನೆಯ ಆರೋಪಗಳ ನಡುವೆ ನಿಜವಾದ ಮಾತೃತ್ವವನ್ನು ನಿರ್ಧರಿಸಲು ಹವಿಲ್ದಾರ್ ನಡೆಸುವ ಹೋರಾಟದ ಮೇಲೆ ಗಮನಹರಿಸಿ; ರೈಲು ಹೊರಡುವಾಗ ಎರಡು ನಿರಾಶ್ರಿತ ಮಹಿಳೆಯರ ನಡುವೆ ಆರೈಕೆಯ ಕುರಿತು ಅಪ್ರತೀಕ್ಷಿತವಾದ ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವಿಕೆಗೆ ಇದು ದಾರಿ ಮಾಡಿಕೊಲಿ",
+      "prompt_reasoning": "The prompt explicitly frames the conflict as involving two women with competing claims and asks for an eventual understanding rather than a simple vindication of one side. That supports a morally mixed treatment."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is mostly linear, but it includes several clear backward references and extended recollections of events from seven months earlier. These analeptic jumps are important for the plot and judgment, though they do not repeatedly fragment the narration enough to reach the highest level.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires backstory about one woman raising the child for seven months and then the biological mother reclaiming it, which naturally encourages retrospection. However, the exact degree of time-jumping is not specified."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly—e.g., fear, pain, guilt, pity, love, sorrow, and tears—rather than relying mainly on metaphor or purely behavioral inference.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a tense custody conflict and an emotional resolution, but it does not require emotions to be named explicitly. The use of direct emotion labels is a stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

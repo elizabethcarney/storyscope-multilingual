@@ -1,0 +1,67 @@
+{
+  "story_title": "《奇普赛德的塔奎因》",
+  "prompt_id": 2288,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The opening scene is built from rapid, short exchanges between Wessel and the shoe, and the dialogue recurs throughout. However, long stretches are given to narration: Wessel's reflections, the shoe's written account (rendered as summary and italicized quotation rather than speech), and the closing passages of solitary writing. Dialogue is neither rare nor dominant, so a balanced mix fits better than the frequent-dialogue or dialogue-dominant options."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and stays inside the scene. Its dialogue runs between Wessel and the soft shoe, and no passage turns to the reader or an audience. The story's only self-reflection is internal to its characters: the shoe's account of its own writing and Wessel's reflection on his unfinished work. The allowed values list 'no direct address' alongside 'yes' and 'direct address present', while the binary format rule asks for 'yes' or 'no'. I used the listed value that matches the story's lack of direct address."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The present-tense action stays almost entirely in Wessel Caxton's cluttered room in Cheapside, London, from the door opening through the dawn. The alleys, St Paul's, the Thames and the tavern appear only as remembered or narrated places inside the软鞋's account, so they are not inhabited on-page. The story does not move between distinct locales, so the single-location value fits better than 'many within one region'."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story repeatedly invokes external texts and figures: Lucretius on fear (a motif the protagonist keeps returning to), Virgil's Sixth Eclogue, Greek manuscripts, Aristotle, Buchanan, Spenser, Venus and Adonis, Ovid's metamorphoses, Homer, and Dante's Hell. Chapter-level details such as St Paul's, Cheapside, and Cambridge add historical texture. These allusions shape the protagonist's reflections on literature and the ethics of depicting ugliness, so they are more than incidental. They do not reach level 5, however, because the narrative is driven mainly by its plot and its meta-literary themes rather than by a dense web of references throughout."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is the shoe's account of the pursuit and its meaning. The main secondary arc is Wessel's stalled scholarship and his return to writing, which interweaves with the central narrative. That makes one substantive secondary arc rather than several interwoven threads or an ensemble. The rival aristocrats are developed only as part of the main account, not as a separate arc."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Wessel is treated as the central human protagonist. The narrative is sympathetic to him and rewards his late creative courage, but it does not idealize him. He is shown as a procrastinator with a rusted latch, unfinished manuscripts, and unanswered letters, who deflects the shoe's distress with bookish detachment and admits his fear of 'ugliness.' His redemption is partial and earned, with an open ending, so the stance is mixed rather than heroic, tragic, or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main frame moves in clear chronological order: the shoe arrives after midnight, Wesel helps, the shoe writes for about an hour, Wesel reads, and the story ends in full daylight with 'a very long time later.' The shoe's written account does flash back to the earlier chase and the two dandies' quarrel, and Wesel recalls a poem from when he was nineteen, but these analepses are signposted and brief rather than sharply disruptive. The narrative is mostly straightforward, so a low-moderate score fits better than a high one."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are most often shown through gesture and action: Wessel sets down his book, pushes up his glasses, rises to pour tea and then crouches to read, falls silent for a long time, and at the end stares at the ceiling and runs his fingers along the bookspines. The soft shoe's fear shows in its panting and its low, urgent voice. Explicit labels ('带着一种切实的恐慌', '令他不安', '感到某种不适') and figurative embodiments ('诚实从他喉咙里往上爬', 'like woodworm burrowing into his ear') appear as well, but they serve the behavioral staging rather than dominate it. Ambiguity is not the main mode, since the story's emotional states are fairly legible."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

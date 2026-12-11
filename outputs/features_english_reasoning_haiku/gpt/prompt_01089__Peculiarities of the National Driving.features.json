@@ -1,0 +1,67 @@
+{
+  "story_title": "Peculiarities of the National Driving",
+  "prompt_id": 1089,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears in many exchanges, especially the driving instructions, the kitchen confrontation, and the final car argument. However, long stretches of narration carry much of the text: the Squirrel Hill description, the father's backstory, the reflective passages on independence and the family's history, and the closing summary. The narration does more than link dialogue, so the story is not dialogue-heavy (option 4), but it is far from narration-dominated (options 1 and 2). That makes a balanced mix the best fit."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many named places within a single metropolitan region: Squirrel Hill, Murray Avenue, Schenley Park, Forbes, Shady Avenue, Frick Park, Oakland, East Liberty, Monroeville, and Robinson Township, all in Pittsburgh and its surroundings. Kansas (Olathe, Wichita, Overland Park) recurs as a possible relocation, but it is only spoken of and never physically inhabited, so it does not make the story multi-regional. The option 2_two_to_four_locales undercounts the many neighborhoods the narrator drives through and inhabits, while 4 would require the story to actually occupy distant regions."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is a first-person past-tense narrative with no direct address to the reader. The second-person \"you\" appears only in the father's dialogue, addressed to the daughter within the fiction, and the narrator never turns to an audience. The story never breaks frame to speak to readers, so the answer is \"no.\" I used \"no\" rather than \"no direct address\" because the feature is binary and the format rules require \"yes\" or \"no\"."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: brands (Corolla, Office Depot, Costco, Giant Eagle, Icee), real Pittsburgh places (Squirrel Hill, Schenley and Frick Parks, Murray Avenue, Monroeville, East Liberty, Robinson Township), and cultural artifacts (SAT, fortune cookies, a Parkway). Office Depot is recurrent and plot-relevant, which pushes the density above minimal. However, the references are mostly local geographic and commercial texture rather than myth, literary, or historical allusion, and the prose does not rely on them to generate its meaning. That makes them several but not dominant, so the value is 3 rather than 4 or 5."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the father's push to relocate the family, tested through driving lessons. Several secondary threads run alongside it: the mother's buried past (the supermarket rice story), the parents' private argument over the move, and the narrator's wish for independence, including the teenage kiss memory and her friendship. These are substantive enough to matter but remain subordinate to the central conflict, so they fit 'one or two minor subplots' better than 'multiple interwoven subplots' or 'no significant subplots.'"
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator's stance toward the protagonist (the narrator herself) and the father is neither wholly heroic nor tragic. The narrator asserts her autonomy in the climactic confrontation, but the story frames her as conflicted and still shaped by the father's lessons, and she admits 'I hated this. I was grateful for it. Both could be true.' The father is portrayed with sympathy (his immigrant struggle, his fear) alongside controlling, testing behavior. The closing ambiguity ('I did not know if I had passed. I did not know if he had') reinforces a morally mixed evaluation rather than a clear affirmation, critique, or subversion."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving forward through one summer of driving lessons into autumn. Its temporal disruptions are mild and mostly embedded: brief backstory about the father's immigration and career, the memory of a kiss at fourteen, and the mother's supermarket story told secondhand. Summary transitions such as 'A week later,' 'By August,' and 'September came' compress time smoothly rather than jolting the reader. The closing flash-forward to Office Depot is a short coda that does not scramble the sequence. Because these jumps are infrequent and gentle, a 2 fits better than a 3 or higher."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is most often rendered through bodily sensation and figurative language rather than labels or pure action. The narrator's anger and humiliation surface as \"heat climbed my neck,\" \"cold and starchy\" water running over her hands, and hands tightening on the wheel. The father's feelings appear through his \"back that sometimes locked,\" a jaw with \"the set of someone holding up a weight,\" and metaphors such as \"His worry enlarged him\" and \"a shuttering.\" Explicit labels occur (\"I was tired of losing,\" \"respect tangled with disappointment\"), but they are sparser than the embodied imagery. Behavioral cues are also strong, yet the story more often pairs its actions with sensory or metaphorical framing. Suppression is present, but the characters' emotions are not consistently ambiguous, so that option fits less well."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

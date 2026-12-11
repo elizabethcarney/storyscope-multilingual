@@ -1,0 +1,96 @@
+{
+  "story_title": "Orfeo the Damned",
+  "prompt_id": 1403,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and never directly addresses a reader or audience as 'you' in the rhetorical sense of speaking to the audience; second-person moments are only character-to-character dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, characters, and major events, but it does not require or forbid direct address to the reader. A lack of fourth-wall breaking is therefore a writerly choice, not a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial stretches of descriptive and psychological narration, but also many direct exchanges, especially with Danai, Jake, and the Ravisher. Dialogue is clearly significant, yet it does not dominate the text over exposition and interiorized narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story of about 6000 words and names several characters who could speak, but it does not prescribe how much of the story should be in dialogue versus narration. A balanced mix is not directly specified."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage frequently invokes recognizable horror-culture and quasi-religious/mythic artifacts—most notably the puzzle box/Cenobite framework, sacramental imagery, and ritual-theological language—so allusion is persistent and shapes the reading experience, though the prose does not rely on a dense network of many different external references.",
+      "prompt_driven": true,
+      "prompt_basis": "given a mysterious puzzle box by Danai. This box promises an alternate reality, but instead unleashes a realm of Cenobites, led by the Ravisher",
+      "prompt_reasoning": "The prompt explicitly invokes the puzzle box and Cenobites led by the Ravisher, which directly imports a recognizable horror framework and thus strongly drives a high level of external allusion."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of major physical settings: Lindsay’s beige apartment/home, her medical billing office/commute sphere, the secondhand bookshop, and the Cenobite realm. These are distinct and narratively substantial, but the story does not range across many regional sites or multiple worldly destinations beyond this limited set.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires at least Lindsay's mundane life setting and the alternate supernatural realm, but it does not directly specify the full counted scope of two to four distinct locales. That exact location variety depends on how the writer stages the story."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is dominated by Lindsay’s main arc of dissatisfaction, supernatural revelation, and return. Secondary material exists mainly in the strained domestic relationship with Jake and her alienation at work, but these remain minor supports rather than multiple fully interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a central plot arc for Lindsay but does not require any particular number of secondary subplots. Minor arcs involving Jake or work are additions shaped by the writer."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither simply celebrates nor condemns Lindsay. It validates her awakening and need for honesty, but ties that awakening to disturbing, violent, and morally troubling desires and experiences. The ending treats her with serious sympathy while preserving ethical ambiguity.",
+      "prompt_driven": true,
+      "prompt_basis": "subject her to unimaginable torment, pushing her to discover a profound and terrifying truth about her own identity and the nature of pleasure through extreme pain, before she is unexpectedly returned to her mundane existence",
+      "prompt_reasoning": "The prompt frames Lindsay's experience as involving terrifying truth, pleasure through extreme pain, and return to mundane existence, which strongly pushes the narrative toward a morally mixed stance rather than simple heroism or condemnation."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological from Lindsay’s ordinary life to the box, infernal experience, and return. It includes some summary of prior routine and many memory/vision insertions during torment, plus a fabricated domestic chamber, but these do not constantly fragment the main timeline. Temporal disruption is therefore moderate rather than minimal or extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives a sequence of events but does not require moderate temporal disruption, flashbacks, or vision insertions. The assigned degree of chronological discontinuity comes from execution rather than explicit prompt instruction."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—unease, embarrassment, fear, horror, gratitude, sorrow, restlessness—rather than relying primarily on ambiguity, pure behavior, or bodily metaphor alone.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt implies intense emotions through torment and discovery, but it does not specify that emotions must be conveyed through explicit labels rather than bodily imagery, behavior, or ambiguity. That mode of expression is a stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "NEVER ROOM WITH A COUPLE",
+  "prompt_id": 2651,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage has several explicit external references: Shakespeare ('flies rehearse Shakespeare'), Sing Sing and Jersey, Harlem and Eighth Avenue, Harlem Hospital, the 'shades in hell' allusion, and the nod to 'leaps in novels.' They recur across the story but are local touches within a mostly self-contained narrative and do not shape its overall texture, so the density sits at 'several but not dominant' rather than frequent or very dense."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Much of the story is quoted speech. Allie's long reminiscence is rendered as continuous quoted monologue, and the Joe and Fannie exchanges and the kitchen banter add more direct speech. However, the frame narration is dense and descriptive (the steam-filled kitchen, the rain, the labor hierarchy), and it carries substantial exposition. That rules out option 5 and makes option 4 the best fit, rather than a balanced mix (3) or a dialogue-dominant text (5)."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Neither the narrator nor Allie speaks to the reader or an audience as such. Allie's \"Did I ever tell you\" and his asides, such as \"I have noticed that when a husband uses the word decent...\", are directed at the characters in the kitchen, not at the reader. The narrator's \"I\" reports the scene without turning to a reader. The story's framing is a closed diegetic storytelling situation, so no direct address is present. Note that the binary format rule asks for \"yes\" or \"no,\" but the allowed value list uses \"no direct address\" and \"direct address present.\" I used the value from the list that matches the 'no' meaning."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of places: the camp kitchen (the frame narrative), the Harlem apartment building with its air shaft and yard, and briefly Harlem Hospital. The Eighth Avenue lunch place and the mention of Jersey or Sing Sing are peripheral. The core locales fall within two to four, and the leap from the third floor and the hospital stay do not amount to a wide, multi-regional itinerary. The camp and Harlem are different regions, so 'many within one region' fits less well than the two-to-four option."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is essentially one extended anecdote told within a kitchen-work frame. The other characters (the theological student, the shoe clerk, the city boys, the chef) are sketched as background texture and never develop their own arcs. The only other threads, such as the narrator's modest pride in his dishwashing, are atmosphere rather than substantive secondary plots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Allie is not a heroic figure: he knowingly pursues a married woman and admits his folly, and the narrative treats his catastrophe as largely self-inflicted. Yet the story does not condemn him harshly or frame his fall as a tragic flaw. Its comic, affectionate tone, his self-aware honesty, and the narrator's growing 'shade more respect' for his 'gameness' hold admiration and judgment in tension. The result is a morally mixed portrait rather than an affirmative, critical, or subversive one."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story has a single frame (the kitchen at supper) with one embedded past narrative told by Allie. Within that narrative, events mostly unfold in chronological order, with the frame interrupting only at natural pauses (laughter, the chef, the rain). The few temporal leaps are small and clearly signposted: the brief prolepses about the aftermath ('I never saw her again,' 'Joe... moved shortly afterward') and the return to the kitchen. Jumps occur, but they are infrequent and not sharply disruptive, so the score sits at the low end of the scale rather than at 1 (near-linear) or higher."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly rendered through bodily sensation and figurative language rather than labels or bare action. Examples include Allie's fear that 'cools a man internally,' the 'half-second' handshake that 'can ruin years,' the heart that is nearly 'stopped' by Fannie's touch, Fannie's face going 'pale as milk,' and the 'both ankles spoke at once' after the jump. Explicit labels such as 'jealous' appear only occasionally, and the story often hides feeling behind humor, so behavioral cues alone or ambiguity would not fit as the dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

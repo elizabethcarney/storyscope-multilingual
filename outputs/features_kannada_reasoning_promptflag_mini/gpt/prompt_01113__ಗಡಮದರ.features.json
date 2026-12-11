@@ -1,0 +1,96 @@
+{
+  "story_title": "ಗಾಡ್ಮದರ್",
+  "prompt_id": 1113,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains frequent quoted exchanges between Elodie and Gabriel, with dialogue recurring throughout the narrative, though still interwoven with substantial narration and interior reflection.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a scene of Elodie and Gabriel playing cribbage, then confronting the murder confession, and it explicitly asks for the story to 'examine' their interaction and consequences. That setup strongly suggests a dialogue-heavy scene, but it does not require a particular dialogue-to-narration ratio, so the assigned balance is only indirectly prompted."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The opening and closing frame directly address the reader/audience in second person ('ನೀವು...'), explicitly referring to 'you' as the addressee.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for direct address to the reader or any frame narration in second person. It only gives plot instructions about Elodie and Gabriel, so any fourth-wall breaking would be an additional stylistic choice by the writer."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no dense external allusions to myths, brands, or major historical/cultural texts. References are mostly internal to the story world, with only a few generic religious terms and a place-name note, so allusive texture is minimal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt contains no requirement for external allusions, myths, brands, or cultural references. Its references are to story-internal elements like the cabin, the murder, and the characters, so a low allusion density is not directly supplied by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of places: Elodie’s house and gallery/galleries, the old cabin in the woods, the church, and occasional mention of town/public spaces. These are more than one, but not a large or multi-regional spread.",
+      "prompt_driven": true,
+      "prompt_basis": "ಟಾಂತೆ ಎಲೋಡಿ ತನ್ನ ದೇವಪುತ್ರ ಗ್ಯಾಬ್ರಿಯೆಲ್ ಲೂಕಾಜ್ ಜೊತೆ ಶಾಂತ ಸಂಜೆಯಲ್ಲಿ ಕ್ರಿಬೇಜ್ ಆಟ ಆಡಿದ ನಂತರ, ನಿಗ್ಗರ್-ಲ್ಯೂಕ್ ಕೇಬಿನ್‌ನಲ್ಲಿ ನಡೆದ ಹತ್ಯೆಯ ತನ್ನ ಒಪ್ಪುಗೆಯೊಂದಿಗೆ ಅವನು ಎದುರಿಸುವಂತೆ, ಒಂದು ಚಿಕ್ಕ ಕಥೆಯನ್ನು ಬರೆಯಿರಿ.",
+      "prompt_reasoning": "The prompt directly names the key locations the story should involve: the cribbage scene in a quiet evening, the 'ನಿಗ್ಗರ್-ಲ್ಯೂಕ್ ಕೇಬಿನ್' where the murder happened, and the broader life of Elodie and Gabriel after that. That naturally supports a small number of locales, though the exact count is still a storytelling choice."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across time: it begins in the evening of the crime, then moves through that night, the next morning, days, months, years, and finally old age and death. These shifts are frequent and often sharp, disrupting any simple linear chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly asks the story to follow the 'deep and tragic consequences' of the act and 'how one act of protective love ... engulfs her with the secret burden she alone bears,' which strongly implies a timeline extending beyond the initial evening into later aftermath. However, it does not explicitly require extensive temporal jumps or non-linear chronology."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly, such as fear, guilt, shame, relief, grief, and love, rather than relying mainly on body sensations or ambiguous action cues.",
+      "prompt_driven": true,
+      "prompt_basis": "ಈ ಕಥೆ ಟಾಂತೆ ಎಲೋಡಿಗೆ ನ್ಯಾಯದಿಂದ ಗ್ಯಾಬ್ರಿಯೆಲ್‌ನ್ನು ರಕ್ಷಿಸಲು ಇರುವ ಅವಳ ಹತಾಶೆಯೂ ಅಚಲವಾದ ನಿರ್ಧಾರವೂ ಪರಿಶೀಲಿಸುತ್ತದೆ; ... ಈ ಉಗ್ರ ಸಮರ್ಪಣೆಯ ಆಳವಾದ ಮತ್ತು ದುರಂತಕರ ಪರಿಣಾಮಗಳನ್ನು ಅನುಸರಿಸಿ, ರಕ್ಷಣಾತ್ಮಕ ಪ್ರೀತಿಯ ಒಂದು ಏಕೈಕ ಕ್ರಿಯೆ ಹೇಗೆ ಅವರ ಜೀವನಗಳನ್ನು ಕಿತ್ತುಹಾಕಿ, ಟಾಂತೆ ಎಲೋಡಿ ಮಾತ್ರ ಹೊತ್ತುಕೊಳ್ಳುವ ಗುಪ್ತ ಭಾರದೊಂದಿಗೆ ಅವಳನ್ನು ನುಂಗುತ್ತದೆ ಎಂಬುದನ್ನು ಬಹಿರಂಗಪಡಿಸಿ.",
+      "prompt_reasoning": "The prompt explicitly foregrounds emotional states and motivations such as Elodie's 'desperate and unwavering determination' and 'protective love,' plus 'deep and tragic consequences.' This makes explicit emotional labeling a direct consequence of the prompt's emphasis."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single moral-criminal arc centered on Elodie and Gabriel. There are a few secondary threads—church confession, Gabriel's later relationships, and the long-term effects of the cover-up—but they function as extensions of the main plot rather than fully interwoven subplot lines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on one main arc: Elodie protecting Gabriel after his confession, covering up the murder, and living with the consequences. It mentions no secondary plotlines, though a writer could add minor threads; the existence of only one or two minor subplots is therefore not directly specified."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully condemns nor fully exalts the protagonist. Elodie is shown as loving and self-sacrificing, but also dishonest, obstructive, and morally compromised; the ending emphasizes both her compassion and the harm her choices cause.",
+      "prompt_driven": true,
+      "prompt_basis": "ಟಾಂತೆ ಎಲೋಡಿಗೆ ನ್ಯಾಯದಿಂದ ಗ್ಯಾಬ್ರಿಯೆಲ್‌ನ್ನು ರಕ್ಷಿಸಲು ಇರುವ ಅವಳ ಹತಾಶೆಯೂ ಅಚಲವಾದ ನಿರ್ಧಾರವೂ ಪರಿಶೀಲಿಸುತ್ತದೆ; ಇದರಿಂದ ಅವಳು ನೈತಿಕವಾಗಿ ಅಸ್ಪಷ್ಟವಾದ ಕೃತ್ಯಗಳನ್ನು ಮಾಡುತ್ತಾಳೆ, ಸಾಕ್ಷ್ಯಗಳನ್ನು ಸುಡುತ್ತಾಳೆ, ಮತ್ತು ಕಲ್ಪಿತ ಅಲಿಬಿಯನ್ನು ಸೃಷ್ಟಿಸುತ್ತಾಳೆ. ಈ ಉಗ್ರ ಸಮರ್ಪಣೆಯ ಆಳವಾದ ಮತ್ತು ದುರಂತಕರ ಪರಿಣಾಮಗಳನ್ನು ಅನುಸರಿಸಿ",
+      "prompt_reasoning": "The prompt asks for a morally complex story in which Elodie commits 'morally ambiguous acts,' burns evidence, and fabricates an alibi to protect Gabriel, while also emphasizing her love and desperation. That directly invites an ambivalent moral stance toward her rather than a clearly heroic or clearly condemnatory one."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "DESTINY",
+  "prompt_id": 1080,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue runs through many scenes (the porch exchange, the Theo call, the Okafor lunch, the Don kitchen talks, the shuttle conversations), so it is clearly more than rare. However, long expository and reflective passages carry much of the text: the Walter backstory, the Hearthside brochure, the explanation of the theory, and the closing meditations. Narration is therefore not reduced to brief linking, which rules out option 4, and dialogue does not dominate, which rules out option 5. The result is a roughly even mix."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits only a handful of physical places: the narrator's home (kitchen, living room, stairs), Gran's property (kitchen, back porch, yard, and the shuttle playhouse), and a restaurant near Dr. Okafor's office. The bypass and deli are brief transitional settings. The Archipelago is virtual rather than a physical locale, and Hearthside and Portland appear only as a brochure and a phone call. Because the core action stays within one suburban-to-city region and centers on a few sites, the story fits the two-to-four range rather than the 'many within one region' option."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has few explicit allusions to external texts, myths, history, brands, or cultural artifacts. The most concrete references are to the real Space Shuttle program ('the famous ones, not the ones that made the history books') and to quantum mechanics as a body of work. Other elements, such as the metaverse, Hearthside, and the Archipelago, are invented within the story's world rather than drawn from outside it. Because the external references are sparse and do not shape the passage's texture, the rating is 2 rather than 3."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Neither the narration nor any character addresses the reader or an audience as such. The second-person 'you' appears only inside dialogue, where Gran, Theo, Don, and Dr. Okafor speak to Miriam (for example, 'You're going to say what Dr. Okafor says'). The narrator's generalizing 'you' ('the way you'd announce that dinner was on the table') is not a direct address to the reader. The story's frame stays inside Miriam's first-person account. The feature's value list ('no direct address' / 'yes' / 'direct address present') doesn't match the binary format rule, so I used 'no' per that rule; the substance is that no direct reader address occurs."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Several substantive threads run alongside the central Gran-and-shuttle plot and connect to it: Don's escape into the Archipelago and the strain on the marriage, which resolves when he chooses the real house over the simulated one; Dr. Okafor's Hearthside recommendation and her shifting assessment; Theo's architectural critique; and Marcus's technical role. These are developed across the story rather than mentioned in passing, so the answer is not one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Miriam is the narrator-protagonist, and the story frames her moral growth positively. She moves from anxious skepticism toward a considered choice: she refuses to impose the Hearthside simulation, insists on being present, and reaches a loving, honest stance that the narrative rewards with Gran's gratitude and her role as co-pilot. Her uncertainty is real, but the story does not critique her choices. It presents her as a compassionate figure who learns to hold 'perfect and safe' against 'real' and chooses the latter."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in chronological order, from the October Tuesday through the Thursday, the following week, the first of November, and into December. Backstory on Grandpa Walter, Dr. Okafor's September call, and the Hearthside brochure arrives in clearly marked embedded passages, but these are brief and anchored to the present action rather than scrambling it. The only forward leap is the one-line spring coda, which is a gentle closing gesture rather than a disruptive jump. This fits a low-to-moderate rating, not a high one, since the narrative rarely breaks its linear flow."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily sensation and figurative language rather than named feelings. Miriam's legs 'had gone uncertain beneath me,' her voice 'had gone unsteady,' and Gran's face holds an expression that 'contained both' joy and grief. Metaphors such as Gran being 'lit from within,' Don looking 'through glass,' and the 'held breath' of autumn do much of the emotional work. Explicit labels appear ('I'm scared,' 'I was afraid,' 'she looked happier') but are less frequent. Behavioral cues such as hand-holding and the patting of the playhouse are also common, but they usually sit alongside physical or metaphorical description rather than replacing it. Emotions are not consistently ambiguous or suppressed; they are often shown clearly through the body."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

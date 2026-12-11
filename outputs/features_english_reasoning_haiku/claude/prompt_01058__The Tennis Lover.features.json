@@ -1,0 +1,67 @@
+{
+  "story_title": "The Tennis Lover",
+  "prompt_id": 1058,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story uses many real-world place and event names: Rome, Cincinnati, Doha, Eastbourne, Madrid, Wimbledon, Indian Wells, the Italian Open, and Barolo. These mostly function as setting and tennis-circuit texture rather than allusions to external texts, myths, or history. There are no literary, mythological, or historical allusions, and the one brand-like reference (Barolo) is incidental. This is more than none, but far from several allusions shaping the passage, so level 2 fits best."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is central throughout, especially in the hotel-room exchanges with Nicholas and the phone call with Alexei. However, substantial passages are given to narration and description: the opening scene-setting, the Eastbourne backstory, Mara's interior reflections, the Brennan tactical analysis, the locker-room passage, and the closing balcony scene. Neither mode clearly dominates, so 'balanced' fits better than 'frequent with some narrative linking' or 'dominates.'"
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main arc is Mara's growing willingness to trust her own tactical judgment over her coach's advice. Two secondary threads run alongside it: her coaching relationship with Alexei, and her complicated arrangement with Nicholas. Both are substantive and interweave with the main plot, but there are only two of them, and no ensemble of parallel arcs. That fits 'one or two' rather than 'multiple interwoven' or 'none.'"
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative validates Mara's choice to attack Brennan's serve against Alexei's advice. Her tactical independence is rewarded with a win, the best clay performance of her career, and a shift toward self-determination, and the closing reflection treats her as someone who is 'known' and growing. Her defensiveness and the imbalance in her relationship with Nicholas are noted, but the story does not frame her as flawed or culpable. The alternatives ('critical_tragic_flaw', 'ambivalent_or_morally_mixed', 'subversive_or_antiheroic') are not supported by the text's evaluative stance."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The present action unfolds in a Rome hotel room, which the story also uses for the balcony scene and the implied locker room after the match. The Eastbourne lunch-table meeting is dramatized in a flashback paragraph, and Cincinnati, Madrid, Doha, and Indian Wells are mentioned only as references. Because the story meaningfully inhabits roughly three distinct places (hotel room, Rome's balcony and locker room, and the Eastbourne flashback) and does not spend real time in many regions, the two-to-four-locales option fits better than a single location or a multi-regional spread."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close third person and never turns to the reader. The second-person \"you\" appears only inside dialogue, where Nicholas, Mara, and Alexei address each other (\"You won in three,\" \"You could just say well done\"). Nothing in the text acknowledges a reader or audience as such, so the story does not directly address the reader. Note that the binary format rule asks for \"yes\" or \"no,\" but this feature's listed values are \"no direct address,\" \"yes,\" and \"direct address present.\" I used the listed value that matches the finding."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story runs in a largely linear sequence across one evening, a match day, and the following night. Its only substantial departure from chronology is the flashback to meeting Nicholas at Eastbourne eighteen months earlier, which is signaled clearly and told smoothly, with a brief return to the present. Other temporal moves are small backward glances (Cincinnati, the Petrov memory, the career history). These are brief and do not disorient the reader, so the disruption is occasional and mild rather than frequent or sharp, which points to 2 rather than 1 or 3."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly: Mara 'hated' Nicholas being right, 'felt genuine affection' for Alexei, 'disliked' her defensive tone, and 'meant it' when thanking Alexei. Behavioral cues (dropping the racket bag, turning pages without reading, pulling her knees up) and embodied images ('hollow awareness,' 'weighted' silence) are also present, but the story most often tells the reader outright what a character feels, then adds subtext through action. Emotion is not consistently ambiguous or suppressed, and behavior alone does not carry most of the emotional content."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

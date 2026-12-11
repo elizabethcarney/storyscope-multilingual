@@ -1,0 +1,96 @@
+{
+  "story_title": "httpwww.msjizboxx374mpeg",
+  "prompt_id": 3031,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of places: the mother’s house/courtyard and porch, the father’s second-floor study/room, the kitchen, and the living room. These are distinct locales, but all belong to one house and immediate domestic setting rather than many separate regions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires the narrator to return to the mother's home after the father's death and deal with household errands, which naturally confines the story to a small domestic set of places. However, the exact number of locales (study, kitchen, porch, living room) is a choice made in execution, not explicitly specified by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in first person and speaks about family events, but it never directly addresses the reader or an audience with 'you' in an explicit rhetorical way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story narrated from a first-person perspective about family loss, but it does not ask for direct address to the reader or any fourth-wall breaking."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated in reflective prose with only scattered quoted lines of dialogue. Direct speech appears at key moments, but narration clearly dominates rather than balancing dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story focused on reflective narration about grief and discovery, which suggests prose-heavy storytelling. It does not require any particular dialogue proportion, so the low amount of dialogue is a stylistic choice rather than a direct result of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes a few external references, such as Camus, the poem 'Oak,' 'Reader's Digest' (《读者》), Windows XP, and mentions of Wuhan University, but these references are occasional and serve the narrative rather than creating a heavily allusive texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly asks for details like old magazines and digital traces, but it does not name any specific outside works, brands, or cultural references. References such as Camus, Reader's Digest, Windows XP, or Wuhan University are added by the writer, so the allusion density is not directly prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is structurally centered on one main arc: the narrator returns home after the father's death, discovers the father's search for an old friend, and connects with the parents' history. There are only minor secondary threads, such as the broken computer, the house repairs, and the mother-son conversation, but they support rather than interweave as separate plotlines.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者在父亲去世后回到母亲的家，试图帮忙处理一些琐碎事务，比如修电脑之类的，却意外发现了父亲生活中出人意料、私密的遗留痕迹，例如旧信件或令人意外的上网搜索记录。",
+      "prompt_reasoning": "The prompt gives a clear main storyline: the narrator returns home after the father's death and finds unexpected traces of the father's private past. It also explicitly includes practical errands like fixing a computer and handling trivial matters, which can support minor secondary threads. So the existence of a main arc plus a couple of small supporting threads is strongly prompted."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist tenderly and without condemnation, but it is not a straightforward heroic story. The narrator snoops through his dead father's files and browser history, an ethically questionable act that the text frames as understandable and emotionally necessary. This creates a mixed, reflective stance rather than purely affirmative or critical.",
+      "prompt_driven": true,
+      "prompt_basis": "这个故事应当探讨：一个所爱之人的过去那些细小而具体的细节——从过时的杂志到数字足迹——如何重塑记忆并重新定义悲伤；同时，叙述者也要面对自己继承来的习惯，以及失去所带来的那种令人不安却又带着黑色幽默的感觉。",
+      "prompt_reasoning": "The prompt asks the story to explore grief, memory, and the uneasy black-humor feeling of loss, which naturally supports a morally mixed stance. The narrator's snooping into the father's digital traces is not explicitly required, but the prompt's focus on discovering private remnants makes that ambivalent moral framing highly aligned with what it asks the story to do."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names feelings directly through characters' speech and narration, such as '厌倦', '安慰', '荒谬的安慰', and '亲密感', rather than relying mainly on purely physical symptoms or leaving emotions implicit.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires the story to explore grief and the unsettling black-humored feeling of loss, which strongly invites explicit emotional language. That said, the prompt does not mandate the exact way emotions are expressed, so this is only partly a consequence of the prompt rather than fully determined by it."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear across one visit, but it repeatedly jumps backward through embedded memories, old letters from 1987-1989, search history from 2015-2024, and references to earlier family habits. These shifts are frequent enough to disrupt straightforward chronology, though they remain controlled and clearly signposted rather than chaotic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifically requires the discovery of past traces such as old letters and search records, and also asks the story to connect those details to memory and grief. This naturally encourages backward-looking temporal shifts. Still, the exact frequency and sharpness of the jumps are a narrative choice, so the value is not directly dictated by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

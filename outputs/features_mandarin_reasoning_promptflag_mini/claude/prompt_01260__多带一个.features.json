@@ -1,0 +1,96 @@
+{
+  "story_title": "多带一个",
+  "prompt_id": 1260,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mainly narrated in prose exposition and introspection, with dialogue appearing in several key scenes but not continuously. Conversations are important, yet most of the text is descriptive and reflective rather than driven by quoted speech.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story about Amelia's pregnancy, her reactions to family, friends, and publishing culture, and her changing self-understanding. It does not specify whether the story should be dialogue-heavy or mostly narrated, so the low dialogue proportion reflects the writer's execution rather than a direct prompt requirement."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: Brooklyn/Amelia’s apartment as the main home base, various New York City eateries and public spaces, the family video-call setting, and Prospect Park. These are more than one locale but not many enough to count as a broad regional or international sweep.",
+      "prompt_driven": true,
+      "prompt_basis": "主角是阿米莉亚，一位纽约的年轻作家",
+      "prompt_reasoning": "The prompt clearly anchors the story in New York and specifies several settings: Amelia is a New York young writer, and the story should cover pregnancy, family reactions, and the publishing world. That makes a small set of locales likely, though the exact count and choice of places are still writerly decisions."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and no character or narrator directly addresses the reader or audience with a 'you' as such. The only apparent second-person forms occur in quoted diary-like/embedded writing, not as direct reader address from the main narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt calls for direct address to the reader or breaking the fourth wall. The story's lack of direct address is therefore not something the prompt explicitly supplies."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story contains many explicit external references and cultural markers that actively shape its texture: Joan Didion, Brecht, Rachel Cusk, Sylvia Plath, Tony Morrison, Alice Munro, Patricia Highsmith, Deleuze, Montaigne, Instagram, specific neighborhoods and brands, and literary publishing culture. These allusions are frequent and structural, though the passage is not built entirely out of them.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for literary allusions, named authors, brands, or cultural references. Dense allusion is a stylistic choice beyond the prompt's requirements."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The main pregnancy-and-book arc is interwoven with several secondary arcs: family reactions, publishing-industry pressure, friendships, the evolving co-parenting arrangement with Seth, and Amelia's internal identity crisis. These arcs develop in parallel and affect one another throughout the story.",
+      "prompt_driven": true,
+      "prompt_basis": "请描写阿米莉亚在怀孕期间的经历，以及她如何应对传统家人和高成就朋友们的惊讶反应，还有那个难以给她的新身份分类的出版界。故事应深入刻画她不断变化的自我认知",
+      "prompt_reasoning": "The prompt explicitly asks for several threads beyond the central pregnancy-and-escape premise: her pregnancy experience, reactions from traditional family and high-achieving friends, and the publishing world's response, plus her evolving self-conception. That supports multiple interwoven arcs/subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Amelia sympathetically but not simplistically heroic: she is flawed, avoidant, and uncertain, yet genuinely growing and acting with care. The story neither condemns her nor fully idealizes her, instead presenting a morally mixed, nuanced stance.",
+      "prompt_driven": true,
+      "prompt_basis": "她因迟迟未完成自己拖延已久的随笔集而压力山大，于是决定和自己的同性恋朋友塞思生一个孩子，作为一种非常规的逃避方式。请描写阿米莉亚在怀孕期间的经历，以及她如何应对传统家人和高成就朋友们的惊讶反应，还有那个难以给她的新身份分类的出版界。故事应深入刻画她不断变化的自我认知",
+      "prompt_reasoning": "The prompt presents Amelia as stressed and making an unconventional, ethically complicated choice, while also asking for nuanced self-reckoning. That supports an ambivalent or morally mixed treatment of her rather than a purely heroic or purely condemnatory stance."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often conveys emotion through bodily states and metaphorical imagery—e.g., fatigue, heaviness, changed weight, tears, silence, and visual metaphors like the city as an unfinished sentence or her body as becoming another person—rather than by simply labeling feelings.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly emphasizes Amelia's changing self-perception and her emotional pressures, but not the specific method of emotional rendering. The embodied, metaphorical mode is a stylistic outcome not directly dictated by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative includes several clear time shifts across a multi-year span: it moves from the initial two-years-earlier backstory, through pregnancy months, then to birth, the following months, the book’s publication, and a final leap to 'the fifteenth month.' These jumps are frequent and substantive, though the story still mostly proceeds in broadly linear progression rather than highly fragmented nonchronological disorder.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires events across a substantial life change, but it does not specify flashbacks, leaps, or any particular temporal structure. The multi-step chronology is a narrative choice, not directly prompted."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

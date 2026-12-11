@@ -1,0 +1,96 @@
+{
+  "story_title": "遛狗人",
+  "prompt_id": 1631,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narration repeatedly addresses an implied reader or listener with second-person language such as 'you can call this' and 'you don't have to...', directly positioning the audience within the story's explanatory voice.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires first-person narration from Gu Boy's perspective ('请从咕男孩的视角写一个短篇故事'), but it does not require direct address to the reader. Second-person framing is a stylistic choice beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and world-building-driven, with almost no explicit references to external texts, myths, history, brands, or cultural artifacts. Any cultural markers are generic and do not function as actual allusions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names characters, places, and a fictional object, but it does not ask for references to external texts, myths, history, brands, or cultural artifacts. Low allusion density is therefore not directly prompted."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small cluster of connected places: Greensboro city streets and neighborhoods, the HUNTER residence, a downtown/industrial facility and its underground area, and a few recurring peripheral locations like the parking garage, motel, and abandoned shops. These are multiple locales, but they remain within one city/region rather than spanning many regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "探索他与前皮条客遛狗人之间冷酷而暧昧的同盟，他们如何在格林斯伯勒黑暗、肮脏的地下世界里，策划一场危险的阴谋，去从一名偏执的联邦特工杰西·H·亨特手中搞到高级别的“清白绿”身份证",
+      "prompt_reasoning": "The prompt clearly supplies a small set of locations: Greensboro's underground world, Jesse H. Hunt's setting, and the dog-walker's side of the story, which naturally supports a handful of locales rather than many regions."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Dialogue is frequent and important for plot progression, with many quoted exchanges between the narrator, the dog man, and other characters. However, narration and description still dominate overall, especially in the long exposition, worldbuilding, and interior reflection.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story centered on an alliance and a dangerous scheme, which likely invites dialogue, but it does not explicitly require a dialogue-heavy mode or any proportion of speech to narration."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The main pursuit of the 'clean green' runs alongside several intertwined secondary arcs: the narrator's backstory and powers, the Dog Walker's search for his daughter's truth and later his dehumanization, the investigation into Jessa H. Hunt and the Carathes project, and the broader exposure of the criminal-conspiratorial network.",
+      "prompt_driven": true,
+      "prompt_basis": "探索他与前皮条客遛狗人之间冷酷而暧昧的同盟，他们如何在格林斯伯勒黑暗、肮脏的地下世界里，策划一场危险的阴谋，去从一名偏执的联邦特工杰西·H·亨特手中搞到高级别的“清白绿”身份证。故事应深入描写这场冒险的灾难性失败如何把遛狗人变成一个被清空大脑的“goo机器”，并让咕男孩被一种绝望的复仇欲望吞噬，誓要向那些强大而阴影重重的势力报复——正是他们改变了他唯一的朋友。",
+      "prompt_reasoning": "The prompt explicitly builds in multiple plot threads: Gu Boy's perspective, his alliance with the dog walker, the scheme to obtain the 'clean green' ID, the failure that transforms the dog walker, and Gu Boy's revenge arc. That directly supports multiple interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist as both victim and increasingly vengeful manipulator. He is sympathetic and wronged, but by the end he embraces coercion, secrecy, and retaliatory methods, making the story's stance toward him morally mixed rather than purely heroic or purely condemnatory.",
+      "prompt_driven": true,
+      "prompt_basis": "并让咕男孩被一种绝望的复仇欲望吞噬，誓要向那些强大而阴影重重的势力报复——正是他们改变了他唯一的朋友",
+      "prompt_reasoning": "The prompt explicitly frames Gu Boy as a sympathetic but revenge-driven figure whose only friend is ruined by shadowy powers, which points to a morally mixed stance rather than an unambiguously heroic one."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it includes several clear time jumps and retrospective blocks: childhood memories, a multi-week investigation montage, a three-day aftermath, and references to events ten years earlier. These shifts are noticeable and sometimes disruptive, though not constant enough for the highest score.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a backstory-rich tale involving the failure of a plot and the aftermath, but it does not require flashbacks, time skips, or a non-linear structure. Chronological discontinuity is an authorial choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion through visceral bodily reactions and heavy metaphors—blood, nausea, heat, pressure, coldness, and imagery of doors, machines, and melting minds—rather than through straightforward emotion labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does suggest dark, visceral material ('黑暗、肮脏', '灾难性失败', 'goo机器', '绝望的复仇欲望'), which can encourage embodied emotional imagery, but it does not explicitly require that emotions be conveyed through bodily sensations and metaphors rather than direct labels."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

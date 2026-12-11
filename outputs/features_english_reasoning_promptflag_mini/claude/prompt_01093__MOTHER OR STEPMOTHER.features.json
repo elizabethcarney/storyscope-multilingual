@@ -1,0 +1,96 @@
+{
+  "story_title": "MOTHER OR STEPMOTHER",
+  "prompt_id": 1093,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story is mostly narrated and described in prose, but it includes several substantial quoted exchanges between the characters. Dialogue is significant and recurring, though it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a confrontation and resolution between multiple characters on a train platform, which makes dialogue likely, but it does not explicitly require any particular amount of quoted speech. The balance between dialogue and narration is therefore a stylistic choice by the writer rather than a direct consequence of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and never directly addresses the reader or audience with 'you' or an equivalent explicit invocation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks the story to address the reader directly. It specifies subject matter, setting, and thematic focus, but not a second-person narration or any fourth-wall breaking."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few mild cultural references and local-specific markers (e.g., raga, Banjarin, railway context, Jodhpur/Ajmer), but it does not rely heavily on external texts, myths, history, brands, or broad cultural allusion. The style is more original and scene-driven than allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names a cultural setting and characters, but it does not ask for dense allusions to myths, history, brands, or external texts. Any specific references are optional worldbuilding choices, not required by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on Ajmer Junction platform, with additional nearby but distinct places referenced or used in the action: the hospital gate/area, Savitri’s village, and the journey toward Jodhpur. These are more than one locale, but not many separate regions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly centers the story on a train platform and also mentions the child's earlier abandonment and the caregiving history, which can motivate additional locations. However, it does not require a specific number of locales or movement among several places, so the exact scope is not directly specified."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one central conflict—ownership and care of the infant—with only small secondary elements around the railway setting and the police procedure. There are no multiple independent arcs competing with the main plot.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly defines one main plot: the Havildar resolving a custody dispute between the two women. It does not ask for any secondary arcs, so the absence or presence of minor subplots is not directly determined by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not condemn or fully endorse either woman. It treats Savitri's abandonment as painful and wrong, but also understandable, and it honors Leela's caretaking without erasing Savitri's motherhood. The ending is deliberately shared and unresolved in a morally mixed way.",
+      "prompt_driven": true,
+      "prompt_basis": "the Havildar's struggle to define true motherhood amidst accusations of theft and abandonment, leading to an unexpected understanding of care between the two desperate women as the train departs",
+      "prompt_reasoning": "The prompt explicitly frames the moral conflict as one between a woman who abandoned the child and another who has nurtured it, and it calls for 'an unexpected understanding of care between the two desperate women.' That strongly points toward a mixed, non-binary moral stance rather than a fully affirmative or fully condemnatory one."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently states emotions directly with labels like 'exhausted,' 'desperate,' 'not well,' 'loved,' and names grief and pain explicitly, rather than relying mainly on behavior or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions must be conveyed, only that there should be a struggle over motherhood and an understanding between the women. Whether emotions are stated explicitly or implied is a stylistic choice, not something the prompt demands."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it includes several clear time shifts: a backward account of Savitri's eight months of pregnancy and abandonment, Leela's earlier discovery of the infant three weeks after her own daughter's death, and references to searching for three months. These disruptions are noticeable and repeated, though not so frequent or fragmented as to make the story highly non-chronological.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story about a dispute on the train platform, but it does not require flashbacks or non-linear structure. Time jumps are therefore not directly prompted, even if the backstory makes them likely."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ಮೃತದೇಹಗಳ ಹಾದಿಯಿಂದ ನೀನು ಅವಳನ್ನು ಗುರುತಿಸುವೆ",
+  "prompt_id": 1108,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and never addresses a 'you' reader or audience. Dialogue is directed at characters (Rai to Rack, Mexzin, and the simulation), not the reader. The closing 'ಟಿಪ್ಪಣಿ' (note) describes the story in the third person and does not speak to the reader directly. The feature list's values are inconsistent with the binary format rule, so I used 'no' as the binary value; the closest equivalent to 'no direct address' is 'no'."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several allusions: the city name 'New Carthage' (historical Carthage), the 'Catacomb' as a named underground space, the brand-like reference to 'ರೇಮನ್ ನೂಡಲ್' (Ramen noodles), and genre-inherited cyberpunk vocabulary (netrunner, ICE, neural jack) that evokes the cyberpunk tradition. These recur across the text but do not dominate it. The main texture is invented futuristic vocabulary rather than dense external references, so the rating is above 'one or two minor allusions' but well short of 'frequent allusions that shape the passage'."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears in regular, extended exchanges, such as the Mexzin phone calls, the confrontation with the Ice-Rai double, and the final talk with Rack-sim. However, a large share of the text is interior monologue, descriptive world-building, and short narrative beats, so dialogue does not dominate. Of the options, a balanced mix is the closest fit. It is not 'rare' (option 2) and not 'frequent with narrative linking' (option 4), since the narration carries much of the story."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The physical action stays within one city, New Carthage, and its lower strata. It moves among several distinct sites: the scrapyard where the arm is found, the Scrapyard 7 bar and terminal, the marketplace, the apartment, and the balcony. The Catacomb adds further virtual locales, including four layers and a simulated version of the city. These are many locales inside one region, not two to four separate places, and not multiple regions or worlds."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by a single main line (recovering Rack's data and his digital mind from Scrapyard 7). Secondary threads, such as Rai's internal conflict with her cynical former self, her relationship with Mexzin, and the police-corruption and Drag-arrest strands resolved in the epilogue, are real but minor and do not form multiple interwoven ensemble arcs. Multiple_interwoven_subplots_or_ensemble_arcs overstates the structure, and no_significant_subplots understates the parallel emotional and political threads."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative frames Rai's arc as growth: she moves from cold, self-interested mercenary logic toward loyalty, self-sacrifice, and accountability. She takes the risk on herself, refuses to kill the guards, and her actions bring down Drag. The epilogue presents her change as positive. Her flaws, such as self-deception and the earlier cynicism, are shown as things she overcomes rather than as a critique that undermines her. The ending's uncertainty about whether her change is 'good' is mild and does not overturn the affirmative framing, so ambivalent_or_morally_mixed is a plausible but weaker fit."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often rendered through bodily sensations and figurative images rather than labels or pure action. Examples include the throat tightening ('ಗಂಟಲು ಬಿಗಿದ ಅನ್ನಿಸಿತು'), a screw turning in her head, the taste of blood, a dry human eye that 'cannot cry', and 'ಅಸ್ಥಿ ಮಣ್ಣಾಯಿತ'. Explicit labels such as 'ಭಯ ಅನುಭವಿಸುತ್ತಿದ್ದಳು' and 'ಅಸಹ್ಯ ಹುಟ್ಟಿಸಿತು' appear only occasionally, and behavioral cues like the hand-clenching motif carry much of the meaning without being the main channel."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological within its sections, but it has recurring disruptions. Part 1 opens in medias res and interleaves flashbacks ('the first night', 'three years ago', the moment Mexzin first called). Part 10 returns to the same night after the climax, and the Epilogue jumps forward three months. These jumps are clearly signposted and do not scramble the sequence, so the disruption is moderate rather than sharp or constant."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

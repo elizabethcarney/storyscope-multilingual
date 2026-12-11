@@ -1,0 +1,67 @@
+{
+  "story_title": "ವಿಧಿ",
+  "prompt_id": 1080,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted speech is central to many scenes (grandmother's claims, the calls with Dr. Sulochana and Dr. Narendra, the exchanges with Dawn), but substantial passages of first-person narration, description (the banyan tree, the play-house, the moonlit garden), interior reflection, and the notebook excerpt carry much of the text. Dialogue is not dominant enough for option 4 or 5, and it is far from rare, so the balanced mix fits best."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit allusions: Schrödinger's equations, David Bohm's 'implicate order', Vedanta concepts (chit, brahman, maya), a Mahabharata painting on the clinic wall, and a Sanskrit line carved on the play-house. These recur across the notebooks and clinic scenes. They are not dominant, though. The narrative centres on a family drama, and the allusions serve as texture and intellectual framing rather than shaping the whole passage, so the density fits 'several allusions but not dominant' better than 'frequent' or 'very dense'."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person (Meera) and never turns to an outside audience. The only second-person address to a reader-like figure is Tatha's notebook note, 'ಮೀರಾ, ನೀನು ಇದನ್ನು ಓದುತ್ತಿದ್ದೀ...', which speaks to Meera as a character within the fiction, not to the reader as such. Grandmother and Dr. Sulochana address Meera, and the story keeps its frame closed."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's physical action unfolds in a few distinct places: the grandmother's house and its backyard (the central locale), Meera's home where Dan stays in his VR pod, and Dr. Narendra's clinic in the city. The hospital and holographic facility appear only by reference or on screen. The virtual and metaphysical 'other dimensions' are not physical locales, and all the places sit within one city, so the count is two to four rather than a single location, a regional spread, or a multiworld setting."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving through consecutive days (the drive, the next morning's notebook reading, the doctor visit, the full-moon night, the following morning, and a one-week-later epilogue). Disruptions are mild and infrequent: embedded flashbacks to the grandfather's notebooks and his final letter, the grandfather's recalled instructions to Lalita, and a brief reference to the narrator's six-month-earlier first sighting of the play house. None of these sharply breaks the forward flow, so the score sits at the low-middle of the scale."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensations and figurative images. Mira's stomach 'sinks' at the bend, she holds her breath, her hands tremble while reading the notebooks, and her grandmother's release is shown as 'clouds dissolving to reveal the sky.' Behavioral cues such as hanging up the phone and holding hands also appear, and a few explicit labels occur (e.g., 'ಭಯ ಅನ್ನಿಸಿತ್ತು'), but embodied and metaphorical rendering is the dominant mode."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line follows Meera, her grandmother Lalitha, and the grandfather's notebooks. Dan's withdrawal into the VR pod and his eventual reconciliation form the one substantive secondary thread, and the doctors' consultations are supporting strands. The story has two or so secondary threads rather than an ensemble of multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Meera moves from skepticism to a considered moral choice: she refuses the holographic substitute, stands by her grandmother's autonomy, and chooses presence over control. The narrative validates her growth and her steadfast love without any tragic flaw or subversion. The supernatural outcome stays ambiguous, but the evaluative stance toward her is clearly affirmative rather than ambivalent."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "Blackthorn",
+  "prompt_id": 1097,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is highly original and mythic in feel, but it does not rely on clear external references to named texts, myths, historical events, brands, or cultural artifacts. Any seasonal personification and folk-tale atmosphere are internal to the story rather than explicit allusion.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up an original fairy-tale premise with seasonal personification, but it does not ask for references to any outside texts, myths, brands, or historical/cultural artifacts. So the absence of clear allusions is not specifically caused by the prompt; it is simply a natural result of this original setup."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is written in first person and occasionally speaks in reflective generalizations, but it does not directly address the reader or audience as 'you'.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story told from the bush's perspective, which implies first person, but it does not ask the narrator to address the reader directly. Thus the 'no direct address' value is not specifically mandated by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by narration and descriptive interior reflection, with quoted speech appearing intermittently in short exchanges. Dialogue is clearly present, but it does not make up a balanced or dominant share of the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt requires dialogue or a particular amount of speech. It asks for a short story in the bush's perspective about its struggle and friendship, which could be mostly narrated or heavily dialogic, so the low dialogue proportion is not directly prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is overwhelmingly driven by one main arc—the relationship between Winter’s Bush and the snowdrop, plus the villagers’ misunderstanding. There are only minor secondary threads, such as the villagers’ evolving superstition and the seasonal conflict, but no multiple independent subplot lines.",
+      "prompt_driven": true,
+      "prompt_basis": "detail its painful struggle to protect the delicate snowdrop from both Winter's wrath and Spring's well-meaning, yet destructive, intervention. Explore the bush's silent suffering and its enduring, misunderstood friendship with the snowdrop, even as the villagers of Tomai revile it as Winter's Bush, which made Spring bleed.",
+      "prompt_reasoning": "The prompt specifies one main conflict: the blackthorn bush's struggle to protect the snowdrop from Winter and Spring, plus the villagers' misunderstanding. That naturally supports a single central arc with at most minor secondary threads, so the limited subplot structure is largely prompted."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist is ultimately presented sympathetically as protective and loyal, yet also fearsome, destructive to some extent, and implicated in the harm that others perceive. The story does not cast the bush as purely heroic or purely villainous; it emphasizes misunderstood, morally mixed action.",
+      "prompt_driven": true,
+      "prompt_basis": "detail its painful struggle to protect the delicate snowdrop from both Winter's wrath and Spring's well-meaning, yet destructive, intervention. Explore the bush's silent suffering and its enduring, misunderstood friendship with the snowdrop, even as the villagers of Tomai revile it as Winter's Bush, which made Spring bleed.",
+      "prompt_reasoning": "The prompt explicitly asks for a story about the bush's 'painful struggle' and 'silent suffering' while also showing it as protecting the snowdrop, yet misunderstood and reviled. That combination directly points to a morally mixed, sympathetic but not purely heroic protagonist."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is overwhelmingly centered on one main place: the blackthorn bush on the hilltop/ridge above the village of Tomai. Other spaces like the village, road, and hill slope are mentioned, but they function as nearby references rather than distinct inhabited locales in their own right.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of the blackthorn bush, rooted on the rocky hill above the village of Tomai",
+      "prompt_reasoning": "The prompt gives a single primary setting: the blackthorn bush on the rocky hill above the village of Tomai. Other places are only adjacent references, so a one-location scope is directly encouraged by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly chronological and reflective, but it repeatedly shifts backward to 'long ago' and earlier winters, then returns to the present of the bush’s annual waiting. These time jumps are noticeable but not frequent enough to fully disrupt the story’s overall forward flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require time jumps or a non-linear structure; it only asks for the bush's perspective and the specified conflict. Any retrospective shifts would be a writerly choice, not something explicitly supplied by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed mostly through bodily and sensory imagery—cold, pain, sap, shivering, bending, bruising, warmth, and seasonal metaphors—rather than explicit labels. Even when feelings are named, they are usually embedded in physical states and natural imagery.",
+      "prompt_driven": true,
+      "prompt_basis": "detail its painful struggle to protect the delicate snowdrop from both Winter's wrath and Spring's well-meaning, yet destructive, intervention. Explore the bush's silent suffering and its enduring, misunderstood friendship with the snowdrop",
+      "prompt_reasoning": "The prompt strongly favors embodied and metaphorical emotional expression by centering painful physical struggle, winter's wrath, spring's destructive intervention, and the bush's silent suffering. That kind of story is likely to convey emotion through bodily and sensory imagery rather than explicit labels."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 3
+    }
+  }
+}

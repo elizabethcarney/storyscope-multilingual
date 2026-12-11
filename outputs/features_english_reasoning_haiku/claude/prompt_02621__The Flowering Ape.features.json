@@ -1,0 +1,67 @@
+{
+  "story_title": "The Flowering Ape",
+  "prompt_id": 2621,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears throughout: the Kathy exchanges in Part One, the Sable and Cassia conversations, the Rue dialogue in the adjacency, the confrontation in Part Four, and the Master Elenne scene. Long stretches of interiority, description, and reflection in Parts Three and Seven, however, carry substantial narrative weight. Dialogue is neither rare nor dominant, so the balanced option fits best."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales (the Flowering Ape restaurant, the abandoned waterfront, the Gray Freighter, the wherespace adjacency, the Chartering School's offices and residential wing, the Design Institute dormitory), but nearly all of them sit within the Chartering District of one city. The wherespace adjacency is the one candidate for a separate realm, but it is framed as an edge of ordinary space rather than a distinct world, and the deep wherespace is never actually visited. That rules out a single primary location (1) and a multi-regional or multiworld setting (4 or 5)."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is largely self-contained, building its own invented world (the Chartering School, shepherds, wherespace, the Palimpsest). External references are sparse: a single explicit nod to a fairy-tale wardrobe, the idiom of whistling past a graveyard, and a few borrowed terms like 'hypnagogia' and 'palimpsest' that carry only light cultural weight. These are minor, not a dense or shaping allusive texture, so the passage fits 'one or two minor allusions' better than 'several allusions but not dominant'."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person past tense, addressed to no one. Its 'you' constructions are generic ('nobody warned you,' 'you could see the shape of the hand') and describe experience rather than speaking to a reader or audience as such. No character addresses the reader. The story's only explicit address is the 'Goodnight, Kathy' exchange, which is within the fiction. The value list offers 'no direct address' as the option, though the format rule says binary features take 'yes' or 'no'; I followed the explicit value list."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line follows Maren's growth from passive observer to active participant. Two secondary threads sit beside it: the Kathy-Cassia history, which produces the cruelty and apology beat, and Sable's backstory with the Meridian's builder. Together they are minor and serve the main arc rather than forming an ensemble with independent arcs, so the story does not qualify as multiple interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Maren's central flaw is her habit of detached watching, which the narrative explicitly names ('This was, I knew, one of my problems'). She breaks that pattern by confronting Cassia and then choosing to enter the adjacency. Although she violates School rules, the story frames the transgression as honest growth, and Master Elenne ends by saying 'We already have' begun her real training. The narrative's evaluative stance toward her is warm and affirming, with her curiosity presented as a virtue rather than a tragic overreach."
+    },
+    "TMP_ORD_010": {
+      "value": 1,
+      "reasoning": "The story moves forward in strict chronological order across seven parts and an epilogue, from the evening at the Flowering Ape to the Freighter trip, the return, the night of reflection, and the next morning. Backstory appears only as brief, non-disruptive summary: Sable's bonding at fourteen, Kathy and Cassia's history, the Meridian builder's departure, and Maren's two years of training. These asides do not interrupt or rearrange the sequence of events, so the narrative flow is essentially unbroken."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensation and figurative perception. Narration describes feelings as colors (Kathy as 'yellow-green,' later 'gray'), textures ('the texture of deflation'), physical pressure ('like a hand against frosted glass,' 'pressed against my skin like weather'), and temperature ('a sudden warmth, a quickening'). Milk turning and a tide are used as metaphors for shifts in mood. Explicit emotion labels do appear ('anger,' 'mild anxiety,' 'curious'), but they are sparse and usually embedded in sensory description. Behavioral cues are present but secondary, and the emotions are not consistently ambiguous, since the narrator's perception makes them fairly legible."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

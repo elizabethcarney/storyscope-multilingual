@@ -1,0 +1,96 @@
+{
+  "story_title": "ಮೃತದೇಹ ಪರೀಕ್ಷಾ ಕೊಠಡಿ ನಾಲ್ಕು",
+  "prompt_id": 1099,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story is mostly narrated in prose, but direct quoted speech appears frequently throughout key scenes, especially in the hospital and morgue, with narrative passages linking and framing the dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a morgue/hospital scene with medical staff speaking, including Howard hearing them talk as if he is dead and preparing an autopsy. That strongly implies some direct dialogue, but it does not specify how much dialogue versus narration the story should contain, so the exact proportion is a writerly choice."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays focused on Howard’s experience and never directly addresses the reader or audience with a second-person 'you'.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt never asks for direct address to the reader; it stays focused on Howard's first-person experience and the hospital events. So the absence of fourth-wall breaking is not explicitly dictated by the prompt, only by the chosen point of view and style."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several cultural and textual references, such as National Geographic, Smithsonian, ECG, ICU, and medical/autopsy terminology, plus generic institutional references. However, these allusions do not dominate the prose or create a heavily intertextual texture; the story remains primarily self-contained and atmospheric.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the subject matter and key events, but not any allusive density or references to external texts, brands, or cultural artifacts. Any mentions like medical terminology or institutions would be incidental stylistic choices rather than something the prompt requires."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small number of distinct places: the swamp/field where Howard is bitten, the hospital mortuary/autopsy area (including the preparation and examination room), the ICU, and briefly Howard’s home. These are more than one but clearly not many or multi-regional.",
+      "prompt_driven": true,
+      "prompt_basis": "ತಾನು ಎಚ್ಚರಗೊಂಡಾಗ ತಾನು ಗುರ್ನಿಯ ಮೇಲೆ ಜಿಪ್ ಮಾಡಲಾದ ಶವಚೀಲದೊಳಗೆ ಕಂಡುಕೊಳ್ಳುತ್ತಾನೆ, ಜ್ಞಾನಸಂಪನ್ನನಾಗಿದ್ದರೂ ಸಂಪೂರ್ಣವಾಗಿ ಅಚಲವಾಗಿರುತ್ತಾನೆ, ಮತ್ತು ಮೃತದೇಹ ಪರೀಕ್ಷಾ ಕೊಠಡಿ ನಾಲ್ಕಕ್ಕೆ ತಳ್ಳಲ್ಪಡುತ್ತಾನೆ. ವೈದ್ಯಕೀಯ ಸಿಬ್ಬಂದಿ ಅವನನ್ನು ಸತ್ತವನೆಂದು ನಿರ್ಲಕ್ಷ್ಯವಾಗಿ ಮಾತನಾಡುತ್ತಾ, ಮರಣೋತ್ತರ ಪರೀಕ್ಷೆಗೆ ತಯಾರಿ ಮಾಡಿಕೊಳ್ಳುವುದನ್ನು ಅವನು ಕೇಳುತ್ತಾ",
+      "prompt_reasoning": "The prompt explicitly sets up a small number of locations: Howard is on a gurney in a body bag and is pushed into 'mortal examination room four,' and the scene involves hospital staff and an autopsy preparation. It also specifies the snakebite origin, which naturally gives a brief prior locale, so a limited set of two-to-four locales is directly prompted."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative frequently and sharply jumps through time: it starts in the present crisis, then repeatedly shifts to memories, backstory, and explanatory flashbacks across different years and moments. These temporal moves are frequent and noticeably interrupt linear chronology.",
+      "prompt_driven": true,
+      "prompt_basis": "ತನ್ನ ಭಯ ಹೇಗೆ ಕ್ರಮೇಣ ಹೆಚ್ಚುತ್ತದೆಯೋ, ತಾನು ಇನ್ನೂ ಜೀವಂತನಾಗಿದ್ದೇನೆ ಎಂಬುದನ್ನು ಸೂಚಿಸಲು ಅವನು ಮಾಡುವ ನಿರಾಶೆಯ ಪ್ರಯತ್ನಗಳು, ಮತ್ತು ತನ್ನ ಅಚಲತೆಯ ಮೂಲ ಮರಣವಲ್ಲ, ಆದರೆ ಸಂಪೂರ್ಣವಾಗಿ ಗಮನಿಸಲ್ಪಡದೆ ಹೋಯಿರುವ ಹಾವು ಕಚ್ಚಿದ ಪರಿಣಾಮ ಎಂಬ ಭೀಕರ ಅರಿವು—ಇವೆಲ್ಲವನ್ನೂ ಕಥೆ ಅನ್ವೇಷಿಸಬೇಕು.",
+      "prompt_reasoning": "The prompt itself requires a sequence that begins with Howard waking in the morgue, then unfolds his escalating fear, his failed attempts to signal he is alive, and the later realization about the snakebite. It also explicitly asks for the story to explore that gradual fear and realization, which naturally encourages flashbacks and time shifts, though the exact frequency and sharpness are still a writerly implementation choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is dominated by Howard's survival in the morgue. There are only a couple of secondary arcs, mainly his memories of his daughter and his reflections on how the mistake happened, which support rather than interweave as independent subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on one main crisis: Howard trapped in the body bag and mortuary, hearing staff prepare the autopsy, and discovering the snakebite cause. It does not ask for any secondary plotlines, so having only one or two minor supporting arcs is not directly specified, even if it is a natural consequence of the premise."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately frames Howard as a sympathetic, resilient protagonist whose will to live and desire to return to his daughter are validated. The story’s ending is life-affirming, with his survival treated as a hard-won triumph rather than a flaw-driven downfall.",
+      "prompt_driven": true,
+      "prompt_basis": "ತನ್ನ ಭಯ ಹೇಗೆ ಕ್ರಮೇಣ ಹೆಚ್ಚುತ್ತದೆಯೋ, ತಾನು ಇನ್ನೂ ಜೀವಂತನಾಗಿದ್ದೇನೆ ಎಂಬುದನ್ನು ಸೂಚಿಸಲು ಅವನು ಮಾಡುವ ನಿರಾಶೆಯ ಪ್ರಯತ್ನಗಳು, ಮತ್ತು ತನ್ನ ಅಚಲತೆಯ ಮೂಲ ಮರಣವಲ್ಲ, ಆದರೆ ಸಂಪೂರ್ಣವಾಗಿ ಗಮನಿಸಲ್ಪಡದೆ ಹೋಯಿರುವ ಹಾವು ಕಚ್ಚಿದ ಪರಿಣಾಮ ಎಂಬ ಭೀಕರ ಅರಿವು",
+      "prompt_reasoning": "The prompt frames Howard as a sympathetic victim whose suffering and desperate attempts to prove he is alive are the emotional core. There is no hint of moral condemnation; instead the required events position him as a tragic, sympathetic protagonist, so the affirmative stance follows from the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotions primarily through bodily sensations and physical metaphors: fear as a 'seed' growing, an 'acid boiling' feeling, breath, trembling, pressure in the chest, and repeated attention to sensations instead of direct emotion labels. Although some explicit labels like 'fear' appear, the dominant mode is embodied and sensory.",
+      "prompt_driven": true,
+      "prompt_basis": "ಅವನು ಎಚ್ಚರಗೊಂಡಾಗ ತಾನು ಗುರ್ನಿಯ ಮೇಲೆ ಜಿಪ್ ಮಾಡಲಾದ ಶವಚೀಲದೊಳಗೆ ಕಂಡುಕೊಳ್ಳುತ್ತಾನೆ, ಜ್ಞಾನಸಂಪನ್ನನಾಗಿದ್ದರೂ ಸಂಪೂರ್ಣವಾಗಿ ಅಚಲವಾಗಿರುತ್ತಾನೆ, ಮತ್ತು ಮೃತದೇಹ ಪರೀಕ್ಷಾ ಕೊಠಡಿ ನಾಲ್ಕಕ್ಕೆ ತಳ್ಳಲ್ಪಡುತ್ತಾನೆ. ವೈದ್ಯಕೀಯ ಸಿಬ್ಬಂದಿ ಅವನನ್ನು ಸತ್ತವನೆಂದು ನಿರ್ಲಕ್ಷ್ಯವಾಗಿ ಮಾತನಾಡುತ್ತಾ, ಮರಣೋತ್ತರ ಪರೀಕ್ಷೆಗೆ ತಯಾರಿ ಮಾಡಿಕೊಳ್ಳುವುದನ್ನು ಅವನು ಕೇಳುತ್ತಾ, ಅವನ ಭಯ ಹೇಗೆ ಕ್ರಮೇಣ ಹೆಚ್ಚುತ್ತದೆಯೋ, ತಾನು ಇನ್ನೂ ಜೀವಂತನಾಗಿದ್ದೇನೆ ಎಂಬುದನ್ನು ಸೂಚಿಸಲು ಅವನು ಮಾಡುವ ನಿರಾಶೆಯ ಪ್ರಯತ್ನಗಳು, ಮತ್ತು ತನ್ನ ಅಚಲತೆಯ ಮೂಲ ಮರಣವಲ್ಲ, ಆದರೆ ಸಂಪೂರ್ಣವಾಗಿ ಗಮನಿಸಲ್ಪಡದೆ ಹೋಯಿರುವ ಹಾವು ಕಚ್ಚಿದ ಪರಿಣಾಮ ಎಂಬ ಭೀಕರ ಅರಿವು",
+      "prompt_reasoning": "The prompt explicitly asks for Howard's fear as it gradually intensifies and for the story to explore his desperate attempts and horrified realization. That invites emotion to be conveyed through physical panic, bodily helplessness, and sensory detail, though the specific metaphorical language remains up to the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 3
+    }
+  }
+}

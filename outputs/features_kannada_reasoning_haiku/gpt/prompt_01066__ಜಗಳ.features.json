@@ -1,0 +1,67 @@
+{
+  "story_title": "ಜಗಳ",
+  "prompt_id": 1066,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial and recurs across scenes: the early exchanges with Dan, the planning talk, the rules-of-the-attic exchange, the sung ballad, and Mrs. Bevan's confrontation. However, long stretches of descriptive narration and reflection carry much of the text, including the portrait of Warmly House, the character sketches of Mr. Bevan, Mrs. Bevan and Dr. Percy, the opening reflections, and the closing retrospection. Neither dialogue nor narration dominates, so the balanced option fits better than the frequent-dialogue option."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully moves between a few distinct physical places: the school playground and medical room, the Warmly house with its many rooms (music room, attic, hall, kitchen, garden), and the village edge. The imagined worlds (the 'Admiral Black-Eye' realm, the attic 'Parliament') are imaginative rather than physical locales. Because the core action stays within the school and the single Warmly house, the count sits in the two-to-four range rather than being a single location or a multi-regional setting."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: Latin medical terms ('Contusio ocularis', 'Haemorrhagia nasalis'), the mock opus title 'Opus 1' with the 'Ballad' form, the Admiral and pirate imagery ('ಕಡಲ್ಕಳ್ಳ', 'ಸಮುದ್ರದ ದರೋಡೆಗಾರ'), the Thunder Island title, and the 'Imbeciles' pun. These are spread across the text, but they do not dominate it. Most of the imagery and humor is original, so the text is not densely allusive, which rules out levels 4 and 5. The references are more than the one or two minor ones that level 2 would suggest, so 3 fits best."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized mainly around the narrator's friendship with Dan and their song-making. Secondary threads exist but stay minor: Mrs. Bevan's gradual shift from disapproval to grudging praise, the parents' unexpected engagement with the song at the end, and Dr. Percy's participation. None of these grows into a fully developed parallel plot with its own sustained arc, so 'multiple_interwoven_subplots' overstates the structure and 'no_significant_subplots' understates the side threads."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is presented with affection and nostalgia but with candid flaws. He admits he habitually 'decorates the truth,' provokes the fight, and is labeled by teachers and his mother as mischievous. The narrative neither glorifies him as a heroic figure (the 'Black-Eyed Commander' is ironic self-mythologizing) nor condemns him as tragically flawed. Its stance is warm but mixed, with his rebelliousness and dishonesty weighed against his imagination and capacity for friendship."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is a first-person retrospective that addresses only the story's internal characters. The second-person 'ನೀನು' appears only in Dan's dialogue, aimed at the narrator. The one explanatory aside ('ಇಲ್ಲಿ ಸ್ಪಷ್ಟಪಡಿಸಬೇಕು') clarifies a point about Mrs. Bevan's identity without addressing the reader or audience as such. Nothing in the text invokes a reader or listener directly, so 'direct address present' and 'yes' do not apply. Note that the format rules call for 'yes' or 'no' on binary features; I used the feature's own value label, 'no direct address', which corresponds to 'no'."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. The main episode (the fight, the recovery, the visit to Warmly, the song session, and the evening farewell) unfolds in clear sequence. The disruptions are limited: a retrospective frame ('ಬಹು ವರ್ಷಗಳ ನಂತರ', 'ಈಗಲೂ') that opens and closes the narrative, and a few brief summaries of recurring habits or Mrs. Bevan's traits. These are mild and do not scramble the order of events, so the value sits at the low end of the scale rather than at 3 or above."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story mostly conveys feeling through bodily sensation and figurative language rather than labels. The opening renders pain physically (swelling turning blue-black, blood tasting of salt, a nose that 'keeps dripping like disgust'), and the fight is felt as a white ringing in the ears. Emotional states are carried by metaphor: Dr. Percy's voice is compared to a 'mood' that shifts with his presence, and Mrs. Bevan's remarks are 'sharp needles.' Explicit emotion words do appear (e.g., 'ವಿಜಯೋಲ್ಲಾಸ', 'ಅಸಹ್ಯ'), and behavioral cues such as laughing, coughing theatrically, and standing still are frequent. But the dominant mode is embodied imagery and metaphor, so the other options fit less well."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

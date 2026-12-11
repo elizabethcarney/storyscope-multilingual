@@ -1,0 +1,96 @@
+{
+  "story_title": "《穆斯格雷夫仪式》",
+  "prompt_id": 2910,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial narration and description, but also regular quoted speech in key scenes (e.g., questions, accusations, explanations, and the ritual dialogue). Neither dialogue nor narration clearly dominates, so it reads as a balanced mix.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires a short gothic mystery with several required events and revelations, but it does not specify how much dialogue versus narration the story should contain. The balance of quoted speech and descriptive prose is a stylistic choice by the writer."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly moves among a small set of recurring places: the main manor house/interiors, the service wing/servants' rooms, the eastern oak grove, the bog, and the archive/land records. These are more than one primary locale but not a large regional or multi-regional spread.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt names several places and settings, but it does not require the story to stay within only a small number of locales. The exact scope of locations used is left to the writer."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and does not directly address the reader or audience with second-person apostrophes or explicit asides.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies a short story about certain characters and events, but it does not require or imply direct address to the reader. Whether the narration breaks the fourth wall is a separate stylistic decision."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit external references—e.g., Cambridge, Latin, German, the Carolus Rex/Charles I historical allusion, Cromwell, the English Civil War, and biblical quotation from Job—but these references support the atmosphere rather than dominate the prose. The story is primarily self-contained gothic fiction with historical texture, so the allusive density is moderate rather than frequent or overwhelming.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a dark historical secret and mentions the Musgrave ritual, but it does not demand any specific outside allusions such as Cambridge, Latin, German, Cromwell, or biblical references. Those allusions are additions by the writer."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is dominated by one main mystery, with a few secondary arcs: the romance and betrayal between Brenton and Rachel, and the backstory of the family secret. These interweave with the main investigation but do not form multiple equal-level subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "叙事要探究布伦顿秘密追寻这一仪式的动机，以及瑞秋·霍威尔斯绝望举动背后的原因，揭示一个由古老家族习俗所守护的黑暗历史秘密。",
+      "prompt_reasoning": "True. The prompt explicitly centers the story on one main mystery and also requires secondary elements: Brenton's secret pursuit of the ritual, Rachel's desperate act, and the dark family history secret. That naturally supports one or two minor subplots rather than multiple major arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats its central figures in a morally mixed way: Brenton is intelligent but exploitative and ultimately fatal; Rachel is betrayed yet enacts grim revenge; Musgrave is a keeper of tradition who also participates in concealment. The story does not frame one protagonist as purely heroic or purely villainous.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires Brenton, Rachel, and the family tradition to be part of a dark mystery, but it does not specify the moral stance the narrative should ultimately take toward the protagonist or central figures. An ambivalent moral framing is a writerly choice."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across multiple time layers: present investigation, past events from 20 years ago, 2 years ago, 8 months ago, 1645-1646, and later reconstructed chronology. These shifts are frequent and sharply disruptive to linear flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt calls for investigating motivations and revealing a hidden history, which may encourage backstory, but it does not require frequent time jumps or sharply discontinuous chronology. The complex temporal structure is not directly specified."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly, such as '快乐', '愤怒', '绝望', '沉默', '恐惧', and '悲伤', rather than relying mainly on ambiguous implication or purely physical description.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt says Rachel shows '异样的痛苦' and asks the story to explore motivations and despair, but it does not require emotions to be conveyed primarily through explicit labels rather than through action, implication, or imagery. The dominant emotional mode is a stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

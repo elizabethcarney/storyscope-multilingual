@@ -1,0 +1,89 @@
+{
+  "story_title": "认识迪伦的男人",
+  "prompt_id": 2527,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks directly to the reader or audience with 'you' in an addressive, second-person way. It remains third-person and observational, even when reflective.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about Crosthworth and specific events, but it does not require or suggest direct address to the reader. So whether the narration avoids fourth-wall breaking is a writerly choice, not a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story balances narration and dialogue. There are substantial descriptive passages and internal commentary, but repeated exchanges between Crosthworth and Kemi occur throughout, making dialogue neither rare nor dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the main characters and plot elements, but it does not say how much dialogue versus narration the story should contain. The balance of dialogue is therefore not directly prompt-determined."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the yellow room/company base, the road/travel route, and the Kadars' house with its interior spaces. These are more than one locale but far fewer than a broad regional or international spread.",
+      "prompt_driven": true,
+      "prompt_basis": "他在一个黄色房间里醒来，随后踏入一片荒凉、覆着薄雪的景观，去追回一台投影电视。跟随他的旅程来到一座破败不堪的房子",
+      "prompt_reasoning": "The prompt explicitly requires several places: a yellow room, a desolate snowy landscape, and a ruined house. That directly supports a small number of distinct locales, matching the assigned scope."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is almost entirely original and internally self-contained. It does not rely on notable references to external texts, myths, history, brands, or cultural artifacts beyond a few ordinary product names/models and a company name, which function as worldbuilding rather than allusion.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for any explicit literary, mythic, historical, brand, or cultural references. The story's lack of allusive density is therefore not directly imposed by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily driven by one central arc: the recovery worker's visit to the house and his growing moral awakening. A secondary arc exists around the daughter's attempt to preserve her father's body until burial, but it remains tightly woven into the main plot rather than branching into multiple separate subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "去追回一台投影电视。跟随他的旅程来到一座破败不堪的房子，在那里他遇到了卡米，并发现了一个令人毛骨悚然的秘密：她已故的父亲被存放在冰柜里。探讨克罗斯韦思的道德冷漠，以及在他努力应对这一可怖处境时展开的超现实事件",
+      "prompt_reasoning": "The prompt clearly specifies one main plot and one notable secondary element: Crosthworth's journey to recover the television, and the encounter with Kemi plus the secret about her dead father in the freezer. That directly points to a story with one or two minor subplots rather than none or many."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist is not portrayed as purely heroic or purely flawed. He begins as a detached enforcer of debt recovery, yet gradually shows empathy and quietly bends the rules to help the daughter. The narrative ultimately treats him as morally mixed: complicit in an oppressive system, but capable of humane choice and self-discovery.",
+      "prompt_driven": true,
+      "prompt_basis": "探讨克罗斯韦思的道德冷漠，以及在他努力应对这一可怖处境时展开的超现实事件；他直面自己所栖身的被遗忘世界的严酷现实，以及他那段伪造过往的回声",
+      "prompt_reasoning": "The prompt explicitly asks to explore Crosthworth's moral indifference and his struggle with the horrible situation. That invites an ultimately mixed or ambivalent treatment of the protagonist rather than pure heroism or pure condemnation."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters' emotions are directly named and explained in the narration and dialogue (e.g., '认命', '愤怒', '不适', '孤单', '尊严'), rather than mainly implied through body language or metaphors.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for emotional and surreal material, but it does not specify that emotions should be stated explicitly rather than implied. The way emotions are conveyed is thus a stylistic choice beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 7,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 0
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

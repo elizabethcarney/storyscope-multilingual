@@ -1,0 +1,96 @@
+{
+  "story_title": "The Fight",
+  "prompt_id": 1066,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many direct speech exchanges throughout, especially in the middle sections, but they are still interwoven with substantial narration, reflection, and descriptive passage. Dialogue is frequent enough to stand out, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly asks for a short story about the narrator's afternoon, including the friendship with Dan and shared rebellion, which strongly invites lots of back-and-forth conversation. However, the exact proportion of dialogue versus narration is not specified, so the specific balance is a writerly choice rather than directly determined by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and reflective, but it never directly addresses the reader or audience with 'you' in a direct apostrophic way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story told \"from the perspective of the narrator,\" which establishes first-person narration, but it does not require or suggest direct reader address. Whether the narrator breaks the fourth wall is not determined by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few recognizable external references—Guy Fawkes, Hector and Achilles, Caesar, church/Greek allusions, and some historical-religious imagery—but they are sporadic and mainly decorative rather than forming a dense allusive network.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes a few specific names and references, such as \"Dr Percy\" and \"Warmley,\" but it does not require any particular density of allusions to myths, history, brands, or external texts. The level of allusive texture is therefore a stylistic choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small number of distinct places: the narrator’s home, the school area/recreation ground and nearby street, and Dan’s house Warmley with its garden/shed landscape. These locales recur and shape the action, but the story does not spread across many regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "their afternoon of shared rebellion against the adult world, from composing elaborate duets with Dr Percy to exploring their secret, fantastical inner lives, all while navigating the peculiar behaviour of guests like Mrs Bevan in Dan's splendidly untidy house, \"Warmley.\"",
+      "prompt_reasoning": "The prompt names several concrete places and settings the story must cover: the playground brawl, Dan's house \"Warmley,\" and the afternoon's movement through that space. This naturally constrains the story to a small number of locales, supporting a two-to-four-locale structure."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one main arc—Henry’s fight, punishment, and discovery of Dan/Warmley—with a few small secondary threads (the mutiny song, the bishop gag, family reactions), but no multiple competing plotlines.",
+      "prompt_driven": true,
+      "prompt_basis": "a mischievous boy whose black eye and bloody nose after a playground brawl lead him to an unexpected friendship with Dan, his equally imaginative and artistic new companion. Follow their afternoon of shared rebellion against the adult world, from composing elaborate duets with Dr Percy to exploring their secret, fantastical inner lives, all while navigating the peculiar behaviour of guests like Mrs Bevan in Dan's splendidly untidy house, \"Warmley.\"",
+      "prompt_reasoning": "The prompt specifies the main story arc and a few secondary elements: the brawl leading to friendship, the afternoon of rebellion, the duets with Dr Percy, and the odd guests at Warmley. That setup supports one main plot with a couple of minor subthreads, so the subplot density is largely prompted."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately celebrates Henry’s imagination, defiance, and newly found friendship. Although he is mischievous and disobedient, the story frames him positively as spirited, creative, and entering a meaningful new world rather than condemning him.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of the narrator, a mischievous boy whose black eye and bloody nose after a playground brawl lead him to an unexpected friendship with Dan, his equally imaginative and artistic new companion. Follow their afternoon of shared rebellion against the adult world, from composing elaborate duets with Dr Percy to exploring their secret, fantastical inner lives, all while navigating the peculiar behaviour of guests like Mrs Bevan in Dan's splendidly untidy house, \"Warmley.\"",
+      "prompt_reasoning": "The prompt frames the narrator as \"a mischievous boy\" but places him in a sympathetic, adventurous light and centers the story on an \"unexpected friendship\" and imaginative rebellion. That makes an ultimately affirming treatment of the protagonist strongly encouraged by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narration is mostly linear within a single day, but it repeatedly jumps backward and forward to frame the school fight, then the home confrontation, then the visit to Warmley, with occasional retrospection and summary. These shifts are noticeable and sometimes disruptive, but they do not create a heavily fragmented timeline.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt organizes the story around a single afternoon and specific required events in sequence, which encourages mostly linear chronology. But the degree of temporal jumping or discontinuity is not explicitly specified, so this particular level of disruption is not directly prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed mainly through physical imagery and metaphorical description—e.g., the narrator's face is described as a 'wicked little oyster,' 'plum,' 'bulged and bent,' and reactions are shown through bodily cues like crying, silence, laughter, and posture rather than direct emotional labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about a mischievous boy with imaginative, artistic impulses and fantastical inner lives, which may encourage vivid, sensory emotional writing. Still, it does not specifically require that emotions be conveyed primarily through bodily imagery and metaphor rather than labels or action."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

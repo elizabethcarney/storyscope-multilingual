@@ -1,0 +1,67 @@
+{
+  "story_title": "ಒಂಟೆಯ ಬೆನ್ನು",
+  "prompt_id": 2683,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves among several distinct spots: Perry's third-floor apartment, the Talihoo Club ballroom, the streets and taxi ride between them, and the tea shop near St. Bartholomew's. The city is never named and the action stays within one urban area (the story mentions London or New York only as a comparison), so it is many locales within one region rather than multi-regional or international. The apartment and club dominate, which keeps it from being a richer multi-locale spread, but the tea shop and the ride between sites add further distinct places."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage has several explicit external references: the Jazz Age setting, the mock Bible-style wedding vows (\"Dearly beloved\"), the commedia dell'arte Columbine, the fox-trot, the French novels on Percy's shelf, and the Saint Bartholomew church setting. These recur, but they do not dominate the texture. Most of the prose relies on invented imagery and characterization rather than on external texts or cultural artifacts, so the density sits at 'several allusions but not dominant' rather than 'frequent' or 'very dense'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is Perry and Betty's relationship. Secondary threads include Pim's legal warning about the mock marriage certificate, the fortune-teller's scandal-hunting, Jo's running commentary, and the cameo lives of Raymond Vaughn and the party guests. These add texture and complicate the central plot, but none develops into a substantive arc of its own, so they are minor subplots rather than an interwoven ensemble."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Perry is neither celebrated nor condemned. He is shown as evasive, drunk, cruel in his wit, and unwilling to commit, yet he is given a sincere confession and a happy ending. The narrative still keeps his comic self-deception and his habit of retreating into jokes, so it does not treat him as a heroic figure. His flaws are not portrayed as a tragic cause of ruin either, which rules out critical_tragic_flaw. Subversive_or_antiheroic doesn't fit because the story rewards his growth."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue runs through the central scenes (the quarrel, the costume dialogue with Joe, the wedding exchange, the teahouse conversation), but long stretches of narration carry the story. These include the reflective passages on the Jazz Age, the description of the costume and the ballroom, Perry's inner states, and the closing summary. Dialogue is not dominant enough for option 4 or 5, and it is far from rare, so the balanced option fits best."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never turns to a 'you' who is the reader. Its generalizing remarks ('ರೋಷದಲ್ಲಿ ಹೇಳಿದ ಮಾತುಗಳನ್ನು ನಾವೆಲ್ಲ ಮರೆಯಬಹುದು', 'ಸಮಾಜ ಸತ್ಯಕ್ಕಿಂತ ಉತ್ತಮ ಕಥೆಗಳನ್ನು ಸದಾ ಇಷ್ಟಪಡುತ್ತದೆ') are aphoristic third-person generalizations, not addresses to an audience. The characters' 'you' is always dialogue aimed at another character (Bettie, Perry, Hudson, Joe). The story has no frame-breaking or reader-directed voice, so the 'no direct address' option fits better than 'direct address present'. The format rule asks for yes/no, but the feature's own value list uses this label for the negative case, and I followed the feature's own list."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensations and metaphors, such as 'ಕಪಾಳಕ್ಕೆ ಹೊಡೆದಂತಾಯಿತು' (like being slapped), 'ಹೃದಯವು ಒಂದೇ ಹೊಡೆತ ತಪ್ಪಿದಂತಾಯಿತು' (heart skipped a beat), 'ಹಲ್ಲು ಕಚ್ಚುವಷ್ಟು ನೋವು' (pain that clenches the teeth), 'ಹಿಮದಂತೆ ತಣ್ಣಗಾಗಿದ್ದ' (cold as ice), and 'ಒಳಗೆ ಏನೋ ನಿಧಾನವಾಗಿ ಶಾಂತವಾಯಿತು' (something inside quietly settled). Behavioral cues such as slamming the door, drinking, and costume choices are also present, but the bodily and metaphorical framing recurs most consistently. Explicit emotion labels appear only occasionally, such as 'ಭಯ' or 'ಬೇಸರ', and the emotions are not kept consistently ambiguous or suppressed."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative runs largely in chronological order: the quarrel, the costume arriving, the ball, the proposal, and the next morning's tea shop unfold sequentially. Disruptions are mild. The story opens in medias res with a brief reference to the argument, the night is framed by short time-markers like 'an hour earlier', and the ending leaps forward months and years to the wedding and later marriage. These jumps are clearly signposted and do not scramble the main line, so the score is low but not the minimum, given the epilogue's sharper forward leap."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

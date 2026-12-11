@@ -1,0 +1,67 @@
+{
+  "story_title": "FOUNTAIN OF AGE",
+  "prompt_id": 1088,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Most of the text is first-person narration: reflection, exposition about the domes and the D-treatment, and extended interior monologue. Chapters 1–9 contain almost no quoted speech. Dialogue appears mainly in the clinic scene, the psychologist session, the garden conversations with Daria, the night-time scenes, and the epilogue. These passages are substantial, but they make up a minority of the whole, so the balance falls on the 'rare but present' side rather than 'balanced'."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is almost entirely self-contained invented worldbuilding (Consolidation, Sequene Orbital, Meridian, Dome numbering). Real external references are sparse and brief: the Labrador Retriever breed, Romania and the European network, the Midwest ruins, the 'God's own jewelry' simile, and an unnamed painting that is never identified. None of these shapes the passage or invites interpretive engagement with an outside text, so the density sits at the minor end rather than at the level of several or frequent allusions."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator repeatedly addresses the reader as 'you' in ways that acknowledge an audience. The opening is 'Let me tell you something about the future,' and Chapter 1 adds 'I'm telling you all of this because of what happened with the robo-dog.' Other examples include 'trust me' and 'Let me tell you about the orbitals, for those of you who've never had occasion to think about them.' The narrator also frames the account as something being told to someone ('I'm telling you...'), so the reader is treated as a listener. The alternative, no direct address, does not fit the text, and the binary rule requires 'yes' or 'no', so 'yes' is the correct value."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across several distinct locales spread over a planet and into orbit: Dome Fourteen (the narrator's apartment, the renewal clinic, the commercial district), Dome One (the transit hub and launch facility), the Spine mag-rail connecting the domes, the Sequene Orbital (ascent vehicle, residential ring, garden, staff module), and Dome Three (the journalist's city). Dome Seven and Dome Nine also appear as meaningful past or working locations. This spans multiple domes across the planet plus an orbital station, which exceeds a single region. It does not reach the multiworld option, since everything takes place in one planetary system."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main arc is Trick's search for and reunion with Daria. The orbital conspiracy (access anomalies, the D-treatment's hidden affective suppression, the dead residents, Pryor's complicity, the journalist publication) is a substantive secondary strand that interweaves with the main plot. Sector, Callum, and Daria's later advocacy work are smaller threads. That makes one or two significant secondary strands rather than multiple interwoven subplots or an ensemble of arcs, since the story is tightly centered on two principal characters."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Trick is a former thief who lies on his orbital application, uses his hacking skills, and smuggles data off the orbital. The narrative also critiques his decades of avoidance, his substitute-object sentimentality (the ring), and his self-described inability to be vulnerable. Yet the story ultimately affirms him through his courage, his self-awareness, and his reunion with Daria, and it finishes on a warm, redemptive note. The stance is therefore neither a clear heroic endorsement nor a critique centered on a single tragic flaw, but a mixed evaluation of a flawed man who acts well."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological, moving forward through the ring breaking, the renewal, the ascent, the discovery, and the descent. Backstory is inserted often, including the ring's origin, the safe-house departure, the D-treatment's history, and recollections of thirty-one years ago. These digressions are clearly signposted and do not fragment the main sequence. The sharpest disruptions are the opening retrospective frame ('Let me tell you something...') and the three-month epilogue leap. The overall effect is moderate interruption rather than the heavy, scrambled disruption a score of 4 or 5 would require."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through bodily sensation and figurative comparison. Examples include the narrator's 'pang,' the back of his neck prickling, a laugh 'that has a lot of other things in it,' a knot 'working itself loose,' and Daria's distance described as 'a film of glass.' Explicit labels appear ('I loved you,' 'I was angry'), but they are less frequent than these embodied and metaphorical renderings. Behavioral cues such as sitting on the floor or Sector's chin on the knee are common but usually paired with sensory or figurative description. Suppression is a plot theme, but the story does not render emotion as consistently ambiguous, since it repeatedly makes feelings legible through imagery."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

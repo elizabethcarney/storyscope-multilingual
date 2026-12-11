@@ -1,0 +1,96 @@
+{
+  "story_title": "The Stolen Bairn and the Sìdh",
+  "prompt_id": 2601,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains a few clear external-cultural references, especially to Celtic/Scottish folklore terms like the Sìdh/Sìdhean and to the Atlantic island setting, but it does not rely heavily on a wide range of outside texts, myths, history, or brands. The allusive texture is present but not dense or dominant.",
+      "prompt_driven": true,
+      "prompt_basis": "the powerful and ancient Sìdh; the mystical Sìdhean",
+      "prompt_reasoning": "True to some extent: the prompt explicitly requires 'the powerful and ancient Sìdh' and 'the mystical Sìdhean,' which strongly invites Celtic/Scottish folkloric allusion. However, the low density value itself is not directly specified by the prompt; the prompt only supplies a folkloric frame, not how allusive the full story should be."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person throughout and does not directly speak to the reader or audience with a 'you' or similar address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for direct reader address or any metanarrative device. A no-direct-address value is therefore a consequence of the story's chosen narration style, not something explicitly supplied by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story is mostly narrated in descriptive prose with extended third-person narration, but it includes multiple substantial dialogue scenes (especially with Catrìona, the Sìdh king, and at the ending). Dialogue is important, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a 'short story' and specifies a plot that would naturally involve encounters, but it does not require any particular amount of dialogue. The balanced mix value comes from the writer's execution rather than the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of distinct places: the clifftop path/village coast, the eider-duck nesting shore by the broch, Catrìona's cottage/blacksmith's workshop in the village, and the Sìdhean beneath the north headland. These are more than one locale but remain within one regional setting rather than spanning multiple regions or worlds in an extended way.",
+      "prompt_driven": true,
+      "prompt_basis": "After her child is taken from a cliffside path, she must journey far and create two unique and incomparable objects—a cloak of eiderdown and a harp of golden hair and bone—to bargain her way into the mystical Sìdhean",
+      "prompt_reasoning": "The prompt explicitly supplies several key locales: the cliffside abduction point, the journey, the making of the two objects, and the mystical Sìdhean. That said, the exact count and scope of locales is still an interpretive choice, though this value is largely shaped by the prompt's required settings."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is dominated by Moira's quest to recover her child. There are a few secondary arc elements—gathering the cloak, making the harp, and serving seven years in the Sìdhean—but they all directly support the central rescue narrative rather than forming separate interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on one main quest with required intermediate tasks—the cloak and harp—to reach the bargain. It does not explicitly ask for separate subplots, so the limited subplot density is only indirectly prompted by the single central rescue arc."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately endorses Moira as courageous, loving, and morally admirable. Her sacrifices are framed as meaningful and triumphant, and the ending confirms her reunion with her son and the affirmation of her devotion rather than condemning her actions.",
+      "prompt_driven": true,
+      "prompt_basis": "the lass, a determined young mother, who embarks on a relentless quest to reclaim her stolen bairn",
+      "prompt_reasoning": "The prompt strongly frames the mother as 'determined' and emphasizes 'the limits of a mother's resolve' in a quest to reclaim her child, which points toward an ultimately sympathetic or heroic treatment. The affirmative-heroic stance is therefore directly encouraged by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily feeling and metaphorical description, such as Moira sensing her child's taking as 'a cold pressure against her sternum' and 'a sudden weightlessness,' rather than through direct emotional labels or only external actions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions should be conveyed, only the plot and stakes. Embodied-sensations-and-metaphors is a stylistic choice by the writer, not a direct consequence of the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly proceeds linearly, but it includes several marked time jumps and ellipses: from the initial loss to 'the days after,' then day-by-day and week-by-week sequences in November, a three-day and seven-year interval, and a leap from the bargain to the child’s return. These shifts are noticeable and recurring, though they do not create a heavily fragmented or nonchronological structure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a sequence of events but does not require discontinuous time jumps, ellipses, or a particular temporal structure. The degree of chronological discontinuity is therefore not directly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

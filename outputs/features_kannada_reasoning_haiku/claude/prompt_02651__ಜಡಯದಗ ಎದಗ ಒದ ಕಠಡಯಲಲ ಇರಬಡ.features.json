@@ -1,0 +1,67 @@
+{
+  "story_title": "ಜೋಡಿಯೊಂದಿಗೆ ಎಂದಿಗೂ ಒಂದು ಕೊಠಡಿಯಲ್ಲಿ ಇರಬೇಡಿ",
+  "prompt_id": 2651,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "No one addresses the reader or an audience as such. The narrator tells the story in first person as an internal reflection, with no 'you, reader' or similar. The 'you' that appears is Ali's direct speech to the narrator, who is a character in the camp kitchen. Ali's 'ಮಗನೇ' ('son' or 'boy') is a within-story address to that listener, not to the reader. The story's closing lesson is framed as the narrator's own decision, not an appeal to readers. Because the response format requires 'yes' or 'no', and the story contains no reader-directed address, the answer is 'no'. The listed label 'no direct address' corresponds to this value."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in a handful of exchanges, mostly Ali's monologues in the frame and a few short lines from Fanny and Jo. Most of the Harlem backstory, the marriage, and the aftermath are rendered as summarized narration and reflection, with dialogue reported indirectly or absent. Dialogue is present but clearly subordinate to narration, so it fits 'rare but present' better than a balanced mix or frequent dialogue."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story names real places (Catskills, Harlem, Trinidad, Manhattan) and mentions cultural details like scrambled eggs and a horseshoe ring. These are setting markers and local color rather than allusions to external texts, myths, or history. The passage has no literary echoes or mythic references. At most one or two minor cultural references stand out, so the value is 2 rather than a denser allusive texture."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's meaningful physical locales are the summer camp kitchen (the frame), the Harlem apartment building and its diner (the main past events), and the hospital (the recovery). Trinidad appears only as remembered background. That makes about four distinct locales, which fits the two-to-four range. The 'many within one region' option is weaker because the story does not roam widely through many New York sites. Its locales are few and each is clearly anchored."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Ali's account of his affair with Fanny and his fall. Two secondary threads run alongside it: the Joe–Fanny marital strain, which is shown through quarrels, silence, and the ring disappearance, and the narrator's frame, which covers the camp work and the closing decision. Both are substantive but serve the central story rather than forming an ensemble of equal arcs, so the count is small rather than multiple interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Ali commits a real moral transgression by entering a shared domestic space and an affair with a friend's wife, and he later admits he was wrong ('ತಪ್ಪು'). The narrative does not condemn him as a villain, though. It shows his loneliness, the emptiness that drove his despair, and his dignity after the injury, and it lets him judge his own past with candor. The stance is sympathetic but not absolving, which fits a morally mixed evaluation better than a heroic, purely tragic-flaw, or subversive reading."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and figurative language rather than labels. Ali's mind 'felt empty' (ಖಾಲಿ ಆಗಿತ್ತು), his inner room 'narrowed' and 'waves beat' against him, and the narrator's hands show 'cracks' that echo his pain. Other cues include sighs, tearful eyes, and 'the red of pain' on Joe's face. Explicit labels such as 'ನೋವು' (pain) appear occasionally but are not the dominant mode. Behavioral cues alone would miss the frequent metaphorical interiority, and the emotions are not consistently ambiguous or suppressed."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story uses a clear frame: a present-tense kitchen scene with the narrator peeling potatoes and washing dishes, which is interrupted by Ali's embedded Harlem narrative. Within that narrative, the events of the apartment are told in largely chronological order (first month, second month, third month, fourth month). The jumps are noticeable but not fragmented: the frame returns at section breaks, and the story flags its retrospective stance with phrases like 'ಇವತ್ತಿಗೂ' ('even today'). Those signals make the shifts sharp enough to register, but they stay contained and do not repeatedly scramble the sequence, so the score is moderate rather than high."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

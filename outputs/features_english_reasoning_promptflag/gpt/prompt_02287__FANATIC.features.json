@@ -1,0 +1,96 @@
+{
+  "story_title": "FANATIC",
+  "prompt_id": 2287,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by narration, description, and Yuri-centered analytical exposition, with multiple stretches of non-dialogic text. Direct speech appears regularly in key scenes, but it does not approach a balanced share of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, characters, and approximate length, but it does not require a narration-heavy or dialogue-light presentation. The low dialogue proportion is a stylistic choice by the writer rather than a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit allusions that shape its texture and political atmosphere: the Committee of Public Safety, Saint-Just/Rousseau, Nouveau Paris, revolutionary slogans, and broader French Revolutionary iconography. These references are recurring and meaningful, though the passage remains understandable without deep external knowledge, so it is not maximally allusion-dependent.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names Havenite political institutions and characters, but it does not explicitly require external historical or cultural allusions such as French Revolutionary imagery. That density of allusion comes from the writer's handling, not from a direct instruction."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to the reader as 'you' or addresses an audience explicitly; all address is between characters within the story world.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story about People's Commissioner Yuri Radamacher, an officer in the Havenite State Security, as he navigates the brutal and unpredictable investigation led by the newly arrived Special Investigator, Victor Cachat.",
+      "prompt_reasoning": "The prompt asks for a short story about Yuri Radamacher navigating an investigation, which strongly implies standard in-world narration rather than direct address to the reader. While not stated as a formal prohibition, the assigned absence of fourth-wall breaking follows directly from the conventional story framing supplied by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across multiple meaningful locales within a larger interplanetary sector: the superdreadnought in orbit, shuttle bay, corridors and offices aboard ship, Hennessy Prime’s administrative tower, Hennessy Station, customs platforms, depot hulks, orbital stations, and references to travel from Nouveau Paris and activity across several worlds. This exceeds a single region or a small cluster of locales.",
+      "prompt_driven": true,
+      "prompt_basis": "Following the previous commissioner's murder aboard a superdreadnought, Cachat’s cold, unyielding pursuit of \"duty\" leads to summary executions and violent interrogations, leaving Yuri to question whether the young fanatic's methods are pure zealousness or part of a deeper, more calculated agenda to cleanse the corrupted sector and its naval task force.",
+      "prompt_reasoning": "The prompt explicitly anchors the story in more than one meaningful place: the prior commissioner's murder occurred 'aboard a superdreadnought,' while the broader corruption to be cleansed involves 'the corrupted sector and its naval task force.' That setup directly supplies a multi-location, sector-scale setting rather than a single confined locale."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Beyond the central murder investigation, the plot weaves together the wider anti-corruption purge, Yuri’s internal moral/political arc, the exposure of naval and State Security networks, and the power struggle with Moucheron and Ternay. These are substantive secondary arcs that interlock with the main case.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story about People's Commissioner Yuri Radamacher, an officer in the Havenite State Security, as he navigates the brutal and unpredictable investigation led by the newly arrived Special Investigator, Victor Cachat. Following the previous commissioner's murder aboard a superdreadnought, Cachat’s cold, unyielding pursuit of \"duty\" leads to summary executions and violent interrogations, leaving Yuri to question whether the young fanatic's methods are pure zealousness or part of a deeper, more calculated agenda to cleanse the corrupted sector and its naval task force.",
+      "prompt_reasoning": "The prompt itself builds in more than a single murder investigation: it requires Yuri's navigation of the investigation, the aftermath of the commissioner's murder, Cachat's summary executions and violent interrogations, and Yuri's suspicion of a broader agenda to cleanse a corrupted sector and naval task force. Those are multiple interwoven plot strands directly specified by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully celebrates nor simply condemns Victor Cachat. He is effective, incisive, and exposes systemic corruption, yet he uses terror, torture, executions, and calculated manipulation. The ending preserves that unresolved moral duality rather than endorsing him as heroic or framing him only as tragically flawed.",
+      "prompt_driven": true,
+      "prompt_basis": "Cachat’s cold, unyielding pursuit of \"duty\" leads to summary executions and violent interrogations, leaving Yuri to question whether the young fanatic's methods are pure zealousness or part of a deeper, more calculated agenda to cleanse the corrupted sector and its naval task force.",
+      "prompt_reasoning": "The prompt explicitly frames Victor Cachat in morally conflicting terms: he is driven by 'duty' but also uses executions and violent interrogations, and Yuri questions whether he is a fanatic or pursuing a calculated cleansing of corruption. That directly sets up a morally mixed evaluative stance rather than a plainly heroic one."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot proceeds mostly forward from Cachat’s arrival through the investigation, but it is repeatedly interrupted by temporal backreferences and summaries: the prior commissioner’s murder, six days of prior interviewing, events eighteen months earlier, Yuri’s father and career history, and a months-later coda. These shifts are clear and controlled rather than radically disorienting, so the disruption is moderate rather than minimal or extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires at least one major backreference by making the current investigation follow 'the previous commissioner's murder aboard a superdreadnought.' But it does not require the broader pattern of moderate chronological interruption described in the assigned value. That overall time structure is mainly a writerly choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are most often inferred from physical reactions, silence, posture, speech patterns, and decisions—e.g., Yuri’s chest tightening, stillness, anger, hesitation, Moucheron’s tiny facial changes, Brissac’s babbling—rather than being directly labeled in sustained explicit emotional terms.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a brutal investigation and Yuri's questioning of Cachat's motives, but it does not dictate that emotions be conveyed primarily through behavioral cues rather than explicit labels or other methods. This is a stylistic execution choice, not a direct prompt requirement."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

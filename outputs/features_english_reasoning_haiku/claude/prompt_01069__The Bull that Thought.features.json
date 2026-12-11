@@ -1,0 +1,67 @@
+{
+  "story_title": "The Bull that Thought",
+  "prompt_id": 1069,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears only in short, scattered exchanges, mostly between Voiron and Christophe, plus a few lines from the handler, Christophe, and the closing dialogue at the fence. These are brief and sparse against long expository and descriptive passages, so dialogue is rare but clearly present. It is not almost absent, since there are several exchanges, and it does not dominate or frequently drive the narrative."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The closing frame note addresses the reader directly: it asks that the account 'be understood as a factual record, not a fable, and that the reader make of it what they will.' The main narration never speaks to a reader in the second person, so the direct address is confined to this paratextual frame. Because the binary format requires 'yes' or 'no,' 'yes' is the correct choice over 'no direct address.'"
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: the title's allusion to the Egyptian bull god Apis, the chess-player simile, the 'historical sieges' comparison, the real places (Nîmes, Arles, Málaga, Perpignan, the Petit Rhône), and the bullfighting vocabulary (muleta, montera, faena, banderillas). These are real and recurring, but they serve mainly as setting and texture rather than shaping the passage's meaning. The Apis myth is the only allusion that carries real weight, so the density is well short of 'frequent allusions that shape the passage' or 'very dense allusive texture.'"
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of locales: Voiron's south pasture on the Petit Rhône (the dominant setting), the town of Arles-sur-Tech with its plaza de toros and corrals, and Chisto's world in Perpignan (apartment and beach). Other places such as Málaga, Nîmes, and Saint-Gilles appear only as references or future plans. Because the core action stays within roughly three locales spread across one southern French and Catalan region, the count fits 'two to four locales' better than 'many within one region,' which implies a more densely populated spatial map."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized around Apis's relationship with the humans and the corrida. Secondary threads include the Tonnerre rivalry, the Brassard episode, and Chisto's personal arc. The Tonnerre rivalry and Chisto's arc are substantive enough to count as subplots, but they remain subordinate to the central bull-and-matador narrative. That makes two or three minor threads rather than an ensemble of interwoven arcs, so the closest fit is one_or_two_minor_subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats Apis, the central protagonist, with consistent admiration. He is presented as intelligent, principled, and extraordinary, and his refusal to be killed is framed as a meaningful moral act rather than a flaw. The ending affirms him as content and self-possessed. The text does not critique him through tragic flaw, and it does not subvert his heroism. Some ethical ambivalence about breeding bulls for the ring exists in the background, but the narrative's evaluative stance toward its protagonist is affirmative."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves mostly in chronological order, with the catalog of Apis's behaviors, the corrida, the aftermath, and the return to the pasture following one another. Disruptions are occasional and mild: brief flash-forwards ('Later—in the hotel room, in the weeks and months that followed'), the aftermath summaries, a jump to Chisto in Perpignan during the final scene, and the closing retrospective frame written in the winter after the events. These sharpen the sense of retrospect but do not fragment the sequence, so the rating is low-to-moderate rather than high."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotion is mostly carried by observable behavior and posture: Apis's 'working posture' and attentive stillness, Voiron gripping the railing, Christophe's stillness, Chisto lowering the sword and weeping, and the handler's held breath. Explicit labels do appear ('afraid', 'amused', 'grateful'), but they are sparse and often hedged ('something like interest', 'what Voiron would later describe as satisfaction'). Metaphors such as the chess player are used mainly to frame behavior, not to render bodily sensation. Emotions are not consistently ambiguous or suppressed, since they are often clearly legible through action."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

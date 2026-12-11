@@ -1,0 +1,96 @@
+{
+  "story_title": "西迪",
+  "prompt_id": 1948,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across several distinct places in multiple countries: Warsaw, Prague, the Fwodz station, Vienna, Paris, Krakow, and Ethiopia/Abyssinia. These are not just nearby locales but an international network of settings, with major portions of the narrative unfolding in different countries over decades.",
+      "prompt_driven": true,
+      "prompt_basis": "在战前欧洲不断被离异的父母之间来回辗转——如何在弗沃兹那座田园般、被人遗忘的火车站，和站长的儿子扬立刻建立起深刻而强烈的联结。描写这段短暂的童年田园时光，以及他们共同对遥远“阿比西尼亚”的梦想，如何化作一股强大而持久的力量，在岁月分离与战争动荡中引导西迪前行，直到她真正的家园在一次意想不到的重逢中显现。",
+      "prompt_reasoning": "True: the prompt explicitly asks for a story centered on Fwodz station and then follows Sidi through wartime Europe, with '战前欧洲' and '战争动荡' plus the named destination '阿比西尼亚' strongly suggesting an international movement across places and countries."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear external references—e.g., Robinson Crusoe, Ethiopia/Abisinia, and historical wartime Europe—but it is not heavily dependent on allusive density. The references support the setting and atmosphere rather than dominating the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt requires historical setting and the named place '阿比西尼亚', but it does not specifically require the kind of explicit external allusions described here, nor any reference to Robinson Crusoe or other cultural artifacts."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never directly speaks to the reader or audience with second-person address; it remains narratively self-contained and third-person throughout.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt asks for a short story with specified content, but it does not require direct reader address or any fourth-wall breaking. That would be a separate stylistic choice."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story is mostly narrated, but direct dialogue appears regularly and in extended exchanges between Sidi and Jan throughout several sections. The quoted speech is frequent enough to be a substantial element, yet narration and description still clearly dominate overall, so the text is best described as a balanced mix rather than dialogue-heavy.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: although the prompt likely encourages scenes between Sidi and Jan, it does not specify how much dialogue the story should contain. The dialogue-to-narration balance is left to the writer."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by one central arc: Sidi and Jan's long-delayed connection and the meaning of home. There are a few secondary threads, such as the parents' divorce, wartime displacement, and the letters, but they function as support for the main plot rather than independent interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "在战前欧洲不断被离异的父母之间来回辗转——如何在弗沃兹那座田园般、被人遗忘的火车站，和站长的儿子扬立刻建立起深刻而强烈的联结。描写这段短暂的童年田园时光，以及他们共同对遥远“阿比西尼亚”的梦想，如何化作一股强大而持久的力量，在岁月分离与战争动荡中引导西迪前行，直到她真正的家园在一次意想不到的重逢中显现。",
+      "prompt_reasoning": "True: the prompt explicitly supplies the main arc and several supporting elements—the parents' separation, the station friendship, the shared dream of Abyssinia, separation through war, and an eventual reunion—so the resulting structure with at most minor subplots is strongly prompt-shaped."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats Sidi positively: she is resilient, faithful to memory, and emotionally courageous, and the ending affirms her journey toward belonging and reunion. Any flaws or losses are framed as part of a poignant life path, not as grounds for moral condemnation.",
+      "prompt_driven": true,
+      "prompt_basis": "一个孤独的小女孩，在战前欧洲不断被离异的父母之间来回辗转……如何在弗沃兹那座田园般、被人遗忘的火车站，和站长的儿子扬立刻建立起深刻而强烈的联结……在岁月分离与战争动荡中引导西迪前行，直到她真正的家园在一次意想不到的重逢中显现。",
+      "prompt_reasoning": "True: the prompt centers Sidi as a lonely girl whose endurance and eventual homecoming should be narrated sympathetically, which strongly pushes the story toward an affirmative view of her."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story usually conveys emotion through what characters do, how they speak, and small physical details (e.g., silence, smiling, crying, holding maps, pausing), rather than naming emotions directly. Explicit labels appear occasionally, but they are not the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt asks for a story and suggests emotional themes, but it does not prescribe a particular mode like behavioral cues over explicit emotion labels. That is a stylistic implementation choice."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative frequently jumps across years and decades, moving from 1937 to 1939, through wartime, then 1946/1948/1950, 1960, 1963, and finally back to a later reunion. These shifts are substantial and recurrent, though the story still uses explicit chapter markers and a mostly retrospective structure rather than constant fragmentation.",
+      "prompt_driven": true,
+      "prompt_basis": "在战前欧洲不断被离异的父母之间来回辗转……描写这段短暂的童年田园时光……在岁月分离与战争动荡中引导西迪前行，直到她真正的家园在一次意想不到的重逢中显现。",
+      "prompt_reasoning": "True: the prompt explicitly spans early childhood, wartime years, and a later reunion, so a narrative that jumps across time is directly encouraged by the requested life-course trajectory."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

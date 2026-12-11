@@ -1,0 +1,67 @@
+{
+  "story_title": "《穆尔在沙斯塔山上》",
+  "prompt_id": 1109,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is a steady presence throughout, with extended exchanges between Muir and Bixby in sections 1-4, 6, 8, and 10. However, large stretches are narration and interior reflection, especially the geological-vision passages in sections 5 and 7, the diary entries, and the closing sections. Dialogue is neither rare nor dominant, so the balanced option fits best."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in close third person on Morrow and never addresses a 'you' who is the reader. Dialogue is directed at Bixby, and the journal entries are private self-address. The only candidate is the short 作者注 (author's note) appended after the story, which is paratextual and gives historical context rather than directly addressing the reader within the fiction. The story's internal positioning therefore does not directly address the reader or audience as such."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: the historical mountaineer John Muir (named in the author's note and drawn on for the protagonist), Kant (directly invoked in '现在你听起来像康德'), the Karuk and Shasta peoples, Stanford, Glasgow, a deep-time geology pioneer, and the Connecticut granite anecdote. Together these give a real allusive texture. But they are mostly biographical or locational and are not dense or dominant: there are no sustained engagements with myth, literary texts, or cultural artifacts, and the passage's power comes mainly from its own imagery and philosophical dialogue. That fits 'several allusions but not dominant' better than 'frequent allusions that shape the passage' (4) or 'very dense' (5), and better than 'one or two minor allusions' (2), since the Kant reference, the Muir framing, and the Shasta peoples go beyond a single passing mention."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the climb, storm, hot-spring vision, and descent. Bixby's arc (his softening from rational detachment, his confession about his mentor, his request to write a different essay) is the only substantive secondary thread. It is essentially one arc, not multiple interwoven subplots or an ensemble, so the one-or-two-subplots option fits best."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently validates Muir's mystical, unifying worldview. He is shown as perceptive, humble, and right about the hot spring's beauty and about the 'wisdom' of the mountain, and the closing reaffirms his vision ('this is the reason we are allowed to be here'). Light critiques, such as the Western-arrogance remark and Bixby's note about self-centredness, are absorbed rather than allowed to undercut him, so the stance is admiring rather than ambivalent or critical."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "Most of the story takes place on Mount Shasta in northern California, moving through several distinct sub-sites: the eastern slope, the high camp near 3,000 m, the icy slopes and rocky ridge, the fumarole field near the summit, and the summit itself. The frame also returns to San Francisco at the start and end, and the Connecticut and Glasgow settings appear only as memories. Nearly all of this stays within one region (California and the Cascades), so the story fits 'many within one region' better than a handful of distant locales. The deep-time and cosmic passages widen the imagined space but are not physical locales the characters occupy."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main action (ascent, storm, hot-spring shelter, summit, descent, next morning) moves in a mostly linear sequence with clear time markers, which keeps the story from being strongly disrupted. Several sharper temporal breaks still occur: the deep-time 'layers' section, which moves backward from 1875 through tens of thousands, millions, and billions of years; Bixby's childhood memory and the Glasgow professor anecdote; and the epilogue, which jumps forward to Muir writing in San Francisco. These are moderate-to-significant departures from chronology, but they are mostly embedded within the continuous present rather than scrambling the sequence, so the level is moderate rather than high."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters' emotions are mostly rendered through bodily sensation and figurative language. Muir feels a swelling in his chest, a static-like premonition under his skin, and a sense of meaning that 'lives in the bones.' Bischoff's composure cracks through trembling fingers, a voice with an unfamiliar tremor, and the effort of a nod. Tears arrive as the body's response to understanding, and the narration often reaches for metaphors such as a low-frequency bell, a fever, or a sea wave receding. Explicit labels such as '感激' (gratitude), '害怕' (fear), and '宇宙级别的悲哀与喜悦' do appear, but they are less frequent than the embodied and metaphorical mode. Behavioral cues alone are not dominant, and the emotions are not consistently suppressed or ambiguous."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

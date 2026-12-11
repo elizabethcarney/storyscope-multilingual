@@ -1,0 +1,67 @@
+{
+  "story_title": "ಚಾರ್ಲ್ಸ್ ಎಮಿಲ್ ಜಾಕ್ ಮರಗಳ ನಡುವೆ ಕೋಳಿಪಾಲನೆ",
+  "prompt_id": 1800,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks only to himself. His questions ('ಲೇಖಕ ಎಂದರೆ ಏನು?', 'ಅದೇ ಕಥೆ ಅಲ್ಲವೇ?', 'ನಾನು ಏನಾಗುತ್ತಿದ್ದೆ?') are rhetorical self-interrogations, and the story never uses a second-person address or otherwise turns to a reader or audience as such. The 'ಲೇಖಕ' self-reflection is about the narrator's identity, not a gesture toward the reader. The alternative 'yes' would require an explicit address to the reader, which is absent."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's physical present is the narrator's kitchen, where the bulk of the action happens. The second meaningful locale is the childhood village and backyard in Karnataka, which the narrator recalls in detail, including the window where he watched his father stitch the hen. Jangiri Mahal is an imagined fictional palace the narrator once wrote about, and Ovid's Rome and Pliny's world are referenced only as literary touchstones. None of these are physically inhabited, so the story meaningfully occupies two to four locales rather than a multi-regional or multiworld range."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly interior first-person reflection, description, and memory. Direct speech appears only once, in a brief two-line exchange in the father flashback ('ಅಪ್ಪ, ಕೋಳಿಗೂ ನೋವಾಗುತ್ತದಾ?' and the father's reply about pain and the chicken's language). Dialogue is present but rare, so it is not 'almost none' and clearly not balanced or dominant."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story repeatedly draws on external texts and cultural references: Ovid's *Metamorphosis* (the narrator's self-image as Ovid, the transformation theme), Pliny the Elder's *Natural History* (roosters as dawn witnesses), the Roman army's chicken-omen practice, the Mughal king and Jangiri Mahal, and the name 'Sherlock' with its detective-story echo. Several of these shape the passage's argument about art versus lived care, particularly the Ovid thread, so the allusions are frequent and structurally important. They are not so dense that the passage relies on them almost entirely, which would be a 5, and the Ovid and Pliny material is more pervasive than the 'several but not dominant' level of 3."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven mainly by one thread: the injured rooster and the narrator's care for it. Two secondary strands run alongside it: the abandoned Ovidian fable of the Jangiri Mahal, which serves as a contrast, and the childhood memory of the father stitching the chicken. Neither is a fully developed arc, but both are more than passing references, so 'one or two minor subplots' fits better than 'no significant subplots'."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrator starts out vain and detached, dreaming of grand literary worlds and seeing himself as an Ovid. Through the scene of tending the rooster, he learns humility and embodied care, and the text clearly endorses this shift by aligning him with his father's ethic ('I am my father's son'). The stance is affirmative, though the heroism is quiet and understated rather than grand, so it is not subversive, ambivalent, or a plain tragic flaw."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story alternates between a present-tense kitchen scene (mixing mash, tending the injured chicken) and a childhood memory of the father stitching a chicken. The shifts are frequent and clearly signposted (\"ಆ ರಾತ್ರಿ,\" \"ಒಂದು ಕಾಲದಲ್ಲಿ,\" section breaks). The narrative also opens in medias res with the previous night's injury and steps back to the narrator's earlier Ovid-inspired writing. These jumps are noticeable and non-linear, but they are contained and orderly rather than sharply fragmented, so the disruption is moderate rather than high."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through the body and imagery rather than named. The narrator registers the heartbeat under the feathers as \"ವೇಗ, ಆಳ, ನಿರಂತರ,\" describes the warmth of the body, and uses metaphors such as \"ಒಂದು ಸಂಗತಿ ನನ್ನನ್ನು ಬಡಿಯಿತು\" and the father's \"ಒಳಗಿನ ಏನೋ.\" The father's grief is shown through his slow, precise fingers rather than stated, and the mother's feeling appears only as \"ಕಣ್ಣಲ್ಲಿ ನೀರು.\" Explicit emotion labels are almost absent. Behavioral action (hands stitching, feeding the bird) is important, but the narration also gives sensory and metaphorical interiority, so \"action only\" does not fit. Suppression is present in the father's refusal to cry, but it is not the dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

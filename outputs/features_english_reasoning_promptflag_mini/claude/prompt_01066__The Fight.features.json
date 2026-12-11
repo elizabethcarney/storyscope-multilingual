@@ -1,0 +1,96 @@
+{
+  "story_title": "The Fight",
+  "prompt_id": 1066,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in first person and includes dialogue between characters, but it never directly addresses the reader/audience with 'you' in a narratorial sense.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story from the perspective of the narrator, which makes first-person narration necessary, but it does not require direct address to the reader. So the absence of fourth-wall breaking is not specifically determined by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story alternates substantial narration/description with frequent quoted exchanges. Dialogue is prominent in many scenes, but long descriptive passages and reflective narration are equally important, so it is more balanced than dialogue-dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets the perspective and key events, but it does not specify how much dialogue versus narration the story must contain. A balanced mix is a writing choice rather than a direct requirement of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear external references—e.g. Handel's Messiah, Elgin Marbles, Gormenghast, Bach, Schubert, Tennyson, psychoanalysis—but they are scattered and serve character/world texture rather than dominating the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for specific literary or historical allusions. References such as Bach, Handel, or psychoanalysis would come from the writer's stylistic choices, not from the prompt itself."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small cluster of places: the road outside Warmley, Warmley house and its rooms/garden, the nearby school/playground behind St. Clement's, and the homeward route/Mirador Road mentioned in passing. The action is concentrated around Warmley with a few additional local settings, not many regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "their afternoon of shared rebellion against the adult world, from composing elaborate duets with Dr Percy to exploring their secret, fantastical inner lives, all while navigating the peculiar behaviour of guests like Mrs Bevan in Dan's splendidly untidy house, \"Warmley.\"",
+      "prompt_reasoning": "The prompt explicitly supplies the main setting, Warmley, and additional required spaces like the playground and the house, so a story centered in a small cluster of local places is directly prompted."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is structurally centered on one main episode—an injured boy discovering Warmley and its people—with only a couple of small secondary threads, such as the cricket-bat incident and the developing creative friendship. There is no complex network of interwoven plotlines.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of the narrator, a mischievous boy whose black eye and bloody nose after a playground brawl lead him to an unexpected friendship with Dan, his equally imaginative and artistic new companion. Follow their afternoon of shared rebellion against the adult world, from composing elaborate duets with Dr Percy to exploring their secret, fantastical inner lives, all while navigating the peculiar behaviour of guests like Mrs Bevan in Dan's splendidly untidy house, \"Warmley.\"",
+      "prompt_reasoning": "The prompt specifies the central sequence of events: the brawl, meeting Dan, and the afternoon with him at Warmley. It also names a few additional incidents and figures, but not a complex multi-subplot structure, so only the general presence of one or two minor secondary arcs is indirectly prompted."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats its young protagonist positively: he is curious, receptive, and capable of growth, and the story ends with warmth, belonging, and creative possibility rather than moral criticism or antiheroic irony.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of the narrator, a mischievous boy whose black eye and bloody nose after a playground brawl lead him to an unexpected friendship with Dan, his equally imaginative and artistic new companion. Follow their afternoon of shared rebellion against the adult world, from composing elaborate duets with Dr Percy to exploring their secret, fantastical inner lives, all while navigating the peculiar behaviour of guests like Mrs Bevan in Dan's splendidly untidy house, \"Warmley.\"",
+      "prompt_reasoning": "The prompt frames the narrator as a mischievous boy but also asks for an unexpected friendship and a shared afternoon of imaginative rebellion, which encourages a sympathetic, warm treatment of the protagonist rather than a critical one."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed largely through physical sensations and figurative description, such as the narrator’s blood taste, swollen eye, and the warm, golden afternoon atmosphere, rather than by direct emotion labels or purely external actions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a first-person story about a wounded, imaginative boy and an afternoon of shared rebellion, which invites embodiment and sensory detail, but it does not explicitly require that emotions be conveyed through bodily sensations and metaphor rather than direct labels."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear and unfolds over one afternoon into evening, with only small, controlled shifts (brief retrospective references to earlier events like the bat incident and later mention of the black eye lasting nine days). These do not create frequent or sharp temporal disruption.",
+      "prompt_driven": true,
+      "prompt_basis": "Follow their afternoon of shared rebellion against the adult world",
+      "prompt_reasoning": "The prompt specifies a single afternoon and requires following that afternoon's events, which strongly suggests a mostly linear chronological structure. However, it does not expressly require only minor or occasional time shifts."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

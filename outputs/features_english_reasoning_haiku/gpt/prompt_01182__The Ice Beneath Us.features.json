@@ -1,0 +1,67 @@
+{
+  "story_title": "The Ice Beneath Us",
+  "prompt_id": 1182,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial and appears throughout, especially in the cabin argument, the ice confrontation, and the roadside fight, where short quoted exchanges run for stretches. However, large blocks of interior narration carry the opening description, the backstory of Jimbo's death, the lake and cabin imagery, and the coda. The text is not dialogue-dominant, and it is not narration-heavy with rare speech, so a balanced mix fits best."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is rich in figurative language but contains few explicit allusions to external texts, myths, history, brands, or cultural artifacts. Its references are mostly to local places (Highway 8, Ely, Montana, Hank's) and generic cultural touches (a priest, the courthouse statue, folk songs, a 'gravestone'-like bunk board). The crow's association with the supernatural and the 'Half a man with a whole mouth' insult evoke folk and literary traditions without naming any source. These are at most one or two minor allusions, so the texture is not allusive enough to be shaped by external references."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales within a single northern winter region: the county road to Bent Iron Lake, the cabin, the frozen lake and its drilled holes, the drainage ditch by the road, a farmhouse with a yard lamp, the diner off Highway 8, Hank's lot, the town, the sheriff's office, and the courthouse. Past memories reach to Montana and Ely, but these are backstory, not places the story meaningfully inhabits. The core action stays in one region, so the answer is more than two to four locales but not multi-regional or multiworld."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The first-person narrator repeatedly addresses the reader as 'you' in ways that go beyond generic narrative voice. Examples include 'I wish I could tell you I stayed until the end,' 'You may call that guilt if you like. You may call it haunting,' and 'Do you say it out loud when you're alone?' (spoken by Claude, a character addressing the narrator). The closing section, which speaks to 'you' about what the narrator believes and how the name of the thing changes little, makes the reader an explicit addressee. The story therefore has direct address present, not merely the second-person generic 'you' of free indirect speech. Because the format rules require a binary answer, I have recorded this as 'yes.'"
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by a single main arc: the two men's guilt over Jimbo's death, their escalating conflict, and Nate's eventual confession. Secondary threads exist, including the recurring crow, Jimbo's sister's contempt, the sheriff's search, and Claude's business and Nate's job, but none is developed as a substantial independent arc that interweaves with the main plot. They remain one or two minor supporting threads rather than multiple interwoven subplots or an ensemble."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The first-person narrator, Nate, is the central protagonist, and the narrative judges him harshly. His self-preservation and cowardice drive the central tragedy: he helps conceal the killing, hides the wallet and the truth, and finally abandons the trapped Claude while lying that he will return. The narration is self-lacerating ('The truth is meaner'), and his late confession brings punishment and no real absolution. The story does not excuse him, though it is not purely condemnatory, which keeps it on the critical side rather than the ambivalent one."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological within its present-day frame: the drive, the cabin night, the ice fishing, and the final confrontation proceed in order. It is interrupted by one major analepsis, the full account of Jimbo's death and the disposal of his body, which is signaled clearly ('It had happened in late March the previous year'). Smaller memory inserts appear, such as the elk hunts in Montana and the earlier diner meeting. The ending makes a sharp prolepsis, jumping ahead to the sheriff's investigation, the confession, and the epilogue set two years later. These jumps are clearly marked and do not fracture the reading, so the disruption is moderate rather than heavy or fragmented."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are most often rendered through bodily sensation and figurative language rather than named feelings: numb fingers, a 'pulse in my throat,' a 'heart slammed against my ribs,' a 'spine clenched,' 'vision sharpened,' 'my mouth dried,' and 'my stomach to water.' Metaphors such as the lake as a 'third cup of coffee,' a 'sinkhole,' and 'a scar in the woods' carry emotional weight. Explicit labels ('hot, hollow anger,' 'panic rose') appear occasionally but do not dominate. Behavioral cues are frequent but usually paired with physical sensation, and the emotions are rarely consistently ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "History Lesson",
+  "prompt_id": 1528,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is frequent, especially in the faculty exchanges (Hrass, Vek, Sool, Issh) and Tzsk's lecture, but it is interleaved with substantial narration and description: the opening hall description, the catalogue of artifacts, the cognitive and social reconstructions, and the closing coda. Quoted speech is not dominant enough to be 4 or 5, and it is too regular to be 2."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and stays inside the diegesis. Second-person forms such as 'Observe,' 'Consider,' and 'Let us instead ask' are addressed to the scholars in the Hall, not to the reader as such. The closing passages ('school hatchlings on Venus would be taught...', 'the past had just looked back') describe the in-world audience or reflect on events without speaking to the reader. No character or narrator addresses the actual reader or audience outside the story's frame. The binary rule requires 'yes' or 'no', so the answer is 'no'. The alternative label 'direct address present' would only apply if the narration broke the frame to address the reader."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's main frame is the Hall of Stratigraphic Memory on Venus, where nearly all of the action takes place. The story also meaningfully inhabits a second setting: Earth's ice-covered past, reached through the Bore Site Kappa-Snowglass vault and the film's scenes (the kitchen chamber, the snowy outdoors, the reptile enclosure). These form a small set of distinct locales across two worlds, not a multiworld or multi-regional sprawl, and the Earth scenes are presented largely through the screen."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit allusions to external cultural material: the 'Great Deluge' and divine-irony framing echo Earth flood myths and theodicy, the 'brightly colored... biped in a cap' with a disk of toppings is a recognizable pizza-and-mascot icon, the 'birthday observance' and candle ritual are Earth customs, and the closing 'pets for the people' line riffs on human domestication and historical arrogance. These are woven into the Venusian reframing but do not dominate the passage, and much of the imagery is invented rather than referential, so the density sits at 'several allusions, not dominant' rather than a texture built on external references."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around a single lecture. The main secondary threads are Pelet's unclassified recurring audio sequence, which is raised and deferred ('Save it for the end'), and the running debate between Vek, Hrass, and Sool. These are brief and serve the central revelation rather than forming independent, interwoven arcs, so they fit one or two minor subplots rather than multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Tzsk is the story's moral center. He resists the dismissive, hierarchical reading of the bipeds, argues for empathetic reconstruction despite professional scorn, and revises his conclusions when the evidence demands it. The narrative endorses his intellectual humility and closing reflection ('they were busy imagining themselves into one another') without ironizing him or framing him as a flawed or antiheroic figure. The ending's wry tone targets the scholarly community's arrogance more than Tzsk himself."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main frame moves almost linearly through the lecture session, with the hall's reactions and the projected film unfolding in order. Temporal disruptions are occasional and clearly signposted: brief backstory on the Third Planet's history and the expedition's descent, the reel's sudden jump to a 'final segment' the presenters had not screened, and a closing flash-forward ('Later, generations later...'). These breaks are few and do not scramble the story's chronology, so the level is low rather than moderate or high."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily signals and figurative language rather than labels or bare action. The alien characters' throat sacs deepen to ceremonial blue, blanch, or fade to 'memory-color,' and their tongues flick, claws spread, and scales rustle. Narration renders mood through sensory metaphor, such as 'dry excitement rustled,' 'like cold vapor,' and 'like dawn through poisoned clouds.' Explicit labels appear only occasionally ('collective unease,' 'a tremor of scandal,' 'the same rare and chastening thrill'), and purely behavioral description without sensation or metaphor is less dominant."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

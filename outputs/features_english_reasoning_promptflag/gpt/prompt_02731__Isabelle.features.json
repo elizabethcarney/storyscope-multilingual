@@ -1,0 +1,96 @@
+{
+  "story_title": "Isabelle",
+  "prompt_id": 2731,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator reflects intimately on events and themes, but never directly addresses the reader as 'you,' 'reader,' or an audience in a metafictional way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a narrator and subject matter but does not require or forbid direct address to the reader. The absence of fourth-wall breaking is therefore a stylistic choice, not a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly retrospective narration and description, with only a few brief instances of quoted speech such as Leo’s remarks, Norris’s small talk, and Split Lip’s comments. Dialogue exists, but it is sparse and clearly secondary to the narrator’s expository and reflective voice.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story that 'recalls' events and 'explore[s]' themes, which may encourage narration, but it does not specify how much direct dialogue must appear. A sparse-dialogue balance is a writerly choice rather than something explicitly set by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits the Bottom/neighborhood, with some meaningful time in the narrator’s later apartment and brief but notable scenes in places like County General and the nursing-home/work-away period. These are a small set of distinct locales, not a single place and not a broad regional network.",
+      "prompt_driven": true,
+      "prompt_basis": "growing up in a decaying, racist neighborhood where poverty and violence are constants. Witnessing Split Lip's tender yet desperate care for his disabled daughter Boneless, alongside instances of horrifying cruelty like the murder of a Black teen and Norris Crane's tragic suicide, the narrator navigates a world where even family members like Leo become consumed by hate. Explore how the narrator, despite the prevailing harshness and moral compromise, ultimately takes on the responsibility of caring for Isabelle",
+      "prompt_reasoning": "The prompt explicitly centers the story in 'a decaying, racist neighborhood' and also requires later caregiving of Isabelle, while naming other event-nodes involving Split Lip, Boneless, and Norris Crane. This directly supplies a small number of meaningful locales rather than a wide-ranging setting."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Beyond the narrator’s main moral arc, the plot substantially interweaves Darnell’s murder, Norris Crane’s suicide, Split Lip’s caregiving and death, Leo’s descent into racist hatred, and Isabelle’s transfer into the narrator’s care.",
+      "prompt_driven": true,
+      "prompt_basis": "Witnessing Split Lip's tender yet desperate care for his disabled daughter Boneless, alongside instances of horrifying cruelty like the murder of a Black teen and Norris Crane's tragic suicide, the narrator navigates a world where even family members like Leo become consumed by hate. Explore how the narrator, despite the prevailing harshness and moral compromise, ultimately takes on the responsibility of caring for Isabelle",
+      "prompt_reasoning": "The prompt explicitly requires multiple distinct incidents and character arcs beyond the narrator's main throughline: Split Lip and Boneless, the murder of a Black teen, Norris Crane's suicide, Leo's hatred, and caring for Isabelle. That directly generates multiple interwoven subplots or secondary arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Although the narrator emphasizes guilt, cowardice, and complicity, the narrative ultimately affirms his later choice to embrace responsibility and tenderness; the ending frames this as morally hard-won and deeply admirable rather than tragic or subversive.",
+      "prompt_driven": true,
+      "prompt_basis": "ultimately takes on the responsibility of caring for Isabelle, revealing an unexpected, hard-won tenderness amidst the bleakness",
+      "prompt_reasoning": "The prompt explicitly frames the ending as the narrator's assumption of responsibility 'revealing an unexpected, hard-won tenderness amidst the bleakness.' That wording strongly directs an ultimately affirmative moral stance toward the protagonist."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural or religious references—such as the Virgin Mary, County General, and Muncie—but these are minor contextual markers rather than a dense allusive framework shaping the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for references to external texts, myths, brands, or cultural artifacts. Any low allusion density is incidental to the writer's execution, not directly specified."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and affective states directly—hate, tenderness, unease, pride, loneliness, irritation, amusement, embarrassment, grief—more often than relying only on bodily cues or leaving emotions ambiguous.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt emphasizes emotional and moral material such as tenderness, hate, harshness, and moral compromise, it does not require that emotions be conveyed through explicit labels rather than action, metaphor, or ambiguity. This is a stylistic realization choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narration broadly follows the speaker’s life from childhood to adulthood, but it repeatedly compresses years, revisits earlier moments, and inserts reflective temporal shifts ('I think now,' 'Years passed'). These jumps disrupt strict chronology somewhat, though not in a radically fragmented or confusing way.",
+      "prompt_driven": true,
+      "prompt_basis": "the narrator, who recalls growing up in a decaying, racist neighborhood where poverty and violence are constants... ultimately takes on the responsibility of caring for Isabelle",
+      "prompt_reasoning": "The prompt says the narrator 'recalls growing up' and then 'ultimately' takes on care for Isabelle, which directly implies a life-spanning retrospective structure moving from childhood to a later point. That makes at least a moderate level of temporal jumping prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ಕರಿಯಿಸಿದ ಹಸು",
+  "prompt_id": 2567,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears only in a handful of short exchanges: Luke Packard's advice, the Reverend's one greeting to Phoebe, the brief talk with Patience at the door, and the closing tavern-style remark. Narration and description, including the long passages on Phoebe's kicks, the wooden cow, and the Reverend's patient routine, fill most of the text. Dialogue is present but sparse, so it is not balanced with narration (option 3) and does not dominate (options 4 or 5)."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is anchored on one Michigan farm: the field with the fence, the pasture, and the farmhouse where Patience lives. The reverend's room and the town shop where he bought the toy cow are brief offstage mentions. Nearly all meaningful action happens on the same property, so the story does not move through several distinct locales."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person throughout and never speaks to a 'you' who is the reader. The only vocatives ('ಮಹಾಶಯೆ', said to Phoebe the cow) and 'ನೀವು' (Patience speaking to Reverend Huggins) are addressed to characters inside the story. The closing italicized coda reports townspeople's reactions in the third person and does not address the reader. Note that the binary response format allows only 'yes' or 'no', so 'no' stands in for the 'no direct address' option."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has few explicit allusions to external texts, myths, history, or brands. Its references are mostly invented character names set in a Michigan farm community. The names Patience (a virtue-name in the Puritan tradition) and Reverend may carry faint cultural echoes, and the 'Michigan' setting is a regional marker rather than an allusion. The passage does not rely on outside references to build its texture, so the density is low, but it is not wholly absent. That makes 'one_or_two_minor_allusions' the best fit, rather than 'no_clear_allusions' or 'several_allusions_but_not_dominant'."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single courtship arc: the Reverend's patient campaign to win Phoebe the cow, which in turn secures his marriage to Patience. The village anecdotes (Coggling, Farnsworth, van der Brugg) are brief, self-contained illustrations of Phoebe's temper rather than substantive secondary arcs that interweave with the main plot. The closing Packard remark is a coda, not a subplot."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently admires the Reverend's ingenuity and, above all, his patience, which the story presents as the decisive virtue. His unconventional wooden-cow plan succeeds, and the closing lines (via Packard) affirm that his patience, not the decoy, was the real achievement. The tone is warm and celebratory, with gentle comedy but no tragic flaw, antiheroic undercutting, or sustained moral ambivalence toward him."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological, moving through the weeks of courtship in order (first week, second week, third week, fourth week, a week later, then the wedding and first milking). The disruptions are mild: the opening catalogues past incidents with Fobe as a summary, and the closing italic coda ('later, when the townspeople learned...') steps outside the main timeline. These are light and do not fragment the sequence, so the score sits at the low end, not 1, because of the opening backstory and the frame-like coda."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story almost never names emotions outright. Reverend Haggins's feelings appear through what he does: he places his hat on the fence, builds the wooden cow, stands silently for ten minutes, and wipes the mud from Phoebe's head. Some bodily details appear (holding his breath, a sigh, a smile he does not let out), but they are brief and secondary to the action. The explicit label 'ತೃಪ್ತಿ' (satisfaction) appears only a couple of times. The main mode is therefore behavioral, not embodied or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "Orfeo the Damned",
+  "prompt_id": 1403,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears regularly in the Lindsay-Danai and Lindsay-Ravisher exchanges and in the final Jake scene, so it is clearly not rare. However, much of the text is interior reflection, long descriptive passages of the box, the realm, and the Cenobites, and summarized accounts of the instruction. Narration carries a large share of the text, which rules out the 'frequent dialogue with some linking' and 'dialogue dominates' options. The mix is roughly even, which fits option 3."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct locales: Lindsay's beige apartment (kitchen, bedroom, desk), the college faculty lounge, and the Cenobite realm, which is a single otherworldly space with multiple chambers. Portugal and Jake's brother's place appear only as memory or passing reference. Because the action stays within about three or four settings, not many locales in one region and not multi-regional or multiworld, the two-to-four option fits best."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single line of development centred on Lindsay's inner transformation. Jake, Danai, the Ravisher and the Cenobites all serve that central arc. Jake's mother and brother appear only as passing references, and no secondary storyline runs independently or interweaves with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative endorses Lindsay's journey. Her buried self is recovered, she chooses authenticity over the beige compromise, she ends the marriage, and the story closes on her self-possession. Her earlier self-diminishment is framed as a flaw she overcomes rather than one that destroys her, and the ending presents her as a heroic figure who has 'turned the sixth mechanism.' The ambiguity around the Ravisher's methods does not change the stance toward the protagonist."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close third person throughout and never turns to the reader with 'you' or an explicit audience frame. The second-person 'you' appears only in dialogue, where the Ravisher, Danai, and others address Lindsay inside the fiction. Danai's 'I hope that doesn't seem presumptuous' is also addressed to Lindsay. No character or narrator breaks the fictional frame to speak to the reader or audience as such. I chose the listed value 'no direct address', though the general rules call for yes/no on binary features."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story is built on an external text: the Hellraiser mythology (the puzzle box, the Cenobites, the Ravisher, the sixth mechanism, the 'realm' of hooks and chains). These references shape the plot and imagery throughout. Other allusions are lighter, such as the magic-eye picture, the Atlantic cliff in Portugal, and the cedar soap. Because the references are not explicit citations and the passage does not rely on dense intertextual layering across many sources, it falls short of the very dense level (5)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is most often rendered through bodily sensation and figurative language: a hammering heart and dry mouth in fear, hands shaking while writing, a tight throat, hairs rising on the arms, tears that 'feel strange on her face,' and recurring electricity metaphors for feeling. Explicit labels appear ('She was afraid,' 'She felt awake'), but they are secondary to the embodied mode. Behavioral cues are present but usually paired with sensation, and emotion is not ambiguous or suppressed, since the narrative makes feelings vivid and legible."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. Each part advances in order from the Tuesday morning through the box opening, the realm's instruction, the return, and the epilogue. Disruptions are light and mostly brief: the Portugal cliff memory and the six-year-old poem are short analepses, and a few prolepses ('she would return to this moment for the rest of her life,' 'she would come to understand') flag later significance without scrambling the sequence. The realm's distorted duration (weeks inside versus twenty minutes outside) is a sharp temporal contrast, but it is explained in-world and narrated linearly, so it does not disrupt the flow much. This is more than a minimal 1 because of the recurring memory returns and the time-dilation reveal, but well short of the fractured, jumping structure a 3 or higher would require."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

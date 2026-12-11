@@ -1,0 +1,96 @@
+{
+  "story_title": "ಎಲ್ಲಿಗೂ ಸೇರದ ಸ್ಥಳದ ಅಂಚು",
+  "prompt_id": 2496,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial stretches of descriptive and expository narration, but also many extended direct exchanges among Lorraine, Will, and the dogs. Dialogue is frequent and important, yet it does not dominate the text over narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters who confront one another and a sequence of events, which makes some dialogue likely, but it does not require any particular dialogue-to-narration proportion. A balanced mix is a writing choice rather than a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits the Very Memorial Library, but also meaningfully includes the western edge/road outside and the hidden lower archive ('Incomplete Objects' collection). These are a small number of distinct physical locales within the same immediate area, not just one room but not a broad regional journey either.",
+      "prompt_driven": true,
+      "prompt_basis": "ಎಲ್ಲಿ ಇಲ್ಲದ ಸ್ಥಳದಲ್ಲಿರುವ ವೆರಿ ಮೆಮೋರಿಯಲ್ ಲೈಬ್ರರಿಯ ಗ್ರಂಥಪಾಲಕಿ ಲೋರೇನ್ ಕ್ಯಾರವೇ ಅವರನ್ನು, ಚಾಕಚಕ್ಯವಾಗಿ ಉಡುಪಿನ ಮೂರು ಬುದ್ಧಿವಂತ ನಾಯಿಗಳು—ಬಾಸ್ಕರ್ವಿಲ್, ಸ್ಪಾಟ್, ಮತ್ತು ರೋವರ್—ಒಂದು ನಿರ್ದಿಷ್ಟ, ಇನ್ನೂ ಬರೆಯದ ಕಾದಂಬರಿಯನ್ನು ಹುಡುಕುತ್ತಾ ಎದುರಿಸುವಂತಹ ಒಂದು ಚಿಕ್ಕ ಕಥೆಯನ್ನು ಬರೆಯಿರಿ. ತನ್ನ ಗೆಳೆಯ ವಿಲ್ ತಮ್ಮ ನಿರ್ಮಿತ ಜಗತ್ತಿನ ನೇರ ಅಂಚಿನಿಂದ ಕೆಳಗೆ ಇಳಿದು ಕಾಣೆಯಾಗುವ ನಂತರ, ಮತ್ತು ಆ ನಾಯಿಗಳು ಗ್ರಂಥಾಲಯದಲ್ಲಿ ಹಾನಿ ಮಾಡುವ ಬಳಿಕ",
+      "prompt_reasoning": "The prompt directly supplies the main setting as the Very Memorial Library and also explicitly requires Will to fall from 'the literal edge of their constructed world,' which implies at least one additional locale beyond the library. The assigned value of two-to-four locales follows mainly from these required settings and events."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural/textual allusions, most notably the dog name 'Baskerville,' which evokes Sherlock Holmes/The Hound of the Baskervilles. Most of its references are internally generated rather than external, so the allusive texture is present but minor.",
+      "prompt_driven": true,
+      "prompt_basis": "ಬಾಸ್ಕರ್ವಿಲ್, ಸ್ಪಾಟ್, ಮತ್ತು ರೋವರ್",
+      "prompt_reasoning": "The prompt itself names one of the dogs 'ಬಾಸ್ಕರ್ವಿಲ್,' which brings an external literary allusion into the story. That directly supports at least minor allusive density, though not a heavy allusive texture."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are usually shown through pauses, gestures, tone shifts, decisions, and physical reactions—e.g., Lorraine stopping her pen, Will’s shortened voice when afraid, or characters acting tensely—rather than frequent direct emotion labels or sustained metaphorical interior sensation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires Lorraine to struggle with a secret and decide what risks to take, but it does not specify how emotions must be expressed on the page. Conveying emotion mainly through behavior and action is the writer's stylistic choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly narrated in forward progression, but it includes moderate temporal disruption through iterative summaries ('every morning,' 'for months'), retrospective background exposition, references to not-yet-written future events, and metafictional causal loops where events and writing precede each other. These shifts are noticeable and conceptually sharp, but they do not fragment the chronology constantly enough for the highest levels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes conceptually time-strange material, especially 'an as-yet unwritten novel' and a 'constructed world,' which can encourage temporal complexity. But it does not require a moderate degree of chronological discontinuity in the narration; that level is determined by execution."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader as 'you' in the sense of an audience address, nor does any character speak to a reader outside the story. Although one book title contains 'you,' it is an in-world title, not direct reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or metafictional audience address. The absence of fourth-wall breaking is therefore not mainly a prompt-specified feature."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Lorraine confronting the unfinished-story crisis and choosing how to recover Will. Secondary material exists—especially the mystery of the library’s hidden archive and the investigation of the world’s edge—but these function as limited supporting arcs rather than multiple equally developed interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives a central situation with several required events and tensions, but it does not specify how many subplots or secondary arcs should be developed. Having one or two minor subplots is a structural choice by the writer."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately frames Lorraine as courageous and morally validated: she accepts risk, uses imagination to create a path, and descends to try to save Will and possibly restore the world. The ending clearly admires rather than condemns her choice.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt says Lorraine must struggle with the shared reality's secret and decide what risks she is willing to take where imagination is scarce, but it does not prescribe whether the narrative should morally celebrate, critique, or complicate her. The affirmative heroic stance is therefore not directly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

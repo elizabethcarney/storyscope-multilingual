@@ -1,0 +1,96 @@
+{
+  "story_title": "被诅咒的奥尔菲欧",
+  "prompt_id": 1403,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and does not directly address the reader or audience with second-person خطاب; any 'you' appears only inside character dialogue or quoted speech within the story.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story about Lindsay but does not specify direct reader address, so the lack of fourth-wall breaking is a stylistic choice rather than something explicitly demanded."
+    },
+    "PER_DIA_001": {
+      "value": 5,
+      "reasoning": "The story is largely narration and descriptive prose, but it contains substantial quoted dialogue throughout multiple key scenes (Lindsay/Danai, Lindsay/Pinhead, Lindsay/Jack). However, narration still clearly dominates overall, so the best fit is the highest dialogue-heavy option short of dialogue truly dominating.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not say the story should be dialogue-heavy or narration-heavy. It specifies characters and events, but the proportion of quoted speech is up to the writer."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: Lindsay’s apartment (including kitchen, bedroom, living room), the building’s lobby/outside entrance where Dana appears, the otherworldly domain with its corridors and torture chamber, and a few brief adjacent interior spaces implied within that domain. These are more than one locale but not a wide regional or international spread.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names a few key locations or location types only indirectly: Lindsay and Jack are in an ordinary life, Danai gives her the box, and the box opens a parallel reality/realm. But it does not require the specific number of locales or the limited geographic scope reflected in the value."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit external references, especially to the Hellraiser mythos (Pinhead/钉头鬼, Cenobites, puzzle box, pain/pleasure ideology), plus a few literary and cultural allusions such as Sylvia Plath and the conventional puzzle-box horror tradition. These references are significant and shape the text’s atmosphere, but they do not overwhelm the story to the point of dense allusive layering.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly invokes Hellraiser-like material via the pinhead ruler, the puzzle box, and a torment realm, which naturally encourages those allusions. However, the exact density of external references is still a matter of execution, not something the prompt strictly fixes."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by one central arc: Lindsay’s confrontation with emotional numbness, the puzzle box, and her return to feeling. There is a secondary relational thread with Jack and a small support thread involving Darnay, but they function as extensions of the main arc rather than multiple interwoven subplot lines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies one central arc: Lindsay receives the box, is taken into the other realm, endures ordeal, learns a truth, and returns. It does not ask for multiple subplots, so the low subplot density is not directly imposed by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative ultimately treats Lindsay sympathetically and affirms her growth, but it does not frame her as purely heroic or morally exemplary. It presents her as compromised, frightened, and self-suppressing, while also acknowledging Jack’s good qualities and the mixed emotional costs of change. The stance is reflective rather than triumphalist.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story in which Lindsay is subjected to torture and gains a terrible self-knowledge, then returns to ordinary life. It does not dictate a morally mixed narrative stance toward her; that evaluative framing is a writerly choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly (e.g., fear, pain, longing, interest, relief, love, cry), and characters explicitly state what they feel and want, rather than relying mainly on indirect bodily cues or ambiguous suppression.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt emphasizes pain, pleasure, identity, and a frightening truth, but it does not require emotions to be conveyed by direct labels rather than bodily cues or ambiguity. That is an implementation choice."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly proceeds in chronological order, but it contains several sharp temporal shifts: brief future references, extensive retrospective explanations, and especially the non-linear, fragmented account of the domain experience. These jumps disrupt straightforward flow fairly often, though not to the level of a fully discontinuous timeline.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives a linear broad outline—ordinary life, the box, the other realm, then return—but it does not require frequent temporal jumps or fragmented chronology. The degree of discontinuity is not directly specified."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 0,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "The Wine Has Been Left Open Too Long and the Memory Has Gone Flat",
+  "prompt_id": 2694,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to 'the reader' or 'audience' directly; characters also do not address an external audience outside the story world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any metafictional mode, direct audience address, or fourth-wall behavior. A third-person story without direct address is a writer choice, not required by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly composed of narration, description, and interior reflection, with only a few brief stretches of direct quoted speech, mainly in the corridor exchange with Orrindath and one communicated line from the Archivist.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about Stileen attending and presenting at a gathering, but it does not require any particular amount of quoted speech versus narration. The low-dialogue balance is therefore not directly determined by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits Vindemiatrix Σ’s Maelstrom Labyrinth, especially the outer corridors and the Resonance Hall, which function as distinct locales within one setting. Other places appear only in memory or background reference, not as fully inhabited present-time settings.",
+      "prompt_driven": true,
+      "prompt_basis": "Stileen attends the Sonority Gathering in the Maelstrom Labyrinth on Vindemiatrix Σ",
+      "prompt_reasoning": "The prompt explicitly anchors the action in one main setting, the Sonority Gathering in the Maelstrom Labyrinth on Vindemiatrix Σ. That strongly constrains the story toward a small number of locales within that event-space rather than a broad geographic spread."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage has only one or two minor explicit cultural-style references, chiefly the astronomical naming of 'Vindemiatrix Σ'; most resonance comes from original worldbuilding rather than dense allusion to external myths, texts, history, or brands.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt provides invented names and a science-fantasy setting, but it does not call for references to outside texts, myths, brands, or history. The sparse allusion density is thus not directly mandated by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The main present-time action at the Gathering is repeatedly interrupted by substantial retrospective jumps across billions of years, prior Gatherings, and Stileen’s long memory, plus an epilogue that moves forward eleven thousand years. Chronology remains intelligible overall, but the narrative strongly disrupts linear flow through frequent and large temporal shifts.",
+      "prompt_driven": true,
+      "prompt_basis": "Stileen, an ancient being seeking the \"sweet sleep\" of final death after eons of existence in a universe plagued by ennui. Explore Stileen's profound weariness",
+      "prompt_reasoning": "The prompt centers an 'ancient being' who has existed for 'eons' and asks to 'explore Stileen's profound weariness,' which naturally requires reaching back across immense stretches of time. That directly supports substantial retrospective temporal movement rather than a strictly linear present-time sequence."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Stileen preparing to present her final resonance; alongside it run a small number of secondary arcs, especially Orrindath's confrontation with possible exhaustion and the delegates' contrasting sonic philosophies. These enrich but do not form a large ensemble of fully independent plotlines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the main mission and also mentions that 'other delegates present sounds of both destruction and rebirth,' which invites at least limited secondary threads around contrasting delegates. But it does not require a particular number or density of subplots, so the assigned value is mainly a writerly structuring choice."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Stileen with deep sympathy and seriousness, but her goal may involve ending not only herself but potentially all present existence. The story neither fully celebrates nor condemns her, instead framing her act as ethically uncertain, elegiac, and open to interpretation.",
+      "prompt_driven": true,
+      "prompt_basis": "an ancient being seeking the \"sweet sleep\" of final death after eons of existence in a universe plagued by ennui. Stileen attends the Sonority Gathering in the Maelstrom Labyrinth on Vindemiatrix Σ, intending to present a sound that she believes will release everyone from the coil of mortality.",
+      "prompt_reasoning": "The prompt builds ethical ambiguity into the premise by having Stileen seek 'final death' for release in a weary universe while intending 'to bring about the ultimate end.' That setup directly pushes the protagonist toward a morally mixed treatment rather than straightforward heroism or villainy."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters’ emotions are conveyed mainly through physicalized imagery and metaphor—Stileen’s exhaustion is described as soaking through her being, hope as a door that might open, and rest as sweet sleep—more than through simple emotion labels or action alone.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt asks to 'explore Stileen's profound weariness and her mission,' it does not prescribe that emotions be rendered through bodily metaphor rather than direct labeling or action cues. That expressive mode is a stylistic choice beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

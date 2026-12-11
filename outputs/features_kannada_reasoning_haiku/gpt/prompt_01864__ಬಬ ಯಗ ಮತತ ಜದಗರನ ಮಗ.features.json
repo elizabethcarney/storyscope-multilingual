@@ -1,0 +1,67 @@
+{
+  "story_title": "ಬಾಬಾ ಯಾಗ ಮತ್ತು ಜಾದೂಗಾರನ ಮಗ",
+  "prompt_id": 1864,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is frequent, especially in the exchanges between Baba Yaga and Johan, but long descriptive passages dominate the opening, the fall, and the underworld. The text reads as a roughly even blend of quoted speech and narrative description, which fits the balanced option better than 'frequent with narrative linking' (which implies dialogue carries most of the text) or 'rare' (which it clearly is not)."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story is built on external folklore: Baba Yaga and her chicken-legged house, the skull-topped fence and the bone-based foundation, and the 'Johann / Master Aldebrant' pairing that evokes Faustian alchemy. These references shape the premise and its imagery, but they are not stacked so densely that they replace the story's own invented world. Most of the Underearth material (speaking wells, word-crystals, the rescuers) is original, so the allusive texture is frequent and structurally important rather than very dense."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Every second-person address in the story is aimed at characters: Babaa Yaga speaks to the house and to Johan, and Johan speaks to her. The closest the narration comes to the reader is the closing line, which says that deciding what the story means 'rests with the one who listens' (ಕೇಳುವವನ ಮೇಲಿದೆ). That is a generic, impersonal remark, not a direct address to an audience as such. The format rule requires a yes/no answer, so 'no' corresponds to the listed option 'no direct address'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by a single main line: the fall into the underearth, the search for the source of the sentence, and the confrontation at the well. Two secondary threads run alongside it: Johann's growth from careless prodigy to someone who learns to listen, and the house's own voice and dream, which surfaces at the end. Both are subordinate and do not form a web of interwoven ensemble arcs, so 'one_or_two_minor_subplots' fits better than 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Baba Yaga is competent, wry, and powerful, and she does help Johann and contain the threat. The narration, however, marks her help as self-interested and curious ('I help, though often out of curiosity'), she treats Johann's harm to her house as a debt to be used, and she seems to enjoy the danger. The story neither celebrates her as a clean heroine nor condemns her as a villain, which points to a morally mixed stance rather than an affirmative, critical, or subversive one."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story opens in a forest near Baba Yaga's hut, then drops into the Underearth, a single subterranean realm. Within it the characters move through many distinct sub-locales: the soft pumice plains, valleys of turning stone wheels, the linguistic caverns, a central well that reflects a dream-sky, and the hut itself. These all lie within one underworld region, with no true travel between separate worlds or nations. The reference to 'upper worlds' is never visited, so it does not raise the value to multiworld."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily states and figurative imagery rather than labels or bare actions. Examples include the house's nose 'piercing more sharply' as a sign of foreboding, Johan's hands trembling, the house's creaking as 'boredom', blue sparks in the eyes, Johan 'swallowing' his fear, and the narration describing anxiety as something that 'sleeps' beneath words. Explicit labels such as 'ಭಯ' and 'ಆತಂಕ' appear only occasionally, and purely behavioral description is less dominant than the metaphorical body-and-sensation language."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative mostly unfolds in a straightforward chronological sequence: the morning omen, the fall, the arrival in the Underearth, the walk through the corridors, the well confrontation, and the evening that follows. Disruptions are infrequent and mild. The fall is compressed so that duration 'does not obey time' ('ಒಂದು ಕ್ಷಣ ಬಿದ್ದಳು; ಮತ್ತೊಂದು ಕ್ಷಣದಲ್ಲಿ'), the story skips to 'the next morning' with a brief ellipsis, and the closing paragraphs summarize a rumor spreading over time. None of these are sharp, repeated flash-forwards or flashbacks that break the chronological flow, so the rating sits at the low-moderate end."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

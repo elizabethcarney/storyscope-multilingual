@@ -1,0 +1,96 @@
+{
+  "story_title": "AS YOU HAVE MADE US",
+  "prompt_id": 1092,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial narration and description, but direct quoted dialogue is frequent throughout many scenes, especially the central confrontation and closing gathering, so dialogue is prominent without dominating the whole text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt asks for a short story and specifies the main events, but it does not require a dialogue-heavy style or any particular balance of speech and narration. The amount of quoted dialogue is a writerly choice."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story meaningfully centers on one main locale: the abandoned service station/chapel where the gatherings occur. Other places are only referenced in passing (hospital, factory, roads, home, truck) and do not become active story locales.",
+      "prompt_driven": true,
+      "prompt_basis": "the Discards gather at a gutted service station chapel at midnight",
+      "prompt_reasoning": "True: the prompt explicitly fixes a single main setting, the chapel at the service station, and centers the whole story there. That strongly drives a single-primary-location structure."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear allusions or references, chiefly the ESSO brand and the NHS, but it is not densely allusive and does not rely on external texts, myths, or major cultural artifacts for its effect.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt does not request any specific allusions to brands, institutions, myths, or other external texts. References such as ESSO or the NHS are not dictated by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is internally focalized and occasionally uses a generic 'you' in descriptive exposition, but it never directly addresses the actual reader or audience as 'you' in a second-person exhortative or conversational way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt specifies characters, setting, and plot, but says nothing about directly addressing the reader or breaking the fourth wall."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by one main arc: Ben arrives to challenge Ryan's gathering and is धीरे-धीरे brought into it. There are a few secondary personal backstories for Miriam, Thomas, Delia, and Ben, but they function as supporting character revelations rather than separate interwoven plotlines.",
+      "prompt_driven": true,
+      "prompt_basis": "A new Discard arrives, Ben, a twisted, hole-faced man in a decrepit wheelchair, who claims to be a minion of a tormenting 'Master' sent to corrupt Ryan. Explore Ben's desperate attempts to break Ryan's spirit by exposing the perceived futility of their lives, and how Ryan's quiet wisdom challenges Ben's self-inflicted torment and reveals the true nature of their suffering and the world around them.",
+      "prompt_reasoning": "True: the prompt builds a single central arc around Ben's arrival, his attempts to corrupt Ryan, and Ryan's response. It does not ask for any separate subplot structure beyond that confrontation."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately endorses Ryan and the gathering's compassionate, truthful stance. Ben's despair is softened, the community holds, and the final return on the following Wednesday confirms the protagonist's approach as life-giving and morally affirmed rather than flawed or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "under the guidance of their deformed preacher, Ryan",
+      "prompt_reasoning": "True: the prompt explicitly frames Ryan as the guiding figure and asks for Ryan's wisdom to challenge Ben and reveal truth. That sets up a narrative that is likely affirmative toward Ryan rather than morally mixed or antiheroic."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is mostly chronological, but it includes several clear temporal jumps: the opening establishes the station as dead for eleven years, then later sections move back to Ben's history beginning at age seventeen, then forward again to 'thirty years since then,' and finally to the following Wednesday. These shifts are noticeable and repeated, but they do not fracture the narrative into highly fragmented nonlinearity, so the intensity is high but not maximal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt requires a specific scene and a thematic confrontation, but it does not specify flashbacks, time jumps, or any non-linear chronology. The discontinuous timeline is a storytelling choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story usually conveys emotion through what characters do, how they speak, and subtle physical actions (pauses, looks, laughter, silence) rather than by directly labeling feelings. While some emotions are explicitly named at times, the dominant mode is behavioral and action-based.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt does not prescribe how emotions must be conveyed stylistically. It gives emotional material, but whether that is expressed through action, labels, or metaphor is up to the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

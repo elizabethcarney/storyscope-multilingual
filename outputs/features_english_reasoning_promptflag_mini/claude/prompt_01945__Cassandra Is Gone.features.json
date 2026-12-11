@@ -1,0 +1,96 @@
+{
+  "story_title": "Cassandra Is Gone",
+  "prompt_id": 1945,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and never directly speaks to the reader or audience with second-person address or explicit apostrophe.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies the story's subject matter and setting, but it does not require or suggest direct address to the reader/audience. A no-direct-address narration is a writerly choice rather than something explicitly supplied by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully occupies a small set of places: Eli's village/fairground, Cassandra's circus trailer, the field/rope barrier area between village and circus, and briefly the port city and coastal town mentioned in Cassandra's backstory. This is more than one location but not a broad regional or international sweep in the main action.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt clearly requires the circus trailer and the village contrast, but it does not specify a particular number of locales or ask for a broader route through several places. Any exact count of meaningful locations is an implementation choice."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains vivid imagery and metaphor, but very few explicit allusions to external texts, myths, history, brands, or cultural artifacts. References like the circus, trapeze, mermaid, and atlas are mostly internal to the story’s own symbolic world rather than outside-source allusions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt mentions myths, mermaid, trapeze artist, circus, and village, but it does not ask for explicit external allusions in the stylistic sense. Low allusive density is therefore not directly dictated by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story contains multiple stretches of quoted speech, but the dominant mode is narration and descriptive interior reflection from Eli's perspective. Dialogue appears regularly in key scenes, yet it does not outweigh the amount of narrative exposition.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires a short story about the child's last moments with Cassandra in the trailer, but it does not specify how much dialogue versus narration the story should contain. The dialogue proportion is a stylistic choice."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is tightly centered on Eli and Cassandra’s final late-night conversation and the emotional meaning of her departure. There are a few remembered anecdotes about Cassandra’s past, but they function as backstory and thematic texture rather than separate interwoven subplot arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "a child, captivated by Cassandra's elaborate tattoos depicting ancient myths and past lives as a mermaid or trapeze artist, spends his last moments with her in her circus trailer. The child, desperate for Cassandra to reveal one more incredible story or to show her intricate body art again, grapples with her impending departure and the realization that her magical world is about to disappear from his life, leaving him behind in his mundane village. Explore the child's profound longing for the transient, fantastical life Cassandra embodies, and the boundary between her enchanting tales and the harsh reality of the traveling circus.",
+      "prompt_reasoning": "True. The prompt describes one central situation: the child spends his last moments with Cassandra in her circus trailer, grappling with her impending departure and the loss of her world. That setup naturally supports a single main plot with no significant subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Eli sympathetically, but it does not frame him as a heroic agent with a clear victory. Instead, it emphasizes bittersweet loss, acceptance, and the necessity of carrying stories inward, presenting the protagonist in a reflective, morally neutral-to-mixed light rather than as clearly affirmative, tragic-flawed, or antiheroic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt sets up a bittersweet emotional premise, but it does not prescribe the narrator's evaluative stance toward the protagonist. Whether the child is framed in an ambivalent or morally mixed way is a creative interpretation rather than a prompt requirement."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ emotions are often stated directly through words like 'I don't want you to go,' 'I know,' 'fond sigh,' 'honest and tired and kind,' and 'comfortable but weighted,' rather than only implied through actions or bodily metaphors.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for emotional themes like longing, loss, and fascination, but it does not require that emotions be stated explicitly rather than implied through sensation or action. The mode of emotional expression is not directly dictated."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear, anchored in a single evening, with only brief retrospective references (Cassandra’s past tattoos and experiences). These are limited flashbacks rather than frequent or sharply disruptive time jumps, so temporal disruption is low.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt points to a story centered on one child's final moments with Cassandra, which encourages a mostly linear scene, but it does not explicitly require a particular amount of flashback or temporal discontinuity. The low level of time-jumping is a narrative choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

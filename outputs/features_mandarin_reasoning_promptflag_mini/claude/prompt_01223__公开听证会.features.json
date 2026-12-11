@@ -1,0 +1,96 @@
+{
+  "story_title": "公开听证会",
+  "prompt_id": 1223,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across multiple distinct places: a U.S. Senate hearing room in Washington, the ranch in Nevada, various U.S. and global cities (Moscow, Beijing, London, Tel Aviv, Islamabad), plus Geneva, Bangalore, and other locations during the global fallout.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires a public hearing before Senator Heikete Tibur and the Senate Committee on Interior and Island Affairs, and it also asks about global consequences after the revelation. That makes multiple locales likely, but it does not explicitly require the story to move through the specific set of cities and countries named in the value. So the multi-regional scope is only indirectly encouraged, not directly specified."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is retrospective and explanatory, but it never directly addresses the reader or audience with second-person forms.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or audience. It specifies content and theme, not narratorial address, so the absence of fourth-wall breaking is a writerly choice rather than a prompt requirement."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit allusions to external domains and cultural artifacts—e.g., the U.S. Senate hearing, the FBI, Pentagon, NSA, the internet, and references to real places like Geneva, Moscow, Beijing, and Bangalore—but these references mainly ground the speculative narrative rather than creating a densely allusive texture. The story is more original-world explanatory prose than quotation-heavy or mythic allusion-driven writing.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names a U.S. Senate hearing, a senator, and a committee, and it demands worldwide repercussions. Those elements can naturally lead to several real-world references, but the prompt does not require a particular density of allusions or cultural references. The level of allusiveness is therefore not directly dictated by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains extended quoted exchanges in the hearing, repeated back-and-forth dialogue, and later interview/debate scenes. Narration is substantial, but dialogue appears frequently and carries key plot developments rather than being rare or fully dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on a public hearing where William R. Caster appears before Senator Heikete Tibur and the committee, and it requires him to explain the device and its consequences. That setup strongly implies substantial dialogue in hearing format, but it does not specify the proportion versus narration. The frequent dialogue level is a stylistic choice beyond the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story repeatedly names emotions directly—e.g., fear, anger, relief, sadness, doubt, uncertainty—rather than relying mainly on sensory metaphors or purely behavioral cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt focuses on a shocking announcement, power struggles, and an era of self-restraint or chaos, which may invite explicit emotional language, but it does not require any particular mode of emotional expression. Whether emotions are labeled directly or shown indirectly is up to the writer."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across large spans of time—two decades back, then three weeks earlier, then twenty minutes, forty-seven seconds, five days, seventy-two hours, months, years, and even many years later—often interrupting the present hearing with extensive retrospective and future projections. These shifts are frequent, sharp, and structurally central rather than occasional.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for the immediate aftermath of a shocking disclosure, but it does not require non-linear chronology, flashbacks, or time jumps. The extensive temporal discontinuity is a structural choice not specified by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is dominated by a single main arc: Casters testimony, revelation, and the global aftermath. There are a few secondary threads, such as the original grazing-rights dispute, his relationship with Linda, and the post-event diplomatic responses, but they function as supporting elements rather than fully developed interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly requires a main arc about Caster's revelation and the resulting global consequences, and it also mentions the grazing-rights hearing context. That can support a couple of smaller threads, but the prompt does not explicitly ask for separate subplots. The number and weaving of subplots are therefore not directly prompt-driven."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The story treats Caster as both visionary and dangerous. It acknowledges his courage and his attempt to reduce concentrated power, but also emphasizes the catastrophic risks, deaths, and moral uncertainty his action unleashes. The ending neither fully endorses nor condemns him, instead presenting a morally mixed judgment.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames Caster as revealing an ultimate weapon and exploring the consequences of power shifting from state to individual hands, but it does not instruct the story to admire him, condemn him, or keep him morally mixed. The ambivalent stance is an interpretive choice beyond the prompt's required events and themes."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 0,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

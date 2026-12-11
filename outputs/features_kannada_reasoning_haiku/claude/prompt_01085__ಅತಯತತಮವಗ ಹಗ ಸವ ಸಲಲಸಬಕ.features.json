@@ -1,0 +1,67 @@
+{
+  "story_title": "ಅತ್ಯುತ್ತಮವಾಗಿ ಹೇಗೆ ಸೇವೆ ಸಲ್ಲಿಸಬೇಕು",
+  "prompt_id": 1085,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears throughout in scenes with Hall, Arthur, Miss Harris, Fletcher, Dr. Britton, and Morse, and it carries key exchanges. Narration and interior reflection still occupy a large share, including long passages on Emma's inner conflict, Fanny Campbell's book, and the river meditation. Dialogue is substantial but does not dominate, so a balanced mix fits better than frequent dialogue with linking narration or dialogue-dominant text."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story repeatedly draws on external references that shape its meaning. Mede Brabourne's Fanny Campbell, the Female Pirate Captain, recurs throughout as the protagonist's inspiration and moral model, and her quoted lines structure several key scenes. Historical allusions include Fort Sumter, Lincoln's call for militia, the Mexican War, Frederick Douglass's speeches, and the Underground Railroad. The closing note on the real Emma Edmonds adds a further historical anchor. These references are woven into the plot and themes rather than appearing as incidental name-drops, but the passage still relies mainly on its own narrative and dialogue, so it falls short of the 'very dense' level."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story's present action takes place almost entirely in Flint, Michigan, but moves through many distinct sites within it: Main Street, the rooming house, Town Square, the blacksmith's and grocery shops, the doctor's house, Captain Morse's office, the Flint River bank, and the enlistment ground. Distant places such as Ontario, Fort Sumter, and the Mexican War appear only as remembered or reported events, so they do not count as inhabited locales. That makes it one regional setting with many internal locations rather than a single location or a multi-regional story."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving day by day from April 1861 through the oath ceremony and departure. Its few disruptions are mild: a brief retrospective account of Emma's Ontario origins and the two-year history of the Frank persona, plus explicit day-skips such as 'ಐದನೇ ದಿನ' and 'ಮಾರನೇ ದಿನ'. These are signposted and do not scramble the sequence, so the score sits at the low-disruption end of the scale rather than at 1."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and stays inside the story world. Characters speak only to other characters, and no passage turns to the reader or audience as such, such as an address to 'you, reader' or a second-person aside. The closing italic note is a historical afterword and dedication, not a direct address to the reader. The story's self-reference comes through its use of Fanny Campbell's novel as an internal model, not through any direct appeal to the reader."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly rendered through bodily sensations and figurative language rather than labels or bare action. Examples include a cold-water-on-the-chest image at the news of Fort Sumter, a 'wave of pain' in Emma's interior, trembling hands in Arthur's letter, a tearful eye corner, and the heart responding to the speech. The river metaphor carries the closing reflection. Some explicit labels appear (ಭಯ, ಸಂತೋಷ, ನೋವು), but they are less frequent than the embodied imagery, and the story does not stay consistently ambiguous or suppressed."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main action is Frank/Emma's internal decision. Secondary threads exist, mainly Arthur's enlistment and Mrs. Harris's grief, which recur in the letter and farewell scenes. Fletcher's abolitionism and Dr. Britton's offer are briefer. These are minor strands that serve the protagonist's arc rather than a set of substantive interwoven arcs or an ensemble with independent storylines."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative frames Emma's disguise and enlistment as a courageous moral choice against slavery and social limits. It ends with Mrs. Harris calling her 'a good person' and the protagonist's resolve affirmed. Her deception of Morse and the army is acknowledged, but the story treats it sympathetically, and it does not present her as flawed, tragic, or antiheroic."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    }
+  }
+}

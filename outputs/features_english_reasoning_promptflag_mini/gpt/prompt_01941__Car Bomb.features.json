@@ -1,0 +1,96 @@
+{
+  "story_title": "Car Bomb",
+  "prompt_id": 1941,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains extended direct dialogue in the car confrontation and reconciliation, but it is still framed by substantial narration and interior description, so dialogue is frequent rather than dominant.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the intense confrontation that erupts between them in the car park, fueled by Nell's anger and Alex's bewilderment, leading to a raw and passionate reconciliation that strips away their daily tensions and reaffirms their connection within the confines of the vehicle.",
+      "prompt_reasoning": "The prompt explicitly asks for an intense confrontation in the car park and a raw reconciliation between Nell and Alex, which strongly invites extended quoted speech. That makes a frequent dialogue-to-narration mix a direct consequence of the required scene structure."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains very few explicit external references. It mentions Dublin, the Liffey, and Ranelagh as real places, but there are no clear allusions to myths, literary works, history, brands, or recognizable cultural artifacts that shape the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a Dublin setting and mentions the car park/night/rain, but it does not ask for any external literary, mythic, historical, brand, or cultural allusions. A low allusion density is therefore not specifically driven by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays third-person and no character or narrator directly speaks to the reader/audience as 'you'.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt calls for direct address to the reader. It specifies a story about Nell and Alex in third-person terms, but the absence of fourth-wall breaking is a stylistic choice rather than a prompt requirement."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a car park outside a red-brick office building in Dublin, with references to Nell’s flat, a restaurant in Ranelagh, and the couple’s destination after leaving. These are multiple distinct locales, but not many enough to count as a broad regional or international spread.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where Nell waits in her car for her lover Alex on a cold, rainy Dublin night",
+      "prompt_reasoning": "The prompt clearly anchors the story in several concrete places: Nell in her car, the car park, and the broader Dublin setting. That supports a small number of locales, though the exact count beyond the main car setting is still partly a storytelling choice."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear within one evening, with time marked by clock updates and a few brief flashbacks to earlier waits. These shifts are present but limited and do not repeatedly disrupt the main chronological flow, so the temporal jumping is moderate rather than frequent or sharply fragmented.",
+      "prompt_driven": true,
+      "prompt_basis": "on a cold, rainy Dublin night",
+      "prompt_reasoning": "The story is implicitly centered on one evening and one confrontation, with no demand for major flashbacks or complex time jumps. A mostly linear chronology is a natural consequence of the prompt's single-night setup, though the specific amount of temporal shifting is still up to the writer."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on one main relational conflict in the car park. There are only brief references to background pressures like work stress and past instances of lateness, but no separate substantive subplot develops alongside the central arc.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where Nell waits in her car for her lover Alex on a cold, rainy Dublin night, growing increasingly frustrated by Alex's prolonged absence and her own simmering resentments. Explore the intense confrontation that erupts between them in the car park, fueled by Nell's anger and Alex's bewilderment, leading to a raw and passionate reconciliation that strips away their daily tensions and reaffirms their connection within the confines of the vehicle.",
+      "prompt_reasoning": "The prompt specifies one main relational conflict and its resolution, with no mention of additional plotlines. The lack of substantial subplots is therefore mostly determined by the prompt's tightly focused scenario."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Nell as understandable but also sharp and accusatory, while Alex is sympathetic yet clearly unreliable and inconsiderate. By the end, neither is framed as purely heroic or purely at fault; the story emphasizes mutual flaws, hurt, and a renewed but imperfect choice to stay together.",
+      "prompt_driven": true,
+      "prompt_basis": "growing increasingly frustrated by Alex's prolonged absence and her own simmering resentments. Explore the intense confrontation that erupts between them in the car park, fueled by Nell's anger and Alex's bewilderment, leading to a raw and passionate reconciliation",
+      "prompt_reasoning": "The prompt sets up mutual conflict and a reconciliation that should leave both characters understandable and flawed rather than clearly heroic or villainous. That makes an ambivalent moral stance toward Nell a direct result of the prompted emotional arc."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story directly names emotions repeatedly—e.g., Nell is described as feeling 'bitterness,' 'anger,' 'relief,' 'embarrassed,' 'furious,' and 'fear'; Alex is described as 'exhausted,' 'drowning,' 'scared,' and hurt. Emotional states are conveyed mostly through explicit labels rather than only through implication.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires anger, frustration, bewilderment, simmering resentments, and reconciliation, but it does not require that emotions be described with explicit labels rather than through action, body language, or metaphor. The labeling style is therefore a writing choice beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

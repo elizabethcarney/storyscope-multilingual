@@ -1,0 +1,96 @@
+{
+  "story_title": "SIDI",
+  "prompt_id": 1948,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person throughout and characters speak to each other, but there is no moment where the narrator or a character directly addresses the reader or audience as 'you'.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story about Sidi and Jan but does not ask for direct reader address or any fourth-wall device. So the absence of direct address is a stylistic choice rather than something the prompt requires."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated in descriptive prose with only occasional quoted exchanges between Sidi and Jan or other characters. Dialogue is present and meaningful, but it is not frequent enough to balance the narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a 'short story' and gives a narrative outline, but it does not specify how much dialogue versus narration to use. The low dialogue proportion is therefore not directly determined by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "There are a few explicit external references, mainly to Leipzig, Vienna, Sweden, the Red Cross, and Abyssinia as a historically named place, but the prose is not heavily allusive and does not rely on a dense network of external cultural references.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names 'pre-war Europe,' 'divorced parents,' 'Vlodz,' and 'Abyssinia,' which may encourage some historical references, but it does not require any particular allusive density or external references beyond those story elements. The modest level of allusion is a writing choice."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Although the story mentions several cities and countries (Vienna, Kraków, Zurich, Lyon, Warsaw, Poland, France, Spain), the narrative is structurally centered on one dominant locale: the station at Vlodz. Most pivotal scenes, recurring imagery, and the emotional resolution all return to this single station and its immediate surroundings, making it the primary meaningful location.",
+      "prompt_driven": true,
+      "prompt_basis": "at the idyllic and forgotten train station of Vlodz",
+      "prompt_reasoning": "The prompt strongly centers the story on 'the idyllic and forgotten train station of Vlodz,' making one primary locale structurally required, even if the story may mention other places in passing."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is centered on Sidi and Jan's long-separated relationship and return to Vlodz. There are a few secondary threads—Sidi's wartime displacement, her parents' situations, and postwar search efforts—but they support the main arc rather than developing into fully interwoven independent subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for one main arc—Sidi and Jan's connection, their separation, the wartime years, and reunion. It does not ask for additional subplots, so the limited subplot density is not directly specified, only made plausible by the premise."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately endorses Sidi as resilient, loving, and morally steadfast. It frames her endurance, care work, and eventual return/homecoming as deeply affirmative, with no strong tragic flaw or antiheroic critique.",
+      "prompt_driven": true,
+      "prompt_basis": "forms an immediate and profound connection with Jan\n\nthis brief childhood idyll, and their shared dream of a distant \"Abyssinia,\" becomes a powerful, enduring force that guides Sidi through years of separation and the turmoil of war, until her true home is revealed in an unexpected reunion",
+      "prompt_reasoning": "The prompt frames Sidi as the story's emotional center and asks that her childhood bond and enduring dream guide her through war to an 'unexpected reunion,' which tends to support a sympathetic, affirmative portrayal of her. This is a direct consequence of the requested arc."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across large spans of time—summer visits, multi-year gaps, a seven-year separation, wartime years, and then a return after the war. These leaps are frequent and structurally central, with several sharp ellipses that disrupt straightforward chronology.",
+      "prompt_driven": true,
+      "prompt_basis": "This brief childhood idyll, and their shared dream of a distant \"Abyssinia,\" becomes a powerful, enduring force that guides Sidi through years of separation and the turmoil of war, until her true home is revealed in an unexpected reunion",
+      "prompt_reasoning": "The prompt explicitly requires the story to span childhood, years of separation, wartime turmoil, and eventual reunion, which naturally entails large chronological jumps and discontinuity."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly, such as Sidi feeling 'something happen in her chest,' being 'very tired,' or Jan's face 'opening' with recognition. Although there are also metaphors and physical cues, the dominant mode is explicit emotional wording and direct statements of feeling.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story emphasizing an 'immediate and profound connection,' a 'brief childhood idyll,' an 'enduring force,' and an 'unexpected reunion,' which strongly encourages explicit emotional framing. However, it does not explicitly require emotions to be named rather than implied, so this is only partly driven by the prompt and not fully determined by it."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 2
+    }
+  }
+}

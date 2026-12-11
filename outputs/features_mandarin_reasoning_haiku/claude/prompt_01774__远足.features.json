@@ -1,0 +1,67 @@
+{
+  "story_title": "《远足》",
+  "prompt_id": 1774,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: Martha's Vineyard and Edgartown as named places, Thackeray's Vanity Fair, which Grandmother reads at the bath, the Día de Muertos skull masks in Oaxaca, a Polo shirt brand, and the Corita and Courtyard setting in Oaxaca. These recur and add cultural texture. However, they serve as setting and background rather than shaping the passage's structure or meaning. The dominant texture is interior, metaphorical, and image-driven (the grasshopper's wings as a map, tides, the mirror, the sea), so the allusions do not rise to the level of a very dense allusive texture."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves between Martha's Vineyard (the grandmother's house in Edgartown, the dock, the 1920s bathhouse) and Oaxaca, Mexico (a hotel courtyard, a central-square area, a market). The Oaxaca trip crosses a national border, so the story spans more than one region and is international. It is not a single locale, and the Vineyard sites are not one region alone, so the 'many within one region' option fits less well."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears only in short, scattered exchanges, such as the grandmother's calls, Grace's replies, Luisa's question, and the final conversation at the table. Most of the text is interior reflection, description, and summary, so dialogue is clearly rare. It is not absent, though, which rules out option 1. Options 3 to 5 would require dialogue to be a substantial share of the text, which it is not."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person close on Jenny and never addresses a reader or audience as such. The second-person pronoun 你 appears only in generic statements (\"你可以坐在一个房间里\", \"如果你足够小\"), which describe general experience rather than calling out to the reader. The diary entries are addressed to Jenny's own private page, not to an external audience. No vocative or meta-address to the reader appears anywhere in the text."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around one core line: Jenny's concealment of Dave's abuse and her growing awareness of it. Secondary threads, such as the Oaxaca episode with Luisa, the bathhouse visit with the grandmother, the market mirror, and the grandmother's silent knowing, add texture and thematic weight. They are episodic and mostly do not interweave or drive the central plot, so they fit 'one or two minor subplots' better than 'multiple interwoven subplots' or 'none.'"
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not condemn Jenny for her lies, which are framed as survival strategies against an abusive adult, so 'critical_tragic_flaw' does not fit. It also does not present her as a heroic figure, since it dwells on the cost of the lies: her body becomes 'a lie,' and she erases herself to get through the day. The stance holds both her protective concealment and its self-erasing cost without resolving into pure praise or blame, which matches 'ambivalent_or_morally_mixed.'"
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological, unfolding across one island summer with a clear present-tense frame. Disruptions are limited to a few analepses: the age-six drowning memory in section one, the 'last winter' Oaxaca trip in section three, and the return to the Oaxaca market in section seven. These jumps are signaled explicitly ('去年冬天', '六岁那年夏天', '在瓦哈卡的第二个下午') and do not scramble the sequence. The tone is reflective, with some dreamlike blurring, but the overall flow stays easy to follow, so the disruption is low-to-moderate rather than sharp."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly rendered through the body and imagery rather than named feelings. Jenny's fear and unease appear as a pounding heart she hears in her ears, a 'collapse' of her inner place when Davie's foot touches hers, and trembling hands at the end. Other states are carried by metaphor: the melting ice in her mother's laugh, the turtle retreat, the tide, the mist, and 'air that has changed.' Explicit labels such as '恐惧' and '困惑' occur only rarely. Suppression is a strong theme, but the question concerns how emotion is conveyed, and the dominant channel is embodied sensation and metaphor, not ambiguity alone or behavior alone."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

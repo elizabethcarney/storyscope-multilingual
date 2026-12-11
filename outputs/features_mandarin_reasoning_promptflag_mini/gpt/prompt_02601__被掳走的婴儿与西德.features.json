@@ -1,0 +1,96 @@
+{
+  "story_title": "被掳走的婴儿与西德",
+  "prompt_id": 2601,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks directly to the reader or audience. It remains third-person and immersive, even when it includes dialogue and folkloric framing.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story in third person about a mother rescuing her baby, but it does not ask for any direct address to the reader. So the absence of fourth-wall breaking is a stylistic choice, not something explicitly supplied by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated in descriptive prose, with dialogue appearing at key moments but not dominating the text. Direct speech is present throughout, yet narration clearly outweighs quoted conversation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the plot, setting, objects, and approximate length, but it does not require a dialogue-heavy or narration-heavy style. The low proportion of dialogue is therefore not directly dictated by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit external references and cultural allusions—especially to Celtic/Irish-style fairy lore, a supernatural royal court, and ritual motifs—but they remain part of the story’s own mythic world rather than dominating as direct citations or dense intertextual name-dropping.",
+      "prompt_driven": true,
+      "prompt_basis": "强大而古老的西德\n神秘的西德恩\n面对那位狡诈的仙王",
+      "prompt_reasoning": "The prompt explicitly invokes a mythic fairy-tale framework with \"强大而古老的西德\", \"神秘的西德恩\", and \"狡诈的仙王\", which naturally supplies Celtic/folk-lore allusive material. That makes the story's allusive texture largely prompt-driven."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits several distinct places, but only within a small set: the coastal village/cliffs, the nearby hills/cemetery mound and caverns leading to Westheath, and the fae hall itself. These are more than one primary setting but not a wide multi-regional or international range.",
+      "prompt_driven": true,
+      "prompt_basis": "孩子在一条悬崖边的小径上被带走后，她必须远行，并创造出两件独一无二、无与伦比的物件——一件鸬鹚绒斗篷和一把由金发与骨头制成的竖琴——以此作为筹码进入神秘的西德恩",
+      "prompt_reasoning": "The prompt explicitly gives a limited chain of locations: the baby is taken \"在一条悬崖边的小径上\", the mother must \"远行\", create the two objects, and enter \"神秘的西德恩\". This supports a story moving through a few locales rather than many regions."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly chronological, but it includes several marked temporal shifts and compressions: backstory about Ida's past, a multi-month crafting sequence, and then a jump to the ritual night and later epilogue years afterward. These shifts disrupt linear flow noticeably, though they do not create a highly fragmented structure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt itself establishes a sequence of events that invites chronology: the baby is taken, then the mother travels, crafts two objects, uses them to enter the otherworld, and confronts the fairy king. But the specific temporal jumps and compressions are not explicitly required, so the degree of discontinuity is not directly prompt-specified."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by a single rescue quest—伊妲’s attempt to recover her child. A few secondary threads appear, such as her relationship with Feinan and the crafting of the cloak and harp, but they function as supporting steps in the main arc rather than separate interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "踏上不懈的追寻之路，誓要从强大而古老的西德手中夺回她被掳走的婴儿\n并创造出两件独一无二、无与伦比的物件——一件鸬鹚绒斗篷和一把由金发与骨头制成的竖琴——以此作为筹码进入神秘的西德恩",
+      "prompt_reasoning": "The prompt centers on a single rescue quest: the mother's relentless pursuit to recover her abducted infant. It does mention the cloak and harp as required crafting tasks, but these function as parts of the main mission rather than separate subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately endorses the protagonist’s actions as morally justified and heroic. Although she uses deception and violence, the story frames these as necessary resistance in defense of her child, and closes by affirming her sacrifice and maternal resolve.",
+      "prompt_driven": true,
+      "prompt_basis": "那位姑娘——一位坚毅的年轻母亲——踏上不懈的追寻之路，誓要从强大而古老的西德手中夺回她被掳走的婴儿\n这个故事应当探讨一位母亲意志的极限，以及在一个拥有魔力、并无道德可言的族群面前，她的婴儿获得自由所需付出的真正代价",
+      "prompt_reasoning": "The prompt frames the mother as \"坚毅的年轻母亲\" on a justified quest to reclaim her kidnapped baby and asks the story to explore what it costs for the baby to be freed. That strongly points to a sympathetic, heroic evaluation of the protagonist."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story mostly conveys emotion through physical and sensory imagery—tight throats, cold hands, blood, wind, fire, and metaphors like 'ice锥' or 'burned into a thing.' Characters’ feelings are rarely labeled directly and are instead shown through bodily reactions and vivid figurative language.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about a mother's resolve and the true cost of freedom in a morally indifferent magical world, which encourages intense, embodied emotional writing. However, it does not explicitly require sensory-metaphoric emotion expression, so this is only indirectly supported."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 3
+    }
+  }
+}

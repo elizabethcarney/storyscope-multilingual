@@ -1,0 +1,67 @@
+{
+  "story_title": "母亲还是继母",
+  "prompt_id": 1093,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Direct quoted speech runs through the interrogation scenes, but much of the story is narration: the opening description, Narasimha's reflections on the legal ambiguity, his memories of his own mother and aunt, and the closing lines. Several testimonies are also rendered as indirect speech (e.g., Sunita's account of giving the child away, Kankuban's account of finding him), which pushes the balance toward narration. Dialogue is substantial but not dominant, so 'balanced mix' fits better than 'frequent with narrative linking' or 'dominates'."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "All present-tense action takes place inside Victoria Terminus in Mumbai: Platform Seven and the small duty room off it. The duty room is a sub-space of the same station, not a separate locale. Nashik, Surat, and Platform Three are only referenced in backstory or testimony and are never inhabited on the page, so the story stays within one primary location rather than moving across several meaningful locales."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story draws on a few external references: the real Victoria Terminus (Bombay's colonial-era station), the Pav bread, the Bajari skirt, and the Surat textile towns. Most of these function as setting realia rather than true allusions to texts, myths, or history, and the story never references a brand, myth, or literary work. That makes it more than none but well short of a dense or shaping allusive texture, so 2 (one or two minor allusions) fits better than 1 or 3."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never turns to a 'you' who is the reader or audience. Direct address appears only inside the story, where characters speak to one another: Narayan tells the women 'you two need to think,' and Kankuban asks him 'do you think.' These are character-to-character exchanges, not an address to the reader as such. The story also contains no framing device, such as a narrator aside or an explicit 'dear reader,' that would make the reader a named audience."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around one custody confrontation in one room. Secondary threads exist but stay subordinate: Narasimha's memories of his own mother and aunt mirror the central question of who a real mother is, and the women's separate lives (Kanchan's husband in Surat, Sunita's new factory job in Mumbai) add texture. None of these threads interweave with the main plot or develop into independent arcs, so 'no_significant_subplots' would understate the mirrored backstory, while 'multiple_interwoven_subplots' clearly overstates it."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Narasimha is portrayed sympathetically: he is humane, listens to both women, and refuses to make a legal judgment that could harm the child. But he also knowingly sidesteps procedure by delivering an unrecorded, unofficial assurance and by letting Kanchan leave with the child, and he never resolves the legal question. The closing note ('都是妈妈') affirms emotional truth without resolving the moral or legal ambiguity, so the narrative does not give a clean heroic verdict, nor does it condemn him as tragic or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main present-tense action runs in clear chronological order, marked by a countdown to the train's departure (11, 9, 7, 3 minutes, then departure). The story opens in medias res and then steps back to 3:20 p.m. ('事情是从一声尖叫开始的'), which is a single, signposted analepsis. Backstory arrives through the two women's testimonies (the January birth, the February discovery) and through the narrator's memories of his mother and aunt. These jumps are frequent but clearly marked and never confuse the sequence of events, so they are not sharp. That places the story at the low-to-moderate end of disruption rather than at 1 (fully linear) or 3 (regularly disorienting)."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story conveys emotion mainly through physical action: Narasimha sighs and crouches, Sunita's hands twist together until her knuckles whiten, Kankuban holds the baby tighter, Sunita smiles while crying, and Kankuban's arm stiffens for a second. Explicit emotion labels are sparse (a few words like '疯狂' and '后悔'), and the metaphors that appear are mostly about the setting or narration rather than the characters' inner states. The dominant mode is behavioral, so it fits better than embodied sensations and metaphors, which are secondary here. The characters' emotions are not consistently ambiguous or suppressed, since Sunita's grief and Kankuban's tears are fairly legible through gesture."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

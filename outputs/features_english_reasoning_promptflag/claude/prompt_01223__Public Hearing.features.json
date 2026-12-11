@@ -1,0 +1,96 @@
+{
+  "story_title": "Public Hearing",
+  "prompt_id": 1223,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never explicitly addresses 'the reader' or 'audience' with a second-person aside; all address is between characters within the story world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, characters, setting situation, and approximate length, but it does not require or forbid direct address to the reader or audience. The absence of fourth-wall breaking is therefore a writing choice, not a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Much of the story consists of extended quoted exchanges in the hearing and later conversations, but there is still substantial narration, scene-setting, and summary before, between, and after the dialogue. Dialogue is frequent and prominent, yet it does not fully dominate the text.",
+      "prompt_driven": true,
+      "prompt_basis": "appearing before Senator Haycourt Tiborough and the Senate Interior and Insular Affairs Committee during a public hearing on grazing rights, reveals a world-changing laser device, explaining its immense power",
+      "prompt_reasoning": "Because the story must center on William R. Custer 'appearing before Senator Haycourt Tiborough and the Senate Interior and Insular Affairs Committee during a public hearing' and 'reveals' and 'explaining' the device, the prompt directly calls for a scene structure that naturally requires substantial spoken exchange. That strongly drives a dialogue-heavy story, though not an exact proportion."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story begins primarily in the Senate hearing room in Washington and includes nearby spaces like the courtyard, marble corridor, Capitol steps, and Custer's ranch/home in the high desert West. It also meaningfully extends to events and consequences across multiple countries and world capitals, with explicit references to Germany, South Korea, Brazil, the UN, and global dissemination, making the setting clearly broader than one region.",
+      "prompt_driven": true,
+      "prompt_basis": "appearing before Senator Haycourt Tiborough and the Senate Interior and Insular Affairs Committee during a public hearing on grazing rights... the global distribution of its schematics... as established powers grapple with the sudden, irreversible shift of ultimate power from states to individuals, forcing humanity into a new era",
+      "prompt_reasoning": "The prompt explicitly anchors the story in the Senate hearing and also requires global consequences: 'global distribution of its schematics' and established powers grappling worldwide with a shift affecting 'humanity.' That directly supports an international scope rather than a single local setting."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit cultural and historical references—Washington/Senate procedure, Bureau of Land Management, Colorado State, the Holocaust, Soviet terror, Mao, Cambodia, Rwanda, the UN Security Council, and Capitol/White House institutions. These allusions help frame the argument, but the story remains primarily self-contained rather than relying densely on external reference for its effect.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes political institutions and a public hearing, which may invite some real-world references, but it does not specifically require a particular density of historical or cultural allusions. A mid-level allusive texture is therefore a stylistic choice beyond the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Custer's public revelation and its consequences. Secondary arcs exist but remain limited: the grazing-permit dispute motivating him, and Priya Vasanthan's observer/scientific-validation thread. These support rather than rival the central line.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives one main narrative line: Custer's hearing-room revelation and the immediate aftermath. It does not ask for specific secondary arcs or subplots, so having one or two minor subplots is not directly required by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative gives Custer seriousness, intelligence, and partial vindication, but repeatedly stresses the terrifying, possibly civilization-ending risks of his act. It neither fully celebrates him as heroic nor condemns him as simply flawed or villainous.",
+      "prompt_driven": true,
+      "prompt_basis": "reveals a world-changing laser device, explaining its immense power and the global distribution of its schematics... the sudden, irreversible shift of ultimate power from states to individuals, forcing humanity into a new era of absolute self-restraint or universal chaos",
+      "prompt_reasoning": "The prompt frames the revelation as world-changing and terrifyingly destabilizing, with humanity facing 'absolute self-restraint or universal chaos.' That setup directly encourages a morally mixed treatment of Custer rather than a purely heroic one, since his act both empowers individuals and threatens catastrophe."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly: Olvera is 'irritated,' Pell may feel 'awe' and 'horror,' reporters are 'thrilled and terrified,' Priya feels 'sick,' and Custer explicitly says he is 'frightened' and later 'terrifying' is confirmed. While behavior and bodily cues also appear, direct labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt implies high-stakes emotional material, but it does not dictate how emotion must be rendered on the page. Whether feelings are named explicitly, shown behaviorally, or conveyed through metaphor is a stylistic decision by the writer."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The main plot begins in a continuous hearing-day present, but the narrative repeatedly jumps to prior periods (six years ago, four years, three years, two years earlier, family history over decades) and then forward to aftermaths in the afternoon, days later, weeks later, months later, ten-year speculation, and closing retrospective framing. These shifts are frequent and meaningful, though still clearly signposted rather than maximally disorienting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for the revelation and 'the immediate aftermath,' but it does not require frequent flashbacks, jumps across days, weeks, or years, or a discontinuous chronology. The assigned level of temporal jumping is therefore not directly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

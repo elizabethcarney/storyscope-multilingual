@@ -1,0 +1,96 @@
+{
+  "story_title": "Cassandra Is Gone",
+  "prompt_id": 1945,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many stretches of direct quoted speech between Eli and Cassandra, but these exchanges are consistently framed by descriptive narration, scene-setting, and Eli’s perceptions rather than being almost all dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up a farewell encounter and implies conversation by asking that the child wants Cassandra to reveal one more story or show her tattoos again, but it does not require a dialogue-heavy proportion. A different writer could realize the same prompt mostly through narration or interiority."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits the village fairground/circus, especially Cassandra's trailer, but it also meaningfully includes Eli's route across the field and return toward home/the village. Other places like the port city and coastal town are only mentioned in recollection, not directly inhabited by the narrative.",
+      "prompt_driven": true,
+      "prompt_basis": "spends his last moments with her in her circus trailer. The child, desperate for Cassandra to reveal one more incredible story or to show her intricate body art again, grapples with her impending departure and the realization that her magical world is about to disappear from his life, leaving him behind in his mundane village.",
+      "prompt_reasoning": "The prompt explicitly anchors the story in Cassandra's circus trailer for the child's last moments and also situates what he is being left behind in as his mundane village, which directly supports a story spanning a small number of locales rather than many settings."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and never speaks to the reader as 'you' in an audience-addressing way; the second-person lines are general reflective phrasing, not direct address to the audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt calls for direct address to the reader or audience. The absence of fourth-wall breaking is therefore a writerly choice, not something explicitly supplied by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of recognizable external/cultural references or mythic figures—most notably the mermaid/sea-serpent imagery and the circus/trapeze world—but these function more as embedded motifs than as dense, explicit allusive scaffolding. The prose does not rely heavily on named texts, historical events, brands, or overt cultural references.",
+      "prompt_driven": true,
+      "prompt_basis": "Cassandra's elaborate tattoos depicting ancient myths and past lives as a mermaid or trapeze artist",
+      "prompt_reasoning": "The prompt explicitly introduces myth material through Cassandra's tattoos depicting ancient myths and past lives such as mermaid or trapeze artist. That directly motivates the presence of at least some allusive content, though not an especially dense allusive texture."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly linear within a single evening, with only mild temporal disruption through brief references to earlier visits and Cassandra's past stories. These shifts do not sharply break chronology, so the level of temporal jumping is low rather than moderate or high.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly frames the story around a present-tense final encounter in the trailer, but it does not specifically require the degree of chronological continuity to be low. Brief memories or more disruptive flashbacks would both fit, so this value is not directly fixed by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single farewell encounter between Eli and Cassandra, but it includes a few minor secondary arcs woven into that scene: Cassandra's hinted past in the circus and Eli's emerging self-conception as a 'cartographer' of memory and stories.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a central situation and emotional conflict, but it does not require any particular number of subplots. Minor secondary arcs are optional elaborations by the writer."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Eli sympathetically and tenderly, but not in a heroic frame. His role is contemplative rather than morally triumphant, and the story's stance is reflective and emotionally affirmative without casting him as a clear hero or criticizing him for a tragic flaw.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore the child's longing and the boundary between enchantment and harsh reality, which suggests emotional complexity, but it does not explicitly determine the narrative's moral stance toward the protagonist. The ambivalent framing is therefore not directly mandated."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names feelings directly, such as Eli not wanting Cassandra to go, Cassandra's fondness, and her face being described as honest, tired, and kind. While there are also sensory and behavioral cues, direct emotional labeling is the most common mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires strong emotional material—'profound longing,' 'impending departure,' and 'harsh reality'—but it does not specify that emotions must be conveyed mainly through explicit labels rather than imagery, embodiment, or action. That mode of expression is a stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

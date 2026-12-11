@@ -1,0 +1,67 @@
+{
+  "story_title": "信使",
+  "prompt_id": 2454,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is abundant, especially in the opening truck exchanges, the owl-rescue banter, and the phone call with Cadie. However, the text also contains long stretches of pure narration and interiority, such as the description of time on the mountain road, Walter's imagined future with Lora, the closing reflections, and the hospital scene. Dialogue and narration are therefore roughly evenly weighted, with neither dominating. Option 4 overstates the dialogue share, since many passages run for paragraphs without any quoted speech."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct places, including the Bighorn forest road, the Forest Service outhouse at the trailhead, the pickup on the gravel road, the town of Durant, the plains along the highway, Carrie's kitchen in an earlier flashback, and the hospital maternity ward in December. Nearly all of these are in Wyoming, with the Bighorns as the anchoring region. That makes it many locales within one region, not a handful of separate regions or other worlds. The count exceeds the four-locale range of option 2, so option 3 fits better."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person close, focused on Walter's perception, and no character speaks to an implied reader or audience as such. The closing italic line (\"那根羽毛也许还在…这影响一切事情\") is an aphoristic narratorial reflection, not an address to the reader. Because the feature's allowed values include an explicit \"no direct address\" option, I used it rather than the bare \"no\" the general format rules suggest; the two conventions conflict here."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: the Migratory Bird Treaty Act (rendered as 《候鸟条约法》), a Neapolitan folk song Vic sings, the Ford F-250 and Samsung phone as brands, and the USFS and Johnson County/Durant place names. It also draws on Cheyenne/Arapaho owl-messenger tradition. These references are real and recognizable, but they are scattered through a largely realist narrative rather than shaping its texture, so they fall short of 'frequent allusions that shape the passage' or a 'very dense allusive texture'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Walter's rescue of the owl and his emotional opening toward his unborn granddaughter, Lola. Two secondary threads run alongside it: Victor's skeptical resistance and her prodding of Walter to call his daughter Kadi, and the Henry–Victor banter that reflects their differing worldviews. These are substantive enough to register as subplots, but they are minor and do not form an ensemble of interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently validates Walter. He shows compassion in freeing the owl, reopens the locked room of his grief, calls his daughter, and ends in tender connection with Lola. The story frames these acts as growth and moral worth rather than flaw or irony. Walter is not a traditional action hero, but the text's evaluative stance toward him is warm and affirming, not critical, tragic, ambivalent, or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological and continuous. The main present-day action (the drive, the owl rescue, the phone call, the drive home) unfolds in order. Disruptions are few and mild: a brief flashback to the kitchen scene three weeks earlier, a retrospective mention of the grandmother's middle name, and forward projections about Lola's future. The most abrupt jump is the December epilogue, which is clearly signposted by its heading. These are not frequent or sharp enough to rank above a 2, which fits a mostly linear narrative with occasional temporal excursions."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly rendered through bodily sensation and figurative language rather than named feelings. Examples include Walter's chest loosening 'like a clenched fist slowly releasing,' his thoughts sinking 'like a stone into deep water,' the locked room in his chest that opens, and Vic's moist eyes that she would never admit. Explicit emotion labels are rare, and the story does not rely on behavior alone or on consistent ambiguity. Its physical gestures, such as a hand tightening on the wheel or fingers twitching, usually carry sensation or metaphor."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

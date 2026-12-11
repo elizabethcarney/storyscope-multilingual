@@ -1,0 +1,67 @@
+{
+  "story_title": "Australia's Most Famous Ghost",
+  "prompt_id": 1065,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story contains a single line of direct speech, Farley's whispered \"Fisher?\" at the fence. Everything else is narration, description, and summary, including the investigation and the years of gossip, which are reported rather than dramatized in dialogue. This is far closer to the 'almost no dialogue' end of the scale than to any balanced or dialogue-driven option."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and past-tense, focused on James Farley's perspective. It never uses second-person address or invokes a reader or audience ('you', 'dear reader', 'listeners'). Generalizations such as 'A prudent man might have kept silent' and 'the earth does not always keep what is buried' are impersonal observations within the fiction, not addresses to the reader. No character speaks to a listener in a way that breaks the frame, so 'yes' and 'direct address present' do not apply."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains few explicit allusions to external texts, myths, history, or cultural artifacts. Its most identifiable outside references are the historical setting (Campbelltown, the convict past of Frederick Fisher) and religious gestures (a remembered prayer, people crossing themselves). Its imagery, such as 'pale as old bone' and 'eyes of a corpse that had remembered rage', is original figurative language rather than allusion. Because the external references are minor and do not shape the passage, the best fit is one or two minor allusions rather than several or a dense allusive texture."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story stays within the Campbelltown district but moves through many distinct sub-locales: the township and its inns, the rough track near Fisher's property, the fence line, the creek and reeds, the paddocks and scrub, Farley's home, and the magistrate's office. These are all part of one regional setting, so they fit 'many within one region' better than a single primary location or a multi-regional spread. The story never leaves the district."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single line: Farley's nocturnal sighting, the search, the discovery of Fisher's body, and the investigation. Its secondary material (community gossip, Farley's reputation, the magistrate's skepticism, the years of local retelling) serves as framing for the main line rather than as independent arcs with their own development, so no substantive subplots interweave with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative presents Farley as steady, honest, and reliable, and his central act, insisting on reporting what he saw despite the risk of ridicule, is framed as courageous and morally right. His brief pride and fear are human reactions that the story does not treat as a flaw driving his fate. The ending affirms his integrity and the justice that follows, so the stance is admiring rather than critical, tragic, ambivalent, or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told almost entirely in chronological order: the night encounter, the sleepless dawn, the search later that day, the investigation, and then a forward leap to the years afterward. These transitions are signposted ('By morning,' 'later that day,' 'For years afterward') and do not blur or scramble the sequence. The only departures are brief background summaries, such as the account of Fisher's disappearance, which are not true disruptions of flow. Because the jumps are few, clearly marked, and forward-moving, the disruption is minimal rather than sharp or frequent, placing it at the low end of the scale."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensation and figurative language rather than labels or action alone. Farley's fear shows up as a tightened throat, a sudden chill over his skin, slipping reins in dampening hands, heart hammering, a churning stomach, and a gray face. Metaphors such as 'pale as old bone,' 'a black ribbon,' and 'the eyes of a corpse that had remembered rage' carry the affect. Explicit labels appear only sparingly ('annoyed more than alarmed,' 'revulsion seized him,' 'Pride, fear, and a stubborn need'), so explicit_emotion_labels is less dominant. Behavioral cues are present but are usually tied to physical reactions, and the emotions are not consistently ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ಎಲ್ಲಿಗೂ ಸೇರದ ಸ್ಥಳದ ಅಂಚು",
+  "prompt_id": 2496,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is self-contained and never speaks directly to the reader or audience with second-person address. Occasional quoted dialogue addresses other characters, not the reader."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains repeated dialogue scenes throughout, especially in the middle sections, but it also has substantial narration, description, and explanatory exposition. The mix is fairly balanced rather than dialogue-dominant."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small cluster of related locations: the library, the bookshop across the street, the edge/outskirts of Naver, and the unmade world beyond the edge. These are distinct locales, but they are not many separate regions or countries."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few explicit external-literary references, most notably the dog names Bascerville and the general detective/genre echo, plus a couple of cultural-literary nods like Dewey Decimal. However, it is not densely allusive; the story mainly builds its own invented world rather than relying on a web of external references."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ feelings are often stated directly in the narration and dialogue (e.g., fear, surprise, hope, pain, confusion), rather than only implied through behavior or metaphor. The story repeatedly labels emotions explicitly."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is driven mainly by one central arc: Lorene seeking the lost/unfinished book and rescuing Will. There are a couple of secondary threads, such as the talking dogs' mission and the gradual change in Navar, but they support rather than interweave as full independent subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats Lorene as a constructive, courageous protagonist whose choices repair harm, save Will, and help transform the city toward fuller reality. The ending is optimistic and validating rather than tragic, critical, or antiheroic."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story contains several clear temporal jumps and manipulations: a move from 'two weeks ago' to 'yesterday evening,' repeated retrospective references, a time discrepancy between the constructed and unconstructed worlds, and an ending that loops into future possibilities. However, the narrative is still mostly orderly and linear within each section, so the disruptions are frequent but not maximal."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

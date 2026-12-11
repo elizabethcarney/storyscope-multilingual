@@ -1,0 +1,96 @@
+{
+  "story_title": "1987, THE RACES",
+  "prompt_id": 1056,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration speaks in first person and reflects on events, but it never directly addresses the reader or audience with second-person commentary.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires the story to be told \"from the perspective of Andru,\" which makes first-person or close perspective likely, but it does not require direct address to the reader. The absence of fourth-wall breaking is therefore not directly specified by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of places: Oaklawn Park itself, the Buick/car ride, and the road/homeward drive through Hot Springs. These are distinct locales, but the narrative remains concentrated within the same city and immediate surroundings rather than ranging widely.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly fixes the setting to a racetrack trip and implies at least the racetrack as the main locale, but it does not specify how many distinct places the story should cover. The number of locales is a writerly choice."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many quoted exchanges throughout the racetrack scenes, but these are interwoven with substantial narration, description, and reflective interior commentary. Dialogue is frequent, yet narration clearly remains dominant enough that it does not rise to a dialogue-heavy or mostly conversational level.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue versus narration the story should contain. It asks for a short story with tension and key events, but the balance of quoted speech is left to the writer."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains only a few mild allusive references, mainly to cultural items and proper nouns like Old Spice, Razorbacks, and a song/radio image, but it does not rely on mythic, historical, or literary external references in any sustained way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for dense allusion to texts, myths, history, brands, or cultural artifacts. The 1987 setting and Oaklawn racetrack may invite some period details, but the low allusion density is not directly required."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the father-son day at Oaklawn and the father’s attempt to connect with Therese. A couple of secondary threads interweave with it: the unnamed man observing Therese and the father’s memory of his own father and persimmons. These add depth, but they remain minor and subordinate to the central arc.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt directly supplies the main plot ingredients: the father at Oaklawn, his attempt to impress Therese, and the hidden anxieties around persimmons, plus a culminating act of rebellion. It does not explicitly require secondary arcs, so the presence of minor subplots is not directly prompt-specified."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not cast the protagonist in purely heroic or fully flawed terms. The father is affectionate and trying, but also self-deceptive, needy, and performative. The story ends with sympathy rather than judgment, emphasizing a mixed, humane view of him.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the subtle tension between them as David attempts to impress a former model, Therese, and desperately searches for persimmons, revealing his hidden anxieties and the performative nature of their bond.",
+      "prompt_reasoning": "The prompt explicitly asks to \"Explore the subtle tension between them,\" \"revealing his hidden anxieties and the performative nature of their bond,\" which naturally supports an ambivalent or mixed moral stance toward David rather than a purely heroic or condemnatory one."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narration is mostly linear within a single afternoon, but it repeatedly disrupts that flow with notable flashbacks to February, references to earlier family history, and anticipatory movement toward October. These shifts are fairly frequent and clearly marked, though not so fragmented as to make the story highly disjointed.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a story set during \"their bimonthly trip to Oaklawn racetrack in 1987\" and requires an event sequence culminating in rebellion, but it does not ask for flashbacks or a disrupted chronology. Time jumps are a storytelling choice, not a direct requirement."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotions mostly through physical and sensory detail and figurative language—e.g., the father's face 'almost like grief,' the 'weather' of him, the 'something loosening in my chest,' and the persimmons as a metaphor for timing and emotional readiness—rather than explicit emotion labels or only actions.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the subtle tension between them as David attempts to impress a former model, Therese, and desperately searches for persimmons, revealing his hidden anxieties and the performative nature of their bond.",
+      "prompt_reasoning": "The prompt explicitly emphasizes \"subtle tension,\" \"hidden anxieties,\" and \"the performative nature of their bond,\" which strongly encourages emotions to be shown indirectly through bodily detail, gestures, and metaphor rather than overt labels."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

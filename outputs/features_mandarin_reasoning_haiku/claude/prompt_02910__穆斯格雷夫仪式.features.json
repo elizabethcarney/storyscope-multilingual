@@ -1,0 +1,67 @@
+{
+  "story_title": "《穆斯格雷夫仪式》",
+  "prompt_id": 2910,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in short, scattered exchanges, mainly in Chapters 1, 3, and 6 (Sybil, Grace, and Mr. Musgrave's brief questions). Most of the text is expository narration, interior reflection, and the reconstructed account in Chapter 8. Dialogue is clearly present but makes up a small share of the text, so it is more than almost none (value 1) but well short of balanced (value 3)."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The action is concentrated on one estate, Hellstone Manor, but moves through many distinct locales within it: the dining room, the master's study, the servant wing and attic rooms, the archive, the oak grove, and the Ghost Rat Marsh on the northwest lowland. Distant places such as Cambridge, Wales, and the nearby village appear only as backstory or rumor, so the story does not meaningfully span multiple regions or countries. That rules out option 1, which would ignore the movement across the estate, and option 4, which the story does not support."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story repeatedly draws on external history and texts in ways that shape its plot. The Civil War setting, the 1645/1646 dating, the royalist family, and the 'C.R./Carolus Rex' inscription tie the mystery to Charles I and his fall in 1649. Cromwell is named, Cambridge and Tudor court ceremony are invoked, and Welsh folklore and the Book of Job (Job 3:25, quoted from Rachel's Welsh Bible) carry thematic weight. These allusions drive the mystery rather than sitting as occasional decoration, but they do not reach the saturated, reference-dependent texture of a level 5 text, so 4 fits better than 3."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never addresses the reader or audience as 'you' or 'dear reader.' The closing coda ('这个故事才得以重见天光', '没有人再问那首古老的问答歌到底意味着什么了') is a detached, impersonal frame, and '（全文完）' is a conventional end marker, not an address. Nothing here is a direct address present in the text. The format rule requires 'yes' or 'no' for binary features, so I used 'no' rather than the 'no direct address' label, which carries the same meaning."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several substantial arcs that interlock with the central mystery: Brunton's decades-long scholarly quest, Rachel's romance, betrayal, and revenge, the Muskgrave family's inherited silence and its historical cover-up, and Muskgrave's own moral reckoning. Rachel's arc alone has its own backstory, motivation, and chapter-length development, so this is more than one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Muskgrave, the viewpoint protagonist, is neither heroized nor condemned outright. The narrative criticizes his family's generations of willful forgetting and his own complicity: he chooses a cover-up and continues the ritual at the end, while he also feels real remorse and sympathy for Brunton and Rachel. Since no single flaw is framed as the tragic cause of his fall, and his stance is shown as compromised rather than simply heroic or subversive, morally mixed is the best fit."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story frequently disrupts chronology. It opens in the present, then moves back two years to the manuscript incident and the old oath-song, then to Brenton's years of research and Rachel's eight-month-earlier estrangement. Chapter 4 jumps to 1645–1646 through the map and the Carolus Rex annotation. Chapter 8 rebuilds the events of the murder as a separate reconstructed narrative, switching between Brenton's and Rachel's perspectives. The epilogue and coda leap decades forward to later discoveries and the fate of the artifacts. These jumps are signposted and the investigation remains largely forward-moving, so the disruption is substantial but not fully fragmented, which places it at 4 rather than 5."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters' emotions appear mostly through gestures and observable actions: wringing an apron, a hand trembling, a pause before reading the final line, Rachel's blank stare, and the long silences. The story does use some embodied metaphors (the grieving dog, the eyes where 'something died') and occasional explicit labels (绝望, 愤怒, 疲惫), but these are less frequent than action-based cues. The suppression theme is strong, but it is expressed mainly through what characters do and don't do, not as a consistent ambiguity of emotional expression, so behavioral cues is the most common mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

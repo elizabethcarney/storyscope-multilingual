@@ -1,0 +1,96 @@
+{
+  "story_title": "Burning Elvis",
+  "prompt_id": 1101,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of recurring physical settings: the narrator's house/yard next door, the derelict nurseries where the burning occurs, and briefly the hospital/inside 2214 Elm Street after the overdose. These are more than one locale but clearly not many or regionally sprawling.",
+      "prompt_driven": true,
+      "prompt_basis": "in a quiet suburb; the arrival of Lindy next door; culminating in their bizarre ritual of setting an Elvis effigy ablaze in the derelict nurseries",
+      "prompt_reasoning": "The prompt specifies a quiet suburb, the unnamed narrator's perspective, Lindy next door, and a ritual in the derelict nurseries. Those requirements strongly suggest only a small set of recurring places rather than many locales."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated exposition and reflective description, with direct dialogue appearing in clustered scenes but not dominating overall. Dialogue is present and important for character development, yet the text relies far more on the narrator's retrospective account and analysis than on quoted speech.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require a particular amount of dialogue. It asks for a short story from a specific perspective and with certain events, but the narration-versus-dialogue balance is an authorial choice."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit cultural references—Old Hollywood figures like Lupe Velez, Peg Entwistle, Frances Farmer, Gia Carangi, Bobby Driscoll, Marilyn Monroe, Fitzgerald, Plath, Elvis, and the Hollywood sign—but these references support the narrative rather than dominating it.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly demands that Lindy be obsessed with old Hollywood and obscure knowledge, which naturally invites many cultural references. The specific density and breadth of allusions, though, are not directly fixed by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses the reader/audience in rhetorical, meta-narrative ways such as 'I want to be clear' and 'That's enough. That has to be enough,' framing the account as a communicated story rather than purely internal narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt only requires a story from the narrator's perspective; it does not ask for direct address to the reader or any fourth-wall breaking. That is a stylistic choice beyond the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on the narrator’s relationship with Lindy and her ritual, with only a few secondary threads: the narrator’s coming-of-age/infatuation, Lindy’s family history, and the memory framework. These function as minor arcs rather than multiple interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names the main arc and a few elements that could become secondary arcs, but it does not require any particular number of subplots. The amount of subplotting is left to the writer."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative admires Lindy’s seriousness, intelligence, and desire to transform grief, but it also emphasizes her self-destruction, the ambiguity of her ritual, and the unresolved harm it may have signaled. The ending neither fully celebrates nor condemns her, instead holding a mixed, compassionate, uncertain stance.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the emotional and thematic center—fascination, unrequited desire, bizarre ritual, redemption, and devastating senseless act—but not the narrative's moral stance toward the protagonist. An ambivalent or mixed evaluation is a choice made in execution."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently states emotions directly using labels like 'sad,' 'terrified,' 'release,' 'rawness,' and 'beautiful,' especially in the narrator's reflections on Lindy and his own feelings. While there are some behavioral cues and sensory descriptions, emotions are most often conveyed explicitly rather than only through action or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for deepening fascination, unrequited fascination, redemption, emotional aftermath, and shock, which makes explicit emotional expression likely. Still, whether emotions are most commonly labeled directly rather than shown indirectly is not explicitly required."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The story repeatedly jumps across time: it begins with a retrospective setup, then moves through labeled sections ('Before,' 'The Education,' 'The Effigy,' 'After'), includes flashbacks and forward-looking reflections, and ends with a present-day coda. The narration frequently revisits the same events from later vantage points, making the chronology highly non-linear and strongly disrupted.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not explicitly require a fragmented chronology, flashbacks, or labeled temporal sections. It does ask for lingering aftermath and memory struggle, which may encourage nonlinear storytelling, but the degree of discontinuity is not specified."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

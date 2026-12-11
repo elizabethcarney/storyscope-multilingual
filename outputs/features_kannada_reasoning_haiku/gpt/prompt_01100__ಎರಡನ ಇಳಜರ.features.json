@@ -1,0 +1,67 @@
+{
+  "story_title": "ಎರಡನೇ ಇಳಿಜಾರು",
+  "prompt_id": 1100,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is a substantial share of the text, with frequent short exchanges among Bret, Veil, Meric, Ense, and Torene, especially in the investigation and combat scenes. Long stretches of description, worldbuilding exposition (the history of the two worlds, the ruined city, the cylinder chamber), and action narration are also prominent, so dialogue is neither dominant nor rare. Dialogue is not 'frequent with some narrative linking' because the narration carries as much weight as the speech."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales, including the orbiting research ship S.V. Magnel, the landing site at the edge of Thalassia's old equatorial city, the ruined city square, the underground pictorial archive, the damaged tower complex with its nuclear storage chambers, the map hall, and the sleep chamber, with a planned move to the northern salt plain. Nearly all of these lie on one planet within one city region. Asphasia is only seen in the sky and is never visited, so the story does not reach multiple regions or worlds. That makes it 'many within one region' rather than two to four locales or multi-regional."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage has several identifiable external references: the explicit mention of Zeppelins (ಜೆಪೆಲಿನ್‌ಗಳು) as a historical airship benchmark, the classical-sounding names Thalassia and Aspasia (Aspasia recalls the historical Athenian figure), the 'Pandora-like' and mythic framing of an ancient goddess-figure and 'ಅಶುದ್ಧ ಕನ್ನಡಿ' mirror motifs, and the panspermia hypothesis as a scientific reference. These allusions contribute to the texture but are not dominant. Most of the narrative relies on invented world-building, original technology, and in-story myth, so the density sits in the 'several but not dominant' range rather than 'frequent' or 'very dense'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven mainly by one linear expedition plot. Secondary threads exist, such as Ens's linguistic decoding, Meric's radiation and technical work, the friction between Brett and Velle, and Ruth's hostility toward the Asparians. These are developed but remain subordinate to the central survival-and-discovery arc. They do not form a multi-strand ensemble of interwoven arcs, so 'no_significant_subplots' understates them and 'multiple_interwoven_subplots' overstates them."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Brett's obsessive curiosity drives the discoveries, and the narrative treats his insight sympathetically. It also shows that his insistence on pursuing answers, touching artifacts, and pressing on into dangerous ground repeatedly endangers the crew, and Velle explicitly rebukes him. The story frames him as neither a clear hero nor a villain or antihero. His moral standing is weighed in both directions and left unresolved, since the narrative ends before any final judgment."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narration is consistently third-person and never addresses the reader. However, the elderly woman in the holographic recording speaks directly to an unseen future audience: 'ನೀವು ಇದನ್ನು ನೋಡುತ್ತಿದ್ದರೆ' ('If you are watching this'), and later warns 'you' not to repeat the mistake. This is an explicit address to whoever views the record, though it is diegetic rather than a frame-breaking gesture to the actual reader, so the judgment is somewhat borderline. The alternative, 'no', would fit if the recording is read as an ordinary in-world message rather than audience address."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in chronological order, with scenes following one another in a clear sequence (landing, exploration, ambush, descent, retreat). Disruptions are minor: a brief prolepsis near the end of section 2 ('ಇದೆಲ್ಲದರ ಉತ್ತರ ಅವರಿಗೆ ಆ ದಿನದ ಸಾಯಂಕಾಲ ದೊರಕಿತು'), an expository backstory passage in section 8 about the two worlds' history, and a few retrospective reflections by Brett. None of these sharply breaks the forward flow, so the rating is low rather than moderate."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is most often conveyed through bodily sensations: Bret's heart pounds quickly, he 'holds his breath,' his voice trembles, Merick's face goes pale, Ens's eyes widen, and Bret's ears ring after the blast. Metaphors such as 'the ancient god's eye' and 'the mirror' add to this. Behavioral cues (smiling, giving orders) are also common, and explicit labels appear only occasionally (e.g., 'excitement-fear mixture', 'sorrow and resolve'). Because the bodily and sensory markers outnumber the other modes, this is the most common method."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

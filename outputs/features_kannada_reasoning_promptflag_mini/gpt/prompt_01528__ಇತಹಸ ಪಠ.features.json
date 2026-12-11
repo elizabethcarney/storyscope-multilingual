@@ -1,0 +1,96 @@
+{
+  "story_title": "ಇತಿಹಾಸ ಪಾಠ",
+  "prompt_id": 1528,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is framed as an academic presentation about humans, but it never directly addresses the actual reader or audience with second-person appeals.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the story content and setting, but it does not require any direct address to the reader or audience. A narration can satisfy the prompt entirely without breaking the fourth wall, so this value is not directly caused by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story mainly takes place on Venus at the floating city of Sārakh-Veil, but it also substantially involves Earth through the recovered archive, ice-buried ruins, and human history. These are distinct regions/worlds rather than a single locale or a small cluster of nearby places.",
+      "prompt_driven": true,
+      "prompt_basis": "ಶುಕ್ರಗ್ರಹದ ಇತಿಹಾಸಕಾರನು ಹಿಮದಿಂದ ಆವೃತವಾದ ಭೂಮಿಯಿಂದ ಪತ್ತೆಯಾದ ರಹಸ್ಯಮಯ ಪುರಾತನ ವಸ್ತುಗಳ ಕುರಿತು ತನ್ನ ಕಂಡುಹಿಡಿತಗಳನ್ನು ತನ್ನ ಸರೀಸೃಪ ಸಹೋದ್ಯೋಗಿಗಳ ಮುಂದೆ ಮಂಡಿಸುವ ಒಂದು ಚಿಕ್ಕ ಕಥೆಯನ್ನು ಬರೆಯಿರಿ.",
+      "prompt_reasoning": "The prompt explicitly requires a Venus-based frame story and recovered artifacts from Earth, which naturally creates at least two distinct worlds/regions. The value is a direct consequence of the mandated Venus historian presentation and the ice-buried Earth artifacts."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story is mostly narration and description, but it contains frequent direct dialogue throughout the archival presentation and discussion among scholars. Dialogue is substantial and recurring, though not dominant overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about a historian presenting findings to colleagues, which invites some dialogue, but it does not specify how much quoted speech versus narration should appear. The frequency of dialogue is a stylistic choice beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit external-reference-like cultural artifacts and historical touchstones (e.g., Earth, human civilization, archival film, references to historical collapse), but it is not densely allusive to named myths, brands, or major external literary texts. The references support the setting and theme rather than dominate the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly includes Earth, ancient artifacts, archaic film, and a vanished civilization, which encourages a moderate level of historical/cultural reference. However, it does not require a specific allusive density or any named external texts, so the exact level is not directly prompt-determined."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single framing investigation/lecture about the meaning of Archive C-17. There are a couple of secondary strands—decoding the film and the archival note about children—but they function as minor revelations within the main arc rather than fully separate subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a main investigative arc about interpreting the ancient film and reconstructing the civilization, but it does not explicitly ask for separate secondary arcs. Any minor subplot structure is a writerly choice rather than a necessary consequence of the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative ultimately treats the protagonist, T'sh'khar, as insightful and earnest, but the story's larger stance is mixed: it celebrates human creativity and self-storytelling while also emphasizing human self-destruction and irony. The ending is admiring without being purely heroic or fully critical.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the subject matter and the twist involving a long-lost civilization, but it does not prescribe a moral stance toward the protagonist or civilization. Whether the story treats the protagonist as heroic, mixed, or otherwise is not directly dictated by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across time: from the present scholarly lecture to ancient Earth, to the pre-collapse era of the film, to reconstructed earlier analyses, and to the final archival note. These shifts are sharp, multi-layered, and central to the story’s structure, strongly disrupting linear chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly implies a retrospective scholarly presentation and a reconstruction process, which can involve shifts between present analysis and past events. Still, the degree and sharpness of chronology jumps are not explicitly required, so the exact level is not fully prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly, such as \"tension,\" \"surprise,\" \"suspicion,\" \"joy,\" \"sadness,\" and \"love.\" Characters’ feelings are often explicitly described rather than only implied through metaphor or action.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions should be conveyed. Naming emotions directly is a stylistic choice, not something explicitly required by the story premise."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

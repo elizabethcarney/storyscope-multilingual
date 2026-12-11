@@ -1,0 +1,67 @@
+{
+  "story_title": "芭芭雅嘎与魔法师之子",
+  "prompt_id": 1864,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears throughout, in short exchanges between Baba Yaga, Yuehan, the house, and the echo-collector, and it carries much of the plot (negotiation, riddles, the repair scene). However, long passages of descriptive narration are interspersed between exchanges, including the opening world-building, the market and forest catalogues, the flight on the house, and the epilogue. Dialogue is therefore neither rare nor dominant, and not consistently linked by minimal narration, so the balanced option fits better than the 'frequent with narrative linking' option."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Neither the narration nor any character addresses the reader or an audience as such. Every second-person 你 is spoken within the story to a character: Baba Yaga to John, the elderly echo-collector to Baba Yaga, and the house in its incantations. The narrator's remarks ('这大概已经是她能给出的最高赞许') are third-person commentary, not appeals to a reader. The closing line, 'a story told becomes another truth,' is a character's line spoken to John, not a direct turn to the audience. 'yes' and 'direct address present' would require the narration or a speaker to break frame toward the reader, which the text never does."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales (the chicken-leg house stuck in the central rift, the orchard of door-bearing trees, a market of old dreams, the sheep-track of drifting shadows, the echo-collector's giant ear beside a third tributary, the rift in the sky, and the surface forest clearing). These all sit within one interconnected cosmos: an underworld that links to the surface and the tower above. Because they stay inside one world rather than crossing nations or multiple worlds, 'many within one region' fits better than the two-to-four option, which would undercount the sequence, or the multi-regional and multiworld options, which overreach."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story is built on folkloric and literary allusions that shape its whole structure. Baba Yaga and her chicken-leg hut come from Slavic folklore, and the rotating hut's incantation ('Little hut, little hut, turn your back to the forest') echoes the traditional Russian tale formula. Other allusions include the child-eating motif, the 'once upon a time there was a forest' opening formula, the mortar and pestle, and the saints comparison. The passage relies on these references to build its world, but it does not reach the saturated, reference-dependent density of level 5, since much of the imagery is original invention."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the freeing of Baba Yaga's stuck house, with the trip to the echo collector and the return. Two secondary arcs run alongside it: John's conflict with his father's rigid view of the world, and the tear in the world's boundary caused by his experiment. Both are substantive but serve the central quest rather than forming an ensemble of interwoven arcs, so 'one or two minor subplots' fits better than 'multiple interwoven subplots'."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative presents Baba Yaga as both wise and self-interested. She charges steep prices (teeth, memories, names), has a menacing reputation, and jokes about eating children. Yet she shows loyalty, takes on the burden of repairing the world's boundary, and earns a grudging but warm closing affirmation. Neither a purely heroic reading nor a clear tragic-flaw or subversive-antihero reading captures this, so the stance is best described as morally mixed."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. Events follow a clear sequence: the house gets stuck, Babayaga meets Yohann, they attempt fixes, visit the echo-keeper, free the house, and repair the rift. Temporal disruption is limited to a few brief moves: the 'quarter hour' of silence, the transitional 'afterward,' and the closing 'many years later' flash-forward. The opening is a descriptive, atemporal overture rather than a jump. These are smooth, signposted transitions, not sharp dislocations, so the score sits at the low-to-moderate end."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensation and figurative comparison. Baba Yaga's displeasure is shown through the house 'jerking' and its curtain 'rolling its eyes,' and her sharp gaze is compared to a knife edge. The young mage's fear and awe appear as swallowed saliva, a face that 'changes color,' held breath, and dropped jaws, with similes such as 'like holding a life-saving bread.' Explicit labels do occur ('她心情很差', '委屈', '狂喜'), but they are sparse next to the physical and metaphorical rendering. Behavioral cues are present but usually come with a bodily or figurative image, and the emotions are not consistently ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

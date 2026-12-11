@@ -1,0 +1,67 @@
+{
+  "story_title": "The Excursion",
+  "prompt_id": 1774,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in many short exchanges, such as the mother's 'Don't wander,' the storm-night storytelling, and the kitchen confrontation. However, the bulk of the text is dense interior narration, lyrical description, and memory-like passages, with dialogue occupying a small share. That makes dialogue sparse relative to narration rather than balanced with it, so option 2 fits better than option 3."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses an audience with 'you' in several places, most clearly 'If I tell you that I hated her then, it will sound cruel,' and also 'I nearly said, The thing that has already happened…' is spoken to the girl's mother rather than the reader. The 'you' of the opening section and the 'Children imagine, foolishly…' generalizations also invite the reader in. This is an explicit reader-address, so 'no direct address' does not fit. The format rules call for yes/no on binary features, so I used 'yes' rather than the longer label 'direct address present', which carries the same meaning."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story draws on few explicit external references. The main ones are real places (Martha's Vineyard, Oaxaca, Cuba), a negated mention of Roman baths, and a passing nod to 'lawyers and priests' as a proverbial phrase. None of these is a myth, literary quotation, or brand that shapes the passage. The imagery is almost entirely self-generated rather than allusive, so the texture is minor allusion, not frequent or dense. This fits 'one_or_two_minor_allusions' better than 'several_allusions_but_not_dominant', since the place names are mostly setting rather than referential layering."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across several locales in different regions and countries: the Martha's Vineyard cottage, beaches, ponds, and bluffs in New England; the Oaxaca market, hill, and street in Mexico; and the tiled baths, which function as a recurring liminal space. Cuba is also invoked in the lies. The narrator explicitly describes the truth as 'two places at once, and maybe three.' The story does not frame these as separate universes or a multiverse, so the choice falls short of value 5, but the international span rules out the single-region and few-locale options."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one central line: the child's unstable world with her mother and the man, and her shifting lies and visions. Secondary strands, such as the father's fabricated fate, the landlord's phone call, the mother's secret arrangement, and the Oaxaca and bathhouse memories, are thin and mostly serve the main thread rather than forming independent arcs. That makes them minor subplots, not multiple interwoven arcs or an ensemble."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator-protagonist lies compulsively, including to strangers about her father's death, and the narration acknowledges this as a flaw. The same lies are framed as survival tools in a world of abuse and evasion, and the narration treats her with empathy and clarity rather than condemnation or heroic celebration. Her moral standing is presented as complicated, not tragic in a fatal-flaw sense, heroic, or antiheroic."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The story jumps across time and place constantly and abruptly. Vineyard scenes are repeatedly interrupted by the baths, Oaxaca, and a 'wrong' storm-night road, often within a single paragraph (e.g., 'Then I was in my Vineyard bed'; 'I am standing in the baths'). Lightning flashes overlay other rooms, and the narrator states that 'Time in that place folds and buckles.' The Vineyard days are marked with day counts, which gives a loose spine, but the intrusions are frequent and sharply disruptive, and the ending leaves the narrator waking 'in one world or another. Or in both.' This is the most disruptive level on the scale."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narration conveys emotion mainly through bodily sensation and figurative language. Fear and tension appear as physical effects: the fingers that 'sting as if I have plunged them into something chemical,' the man's grip that makes 'my fingers tingle,' and the mother's 'hands were icy.' Feelings are rendered as images: sorry is 'rouge over bruises,' the mother's fear is 'a fear so naked it almost embarrassed me,' and the storm's pressure is 'a lid pressed over boiling water.' Explicit labels such as 'I hated her' and 'I was no longer afraid' appear, but they are sparse next to the sensory and metaphoric rendering. Behavioral cues (stillness, the mother's shaking hands) are present but serve the body-and-metaphor mode. The emotions are not consistently suppressed or ambiguous, since the narrator names and dramatizes them openly."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

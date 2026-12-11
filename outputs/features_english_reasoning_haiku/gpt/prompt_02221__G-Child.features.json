@@ -1,0 +1,67 @@
+{
+  "story_title": "G-Child",
+  "prompt_id": 2221,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story stays within the South Side of Chicago but moves among several distinct sites: the wrecked Palmer house and block at 74th and Evans, the aid tent, the church gym warming center, the nearby lots and basement, and the viaduct. The Institute is also referenced as a place Aieesha has lived and may return to. Because these locales all sit in one city region and none is a distant or multi-regional setting, the story fits 'many within one region' better than 'two to four locales' or 'multi-regional.'"
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has very few explicit external references. The clearest is the playful nickname 'Professor X-Girl,' which alludes to the X-Men comics and films. Other possible cultural markers are light and generic: 'cocoa butter,' a glossy-lipped singer on a poster, the family Bible, and a 'Some singer' reference. None of these shapes the passage or relies on external texts, so the density fits one or two minor allusions rather than several dominant ones."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears in several extended exchanges: Morales, Mr. Reese, the parents' reconciliation scene, and Deon's key request. Much of the text is still narration, though: the opening description of the wreckage, the long interior passages of Aieesha's memories and sensory readings, the Institute background, and the summary paragraphs covering the following days. Dialogue is substantial but does not dominate, so the balanced option fits better than the 'frequent with some narrative linking' option, which would suggest narration serves mainly as connective tissue between speech."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close third person on Aieesha and never speaks to the reader as 'you' or 'dear reader.' Its second-person forms ('Breathe, she told herself,' 'Count. Four in') are internal self-address, and characters' 'you' is always aimed at another character in the scene, such as Mr. Reese's 'You her' or Morales's 'You need a break.' No character addresses an audience or the reader as such. The feature's label lists 'no direct address' and 'yes, direct address present' as values, but the response rules require yes or no, so 'no' is given here."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Several substantive secondary arcs run alongside Aieesha's central grief and guilt plot: the strained reconciliation with her parents, Mr. Reese's confrontation with her, the Deon key episode, her dealings with the Institute and Morales, and the community's recovery at the warming center and aid tent. These arcs are braided together and each affects her choices, which goes beyond one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither exalts Aieesha as a pure hero nor condemns her. It keeps her culpability unresolved: she cannot tell whether she 'almost saved them or helped kill them,' and the closing line names her as 'guilty, grieving, powerful, unfinished.' She is sympathetic and does positive work, but the text deliberately withholds a clean moral verdict."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main timeline moves forward fairly linearly, from arrival at the ruined block through the afternoon, the evening, and the following days. Disruptions come as embedded flashbacks: the Palmer house memories of Kee-Kee and Ray-Ray, the account of the convoy crash and the fatal moment, and Aieesha at sixteen in the visitation room. These are frequent but signposted and smoothly integrated, with no sharp temporal discontinuities or confusing reordering. The jumps are noticeable but do not strongly disrupt chronological flow, so a low-moderate score fits better than a high one."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often conveys feeling through the body and figurative language: Aieesha's 'throat locked,' 'breath came in small white bursts,' 'a sharp ache sparked behind her eyes,' her father's 'jaw hardened,' and 'something unclench[ing].' Grief is described as 'a solvent' and fear as 'heat through wire.' Explicit labels do appear ('I was scared of you,' 'She was guilty, grieving'), but they are less frequent than these bodily and metaphorical renderings. Behavioral cues carry much of the scene but usually arrive alongside a sensation or metaphor. The emotions are not consistently ambiguous or suppressed, since they are rendered openly and at length."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

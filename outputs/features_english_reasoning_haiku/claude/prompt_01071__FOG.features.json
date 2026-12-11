@@ -1,0 +1,67 @@
+{
+  "story_title": "FOG",
+  "prompt_id": 1071,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never addresses the reader as a reader or audience. Its second-person uses are generic ('the way you become aware of a sound', 'the way you feel a healed wound') or occur within dialogue between characters ('You'll see,' said the woman to Belfast; 'You're not telling me something,' Belfast to the Old Man). The closing coda is an in-world sealed file, with no narrator turning to the reader."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial throughout: the opening briefing, the Presswick exchange, the radio call, the basement conversation with the Old Man and Dr. Chen, the exchange with the Venerian, and the closing scene. However, large stretches are given to narration, description, and Belfast's interior reflection, such as the fog passages, the drive, the chamber description, and the coda. Dialogue is frequent but not dominant, so the text reads as a balanced mix rather than a dialogue-driven story (value 4) or a narration-heavy one (values 1 or 2)."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Belfast's investigation of the fog and his confrontation with the Venerian. The most substantive secondary thread is the Old Man's manipulation and the buried Norway history, which bears on Belfast's identity and the ending. The Presswick and Delacroix vignettes are brief and do not develop into arcs. This makes one or two minor subplots rather than an ensemble with multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Belfast refuses the Venerian's offer and sacrifices himself in principle, which pushes toward affirmation. However, the narrative repeatedly shows him as a manipulated instrument who has himself cultivated sources and shaped outcomes, and the Venerian's challenge about deception lands. He admits he should resign but does not, and the Old Man's 'both things are true' frames the ending. The story withholds a clean verdict on Belfast's moral standing, so the stance is ambivalent rather than heroic, tragic-flawed, or subversive."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains few explicit allusions to external texts, myths, history, brands, or cultural artifacts. Real-world references are mostly geographic and incidental (San Francisco, Sacramento, the Scottish Highlands, Maine, Chile, Norway), and they serve as setting rather than allusion. Some echoes exist, such as the 'Venerian' name evoking Venus and the 'forest thinks' phrasing faintly recalling science-fiction conventions like Solaris, but these are implicit rather than explicit. The 1962 civic center and the 'sixteenth century' records are minor historical touches. Because the story does not rely on external references to shape its texture, it fits 'one or two minor allusions' better than 'several allusions but not dominant.'"
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "Nearly all of the present-tense action takes place in Millhaven, a single city. It moves through many distinct sites there: the empty commercial street, the hotel lobby and second-floor communications room, the civic center basement, and the chamber three levels below. The opening briefing office is unnamed and brief, and Norway, Chile, and Scotland appear only as memories. Because the story stays within one city while inhabiting many sites, 'many within one region' fits better than 'single primary location' or 'two to four locales,' which would undercount the Millhaven sites or overstate the weight of the distant memories."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is most often rendered through bodily sensation and figurative language. Belfast's calm is shown as slow breathing and relaxed hands, and his fear as unsteady hands and a 'cold thing' moving through him. Metaphors carry much of the emotional weight: the 'warm bath' for false reassurance, the 'sediment through water' for the implications of manipulation, the 'noise' and 'silence' framing, and 'fear felt like coming home.' Explicit labels appear ('He was afraid,' 'he should have been furious') but are less frequent than these embodied and metaphorical renderings. Behavioral cues and suppressed or ambiguous emotion are secondary."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. The main sequence moves forward step by step: briefing, drive in, hotel, civic center, chamber, aftermath. Temporal disruptions are few and mostly smooth. Belfast's memories of Norway arrive as embedded analepses that the Venerian triggers, and the Old Man's 'four days' revelation retroactively reframes events without reordering the scenes. The closing coda is a sharp prolepsis, but it appears only once. Because the jumps are infrequent and do not fragment the sequence, the score is 2 rather than higher."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

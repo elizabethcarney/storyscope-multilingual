@@ -1,0 +1,96 @@
+{
+  "story_title": "《火试》",
+  "prompt_id": 1405,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial narration and description, but direct dialogue appears regularly and at length throughout the central scenes and especially within the embedded story. Dialogue is frequent, though it does not fully dominate the text.",
+      "prompt_driven": true,
+      "prompt_basis": "写一个关于雷穆斯叔叔的短篇故事，在故事中，他准备给小男孩、坦皮姨妈和杰克爸爸讲一个新的布瑞兔故事。前一晚留下的一场持续争论，围绕着某个细节的真实性，比如“火试”，或者一首歌的确切措辞，造成了一种紧张感，使这次讲述变得复杂。",
+      "prompt_reasoning": "The prompt requires that Remus叔叔讲故事给小男孩、坦皮姨妈和杰克爸爸听, and that the story include a tense dispute from the night before. That setup strongly encourages dialogue-heavy interaction among several characters, so a frequent dialogue mix is a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of connected places: the farmhouse yard/porch, the interior kitchen/mid-house area, the nearby road where Remus arrives and leaves, and the storyworld locale of the forest/clearing/fire circle. This is more than one primary location but not many, and it stays within a single regional setting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the core social scene and story situation, but it does not specify multiple physical locales. The farmhouse yard/porch, kitchen, road, and storyworld setting are choices made by the story rather than direct requirements of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience with terms like 'you' in a rhetorical, second-person way. Any 'you' in the story is spoken by characters to other characters, not to the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt never asks for direct address to the reader or audience. It only names the characters and the storytelling situation, so whether the narration breaks the fourth wall is not determined by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few explicit external-cultural references, mainly to the Brer Rabbit / Br'er Fox trickster-story tradition and its associated song motifs, but it is not densely allusive. These references matter to the plot and dialogue, yet the prose remains mostly self-contained rather than relying heavily on multiple outside texts or historical/brand artifacts.",
+      "prompt_driven": true,
+      "prompt_basis": "他准备给小男孩、坦皮姨妈和杰克爸爸讲一个新的布瑞兔故事。前一晚留下的一场持续争论，围绕着某个细节的真实性，比如“火试”，或者一首歌的确切措辞",
+      "prompt_reasoning": "A few Brer Rabbit-related allusions are clearly prompted, since the story must be a new Brer Rabbit story and mention details like the fire test or a song lyric. But the low density of allusion is a stylistic choice beyond the prompt, which only requires that tradition be used, not how densely."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly linear and unfolds in real time during one evening, but it includes several retrospective jumps to 'last night' and to the embedded tale told by Remus. These shifts are noticeable, yet they do not dominate the story or create heavily fragmented chronology.",
+      "prompt_driven": true,
+      "prompt_basis": "前一晚留下的一场持续争论，围绕着某个细节的真实性，比如“火试”，或者一首歌的确切措辞，造成了一种紧张感，使这次讲述变得复杂。",
+      "prompt_reasoning": "The prompt explicitly refers to a dispute from '前一晚' and a present storytelling occasion complicated by that past argument, which naturally supports a mostly linear story with some backward reference. The exact amount of temporal shifting is still a writerly choice, but the presence of retrospective jumps is prompted."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized around one main plot about the retold Brer Rabbit tale and the family argument over its meaning. There is also a minor interpersonal subplot of the adults reconciling through the story, but no multiple independent arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "前一晚留下的一场持续争论，围绕着某个细节的真实性，比如“火试”，或者一首歌的确切措辞，造成了一种紧张感，使这次讲述变得复杂。这个新故事必须巧妙地触及或化解听众之间这场未明说的冲突",
+      "prompt_reasoning": "The prompt requires one main situation and only one implied secondary tension: the family argument over a detail. That means a mostly single-arc story with perhaps a minor reconciliation thread is directly suggested by the prompt, but not multiple interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately presents the protagonist figure in a positive light: Brer Rabbit is clever, protective, and morally instructive, and the framing endorses his wisdom over vanity and quarrels. The closing resolution affirms his practical heroism and the story's lesson.",
+      "prompt_driven": true,
+      "prompt_basis": "这个新故事必须巧妙地触及或化解听众之间这场未明说的冲突，考验雷穆斯叔叔作为讲故事者的本领，使他在周旋于听众各自不同的性格与信念之时，传递出智慧。",
+      "prompt_reasoning": "The prompt asks for a new Brer Rabbit story that uses wisdom to navigate and potentially resolve conflict. That framing implies a positive, approving treatment of the central trickster figure and the lesson he embodies, so an affirmative stance is driven by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story conveys feelings mostly through what characters do, pause over, and how they speak or move (e.g., tapping a pipe, avoiding smiles, shifting posture, speaking more softly), rather than directly labeling emotions or relying mainly on bodily-sensation metaphors.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a tense disagreement and differing personalities, but it does not require any particular emotional presentation style. Whether emotions are shown through actions and gestures rather than direct labels is a storytelling choice, not a prompt constraint."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

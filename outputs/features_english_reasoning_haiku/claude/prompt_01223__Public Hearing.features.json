@@ -1,0 +1,67 @@
+{
+  "story_title": "Public Hearing",
+  "prompt_id": 1223,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is a major component, especially in the hearing exchanges between Custer and the senators, which run in quick back-and-forth and in long monologues. However, large stretches are narration: the opening scene-setting, the description of the device, the reporters and the consensus among officials, the afternoon summary, and the closing aftermath and domestic scenes. Dialogue does not dominate the text, and it is not rare, so the balanced option fits better than the 4 (frequent dialogue with linking narration) or 5 (dialogue dominates) options."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is Custer's hearing and its global fallout. Secondary threads, such as Tiborough's loss of authority, Olvera's and Pell's reactions, and Dr. Vasanthan's arc from witness to confidante, are substantive but secondary and do not form an ensemble of co-equal arcs. Custer's monologue dominates, so the supporting strands are limited in number and weight."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathizes with Custer's grievances (the BLM dispute, the historical record of state violence) but never endorses his act as heroic. He admits he is frightened, calls his gamble possibly apocalyptic, and answers Vasanthan's question about his well-being with 'I don't know.' The closing passages leave the moral verdict open ('Perhaps.'), so the stance is neither affirmative nor condemnatory."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit allusions: the title's echo of George Armstrong Custer and the Little Bighorn; the historical catalogue of twentieth-century atrocities (the Holocaust, Soviet terror, Mao's campaigns, Cambodia, Rwanda, gulags); the 'first bronze sword' reference; and real institutions and places such as Georgetown, Colorado State, and Constitution Avenue. These are meaningful, but they appear in a few concentrated passages rather than densely throughout. Most of the prose relies on invented events and the hearing's internal drama, so the allusions support the passage without dominating its texture. That places it at 'several allusions but not dominant' rather than a higher level."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Characters address one another within the Senate hearing, such as Custer saying 'Senator' or 'I'd like to talk about grazing rights.' These are speech acts between diegetic figures, not an appeal to the reader or to an audience as such. The narration stays third-person and never turns to a 'you' outside the story. The closing italic coda describes the room and 'Rooms never do' without addressing anyone. The story therefore lacks direct address to the reader or audience. Note that the schema lists both 'yes' and 'direct address present' as affirmative options, and the response rules say binary features take only yes or no, so this value is taken as the negative option from the list."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small number of discrete locales: the Senate hearing room and its adjoining courtyard, the Capitol steps and Constitution Avenue, and Custer's high-desert ranch, which closes the story. The global spread of the schematics, the worldwide devices, and the foreign conflicts are reported in summary rather than dramatized as places the story occupies. Because the core scenes sit in about three distinct locales, the 'two to four' option fits better than 'many within one region,' which would call for a larger cluster of individually inhabited sites."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main hearing unfolds in near-linear real time, with the afternoon session and the steps scene following directly. The story does jump across time at several points: backstory is delivered through Custer's dialogue (six years of work, three years of deliberation, eighteen months of permit proceedings). The narrative then leaps forward through summary to the three-week and three-month marks, the replica completions, and the eventual renewal of the permit, before returning to the evening at the ranch. Prolepses such as 'Ask me in ten years' and the closing coda also disrupt the sequence. These jumps are clearly signposted and the core timeline stays legible, so the disruption is moderate rather than sharp, which places it at 3 rather than 4 or 5."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration and dialogue name characters' feelings directly and often: Olvera 'looked mildly irritated,' Custer says 'I am frightened too,' the physicist feels 'a specific kind of sick,' Pell's voice is 'tight with something that might have been awe or might have been horror,' and Custer 'wanted to matter.' Embodied metaphors ('something less comfortable sitting on top,' 'the feeling of understanding something true and terrible') and behavioral cues (pausing, shrugging, setting down a pen) are also present, but labels are the most consistent channel. Suppression is only occasional (Custer 'did not appear anxious'), so it is not the dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

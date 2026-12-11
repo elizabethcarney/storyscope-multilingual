@@ -1,0 +1,67 @@
+{
+  "story_title": "The Fire-Test",
+  "prompt_id": 1405,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage is built around allusions to a folk-tale tradition: the Brer Rabbit, Brer Fox, and Brer Terrapin cycle, competing versions of the fire-test and boiling-water tests, the Gullah-language song, the low-country lineage, and the brier patch. These references shape the plot and the argument about which story is true, so they are frequent and central. They are not dense enough to fill the passage with external references, since the story stands largely on its own invented narrative, so the value is 4 rather than 5."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Quoted speech runs through most of the text, especially in the embedded Brer Rabbit tale, where nearly every beat is rendered as direct speech with brief tags such as 'he say' or 'Brer Bear scratch his head.' The frame narration, which describes the cabin, the fire, and the characters' moods, supplies the connective tissue but takes up less space than the dialogue. The result is more than a balanced mix but not the near-total dominance of option 5, since the descriptive framing passages remain substantial."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The frame narrative takes place almost entirely in one location, the cabin by the fire, over a single evening. The embedded Brer Rabbit tale moves among a creek bank, a sweet-gum tree, a brier patch, and a persimmon slope, but these are all rendered as one woodland region within a folktale, referenced rather than inhabited through separate scenes. Since the story never meaningfully moves between distinct locales or regions, a single primary location fits better than the multi-locale or multi-regional options."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to the reader. The 'you' forms belong to characters speaking within the frame: Remus asks the little boy 'So you tell me: was Brer Rabbit good or was he bad?', and Aunt Tempy and Daddy Jack are addressed in dialogue. These are intra-diegetic exchanges between listeners in the cabin, not an address to the reader or audience as such. The story's own direct address is confined to its characters, so the answer is 'no', though the in-story listeners make the boundary somewhat ambiguous."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has a compact frame with two or so secondary threads: the family dispute over the fire-test versus the boiling-water version (Aunt Tempy vs. Daddy Jack, resolved by 'you ain't wrong neither'), and the persimmon theft, a side action inside the embedded tale. The 'third verse' motif links them, but the story never builds a full ensemble of parallel arcs. It falls short of 'multiple interwoven subplots' and goes beyond 'no significant subplots.'"
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Brer Rabbit settles the dispute and genuinely helps the other animals, but he also steals the persimmons for himself. When asked whether he was good or bad, the boy answers 'Both,' and Remus agrees: 'Same as most.' The narrative neither celebrates him as a clean hero nor condemns him as a villain, so it takes a morally mixed stance rather than an affirmative, tragic, or subversive one."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative runs mostly in chronological order. It opens in medias res, with the argument from the previous night summarized in a single retrospective paragraph. The embedded Brer Rabbit tale is told linearly, and the persimmon theft is a brief analepsis ('He'd spotted 'em the day before') rather than a sharp disruption. The closing line returns to the frame's present. These shifts are real but mild and do not seriously break the flow, so the score sits at the low-to-moderate end of the scale rather than the high end."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is rarely named outright. Feelings are carried by figurative, body-linked imagery: the silence has 'edges on it,' Aunt Tempy's heat has been 'converted into something more useful, like the coals,' Daddy Jack's laugh comes out 'rusty, like a hinge,' and the story is carried 'like a coal carried in cupped hands.' Behavioral cues such as the chin rising a quarter inch, folded arms unfolding, and humming stopping appear frequently, but they are usually paired with a metaphor that interprets the feeling. Explicit labels ('considerable satisfaction,' 'suspicious') are sparse, and the characters are not consistently ambiguous or suppressed, since their feelings are legible to the reader."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

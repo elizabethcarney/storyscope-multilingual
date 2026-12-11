@@ -1,0 +1,67 @@
+{
+  "story_title": "ಶಾಸ್ತಾದ ಮೇಲೆ ಮ್ಯೂರ್",
+  "prompt_id": 1109,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in third person throughout and never turns to a 'you' who is the reader. Imperatives appear only inside the characters' speech (Bixby's 'ಓಡು!', 'ದೂರ ಸರಿ') or in Muir's notebook epigraph ('ಭೂಮಿ ಮಾತನಾಡಿದರೆ ಕೇಳು'), which is a note to himself rather than an address to the audience. The closing editorial note is framed as a third-person historical note about Muir, not an address to the reader."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in scattered exchanges, mainly in Parts 1, 3, 4, 8, and 11, between Muir and Bixby. Most of the text is interior reflection, scientific exposition, and descriptive narration, including long passages on deep time, the fumarole, and Muir's memories. Dialogue is present but clearly subordinate, so it is not a balanced mix (3) or dialogue-driven (4/5), and it is more than almost none (1)."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's present-action locales are few: the fumarole shelter on Mount Shasta's summit area, the descent, and the base camp, with a brief coda at Martinez. Wisconsin, Madison, Scotland, and Alaska appear only as remembered or referenced backstory and do not function as inhabited settings. Because the narrative stays on one mountain with a small number of distinct sites, the best fit is two to four locales rather than many within one region or multi-regional movement."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story repeatedly draws on external texts and figures: the Genesis verse 'In the beginning God created the heaven and earth', the Bible memorized in childhood, Darwin's 'On the Origin of Species', Lyell's 'Principles of Geology', Emerson and Thoreau, Agassiz, the Wintu name 'Uyta Uyka', the Cascade Range and Pacific Plate, and 'Steep Trails'. These allusions shape the moral and philosophical arc of the passage, especially the faith-versus-science conflict. They do not reach level 5, because the narrative and its images are carried mainly by the story's own imagery rather than by an external reference density."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is driven almost entirely by the Muir-Bixby survival situation. The main secondary strand is Muir's inner conflict over his father's rigid faith versus his scientific and experiential worldview, which recurs in the memory and dialogue sections. Bixby's contrasting reactions, such as his fear and his wish for coffee, add a minor counterpoint. Nothing forms a full ensemble or interwoven parallel arc, so this is one or two minor strands rather than none or multiple."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently frames Muir admiringly: his curiosity, courage, and capacity for both measurement and reverence are presented as virtues, and his conclusions about humanity as the earth's conscious witness are endorsed rather than undercut. His father's harshness serves as a foil that makes Muir's intellectual growth look like liberation. No critical flaw is exposed, and the protagonist is not subverted or shown as morally compromised, so ambivalence and subversion do not fit."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main action follows a largely linear sequence, from the morning climb through the storm, the night at the fumarole, and the next day's descent. Disruptions are moderate rather than severe. Section 7 analepses to Mur's childhood Bible memorization and university reading, along with his recollections of his father, interrupt the present. The coda leaps forward to 1877, 1882, 1895, 1912 and his 1914 death. These jumps are clearly signposted and do not fragment the core chronology, so the score sits in the middle of the scale."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly rendered through bodily sensation and figurative language rather than labels or bare action. Murr's inner state comes through the warmth of the fumarole against the freezing wind, his frozen beard melting, his palm touching the 'warm, moist' air, and 'the earth touched my body.' Feeling is also carried by metaphor, such as the storm as an angry living being and the fumarole as the earth's breath. Explicit labels do appear ('ಭಯ', 'ಪರಿಹಾರ', 'ಆನಂದ'), but they are less frequent than the sensory and metaphorical rendering. Behavioral-only and consistently ambiguous options fit less well, since the text names and describes feelings directly and in sensory terms."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

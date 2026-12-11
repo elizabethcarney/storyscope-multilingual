@@ -1,0 +1,96 @@
+{
+  "story_title": "Flower, Mercy, Needle, Chain",
+  "prompt_id": 2800,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains almost no explicit references to external texts, myths, history, brands, or recognizable cultural artifacts. Its imagery and terms are original to the story-world, so allusiveness is minimal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies the character, mission, immortality, and fixed-ending cosmology, but it does not ask for any explicit external allusions, myths, brands, or cultural references. A low allusion density is therefore a writing choice rather than something directly required by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial direct speech in multiple scenes, especially the conversations with Teshet, Orveth, Caralle, and Pethara, but it is still dominated by reflective narration and description rather than dialogue alone.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt does not require dialogue at all; it only asks for a short story about Shiron and her mission. The amount of quoted speech is an authorial choice, not a direct consequence of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and never speaks to the reader or audience directly. It may reflect on people in general, but it does not address 'you' or another audience explicitly.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requests a story but does not specify any fourth-wall-breaking or direct address to the reader. A lack of direct address follows general story convention, not an explicit prompt requirement."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales—Blackwheel Station, multiple different worlds, classrooms, archipelagos, docks, and cold rooms—but they are all part of the same broader interstellar system and travel route, not clearly separate regions or countries on a single planet. This is more than a few locations, yet not strongly multi-regional in the earthly sense.",
+      "prompt_driven": true,
+      "prompt_basis": "as she leaves Blackwheel Station to embark on a grim mission. Shiron must meticulously locate and eliminate descendants of Arighan's line across various worlds",
+      "prompt_reasoning": "True. The prompt explicitly requires Shiron to leave Blackwheel Station and to locate descendants of Arighan's line across various worlds, which directly implies movement through multiple locales and worlds."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on Shiron's sequential mission of visiting descendants and completing her list. There are small secondary threads—her relationship to the Flower, her bond with the station, and brief attention to individual descendants—but no major interwoven subplot structure.",
+      "prompt_driven": true,
+      "prompt_basis": "Shiron must meticulously locate and eliminate descendants of Arighan's line across various worlds, a choice she makes to prevent the Flower itself from being unmade",
+      "prompt_reasoning": "True. The prompt defines a single central mission—finding and eliminating descendants to prevent the Flower from being unmade—which naturally supports a tightly focused plot with at most minor secondary threads."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative ultimately frames Shiron as both compassionate and grimly responsible: she performs terrible acts for a perceived greater good, feels grief and doubt, and is neither celebrated as purely heroic nor condemned as outright villainous. The story holds her in a morally mixed, tragic-light.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the heavy burden of her unique immortality and the quiet grief accompanying her necessary violence",
+      "prompt_reasoning": "True. The prompt explicitly asks for 'the heavy burden' and 'quiet grief accompanying her necessary violence,' which directly frames Shiron in a morally mixed, tragic light rather than purely heroic or villainous terms."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotions through bodily and metaphorical language—warmth of the cup, breath stopping, weight of grief, sitting with feeling, and the station ‘breathing’—rather than mainly by direct emotion labels or only external behavior.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for heavy burden and quiet grief, but it does not specify that emotions must be conveyed through bodily sensations and metaphors rather than explicit labels or other methods. That stylistic mode is an authorial choice."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly progresses linearly through Shiron's journey, but it includes repeated time shifts and compressions: references to ten thousand years, three hundred years of deliberation, millennia of sleeplessness, and jumps across multiple worlds and long transit periods. These disruptions are noticeable and frequent, though not chaotic or constantly nonlinear, so the level is moderately high rather than maximal.",
+      "prompt_driven": true,
+      "prompt_basis": "in a universe where all possible pasts funnel toward a single fixed ending, Ω",
+      "prompt_reasoning": "True. The prompt explicitly establishes a universe where all possible pasts funnel toward a single fixed ending, Omega, and it also invokes Shiron's ancient immortality. That temporal concept directly encourages nontrivial handling of time and long spans."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

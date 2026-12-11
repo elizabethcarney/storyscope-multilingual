@@ -1,0 +1,96 @@
+{
+  "story_title": "ಬಿರುಕುಗಳ ಮೂಲಕ",
+  "prompt_id": 1122,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of physical locales: the train journey, Newcastle Central Station, the taxi/Jesmond street and house, and the interior rooms of the house (kitchen, study, bathroom, guest room). These are distinct but all within one regional setting, not many regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "ನ್ಯೂಕ್ಯಾಸಲ್‌ಗೆ ಹೊರಡುತ್ತಿರುವ ರೈಲಿನಲ್ಲಿ ಇರುವ ಎಮ್ಮಾ ಎಂಬ ಮಹಿಳೆಯ ದೃಷ್ಟಿಕೋಣದಿಂದ ಒಂದು ಚಿಕ್ಕ ಕಥೆ ಬರೆಯಿರಿ; ... ಜೆಸ್‌ಮಂಡ್‌ನಲ್ಲಿರುವ ಅವನ ಹಾಳಾಗುತ್ತಿರುವ ಮನೆಯಲ್ಲಿಗೆ ಎಮ್ಮಾ ಪ್ರೆಂಟಿಸ್‌ನ ಕುಸಿಯುತ್ತಿರುವ ದೈಹಿಕ ಮತ್ತು ಮಾನಸಿಕ ಸ್ಥಿತಿಯನ್ನು ಎದುರಿಸುವಾಗ",
+      "prompt_reasoning": "The prompt explicitly requires Emma to be on a train heading to Newcastle and then to go to Prentis's decaying house in Jesmond, so the story is naturally constrained to a small cluster of locations within one region. That makes a 2-to-4 locale scope a direct result of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is self-contained and never directly addresses the reader or audience as 'you.' All address is between characters, not to the external reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story from Emma's point of view, but it does not ask for any direct address to the reader. A lack of fourth-wall breaking is therefore a byproduct of ordinary storytelling rather than something specifically supplied by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes only a few explicit external references, such as York, Newcastle, Beethoven's Seventh Symphony, and Victorian/Edwardian architectural cues. These allusions add atmosphere but do not dominate the prose or require much outside knowledge.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies setting and character situation, but it does not require any external literary, historical, or cultural references. Any allusions such as York, Newcastle, Beethoven, or architectural cues would be the writer's stylistic choice rather than a prompt requirement."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story contains several direct spoken exchanges, but most of the text is narration, description, and Emma's interior reflection. Dialogue is important for characterization and tension, yet it does not dominate the overall narrative.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story centered on Emma's perspective and interior experience, not a dialogue-heavy scene. So a narration-dominant proportion is a matter of execution rather than a direct consequence of the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative moves mostly linearly, but it repeatedly shifts via flashbacks and references to earlier moments (three weeks ago, three months ago, five months ago, two years ago) and then returns to the present. These jumps are noticeable and somewhat frequent, though not so fragmented that the chronology becomes highly disorienting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt supplies a present-day situation and some backstory elements like the failed relationship and Prentis's deterioration, but it does not require repeated flashbacks or temporal jumps. The degree of chronological discontinuity is therefore an authorial choice, not directly dictated by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters’ emotions are mostly shown through physical sensations and metaphorical language: Emma’s chest tightens, her heart speeds up, feelings ‘nuzzle’ or ‘hit’ her, and fear is described through bodily reactions rather than explicit labels. Direct emotion words appear, but they are secondary.",
+      "prompt_driven": true,
+      "prompt_basis": "ಎಮ್ಮಾ ಎಂಬ ಮಹಿಳೆಯ ದೃಷ್ಟಿಕೋಣದಿಂದ ... ಇಚ್ಛೆಯಿಲ್ಲದೆ ಒಪ್ಪಿಕೊಳ್ಳುತ್ತಾಳೆ ... ಅವನ ಕುಸಿಯುತ್ತಿರುವ ದೈಹಿಕ ಮತ್ತು ಮಾನಸಿಕ ಸ್ಥಿತಿಯನ್ನು ಎದುರಿಸುವಾಗ, ... ಅವನ ಮೇಲಿನ ತನ್ನ ಉಳಿದಿರುವ ಆಕರ್ಷಣೆಯೊಂದಿಗೆ ಮತ್ತು 'ಬಿರುಕುಗಳ ಮೂಲಕ ಏನೋ ಬರುತ್ತಿದೆ' ಎಂಬ ಅವನ ಭ್ರಮೆಗಳು ನಿಜವಾಗಿರಬಹುದೆಂಬ ಭಯಾನಕ ಸಾಧ್ಯತೆಯೊಂದಿಗೆ ಹೋರಾಡಬೇಕು",
+      "prompt_reasoning": "The prompt strongly encourages an interior, body-centered mode because it asks for Emma's viewpoint, her reluctant emotional conflict, and her fear of Prentis's condition and the cracks. That setup makes embodied sensations and metaphor a natural way to portray emotion, so this value is largely prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single arc centered on Emma returning to help Prentis and confronting the mystery of the cracks. There are a couple of secondary strands—her lingering emotional attachment to Prentis and the involvement of Adrian—but they remain minor and serve the main plot rather than developing into fully separate subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "ನಿಜಾಂಶವೇ ಚೂರುಚೂರಾಗಿ ಹರಿದು ಹೋಗುತ್ತಿದೆ ಎಂಬ ನಂಬಿಕೆಯಲ್ಲಿ ಮಾರುಹೋಗಿರುವ, ದೂರವಾಗಿರುವ ತನ್ನ ಮಾಜಿ ಪ್ರೇಮಿ ಪ್ರೆಂಟಿಸ್ ಅನ್ನು ಭೇಟಿಯಾಗಲು ಅವಳು ಇಚ್ಛೆಯಿಲ್ಲದೆ ಒಪ್ಪಿಕೊಳ್ಳುತ್ತಾಳೆ ... ಅವನ ಮೇಲಿನ ತನ್ನ ಉಳಿದಿರುವ ಆಕರ್ಷಣೆಯೊಂದಿಗೆ ಮತ್ತು 'ಬಿರುಕುಗಳ ಮೂಲಕ ಏನೋ ಬರುತ್ತಿದೆ' ಎಂಬ ಅವನ ಭ್ರಮೆಗಳು ನಿಜವಾಗಿರಬಹುದೆಂಬ ಭಯಾನಕ ಸಾಧ್ಯತೆಯೊಂದಿಗೆ ಹೋರಾಡಬೇಕು",
+      "prompt_reasoning": "The prompt establishes one main plotline: Emma visits Prentis, confronts his condition, and investigates the cracks and what may be coming through them. It also supplies a secondary emotional thread—her lingering attraction to him—but nothing beyond that, so a one-or-two-minor-subplots structure is directly encouraged by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not clearly endorse or condemn Emma. It portrays her as compassionate, cautious, and skeptical, but also emotionally conflicted and uncertain about what is real. By the end, the story leaves her stance unresolved: she supports Prentis while still doubting his perceptions, creating an ultimately mixed and ambivalent evaluation rather than a fully heroic or critical one.",
+      "prompt_driven": true,
+      "prompt_basis": "ಇಚ್ಛೆಯಿಲ್ಲದೆ ಒಪ್ಪಿಕೊಳ್ಳುತ್ತಾಳೆ; ... ಅವನ ಕುಸಿಯುತ್ತಿರುವ ದೈಹಿಕ ಮತ್ತು ಮಾನಸಿಕ ಸ್ಥಿತಿಯನ್ನು ಎದುರಿಸುವಾಗ, ಅವನ ಮೇಲಿನ ತನ್ನ ಉಳಿದಿರುವ ಆಕರ್ಷಣೆಯೊಂದಿಗೆ ಮತ್ತು 'ಬಿರುಕುಗಳ ಮೂಲಕ ಏನೋ ಬರುತ್ತಿದೆ' ಎಂಬ ಅವನ ಭ್ರಮೆಗಳು ನಿಜವಾಗಿರಬಹುದೆಂಬ ಭಯಾನಕ ಸಾಧ್ಯತೆಯೊಂದಿಗೆ ಹೋರಾಡಬೇಕು",
+      "prompt_reasoning": "The prompt builds an ambiguous moral/emotional situation: Emma is reluctant but still goes, she is investigating Prentis's possible delusions, and she is still attracted to him. That combination naturally supports an ambivalent or morally mixed stance toward her rather than a clearly heroic or condemnatory one."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 2
+    }
+  }
+}

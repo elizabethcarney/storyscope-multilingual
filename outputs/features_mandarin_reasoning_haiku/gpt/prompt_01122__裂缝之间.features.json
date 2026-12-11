@@ -1,0 +1,67 @@
+{
+  "story_title": "裂缝之间",
+  "prompt_id": 1122,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears throughout, especially in the confrontations with Prentice, the phone call, the kitchen exchange, the attic scene, and the closing hotel talk. However, the narration carries heavy interior reflection, sensory description of the house, and long memory passages, such as the Newcastle recollections and the architectural digressions. Dialogue is therefore substantial but does not dominate. Option 4 would understate the narrative weight, since the narration does more than link dialogue, and option 2 would understate how often speech appears."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator, Emma, never speaks to the reader as a reader or audience. Every second-person 你 is aimed at a character inside the story: Prentice's texts and calls ('来吧，艾玛'), his questions ('你看见了，对不对？'), and Emma's own speech to him. The closing lines are interior reflection, not an address to a 'you' outside the fiction. The format rule calls for yes or no, so 'no' stands for 'no direct address'."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has no explicit allusions to literary texts, myths, or brands. Its only outside references are real places: Newcastle, Durham, Osborne Road, and Durham Cathedral, which the narrator sees as a ship 'stranded in fog'. St Andrew's church appears as a restoration site. These anchor the setting in real geography but do not function as allusions that shape the passage, so the texture is sparse rather than dense. The horror resonates with broader gothic and cosmic-horror conventions, but the text never explicitly invokes them, so a 2 fits better than a 1 (which would require essentially no references)."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single line: Emma's trip to Jesmond, her encounter with Prentice, and the escalating horror in the house. Secondary elements such as the taxi driver, the landlady, and Emma's memories of their past serve atmosphere and backstory rather than developing independent arcs that interweave with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Emma is sympathetic and shows real care: she resists fleeing, tends to Prentice, pushes for help, and tries to get him out. The narrative also exposes her self-deception and emotional dependence, since she returns out of guilt and lingering attraction, withholds what she heard and saw from the authorities, and admits she is still drawn to him. Neither a heroic nor a condemnatory verdict fits; the stance holds sympathy and critique together."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct places, including York and the train toward Durham, Newcastle's Jesmond streets, the rented house, its attic, and a small hotel near the station. Nearly all of these sit in North East England. London appears only in a brief memory and does not count as a separate regional setting. The house is the dominant space, so a two-to-four-locale reading is also defensible, but the spread across several towns and sites in one region fits best."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and figurative imagery rather than labels. Examples include nails digging into the palm, a tightening chest, a stomach that drops or churns, blood that freezes, a throat that tightens, and Pulenti's face losing color. Metaphors such as 'a folded umbrella' and 'a crack in the wall' carry emotional weight. Explicit labels appear only occasionally, such as 'guilt' and 'fear', and behavioral cues are present but usually paired with bodily description. Emotions are not consistently ambiguous or suppressed, since they are rendered vividly."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main present-tense line (train to Newcastle, the house, the attic, the escape, the hotel) moves forward in clear sequence. Backstory arrives through a few clearly signposted flashbacks: the Newcastle student years ('六年以前'), the London visit ('两年前'), and the recent phone call ('直到上周'). Each jump is explicitly marked and returns to the present without confusion, so the disruption is occasional and mild. The story does not fragment chronology, use rapid alternation, or leave the reader disoriented, so a 2 fits better than a higher score."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

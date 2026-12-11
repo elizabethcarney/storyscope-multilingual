@@ -1,0 +1,96 @@
+{
+  "story_title": "Hand Upon the Waters",
+  "prompt_id": 1346,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage relies almost entirely on its own imagery and internal motifs (the river, memory, silence) rather than explicit references to external texts, myths, history, brands, or cultural artifacts. There are no clear allusions beyond a few general cultural terms, so the allusive density is minimal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt sets the river setting, Joe's perspective, Lonnie's death, and a retributive arc, but it does not ask for any explicit references to outside texts, myths, history, brands, or cultural artifacts. A low allusion density is therefore a stylistic choice beyond the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience with second-person language; the final italicized lines are general statements, not an address to 'you'.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of Joe, the deaf-and-dumb youth",
+      "prompt_reasoning": "True. The prompt explicitly requires the story to be written \"from the perspective of Joe,\" which strongly points toward internal narration rather than direct address to the reader."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated and described in a lyrical third-person mode, with only occasional brief quoted or gestured exchanges and very little sustained direct speech.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires a story in Joe's perspective, but it does not specify how much dialogue versus narration the story should contain. A low dialogue proportion is a writerly choice, not directly mandated."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small cluster of places: the riverside hut/dock, the river itself and its nearby bends/upstream stretches, and the town/churchyard where Lonnie is buried and dealings occur. These are distinct locales, but they all belong to one river region rather than multiple regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "detailing his life with Lonnie Grinnup in their riverside hut and the wordless bond they shared. Explore Joe's acute sensory awareness and his unique way of perceiving the world, particularly in the days following Lonnie's death. The story should build towards his desperate, primal retribution as figures like Tyler Ballenbaugh threaten to erase the last vestige of Lonnie’s presence from his life by the river.",
+      "prompt_reasoning": "True. The prompt explicitly supplies the riverside hut and the river setting, and it also mentions Joe's life with Lonnie there and threats from figures who want to erase Lonnie's presence by the river. That naturally confines the story to a small cluster of related locales."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is primarily a single throughline about Joe, Lonnie's death, and Joe defending the hut from Ballenbaugh. There are a few secondary elements—Joe's relationship with Lonnie and the legal/property threat—but they function as extensions of the main plot rather than separate interwoven arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "detailing his life with Lonnie Grinnup in their riverside hut and the wordless bond they shared. Explore Joe's acute sensory awareness and his unique way of perceiving the world, particularly in the days following Lonnie's death. The story should build towards his desperate, primal retribution as figures like Tyler Ballenbaugh threaten to erase the last vestige of Lonnie’s presence from his life by the river.",
+      "prompt_reasoning": "True. The prompt establishes one central plotline: Joe's life with Lonnie, Lonnie's death, and Joe's revenge against threats to the hut and Lonnie's memory. That setup leaves room only for minor secondary arcs, not multiple interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The story ultimately treats Joe sympathetically and admiringly. Despite his vulnerability and lack of conventional language, he is framed as loyal, courageous, and morally justified in resisting erasure of Lonnie's life. The ending affirms his resolve rather than criticizing him.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of Joe, the deaf-and-dumb youth, detailing his life with Lonnie Grinnup in their riverside hut and the wordless bond they shared. Explore Joe's acute sensory awareness and his unique way of perceiving the world, particularly in the days following Lonnie's death. The story should build towards his desperate, primal retribution as figures like Tyler Ballenbaugh threaten to erase the last vestige of Lonnie’s presence from his life by the river.",
+      "prompt_reasoning": "True. The prompt frames Joe as the viewpoint character and asks for his \"desperate, primal retribution\" in response to threats against Lonnie's memory. That setup clearly pushes the narrative toward sympathy for Joe and a morally affirmative stance toward his resistance."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear and chronological, with one notable but limited flashback to Joe's earlier life and Lonnie finding him, plus brief retrospective references. These temporal shifts are present but not frequent or sharply disruptive enough to rate high.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires attention to \"the days following Lonnie's death,\" but it does not require flashbacks or non-linear movement. A mostly linear chronology is a choice the story may make, not something directly specified."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters’ emotions are primarily shown through bodily sensations, gestures, environmental parallels, and metaphoric imagery (e.g., vibrations through the dock, grayness in faces, tightening like weather or river current), rather than direct emotional labels or purely action-based cues.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore Joe's acute sensory awareness and his unique way of perceiving the world",
+      "prompt_reasoning": "True. The prompt explicitly asks to explore Joe's \"acute sensory awareness\" and his \"unique way of perceiving the world.\" That strongly supports emotion being conveyed through bodily and sensory imagery rather than direct emotional naming."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "红鱼",
+  "prompt_id": 1073,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in first person but does not directly speak to the reader or audience as 'you'; it presents events without direct audience address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies a first-person unnamed narrator and asks him to tell the story, but it does not require direct address to the reader or audience. So the absence of fourth-wall breaking is a stylistic choice, not something explicitly demanded."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains repeated quoted exchanges between the narrator and Kobe throughout the fishing trip, but it is still primarily driven by narration, description, and reflective passages rather than sustained dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a short story about the night and includes required events, but it does not specify how much dialogue versus narration there should be. A frequent-dialogue balance is a choice made in the story rather than a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains almost no explicit references to outside texts, myths, historical events, brands, or cultural artifacts beyond a few ordinary brand-like mentions (e.g., BMW) and generic named places. Its effect comes from original imagery rather than dense allusion.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt names Galveston Beach and a BMW, but it does not ask for allusive density or external cultural references. A low level of allusion is therefore not directly required by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small set of connected places: the drive to Galveston, the beach/surfline where the fishing happens, the area around the stranded BMW, and the rescue tower. These are distinct locales but all within one coastal scene, not many regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "写一篇短篇小说，叙述者没有名字，他和朋友柯比在加尔维斯顿海滩上度过一个狂野、狂风呼啸的夜晚，试图钓到那种难以捉摸的红鱼。描写他们在古巴自由鸡尾酒的催动下不断升级的胡闹：从熊熊燃烧的漂流木篝火、沙滩上的一张沙发，到一辆BMW卡住了，正试图把一座救生员塔拽倒",
+      "prompt_reasoning": "True. The prompt explicitly confines the story to Galveston Beach and the specific incidents there, including the beach, the campfire, the sofa on the sand, the BMW, and the lifeguard tower. That naturally yields a small number of distinct locales."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one main fishing-night arc, with only a couple of secondary threads: the narrator's divorce/need to sign papers and Kirby's financial/job troubles. These support the central plot rather than developing into separate substantial subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "同时还要写出他们如何面对这段友情中荒诞的一面，以及他们逃避而来的、迫在眉睫的责任。探索他们对一种理想化、近乎神话般的钓鱼体验的绝望追逐。",
+      "prompt_reasoning": "True. The prompt explicitly adds secondary material beyond the main fishing trip by requiring the story to include their escapist responsibility issues and the escalating antics, which supports minor subplot threads rather than a single narrow action line."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative presents the protagonist with sympathy but not unqualified praise. He is flawed, avoidant, and self-destructive at times, yet the story frames his actions through camaraderie, longing, and a redemptive moment of grace, making the ultimate stance mixed rather than purely heroic or tragic.",
+      "prompt_driven": true,
+      "prompt_basis": "同时还要写出他们如何面对这段友情中荒诞的一面，以及他们逃避而来的、迫在眉睫的责任。探索他们对一种理想化、近乎神话般的钓鱼体验的绝望追逐。",
+      "prompt_reasoning": "True. The prompt explicitly asks the story to explore the absurd side of the friendship and the impending responsibilities they are avoiding, along with the desperate mythic chase, which pushes the narrative toward a mixed, reflective stance rather than a purely heroic one."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly linear and scene-based, but it includes a few noticeable time shifts: references to past debts, prior relationships, and backstory, plus brief retrospective commentary. These do not dominate the narration or constantly disrupt chronology, so the temporal jumping is moderate rather than frequent or sharp.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies a single night and several required events, but it does not ask for flashbacks or time jumps. Any moderate chronological discontinuity would be a storyteller's choice rather than a direct prompt requirement."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story conveys emotion primarily through what characters do, how they move, and their physical reactions (laughing, smoking, gripping the rod, sounding tense, going silent), rather than through explicit emotion labels or rich internal bodily metaphors.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for the absurd friendship, impending responsibilities, and desperate pursuit, but it does not specify that emotions must be conveyed mainly through action and behavior. That mode of emotional expression is a writing choice, not an explicit prompt constraint."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ಕಾರ್ ಬಾಂಬ್",
+  "prompt_id": 1941,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story alternates between extended narration (the opening weather description, Nell's interior reflections on Alex's behavior, and the closing scene) and long stretches of quoted exchanges, particularly the central confrontation in the car. Neither dialogue nor narration clearly dominates, so the balanced option fits better than the frequent-dialogue option (4), which would require dialogue to carry most of the text."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never turns to the reader as 'you' or 'dear reader.' The second-person forms ('ನೀನು', 'ನೀನು ಹೇಳು') occur only inside character dialogue, where Nell and Alex address each other. The opening and closing passages are generalized descriptions of Dublin weather and the city, not appeals to an audience. No character addresses the audience as such, so 'yes' and 'direct address present' do not fit."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly the entire story takes place inside Nell's parked hatchback in a Dublin car park, where she waits and then argues and reconciles with Alex. Other places (the distant flats, the bus network, the couple's home) appear only as background glimpses or as the destination at the very end, and none is actually inhabited on the page. The story therefore meaningfully occupies one primary locale."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear allusions to external texts, myths, history, or cultural artifacts. Dublin is only a setting, and 'ಜೆಸಸ್' ('Jesus') is an idiomatic exclamation rather than a religious or literary reference. The brand-free hatchback, the radio, and the English phrases ('Just pick me up?', 'actually that wasn't so bad') are ordinary dialogue, not allusions. The texture relies on sensory and interior detail rather than external references, so the lowest value applies."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single line: Nell waits in the car, the quarrel escalates, and the couple reconciles. Alex's work pressures and the earlier Sunday breakfast incident are background details that explain the central conflict. They are not developed as independent arcs with their own progression, so no substantive subplots interweave with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Nell sympathetically, since her hurt and her complaints about being neglected are shown as legitimate. It also shows her anger hardening into accusation and her self-pity ('I'm always the one who waits'), and it does not frame her as a heroic figure or a tragic victim of her own flaw. Alex is likewise shown as both negligent and genuinely remorseful. Neither is condemned or idealized, and the ending presents both as fallible people, which fits a morally mixed stance better than the alternatives."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main action unfolds in straight chronological sequence, with clock markers (fifteen minutes, forty-five minutes, an hour, an hour and fifteen minutes) tracking the wait in real time. Disruptions are minor: brief analepses to 'the past few weeks' and 'last Sunday's breakfast' and a short account of Alex's recent distance. These are contained, signposted, and do not fragment the present timeline, so the narrative jumps only occasionally and gently."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensations and figurative language. Nell's anger appears as clenched teeth, fingers tightening on the steering wheel, a hot bitter rise in the stomach, and a fist striking the wheel. Her breathing quickens and her heartbeat is audible. Her emotional state is also rendered through weather and object metaphors, such as the rain 'making a pact with the wind' and her anger 'spreading like warmth.' Alex's guilt and vulnerability show up as a softened face, a hand reaching forward and stopping, and shoulders relaxing. Explicit emotion words do appear occasionally ('ಕೋಪ', 'ಭಯ', 'ಬೇಸರ'), but they are secondary to the embodied portrayal. Behavioral cues are present but usually come with a bodily or metaphorical frame, so the category is not behavior-only, and the emotions are not ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

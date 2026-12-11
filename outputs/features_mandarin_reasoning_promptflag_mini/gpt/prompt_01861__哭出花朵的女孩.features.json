@@ -1,0 +1,96 @@
+{
+  "story_title": "哭出花朵的女孩",
+  "prompt_id": 1861,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated exposition and description, with only occasional quoted exchanges between characters. Dialogue appears at key moments, but it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue the story must contain, only that it should be a short story about Olivia with certain themes and relationships. The low amount of dialogue is therefore a stylistic choice by the writer, not something directly required by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly unfolds across a small cluster of places: Olivia’s home village, the neighboring village where Panos lives, the stone house at the village edge, and the temple/sacred steps. These are distinct locales, but they remain within one local region rather than spreading across multiple regions or countries.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story set in ancient Greece and includes Olivia, the village people, young lovers, priests, and Panos, which makes a small cluster of local places likely. However, it does not explicitly require any particular number of locales, so the two-to-four-locale scope is not directly dictated by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is narrated in third person and never speaks to the reader or audience with direct second-person address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story but does not specify second-person narration or any address to the reader. No direct address is required by the prompt, so this is not prompt-driven."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and mythic in its own invention. It uses a few generic sacred terms like '神明', '神庙', and '祭司', but these function as worldbuilding rather than explicit references to external myths, texts, historical events, brands, or recognized cultural artifacts. There are no clear direct allusions to outside works or named cultural references.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt calls for a story about a young Greek woman and ancient village/religious figures, but it does not require explicit allusions to external myths, texts, or historical works. The lack of dense allusion is therefore a writerly choice rather than a direct consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by one main arc: Olivia’s exploitation, relationship with Panos, and her struggle to reclaim self-worth. There is a secondary romantic/marital arc with Panos, but no real network of multiple independent subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "请详细描写她善良的天性，以及村民、年轻恋人和祭司们对她那由悲伤所生的花朵日益增长的索求，如何迫使奥利维亚始终处于一种持续的悲伤之中。请探索她与帕诺斯婚姻中出现的深刻冲突：帕诺斯想保护她免受悲伤，而奥利维亚却在对幸福的渴望与满足他人请求的深层需要之间挣扎。",
+      "prompt_reasoning": "The prompt explicitly centers one main conflict—Olivia's flowers from sadness, the demands of villagers, lovers, and priests, and her marriage to Panos—so a story built around one main arc with at most a secondary marital thread follows directly from the prompt. The presence of multiple substantive subplots is not required, but a minor secondary arc with Panos is specifically invited by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is ultimately sympathetic to Olivia and frames her as deeply good, but it also shows the costs and dangers of her self-sacrifice without fully praising it. Her virtue is treated as beautiful yet harmful when unbounded, so the stance is morally mixed rather than purely heroic or tragic-flawed.",
+      "prompt_driven": true,
+      "prompt_basis": "请详细描写她善良的天性，以及村民、年轻恋人和祭司们对她那由悲伤所生的花朵日益增长的索求，如何迫使奥利维亚始终处于一种持续的悲伤之中。请探索她与帕诺斯婚姻中出现的深刻冲突：帕诺斯想保护她免受悲伤，而奥利维亚却在对幸福的渴望与满足他人请求的深层需要之间挣扎。",
+      "prompt_reasoning": "The prompt explicitly asks to \"详细描写她善良的天性\" and to explore her struggle and conflict rather than cast her as purely heroic or purely flawed. That setup encourages a sympathetic but morally mixed treatment of Olivia, since the story must also show the burden and possible harm of her self-sacrificing tendencies."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is mostly chronological, but it repeatedly jumps forward through life stages and summarizes extended spans ('as she grew up,' 'as time passed,' 'later,' 'from then on'), creating several noticeable but not chaotic temporal shifts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requests a ~1000-word short story, but it does not require flashbacks, time skips, or any particular chronological structure. Any temporal discontinuity is a compositional choice, not directly specified by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly, such as sadness, pain, grief, guilt, helplessness, and love, rather than mainly implying them through indirect behavior or metaphors.",
+      "prompt_driven": true,
+      "prompt_basis": "她这份独特的天赋既带来惊叹，也带来巨大的个人负担。请详细描写她善良的天性，以及村民、年轻恋人和祭司们对她那由悲伤所生的花朵日益增长的索求，如何迫使奥利维亚始终处于一种持续的悲伤之中。请探索她与帕诺斯婚姻中出现的深刻冲突：帕诺斯想保护她免受悲伤，而奥利维亚却在对幸福的渴望与满足他人请求的深层需要之间挣扎。",
+      "prompt_reasoning": "The prompt explicitly names the emotional states that should be central to the story: sadness, burden, wonder, deep conflict, desire for happiness, and the ongoing suffering caused by others' demands. Because those emotions are directly specified, explicit emotion labeling is strongly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

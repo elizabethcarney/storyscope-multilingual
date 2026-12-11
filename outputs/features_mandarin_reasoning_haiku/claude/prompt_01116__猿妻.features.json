@@ -1,0 +1,67 @@
+{
+  "story_title": "猿妻",
+  "prompt_id": 1116,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in several scenes: the guard in the museum, the little girl at the circus tent, the exchange with Jack in the tent and at the café, and Anne's short lines to the ape. Each exchange is brief, though, and most of the roughly 7,200 words are interior reflection, memory, and descriptive narration. Dialogue is therefore present but clearly subordinate to narration, which rules out the 'balanced' and 'frequent' options. It is not so absent that the 'almost no dialogue' option fits either."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person close on Anne and never addresses the reader as 'you' or as an audience. The second-person 'you' appears only in generic hypotheticals ('当你从人群中被揪出来...') and in dialogue between characters (Jack's '你还在这里', the girl's questions to Anne). The story's frame is self-contained, with no moment where the narrator turns to the reader. The feature's listed values do not include a plain 'no', so I chose 'no direct address', which matches the absence of reader address."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct sites, including Skull Island's canopy and lair, the Natural History Museum's Hall 7 alcove, a circus sideshow tent, the Empire State Building, a Fifth Avenue apartment, a diner, and a cheap hotel. Most of these sit within New York City, the story's one real region. The island is a separate, fictional world rather than a second region, and the story fragments across memory and dream rather than establishing a multiworld structure. The count exceeds the two-to-four range, so 'many within one region' fits better than 'multi-regional or international' or 'multiworld'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one central line: Ann's fractured memory and her effort to separate what happened from what was told to her. Its secondary strands, the Jack relationship, Carl Denham's exploitation of her story, and the circus exhibition, are important but mostly serve the central psychological arc rather than running as independent, fully developed arcs. That makes them one or two minor subplots, not multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is sympathetic toward Ann and affirms her survival and her right to her own story, but it never presents her as a heroine. She accepted Carl's exploitative role without clearly remembering consent, her feelings for Jack remain uncertain, and her attachment to Kong is portrayed as ambiguous, close to dependence or Stockholm-like bonding. The ending affirms her survival ('她活下去') without heroic triumph or condemnation, which fits a morally mixed evaluation better than affirmative_heroic, critical_tragic_flaw, or subversive_or_antiheroic."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story is built on explicit allusions to the 1933 King Kong film: Skull Island, Ann Darrow, Jack Driscoll, the director Carl Denham, the Empire State Building, the sacrificial altar, and the line 'beauty killed the beast.' It also invokes Stockholm syndrome and the Hitchcockian MacGuffin, and it places these within 1930s New York and a circus sideshow. These references frequently shape the passage's meaning, especially the 'ape bride' framing and the 'beauty and the beast' inversion. Many paragraphs are interior monologue with little overt allusion, so the texture is not wall-to-wall external reference (which would merit 5), but the allusions are frequent and structurally essential, not occasional."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative jumps across time and place constantly and abruptly. Chapter one moves from Skull Island to a New York museum with no transition, and then 'time cracks open' again into a circus tent. Dream loops return Anne to the island mid-scene, and memory fragments of the airplane attack, the Empire State Building fall, and the jungle are interleaved without markers. The text explicitly thematizes the disruption ('时间正在裂开', 'the memory is a cut film'), and the chapter structure of 'the loop' reinforces repeated, non-linear returns. Jumps are both frequent and sharp, disrupting straightforward chronology throughout, so the top of the scale fits best."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly rendered through bodily sensation and figurative language rather than labels. Examples include the chill that 'seeps from the shoulder blades into the spine,' the chest that 'tightens,' the throat that 'constricts,' the trembling hands, and metaphors such as fear 'fermenting,' a balloon 'slowly deflating,' a ship's anchor chain 'quietly coming loose,' and a building 'losing all its load-bearing walls.' Explicit labels do appear occasionally, and Anne's suppression is a theme, but the story's dominant mode is embodied and metaphorical, not behavioral-only or consistently ambiguous."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

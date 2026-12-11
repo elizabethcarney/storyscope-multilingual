@@ -1,0 +1,67 @@
+{
+  "story_title": "Curried Cow",
+  "prompt_id": 2567,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in short, scattered exchanges, such as the third-meeting 'I see,' the 'She is not random' conversation, the 'It has no head' exchange, and the closing supper lines. These are brief, and the story is dominated by expository and descriptive narration about Phœbe, the Reverend, and the farm. Dialogue is clearly present but makes up only a small fraction of the text. It is not nearly absent (option 1), and it is far from balanced or dominant (options 3–5)."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and tells the story about Aunt Patience, the Reverend Huggins, Phœbe, and Elbert without addressing a reader or audience as such. Its one generalizing aside, that Phœbe's artistry is 'generally agreed' upon by farmhands, is attributed to in-story observers rather than to an addressee outside the fiction. Dialogue is directed only at other characters (Aunt Patience, Elbert). Since the response format requires yes or no, 'no' corresponds to the 'no direct address' option."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly all the narrative takes place on the Patience Alcott farm, mainly in the barn, Phœbe's stall, and the farmhouse kitchen and window. The village of Millhaven and the feed store appear only in a brief errand, and Detroit, Kalamazoo, Battle Creek, and the Upper Peninsula are mentioned as backstory or future reference rather than inhabited. The story therefore meaningfully stays in one primary location, not two to four distinct locales."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has a few secondary threads: Elbert's resignation and replacement, Cornelius's brief visit and flight back to Detroit, and Aunt Patience's marriage and its domestic adjustments. None of these develops into a substantial independent arc or interweaves with the main plot in a sustained way. They are light, bounded threads, which fits 'one or two minor subplots' better than an ensemble or no subplots at all."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative presents Reverend Huggins, the central problem-solver, with consistent admiration. He solves the Phœbe problem through patient observation and a non-violent, humane stratagem that protects both animals and people, and the story closes on his wise acceptance of provisional solutions. Its gentle irony about his detachment and his 'pleased with the outcome' attitude adds humor rather than undermining his moral standing, so the stance is affirmative rather than ambivalent, critical, or subversive."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several allusions: the names Phœbe (classical and Pauline), Berosus (the Babylonian priest-historian), Patience (a virtue-name), and Ezra (a biblical scribe), along with brief references to God, the Congregational church, and the 'minor miracle' phrasing. These are noticeable but sparse and do not structure the narrative, which relies mainly on its own comic invention and regional detail. That places it above 'one or two minor allusions' but well short of a 'frequent allusions that shape the passage' or 'very dense allusive texture' rating."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told almost entirely in chronological order, moving from the courtship to the autumn wedding, the first week of observation, the figure's construction, and then the following weeks and spring. Its time jumps are mild and clearly signposted. Backstory arrives as brief summary (seven years of Phœbe's record, Ezra's death, the Kalamazoo man), and the narrator makes modest forward leaps ('over the following weeks,' 'Elbert gave notice anyway in the spring'). None of these jumps disorients the reader or scrambles the sequence, so the disruption is low but not zero, which places it at 2 rather than 1."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters' inner states are mostly shown through observable behavior: Huggins steepling his fingers, folding his arms, and making a 'small sound that might have been a chuckle'; Aunt Patience 'resisting the temptation to look in'; Elbert keeping his eyes 'carefully forward'; Phœbe's ears moving and tail switching. Some explicit labels appear ('regret that surprised him,' 'pleased with the outcome,' 'found it peculiar and endearing'), so the option is not purely action-only in a strict sense, but these labels are sparse compared with the dominant pattern of gesture and action. Embodied metaphors are present but secondary, and the emotions are not consistently ambiguous or suppressed, since several are readable."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

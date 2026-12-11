@@ -1,0 +1,67 @@
+{
+  "story_title": "ನಿಲುವು ತೆಗೆದುಕೊಳ್ಳಲು",
+  "prompt_id": 1832,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story alternates between extended narrative passages (the opening description of Reed Creek, Harley's backstory, the blizzard journey, and the interior reflections) and dialogue-heavy scenes (the confrontation with Jake and the long exchanges with Benton in the sod house). Dialogue is substantial but not dominant. Narration carries much of the interior and descriptive weight, so the balance sits in the middle rather than at the frequent-dialogue or dialogue-dominant extremes."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never turns to a reader or audience. The second-person 'ನೀನು' appears only in dialogue between characters (Bentley and Harly, Jake and Harly) or in free indirect thought about Harly, such as the Talbots coming 'to see how far you bend.' Generalized aphorisms ('ಮನುಷ್ಯ...') are addressed to no one in particular. No passage addresses the reader as reader."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains only a few explicit allusions to external texts or cultural references: a brief mention of Satan ('ಶೈತಾನ'), a prayer to God, and a proverb-like reed-and-wind image that echoes the familiar Aesopian fable. Frontier institutions such as the sheriff and county surveyor are setting details, not allusions. The density is too low for 3 or higher, since no allusions shape the passage, and the handful present are minor."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits about three locales: the town of Reed Creek (main street, saloon, and the scene of the killing), the snowbound prairie during Harly's flight, and the sod house where he takes shelter. Harly's farm and the Talbott ranch are mentioned but not inhabited. Because the count stays within roughly two to four distinct places in one region, not many, and never leaves a single region, this is the best fit."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line follows Harley's flight from the Talbotts. The secondary strand, Bentley's past with the Talbott family and his own guilt over an earlier failure to act, is a single backstory arc that touches the main plot mainly through dialogue. It does not braid into multiple interwoven arcs, so 'one_or_two_minor_subplots' fits better than 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathizes with Harley's gentleness and the injustice he endures, but it also shows his long habit of yielding as enabling the Talbotts' abuse. His killing is accidental, yet he flees rather than face consequences, and Bentley calls his avoidance a form of cowardice. The ending, where he finally chooses to stand, is open rather than a clean vindication, so the stance is mixed rather than affirmative, critical, or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear. The present action moves forward in order: the market confrontation, the flight into the snowstorm, the arrival at the sod house, and the night with Bentley. Disruptions are occasional and mild. Harley's background (his father's drinking, his self-taught passivity) and Bentley's past dealings with the Talbott family arrive as brief, non-jarring analepses that pause the present rather than scrambling it. Section breaks ('---') mark ordinary time skips without sharp discontinuity. The ending is a suspended moment, not a flash-forward. Sharp, disorienting jumps are absent, so the score sits at the low-middle of the scale."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mainly conveyed through bodily sensation and figurative language. Hands tremble, the face flushes red, something sinks in the stomach, the heart is heard pounding, and the fear is described as a cold pit in the bone. Shame accumulates in the body like silent sediment, and the house is described as breathing. Words such as 'fear', 'anger' and 'shame' appear, but they are secondary. The story does not rely mainly on explicit labels, on action alone, or on deliberate ambiguity."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

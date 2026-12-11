@@ -1,0 +1,96 @@
+{
+  "story_title": "我们这一生的日子",
+  "prompt_id": 1818,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and does not rely on explicit references to outside texts, myths, historical events, brands, or named cultural artifacts. Its imagery and horror-thriller atmosphere are created internally rather than through allusive density.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for an original short story about the narrator, Lois, the house, and the \"Movement\". It does not ask for references to external texts, myths, history, brands, or cultural artifacts, so the low allusion density is not specifically required by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and occasionally includes dialogue, but it never directly addresses the reader or audience as 'you.'",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story in which the narrator tells about life with Lois, but it does not require direct address to the reader. A first-person setup alone does not make fourth-wall breaking prompt-driven."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial quoted dialogue throughout, but it is also heavily interwoven with long stretches of narration and description. Neither dominates entirely, so the text is best described as a balanced mix.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue versus narration the story should contain. It only requires a short story about a narrator and Lois, so the balanced dialogue/narration mix is a writerly choice rather than a direct prompt constraint."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is overwhelmingly centered on one main place: the isolated house at the end of an abandoned side road. Other locations like the kitchen, bedroom, attic, storage room, and yard are all interior or immediate parts of the same house rather than distinct locales in a broader travel sense.",
+      "prompt_driven": true,
+      "prompt_basis": "在他们荒凉的共有房子里周旋",
+      "prompt_reasoning": "The prompt strongly centers the story on \"他们荒凉的共有房子里\" and implies a confined domestic setting, so a single primary location is directly supported. The story can plausibly remain focused on that house and its immediate spaces because the prompt stresses the shared house as the main arena."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are mostly shown through actions, bodily reactions, and situational behavior (e.g., silence, violence, trembling, avoidance, repetitive rituals), rather than direct emotional labels or sustained metaphoric explanation. Even when feelings are implied, they are primarily conveyed by observable conduct.",
+      "prompt_driven": true,
+      "prompt_basis": "洛伊丝是一个女人，她反复无常的暴怒和暴力发作，与怪异的仪式以及一个名为“运动”的、近乎邪教的组织交织在一起。叙述者越来越深地卷入其中，也越来越麻木疏离，必须在他们荒凉的共有房子里周旋，面对洛伊丝残酷的行为，以及自己逐渐崩解的记忆",
+      "prompt_reasoning": "The prompt emphasizes Lois's \"反复无常的暴怒和暴力发作\" and the narrator's increasing numbness and alienation, which naturally push the story toward showing emotion through conduct, physicality, and ritual behavior rather than explicit labels."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly chronological, but it repeatedly disrupts linear flow through memory loss, withheld backstory, intermittent flashback-like fragments, and destabilizing temporal uncertainty (e.g., unclear duration, unclear sequence of events, and the final looping/recursive sense of repeated calibration). These jumps are noticeable and meaningful, though not so constant or radically fragmented as to make the entire story non-linear.",
+      "prompt_driven": true,
+      "prompt_basis": "面对洛伊丝残酷的行为，以及自己逐渐崩解的记忆；随着洛伊丝手表那持续不断的滴答声标记着他们令人不安的存在，叙述者开始质疑何为真实",
+      "prompt_reasoning": "The prompt explicitly calls for memory deterioration and questioning what is real, which supports temporal instability and possible discontinuity. While it does not demand a specific flashback structure, the requested gradual breakdown of memory and reality makes non-linear or disrupted chronology strongly prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by one central arc: the narrator's immersion in, resistance to, and partial revelation of the 'Movement' and the relationship with Lois. There are a few secondary threads—mysterious house rules, the hidden storage room, and the phone call/observation framework—but they all serve the main plot rather than developing into separate substantial subplotlines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mainly supplies one central arc: the narrator's deepening involvement with Lois and the Movement, plus the horror of the shared house. It does mention related elements like ritual and the quasi-cult organization, but these are part of the core premise rather than separate subplot requirements, so the limited subplot density is not specifically demanded."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist as a victim of manipulation and abuse, but also as someone whose final acts include violence and uncertain self-knowledge. The ending does not frame him as purely heroic or purely flawed; instead, it leaves his moral status and identity unstable, with sympathy mixed with unease.",
+      "prompt_driven": true,
+      "prompt_basis": "探索一段关系中悄然逼近的恐怖：控制与身份如何被系统性地侵蚀，最终导致不可思议的行为",
+      "prompt_reasoning": "The prompt explicitly asks for a story about control and identity being eroded, the narrator becoming numb and more deeply implicated, and the relationship leading to \"不可思议的行为\". That setup directly supports an ambivalent or morally mixed stance toward the protagonist rather than a purely heroic one."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

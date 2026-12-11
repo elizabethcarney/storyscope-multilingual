@@ -1,0 +1,67 @@
+{
+  "story_title": "参议员的女儿",
+  "prompt_id": 1788,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial in the central scenes: the Chapter 2 farewell, the Chapter 3 intake, and the Chapter 5 reunion are built largely from exchanged speech. However, Chapter 1 (legal and historical exposition), Chapter 4 (a summary of decades of political change), and the closing montage are predominantly narrated summary with little or no quoted speech. Dialogue is neither rare nor dominant overall, so a balanced mix fits better than 'frequent with narrative linking' or 'dominates'."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "No narrator or character addresses the reader or an audience as such. Second-person questions like \"你知道蒙古语里怎么说'等待'吗？\" and \"你知道我无法跟你一起进入冷冻\" are directed at characters within the story. The closing italic coda and the final verse describe the world in the third person and do not invoke a reader. The story keeps its narrative frame closed and never breaks it to speak to whoever is reading."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several substantive secondary arcs alongside the central romance: the father Herbert Newton's political rise and downfall and his later retreat to beekeeping, the vegetarian rights movement that grows into a broader personal-sovereignty campaign, the Recovery Support League's legislative work, Mongolia's reform struggles, and Dr. Hoffman and Margaret Howard's threads. These are developed across chapters and tied back to Clara and Daniel's situation (e.g., the amended Act, the father's fall), so they interweave rather than sitting as isolated episodes."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative frames Clara's choice to freeze herself as a principled act of self-determination against an unjust, patriarchal law. Her courage is validated, the law is reformed, her father's control collapses, and the ending reunites her with Daniel on her own terms. Her closing self-reflection about 'owing' Daniel ten years adds slight nuance, but it does not undercut the overall affirmative portrayal of her as a heroic figure."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: Darwin's Origin of Species, George Eliot's Middlemarch, Whitman and Emily Dickinson, Washington Monument and the Potomac, the Bogda Khan reign, and Lapsang Souchong tea. Its alternate-history framing also echoes real historical contexts such as the Loving-type interracial marriage cases and the Daniel Webster name. However, these allusions mostly function as period texture and character detail rather than structuring the narrative or its meaning, and the story leans mainly on its invented legal and cryosleep world. That places it above minimal allusion but below a densely allusive texture."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story meaningfully inhabits two countries on different continents. Most of the action takes place in Washington D.C. and its outskirts (the Senate corridor, the Crane-style family home, the cryonics institute in the pine woods, the Potomac). The narrative also moves substantially to Mongolia, through Dan's embassy work, the 1905 return to Ulaanbaatar and the steppe, and the closing scene on the grasslands. Secondary places such as Boston, Georgia, New York, Virginia and Fujian are mentioned only as background, so they do not change the rating. Because the Mongolian section is a real narrative location and not just a reference, the story is more than a single region, and 'two to four locales' underweights the international span."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensation and figurative language rather than labels or action alone. Examples include Clara's cold hands as a sign of her steadiness, Daniel's chest tightening when he sees her smile, the cold rising from her feet during freezing, and the \"stone sinking in water\" image for his hesitation. Explicit labels appear too (\"她爱上了他\", \"苦涩的解脱\"), and behavior such as tea-making and handholding carries feeling, but the dominant mode is embodied imagery and metaphor. Emotions are not consistently suppressed or ambiguous; they are generally legible through these images."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. Chapters 1–3 unfold in a single night, with only brief backstory about the earlier courtship and the proposed ten-year freeze. Chapter 4 jumps forward year by year (1899 through 1908), but in strict sequence and as summarized episodes rather than disorienting leaps. Chapter 5 returns to 1907, and the coda flashes forward to later interviews and a 1905-era-set scene, but these transitions are clearly signposted and do not scramble the order of events. The frequency of time-skips is moderate and their disruptive force is low, so a 2 fits better than a 3."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

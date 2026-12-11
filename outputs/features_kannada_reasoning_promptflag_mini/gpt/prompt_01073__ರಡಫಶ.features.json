@@ -1,0 +1,96 @@
+{
+  "story_title": "ರೆಡ್‌ಫಿಶ್",
+  "prompt_id": 1073,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and reflective, but it never directly speaks to the reader/audience with second-person address or explicit audience invocation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story in first person with an unnamed narrator, but it does not ask for direct address to the reader or audience. So the lack of fourth-wall breaking is not specifically determined by the prompt; it is simply a writing choice."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial direct speech throughout, with quoted exchanges occurring repeatedly across scenes, but narration and description still dominate overall structure and carry the bulk of the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue to use. It requests a story with events, characters, and themes, but the dialogue proportion is left to the writer's discretion."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the Galveston beach itself, the nearby road/car area where the BMW is stuck, and references to Houston as the destination of the narrator’s interview. These are more than one locale but not a broad multi-regional itinerary.",
+      "prompt_driven": true,
+      "prompt_basis": "ಗ್ಯಾಲ್ವೆಸ್ಟನ್ ಸಮುದ್ರತೀರದಲ್ಲಿ ಜೋರಾಗಿ ಬೀಸುವ ಗಾಳಿಯ, ಬಿರುಗಾಳಿಯ ಒಂದು ರಾತ್ರಿಯನ್ನು ಕಳೆಯುತ್ತಾರೆ; ... ನಂತರ ಜೀವರಕ್ಷಕ ಗೋಪುರವನ್ನು ಕೆಳಕ್ಕೆ ಎಳೆಯಲು ಪ್ರಯತ್ನಿಸುತ್ತಿರುವಾಗ ಸಿಲುಕಿರುವ ಒಂದು ಬಿಎಂಡಬ್ಲ್ಯು ಇರುತ್ತದೆ",
+      "prompt_reasoning": "The prompt explicitly places the story on Galveston beach at night and includes the stuck BMW by the lifeguard tower, so a small set of nearby locales is directly prompted. The story's location scope is therefore a consequence of the specified setting and required events."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains almost no explicit references to external texts, myths, historical events, brands, or recognizable cultural artifacts beyond ordinary named items like BMW and Cuba Libre. These are present as concrete details rather than allusive framing, so the allusive density is minimal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mentions a couple of concrete named items, but it does not require a dense network of literary, historical, or mythic allusions. A low level of allusive texture is not a direct consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story mainly follows one central night of fishing and bonding, with a couple of minor secondary threads: the narrator's job interview and Kirby's marriage/family troubles. These arcs support the main plot but do not interweave as fully developed separate subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "ಈ ನಡುವೆ ಅವರ ಸ್ನೇಹದ ಅಸಂಬದ್ಧತೆಗಳು ಮತ್ತು ಅವರು ತಪ್ಪಿಸಿಕೊಂಡು ಬಂದಿರುವ ಸಮೀಪಿಸುತ್ತಿರುವ ಹೊಣೆಗಾರಿಕೆಗಳೊಂದಿಗೆ ಅವರ ಹೋರಾಟವನ್ನೂ ತೋರಿಸಿ",
+      "prompt_reasoning": "The prompt explicitly asks for the narrator and Kirby's struggles with 'their friendship' and with 'incoming responsibilities,' and it also mentions the interview and Kirby's situation as part of the story setup. That makes one or two minor secondary arcs directly prompt-based."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist and Kirby with warmth and irony rather than pure admiration or condemnation. They are flawed, evasive, and irresponsible at times, yet ultimately sympathetic, making the stance morally mixed rather than clearly heroic or tragic.",
+      "prompt_driven": true,
+      "prompt_basis": "ಈ ನಡುವೆ ಅವರ ಸ್ನೇಹದ ಅಸಂಬದ್ಧತೆಗಳು ಮತ್ತು ಅವರು ತಪ್ಪಿಸಿಕೊಂಡು ಬಂದಿರುವ ಸಮೀಪಿಸುತ್ತಿರುವ ಹೊಣೆಗಾರಿಕೆಗಳೊಂದಿಗೆ ಅವರ ಹೋರಾಟವನ್ನೂ ತೋರಿಸಿ. ಆದರ್ಶೀಕೃತ, ಬಹುತೇಕ ಪೌರಾಣಿಕವಾದ ಮೀನುಗಾರಿಕೆ ಅನುಭವದಿಗಾಗಿ ಅವರ ನಿರಾಶಾದಾಯಕ ಹಂಬಲವನ್ನು ಅನ್ವೇಷಿಸಿ.",
+      "prompt_reasoning": "The prompt asks for a story about flawed, evasive men and their 'struggle' with responsibility, plus their yearning for an idealized fishing experience. That setup invites an ambivalent, mixed moral stance rather than a purely heroic or condemnatory one."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters' emotional states are mostly conveyed through physical sensations, environmental imagery, and metaphoric language—e.g., the wind, cold, salt, burning, and bodily reactions—rather than direct emotion labels or purely external actions.",
+      "prompt_driven": true,
+      "prompt_basis": "ಗ್ಯಾಲ್ವೆಸ್ಟನ್ ಸಮುದ್ರತೀರದಲ್ಲಿ ಜೋರಾಗಿ ಬೀಸುವ ಗಾಳಿಯ, ಬಿರುಗಾಳಿಯ ಒಂದು ರಾತ್ರಿಯನ್ನು ಕಳೆಯುತ್ತಾರೆ; ಅವರು ಸಿಕ್ಕಲು ಕಷ್ಟವಾಗುವ ರೆಡ್‌ಫಿಶ್ ಹಿಡಿಯಲು ಪ್ರಯತ್ನಿಸುತ್ತಾರೆ. ಕ್ಯೂಬಾ ಲಿಬ್ರೆಗಳ ಪ್ರೇರಣೆಯಿಂದ ಅವರ ಹೆಚ್ಚುತ್ತ ಹೋಗುವ ಸಾಹಸಗಳನ್ನು ವಿವರಿಸಿ; ಅದರಲ್ಲಿ ಗರ್ಜಿಸುವ ಡ್ರಿಫ್ಟ್‌ವುಡ್ ಬೆಂಕಿ ಮತ್ತು ಮರಳಿನ ಮೇಲೆ ಒಂದು ಸೋಫಾ ಇರುತ್ತದೆ",
+      "prompt_reasoning": "The prompt strongly emphasizes sensory, atmospheric material—windy storm night, driftwood fire, beach, Cuba Libres, and mythic longing—which naturally encourages emotions to be rendered through embodied imagery and metaphor. This mode is therefore directly supported by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it includes several clear temporal shifts: a move from the present beach night to earlier context about the narrator's Monday interview and Kirby's marriage, then a later jump to dawn/early morning, and brief anticipatory moves about the future. These jumps are noticeable and shape the structure, though they do not fully fragment chronology into constant flashbacks, so the disruption is moderately high rather than extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt itself requests a story spanning a stormy night and the characters' larger struggles with avoiding responsibilities, which naturally encourages some movement between present action and background context. However, the specific temporal jumps are not explicitly prescribed, so the degree of chronological discontinuity is not directly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "NEVER ROOM WITH A COUPLE",
+  "prompt_id": 2651,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "A large central portion of the story is rendered in direct quoted speech, especially Allie’s long spoken anecdote and the exchanges around it. However, narration, scene-setting, and descriptive framing remain substantial, so dialogue is frequent but does not fully dominate.",
+      "prompt_driven": true,
+      "prompt_basis": "hears the second cook, Allie, recount the dramatic events",
+      "prompt_reasoning": "The prompt requires that the narrator 'hears the second cook, Allie, recount the dramatic events,' which strongly implies a substantial amount of direct speech from Allie within a framing narrative. That makes a dialogue-heavy but not purely dialogic structure mainly prompt-driven."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story uses a first-person narrator and quoted dialogue, but neither the narrator nor any character directly addresses the reader or audience as such with phrases like 'reader' or 'you' meant explicitly for the audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt specifies direct address to the reader or breaking the fourth wall. The absence of such address is a stylistic choice by the writer, not a feature required by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a few minor external references—Harlem, New York, Eighth Avenue, Harlem Hospital, Jersey/Sing Sing, and a light Shakespeare mention. These help local color but do not create a strongly allusive texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt supplies a few real-world references such as Harlem, which can contribute to minor allusiveness, but it does not require any particular density of cultural or textual allusions. A low allusion density is therefore not mainly determined by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits the camp kitchen at Camp Lenox, but it also meaningfully recreates Allie’s earlier New York setting: the lunch place on Eighth Avenue, the Wilkinses’ Harlem apartment/building, the air shaft/yard after the jump, and Harlem Hospital. These are a small number of distinct locales rather than one single place or a broad multi-regional setting.",
+      "prompt_driven": true,
+      "prompt_basis": "an unnamed narrator, a chief dishwasher at a summer camp, hears the second cook, Allie, recount the dramatic events that led to his current plight peeling potatoes. Allie's tale, centered on his ill-fated decision to room with Joe and Fannie Wilkins in their Harlem apartment",
+      "prompt_reasoning": "The prompt explicitly anchors the story in at least two meaningful settings: the summer camp where the narrator works and the Harlem apartment tied to Allie's past, along with the escape by window. That directly supports a small set of distinct locales rather than a single location."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main structural action is Allie’s embedded anecdote about the affair, discovery, jump, and aftermath. Outside that, there is a minor framing arc in the camp kitchen involving the narrator, the workers’ reactions, and the narrator’s changed view of Allie, but not multiple fully interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where the unnamed narrator, a chief dishwasher at a summer camp, hears the second cook, Allie, recount the dramatic events that led to his current plight peeling potatoes.",
+      "prompt_reasoning": "The prompt explicitly prescribes a framed main plot: present-day camp kitchen narration plus Allie's embedded backstory. That naturally yields the main arc with a minor framing arc rather than multiple interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Allie is portrayed sympathetically and with resilience, but he openly admits foolishness and complicity in adultery. The ending grants him dignity and pathos rather than condemning or fully celebrating him, making the stance morally mixed.",
+      "prompt_driven": true,
+      "prompt_basis": "his ill-fated decision to room with Joe and Fannie Wilkins in their Harlem apartment, reveals how an illicit affair and a missing horseshoe ring forced him to jump from a third-story window, resulting in broken ankles and a life-altering lesson: never room with a couple",
+      "prompt_reasoning": "The prompt requires morally compromising events—'an illicit affair' and an 'ill-fated decision'—and a cautionary ending with 'a life-altering lesson.' Those elements directly push the protagonist toward a morally mixed, flawed presentation rather than a heroic one."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotional states directly: Allie is described as 'mournful,' in a 'talkative mood,' giving a 'bleak smile,' while others turn 'pale,' feel 'uneasy,' or show 'grave fascination.' Although action and metaphor also appear, the story most often conveys emotion through direct labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions must be expressed—whether through labels, physical sensations, behavior, or ambiguity. The assigned mode of emotional expression is therefore a writerly choice beyond the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The frame narrative begins in the camp kitchen in the present, then shifts into Allie’s extended past anecdote in Harlem, and finally returns to the kitchen. This is a clear but controlled temporal disruption: the chronology is not strictly linear, yet the jumps are limited and easy to follow rather than frequent or sharply fragmented.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where the unnamed narrator, a chief dishwasher at a summer camp, hears the second cook, Allie, recount the dramatic events that led to his current plight peeling potatoes.",
+      "prompt_reasoning": "The prompt explicitly requires a present-tense/frame situation in which the narrator hears Allie tell earlier events, creating a built-in shift from present camp setting to past Harlem story and back. That moderate chronological discontinuity is directly caused by the prompt's structure."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "正如你将我们造成的",
+  "prompt_id": 1092,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains very few explicit external references. It uses religious imagery and terms like 'church,' 'saintly icon,' and 'salvation,' but these are mostly internal thematic language rather than clear allusions to specific external texts, myths, brands, or historical/cultural artifacts. The prose is heavily figurative, yet not densely allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly specifies a dark, religious setting and imagery, but it does not require explicit references to outside texts, myths, history, brands, or cultural artifacts. Any allusions beyond the supplied concepts would be the writer's own choice, so the low allusion density is not directly prompt-specified."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven mainly by one central confrontation between Ryan and Ben at the midnight gathering. There are a few brief personal backstories for Maria, Gid, and Eli, but they function as character details within the main arc rather than fully developed secondary plotlines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mainly demands one central confrontation: Ben arrives and tries to break Ryan's spirit while Ryan responds with wisdom. It does not ask for additional substantive subplots, so the presence of only one or two minor side arcs is a likely result of following the prompt but not explicitly required."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats Ryan as morally affirming and spiritually courageous. Although he is flawed and the story acknowledges pain without pretending it disappears, it endorses his compassion, his resistance to despair, and his role as a healer-leader rather than criticizing him as tragic or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "在午夜时分，残缺者们聚集在一座被掏空的加油站小教堂里，在他们畸形的传教士瑞安的引导下寻求慰藉\n\n瑞安的静默智慧如何挑战本自我施加的折磨，并揭示他们痛苦的真正本质以及他们周围这个世界的真相",
+      "prompt_reasoning": "The prompt frames Ryan as the guiding, consoling figure among the '残缺者们' and asks for his '静默智慧' to challenge Ben's despair, which strongly pushes the story toward affirming Ryan morally and spiritually."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted speech, especially in the long confrontation between Ryan and Ben, but it is still framed by extensive narration and description of setting, bodies, and actions. Dialogue is frequent and central, though not dominant enough to count as minimal narrative exposition.",
+      "prompt_driven": true,
+      "prompt_basis": "一个新的残缺者到来了，本……他声称自己是一个折磨人的“主人”的爪牙，被派来腐蚀瑞安。描写本如何绝望地试图击碎瑞安的精神",
+      "prompt_reasoning": "The prompt explicitly requires a dramatic confrontation between Ben and Ryan, which naturally invites substantial dialogue. It does not specify the exact dialogue-to-narration ratio, but the conversational structure is directly implied by the requested scene."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on one primary locale, the ruined gas station and its inner 'little chapel,' but it also includes the nearby interstate highway and the outside area around the station. These are distinct enough to count as a small number of locales, not just one single setting.",
+      "prompt_driven": true,
+      "prompt_basis": "在午夜时分，残缺者们聚集在一座被掏空的加油站小教堂里",
+      "prompt_reasoning": "The prompt explicitly anchors the story in a main location, the hollowed-out gas station chapel, and also suggests the surrounding area through the gathering at midnight. However, the exact count of two to four locales is still an interpretation by the writer, not something directly enumerated in the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration addresses characters and frames events for the reader, but it never directly speaks to the reader or audience using second-person address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives no instruction about breaking the fourth wall or addressing the reader directly, so whether the narration does that is entirely up to the writer."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters' emotions are mostly shown through actions, gestures, tone, posture, and physical reactions rather than direct labeled feelings. The story often describes trembling hands, silence, avoiding eye contact, lowered voices, and bodily sensations as the main emotional cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story in which characters' pain, consolation, corruption, and resistance are shown through action and scene, but it does not require that emotions be conveyed mainly through behavioral cues rather than explicit labels. That stylistic choice belongs to the writer."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it includes repeated time references and shifts between the present nocturnal gathering, habitual recurring midnights, and brief backward looks into characters' pasts (e.g., what happened to Ben, Mara, Gide, and Eli). These are noticeable but not constant or highly fragmented, so the disruption to chronological flow is moderately strong rather than extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a single short story centered on a midnight gathering and a confrontation, but it does not require flashbacks or time jumps. Any noticeable chronological discontinuity would be a writerly addition rather than a direct result of the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

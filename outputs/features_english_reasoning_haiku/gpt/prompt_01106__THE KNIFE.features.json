@@ -1,0 +1,67 @@
+{
+  "story_title": "THE KNIFE",
+  "prompt_id": 1106,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator speaks to herself, to Bonnie, to the men, and to her husband, but never addresses the reader or an audience as such. Generalizing constructions such as 'one imagines,' 'women are trained,' and 'there is a belief that' are impersonal reflections, not direct address. The 'you' forms appear only inside dialogue or as generic statements, not as an appeal to a reading audience. Under the binary format, 'no' is the correct value, although the allowed-value label 'no direct address' describes the same judgment."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears throughout, in short exchanges during the confrontation and the child's questions, but it is a small fraction of the text. Most of the story is dense first-person narration, reflection, and interior analysis of fear and choice. The text is clearly more than 'almost no dialogue,' yet it falls well short of the balanced mix or frequent-dialogue options."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The entire story takes place inside one house and its immediate surroundings. Its rooms (kitchen, front room, hallway, dining room, bedroom, scullery) are different spaces within a single domestic setting, and the street is glimpsed only through the door and by sound. The narrator never travels to another place. Even the husband's return and the police visit occur at the same house, so the story does not meaningfully move across multiple locales."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains very few explicit allusions to external texts, myths, history, brands, or artifacts. The references that exist are generic and minor: 'policemen in films,' 'the copper of storybooks,' 'the auburn of advertisements,' 'cinematic force,' and 'the ledger of catastrophe.' None of these is a specific named work, event, or figure, and none shapes the passage's texture. That fits 'one or two minor allusions' better than 'several allusions but not dominant,' which would require more specific or repeated external reference."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is a single, tightly unified home-invasion sequence centered on the narrator's morning. The husband, neighbors, police, and Bonnie appear only to frame or react to the main event. None of them carries an independent arc that interweaves with the central plot, so there are no substantive subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narration is sympathetic to Harriet and frames her choices as survival under duress, but it does not present her as a heroic figure. She obeys and bargains, she fetches the silver and the camera, and she feels contaminated by her own accommodation. She explicitly weighs guilt against necessity ('Both were true'), and the closing reflection holds her compliance and her defiance together. The evaluative stance is therefore mixed rather than affirmative, critical of a fatal flaw, or subversive."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are mostly rendered through bodily sensation and figurative language: her heartbeat is 'a logistical problem,' her 'knees weakened,' her 'scalp prickling with cold sweat,' her 'wrist ached,' and her 'body-thought of panic' is described directly. Metaphors such as 'a scaffolding built in haste over a chasm' and 'a chamber of lucid absurdity' carry the emotional state. Explicit labels appear only occasionally ('I hated him,' 'I was afraid'), so they are not dominant. Behavior alone does not carry the emotion, and the narrator articulates her feelings rather than keeping them consistently ambiguous or suppressed."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main action unfolds in strict chronological order, from the knocking through the robbery, the police arrival, and the evening. Disruption is light: the narrator makes occasional prolepses (\"If I live to be a hundred, I will hear that one small uncertain word\"), brief retrospective reflections on what she should have done, and a jump to the evening and the next morning after the police visit. These are frequent enough to color the narration but seldom displace the sequence of events, so the score sits at the low-middle of the scale."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

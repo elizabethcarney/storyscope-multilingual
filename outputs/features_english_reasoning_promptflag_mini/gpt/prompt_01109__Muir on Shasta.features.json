@@ -1,0 +1,96 @@
+{
+  "story_title": "Muir on Shasta",
+  "prompt_id": 1109,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to the reader as 'you' or otherwise directly addresses an audience; any second-person language is embedded in quoted dialogue or general reflection, not direct reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies characters, setting, and thematic goals, but it does not require or suggest direct address to the reader. Fourth-wall breaking would be an additional stylistic choice by the writer."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: Mount Shasta’s summit and slopes, the fumarole/vent area on the mountain, a lower shelter/camp area in the woods, and briefly an inhabited settlement/civilized lodging below. It does not travel across many regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "John Muir and Jerome Bixby are trapped on Mount Shasta's summit during a fierce blizzard, forced to shelter in the boiling mud of a volcanic fumarole.",
+      "prompt_reasoning": "True. The prompt tightly constrains the story to Mount Shasta's summit, a blizzard, and a volcanic fumarole, so a small cluster of related locales is directly implied by the required scenario."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial direct dialogue between Muir and Bixby, but narration and description still dominate much of the text. Dialogue appears frequently and helps shape character and theme, yet it is embedded in extended reflective prose rather than taking over the piece.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for thematic exploration and a specific situation, but it does not require any particular amount of dialogue. A dialogue-heavy or dialogue-light treatment would both fit."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Muir and Bixby surviving the mountain storm and developing their philosophical exchange. A secondary arc exists around Bixby’s time-displacement and his eventual disappearance, but there are not multiple substantial interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where John Muir and Jerome Bixby are trapped on Mount Shasta's summit during a fierce blizzard, forced to shelter in the boiling mud of a volcanic fumarole. Explore Muir's internal struggle between scientific observation and transcendent experience as extreme cold and heat mingle, leading to a profound, disorienting vision of deep time and humanity's place in the vastness of the natural world.",
+      "prompt_reasoning": "True. The prompt mandates a central survival situation and an internal struggle, which naturally supports at most a small secondary arc rather than multiple major subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately presents John Muir in a favorable light: courageous, curious, morally serious, and spiritually perceptive. It acknowledges his limits and uncertainty, but the overall stance is admiring rather than critical or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore Muir's internal struggle between scientific observation and transcendent experience as extreme cold and heat mingle, leading to a profound, disorienting vision of deep time and humanity's place in the vastness of the natural world.",
+      "prompt_reasoning": "True. The prompt centers John Muir and frames the story around his internal struggle and profound vision in a way that encourages an admiring, elevated treatment of him rather than a critical or antiheroic one."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several recognizable external references—John Muir, Mount Shasta, geology/natural history discourse, and allusions to science fiction/future culture through Bixby—but these references support the story rather than dominating it. The texture is allusive, yet the prose primarily builds its own imaginative scene instead of depending on a dense web of outside texts or historical citations.",
+      "prompt_driven": true,
+      "prompt_basis": "John Muir and Jerome Bixby are trapped on Mount Shasta's summit during a fierce blizzard, forced to shelter in the boiling mud of a volcanic fumarole. Explore Muir's internal struggle between scientific observation and transcendent experience as extreme cold and heat mingle, leading to a profound, disorienting vision of deep time and humanity's place in the vastness of the natural world.",
+      "prompt_reasoning": "True. The prompt explicitly names John Muir, Jerome Bixby, and Mount Shasta, and requires a scientifically and philosophically inflected story about deep time and nature, which directly invites historical and cultural allusion."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across time with major disruptions: it moves from the present climb to a three-days-earlier meeting, then reveals Bixby is from another century, then expands into visions of deep time, future cities, and later reflections years afterward. These shifts are frequent and sharply break straightforward chronology.",
+      "prompt_driven": true,
+      "prompt_basis": "leading to a profound, disorienting vision of deep time and humanity's place in the vastness of the natural world",
+      "prompt_reasoning": "True. The prompt explicitly requires a vision of \"deep time,\" and that requirement strongly implies major chronological expansion beyond the immediate present, making discontinuous time movement a direct consequence of the task."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story usually conveys emotion through what characters do, how they speak, and bodily responses (shivering, laughing weakly, tightening faces, pauses), rather than through direct emotion labels or sustained metaphors. While there are a few explicit feelings named, the dominant mode is enacted behavior and dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt does not specify how emotions must be conveyed; behavioral expression versus explicit labeling is a stylistic choice left to the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

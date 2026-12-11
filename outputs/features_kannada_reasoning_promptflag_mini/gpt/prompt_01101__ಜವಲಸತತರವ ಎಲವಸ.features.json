@@ -1,0 +1,96 @@
+{
+  "story_title": "ಜ್ವಲಿಸುತ್ತಿರುವ ಎಲ್ವಿಸ್",
+  "prompt_id": 1101,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks in first person and reflects at length, but never directly addresses the reader or audience as 'you' in a confrontational or invitational way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a first-person unnamed narrator and does not mention breaking the fourth wall or directly addressing the reader. So the absence of direct address is not specifically caused by the prompt; it is simply compatible with it."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves across several distinct locales, but all within the same suburban region: the narrator's house, the neighboring house, the school/library, the main road/shopping strip, the canal path, and the abandoned nursery/greenhouse complex. It is not limited to a single location, but it also does not span multiple regions or countries.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly anchors the story in a suburban setting and requires at least the neighboring house, but it does not specify the full range of locales the story should cover. The variety of several suburban locations is a likely implementation choice rather than an explicit requirement."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story is primarily narrated prose, but it includes repeated quoted exchanges between the narrator and Lindy, plus several substantial dialogue scenes that meaningfully advance the plot. Dialogue is frequent, though narration still clearly dominates overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue the story should contain, only the point of view, characters, and events. The dialogue-to-narration balance is therefore a stylistic choice beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit cultural references, especially to Hollywood figures and artifacts such as Elvis, Marilyn Monroe, Audrey Hepburn, and a fictionalized old movie star. These allusions are meaningful to the story’s atmosphere and symbolism, but they do not dominate every paragraph or create a densely allusive texture overall.",
+      "prompt_driven": true,
+      "prompt_basis": "ಲಿಂಡಿ ಹಳೆಯ ಹಾಲಿವುಡ್, ಅಜ್ಞಾತ ಜ್ಞಾನ, ಮತ್ತು ವಿಮೋಚನೆ ಪಡೆಯಲು \"ಬರ್ನಿಂಗ್\" ಮಾಡುವ ಕಲ್ಪನೆಯಿಂದ ಮೋಹಿತಳಾಗಿರುವ ಹುಡುಗಿ. ಇದು ಹಾಳಾಗಿರುವ ನರ್ಸರಿಗಳಲ್ಲಿ ಎಲ್ವಿಸ್ ಪ್ರತಿಮೆಯನ್ನು ಬೆಂಕಿಗೊಯ್ದ ಅವರ ವಿಚಿತ್ರ ವಿಧಿವಿಧಾನದಲ್ಲಿ куль್ಮಿನೇಟ್ ಆಗಬೇಕು.",
+      "prompt_reasoning": "The prompt explicitly asks for Lindy to be fascinated by \"ಹಳೆಯ ಹಾಲಿವುಡ್\" and includes the Elvis-burning ritual, which naturally invites cultural and Hollywood references. That makes the presence of multiple allusions substantially prompt-driven, even if the exact references are chosen by the writer."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is overwhelmingly focused on one central arc: the narrator's relationship with Lindy and the burning of the Elvis statue. There are only minor secondary threads, such as the school/social observations and Lindy's fascination with old Hollywood, but they do not develop into independent subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers the narrative on one main arc: the narrator's attraction to Lindy and the culminating burning ritual, with no requirement for additional subplots. Minor secondary threads may appear, but the degree of subplotting is not dictated by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The story treats the protagonist with sympathy for his longing and vulnerability, but also shows him complicit in theft, arson, and self-deception. The ending is reflective rather than celebratory or condemning, presenting him as morally mixed and emotionally damaged.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for emotional aftermath around a destructive, senseless act and a narrator whose attraction is unreciprocated, but it does not prescribe a specific moral stance toward the protagonist. The ambivalent treatment is a narrative choice rather than an explicit prompt requirement."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps between the present, the past summer, specific days/nights, and later reflections years afterward. It includes several explicit temporal shifts (e.g., 'that summer,' 'that night,' 'the next morning,' 'years later,' college years later), creating frequent and sharp disruptions to straightforward chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a single-story arc but does not require flashbacks, time jumps, or later reflections. Frequent temporal discontinuity is therefore not directly supplied by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters' emotions are frequently stated directly in the narration and dialogue (e.g., 'I was afraid,' 'I loved her,' 'she was... blank'), rather than mainly inferred from bodily sensations or only from actions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for the narrator's growing attraction and emotional aftermath, but it does not require emotions to be stated explicitly rather than shown through behavior or imagery. The direct emotional labeling is a stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

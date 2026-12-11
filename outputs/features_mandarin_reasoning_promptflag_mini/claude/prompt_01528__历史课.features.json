@@ -1,0 +1,96 @@
+{
+  "story_title": "历史课",
+  "prompt_id": 1528,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story includes a quoted message addressed to an unspecified future finder, but the narration itself does not directly address the reader/audience as 'you' outside that embedded text. The framing remains third-person and observational.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story about Venusian historians discussing artifacts from Earth, but it does not require direct address to the reader or audience. A quoted message to a future finder would be a narrative choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains frequent quoted exchanges between the two characters, but these are interwoven with substantial narration, description, and analytical exposition. Dialogue is prominent, yet it does not dominate the text overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt calls for scientists discussing and trying to interpret discoveries, which encourages some dialogue, but it does not specify how much dialogue versus narration the story should contain. The balance is a stylistic choice by the writer."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several clear allusions to external history and culture, especially the explicit mention of 'humanity,' 'Earth,' and the quoted line about being 'a short way of thinking of the universe.' However, these references are not densely layered or dependent on many outside texts, so the allusive texture is present but not dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires discussion of 'the third planet' and a civilization recovered from Earth, which naturally pushes toward references to Earth and humanity. However, the overall density of allusions is not specified by the prompt, so the exact level is not directly determined."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small number of distinct places: the alien laboratory on Venus, the ice-buried excavation site on the third planet (Earth), and the recorded scenes from the human world that appear in the film. These are more than one primary location but not enough to count as many locales or multiple regions.",
+      "prompt_driven": true,
+      "prompt_basis": "让金星历史学家向他的爬行动物同事展示他关于“第三行星”的发现，讨论从被冰层覆盖的地球上回收的神秘文物",
+      "prompt_reasoning": "The prompt clearly establishes at least two settings: Venus, where the historian shows his findings to reptilian colleagues, and Earth, where the artifacts are recovered from ice. It also implies the film scenes of the extinct civilization. This makes a small set of locales prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The narrative is tightly centered on one main discovery arc: the analysis of the frozen human relics and the revelation that the story is a message, not a mystery. There are no substantial secondary plotlines interwoven with this central arc.",
+      "prompt_driven": true,
+      "prompt_basis": "让金星历史学家向他的爬行动物同事展示他关于“第三行星”的发现，讨论从被冰层覆盖的地球上回收的神秘文物。故事应描写这些科学家试图解读一卷古老透明胶片上描绘的奇异双臂双足生物，努力理解它们的外星生理结构和令人费解的活动，并设法重建这个消失文明的真实本质，直到最后出现出乎意料的揭示。",
+      "prompt_reasoning": "The prompt describes one central discovery-and-interpretation arc about mysterious artifacts and a final revelation. It does not ask for any secondary plotlines or subplots, so the lack of subplots follows from the prompt's single focus."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The story ultimately presents its human protagonist and civilization in a sympathetic, affirming light. Despite tragedy and extinction, the final judgment emphasizes dignity, compassion, and the beauty of human existence rather than flaw, moral corruption, or antiheroism.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires an unexpected revelation about the lost civilization, but it does not specify whether the story should ultimately treat the central figures or their civilization positively, negatively, or ambiguously. The affirmative tone is therefore a writerly choice."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly follows a linear archaeological discovery, but it repeatedly shifts to earlier moments inside the recovered film and then to the embedded letter from a much later interpretive present. These are clear temporal jumps, though not highly fragmented or constant, so the disruption is moderately strong rather than extreme.",
+      "prompt_driven": true,
+      "prompt_basis": "讨论从被冰层覆盖的地球上回收的神秘文物。故事应描写这些科学家试图解读一卷古老透明胶片上描绘的奇异双臂双足生物，努力理解它们的外星生理结构和令人费解的活动，并设法重建这个消失文明的真实本质，直到最后出现出乎意料的揭示。",
+      "prompt_reasoning": "The prompt explicitly asks for a story about archaeologists discussing recovered artifacts, interpreting a film, reconstructing a past civilization, and ending with an unexpected revelation. That structure naturally implies movement between present analysis, past recorded scenes, and the final reveal, making temporal discontinuity prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story directly names emotions and emotional states repeatedly, such as 'excited,' 'strong emotions,' 'love,' 'laugh,' 'cry,' and 'sadness/care implied in the farewell note,' rather than relying mainly on implicit bodily cues or purely ambiguous presentation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for scientists trying to interpret the artifacts and understand the lost civilization, but it does not specify how emotions must be conveyed. Explicit emotional labeling is a stylistic choice rather than something required by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

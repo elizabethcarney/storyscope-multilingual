@@ -1,0 +1,96 @@
+{
+  "story_title": "Public Hearing",
+  "prompt_id": 1223,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story meaningfully inhabits many distinct locales, but they are concentrated within one broad region centered on Washington, D.C. and the United States: the Senate hearing room, the White House, Fort Myer, Washington streets, U.S. universities and labs, plus references to New Mexico and other places abroad mainly as offstage extensions of the same crisis. It is not limited to one room, but it also is not fully multi-regional in an equal way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a public hearing before the Senate Interior and Insular Affairs Committee and then the immediate aftermath of the announcement, so it strongly sets up Washington, D.C.-centered locations and nearby federal sites. However, it does not require a specific number of locales or a limited regional scope, so the 'many within one region' value is more a likely writing choice than a direct prompt requirement."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear external references and institutional/cultural markers (e.g., the Senate, Los Alamos, MIT, the White House, the Associated Press, West Germany), but it does not rely heavily on mythic, literary, or brand-specific allusion. The texture is more original and world-building-driven than allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names a few institutional settings and proper nouns such as the Senate committee, William R. Custer, and Senator Haycourt Tiborough, which can lead to some historical/institutional references. But it does not ask for allusions to external texts, myths, brands, or cultural artifacts, so the density of allusion is not directly specified."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience with second-person forms or explicit apostrophes. It remains third-person and observational throughout, even when it reflects on future historians and public reactions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt only asks for a short story about specified events; it does not request direct address to the reader or a metafictional mode. A lack of fourth-wall breaking is therefore not specifically driven by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The narrative is overwhelmingly organized around a single central event: Custer’s Senate hearing and the global consequences of his revelation. There are minor secondary reactions and aftereffects, but no distinct interwoven subplot arcs with their own development and resolution.",
+      "prompt_driven": true,
+      "prompt_basis": "The story explores the immediate aftermath of this shocking announcement, as established powers grapple with the sudden, irreversible shift of ultimate power from states to individuals",
+      "prompt_reasoning": "This is directly prompt-driven because the prompt centers the story on one main event: Custer's hearing and the immediate aftermath of his revelation. It does not ask for separate subplot arcs, so a single dominant plot is the natural required structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The story treats Custer neither as a clear hero nor a simple villain. He is depicted as intellectually serious and possibly necessary, yet also responsible for unleashing enormous danger and suffering. The narrative ultimately balances his apparent liberation of power against the chaos and moral cost, making the stance morally mixed.",
+      "prompt_driven": true,
+      "prompt_basis": "William R. Custer ... reveals a world-changing laser device, explaining its immense power and the global distribution of its schematics. The story explores the immediate aftermath of this shocking announcement, as established powers grapple with the sudden, irreversible shift of ultimate power from states to individuals, forcing humanity into a new era of absolute self-restraint or universal chaos.",
+      "prompt_reasoning": "The prompt explicitly frames Custer as the person who reveals the device and also emphasizes the world-changing, morally fraught consequences of that revelation. That setup invites a mixed or ambivalent treatment rather than a purely heroic or villainous one, so this evaluative stance is strongly tied to the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is predominantly narrated in expansive prose with description, exposition, and reflection. Direct dialogue appears regularly in key scenes, especially the hearing and political meetings, but it occupies a minority of the text rather than creating a balanced or dialogue-driven structure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story about a hearing and aftermath, which makes dialogue likely, especially in the Senate setting. But it does not specify how much of the story should be dialogue versus narration, so the low-dialogue proportion is not directly imposed by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across time: it begins with the hearing day, moves through immediate aftermath, then spans days, weeks, months, years, and even Tiborough’s later retirement and final speech. These shifts are frequent and sometimes abrupt, with major chronological leaps that significantly disrupt straightforward linear flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly asks for the immediate aftermath of the announcement and the broader consequences of that event, which implies some chronological movement beyond the hearing itself. Still, it does not require the extensive time jumps across years or later retirement that the value describes, so the high discontinuity is not directly specified."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly, such as Tiborough feeling irritated, fear, anger, pride, and Custer’s long-banked anger or exhaustion. Emotions are conveyed through explicit labels more than through only action, bodily metaphor, or deliberate ambiguity.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the central crisis and the political/emotional stakes, but it does not prescribe how emotions must be conveyed. Whether the story uses explicit emotion labels is a stylistic choice rather than a direct consequence of the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "验尸室四号",
+  "prompt_id": 1099,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct physical locales: a dusk wetland trail where the snakebite occurs, the emergency department, a cold storage unit, autopsy room four, and finally an ICU. These are all bound to one hospital and its surrounding area, so they form one regional setting rather than multiple regions or worlds. The count exceeds the four locales that 'two_to_four' implies, which rules that option out."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator uses generic second-person 'you' in reflective passages (e.g., 你可以忍受一把刀，如果你知道它离你多远; 你不是坠入黑暗), but these are general statements about experience, not an address to the reader as an audience. No passage breaks the fiction to speak to a reader or listener. The story's frame stays inside Howard's first-person account, so the closer label is 'no direct address' rather than 'direct address present.' Because the response format requires a binary value, I've given 'no'."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial throughout, especially in the autopsy-room exchanges between Paul and Jenny, where short quoted lines alternate with narrative linking. However, long stretches of first-person interior narration (memories of the snakebite, the reflections on fear and helplessness, the ICU coda) carry much of the text. Dialogue is neither rare nor dominant, so the balanced option fits better than the frequent-dialogue or dialogue-dominant options."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story names no external texts, myths, historical events, or brands. Its references are generic: 纪录片 (documentary), 医学院标本馆 (medical school specimen museum), and the familiar image of being 'bound to railway tracks' as a metaphor for helpless dread. These are a few minor cultural touchpoints, not a dense allusive texture, so the score is 2 rather than 1 or 3."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around one main thread: Howard's paralysis, his attempt to signal he is alive, and his rescue. Secondary threads exist, namely Zhenni's growing doubt and her clash with Paul over the snake bite, plus Howard's flashbacks to his childhood, his divorce, and his teaching. These are substantive but subordinate and do not form an ensemble of interwoven arcs, so 'one_or_two_minor_subplots' fits better than 'multiple_interwoven_subplots_or_ensemble_arcs' or 'no_significant_subplots'."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently sympathizes with Howard and validates his inner resolve, his refusal to give up, and his moral worth as a person. It does not portray him as flawed in a way that causes his suffering; the blame falls on the bureaucratic routine and dismissive procedure that nearly kill him. His caution is mentioned only lightly and ironically, not developed as a tragic flaw. The ending affirms his endurance and his humanity, so the stance is affirmative, though his heroism is passive rather than active. 'Subversive_or_antiheroic' and 'critical_tragic_flaw' do not fit, and 'ambivalent_or_morally_mixed' overstates the moral complexity of his character."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are rendered mainly through bodily sensations and figurative comparisons: fear 'poured down like ice water from the top of my head', a heart 'gripped by a hand', hope 'like electricity', despair 'like chewing glass', and a mind 'like a body bound to railway tracks'. Explicit emotion words such as 恐惧, 希望, and 绝望 do appear, but they are usually anchored to physical or metaphorical description. Behavioral cues are limited because the protagonist is paralyzed, so action-only conveyance does not fit. The emotions are not ambiguous or suppressed; they are intensely and openly expressed, just through the body."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story opens in medias res inside the body bag and then backfills the snake bite in a single clear analepsis ('记忆往前一跃'), which disrupts straight chronology. Further short memory jumps occur: childhood, the divorce, and the teacher's career. However, these are motivated by the narrator's consciousness, signposted, and bounded, and the main present-time thread (morgue, discovery of the bite, revival, ICU) proceeds in order. That makes the disruption moderate rather than sharp or fragmented, so 3 fits better than 2 or 4."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

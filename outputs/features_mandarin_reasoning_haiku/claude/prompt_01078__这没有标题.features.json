@@ -1,0 +1,67 @@
+{
+  "story_title": "这没有标题",
+  "prompt_id": 1078,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story contains no actual spoken exchange. Its only quoted material is a few imagined or internal phrases, such as the narrator's unspoken '你好' and '你的头发很好看', the command '动' sent to the legs, and the English term 'losing it'. The narrator explicitly does not speak ('我没有说任何话'). Nearly all of the text is interior reflection, sensory description, and memory, so the story fits 'almost no dialogue, mostly narration' rather than 'dialogue is rare but present'."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is anchored in one night bus, but it meaningfully moves beyond it. The narrator's memory of a childhood overnight trip on a green long-distance bus to a grandmother's home is developed at length, and the story closes on a station platform and the apartment hallway (the 7th-floor door and delayed light). That gives roughly three to four distinct locales. They all sit in one city or region, so the story does not reach multi-regional scope, and the bus remains clearly primary, so it is not 'many within one region.'"
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story almost never alludes to external texts, myths, history, brands, or cultural artifacts. Its only outside reference is the English phrase 'losing it,' which is a lexical aside rather than an allusion. The rest of the imagery (the bus, the sleeping man, the grandmother's house, the green long-distance bus) is local and everyday, and the figurative language is built from the narrator's own perceptions. That makes 'no clear allusions' a better fit than 'one or two minor allusions.'"
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is a first-person interior monologue. Its 'you' (你) forms are generic or hypothetical, as in 'you lean toward the nearest presence' or 'you suddenly discover the container is empty', and never address a reader as a reader. The narrator's imagined speech is directed at the woman on the bus, a character inside the story, not at the audience. Nothing frames the text as a performance or a message to readers. The schema lists 'no direct address', 'yes', and 'direct address present' as options, but the response rules require 'yes' or 'no' for binary features, so 'no' is given, which corresponds to the 'no direct address' option."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. It follows one bus ride from the narrator's stalled legs through the stop, the woman's departure, and the narrator's own stop. The only real temporal departure is one extended flashback to a childhood night bus trip with his parents, introduced by an explicit cue ('我开始想一些很久之前的事'). Other backward movement is brief and reflective, such as the 'losing it' meditation and the 'leaking container' passage, and it returns to the present without disorientation. The fuzzy 'ten or twenty minutes' markers blur duration rather than scrambling order. The narration is not disruptive enough for a 3 or higher."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is a single bus-ride interior monologue with no main external plot. Its secondary strands are the sleeping stranger's encounter (the shoulder contact and the loosening of the narrator's posture), the woman whose hair he watches, and the childhood memory of the family bus trip. These are real secondary threads that tie into the protagonist's arc, but they are minor, episodic, and never grow into fully developed, independently interweaving subplots, so 'no_significant_subplots' understates them and 'multiple_interwoven_subplots' overstates them."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is treated sympathetically and with empathy, but not as a heroic figure. He is passive, paralyzed, and emotionally withdrawn, and the story neither condemns him for this nor celebrates him. His small gestures toward connection, such as letting the stranger sleep and imagining a silent bond with the woman, are tentative and partial, and his return to movement is ambiguous. This mixed evaluative stance fits better than 'affirmative_heroic' (no triumph), 'critical_tragic_flaw' (no clearly identified flaw being punished or judged), or 'subversive_or_antiheroic' (no deliberate inversion of heroic expectations)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are mostly carried through bodily sensation and figurative language rather than named feelings. Legs feel like 'two bags of wet sand' and are unresponsive, the stranger's weight spreads like 'dough rising' or 'a tide,' tears have 'grown tired,' and grief and fatigue are rendered as a loosening screw, dissolving in warm water, and a leaking container. The narrator's inner state shows up in the body: a one-millimeter loosening in the shoulder, the eyes going hot, the legs refusing to move. Explicit labels do appear (e.g., 'almost cried,' 'a kind of unique, barely-panic feeling,' 'comfort'), but they are sparse and secondary. Behavioral-only conveyance is weaker because the story dwells heavily on interior sensation. Ambiguous or suppressed emotion is also not the dominant mode, since the feelings are clearly rendered, just through the body."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

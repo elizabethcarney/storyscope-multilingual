@@ -1,0 +1,96 @@
+{
+  "story_title": "TARQUIN OF CHEAPSIDE",
+  "prompt_id": 2288,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays third-person and no character or narrator speaks directly to the reader or audience as 'you' or otherwise explicitly addresses them.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story but does not ask for direct address to the reader. A no-direct-address narration style is therefore a writerly choice rather than something explicitly specified."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage is mostly self-contained, with only a few mild external references such as Latin marginalia, the Rose tavern, and mention of the stage. These allusions add period texture but do not dominate the prose or rely heavily on outside texts, myths, history, brands, or cultural artifacts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mentions no specific allusions, texts, myths, brands, or cultural references beyond the London/Cheapside setting. Any allusive density in the story is not directly required by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted exchanges between Wessel and Soft Shoes throughout, but narration and description remain dominant and carry much of the scene-setting and analysis.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does require interaction between Soft Shoes and Wessel Caxter, which can naturally produce dialogue, but it does not specify the proportion of dialogue versus narration. The exact balance is a storytelling choice."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly stays in Wessel Caxter’s chamber in Cheapside, but it also meaningfully inhabits the Rose tavern, the surrounding London streets and alleys, and the final route back through the city. These are several distinct locales, though all within one urban region rather than multiple regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "the cluttered Cheapside dwelling of Wessel Caxter",
+      "prompt_reasoning": "The prompt explicitly supplies multiple locations: the Cheapside dwelling, dark London alleys, and the chase setting. That makes a small set of locales likely, though the exact count and whether they are meaningfully distinct remains a story choice."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear within one night, but it repeatedly shifts into detailed embedded recollection of earlier events at the Rose tavern and the chase. These flashbacks are substantial and affect the story’s flow, though they are not constant or highly fragmented enough to merit the highest score.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a mostly linear sequence over one night: a frantic chase, refuge, then dawn. It does not require flashbacks or embedded recollection, so the degree of temporal discontinuity is not directly prompted."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is dominated by one main arc: Soft Shoes’s flight from pursuers and his decision to record the episode. There are only minor secondary threads, such as the mystery of the masked woman and Wessel’s reflective response, but no multiple interwoven subplot network.",
+      "prompt_driven": true,
+      "prompt_basis": "Following the frantic chase through dark London alleys and a narrow escape from two vengeful gallants, Soft Shoes, instead of hiding, demands pen and paper to meticulously write a narrative of the night's events",
+      "prompt_reasoning": "The prompt specifies one main event chain: Soft Shoes flees, seeks refuge, and then writes about the night. It does not call for additional subplots, so having only minor secondary threads is largely a consequence of the prompt's narrow plot frame."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The story neither fully endorses nor condemns Soft Shoes. He is a thief-like, morally compromised figure, yet the narrative also admires his intelligence, artistry, and candor. The ending is reflective rather than judgmental, leaving him as a morally mixed protagonist.",
+      "prompt_driven": true,
+      "prompt_basis": "a pursued man",
+      "prompt_reasoning": "The prompt explicitly frames Soft Shoes as a 'pursued man' and asks for an unsettling blend of 'base human urges and high literary creation,' which encourages a morally mixed or ambivalent treatment of him rather than simple heroism or condemnation."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through physical sensations and figurative descriptions rather than direct labels: e.g., Soft Shoes' fear appears as 'lungs scorching,' 'bowels loosening,' 'sour copper taste,' and Wessel's discomfort is rendered through bodily and metaphorical responses.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions should be represented. Any preference for bodily sensations and metaphor is a stylistic choice by the writer, not a direct requirement of the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

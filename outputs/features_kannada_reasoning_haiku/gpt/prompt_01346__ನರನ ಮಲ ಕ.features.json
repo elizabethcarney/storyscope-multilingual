@@ -1,0 +1,67 @@
+{
+  "story_title": "ನೀರಿನ ಮೇಲೆ ಕೈ",
+  "prompt_id": 1346,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The text is overwhelmingly narration and interior reflection. Direct quoted speech appears only sporadically and in brief fragments, such as \"ಬೆಂಕಿ,\" \"ನೀ ಇದ್ದದ್ದರಿಂದ,\" \"ಬೇಡ,\" and \"ಧನ್ಯವಾದ.\" The narrator is deaf, so most exchanges are rendered as described gestures and lip-reading rather than quoted speech. This makes dialogue rare but clearly present, which rules out the near-absence of option 1 and the frequent dialogue of options 3 to 5."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator refers to readers only through generalizations ('ಜನರು ಇದನ್ನು ಮೌನ ಎನ್ನುತ್ತಿರಬಹುದು', 'ಯಾರಿಗಾದರೂ ಇದು ಹಾಸ್ಯಾಸ್ಪದವೆನಿಸಬಹುದು'), never by addressing an audience as such. The one second-person plural, 'ನೀವು ಅದನ್ನು ಅಳಿಸಲಾರಿರಿ', is an internal thought aimed at the diegetic antagonists (Taylor and his men), not at the reader. The narration stays within the fiction's world."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story stays within one small riverside region, but it moves among several distinct places: the riverbank hut and its surrounding woods and river, the village, Mrs. Crowell's house, the doctor's office (in memory), the cemetery, and the road between them. The hut is the anchor, but the narrative meaningfully inhabits more than two to four locales, all within the same local geography, so it does not reach the multi-regional level."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains only a handful of explicit external references: the American-sounding names (Lanny Grinup, Mrs. Crowell, Tyler Ballenbaugh), the red chalk cross on the door, a priest and 'going to God' euphemisms, and tree species such as hickory, poplar and oak. These are mostly incidental setting details. The texture is driven by sensory description and interior perception rather than by allusion, so the density is low and none of the references shape the passage."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line follows Joe's grief after Lanny's death and his turn toward vengeance. The main secondary thread is Taylor's land-grab pressure, which interweaves with the central plot, but the story gives few other arcs. Mrs. Crowell and the town's shifting attitudes are brief strands rather than full ensemble arcs, so one or two minor subplots fits better than multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narration is intimate and sympathetic toward Joe, presenting his loss and his defense of home and memory with empathy. However, the story ends with him planning a lethal ambush, and it explicitly declines to judge whether this is justice or sin. The stance is neither straightforwardly heroic nor a critique of a tragic flaw, so the moral evaluation is mixed."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. It moves from Jo's birth-world and childhood, through Lani's teaching and the river life, to Lani's illness, death, and Jo's revenge plan. Its few disruptions are mild: a retrospective origin account of how Lani found him ('ಲಾನಿ ನನಗೆ ಕಂಡದ್ದು...'), a brief flash-forward to the mud-and-river memories, and generalized 'ಆ ದಿನಗಳ ಬಳಿಕ' summaries. None of these sharply breaks the chronological flow, so the rating sits at the low-to-moderate end."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Joe is deaf, so the narration renders emotion through bodily and sensory detail: a stone dropping in his stomach, a grief that hardens like rope or bone, shoulders shaking with laughter, and the tightening of a chest. Metaphors carry much of the feeling, such as grief as dried sap or a tool-like hardness, and the house as 'breaths piled together.' Explicit labels appear only occasionally (e.g., 'anger, humor, contempt, memory, fatigue' in one passage), so the dominant mode is embodied sensation and metaphor rather than explicit labeling, behavioral cues alone, or sustained ambiguity."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

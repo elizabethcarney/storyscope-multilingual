@@ -1,0 +1,67 @@
+{
+  "story_title": "验尸室四号",
+  "prompt_id": 1099,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in close third person on Howard and never turns to the reader. The second-person forms that do appear are addressed to characters inside the story: Howard's silent appeal '看我的眼睛，你们——' to the medical staff, Jennifer's words to '科特雷尔先生' at the bedside, and the '你看' attributed to fate in a metaphor. None of these addresses the reader or audience as such, so the feature is 'no direct address' rather than 'yes'."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears in clusters, mainly in sections three, four, seven through eleven, and the closing scenes with Jennifer. Sections one, two, five, six, and twelve are almost entirely interior narration. Even in the dialogue-heavy passages, description and interior commentary frequently interrupt the speech. Overall, perhaps a quarter of the text is quoted speech, so narration clearly dominates. That makes 'rare but present' a better fit than 'balanced mix,' though the dialogue is more than incidental."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves among several distinct physical locales: the county park's eastern trail where the snake bite happens, the hospital (ER, morgue/autopsy room, ICU, ward), and the protagonist's home at the end. Arizona and Mojave references are only anecdotal and never inhabited. Because these places cluster within one county/region, 'many within one region' fits better than 'two to four locales' spread across a wider area, and better than a single primary location, since the park, hospital, and home are all meaningfully inhabited."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has few explicit allusions to external texts, myths, history, brands, or cultural artifacts. Its references are mostly clinical and technical: Guillain-Barré syndrome, Mojave toxin, and the 'teaching-case' anecdote about the Arizona man who wakes in the morgue. Brands and cultural objects appear only in passing (a Coca-Cola can, a vending-machine coffee, a vanilla ice cream). Nothing shapes the passage's structure the way a sustained allusion would, so the density sits at one or two minor references, not several or a dominant allusive texture."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around Howard's single consciousness. Two secondary threads run alongside it: Jennifer's persistence in challenging Kraus, which becomes a secondary arc in its own right, and Carlos's guilt, which is raised and resolved through Howard's conversation with Jennifer. There are no multiple interwoven arcs or ensemble structure, so 'multiple_interwoven_subplots_or_ensemble_arcs' is too strong, and 'no_significant_subplots' ignores Jennifer's arc."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative sympathizes with Howard throughout and frames his struggle to communicate, his will to move his eyelid, and his reflective endurance as admirable. It shows no tragic flaw leading to his downfall and does not satirize or deconstruct him. Its closing affirms his renewed perspective and his forgiveness of Carlos, supporting an admiring stance rather than an ambivalent or antiheroic one."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological within its central scene: the morgue sequence unfolds in linear order from the gurney, to the autopsy setup, to the reflex test, to the revival. Disruptions are moderate rather than constant. The snake-bite memory surfaces as a discrete analepsis in section two and recurs as reflection in sections four and five. Section ten briefly drifts into unrelated past memories (divorce, a childhood bike ride). The epilogue makes clear time skips to the ICU stay and then three weeks later. These jumps are clearly signposted and do not fracture the overall flow, so the score sits at the moderate midpoint rather than the high end."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly rendered through bodily sensation and figurative language rather than labels or action alone. Fear 'tastes metallic' and a hand 'squeezes his heart'; despair rises 'like deep water'; the body is 'an abandoned house' with its circuits cut. Explicit labels such as '恐惧' and '绝望' appear occasionally, but they are secondary to these embodied images. Behavioral cues are sparse because Howard is paralyzed, and the emotions are not suppressed or ambiguous, since the narration states them vividly through sensation."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

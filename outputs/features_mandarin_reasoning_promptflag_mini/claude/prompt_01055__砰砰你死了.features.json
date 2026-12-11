@@ -1,0 +1,96 @@
+{
+  "story_title": "砰砰，你死了",
+  "prompt_id": 1055,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial direct dialogue throughout many scenes, but it is still dominated by narration, description, and reflective exposition. Dialogue is frequent and important, yet not enough to outweigh the extensive narrative passages.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story about Sibyl involving her friends watching old home movies and revisiting relationships, which makes some dialogue likely, but it does not specify the amount of quoted speech. The dialogue-to-narration balance is therefore a stylistic choice rather than a direct requirement."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear external references—e.g., to London, Rhodesia, Salisbury, Finsbury Park, Johannesburg, Paris, and historical colonial settings—but it does not lean heavily on allusion to myths, canonical texts, brands, or culturally dense reference webs. The texture is more historically grounded than allusive.",
+      "prompt_driven": true,
+      "prompt_basis": "英属殖民地时期",
+      "prompt_reasoning": "The prompt explicitly places the story in British colonial and Rhodesian history and names several key referents, so some historical allusion is expected. But the specific level of allusive density is not mandated; the writer could have used many more or fewer references."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is largely retrospective and self-reflexive, but it does not directly address the reader or audience as \"you\" in a direct second-person appeal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or audience. It only asks for a story about Sibyl and her recollections, so a fourth-wall break would be an extra stylistic choice."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story weaves together several secondary arcs alongside the frame narrative: Sibyl's friendship with Desirée, the Sibyl-Barry-Klaudia triangle, the filmed memory sequences, and the reflection on colonial society and memory. These are substantial and interdependent rather than minor.",
+      "prompt_driven": true,
+      "prompt_basis": "在这个过程中，她回想起自己那些被迫上演的关系，尤其是她和德西蕾以及巴里·韦斯顿之间的关系；后者看似田园诗般完美的婚姻，实则掩藏着深刻的无聊，以及一连串字面意义和隐喻意义上的“枪击风流韵事”，迫使西比尔直面自己的身份，以及身边无处不在的虚伪。",
+      "prompt_reasoning": "The prompt explicitly asks for multiple relationship threads: Sibyl's past in the colonial period, her friendship and remembered ties with Desirée and Barry Weston, and the hidden reality behind Barry's marriage. That supports multiple interwoven arcs rather than a single linear plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully affirms nor wholly condemns Sibyl. It recognizes her complicity, emotional distance, and passivity, but also treats her self-awareness and final moment of presence with sympathy. The ending is morally nuanced rather than purely heroic, tragic, or antiheroic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers Sibyl as a character whose identity is forced into view by her memories and the hypocrisy around her, but it does not prescribe whether the narrative should endorse, condemn, or morally complicate her. The ambivalent stance is a writerly interpretation."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: London/Chelsea, Rhodesia/Zimbabwe ranch and Salisbury-area settings, Cape Town/other South African references, and briefly Paris/other travel mentions. These are more than a single locale but not many enough to count as broad multi-regional travel across the whole narrative.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names the main setting frame and historical backdrop: Sibyl watching old family films with friends, reflecting on her life in the British colonial period. It does not specifically require multiple physical locales, though the premise makes several places likely."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters' feelings are often named directly in the narration and dialogue (e.g., 'happy,' 'tired,' 'uncomfortable,' 'nervous,' 'soul-hungry'), rather than being conveyed only through action or purely through bodily metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions should be conveyed. It asks for recollection of relationships, identity, and hypocrisy, but not whether feelings must be explicitly named versus shown through action or metaphor."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative repeatedly shifts between 1978 London, the 1960s Rhodesia years, and multiple embedded recollections triggered by the film screenings. These jumps are frequent and sometimes sharp, though still organized around a framing present, so the structure is strongly non-linear without becoming fully fragmented.",
+      "prompt_driven": true,
+      "prompt_basis": "她和朋友们一起观看旧家庭电影，借此回顾自己在英属殖民地时期的生活。在这个过程中，她回想起自己那些被迫上演的关系",
+      "prompt_reasoning": "The prompt explicitly builds the story around present-day viewing of old family films that trigger recollections of earlier colonial-era life, so a non-linear structure with time shifts is directly invited by the premise."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

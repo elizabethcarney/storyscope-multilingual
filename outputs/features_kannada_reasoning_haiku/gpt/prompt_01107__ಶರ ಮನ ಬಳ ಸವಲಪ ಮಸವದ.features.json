@@ -1,0 +1,67 @@
+{
+  "story_title": "ಶ್ರೀ ಮನ್ ಬಳಿ ಸ್ವಲ್ಪ ಮಾಂಸವಿದೆ",
+  "prompt_id": 1107,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted speech is substantial, including the frame narrator's questions, Uncle Remus's long moral speeches, and short exchanges between Brer Rabbit and Brer Fox. However, a large share of the text is descriptive narration: the setting, the construction of the trap, the stage-by-stage action, and the closing reflection. Dialogue is neither rare nor dominant, so the balanced option fits best rather than the frequent-dialogue or dialogue-dominant options."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is a single self-contained episode: a frame of an uncle telling a Br'er Rabbit tale to a child, with the trap-and-theft sequence as its only storyline. The frame offers no secondary arc, and no subplot runs alongside the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Brer Rabbit's cunning succeeds, and the narration admires his cleverness, but the story does not endorse the theft outright. The uncle frames the act as 'theft or opportunity' depending on whose law applies, and the closing reflection asks whether hunger justifies taking what belongs to another. The stance is evaluative but explicitly unresolved, so it fits neither heroic celebration nor condemnation."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Neither the narrator nor any character addresses the reader or audience as such. The first-person narrator speaks to Uncle Remus, and Uncle Remus speaks to the child ('ಮಗು') and to Brer Fox within his embedded tale. The closing reflections are the narrator's private thoughts, not an appeal to a reader. The story keeps its frame fully internal, so the answer is 'no' (the closest listed option being 'no direct address'), not 'yes' or 'direct address present'."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story moves between a few distinct physical places: the narrator's old house with its back field, kitchen, and steps (the storytelling frame), and the forest, where the tale unfolds at the bamboo path by the boulder and later at a dry riverbank. Several sub-spots are inside the forest, but the story's core locales are essentially two (home and woodland), so the count falls in the two-to-four range rather than a single location or a broader multi-region spread."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story is built around an external text: the Br'er Rabbit and Br'er Fox cycle associated with Uncle Remus, and its named characters, the tar-baby-like trickster plot, and the 'Uncle Remus' frame all come from that tradition. The allusions shape the whole passage rather than appearing as occasional touches. They are mostly limited to names and one folk structure, though, not a dense web of many separate references, so the rating stops short of 5."
+    },
+    "TMP_ORD_010": {
+      "value": 1,
+      "reasoning": "The story moves almost entirely in straight chronological order. The frame (evening on the porch, the narrator listening to Uncle Remus) and the embedded tale both proceed linearly, from the rabbit and fox meeting at the bamboo path, through the trap, to the escape and the moral discussion. The only temporal shifts are mild retrospective framing, such as 'ಅಂದಿನ ನನ್ನ ಪುಟ್ಟ ವಯಸ್ಸಿನಂತೆ' and the closing 'ಆ ರಾತ್ರಿ ಮಲಗುವಾಗ', which do not disrupt the flow. No flashbacks, flash-forwards, or sharp jumps occur, so the lowest value on the scale fits best."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is most often conveyed through bodily sensation and figurative language. Hunger is rendered as a drum beating in the belly (\"ಹೊಟ್ಟೆ ಒಳಗೆ ಡೊಳ್ಳು ಬಾರಿಸ್ತಾ ಇದೆ\"), the narrator's grin is a fire-like shimmer in the eyes (\"ಕಿಚ್ಚಿನಂತೆ ಮಿನುಗುವ ನಗು\"), and the forest's sounds are compared to whispering. Characters' inner states are shown through bodily responses such as sighing, lip-licking, and being startled. Explicit labels such as \"ಬೆಚ್ಚಿಬಿದ್ದು\" and \"ನಗುತ್ತಾ\" appear but are less frequent. Behavior alone is not the dominant mode, since the body-based metaphors carry much of the emotional content, and the emotions are not ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

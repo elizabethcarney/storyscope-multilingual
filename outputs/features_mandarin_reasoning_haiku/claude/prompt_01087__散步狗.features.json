@@ -1,0 +1,67 @@
+{
+  "story_title": "散步狗",
+  "prompt_id": 1087,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in several scenes (Betty in the parking lot, Dorothy's consultation, Betty's second conversation, the cousin's exchange), but these are short, scattered exchanges. Most of the text is interior reflection, expository narration, and descriptions of memory, so dialogue is present but not a balanced or dominant share. Option 3 overstates the dialogue proportion, and option 1 ignores the real exchanges."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person close on Yolanda and never turns to the reader with an apostrophe or second-person address. The only second-person 'you' appears in dialogue between characters (Betty speaking to Yolanda, and Yolanda speaking to the absent Andrew in her incantations). Those are character-to-character or character-to-the-dead, not address to the reader or audience as such, so 'yes' and 'direct address present' do not fit."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct places (Nanjiao town house and street, the town hall office, the supermarket parking lot, the old library, the edge of Nanshan Park, a Montclair workshop, and a flashback to a Baltimore relative's arrival), but almost all of them sit within one region, central New Jersey and Essex County. Because the locales are numerous yet confined to one area, 'many within one region' fits better than 'two to four locales' or 'multi-regional.'"
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized around one dominant line: Yolanda's search for Andrew, her ritual attempts, and her guilt. Secondary threads, such as Betty's watchfulness and grief, the Dorothy Bell consultation, and the historical folklore records, support that line but do not run as independent, interwoven arcs. There is no ensemble structure, so 'one_or_two_minor_subplots' fits better than 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Yolanda's failure to ask Andrew what was wrong is acknowledged as a real lapse, but the narrative does not punish her for it. It follows her from self-blame and evasion to a committed, outward-facing stance ('she now has hands'), and the closing image of her waiting in a visible place affirms that growth. The stance is sympathetic and redemptive rather than critical, tragic, ambivalent, or subversive."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: the Gris-gris (格里格里) folk-magic tradition, Hoodoo-style spiritual practice, real places (Essex County, South Carolina, New Jersey, Montclair, Baltimore), and dated historical records. These appear as scattered touches and do not drive the narrative. The central 'Walking Dog' legend is invented rather than drawn from a real external text, so the allusive texture is present but not dominant, which fits level 3 better than the sparser level 2 or the denser levels 4 and 5."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often renders emotion through bodily sensation and figurative imagery: grief sits in the stomach 'like stones,' Yolanda's voice is 'as fragile as thin ice,' her eyes 'begin to heat,' her knees go numb, cold water runs over her wrist, and her crying is described as a clenched fist slowly opening. Explicit labels do appear ('她恨自己', '惊慌', '愤恨'), but they are less frequent than embodied metaphors. Behavioral cues are present but usually paired with bodily or metaphoric description, and the emotions are not consistently ambiguous or suppressed, since they are openly rendered."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological, marked by day counts (day 3, day 8, day 14, day 17) and numbered sections that move forward. Disruptions are mild: section two backtracks slightly to day three after the opening on day eleven, section five recalls the last conversation with Andrew from the Monday before his disappearance, and section nine and the epilogue skip ahead to after the funeral and into autumn. The 1884, 1932, and 1967 library records are embedded historical documents rather than sharp jumps in the main timeline. These are noticeable but do not seriously fracture the flow, so the rating sits at the low-moderate level rather than 3 or higher."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ಅತ್ಯುತ್ತಮವಾಗಿ ಹೇಗೆ ಸೇವೆ ಸಲ್ಲಿಸಬೇಕು",
+  "prompt_id": 1085,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in clusters: the parlor conversation, the Mrs. Bensons scene, Captain Morse's speech, and James Harrow's exchanges. Most of the text, though, is long narration, free indirect interiority, and reflective passages about Emma's inner life. Dialogue is present throughout but occupies a small share of the whole, so it fits 'rare but present' better than a balanced mix."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct sites, all within the town of Flint: Ellen's upstairs rented room, Mrs. Abel's and Mrs. Wallcott's parlors, the streets, the church, the courthouse steps, the town hall, the recruitment office, and the town's edge. Although the wider war and the Southern states are discussed, the characters never leave Flint, so the story is neither single-locale nor multi-regional."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage repeatedly draws on external texts, history, and cultural artifacts. The novel *Fanny Campbell, the Female Pirate Captain* is a central object whose plot shapes Emma's thinking about disguise and courage. Real historical events are named (the firing on Fort Sumter, Lincoln, the 1812 war), along with national symbols (the flag, the Union's 'undivided' ideal) and the Bible and prayer traditions. These allusions shape the passage's meaning, especially the Fanny Campbell thread, but they do not dominate every paragraph. The text is mostly interior and psychological, so it falls short of the very dense, externally dependent texture of level 5."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never addresses the reader as 'you' or as an audience. The second-person forms appear only in dialogue (Mrs. Benson asking Frank 'ನಿನ್ನ ವಯಸ್ಸೇನಪ್ಪಾ'), in Emma's address to the book ('ನಿನ್ನಂತಲ್ಲ ಇದು'), and in her prayer to God. None of these is a direct address to the reader. The listed option 'no direct address' fits this, and the binary format calls for 'no'."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative moves almost entirely forward in a linear sequence (the spring, the Fort Sumter news, the enrollment day). Its temporal disruptions are brief and sparse: short recollections of leaving home, the mother's absence, Mrs. Bensen's sons, the 1812 veteran's memories, and a passing 'ಬಾಲ್ಯ' reference. None of these sharply displaces the story's chronology, so the jumps are infrequent and mild rather than disorienting, which fits a low-to-moderate rating of 2."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is Emma/Frank's decision to enlist. Secondary threads, such as James Harrow's pressure, the Mrs. Benson visit with her sons, the elderly veteran, and the town's recruitment fervor, are brief, episodic, and serve mainly to sharpen the central decision. They do not form several sustained, interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative repeatedly probes Emma's motives and fear, and it acknowledges the gender-disguise deception. Still, it ultimately frames her as courageous: she refuses to serve below her capacity, her inner oath is presented as admirable, and the closing emphasizes her resolve and dignity. The text does not condemn her, so the stance is affirmative rather than critical or ambivalent."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensations and figurative language. Examples include Emma's breath being steadied before entering homes, her heart pounding, her hands trembling and being examined, the 'chill' of the word 'body', the 'fire' inside her, and the 'clock wheel' metaphor for tightening tension. Explicit emotion labels such as 'fear' (ಭಯ), 'shame' (ಅವಮಾನ), and 'rage' (ರೋಷ) appear only occasionally, mostly in the crowd scenes. Behavioral-only conveyance and consistent ambiguity are less dominant, since the narration often gives direct access to her inner physical and metaphorical states."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

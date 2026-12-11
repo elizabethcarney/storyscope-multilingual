@@ -1,0 +1,96 @@
+{
+  "story_title": "The Ice Beneath Us",
+  "prompt_id": 1182,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial direct quoted exchanges between the narrator and Claude across many scenes, but narration, description, reflection, and backstory still occupy a large share of the text. Dialogue is frequent rather than dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires the narrator and Claude to be together in a tense, accusatory situation, which makes dialogue likely, but it does not explicitly require a dialogue-heavy story or any particular dialogue-to-narration ratio. A value of 4 reflects the writer's execution rather than a direct prompt constraint."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear, explicit allusions to outside texts, myths, history, brands, or major cultural artifacts. References such as the Milky Way or ordinary objects and roles are part of scene-building rather than literary or cultural allusion.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not request or supply any external texts, myths, brands, or cultural references that would determine allusion density. The absence of allusions is therefore not directly caused by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator tells the story to an implied audience, but neither the narrator nor any character directly addresses a reader or audience as such with terms like 'reader' or 'you' in a framing sense.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies 'the narrator' but does not instruct the story to address the reader or break the fourth wall. Whether direct address occurs is left to the writer."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of linked physical spaces: the ice-fishing shanty on Bent Iron Lake, the nearby cabin, and the surrounding ice/porch area between them. Other places like town, the parking garage, or the assessor's office are only mentioned in recollection, not inhabited as active settings.",
+      "prompt_driven": true,
+      "prompt_basis": "where the narrator and Claude are ice fishing on Bent Iron Lake, a year after they murdered Jimbo and sank his body into the frozen water. The familiar cabin feels like a suffocating cage as their old camaraderie dissolves into bitter accusations and creeping paranoia. Outside, the incessant cawing and scratching of a black crow at the window",
+      "prompt_reasoning": "The prompt strongly anchors the action to Bent Iron Lake and the familiar cabin, with outside pressure focused at the window and on the ice beneath them. That setup directly limits the story to a small cluster of related locations, matching a two-to-four-locales scope."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The present-day February fishing trip is repeatedly interrupted by substantial jumps to last February's killing, to the six weeks after, to the September closure of the investigation, to November follow-up contact, and to broader earlier periods ('since college,' 'six months ago'). These shifts are frequent and clearly non-linear, though still understandable rather than maximally fragmented.",
+      "prompt_driven": true,
+      "prompt_basis": "a year after they murdered Jimbo and sank his body into the frozen water. Explore how far their shared guilt will push them",
+      "prompt_reasoning": "The prompt explicitly places the present action a year after a murder and asks the story to explore that past crime's consequences, which directly encourages recurring movement between present and past. This makes significant chronological discontinuity prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story mostly conveys emotion through what characters do, avoid doing, and how they physically behave—staring at the heater, rubbing faces, gripping objects, not sleeping, not speaking, almost smiling, sitting apart, crying or nearly crying—rather than primarily naming emotions directly.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies guilt, bitter accusations, paranoia, and a suffocating atmosphere, but it does not require emotions to be conveyed specifically through behavioral cues rather than explicit labels or metaphors. That mode of expression is a stylistic choice by the writer."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the return to the cabin and confrontation with shared guilt over Jimbo's death. Secondary material exists but remains limited: the deputy's renewed interest in the case and the ominous crow/possible haunting function as minor intertwined arcs rather than multiple fully developed subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Outside, the incessant cawing and scratching of a black crow at the window suggests their victim, or something far older, is not yet at rest.",
+      "prompt_reasoning": "The prompt establishes a main plot and also explicitly introduces at least one secondary thread: the black crow at the window suggesting Jimbo or something older is not at rest. That directly supports the presence of one or two minor subplots rather than no subplot at all."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The protagonist is treated as deeply culpable and morally compromised: he helped conceal a killing and admits to a damning hesitation before it happened. The ending offers no vindication, only ongoing guilt and self-recognition, framing him through failure, cowardice, and tragic moral weakness rather than heroism or antiheroic glamour.",
+      "prompt_driven": true,
+      "prompt_basis": "a year after they murdered Jimbo and sank his body into the frozen water. Explore how far their shared guilt will push them, and whether the ice beneath them can truly hold their secrets.",
+      "prompt_reasoning": "The prompt makes the narrator a participant in murder and concealment and frames the story around shared guilt, suspicion, and whether the ice can hold their secrets. That directly pushes the protagonist into a culpable, tragic moral frame rather than a heroic one."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 2
+    }
+  }
+}

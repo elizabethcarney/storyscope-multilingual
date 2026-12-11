@@ -1,0 +1,67 @@
+{
+  "story_title": "鸽先生与鸽太太",
+  "prompt_id": 1120,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct London and English locales: Reginald's Bloomsbury flat, the Chelsea house and its back garden, the Cambridgeshire garden party in flashback, the midday meal, the Euston station platform, and the night train through the countryside. Dover is only a destination and is never inhabited. All of these sit within one country and largely within London, so the story is not two to four locales in a narrow sense, nor multi-regional or international."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and stays inside Reginald's perception. Every instance of 你 ('you') is spoken by one character to another within the fiction, such as Annie to Reginald or the shopkeeper's question. Nothing in the narration turns to a reader or audience as such, and there are no authorial asides or invocations of 'dear reader' or 'listeners'."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in concentrated scenes, mainly the garden exchanges with Anne, the proposal, and the farewell at the door. Long stretches are given over to interior reflection, backstory, and summary (the opening apartment scene, the account of his love, the lunch summarized in indirect form, the train journey). Dialogue is clearly present but makes up a minority of the text, so it fits 'rare but present' better than a balanced mix."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has few explicit allusions to external texts, myths, history, or brands. Its London, Cambridge, Chelsea, Dover, and Euston settings are geographic rather than intertextual. The moon-voyage boat simile and the mention of an unnamed French novel are only faint external touches. Its imagery (the pigeons as an allegory of love and boundaries) is original rather than borrowed, so the texture is not allusive enough for a rating of 3 or higher, though it is slightly more than none."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single line: Reginald's unrequited love, his proposal, and his departure. Secondary elements such as Anne's ailing aunt, the pigeon allegory, and the political gossip serve as atmosphere or symbolism and never develop into independent arcs that interweave with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative admires Reginald's loyalty, tenderness, and final dignity, and ends by framing his love as the only form that no longer intrudes on Anne. It also presents his over-caution, self-judgment, and tendency to hold on as limiting, and Anne explicitly says his devotion would smother her. Neither a purely heroic nor a purely critical verdict fits; the stance holds sympathy and clear-eyed critique together."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main narrative moves forward chronologically from 5 a.m. through the garden meeting, lunch, the 4 p.m. farewell, the station, and the night train. Disruptions are limited and mostly smooth: brief analepses (the tea party where he first met Anne, the ring bought three weeks earlier, past remarks about pigeons) and one extended prolepsis imagining their future lives. These are signaled clearly and do not fracture the linear flow, so the level is low-moderate rather than high."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensations and figurative language rather than through labels or action alone. Reginald's grief is rendered as a hand squeezing his chest, a blow to the heart, a sinking feeling, and a pain from the ring's edge pressing into his skin. Anne's emotions appear through metaphors such as her laugh as a 'glass bead rolling over wooden floors' or a 'wasp in a funeral', and her laughter is interpreted as a 'wing' or a 'door'. Explicit labels such as 'despair' or 'sorrow' appear occasionally, and behavior such as feeding pigeons carries much of the symbolism, but these are secondary. The alternatives fit less well: the characters' feelings are not left ambiguous, since the narration interprets them openly, and behavior alone does not account for the dense bodily and figurative rendering."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "骆驼的背",
+  "prompt_id": 2683,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales, but all within Manhattan: Perry's Park Avenue apartment, a Broadway costume warehouse, the taxi, the Tallyho Club and its back alley, a billiard room, an office, and the adjacent chapel. The count exceeds the two-to-four range of option 2, but the action never leaves New York, so it is not multi-regional (option 4) or multiworld (option 5)."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is abundant, especially in the cab exchange, the club wedding sequence, and the chapel confrontation, where short quoted lines run in rapid succession. However, long narrative passages carry substantial weight: the opening interior reflection, the description of the costume and the club's décor, the cab ride through Manhattan, and the closing meditation. Neither mode dominates, so the balance fits better than 'frequent dialogue with narrative linking', which would suggest narration serving mainly as connective tissue."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit cultural references: Gershwin's 'Rhapsody in Blue' (adapted as a dance version), Bacchus, the Jazz Age setting, the Impressionist painting comparison, the St. Regis hotel, the Canadian governor-general, and the Tallyho club. These recur across the text, but they are ornamental and do not shape the narrative's structure or texture the way a densely allusive passage would. That places it at 'several allusions but not dominant' rather than 'frequent allusions that shape the passage' or 'very dense.'"
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Perry and Betty's relationship. Two secondary threads run alongside it: the marriage paperwork and retired constable Hudson, which drives the climax, and Sam the cab driver, who has his own small arc (he is hired for pay, gives candid counsel, and is paid off). Neither thread is an ensemble of full arcs, and the story's many party guests are background figures. That makes one or two minor subplots a better fit than multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative repeatedly frames Perry's central flaw as his habit of turning sincere feeling into performance and jokes, a retreat that Betty explicitly names and the story confirms. It is not a tragedy, since he ends with a sincere confession and a tentative reconciliation, but the evaluative stance is critical of the flaw rather than admiring of the hero. The story does not endorse him as an affirmative hero, nor does it treat him as ambivalent or antiheroic."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and never turns to the reader (no 'you, dear reader', no commentary on the act of telling). The only candidate is the club emcee's '诸位女士，诸位先生！', but that is an intradiegetic greeting to the party crowd within the story world, not a breach of the fourth wall. Perry's '像个正在向观众致意的喜剧演员' is a simile about his behavior, not an address. The closing reflections address no one but the narrative's own characters and events."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensation and figurative language. Perry's jealousy 'rushes to his head' and his heart 'warms' or is 'stabbed'. Sadness is rendered as the world 'wrapped in thick velvet' and the silence 'like a small restrained sigh'. Characters are described with metaphors such as 'a poisonous flame' and 'a rusty tin sheet trembling in the wind'. Explicit labels appear too ('恼怒', '真怒', '我受伤了'), and behavioral cues such as Betty biting her lip or blinking back tears are common. These are secondary to the sensory and metaphorical rendering, which dominates the emotional texture. Suppression is not the norm, since the characters voice feelings openly late in the story."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is almost entirely chronological, moving from the dusk decision through the costume rental, the cab ride, the masquerade, the mock wedding, the back-room confrontation, and the next-morning plan. Disruptions are minor: the opening line states the outcome before the events unfold, and brief backstory appears in passing (e.g., Peggy's earlier departure, the couple's past quarrels, Perry's sudden recollection of the chapel badge). These are light and never sharply break the forward flow, so the score is low but not the minimum."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

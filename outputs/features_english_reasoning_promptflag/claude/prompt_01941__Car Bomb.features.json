@@ -1,0 +1,96 @@
+{
+  "story_title": "Car Bomb",
+  "prompt_id": 1941,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains one or two minor cultural/place references—Dublin, the Jervis Centre, Capel Street, the Liffey—but they function mainly as local setting details rather than shaping meaning through dense external allusion.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies Dublin and names Alex and Nell, so some place references are prompted, but the assigned value concerns allusion density, and the cited items function as setting details chosen by the writer rather than explicit allusive texture required by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in close third person around Nell and dialogue is only between characters; neither narrator nor characters address a reader or audience directly.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt requires or forbids direct address to the reader or audience. The absence of fourth-wall breaking is a narrative choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits the car park beneath the Jervis Centre and the car itself, with meaningful reference to a recent restaurant on Capel Street and movement back into the city toward home at the end. These are a small number of linked urban locales rather than one single fixed setting or many locations.",
+      "prompt_driven": true,
+      "prompt_basis": "Nell waits in her car for her lover Alex on a cold, rainy Dublin night ... Explore the intense confrontation that erupts between them in the car park ... reaffirms their connection within the confines of the vehicle.",
+      "prompt_reasoning": "The prompt explicitly anchors the story in Nell's car, on a Dublin night, and requires a confrontation and reconciliation 'within the confines of the vehicle,' which strongly constrains the location scope to a very small set of related locales such as the car and its immediate surroundings."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "A large central portion of the story is composed of direct quoted exchanges between Nell and Alex, especially during the confrontation and reconciliation, but there is still substantial narration, scene-setting, and interior reflection, so dialogue is frequent rather than fully dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Because the prompt requires an intense confrontation and a reconciliation between Nell and Alex in a confined scene, it encourages substantial direct exchange, but it does not explicitly determine the dialogue-to-narration ratio. A frequent-dialogue balance is still the writer's execution choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on Nell and Alex's relationship conflict, with only minor secondary threads such as Ciara's birthday dinner and Alex's work/client issue adding context rather than forming fully separate arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a single central relationship arc: waiting, frustration, confrontation, and reconciliation. It does not call for subplots, and the presence of one or two minor secondary threads comes from the writer's elaboration."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Nell sympathetically and validates her emotional needs, but it also presents both partners as flawed, avoidant, and mutually responsible for the distance between them rather than framing the protagonist as purely heroic or fatally culpable.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore Nell's frustration, resentments, Alex's bewilderment, and a passionate reconciliation, which supports complexity in both characters, but it does not explicitly require an ambivalent moral stance toward the protagonist. That evaluative balance is the writer's choice."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear within a single late-evening scene in the car park, with only brief backward references to earlier that night, the week’s messages, and the broader last year/months of relationship drift. These time shifts add context but do not sharply disrupt chronological flow.",
+      "prompt_driven": true,
+      "prompt_basis": "Nell waits in her car for her lover Alex on a cold, rainy Dublin night ... Explore the intense confrontation that erupts between them in the car park ... leading to a raw and passionate reconciliation ... within the confines of the vehicle.",
+      "prompt_reasoning": "The prompt structures the story around a single night's waiting, confrontation, and reconciliation, which directly favors mostly linear chronology with only limited need for time jumps."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed most often through physical sensations and figurative description: Nell presses her forehead to the wheel, feels cold through her boots, her throat tightens, her eyes well, and the relationship tension is expressed via images like smeared darkness, fogged windows, and the gap between what is felt and said. While some feelings are named directly, the dominant mode is embodied and metaphorical.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires frustration, simmering resentments, bewilderment, confrontation, and passionate reconciliation, so strong emotion is mandated, but the specific mode of expressing emotion through embodied sensations and metaphors is a stylistic choice not dictated by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

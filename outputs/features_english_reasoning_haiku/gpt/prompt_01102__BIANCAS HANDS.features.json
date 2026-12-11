@@ -1,0 +1,67 @@
+{
+  "story_title": "BIANCA'S HANDS",
+  "prompt_id": 1102,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears only in brief, scattered exchanges: the shop lines, the mother's few instructions, Ran's whispered 'Who are you?', and the mother's longer monologues in the green drawing room and the hidden room. Narration and description make up the great majority of the text. Dialogue is sparse but present throughout, so it fits better than 'almost no dialogue' (option 1), which would suggest near-total absence of speech, and better than the balanced or frequent options."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits two principal locales: the grimy electrical shop in the city, where Ran works, and the Vale estate at the edge of town, which holds several distinct interiors (Bianca's room, the green drawing room, the corridor, and the hidden room of hands). The Carpathians appear only as remote family backstory and are not inhabited. Because the estate's rooms are sub-spaces of one house, the count stays within two to four locales rather than many scattered sites in one region."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is told in close third person, filtered through Ran's perception, and never turns to the reader as 'you' or as an audience. The 'you' forms that do appear are spoken by characters to Ran within the fiction, such as the mother's 'Do you understand me?' and 'Do not romanticize her.' The narration does not acknowledge a reader, so no direct address is present. The instruction for binary features asks for 'yes' or 'no', but the feature's own value list includes 'no direct address', which I used because it is the closest match to the absence of direct address."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit references to external traditions and places: the Carpathians and 'family legend,' a 'saint's relic,' a 'devil's bride,' Christmas, and the 'altar' and 'vows' of religious ritual. It also has folkloric touches like the 'wolf's tooth' and 'drowned man' visions. These recur enough to add cultural texture, but they do not dominate. Most of the imagery is original and the allusions do not structure the narrative, so the passage fits 'several allusions, not dominant' better than 'one or two minor' (too few and too scattered) or 'frequent, shaping' (the story does not rely on external texts for its meaning)."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Ran's entanglement with Bianca's hands and the transference ritual. Secondary threads exist: the mother's backstory and shifting attitude toward Ran, the ledger of earlier hosts, the household's gradual decay, and Ran's brother and shop manager. These are subordinate and do not interweave into multiple substantive arcs, so the story has one or two minor subplots rather than an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "Ran's flaw is his craving to be chosen and worshipped by something beyond him. This leads him to resent Bianca's body, to contemplate severing the hands, and finally to consent to a ritual that kills her and turns him into a vehicle for harm to others. The narrative frames his devotion as a corruption rather than a heroic achievement, though it does not fully condemn him or treat him as a mere villain. The ending, in which he welcomes his own hollowing, presents his fatal desire as the cause of his downfall."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in chronological order, from the first sight of Bianca's hands through the lamp sale, the repeated visits, the move into the house, and the ritual. Time shifts are mostly smooth summary leaps ('They came back a week later', 'He moved into the house in November', 'One night, near Christmas'). The mother's backstory about Bianca's birth and the ledger entries are the only real departures from linear flow, and they are brief and clearly framed. Dreams and anticipations are minor and do not scramble the sequence, so the disruption is low rather than sharp or frequent."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly rendered through bodily sensation and figurative language rather than labels or action alone. Ran's feelings arrive as physical events: 'his throat tighten[s],' 'a tiny shiver passed through him,' 'Ran felt as though a mouth had brushed his skin,' 'his vision burst white,' and 'tears sprang to his eyes.' Metaphor carries much of the affect, as in 'the strike of revelation,' 'terror had become inseparable from grace,' and hands that 'open like mouths.' Explicit labels appear occasionally ('He began to hate the rest of her,' 'Ran felt a chill'), but they are sparse. Behavioral cues matter too, yet the story's dominant mode is the felt body and its metaphors. Ambiguity is not the main mode, since the emotional states are usually clear even when unnamed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "Charles Emile Jacque Poultry Among Trees",
+  "prompt_id": 1800,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by first-person narration, reflection, and description, with only a few brief lines of quoted speech such as “Easy, girl,” “There,” and “All right.” Dialogue is clearly present but occupies a small proportion of the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, narrator role, and themes, but it does not require a low amount of dialogue or mostly narrational presentation. A story built from this prompt could have included much more quoted speech with the hen, father, or others."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and reflective, but it never explicitly addresses a reader or audience as 'you,' 'dear reader,' or similar. Dialogue is directed to the hen, not to the audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt instructs the narrator to address the reader or to avoid doing so. First-person reflection is implied by 'the narrator... reflects,' but absence of direct audience address is still a writer choice rather than a prompt requirement."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits the present-day farm/home setting—yard, drive, washhouse, and nearby domestic spaces—plus a substantial remembered scene in Eglish at the father's house/back step. These are distinct locales, but not many regions or multiple worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "where the narrator, tending to a \"slash-throat\" hen injured by the pointer Sherlock, reflects on a childhood memory of their father in Eglish expertly sewing up a chicken",
+      "prompt_reasoning": "The prompt directly requires at least two meaningful locales: the present scene tending the injured hen and the childhood memory in Eglish. That naturally yields more than a single location, even if the exact number of sublocations is left open."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit cultural and literary allusions—Sherlock Holmes in the dog’s name, Jhangiri Mahal, Ovid, emperors, and broader references to literature and history—but these references enrich the narrator’s self-conception rather than dominate the whole passage.",
+      "prompt_driven": true,
+      "prompt_basis": "who once fancied themselves an Ovid building a Jhangiri Mahal coop... amidst grand literary and historical allusions",
+      "prompt_reasoning": "The prompt explicitly supplies and solicits multiple allusions: Ovid, Jhangiri Mahal, and 'grand literary and historical allusions.' A several-allusion texture therefore follows directly from the prompt, even if the exact density is still somewhat writer-dependent."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names feelings and states directly: Sherlock seems 'shamed or merely baffled,' the narrator was 'horrified' yet fascinated, Sherlock appears 'remorseful,' and the narrator feels 'grateful.' Although action and metaphor also appear, explicit labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for identity shift, dignity, connection, and confrontation with practical reality, but it does not dictate that emotions be conveyed primarily through explicit labels rather than action, metaphor, or suppression."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the rescue and stitching of the injured hen. Interwoven with it are minor secondary arcs: the remembered childhood scene of the father sewing a hen and the small thread involving Sherlock’s attack and remorse. These deepen the main action but do not form a large ensemble or multiple independent subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where the narrator, tending to a \"slash-throat\" hen injured by the pointer Sherlock, reflects on a childhood memory of their father in Eglish expertly sewing up a chicken.",
+      "prompt_reasoning": "The prompt directly builds in a main present-day action and at least one secondary thread: the childhood memory of the father in Eglish. That structure supports one or two minor subplots/secondary arcs rather than no subplot at all."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ends by endorsing the protagonist’s movement from vanity and aestheticism toward practical care, competence, and inherited responsibility. While the protagonist is gently self-critical, the final stance is admiring and affirmative, presenting this change as dignified and morally valuable rather than tragic or morally mixed.",
+      "prompt_driven": true,
+      "prompt_basis": "now confronts a demanding practical reality that blurs the line between man and rooster. Explore the shift in the narrator's identity... finding unexpected dignity and connection in the workaday art of nurturing life",
+      "prompt_reasoning": "The prompt steers the story toward finding 'unexpected dignity and connection' in nurturing life, which strongly encourages a positive ultimate stance toward the protagonist's shift into practical care. That makes an affirmative evaluation largely prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main action proceeds mostly in a continuous present-day sequence, but it is interrupted by clear backward movements: a short reference to the previous evening and an extended childhood memory of the father in Eglish. These shifts are noticeable and structurally important, yet they do not create a highly fragmented or difficult chronology.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where the narrator, tending to a \"slash-throat\" hen injured by the pointer Sherlock, reflects on a childhood memory of their father in Eglish expertly sewing up a chicken.",
+      "prompt_reasoning": "The prompt explicitly requires a present action interwoven with a childhood memory in Eglish, so some chronological disruption is built in. The resulting mid-level discontinuity follows from that mandated flashback structure."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

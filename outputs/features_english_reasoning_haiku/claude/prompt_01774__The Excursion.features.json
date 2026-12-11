@@ -1,0 +1,67 @@
+{
+  "story_title": "The Excursion",
+  "prompt_id": 1774,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in scattered exchanges, such as the ferry remark from her mother, the Paris claim on the beach, the dinner conversation with David, the morning lies, and the kitchen confrontation. These exchanges are typically one to three short lines. Most sections, including the opening, the baths passages, the market memories, and the closing meditation, contain no quoted speech at all. Narration, interiority, and description clearly dominate, so dialogue is present but rare rather than balanced with narration."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story uses generic second person ('You are there and then you are not there', 'you learn to keep stones in a pocket'), but this is aphoristic phrasing rather than address to a reader or audience as such. The second person appears mostly in dialogue (Jenny's mother saying 'You're nine'). The narration never acknowledges a reader, a listener, or the act of reading, so the answer is no. Note that the listed options ('no direct address', 'yes', 'direct address present') do not match the binary yes/no format, so I used the format rule and mapped 'no direct address' to 'no'."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's physical present is anchored on Martha's Vineyard (the ferry, the rental house on Edgartown Road, South Beach, Circuit Avenue). Oaxaca, Mexico, is the second meaningful locale, inhabited through memory and sensory flashback (the market, Consuela, the green-tiled bathroom). The 'baths' function as a third, interior locale that Jenny enters mentally. Paris and the New Mexico/Arizona photograph appear only as Jenny's invented or glimpsed references, not inhabited places. This gives roughly two to three meaningful locales, which fits 2_two_to_four_locales better than a single primary location (Oaxaca is substantively present) or multi-regional/international settings (the story does not move among many real regions)."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several external references: real places (Martha's Vineyard, Edgartown Road, Circuit Avenue, South Beach, Oaxaca, Paris's 7th arrondissement), a cultural artifact (the Eiffel Tower), a cultural practice (copal smoke), and Spanish phrasing (\"Cuidado, mi niña\"). These are more than one or two minor touches. However, they mostly serve as setting and texture rather than dense allusion to myths, literary texts, or history, and the passage does not rely on them to shape its meaning. That places it at 'several allusions but not dominant' rather than frequent or very dense allusive texture."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The story jumps across time constantly and sharply. Within single paragraphs Jenny is 'on the ferry' and 'in the market in Oaxaca' and 'in the baths' at once, and memories of Oaxaca, Consuela, and the baths interrupt nearly every scene. The section breaks split the present-day events into fragments, and the title itself announces 'A Story in Fragments.' The outer present (ferry, beach, dinner, morning) moves forward in a loose sequence, but the disruption is frequent and severe enough to warrant the maximum score."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has a main thread (Jenny's suspicion of David and the mother's relationship with him) and a few secondary strands: the Oaxaca memories with Consuela, the brief episode with the beach children, and the old woman's encounter. These strands add texture and thematic weight, but none develops into a full arc with its own stakes and resolution. Several interwoven ensemble arcs are not present, and the material is not absent altogether, so 'one_or_two_minor_subplots' fits best."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is sympathetic and lyrically affirms Jenny's perception, resilience, and refusal to step back. However, it does not treat her as simply heroic. She deliberately invents lies (the Paris father, the college story, the Spain trip) to manipulate and test David, and she explicitly claims she 'will lie when I need to.' The story frames these lies as tools and as gentle or protective, but it leaves her moral standing unresolved, so the stance is mixed rather than affirmative, critical, or subversive."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily sensation and figurative imagery rather than named feelings. Jenny's state shows up as cold fingers on the rail, red dust in her lungs, a grip on the doorframe, and water pulling at her shins, while her inner life is rendered through extended metaphors such as stones kept in a pocket, the tide between shore and sea, and whitecaps to be counted. Explicit labels appear only rarely (e.g., 'She is not sad about this,' 'dread'). Behavioral cues are present, but they usually arrive wrapped in sensory or metaphorical language. The story's emotional ambiguity is real, but it is expressed through embodied imagery, so that option fits better than suppression."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "Baba Yaga and the Sorcerer's Son",
+  "prompt_id": 1864,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration speaks about Baba Yaga and Johann, and characters speak to each other, but the story never directly addresses the reader or audience as “you” in a direct-apostrophic way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the story content and required events, but it does not ask for direct address to the reader or any fourth-wall breaking. So the absence of direct audience address is not something the prompt itself determines."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the birch wood above ground, Baba Yaga's house, the Underearth beneath the world, and briefly the imagined/mentioned destination of the grandmother's valley. These are more than one locale but not many regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "Baba Yaga, known for her wisdom and wickedness, finds her spinning house on chicken legs stuck in the Underearth, when the clumsy sorcerer's son, Johann, falls through the roof of the world after a magical experiment gone wrong. Explore their unlikely encounter and the bizarre journey they undertake",
+      "prompt_reasoning": "The prompt requires several locations by implication: Baba Yaga's spinning house, the Underearth, and Johann's fall through the roof of the world, which suggests an above-ground starting point as well. That makes a small handful of locales prompt-driven, though the exact count is still a writerly choice."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted speech throughout, especially in the middle sections, but it is still anchored by descriptive narration and action rather than being mostly dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify dialogue level directly, but it does require an \"unlikely encounter\" between two characters and a journey together, which naturally encourages substantial conversation. Still, the exact proportion of dialogue versus narration is not explicitly mandated."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and mythic in its own invented world. It includes one central folkloric reference to Baba Yaga and her chicken-legged house, but it does not rely on a dense network of external texts, historical references, brands, or cultural artifacts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly centers Baba Yaga, a folkloric figure from external tradition, so at least that central allusion is prompt-supplied. However, the low density value is about the story not relying on many outside references, which goes beyond the prompt and reflects the writer's restraint."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one main arc—Baba Yaga getting her house unstuck and Johann returning toward his grandmother's valley—with only a small secondary thread about Johann's failed door spell. There are not multiple fully developed interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore their unlikely encounter and the bizarre journey they undertake",
+      "prompt_reasoning": "The prompt names one main encounter and one main journey, which suggests a single central plotline rather than multiple subplots. The low subplot density is therefore largely a direct consequence of the story shape the prompt asks for."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Baba Yaga is neither purely heroic nor villainous: she is threatening and potentially cannibalistic in the folktale mode, yet she helps Johann and shows wisdom and restraint. The narrative treats her as morally complex rather than simply affirmative or critically flawed.",
+      "prompt_driven": true,
+      "prompt_basis": "Baba Yaga, known for her wisdom and wickedness",
+      "prompt_reasoning": "By identifying Baba Yaga as \"known for her wisdom and wickedness,\" the prompt already frames her as morally mixed rather than purely heroic or villainous. The story's ambivalent stance toward her is therefore strongly prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative mostly proceeds linearly from the house being stuck, to Johann's arrival, to the house's movement, and then back to the surface. There are a few temporal uncertainties and shifts—'three days or three centuries,' 'might have been hours or might have been years,' and references to prior periods—but these are occasional and mostly atmospheric rather than frequent sharp jumps that break chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a bizarre journey in a world where rules blur and reality/dream are questioned, which supports some chronological looseness, but it does not require any specific amount of temporal discontinuity. The exact degree of time jumps is a creative choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ feelings are mostly shown through actions, gestures, tone, and physical description (e.g., Baba Yaga’s looks, pauses, and movements; Johann’s reactions), rather than explicit emotion labels or metaphor-heavy emotional narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions should be rendered, only the characters and events. Whether feelings are shown through action, description, or explicit labels is up to the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

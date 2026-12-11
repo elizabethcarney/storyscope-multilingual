@@ -1,0 +1,67 @@
+{
+  "story_title": "《影箱》",
+  "prompt_id": 2098,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is a major component, especially in the confrontation between Saltery and the three guests, with frequent exchanges and long monologues. However, the text also contains extended narrative passages: the atmospheric opening, the description of the room and automata, the flashback to the Egyptian tomb, and the closing reflections on Saltery's mind. Dialogue is not dominant or frequent enough to reach level 4, and it is far from rare or minimal, so the best fit is a balanced mix."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never addresses a reader with 'you' or an explicit narratee. The only 'audience-like' address is Saltri's '诸位' ('ladies and gentlemen') to the three guests, but those are characters inside the diegesis, not the reader or an audience outside the story. The closing lines reflect on the story's meaning in the narrator's voice without turning to the reader. The listed options do not include a plain 'no', so 'no direct address' is the matching value."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The main present-time action unfolds in one Bloomsbury townhouse, with its drawing room and a hidden adjoining chamber behind the bookcase. The second meaningful locale is the Egyptian tomb, which is rendered vividly in the extended flashback. Vienna, Marseille, and Paris are only mentioned as places where Salter pursued the stolen objects, and the Box's interior is a figurative space. Two to four locales fits better than a single location (the flashback is essential) or a multi-regional sweep (the European cities are not inhabited)."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story's allusive texture is frequent and structurally important. Victorian London and Bloomsbury, the Egyptian setting (Abydos, the priest-engineer's tomb, the mummy motif), and the Stoker-esque 'Jewel of Seven Stars' tradition all shape the scene. The Egyptian material is not a passing reference but organizes the plot. Mummy-as-automaton, the tomb-as-machine, the 'Shaddowwes Box' and its Pandora-like opening, and the mirror motif (a phrase from the text, '是镜子') all rely on external cultural frames. The allusions are not dense enough for a 5, since the story builds its own invented mythology and does not depend on a steady stream of named external texts, brands, or historical events. A 3 would understate how much these references shape the passage's atmosphere and plot."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is built around one revenge plot. The 1916-era tomb betrayal is delivered mainly as backstory, not as a parallel storyline. The victims' breakdowns (Clay's confession, Bendeck's pleading, Mingqin's taunt) are brief, sequential beats within the single confrontation scene and do not interweave as independent arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Saltri is sympathetic as a man betrayed and left to die in darkness, and the narrative grants him a moral justification. His cruelty is also shown plainly: he tortures his former companions and the narrator calls the revenge 'morbid, cruel, and precise.' In the closing reflection he asks whether he is victim or executioner, and the story never resolves that question in his favor. This supports a mixed stance rather than an affirmative, critical, or fully antiheroic one."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main present-tense scene (one November night, the three guests, the mechanical mummies, the box) unfolds in mostly linear order. It is interrupted by one extended analepsis, the Egyptian tomb betrayal 'sixteen years ago', which is clearly signposted ('十六年前') and delivered largely through Salter's monologue. Within that account, Salter's sense of how long he was trapped ('三天，或者五天，或者更久') is deliberately unreliable, which adds some temporal disorder. The coda also blurs time ('一小时，一年，还是直到心智……磨成粉末'). These are real disruptions, but they are sharp only occasionally and are otherwise well-marked, so the score sits at the midpoint rather than the high end."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily reactions and figurative description rather than named feelings. Examples include Bendik's face losing blood, Ming's throat moving, cold sweat on the forehead, dry lips, a voice trembling, and fingers tapping on a knee. Figurative passages such as 'a stiffness in Ming's hand' and the 'fine needle lodged in the mind' reinforce this. Behavioral cues are present but usually carry bodily or sensory detail. Explicit emotion labels (e.g., '恐惧', '疲惫') occur only occasionally, and the characters are not consistently ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

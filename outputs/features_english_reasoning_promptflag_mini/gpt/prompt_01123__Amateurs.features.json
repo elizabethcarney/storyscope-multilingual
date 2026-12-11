@@ -1,0 +1,96 @@
+{
+  "story_title": "Amateurs",
+  "prompt_id": 1123,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is almost entirely self-contained, drawing on its own narrative world and imagery. It contains a few ordinary place-name references (Prague, Smíchov, Vinohrady, Žižkov), but no notable allusions to external texts, myths, historical events, brands, or cultural artifacts that shape the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names specific people, roles, and settings, but it does not ask for any particular allusive texture or external references. Any density of allusions would come from the writer's stylistic choices rather than the prompt itself."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to the reader or audience directly; it remains third-person and internally focalized on Huk and Suong without breaking the narrative frame.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a normal short story with an undercover-police premise, but it does not specify breaking the fourth wall or direct address to the reader. A non-addressing narrative voice is therefore not directly prompted."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial narrated exposition and scene-setting, but also frequent direct dialogue in key encounters and confrontations. Dialogue is important, yet it does not dominate the text overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story and supplies several scene ingredients, but it does not require a particular balance of dialogue versus narration. The amount of quoted speech is a storytelling choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly centers on the growhouse on the outskirts of Prague, but it also meaningfully inhabits several other distinct places: the headquarters/safe apartment/command spaces, the Smíchov riverside café and embankment, the interview room after the raid, and Huk’s apartment/mailbox area in Vršovice. These are enough for 2–4 locales, not just one, but not a broad multi-regional range.",
+      "prompt_driven": true,
+      "prompt_basis": "in a Vietnamese marijuana growhouse on the outskirts of Prague\n\nFollowing the meticulously planned police sting operation, a gang of amateur Czech criminals led by Emil storms the decoy warehouse",
+      "prompt_reasoning": "The prompt explicitly fixes at least two major locales: the marijuana growhouse and the decoy warehouse on the outskirts of Prague, and it also implies movement through operational spaces. That makes a small set of distinct physical locations likely, though the exact count beyond those required places is still partly a writing choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story usually reveals emotions through what characters do, say, and physically notice—e.g., glances, gestures, tension, and actions under stress—rather than directly labeling feelings. Although some feelings are named occasionally, the dominant mode is behavioral and embodied expression.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions should be conveyed stylistically. Even though the story must involve romance, betrayal, and violence, whether those are shown through actions and behavior rather than explicit labels is not directly dictated by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one main undercover-operation arc, with a small secondary romance/conflict between Huk and Suong and a smaller operational complication involving Emil's crew. These secondary threads matter, but they all interweave around the central plot rather than forming multiple major independent subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly supplies one main plot arc and one secondary romantic/conflict thread involving Suong, plus the raid confrontation, but it does not explicitly require the overall subplot density. The presence of a romance and a sting operation makes a couple of interwoven threads likely, yet the exact subplot structure is still authorial choice."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully celebrates nor condemns Huk. He is sincere and protective at times, but also manipulative, deceptive, and compromised by his undercover role. The ending treats him with sympathy while preserving moral complexity and mixed judgment.",
+      "prompt_driven": true,
+      "prompt_basis": "forcing Huk to confront the blurring lines between genuine affection and calculated betrayal",
+      "prompt_reasoning": "The prompt asks for Huk to confront 'the blurring lines between genuine affection and calculated betrayal,' which strongly suggests a morally mixed treatment of the protagonist. That ambiguity is part of the required dramatic situation and is reflected in the narrative's evaluative stance."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is mostly linear, but it includes several explicit time shifts and ellipses: 'weeks passed. Then months,' a jump to 'three days before the operation,' then the operation itself, an aftermath 'months afterward,' and a final leap to 'years later.' These shifts are noticeable and disrupt straightforward chronology, though not so frequently or fragmentarily as to make the narrative heavily disordered.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives a single scenario and a sequence of required events, but it does not require flashbacks, time skips, or a disrupted chronology. Any large chronological jumps are a structural choice beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

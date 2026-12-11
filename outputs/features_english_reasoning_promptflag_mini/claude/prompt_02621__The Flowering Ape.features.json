@@ -1,0 +1,96 @@
+{
+  "story_title": "The Flowering Ape",
+  "prompt_id": 2621,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks in first person and occasionally includes quoted dialogue, but never directly addresses the reader or audience as 'you' in a way that functions as direct address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies first-person narration through \"the narrator\" and asks for the narrator's perspective, but it does not require any direct address to the reader. So the lack of fourth-wall breaking is a choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully moves among a small set of distinct places: the Flowering Ape restaurant, the Gray Freighter/adjacency in wherespace, the Chartering School (including its residential wing and Master Elenne's office), and the surrounding Chartering District streets. These are more than one locale but not a large regional or international spread.",
+      "prompt_driven": true,
+      "prompt_basis": "attends a desultory date with Kathy at the Flowering Ape, only to be drawn into a reckless joyride aboard the Gray Freighter with Kathy and his clique of shepherd-bonded students",
+      "prompt_reasoning": "The prompt directly supplies several locales: the Flowering Ape, the Gray Freighter, and the Chartering School, plus a broader setting in wherespace and the Chartering School context. That makes a small set of distinct locations prompt-driven."
+    },
+    "PER_DIA_001": {
+      "value": 5,
+      "reasoning": "The story contains substantial narration, but direct quoted dialogue appears very frequently throughout nearly every section, often carrying key turns in the social and emotional action. The ratio is high enough that dialogue is dominant with only limited narrative linking between exchanges.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue versus narration the story should contain. A dialogue-heavy texture is therefore a stylistic choice, not something the prompt explicitly demands."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes a few explicit external references and culturally loaded terms (e.g., hypnagogia, Palimpsest, Chartering School-style institutional jargon), but these are mostly internal worldbuilding rather than dense allusions to outside texts, myths, history, brands, or recognizable cultural artifacts. The allusive texture is present but minor, not shaping the passage strongly.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes some world-specific terms such as \"Chartering School,\" \"shepherd-bonded,\" and \"wherespace,\" but it does not require external literary or cultural allusions. Any allusive density is not directly prompt-mandated."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on Maren's evening and subsequent self-discovery. There are only a few secondary threads, mainly Kathy's fraught history with Sable and the Gray Freighter excursion, but they all serve the main arc rather than functioning as substantial interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "attends a desultory date with Kathy at the Flowering Ape, only to be drawn into a reckless joyride aboard the Gray Freighter with Kathy and his clique of shepherd-bonded students. Explore the narrator's growing sense of alienation and observation of the group's superficiality, their intersex identity, and the underlying tension that leads to a sudden act of defiance against a toxic friend, ultimately setting the narrator on a path to self-discovery",
+      "prompt_reasoning": "The prompt gives a main plot and a few secondary elements: the date with Kathy, the joyride with the clique, the tension with a toxic friend, and self-discovery. That supports at most one or two minor subplots as a direct consequence of the requested events."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Maren is portrayed positively in her growth and courage, but the narrative remains nuanced rather than wholly celebratory: she breaks school rules, struggles with control, and is still unfinished. The ending endorses her honesty and curiosity without framing her as a simple heroic ideal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for alienation, defiance, and self-discovery, but it does not prescribe a particular moral evaluation of the protagonist. An ambivalent or morally mixed stance is a narrative choice rather than a direct prompt requirement."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters’ emotions are usually conveyed through sensory color, bodily shifts, pressure, warmth, vibration, and metaphoric perception (e.g., Kathy as yellow-green, emotions as weather, tension as music), rather than direct labels or purely external behavior.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the narrator's growing sense of alienation and observation of the group's superficiality, their intersex identity, and the underlying tension that leads to a sudden act of defiance against a toxic friend, ultimately setting the narrator on a path to self-discovery amidst the strange realities of wherespace and telepathic bonds",
+      "prompt_reasoning": "The prompt explicitly asks to \"Explore the narrator's growing sense of alienation\" and includes strange realities of \"wherespace and telepathic bonds,\" which naturally encourage sensory and metaphorical emotional expression. This makes the embodied style strongly prompted."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story mostly moves linearly, but it includes a distinct jump from the evening events to a reflective night scene and then an epilogue the next morning. These shifts are noticeable and disrupt straightforward chronology somewhat, though they are not frequent or highly fragmented, so a moderately high score fits best.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt implies a particular sequence of events within a short story, but it does not require flashbacks, time jumps, or epilogues. Any noticeable chronological discontinuity is therefore not directly dictated by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

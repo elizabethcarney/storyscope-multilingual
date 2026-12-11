@@ -1,0 +1,96 @@
+{
+  "story_title": "The Man Who Knew Dylan",
+  "prompt_id": 2527,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial stretches of descriptive narration and internalized exposition, but also many extended scenes of direct speech, especially between Crosswaithe and Carmie. Dialogue is prominent without overtaking the narrative overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters Crosswaithe and Carmie and requires an encounter, but it does not require any particular dialogue-to-narration ratio. A balanced mix is a writing choice rather than something explicitly determined by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the recurring yellow motel room, the snowy roads/truck journey through the rural area, the Delacroix house (including its living room and cold back room), and briefly the warehouse/second motel. These are several distinct locales, but not enough to count as many-within-one-region.",
+      "prompt_driven": true,
+      "prompt_basis": "Crosswaithe, a detached appliance repo man, awakens in a yellow room before setting out into a bleak, snow-dusted landscape to reclaim a projection TV. Follow his journey to a dilapidated house",
+      "prompt_reasoning": "The prompt directly mandates several distinct locations: Crosswaithe 'awakens in a yellow room,' then travels through 'a bleak, snow-dusted landscape,' and goes 'to a dilapidated house.' That explicit itinerary strongly drives a story with two to four meaningful locales."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions and mental states directly—e.g., fear, exhaustion, relief, grief, suspicion, watchfulness, and sorrow—rather than relying mostly on action alone or sustained ambiguity.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt asks to 'explore Crosswaithe's moral apathy' and says he 'grapples with this macabre situation,' it does not require emotions to be conveyed through explicit labels rather than behavior, metaphor, or suppression. That mode of expression is the author's choice."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The plot mostly unfolds in linear chronological order over a single day, from waking in the motel to the return at night. There are small reflective references to uncertain past time (his years on the job, possible father, habitual yellow rooms), but these are brief and do not sharply disrupt the forward progression.",
+      "prompt_driven": true,
+      "prompt_basis": "awakens in a yellow room before setting out into a bleak, snow-dusted landscape to reclaim a projection TV. Follow his journey to a dilapidated house where he encounters Carmie and discovers a horrifying secret",
+      "prompt_reasoning": "The prompt lays out a sequential journey: awakening in a room, setting out across the landscape, traveling to the house, encountering Carmie, and discovering the secret. That naturally drives a mostly linear chronology with low discontinuity."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never addresses 'the reader' or 'you' as audience; dialogue is only between characters, not aimed at the audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or any metafictional frame. The absence of fourth-wall breaking is therefore not mainly a consequence of the prompt, just a default authorial choice."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes only a small number of explicit cultural/brand references, chiefly 'Mitsubishi Diamond Series,' 'Ford F-250,' 'Lowe's,' and a geographic mention of Columbus. These function as realism/detail rather than a heavily allusive framework, so the texture has one or two minor allusive elements rather than sustained external reference.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for references to outside texts, myths, brands, or cultural artifacts. Any low-density allusions or brand mentions come from the writer's execution, not from explicit prompt requirements."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the retrieval visit and moral encounter at the Delacroix house. Secondary material exists—especially Crosswaithe's emerging awareness of his possibly fabricated past and identity—but it serves as a limited parallel arc rather than a large ensemble or many interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore Crosswaithe's moral apathy and the surreal events that unfold as he grapples with this macabre situation, facing the harsh realities of the forgotten world he inhabits and the echoes of his own fabricated past.",
+      "prompt_reasoning": "The prompt centers a main narrative line—repo journey, arrival at the house, encounter with Carmie, discovery of the father, and Crosswaithe's grappling with the situation. It also explicitly introduces an additional thread involving 'the echoes of his own fabricated past,' which supports one minor secondary arc rather than no subplot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully celebrates nor condemns Crosswaithe. He continues repossessing the TV and remains emotionally detached in important ways, yet he shows compassion, refrains from reporting Carmie, offers practical help, and experiences genuine moral awakening. This mixed ethical framing fits better than purely heroic, tragic-flaw, or antiheroic readings.",
+      "prompt_driven": true,
+      "prompt_basis": "Crosswaithe, a detached appliance repo man... Explore Crosswaithe's moral apathy and the surreal events that unfold as he grapples with this macabre situation",
+      "prompt_reasoning": "The prompt explicitly frames Crosswaithe as 'detached' and morally apathetic, but also asks to explore him as he 'grapples' with the situation and with 'the echoes of his own fabricated past.' That setup pushes toward a morally mixed treatment rather than a clearly heroic or condemnatory one."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

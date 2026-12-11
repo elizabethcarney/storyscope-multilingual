@@ -1,0 +1,67 @@
+{
+  "story_title": "SIDI",
+  "prompt_id": 1948,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person throughout and characters speak to each other, but there is no moment where the narrator or a character directly addresses the reader or audience as 'you'."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated in descriptive prose with only occasional quoted exchanges between Sidi and Jan or other characters. Dialogue is present and meaningful, but it is not frequent enough to balance the narration."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "There are a few explicit external references, mainly to Leipzig, Vienna, Sweden, the Red Cross, and Abyssinia as a historically named place, but the prose is not heavily allusive and does not rely on a dense network of external cultural references."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Although the story mentions several cities and countries (Vienna, Kraków, Zurich, Lyon, Warsaw, Poland, France, Spain), the narrative is structurally centered on one dominant locale: the station at Vlodz. Most pivotal scenes, recurring imagery, and the emotional resolution all return to this single station and its immediate surroundings, making it the primary meaningful location."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is centered on Sidi and Jan's long-separated relationship and return to Vlodz. There are a few secondary threads—Sidi's wartime displacement, her parents' situations, and postwar search efforts—but they support the main arc rather than developing into fully interwoven independent subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately endorses Sidi as resilient, loving, and morally steadfast. It frames her endurance, care work, and eventual return/homecoming as deeply affirmative, with no strong tragic flaw or antiheroic critique."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across large spans of time—summer visits, multi-year gaps, a seven-year separation, wartime years, and then a return after the war. These leaps are frequent and structurally central, with several sharp ellipses that disrupt straightforward chronology."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly, such as Sidi feeling 'something happen in her chest,' being 'very tired,' or Jan's face 'opening' with recognition. Although there are also metaphors and physical cues, the dominant mode is explicit emotional wording and direct statements of feeling."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

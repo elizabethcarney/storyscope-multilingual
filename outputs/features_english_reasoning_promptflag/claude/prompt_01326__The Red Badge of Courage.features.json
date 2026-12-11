@@ -1,0 +1,96 @@
+{
+  "story_title": "The Red Badge of Courage",
+  "prompt_id": 1326,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The passage is mostly descriptive narration about the army, landscape, and the tall soldier's actions, with only a short quoted speech near the end. Dialogue is clearly present but occupies a small proportion of the excerpt.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, character, events, and approximate length, but it does not require a low-dialogue style or mostly narrative/descriptive presentation. That proportion is a writing choice rather than something explicitly dictated by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The excerpt does not directly address the reader or audience with second-person appeals or explicit apostrophe; phrases like 'one could see' are impersonal rather than direct address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not instruct the writer to address the reader or to avoid doing so. Whether the story breaks the fourth wall is not explicitly determined by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains one clear external literary allusion in the heading to Stephen Crane and otherwise relies mainly on original descriptive prose rather than repeated references to myths, history, brands, or other cultural texts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt invokes Civil War material and names Henry Fleming and Jim Conklin, it does not explicitly require a particular density of external allusions. The assigned low-allusion value reflects stylistic execution, not a direct prompt requirement."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The excerpt only establishes the main wartime situation and the soldiers' anticipation of movement. It does not introduce any developed secondary arc or subplot beyond the central military setting.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story following Henry Fleming, a young Union soldier who idealizes battlefield glory but confronts his own overwhelming fear in the chaotic first engagements of the Civil War. Explore his internal torment as he struggles with the shame of flight, witnesses the grim reality of death, including Jim Conklin's demise, and grapples with the conflicting emotions of cowardice and a desperate desire for a \"red badge of courage\" amidst the smoke and din of battle.",
+      "prompt_reasoning": "The prompt asks the story to follow Henry Fleming and explore his fear, shame, witnessing death, and desire for a 'red badge of courage.' That strongly centers a single main arc and does not call for secondary plotlines, so the absence of significant subplots is mainly prompt-driven."
+    },
+    "PLT_MOR_002": {
+      "value": "n/a",
+      "reasoning": "The provided text is only an opening fragment and does not yet establish a central protagonist's full arc or the narrative's ultimate evaluative stance toward that protagonist.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The assigned value is 'n/a' because the excerpt supposedly does not establish the protagonist's full arc. That is about the available text sample, not something caused by the prompt itself."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The excerpt mainly inhabits the army encampment on the hills by the river, but it also meaningfully references nearby physical sublocations such as the brook and the distant opposing hills with campfires. These are several connected locales within the same immediate area, not just one point and not a broad multi-regional span.",
+      "prompt_driven": true,
+      "prompt_basis": "confronts his own overwhelming fear in the chaotic first engagements of the Civil War. Explore his internal torment as he struggles with the shame of flight, witnesses the grim reality of death, including Jim Conklin's demise, and grapples with the conflicting emotions of cowardice and a desperate desire for a \"red badge of courage\" amidst the smoke and din of battle.",
+      "prompt_reasoning": "The prompt places the story in the Civil War's early battles and specifies battlefield experiences, flight, witnessing death, and fighting 'amidst the smoke and din of battle.' This implies movement among a limited set of war-related locations rather than a broad geographic canvas, so a small number of locales is mainly prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 1,
+      "reasoning": "The excerpt proceeds in a mostly continuous present-to-immediate-future sequence, moving from seasonal scene-setting to camp rumor without flashbacks, flashforwards, or major chronology disruption.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story tracking Henry Fleming through specific battlefield experiences, but it does not explicitly require strictly linear chronology or prohibit flashbacks and jumps in time. The very low discontinuity is therefore a narrative choice, not a direct prompt consequence."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The excerpt conveys feeling mainly through what characters do and how they act: the army 'tremble[d] with eagerness,' soldiers watched the roads, and the tall soldier came 'flying back' and spoke 'pompously' with an important air. Emotions are inferred from actions and demeanor rather than sustained direct labeling or interior metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly says to 'Explore his internal torment' and to show 'conflicting emotions,' but it does not specify that emotions must be conveyed through behavioral cues rather than direct labeling or metaphor. The assigned mode of emotional expression is therefore not directly required by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

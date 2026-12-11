@@ -1,0 +1,96 @@
+{
+  "story_title": "花，仁慈，针，锁链",
+  "prompt_id": 2800,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and does not directly speak to the reader or audience with second-person address or explicit apostrophe.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the story should be about Hiron and her mission, but it does not ask for direct reader address or any fourth-wall breaking. A third-person, non-addressing narration is a writerly choice rather than something required by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across multiple distinct worlds/regions: the black wheel station, the world \"茵谷十三,\" a water world with floating islands, and a snowy world, plus the interstitial space between worlds. This is far beyond a single location or a small cluster of locales.",
+      "prompt_driven": true,
+      "prompt_basis": "希龙必须在不同的世界中细致地找到并消灭阿里汗血脉的后裔",
+      "prompt_reasoning": "The prompt requires Hiron to \"在不同的世界中\" carry out her mission, so a multiworld/multiverse scope is directly requested. The exact number and kinds of locales are not specified, but multiple distinct worlds are clearly part of the setup."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story is primarily narrated in descriptive prose, but it includes recurring direct dialogue in several scenes (with the flower, with target characters, and in the tavern). Dialogue is significant yet does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue the story should contain, only its subject, tone, and themes. The balance of dialogue versus narration is therefore a matter of execution, not a direct prompt requirement."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a few minor explicit cultural/textual references, such as Omega (Ω) and a mythic-sounding name/title structure, but it does not rely heavily on external allusions. Its imagery and meaning are built primarily from original worldbuilding rather than dense reference to outside texts or artifacts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes one explicit symbolic reference, Ω, and a mythic naming frame around Hiron and Alihan's flower. But it does not demand a dense network of external allusions, so the low allusion density is not directly supplied by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across distinct worlds and time points, using large discontinuous leaps ('第一个世界', '第七个世界', '第十五个世界') and shifting between mission episodes, memory, and existential reflection. These are frequent and sharp disruptions of linear chronology rather than a mostly straightforward sequence.",
+      "prompt_driven": true,
+      "prompt_basis": "在这个宇宙里，所有可能的过去都汇流向同一个固定的终点，Ω",
+      "prompt_reasoning": "The prompt explicitly situates the story in a universe where \"所有可能的过去都汇流向同一个固定的终点，Ω,\" which encourages nonlinear time, recurrence, and a fixed-endpoint structure. However, the very sharp, repeated jumps across worlds and time are still a structural choice beyond the prompt's basic premise."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story is built from repeated mission episodes across several worlds, each with its own mini-arc around a different target, while also maintaining the larger arc of Hiron’s ongoing duty and relationship to the flower.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a sequence of missions across different worlds as Hiron hunts down descendants of Alihan's bloodline. That naturally supports multiple episode-like arcs, but it does not explicitly require interwoven subplots; the story's subplot structure is therefore only indirectly prompted."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist is portrayed sympathetically as dutiful and reflective, yet she repeatedly commits killings of ordinary people for a larger necessity. The narrative neither fully condemns nor fully celebrates her, instead emphasizing moral tension and sorrowful ambiguity.",
+      "prompt_driven": true,
+      "prompt_basis": "请探索她独特不死之身所背负的沉重重担，以及伴随她这必要暴力而来的静默悲伤；",
+      "prompt_reasoning": "The prompt explicitly frames Hiron's violence as a necessary choice made \"为的是防止那朵花本身被抹除,\" and asks to explore the heavy burden and silent sorrow of that necessary violence. This directly supports an ambivalent moral stance rather than a simple heroic or condemnatory one."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion through physical sensations and figurative language rather than direct labels: e.g., 'something tightened in her throat,' 'a feeling more quiet than sadness,' 'the shock of the body,' 'the void,' and repeated metaphors about silence, rivers, and machinery. Explicit emotion words appear, but they are less dominant than the sensory/metaphoric mode.",
+      "prompt_driven": true,
+      "prompt_basis": "请探索她独特不死之身所背负的沉重重担，以及伴随她这必要暴力而来的静默悲伤",
+      "prompt_reasoning": "The prompt explicitly asks for \"沉重重担\" and \"静默悲伤,\" which strongly encourage emotional expression through bodily burden, silence, and metaphor rather than blunt labels. The embodied, restrained emotional mode is therefore directly supported by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

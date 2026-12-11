@@ -1,0 +1,67 @@
+{
+  "story_title": "ROSE",
+  "prompt_id": 2061,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in several scenes (Jody's phone exchanges, the Butcher confrontation, the Thibodaux call, the porch conversation), but it is a minority of the text. Most of the story is first-person narration, interior reflection, and extended descriptive passages, such as the warehouse, the grounding process, and the Rose connection. Dialogue is therefore present but well short of a balanced mix, which rules out option 3."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains very few explicit allusions to external texts, myths, history, or cultural artifacts. The clearest are the reference to 'Cartesian coordinates' and the brand name Subaru, plus a passing nod to television personalities and a Victorian house. The occult and sacrificial material is invented rather than drawn from identifiable myths or texts, and the folklorist and anthropologist are fictional. This is one or two minor allusions, not a texture that shapes the passage."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around Cass's search and the grounding of Rose's connection. Secondary threads exist: Jody's parallel work with the anthropologist, the journalist, and the DA's office, and Delphine's waiting. These support the main line and are resolved alongside it rather than forming an interwoven ensemble of substantive arcs, so the count is a small number of minor subplots rather than multiple interwoven ones or none."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently validates Cass: her courage, her willingness to endure cost for others, and her skill are rewarded with Rose's survival, the Butcher's arrest, and the restoration of the dog to safety. Her one lapse, entering the warehouse without calling for help, is acknowledged but not framed as a fatal flaw, and she is not morally compromised or undercut. The closing emphasizes her self-sacrifice as worthy rather than tragic or ironic."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator (Cass) speaks about the story and her experience, with some generic 'you' ('more often than you'd think', 'the way you'd remove a splinter') and self-aware asides ('I know how it sounds', 'because this story requires it'). None of these addresses the reader or audience as such. The only directed speech ('You need to let us leave') is addressed to Gerald Mast, a character, not the reader. Although the prompt labels this feature binary, the response is given as one of the listed values because those are the only options provided."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small number of distinct locales, all within one city: the Delancey Street Victorian (home and business), the abandoned river-district warehouse on Crane Street (the central setting), and the emergency animal clinic. The New Orleans anthropologist and other off-page places appear only through phone calls and are not inhabited. Three physical locales fit the two-to-four band. The story is not confined to a single location, and its geography never spreads across regions or worlds, so the 'many within one region' and multi-regional options fit less well."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is almost entirely chronological, moving from the initial call through the search, rescue, grounding, and aftermath in clear sequence. Disruptions are minor: a few prolepses ('his name, I would learn later'; Jody's account 'she told me later'), a brief forward-leaping epilogue covering the arrest and Rose's recovery, and a closing coda. These are signposted and do not disorient the reader, so the score sits at the low-disruption end of the scale rather than the middle."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters' emotions are mostly rendered through bodily sensation and figurative language rather than direct labels. Cass's relief comes as 'knees soft,' fear as 'stomach clench' and 'hair on my arms stand straight,' and dread as 'throat close.' Her depleted state is 'hollowed out, scraped clean,' and the grounding is described as 'cold water through a wound.' Explicit labels appear occasionally ('relief,' 'gratitude'), but they are less common than the embodied and metaphorical rendering. Behavioral cues carry some emotion, but the story leans most on sensation and metaphor."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

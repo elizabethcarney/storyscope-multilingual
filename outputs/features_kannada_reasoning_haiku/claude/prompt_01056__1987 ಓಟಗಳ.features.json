@@ -1,0 +1,67 @@
+{
+  "story_title": "1987, ಓಟಗಳು",
+  "prompt_id": 1056,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close third person focused on Andru and never turns to the reader with 'you' or an explicit reader-address. Characters speak to one another (Davids calls Andru 'son' and 'kiddo', Teresa speaks to Davids), not to an audience. The italicized closing note summarizes the story's three figures in the third person and does not address the reader as such."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears regularly across many sections (the exchanges at the racetrack, the Mustang scene, the car ride, the bus station), often in short lines. Much of the text, however, is Andru's interior commentary and description, so narration does not give way to dialogue. The result is a mix that leans toward narration without being rare dialogue (option 2) or frequent dialogue with light linking (option 4)."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is anchored in the Oklahoma City racetrack, which accounts for most of the narrative. It also meaningfully inhabits the father's Oklahoma home (the opening and the car-washing scene), the mother's home in Texas (the boy's life there and the closing bus ride), and New York only as remembered backstory. That makes roughly three to four distinct locales, not a wide multi-regional sweep, and the New York setting is recalled rather than inhabited."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several named external references: the Ford Mustang, the Tulsa magazines, the New York detergent ad, the 'Mad Mad Morning' and 'Crimson Don' horse names, and the Silver Crest Trail. The phrase 'European-style' kisses is a cultural reference too. These are real and recognizable, but they are scattered across a mostly interior, domestic narrative rather than dominating its texture. That fits 'several allusions but not dominant' better than 'few minor allusions' or 'frequent allusions that shape the passage'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around one central thread: Andru's observation of his father's courtship of Teresa. Secondary threads exist but stay peripheral: the mother's divorce and the Andru-mother arrangement, Teresa's past as a New York model, the Marty Brennan gambling anecdote, and Andru's growing independence. None of these develops into a fully independent arc or an ensemble of interwoven storylines, so the count fits one or two minor subplots rather than multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Andru is the POV protagonist, and the narrative neither celebrates nor condemns him. He shows perceptiveness and a growing self-reliance, as when he buys a candy apple only for himself and quietly refuses to take sides. He also shows a watchful, sometimes manipulative detachment and withholds his feelings. The story presents these traits without moral judgment and treats his growth as complex rather than heroic, tragic, or antiheroic. The father is similarly shown as sympathetic yet self-deceiving, which reinforces the morally mixed stance."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves forward in a largely linear sequence over one race day, bookended by a brief frame. Disruptions are mild and infrequent: a habitual opening that is then anchored to a specific date, short memory digressions (the 3 a.m. bathroom scene, Texas-life recollections, the 1979 New York story, and the mother's earlier remarks), and a brief post-event coda. These are short and clearly signposted, so they do not sharply break chronological flow. A 2 fits better than a 1 because the flashbacks are present, but a 3 or higher would overstate how abruptly the narrative jumps."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is rendered mostly through the child narrator's reading of bodily cues and figurative language. Shoulders rising 'like preparing for a contest,' a hand gripping the steering wheel tightly, and a voice rising a level carry the feeling. Interior states are given as sensations or images: a 'thorn' stuck in the mind, a 'cold' feeling inside, a 'thief's light' in the stomach, a 'crystal' forming from within. Explicit labels appear only occasionally ('ಅದು ಪ್ರೀತಿ ಅಲ್ಲ. ಅದು ಭಯ.', 'ಆಯಾಸ', 'ಆತಂಕ'), so labels are not the main mode. The story does not stay with observable action alone, and it does not keep emotion consistently ambiguous, since the child states his inferences clearly."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

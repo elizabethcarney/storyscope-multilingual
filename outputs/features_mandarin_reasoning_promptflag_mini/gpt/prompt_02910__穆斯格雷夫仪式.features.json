@@ -1,0 +1,96 @@
+{
+  "story_title": "《穆斯格雷夫仪式》",
+  "prompt_id": 2910,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and never directly addresses the reader or audience as 'you' or similar.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt never asks for direct reader address; it only specifies the story content and characters. So whether the narration breaks the fourth wall is a stylistic choice, not something required by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story is mostly narrated in prose, but it includes many substantial quoted exchanges between Brenton and Rachel, especially in key confrontations. Dialogue is frequent and drives several scenes, though it does not dominate the overall text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue the story should contain. It asks for a short story about Brenton, Rachel, and the ritual, but the balance between quoted speech and narration is left to the writer."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit historical and cultural references—e.g., Charles I, the English Civil War/Restoration context, biblical Psalms, Latin, and a named ritual—but these references support the atmosphere rather than dominate the prose, so the allusive density is moderate rather than frequent or overwhelming.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires an old ritual, a manor, and a dark hidden family history, but it does not require historical, biblical, Latin, or other external allusions. Those references are optional embellishments chosen by the writer."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small cluster of connected places within and around Hurstone Manor: the manor house itself, the east wing study, the courtyard/well area, the armory with the hidden cellar, the gardens/orchard, and the swamp. These are several locales, but they all belong to one estate and nearby grounds rather than multiple regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "围绕布伦顿展开；他是赫尔斯通庄园的管家，而他的失踪与古老的穆斯格雷夫仪式有关。瑞秋·霍威尔斯是一名女仆，她曾经爱过布伦顿，却表现出异样的痛苦，并在把一个神秘的亚麻袋扔进沼潭后消失了。",
+      "prompt_reasoning": "The prompt anchors the story in one main estate setting, Hurlstone Manor, plus the swamp and related estate spaces, so a small cluster of locales is directly suggested. The setting scope is therefore largely prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is structurally dominated by one main arc: Brenton's discovery of the hidden crown and Rachel's response leading to his death and the cover-up. There is also a secondary emotional arc involving Brenton and Rachel's relationship, but it serves the central plot rather than forming multiple independent subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "叙事要探究布伦顿秘密追寻这一仪式的动机，以及瑞秋·霍威尔斯绝望举动背后的原因，揭示一个由古老家族习俗所守护的黑暗历史秘密。",
+      "prompt_reasoning": "The prompt specifies the central arc involving Brenton's pursuit of the ritual, Rachel's painful reaction, and the dark family secret. It does not demand additional subplots, so the presence of only one or two minor secondary arcs is a result of how the story was built around the required events."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not fully endorse Brenton or Rachel. Brenton is clearly driven by greed and ambition, but Rachel also commits a grave act by trapping him, with her motives mixed between love, betrayal, fear, and self-preservation. The ending frames both as damaged and culpable rather than purely heroic or purely villainous.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a dark family secret and motivates both Brenton's pursuit and Rachel's desperate act, but it does not specify the moral framing of the protagonist. An ambivalent stance is a narrative choice rather than a direct requirement."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across time: it begins with a general winter-present setting, then moves back to Brunton’s arrival, then further back to the 1651 family origin, then forward through discovery, disappearance, aftermath, and finally a retrospective summary many years later. These shifts are frequent and sharp, clearly disrupting straightforward chronological flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires the story to investigate hidden motives and reveal an ancient secret, but it does not require flashbacks or nonlinear chronology. The multiple time jumps are an authorial structure choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story repeatedly names emotions directly—e.g., jealousy, fear, anger, despair, greed, love, hatred, and anxiety—rather than only implying them through action or sensory metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names emotions in broad terms like Brenton's motive, Rachel's 'desperate' act, and the 'dark' secret, but it does not require explicit emotional labeling throughout the prose. Using direct emotion labels is a stylistic decision, not a prompt constraint."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

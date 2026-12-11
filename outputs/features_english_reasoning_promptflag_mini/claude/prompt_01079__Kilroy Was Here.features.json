@@ -1,0 +1,96 @@
+{
+  "story_title": "Kilroy Was Here",
+  "prompt_id": 1079,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of distinct places: the geriatric VA ward, the common room/hallway areas of the hospital, the east-window view and grounds, and especially the Victorian park/garden. These are more than one location but not a large regional or international range.",
+      "prompt_driven": true,
+      "prompt_basis": "a veteran in the geriatric ward of a V.A. hospital; the forgotten Victorian park",
+      "prompt_reasoning": "The prompt strongly constrains the story to a small cluster of places: the narrator is in 'the geriatric ward of a V.A. hospital,' and the conflict centers on 'the forgotten Victorian park.' It also implies movement within the hospital and toward the park, so a two-to-four locale scope is a direct fit."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and occasionally apostrophizes the darkness or speaks to characters, but it does not directly address the reader or audience as 'you' in a sustained way. The closing line 'Come in' is an invitation to the park within the fictional frame, not a direct address to the audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct reader address. It specifies a story frame and characters, but not fourth-wall breaking, so whether the narrator addresses the audience is a writer choice rather than a requirement."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story includes substantial quoted speech throughout, especially in group scenes and exchanges with Nurse Johnson and the other residents, but it still has extensive narration and reflective exposition. Dialogue is frequent and important, yet narration remains dominant enough that it is not a dialogue-heavy script-like text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify dialogue proportion, but it does require an unnamed narrator, a confrontation, a group of veterans, and a final stand, which naturally encourages substantial spoken exchanges. Still, the exact balance between dialogue and narration is not dictated by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains a few clear external references—e.g., Korea, Chosin Reservoir, Vietnam, the Civil War, the Spanish-American War, World War I, and Victorian moral therapy—but these serve worldbuilding and historical texture rather than dominating the prose. The passage is not densely allusive to named literary or pop-cultural artifacts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly names historical and cultural material that would likely generate some allusive texture: 'Corporal Harvey,' 'the hospital's ghosts,' 'Nurse Johnson,' and especially the historical setting of veterans and the 'forgotten Victorian park.' But the particular density and choice of references such as Korea, Chosin Reservoir, Vietnam, the Civil War, and World War I are not specified, so the exact allusion level is not directly prompted."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The main supernatural threat is interwoven with several substantial secondary arcs: the park’s history and restoration, Harvey’s possession/recovery, the group’s collective response, Drummond’s historical testimony, and the later institutional/public rehabilitation of the garden.",
+      "prompt_driven": true,
+      "prompt_basis": "confronts a creeping \"darkness\" that threatens to snatch the spirits of its residents, starting with Corporal Harvey; The narrator and his fellow aging veterans, including the boisterous Burnside, must leverage their unique connection to the hospital's ghosts and their own grim humor to make a final stand; protect not just their own remaining lives, but the very memory and spirit of history itself, especially as embodied in Nurse Johnson and the forgotten Victorian park",
+      "prompt_reasoning": "The prompt requires a main supernatural threat plus several linked elements: Harvey is singled out, the narrator and 'fellow aging veterans' must act together, the hospital ghosts matter, and Nurse Johnson and the Victorian park are central. That combination naturally calls for ensemble plotting and interwoven secondary arcs rather than a single-thread story."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately frames the protagonist-narrator and the ward residents positively: they act courageously, protect Harvey, preserve memory, and restore the park. The story’s final stance is celebratory and affirming rather than critical or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "must leverage their unique connection to the hospital's ghosts and their own grim humor to make a final stand; The goal is to protect not just their own remaining lives, but the very memory and spirit of history itself",
+      "prompt_reasoning": "The prompt frames the protagonist and the veterans as defenders in a 'final stand' whose goal is to 'protect' lives and memory, which points strongly toward an ultimately affirming heroic stance. The story is meant to cast them positively."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story directly names emotions and feelings repeatedly (e.g., 'afraid,' 'relieved,' 'grief,' 'baffled,' 'glad,' 'kind,' 'peaceful'), rather than relying mainly on purely behavioral cues or only bodily sensations.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for grim humor and a threatening darkness, but it does not specify how emotions should be conveyed. Using explicit emotional labels is a stylistic choice beyond the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly proceeds chronologically, but it includes several substantial jumps into earlier histories (Korea, WWII, Vietnam, the park's past) and returns to the present, creating noticeable disruption without becoming fully fragmented or nonlinear.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt directly invokes history and memory, and specifically mentions the veterans' connection to ghosts and history itself, which makes flashbacks and temporal layering highly likely. However, the amount and sharpness of chronological discontinuity are not explicitly required."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 3
+    }
+  }
+}

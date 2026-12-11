@@ -1,0 +1,67 @@
+{
+  "story_title": "扎诺尔的怒灵",
+  "prompt_id": 1064,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is present throughout, especially in the observer conferences (sections 5, 6, 8) and the encounters with Dorni, Yaliama, and Ruolp. However, the opening sections, the landscape descriptions, the diary excerpts, and the closing coda are heavily narrated. The text is neither dialogue-dominated nor rare, so the balanced option fits best."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is largely self-contained science fiction with an invented world, names, and institutions, so explicit allusions to external texts, myths, history, or brands are sparse. The clearest are the gold-illusion motif in the title, which faintly echoes El Dorado-style gold myths, the kneeling 'as if in prayer' gesture and the 'almost religious' awe, and a passing comparison to a film ('就像电影一样'). These are one or two minor touches rather than a texture that relies on external references, so the value is 2 rather than 1 or 3."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is narrated in close third person and never addresses the reader as 'you' or as an audience. The 'you' forms all belong to characters speaking to one another or to the unseen 'shadows' (e.g., Tomsin's 'I know you're here'). The italicized diary entries and the closing report are documents within the fiction, not direct appeals to a reader. The feature's value list names 'no direct address' and 'direct address present', but the format rules require a binary 'yes' or 'no', so I used 'no', which corresponds to 'no direct address'."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits only a few distinct locales: the crash valley and its streambed and slopes on Zanor (where most scenes occur, including the camp and the 'core point'), the Torvian observation station the observers return to, and Tsimu's home on Earth in the coda. The Zanor valley sub-areas (north slope, east slope, south pass) are parts of one site rather than separate locales, so 'many within one region' overstates the spread, and there is no multi-regional, international, or multiverse scope."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The Tuervia observers carry their own substantive arcs that run alongside Tomsin's. Ariyama's suspicion grows from a note in her record to a diary seizure. Luopu runs a secret parallel experiment, finds a correlation in his sensor data, and is left disturbed at the end. Duerni privately sees a shadow and conceals it. These threads interweave with the main plot and are not minor asides, which rules out the 'one_or_two_minor_subplots' option."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Tomsin is greedy, manipulative toward the observers, and dismissive of the presence he claims to hear, which pulls against him. The narrative also grants him real suffering, a sincere moment with Duerni, and a partial vindication, since the gold and uranium do exist. His mental state is left unresolved: the psychological assessment is hedged, and the final note on his perceptions cannot be verified. He is neither clearly condemned as a tragic failure nor celebrated as a heroic figure, and the closing sections keep the moral judgment open."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, with numbered day headers (Day 3, 5, 9, 14, 20, 27, 34, 38) that anchor each section in sequence. Disruption is limited to a few moments: Yazna's ancient past, shown to Tamsin through visions, is recounted within a present-day scene, and the closing italicized coda leaps years forward to Tamsin's later life, his rejected papers, his planned second trip, and the archive report. These jumps are contained and do not scramble the main timeline, so the level is low but not zero."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly rendered through bodily sensations: Tomsin's heart races, his breathing quickens, he feels dizziness and a 'religious' shock, his eyes turn red, his hands tremble, and he clenches his teeth in anger. Lines like 'the universe frowning' and the 'hands' of the plants add metaphorical embodiment. Explicit labels appear occasionally ('感激', '愤怒', '困惑'), but they are usually paired with physical detail. Pure behavioral action dominates less than bodily feeling, and the ambiguity of the shadows is a plot device rather than the usual way emotions are conveyed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

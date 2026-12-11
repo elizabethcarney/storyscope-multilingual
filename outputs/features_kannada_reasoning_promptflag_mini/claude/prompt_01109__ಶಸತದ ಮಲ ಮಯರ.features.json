@@ -1,0 +1,96 @@
+{
+  "story_title": "ಶಾಸ್ತಾದ ಮೇಲೆ ಮ್ಯೂರ್",
+  "prompt_id": 1109,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story includes frequent direct speech throughout, but it is still heavily interwoven with narration, description, and reflective exposition rather than being mostly dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "True in broad terms: the prompt asks for a 'short story' about Muir and Bixby surviving together in a crisis, and it requires exploring Muir's inner struggle, which naturally supports a mix of narration and dialogue. However, the prompt does not specify the amount of dialogue, so the exact high-but-not-dominant proportion is a writerly choice rather than directly dictated."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration and characters speak about nature, science, and experience, but they do not directly address the reader or audience as 'you' in a second-person, audience-facing way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt never asks for any direct address to the reader; it only specifies the scene, themes, and characters. So the absence of fourth-wall breaking is not a direct result of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of places: the ascent route on Mount Shasta, the summit-side fumarole shelter, the stormy mountain environment, and the base camp. These are more than one but far fewer than many distinct locales, so 'two to four locales' fits best.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly constrains the setting to Mount Shasta's summit in a blizzard and the volcano's fumarole, but it does not specify a broader set of locales like base camp or multiple regions. The exact count of two to four locales is an extrapolation from the core scenario, not a direct prompt requirement."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit references to external texts, figures, and cultural artifacts: John Muir, Charles Lyell, Darwin, Emerson, Thoreau, Agassiz, the Bible, 'On the Origin of Species,' 'Principles of Geology,' and 'Steep Trails.' These allusions are recurrent and help shape the intellectual texture of the story, though they do not completely dominate every paragraph.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly names John Muir and Jerome Bixby and requires a story engaging with scientific observation and transcendent experience, but it does not require the many additional explicit references to Darwin, Lyell, Emerson, Thoreau, the Bible, or specific books. The dense allusive texture is therefore a writer choice beyond the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly, such as 'fear,' 'relief,' 'wonder,' and 'surprise,' and characters often discuss their feelings in explicit terms rather than only implying them through action or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for an exploration of Muir's 'inner struggle' and a 'powerful, disorienting perspective' on humanity's place in nature, which encourages emotional interiority, but it does not specify that emotions must be named explicitly rather than implied. That stylistic choice is not directly prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is dominated by a single main arc: Muir and Bixby’s ascent, storm survival, and Muir’s spiritual/intellectual revelation. There are a couple of secondary threads—brief reflections on Muir’s father, his scientific formation, and his evolving theology—but they function as thematic backstory rather than fully interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires one main situation: Muir and Bixby trapped on Mount Shasta during a severe blizzard and seeking shelter in a fumarole, plus Muir's internal conflict. It does not require secondary subplots, so the presence of one or two minor subplot-like threads is not directly specified."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The story ultimately presents Muir positively: curious, resilient, morally serious, and transformed by the experience into a wiser interpreter of nature. Any flaws or tensions are framed as productive inner struggle, not as condemnation; the ending clearly affirms his outlook and legacy.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on John Muir and frames his experience as an exploration of scientific observation, transcendence, and humanity's place in nature. That makes a positive or admiring treatment of Muir plausible, but the prompt does not explicitly require the narrative to affirm him as heroic, so the evaluative stance is not directly dictated."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly follows a linear overnight ascent, but it repeatedly inserts noticeable temporal shifts: frequent reflections into past childhood, geological deep time, and later years of writing, plus an ending jump to Muir's death and postscript. These jumps disrupt chronology, though they are not constant enough to feel fully fragmented, so a high but not maximal score fits.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story set during a specific mountain episode and asks for Muir's internal struggle, but it does not require the story to jump across childhood, geological deep time, later writing, or death. Those temporal discontinuities are creative additions beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 0,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

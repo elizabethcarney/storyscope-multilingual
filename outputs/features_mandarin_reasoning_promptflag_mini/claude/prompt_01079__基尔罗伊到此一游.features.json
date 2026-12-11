@@ -1,0 +1,96 @@
+{
+  "story_title": "基尔罗伊到此一游",
+  "prompt_id": 1079,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator repeatedly addresses an implied 'you' ('你不必知道', '如果不知道我们是谁，你就无法理解'), which is direct address to the reader/audience rather than purely internal narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a first-person story with an unnamed narrator living in the veterans' hospital geriatric ward, but it does not ask for direct reader address or fourth-wall breaking. The 'you' language is a stylistic choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 5,
+      "reasoning": "The story is dominated by quoted speech, extended direct dialogue, and reported speech within scenes; narration mainly frames and links these conversations rather than carrying the action by itself.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify that the story should be dialogue-heavy; it only sets up characters, conflict, and length. A dialogue-dominant proportion is an authorial choice, not something directly required by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes a few clear external references, mainly to wars, historical eras, and place names like Victoria, Korea, Normandy, and Guadalcanal, but these serve the setting rather than forming a dense allusive network. There are not frequent literary, mythic, branded, or culturally layered references dominating the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names a few concrete elements like the veterans' hospital, the geriatric ward, and the old park, but it does not request a dense network of historical or cultural allusions. Any level of allusiveness is therefore not directly driven by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of connected places: the veterans' hospital geriatric ward, the memorial park/gazebo, the adjacent windowed views of the park, and the hospital-side spaces like the hallway and wheelchair lounge. These are distinct locales, but they all belong to the same immediate setting and region, not multiple regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "一位住在退伍军人医院老年病区的老兵\n\n以及那座被遗忘的维多利亚风格公园",
+      "prompt_reasoning": "The prompt explicitly centers the story in the veterans' hospital old-age ward and the forgotten Victorian-style park, with the hospital and park as the main settings. A small number of connected locales is directly implied by those specified places."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has one clear main arc—the hospital residents confronting the memory-devouring darkness—and a few closely tied secondary threads (Harvey’s chess partner, Williams’s songs, the history of the park and Isabella Graves). These support the central plot but do not branch into many independent subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "他要面对一种悄然逼近的“黑暗”，这种黑暗威胁要夺走住户们的灵魂，首先是珀利瓦尔·哈维下士。\n\n叙述者和他那些同样年迈的战友，包括喧闹不休的伯恩赛德，必须利用他们与医院里的幽灵之间独特的联系，以及他们自己冷峻的幽默感，进行最后的坚守。\n\n他们的目标不仅是保护自己所剩无几的生命，更是守护历史本身的记忆与精神，尤其是由约翰逊护士和那座被遗忘的维多利亚风格公园所体现出来的那一切。",
+      "prompt_reasoning": "The prompt supplies one main conflict and a few supporting elements, such as Percival Harvey, Burnside, Nurse Johnson, the ghosts, and the park. That makes one or two minor subplots a likely direct consequence rather than an independent invention."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately frames the protagonist and the group as morally admirable guardians who use memory, solidarity, and courage to protect others. The tone is celebratory and affirming rather than critical or antiheroic, despite their age and imperfections.",
+      "prompt_driven": true,
+      "prompt_basis": "必须利用他们与医院里的幽灵之间独特的联系，以及他们自己冷峻的幽默感，进行最后的坚守。\n\n他们的目标不仅是保护自己所剩无几的生命，更是守护历史本身的记忆与精神",
+      "prompt_reasoning": "The prompt frames the elderly veterans as defenders who must make a final stand to protect life, memory, and history, which strongly points toward an affirmative heroic stance toward them. The story's moral framing is therefore directly supplied by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ emotions are frequently stated directly with clear labels such as fear, anger, grief, relief, and calm, rather than being left mainly implicit through action or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require that emotions be explicitly labeled; it only asks for a certain kind of story and tone. Using direct emotion labels is a stylistic decision not fixed by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across time: it opens with an extended present-tense retrospective, then inserts multiple past episodes (three weeks ago, thirty years ago, 1950s, 1891, wartime memories) and later moves to aftermath and a brief epilogue. These shifts are frequent and often abrupt, clearly disrupting straightforward chronological flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mentions a present conflict and a few named figures, but it does not require frequent flashbacks or a fragmented chronology. Heavy temporal discontinuity is therefore not directly prompted."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 3
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "Kur-a-Len",
+  "prompt_id": 1096,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial, with several extended exchanges in the crime scene, the widow's interview, the courtyard meeting with the veiled woman, and the final fight. However, much of the text is first-person narration, description, and interior reflection, including long passages on the city, the dust, and Gorel's memories. Dialogue is clearly more than rare, but it does not dominate or reach the frequent exchange of a dialogue-driven text, so a balanced mix fits best."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "Nearly all present-action scenes occur within one vast city, Kur-a-len, but across many distinct districts and sites: the Hall of Thresholds, Fourth Terrace, the House Talorem annex, the Weeping Court, the Avenue of the Hundred Brides, the lower vault market, and the House of Broken Sleep. That is well beyond four locales. Goliris and the desert appear only as memories, so the story does not meaningfully move across regions, ruling out option 4."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage makes no clear allusions to real external texts, myths, history, brands, or cultural artifacts. Its references (the Ossuary Wars, the Seraph Gadashtill, the Processional of Kings, Kur-a-len itself, gods' dust) are all invented and internal to the fictional world, so they build worldbuilding rather than allude outward. Genre conventions like the noir sheriff, the revolver, and the carbine are generic rather than specific citations. The text's density comes from invented-world detail, not from external references, so the lowest value fits."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The fiction proper uses only in-world or generic second person. Gorel's 'You might think that would cure a man' and Enna's 'You think your coat hides the tremor?' are not addresses to a reader as such. The surrounding text, however, speaks directly to the user: it opens with 'I can absolutely write this' and 'Here is Part I,' and closes with 'If you want, I can continue directly with Part II.' That explicit address to the audience is present in the text as given, so 'yes' is chosen over 'no direct address.' The judgment is borderline because the framing is not narration or a character in the strict sense."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The excerpt has one dominant plot (the Talorem murder and the Sluice conspiracy) with a few secondary threads: Gorel's dust addiction, his tense relationship with Deputy Enna, and the Seraph Gadashtill's political pressures. These are substantive enough to count as subplots, but they are mostly seeded rather than developed or braided together. They are not an ensemble of interwoven arcs, so 'multiple_interwoven_subplots_or_ensemble_arcs' overstates them."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Gorel is presented with sympathy and self-awareness, and the narration frames his addiction as a real failing (Enna's warnings, 'the addict's most respectable lie'). Yet he is also competent, brave in the courtyard firefight, and his rationalizations are shown without the narrative condemning him outright. Because the stance is neither a clear celebration nor a judgment built around his flaw, 'critical_tragic_flaw' and 'affirmative_heroic' fit less well than a morally mixed portrait. The story is also an unfinished opening, so the final verdict is still open."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in forward chronological order within a single night and the next dawn. Its temporal disruptions are limited and signposted: a three-year-old dream, the Goliris dust history, and a sighting on the third day in Kur-a-len are brief backstory insertions. The dust-induced memory passage is the most non-linear moment, but it is framed as associative recall and does not disorient the reader's sense of sequence. Frequent, sharp jumps are absent, so the score sits at the low-moderate end of the scale."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Gorel's emotions are mostly conveyed through bodily sensation and figurative description: shaking hands, a pull in the gut, a tongue that feels 'too large for my mouth,' an ache in the jaw, hair rising on the arm, a pulse that steadies, and knuckles whitened on the desk. Metaphors such as 'like dogs at the threshold of a butcher's stall' and 'a sliver under the ribs' add to this. Explicit labels appear occasionally ('the fear I felt,' 'anger rise,' 'shame'), but they are much less frequent than embodied rendering. Behavioral cues are present but usually paired with bodily detail, and the emotions are not consistently suppressed or ambiguous."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

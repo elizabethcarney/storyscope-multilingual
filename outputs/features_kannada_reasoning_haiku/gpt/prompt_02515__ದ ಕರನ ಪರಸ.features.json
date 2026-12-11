@@ -1,0 +1,67 @@
+{
+  "story_title": "ದಿ ಕೈರೀನ್ ಪರ್ಸ್",
+  "prompt_id": 2515,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears regularly in sections 2, 4, 7, and 9, with substantial exchanges between Elias, Yusuf, Safiya, and Beatriz. However, sections 1, 3, 5, 6, 8, 10, 11, and 12 are mostly interior reflection, description, and exposition. Dialogue is clearly present but does not dominate, so a balanced mix fits better than frequent dialogue with narrative linking (4) or rare dialogue (2)."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story repeatedly draws on external references that shape its meaning: the Nile and Aswan's real geography, Roman-era storage caves, Coptic and Nubian cultural figures, the Apocrypha and 'desert diaries,' a Kyrene/Cyrene-style mythic name, Alzheimer's, and the Danube and Berlin. The Kyrene/Qairin thread and the Roman caves carry the plot, so the allusions shape the passage rather than merely decorating it. They are not dense enough to rate 5, since much of the texture is invented and the external references are not stacked into every paragraph."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is anchored in Aswan, which contains several sub-sites (guesthouse, Miriam's room, the quarry, the underground chamber). The narrative also meaningfully uses Frankfurt (childhood memory), a Danube refugee camp (the daughter's death, a flashback), and Berlin (the closing section). The story moves among a handful of distinct places, but it does not range widely across many regions. Brazil, Kenya, and India appear only as passing mentions, so they do not count as inhabited locales. Four or fewer distinct locales fits best."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Within the story itself, neither the first-person narrator (Elias) nor any character addresses the reader or an audience as such. The second-person 'ನೀನು'/'ನೀವು' forms are directed at characters (Beatriz, Yusuf, Safiya), not at a reader. The only apparent direct address, 'ನಿಮಗೆ ಬೇಕಾದರೆ... ಬರೆಯಬಹುದು,' and the opening note about the 25,000-word request, sit outside the fiction as assistant framing rather than narration. The value list offers 'no direct address' and 'direct address present' alongside 'yes' and 'no'; I used 'no' to follow the binary format rule, which corresponds to 'no direct address'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized around a single main thread: Elias's search for his sister Beatrice. Secondary threads exist, including the Keyrin Purse cult, Sophia's and Yusuf's roles, the mother's Alzheimer's fragments, and Elias's guilt over his daughter Lina. These support the main line rather than running as independent, interwoven arcs or an ensemble, so 'one_or_two_minor_subplots' fits better than 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "Elias's rationalism and reliance on measurement function as a flaw. He dismisses the sister's warnings, represses the guilt of his daughter's death behind statistics, and only admits his 'own fault' under the pressure of the encounter. Beatrice notes he 'always understands late.' The narrative critiques his denial and control without fully condemning him, and his self-recognition at the end frames his failing as a tragic one."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters' emotions are mostly conveyed through bodily sensations and figurative language. Elias's hands 'trembled' (ಕಂಪಿಸುತ್ತಿದ್ದವು), his throat 'dried' (ಗಂಟಲು ಒಣಗಿತು), his breath 'caught' (ಉಸಿರು ನಿಂತಿತು), and tears filled Beatrice's eyes. Figurative descriptions carry the rest, such as the air 'seemed tired' and the desert sky 'like a dead god's eyes.' Explicit emotion labels are rare and mostly appear as brief statements like 'rage surged' (ಕ್ರೋಧ ಉಕ್ಕಿತು). Behavioral cues appear too, but they are usually paired with bodily or metaphorical description rather than standing alone."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main Aswan narrative moves forward chronologically, but it is interrupted by several clearly signposted analepses: the Frankfurt childhood and family background in section 1, the childhood telescope memory in section 3, and the mother's dementia. The opening also contrasts two visits to Aswan. The final section jumps six months ahead to Berlin, and the coda returns to memory. These jumps are frequent enough to matter but are mostly smoothed by transitional framing rather than sharply disorienting, so a moderate score fits best."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

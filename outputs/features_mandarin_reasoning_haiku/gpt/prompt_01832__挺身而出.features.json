@@ -1,0 +1,67 @@
+{
+  "story_title": "挺身而出",
+  "prompt_id": 1832,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in a few concentrated exchanges (the tavern confrontation, the conversation with Benton, the shouted lines at the door), but most of the text is narration, description, and interior reflection on Harry's fear, father's teachings, and his past. Dialogue is present throughout but makes up a modest share of the whole. It is not almost absent (option 1), and it does not balance or dominate the narration (options 3-5)."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person close on Harley and never turns to the reader. Second-person 'you' forms (e.g., '你到底是因为良心拔了枪') occur in Harley's free indirect thoughts or in Benton's dialogue, and are aimed at Harley, not at an audience. The one faint metafictional gesture, '故事里那种无所畏惧的枪手' ('the gunfighter of stories'), refers to fictional archetypes and does not address the reader as such. The alternative 'yes' would require the narrator or a character to address the reader or audience directly, which does not happen."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage has almost no explicit allusions to external texts, myths, history, brands, or cultural artifacts. Its imagery is drawn from the story's own world: wind, snow, the farm, and the frontier-style revolvers and rifles. The closest candidate is the father's saying '风大的时候，树会折，草不会', which echoes the familiar proverb/fable motif of the bending reed versus the broken oak. That echo is brief and does not shape the passage, so the density is 'one or two minor allusions' rather than 'several' or 'frequent'."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits only a few distinct places: the town of Grey Spring and its tavern (the inciting killing), the remote mud hut on the plain (where most of the narrative unfolds), and the farmstead, which is present mainly through memory and as the destination of the final return. The southern mining camp and northern mountain road appear only in backstory or as options. This falls within a handful of locales in one frontier region, not a multi-regional or many-site journey."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is driven by a single line of action: Xili's flight, his confrontation with Benton, and the siege at the hut. Backstory about his father, his brother's death, and the apple tree is memory and characterization rather than an independent arc that develops alongside the main plot. No secondary storyline runs in parallel or interweaves with the central conflict, so neither the minor-subplot nor the ensemble option fits."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative endorses Xili's moral awakening. He moves from a lifelong habit of yielding to standing against the Tarbott brothers, and the story frames this as hard-won courage and integrity, with Benton's words affirming that he must act. The text does not frame him as a tragic flaw, a subversive antihero, or morally mixed. It does include ambivalence, since he feels fear, nausea, and guilt after killing, but that complexity serves his heroic growth rather than undermining it."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main timeline runs in clear chronological order, from the afternoon shooting and flight, through the night at the earth hut, to the dawn return. Analepses are present: the afternoon killing of Jack is recalled repeatedly, and childhood memories and the Talbot backstory are inserted. These are signaled smoothly ('那一幕从午后开始', '他父亲常说', '据说'), with no abrupt or disorienting cuts. The narrative flow is therefore only mildly disrupted, which fits a low-to-moderate score rather than a sharp, frequent dislocation."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly rendered through bodily sensations and figurative images rather than labels. Examples include a throat that 'tightens' (嗓子发紧), a stomach that 'knots' (胃骤然绞紧), blood that 'runs cold' (血一下凉了), a stone lodged behind the ribs, hands that tremble, and fear described as 'a cold hand' gripping the nape. Metaphors such as the 'needle' of the old man's words and the 'frozen ground breaking through ice' for Harry's resolve carry the emotional content. Explicit labels such as 恐惧 and 羞耻 do appear, but far less often than these embodied renderings. Behavioral cues are present but are usually paired with bodily description, and the emotions are not consistently suppressed or ambiguous."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

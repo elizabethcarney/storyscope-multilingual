@@ -1,0 +1,96 @@
+{
+  "story_title": "A Watcher by the Dead",
+  "prompt_id": 1104,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration does not address the reader or audience directly; it stays within the story world and only includes character speech between Jarette and others.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for any direct address to the reader, nor does it specify a second-person or audience-facing narration. A story could satisfy the prompt entirely without breaking the fourth wall, so the absence of direct address is not directly caused by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "There are a few minor cultural references and historical markers (e.g., San Francisco’s cable cars, Geary Street, the medical college), but the passage is not built on dense external allusion. These references support atmosphere rather than forming a strongly allusive texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies San Francisco and a macabre wager, but it does not require any explicit allusions to external texts, myths, history, brands, or cultural artifacts. References like local street names or civic details are optional stylistic choices rather than prompt requirements."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is overwhelmingly centered on one main locale: the upstairs room in the Brentwood house on Geary Street. Other places are only briefly referenced (Donnelly's parlor at the beginning, the hallway and exterior fog at the end), but they do not constitute meaningful separate settings over the course of the narrative.",
+      "prompt_driven": true,
+      "prompt_basis": "Jarette, a man locked alone with a supposed corpse in a dimly lit room of an unoccupied San Francisco dwelling",
+      "prompt_reasoning": "The prompt strongly centers the story in one confined place: Jarette is 'locked alone with a supposed corpse in a dimly lit room of an unoccupied San Francisco dwelling.' That directly encourages a single primary location, with any hallway or exterior references remaining secondary."
+    },
+    "PER_DIA_001": {
+      "value": 5,
+      "reasoning": "The story is still heavily narrated, but it contains substantial direct speech in the climactic sections, including extended back-and-forth between Jarette and Dr. Harmon. Because quoted dialogue appears frequently and drives key revelations, the text is closest to dialogue-dominant rather than merely balanced.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue the story should contain. It asks for psychological torment and suspense, which could be told with little or lots of speech, so a dialogue-dominant structure is a choice beyond the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is driven by one main scenario—the overnight wager in the Brentwood house—with a secondary explanatory arc about Dr. Harmon’s experiment and its purpose. There are not multiple large interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "as part of a macabre wager. Explore his steadfast resolution crumbling against the oppressive silence and deepening darkness, where his rational mind battles against primal fear. The story should delve into his escalating psychological torment and the horrifying events that unfold",
+      "prompt_reasoning": "The prompt centers one main situation: Jarette alone with a corpse as part of a wager, with the psychological unraveling and horrifying events unfolding from that premise. It does not ask for multiple subplots or secondary arcs, so a mostly single-arc plot is directly supported."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Jarette is neither fully heroic nor wholly culpable; he is vain and overconfident, but also vulnerable and psychologically tested. The story’s stance toward him is mixed, ending with insight rather than condemnation or celebration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for psychological horror and a questioning of reality, but it does not state how to morally frame Jarette. Whether he is treated as heroic, flawed, mixed, or antiheroic is an interpretive decision not fixed by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story conveys emotion mostly through what characters do, say, and physically experience—flinching, gripping the chair, moving to the door, and speaking in strained tones—rather than by directly labeling emotions or relying mainly on metaphorical bodily sensations.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires the story to focus on 'steadfast resolution crumbling,' 'oppressive silence and deepening darkness,' and 'psychological torment,' but it does not dictate the specific method of emotional presentation. Those feelings could be shown through labels, sensations, or action; behavioral cues are a writerly choice, not a direct prompt requirement."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative moves mostly linearly through the night, but it repeatedly jumps by labeled hours (midnight, second hour, third hour, two in the morning, six o'clock) and includes a brief retrospective jump to the aftermath and longer-term reflection. These shifts are noticeable and recurring, though not so frequent or fragmented as to make the chronology highly discontinuous.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about an overnight confinement and escalating dread, but it does not require time jumps or labeled hour markers. A linear or non-linear chronology would both fit, so the discontinuity level is not directly prompt-specified."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

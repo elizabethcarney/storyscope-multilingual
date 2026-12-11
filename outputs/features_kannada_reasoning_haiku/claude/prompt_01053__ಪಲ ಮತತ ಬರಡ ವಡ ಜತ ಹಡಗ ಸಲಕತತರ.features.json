@@ -1,0 +1,67 @@
+{
+  "story_title": "ಪಾಲ್ ಮತ್ತು ಬ್ರೇಡಿ ವೂಡೂ ಜೊತೆ ಹೂಡೂಗೆ ಸಿಲುಕುತ್ತಾರೆ",
+  "prompt_id": 1053,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Quoted speech runs through nearly every scene, especially the recruitment, training, Merry café, and dorm exchanges, where back-and-forth exchanges carry most of the story. Narration still does substantial work: it sets scenes (the Victorian house, the cemetery, the lake), gives interior states such as Paul's memories of Merry, and links sections. The text is not balanced evenly, since dialogue clearly leads, but the narration is more than minimal exposition, which rules out option 5."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story is saturated with named external references: Thoreau, Emerson and Transcendentalism, Muenster/Mount Olivet-style cemetery and Holt reflex (a Holt case), Fond du Lac cemetery, Lake Michigan and Superior, Mad Men-style naming, Hollywood zombie films, Wisconsin institutions and brands (Mac Daniel's Tube, Ballantine-like drink references such as 'Mac Daniel's', 'Dry cleaning', Ford Explorer), WUSS, Winnebago-like geography, Lake Scranton, Latin liturgical chant, and a Victorian house. However, these allusions are mostly brief name-drops or scene dressing and do not dominate the narrative's shape, which rests on the fictional organization, plot, and character interaction. That places it in the 'several allusions, not dominant' band rather than frequent allusions that shape the passage."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "No narrator or character addresses the reader or audience as such. Dialogue is directed at fellow characters (Carmi, Brady, Paul, Mary), and the closing 'Peoples' Assembly internal record' is an in-world document addressed to the organization's file, not to the reader. The schema is ambiguous here: the format rule asks for 'yes' or 'no', but the value list uses 'no direct address' and 'direct address present'. I chose the listed value that matches the negative case."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several substantive threads alongside the main recruitment-and-training arc: Paul's rekindled romance with Mary, his academic pressure (GPA, finals, lab reports), Brady's developing role and style-driven character, and the ensemble of Carmi, Stringfeld, Mankey, and Trash Walk. These interweave throughout, so the 'one or two minor subplots' option understates them."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Paul is neither framed as a heroic figure nor as a tragic flaw case. He is recruited without consent, accepts the organization's surveillance of his relationships without objection, and repeatedly gives half-truths to Mary, yet he also grows competent, chooses to reconnect with Mary, and the internal file ends on a positive note. The narrative's stance toward him is mixed rather than affirmative or subversive."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct sites: the WUSS campus, the dorm room, Philbert Street 14, the Munster cemetery, the Green Bay neighborhood on Elm Street, the Scranton Lake shore, and the campus cafeteria and library. These sites are all tied to Wisconsin, with the Scranton lake setting as the only point that seems to sit outside it. That makes the story more than the 2-4 locales of option 2, but it never leaves one regional frame, so it does not reach the multi-regional or multiworld options."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are mostly shown through action and gesture: Brady adjusting and matching his scarf, Paul raising his hand or sitting 'like a stone,' Mary's knowing laugh, and Brady dropping his notepad. Explicit labels such as 'ಆತಂಕ' (anxiety), 'ಉತ್ಸಾಹ' (enthusiasm), and 'ಸಂತೋಷ' (happiness) appear only occasionally, and embodied metaphors such as the stomach 'churning' are rare. Emotions are generally legible rather than consistently ambiguous or suppressed, so behavioral cues is the dominant mode."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. Each part moves forward in clear steps (recruitment, the next morning's Muenster lesson, the Green Bay assignment, the December visit, the January epilogue). The disruptions are minor: the opening recalls the Muenster incident from 'two weeks earlier' as brief backstory, and the closing internal record and epilogue step forward without rearranging events. Nothing is told out of order in a way that disorients the reader, so the score sits at the low-disruption end of the scale rather than the middle."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ದಿ ಮಸ್ಗ್ರೇವ್ ರಿಚುವಲ್",
+  "prompt_id": 2910,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story is mostly narration and description, but it includes repeated quoted material: the ritual questions/answers, the diary entry, and Rachel’s letter. Dialogue is present in meaningful chunks, yet it does not dominate the text, so the balance is closest to a mixed narrative-dialogue structure."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit historical and cultural references—Charles I, the English Civil War, the Stuart dynasty, and the London museum—but it does not rely on a dense web of external allusions or literary citations. These references support the plot and atmosphere rather than dominating the prose."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and never speaks to the reader or audience directly; it describes characters and events without addressing 'you' or a listening audience."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story mainly stays within Harlstone Manor and its grounds in Sershe County, but it meaningfully uses several distinct locales within that region: the study, library, kitchen, back garden/old oak tree, the miar (pond), the underground cellar, the village cemetery, and briefly London/Australia as distant endpoints. Since the setting is mostly clustered in one region with several places, this fits 'many within one region' rather than a small number of locales or fully multi-regional travel."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on the missing butler, the ritual, and the hidden crown. There are only a couple of secondary arcs that support it: Rachel's emotional arc and the historical backstory of the Musgrave ritual. They interweave with the main mystery but do not form a large ensemble of independent subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not present Musgrave as purely heroic or purely flawed. He protects the secret and shows restraint, but also conceals the truth and prioritizes family legacy over full justice. The ending leaves moral ambiguity around Rachel, Bruton, and Musgrave rather than delivering a wholly affirmative or strongly critical judgment."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across time: from present investigation to the past history of the manor, then back to the night of the disappearance, then forward to aftermaths months and a year later, and finally back again to the opening atmosphere. These shifts are frequent, explicit, and structurally central, strongly disrupting straightforward chronology."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often conveys emotion through bodily reactions and metaphorical language, such as trembling hands, pale faces, choking breath, tears, and images of pain, shadow, and boiling anger, rather than direct emotion labels or purely action-only description."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

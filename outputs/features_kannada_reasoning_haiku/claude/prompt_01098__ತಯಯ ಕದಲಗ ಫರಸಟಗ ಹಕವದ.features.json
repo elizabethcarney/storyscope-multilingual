@@ -1,0 +1,67 @@
+{
+  "story_title": "ತಾಯಿಯ ಕೂದಲಿಗೆ ಫ್ರಾಸ್ಟಿಂಗ್ ಹಾಕುವುದು",
+  "prompt_id": 1098,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several named external references: Amazon as a retailer, Philips Pharmacy and Craft Store as local businesses, Seattle and New York as places, Mysore as an out-of-place Indian city, the 1980s salon culture, and an American map. These add texture and some cultural grounding, but none is a myth, literary text, or historical event that shapes the passage. The allusions are numerous enough to exceed 'one or two minor' but do not form a dense allusive fabric, so 'several, not dominant' fits best."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The present-tense action stays mostly in Oak Harbor: the car, the parents' house, the kitchen, the backyard, and the airport at the end. Two other places carry real weight beyond mention: Seattle, where Tom and Sam live, and a New York hotel boardroom in a flashback. That makes about three to four meaningful locales. It is not a single location, since Seattle and New York are substantively evoked, and it is not multi-regional, since the story never travels between them on the page."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story uses close third-person narration throughout, and characters address only one another (Tom to his mother, father, Barry Wick, and Sam). No passage speaks to the reader as 'you' or acknowledges a reading audience. The closing italic coda ('ಮ್ಯಾಪ್ ಅದೇ ಗೋಡೆ ಮೇಲೆ ಇದೆ... ಇವೆಲ್ಲ ನಿಜ') is a descriptive summary, not an address to the reader. The feature's listed options are 'no direct address' and 'yes, direct address present', so I used the first. The generic yes/no instruction would map this to 'no'."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Several secondary arcs run alongside Tom's reconciliation with his past: Barry Vick's crisis (third marriage, estranged children, the call for advice), Tom's strained marriage with Sam, and the father's buried confession about wanting another woman decades earlier. These threads interweave with the main arc and each receives some development, so the story goes beyond one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Tom is shown as a guarded, emotionally avoidant man who fled his life and his partner, and the narrative highlights his past coldness ('a machine, no feeling'). It does not present him as an exemplary hero, nor as a figure condemned by a tragic flaw. The ending is measured: his growth is real but partial, and Sam's reply ('Hm.') keeps the outcome open. The stance is sympathetic yet morally mixed."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is common throughout, especially in the phone calls with Barry Vick (chapter five and ten), the kitchen exchanges with Darlene, and the father-son scenes. However, several chapters are largely narration and interior reflection, such as the opening arrival, the flashback to the New York boardroom, and the closing airport passage. Neither dialogue nor narration dominates, so the balanced option fits best rather than the frequent-dialogue option."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, following Tom over a few days in Oak Harbor. Temporal jumps are present but mild and embedded: brief recollections (the 18-month-old visit, the three-month-old text, the NY board meeting three years earlier, the father's 1960s confession) that are signposted and do not fracture the forward progression. Nothing is disorienting, so the score sits at the low-moderate end rather than 1 or higher."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters' inner states are mostly conveyed through gestures and actions: Tom checks and turns over his phone, Darlene touches the cap and her son's shoulder, Bud sets down his mug and raises a hand, and the men share silences while hammering. Explicit emotion labels are rare (a single 'disappointment' and 'pride' mention), and embodied sensations appear only occasionally (a tightened throat). The dominant mode is observable behavior, not labeled or bodily emotion."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

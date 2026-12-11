@@ -1,0 +1,67 @@
+{
+  "story_title": "ರಾಷ್ಟ್ರೀಯ ಚಾಲನೆಯ ವಿಚಿತ್ರತೆಗಳು",
+  "prompt_id": 1089,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is frequent, especially in the driving-lesson exchanges and the confrontation in the car, where short quoted lines alternate rapidly. However, the story also has long stretches of unbroken narration and reflection: the opening description of the streets, the account of the father's habits, the narrator's interior thoughts about independence, and the closing reflections. Neither mode dominates, so a balanced mix fits better than dialogue-heavy or narration-heavy options."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator, a daughter, tells the story in first-person past tense and never speaks to an implied reader or audience. The only second-person 'you' appears inside dialogue, where the father addresses the daughter ('ನೀನು', 'ನಿನಗೆ'). The narration does not turn outward to the reader, so no direct address is present."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story physically moves through many distinct spots, all within the Pittsburgh area: Squirrel Hill streets (Forward Avenue, Beacon, Darlington, Hobart, Forbes/Shady), Murray-area shops and the Office Depot, a grocery parking lot, the tunnel, Parkway East, downtown, and a trip toward Monroeville. Kansas (Wichita, Topeka, Lawrence, Kansas City, Overland Park) is a major imagined or planned destination, but the characters never go there. That rules out a single primary location and a multi-regional or international setting. Because the story roams many local sites within one region rather than staying in just two to four locales, 'many within one region' fits better than '2_two_to_four_locales'."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: real Pittsburgh-area places (Squirrel Hill, Forbes, Parkway East, Monroeville, Oakland), a real retailer (Office Depot), a guidebook title (*Kansas: Open for Opportunity*), and a Kansas cluster (Wichita, Topeka, Overland Park, Lawrence). It also has a rosary and a Jewish bakery as cultural touchstones. None of these is a myth, literary allusion, or history that structures the text, and the story's texture rests mainly on its own interior and domestic detail. So the density is more than 'one or two minor' but well short of 'frequent allusions that shape the passage,' which places it at 3."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main arc follows the driving lessons and the father-daughter power struggle, with the Kansas relocation as its frame. Two secondary threads run alongside it: the father's concealed job loss and the daughter's private, half-formed wish for independence. Both are substantive but subordinate to the central relationship. The story has no ensemble of interwoven arcs, so 'multiple_interwoven_subplots_or_ensemble_arcs' overstates it."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathizes with the narrator, but it does not present her as a heroic figure or a flawed tragic one. She is sharp, sometimes cruel in her sarcasm, and her resentment is shown as partly justified and partly self-serving. The father is also treated ambivalently: controlling and dishonest about his job, yet vulnerable and capable of a late, partial apology. The ending holds both perspectives without a clear verdict, which fits a morally mixed stance better than admiration, condemnation, or subversion."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told in a largely linear sequence, moving through driving lessons, the discovery of the job lie, and the Kansas plans in order. Disruptions are infrequent and mild: a brief flashback to the father's first years in America and his friend's car, a recalled earlier scene (the Kansas guidebook, the office depot visit), and a closing projection into future independence. None of these sharply displace the chronological flow, so the rating is low but not minimal."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily detail and figurative language. The father's posture is described as leaning forward 'ready to grab the steering,' his right foot presses an invisible brake, and his hands go 'still, as if forgetting what to hold.' The narrator feels 'suffocating' under the system, a 'crack opened in the mind,' and a 'secret sprouted like a seedling.' Explicit labels such as 'anger' or 'fear' appear only occasionally, and behavioral cues (silence, turning off the radio, stopping the car) are frequent but usually read through bodily or metaphorical description. Ambiguity is present but not consistent enough to be the dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

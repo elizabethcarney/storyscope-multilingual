@@ -1,0 +1,96 @@
+{
+  "story_title": "Third Day Lights",
+  "prompt_id": 1061,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many direct speech exchanges between Naeve and Israphel, especially in the central and later sections, but it is still surrounded by substantial descriptive narration and interior reflection rather than being primarily dialogue-driven.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a story from Naeve's perspective and implies some dialogue with Israphel, but it does not require a particular dialogue-to-narration ratio. The assigned value depends on the writer's execution rather than a specific prompt instruction."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks extensively in first person and occasionally refers to 'you' in a generalized, rhetorical way, but does not directly address the reader or audience as such.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies perspective and subject matter, but it does not ask for direct address to the reader or forbid it. Any absence of fourth-wall breaking is a stylistic choice beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a small number of explicit external references—e.g., angels, saints, clerics, theology-adjacent language, and a named figure like Israphel—but these operate more as internal fantasy-world or religious register than as dense allusive dependence on outside texts, myths, brands, or history. The prose is driven primarily by original imagery rather than sustained citation or recognizable external allusion.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt includes named figures like Naeve and Israphel and some mythic/cosmic language, but it does not require explicit external allusions to myths, history, brands, or texts. The low allusion density is therefore not directly specified by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of places: the desert wasteland, the castle (especially its halls, crypts, observatory, and root chamber), and briefly the surrounding road/gate area. These are distinct locales, but they remain within one primary region rather than spanning many regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "a sentient castle in a scorched desert",
+      "prompt_reasoning": "True. The prompt explicitly confines the story to a sentient castle in a scorched desert, with the main action centered on that location and its immediate surroundings, which supports a small number of locales."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly leaps across vast time spans and temporal layers: from ancient prehistory of the land, to centuries of the narrator's solitude, to specific past events, to an extended present encounter, and to flash-forward-like shifts in scale and alternate-world sequences. These jumps are frequent, sharp, and often disruptive to linear chronology.",
+      "prompt_driven": true,
+      "prompt_basis": "an ancient, shape-shifting demon living in a sentient castle in a scorched desert",
+      "prompt_reasoning": "True. The prompt explicitly invokes ancient time scale and a cosmic mission, and it also asks the story to explore Naeve's shifting perspectives and the threat to her world, which naturally supports temporal movement across long spans and layered chronology."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ emotions are often named directly—e.g., Naeve states annoyance, curiosity, contempt, wariness, relief, disdain, anger, and respect, and Israphel is explicitly described as tired, embarrassed, grieving, and relieved—rather than conveyed only through actions or bodily sensations.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for Naeve's shifting perspectives from disdain to reluctant understanding, but it does not require that emotions be expressed through explicit labels rather than imagery, behavior, or sensation. That mode of emotional presentation is a stylistic choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is dominated by one main arc: Naeve’s encounter with Israphel and the effort to stop the cosmic breach. There are only a few secondary strands, such as Naeve’s relationship with the castle and the maggots, but they function as supporting worldbuilding rather than full interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "the arrival of a mysterious supplicant named Israphel disrupts her solitary existence. As Israphel presents perplexing tasks and reveals a cosmic mission to retrieve all humanity by consuming other universes, explore Naeve's shifting perspectives—from disdain to a reluctant understanding—as their profound differences in power, purpose, and philosophy converge amidst the glowing maggots and the looming threat to her world",
+      "prompt_reasoning": "True. The prompt gives one clear central arc: the arrival of Israphel, his tasks and mission, and the convergence of their differences amid a looming threat. It does not specify multiple substantive subplots, so a single main plot with only minor secondary strands is strongly prompted."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Naeve as compelling but not purely heroic: she is a demon, morally predatory in origin, yet also protective of her home and willing to help avert catastrophe. The story does not present her in a straightforwardly affirmative or tragic-flawed way; instead it emphasizes complexity, partial cooperation, and mixed ethics.",
+      "prompt_driven": true,
+      "prompt_basis": "an ancient, shape-shifting demon",
+      "prompt_reasoning": "True. The prompt explicitly frames Naeve as an ancient demon with disdain turning to reluctant understanding, and emphasizes profound differences in power, purpose, and philosophy. That setup naturally invites a morally mixed portrayal rather than a purely heroic or purely villainous one."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

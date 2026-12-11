@@ -1,0 +1,96 @@
+{
+  "story_title": "ಆತ್ಮಕ್ಕೆ ಒಳ್ಳೆಯದು",
+  "prompt_id": 3142,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and does not directly speak to the reader or audience with second-person address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the story content and required events, but it does not specify narration style or whether the narrator should address the reader directly. A no-direct-address result could be chosen independently by the writer."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few explicit external references, mainly biblical/Catholic and cultural allusions such as Saint Jude, Gospel-like phrasing, and the 'Judas' / confession framework, but these references are not dense or driving the texture of the whole story. The style is more original atmospheric realism than allusive pastiche.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly suggests Catholic and biblical material by naming a priest, final rites, confession, and forgiveness, which makes some religious allusion likely. However, it does not require explicit allusions to external texts or cultural artifacts beyond those story elements, so the exact low-to-moderate allusion density is not directly dictated."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains frequent direct dialogue throughout key scenes—between Father Ledet and Rene, Victor, Junior, the bishop, and others—but it is still dominated by substantial narration, description, and interior reflection. Dialogue is prominent yet not overwhelming, so the text fits a frequent-with-narrative-linking balance rather than a dialogue-dominated mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story centered on Father Ledeet and includes multiple required interactions and plot events, which can encourage dialogue, but it does not require a particular amount of quoted speech. The frequent-dialogue balance is a stylistic choice beyond the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across time: it starts in general setting, then moves into the past background of the priest and the town, shifts to the triggering evening, then advances through multiple later weeks, months, and finally a year later. These are frequent, marked temporal leaps that disrupt linear flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does require a sequence of events over time: the accident, the confession about the stolen car, pressure to do a good deed, public humiliation, and reflection on faith and forgiveness. But it does not explicitly require the kind of repeated flashbacks and time jumps that would produce high chronological discontinuity."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are mostly shown through actions, speech, and observable behavior (e.g., pauses, trembling, drinking, silence, glances), with relatively few direct emotion labels and limited metaphorical interiority.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to follow Father Ledeet through moral crises and to show how he handles them, but it does not specify how emotion should be conveyed. Using behavioral cues rather than explicit emotion labels is a narrative choice, not a direct requirement of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is primarily linear and centered on Father Ledeet's moral crisis, with only a few secondary threads: the DUI crash, Junior Boudreau's criminal entanglement, and Vick's manipulation. These arcs interweave, but they do not form a large ensemble or multiple major subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "ಕ್ರಮೇಣ ಗಂಭೀರವಾಗುತ್ತ ಹೋಗುವ ನೈತಿಕ ಸಂಕಟಗಳ ಸರಣಿಯನ್ನು\nಕದ್ದ ಕಾರಿನ ಕುರಿತಾಗಿ ಅಂಗೀಕಾರದಲ್ಲಿ ಬಹಿರಂಗವಾದ ರಹಸ್ಯದೊಳಗೆ ಸಿಲುಕಿಕೊಳ್ಳುತ್ತಾರೆ\nಅವರನ್ನು ಒಂದು \"ಒಳ್ಳೆಯ ಕಾರ್ಯ\" ಮಾಡಲು ಹೇಗೆ ಒತ್ತಡಪಡಿಸಲಾಗುತ್ತದೆ ಎಂಬುದನ್ನು ಅನ್ವೇಷಿಸಿ; ಅದು ಅಂತಿಮವಾಗಿ ಸಾರ್ವಜನಿಕ ಅವಮಾನಕ್ಕೆ ದಾರಿ ಮಾಡಿಕೊಡುತ್ತದೆ\nವಿಶೇಷವಾಗಿ ಪೆಟ್ರೋಲ್‌ಮ್ಯಾನ್ ವಿಕ್ ಗಾರಫೋಲಾ ಇದರಲ್ಲಿ ಭಾಗಿಯಾಗಿರುವಾಗ",
+      "prompt_reasoning": "The prompt explicitly requires a main plot about Father Ledeet and mentions a few linked events and characters, including the accident, the stolen-car confession, the pressured 'good deed,' public humiliation, and Vic Garfola. That setup naturally supports only a small number of secondary arcs, so the limited subplot density is largely prompt-driven."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Father Ledeet sympathetically but not as purely heroic. He is compassionate and ultimately seeks truth, yet he also drinks, lies by omission, and makes compromising choices. The ending is restorative, but morally complex rather than fully affirmative or tragic.",
+      "prompt_driven": true,
+      "prompt_basis": "ಕ್ರಮೇಣ ಗಂಭೀರವಾಗುತ್ತ ಹೋಗುವ ನೈತಿಕ ಸಂಕಟಗಳ ಸರಣಿಯನ್ನು ಹೇಗೆ ನಿಭಾಯಿಸುತ್ತಾರೋ ಅದನ್ನು ವಿವರಿಸಿರಿ\nಅವರ ನಂಬಿಕೆ, ಕರ್ತವ್ಯ, ಮತ್ತು ನಿಜವಾದ ಕ್ಷಮಾಭಿಕ್ಷೆಯ ಕುರಿತ ಅವರ ಅರಿವನ್ನು ಎದುರಿಸುವಂತೆ ಮಾಡುತ್ತದೆ",
+      "prompt_reasoning": "The prompt explicitly frames Father Ledeet as someone facing moral crises and asks to explore faith, duty, and true forgiveness, which points to a morally mixed, sympathetic but compromised protagonist. That evaluative stance follows directly from the specified conflict structure."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of connected places: the town of Saint-Benva, Saint Jude Church/rectory, the road and accident site, and later a separate monastery/chapel setting. These are more than one but not a broad regional or international range.",
+      "prompt_driven": true,
+      "prompt_basis": "ಲೂಯಿಸಿಯಾನಾದ ಒಂದು ಸಣ್ಣ ಪಟ್ಟಣದಲ್ಲಿ\nಕ್ಲೈಡ್ ಆರ್ಸೆನೋಗೆ ಅಂತಿಮ ವಿಧಿಗಳನ್ನು ನೆರವೇರಿಸಲು ಹೋಗುತ್ತಿದ್ದಾಗ\nವಿಶೇಷವಾಗಿ ಪೆಟ್ರೋಲ್‌ಮ್ಯಾನ್ ವಿಕ್ ಗಾರಫೋಲಾ ಇದರಲ್ಲಿ ಭಾಗಿಯಾಗಿರುವಾಗ",
+      "prompt_reasoning": "The prompt explicitly fixes a small-town Louisiana setting and names several required locations or location types: the town itself, the priest in motion to final rites, and the involvement of the police officer. That naturally limits the story to a few connected locales, matching a two-to-four locale scope."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 3
+    }
+  }
+}

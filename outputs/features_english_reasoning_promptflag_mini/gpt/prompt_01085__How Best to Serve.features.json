@@ -1,0 +1,96 @@
+{
+  "story_title": "How Best to Serve",
+  "prompt_id": 1085,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in third person and never directly addresses the reader or an audience with 'you' or similar apostrophic خطاب.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story about Emma in third person, but it does not require or suggest direct address to the reader. So the absence of fourth-wall breaking comes from the writer's choice rather than the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is chiefly a single arc—Emma's decision to enlist and leave Flint. There are a few secondary threads, such as her relationship with Mrs. Peavey, the Wentworth family, and the practical matter of selling the bookshop, but they function as supporting elements rather than fully developed interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives one central arc—Emma navigating society, pressure to enlist, and how to best serve the Union—plus a few named supporting elements like Flint, Captain Morse, and her secret identity. It does not specify multiple interwoven subplots, so the presence of one or two minor subplots is a writerly expansion beyond the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative ultimately treats Emma sympathetically and honors her courage, but it does not present her choice as purely triumphant or morally uncomplicated. Her disguise and enlistment are described as ethically tangled, and the story emphasizes both the nobility and the costs, producing a mixed evaluative stance.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the internal conflict of how to \"best serve\" the Union without revealing her true identity, a secret she guards carefully",
+      "prompt_reasoning": "The prompt explicitly asks for Emma's internal conflict about how to serve the Union while hiding her identity, which naturally supports a mixed moral/evaluative stance rather than simple heroism. The ambivalence is therefore directly grounded in the prompt's required conflict."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story has a substantial amount of narration and description, but also frequent quoted exchanges throughout the opening, middle, and ending. Dialogue is important and recurring, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt only asks for a short story of about 7000 words; it does not specify how much dialogue should be used. A balanced mix is a stylistic choice not dictated by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit allusions to external cultural material and history—most notably the Civil War context, Lincoln, Fort Sumter, Charleston Harbor, Micah, and the novel 'Fanny Campbell'—but these references support the scene rather than dominate it.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Several allusions are strongly prompt-driven because the prompt explicitly names the Civil War setting, Fort Sumter, Flint Union Grays, Captain Morse, and Fanny Campbell. However, the specific density and selection of other references are still writer choices, so the overall moderate allusive texture is only partly prompted, not fully determined."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a few distinct places in and around Flint: the bookshop, the square/courthouse drill area, Emma’s rented room, the Wentworth home/church, and the river/outskirts. These are more than one locale but not many enough to count as a broad regional or multi-regional setting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly sets the story in Flint and implies society, the Union Grays, and the disguise dynamic, but it does not require the specific spread of locales such as the bookshop, square, rented room, home/church, and river/outskirts. Those are narrative choices beyond the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often conveys emotion through bodily feeling and figurative language—e.g., Emma feels the bell 'in her ribs,' her pulse as a 'drumbeat,' fear as a physical pressure, and emotions described through sensations like dryness, stiffness, and heat rather than explicit labels alone.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for Emma's internal conflict and secretive self-presentation, which may encourage emotive interiority, but it does not require emotions to be conveyed through bodily sensation and metaphor. That mode is a stylistic choice rather than a direct prompt consequence."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it makes several noticeable time shifts: it opens with a seasonal/time-of-day framing, moves into a specific April day, then repeatedly jumps across the following days and weeks ('the next days in Flint,' 'days accumulated,' 'late one afternoon,' 'on the final Sunday before expected departure'). These shifts are frequent enough to disrupt strict scene-by-scene chronology, though not so fragmented that the story becomes highly disordered.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story situated amidst the outbreak of the Civil War and Emma's ongoing navigation of events in Flint, but it does not require the particular time jumps and chronological discontinuities described here. The temporal unfolding is a writerly structural choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

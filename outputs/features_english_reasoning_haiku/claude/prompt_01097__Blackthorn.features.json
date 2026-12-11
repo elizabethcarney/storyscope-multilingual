@@ -1,0 +1,67 @@
+{
+  "story_title": "Blackthorn",
+  "prompt_id": 1097,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story is almost entirely the blackthorn's first-person reflection and description. It contains no quoted speech in the narrative present. The only extended quoted material is the italicized village legend, which the narrator recounts, and even Marta's words are never rendered directly. Narration and interior reflection make up nearly the whole text, so this is the closest match, not 2 (dialogue is rare but present), since no actual spoken dialogue appears."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has few explicit allusions to external texts, myths, history, or cultural artifacts. The most notable are the 'illustrated almanacs' and the botanists and geologists from the university, which are brief generic references. The Spring-and-Blackthorn legend is invented within the story rather than drawn from an outside source, and the historical dates (1742, 1743) are local, not a real historical record. Nothing shapes the passage's texture the way a dense allusive style would, so 'one_or_two_minor_allusions' fits better than 'several_allusions_but_not_dominant'."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The blackthorn narrator repeatedly addresses the reader as 'you': 'This is what I want you to understand before I tell you the rest,' 'I want to disabuse you of any notion that Winter is a simple or a stupid force,' 'Does that sound like a prisoner?,' 'Call me Winter's Bush if you like,' and the closing 'Draw your own conclusions.' The story frames itself as an account told to an audience, so direct address is present throughout. The response uses 'yes' because the binary format requires it, even though the feature's listed labels mention 'direct address present.'"
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is anchored mainly on Tomai Hill, specifically the sheltered hollow at the blackthorn's eastern root. The village of Tomai is a second meaningful locale, with its well, church, terraced gardens, and houses where the legend is told and Marta lives. The mountain, valley, and university city appear only as background mentions. Since the narrative meaningfully inhabits roughly two to four distinct sites within one region, 'two_to_four_locales' fits better than a single location (the village is not merely a passing reference) or a broader regional or multi-regional scope."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative moves across several time frames: the narrator's 341-year span, the 300-year shelter-building, the 1743 incident with Marta, the two-century-old legend, and the present February. Each shift is clearly signposted ('Here is what the legend says', 'What actually happened, in the year the legend refers to', 'She is here now. This February.'), and the sections are largely chronological in their own right. The jumps are frequent and recurrent, but they are not abrupt or disorienting, so the disruption is moderate rather than sharp or constant."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is a single, tightly focused monologue built around one conflict: the blackthorn's protection of the snowdrop versus the village's legend. Marta's 1743 encounter is an embedded anecdote that explains the central conflict rather than a separate arc with its own development. Winter and Spring function as opposing forces within the main conflict, not as subplots, so 'no_significant_subplots' fits better than 'one_or_two_minor_subplots'."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is strongly sympathetic to the blackthorn and reverses the villain label the legend assigns it, which argues against 'critical_tragic_flaw'. However, the story does not fully vindicate its protagonist. The blackthorn admits its thorns hurt, its protection was violent toward Marta, and it refuses to explain itself. Its controlling, lifelong overprotection is never fully endorsed, and the closing image of the snowdrop who 'simply blooms' leaves the moral question open. This combination of sympathy and unresolved moral cost fits 'ambivalent_or_morally_mixed' better than 'affirmative_heroic' or 'subversive_or_antiheroic'."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions surface mainly through bodily sensation and figurative language: a 'something in my heartwood' that reacts when the snowdrop appears, cold held 'in my bark and my heartwood,' Winter's frost felt 'as a pressure against my bark,' and Spring's warmth described as a 'vibration' through the roots. Explicit labels such as 'I love her' appear, but only occasionally. Pure behavioral description without interiority is also rare, since the narrator's inner state is almost always rendered through physical metaphor."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

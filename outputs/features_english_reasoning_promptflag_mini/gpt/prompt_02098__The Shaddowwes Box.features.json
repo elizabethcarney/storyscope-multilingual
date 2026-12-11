@@ -1,0 +1,96 @@
+{
+  "story_title": "The Shaddowwes Box",
+  "prompt_id": 2098,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and does not speak to the reader or audience as 'you' or otherwise directly address them.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story in third-person about Lucas Salteri acting as Mr. Trenton in a London drawing room, but it does not ask for narration that addresses the reader directly. So the lack of fourth-wall breaking is not specifically imposed by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is predominantly narrated in rich descriptive prose, with dialogue appearing at key moments but not continuously. There are several substantial exchanges, yet quoted speech remains secondary to the narration and scene-setting overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the plot elements and setting, but not the amount of dialogue versus narration. A mostly narrated style is a writing choice rather than something directly required by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage is saturated with external references to Egyptology, tombs, inscriptions, and London/continental professional culture, plus allusions to concepts like antiquarian scholarship and funerary machinery. These references shape the atmosphere and plot, though the prose is still primarily original rather than built out of direct quotation or named historical figures.",
+      "prompt_driven": true,
+      "prompt_basis": "the menacing purpose of his mummiform automatons, before subjecting his betrayers to the terrifying fate of the \"Shaddowwes Box,\" a sealed casket where the pure, unadorned darkness becomes a tormenting force, fulfilling a macabre justice for his past abandonment in an Egyptian tomb",
+      "prompt_reasoning": "The prompt itself supplies strong allusive material by invoking an Egyptian tomb, mummiform automatons, and the 'Shaddowwes Box,' which naturally encourages Egyptological and antiquarian references. The high density of allusion is therefore largely prompted by the subject matter."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of locales: Mr. Trenton/Salteri’s London drawing room is the main present-day setting, with an important backstory locale in the Egyptian excavation tomb in the Valley of the Kings. Other places like Cairo, Alexandria, Trieste, and Vienna are only mentioned as part of backstory/world-building, not fully inhabited scenes.",
+      "prompt_driven": true,
+      "prompt_basis": "operating as Mr. Trenton in his elegant London drawing room",
+      "prompt_reasoning": "The prompt explicitly places the story in 'his elegant London drawing room' and also requires a prior 'Egyptian tomb' backstory. That naturally supports a small number of meaningful locales, with the main scene in London and the past in Egypt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by one central revenge plot, with only slight secondary elements such as the inspection of the automatons and Salteri's preparatory paperwork. These do not function as fully interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives one central revenge plot and names the targets, but it does not specify secondary arcs or subplots. The existence of only minor subplots is therefore more a choice than a direct prompt requirement."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative ultimately judges Salteri’s vengeance as understandable but morally compromised and spiritually incomplete. While his grievance is real, the ending emphasizes the corrosive cost of revenge and the fact that darkness judges him too, making the stance critical rather than fully affirming.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames Salteri's revenge as 'macabre justice' for betrayal, which invites sympathy, but it does not require the story to judge him as morally compromised rather than heroic. That evaluative stance is beyond the prompt's explicit demands."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are conveyed mostly through posture, actions, speech, and physical reactions—e.g., flushed faces, tightened hands, screams, hesitation, and measured gestures—rather than direct emotion labels or extended metaphorical interiority.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt specifies how emotions should be conveyed, only the events and atmosphere. Using behavior and action cues rather than explicit emotion labels is a stylistic choice not directly dictated by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear within the drawing-room confrontation, but it repeatedly interrupts the present with a major embedded backstory about the Egyptian expedition, Salteri's survival, and the years of preparation for revenge. These flashbacks are substantial and shape the story, though they do not create constant rapid time-jumping throughout every scene.",
+      "prompt_driven": true,
+      "prompt_basis": "reveals his true identity and the menacing purpose of his mummiform automatons, before subjecting his betrayers to the terrifying fate of the \"Shaddowwes Box,\" a sealed casket where the pure, unadorned darkness becomes a tormenting force, fulfilling a macabre justice for his past abandonment in an Egyptian tomb",
+      "prompt_reasoning": "The prompt explicitly requires a revenge story that includes Salteri's past abandonment in an Egyptian tomb and his present-day unveiling in London, which strongly implies flashback/backstory interruptions. That makes chronological discontinuity prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

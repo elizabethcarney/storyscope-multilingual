@@ -1,0 +1,67 @@
+{
+  "story_title": "《远足》",
+  "prompt_id": 1774,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears only in brief, scattered lines: the aunt's 'Jenny, don't talk nonsense,' the mother's 'Which man?', the parents' evaluations of the narrator, the mother's 'Don't talk nonsense, Jenny' after the funeral, and a few other short quotes. Nearly all of the text is reflective narration and description, so dialogue is clearly rare. It is still present in several exchanges, so 'almost no dialogue' would understate it."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves between Martha's Vineyard (the island home, harbor, pier, school, and church) and Oaxaca, Mexico (the city market, courtyard, hotel, and the bathhouse outside the city). The two regions are in different countries, and the Oaxaca sections are central to the plot, which rules out a single locale or a few locales within one region. Its many sub-locations (house, pier, market, bathhouse, church) could also suggest the two-to-four range, but the cross-national shift makes the multi-regional value the better fit."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The closing section contains an explicit address to a questioner standing in for the reader: 「如果你问我，后来我有没有逃开『那个男人』……我大概不会回答」. Elsewhere the second person 「你」 is mostly generic (e.g., 「你把一根草茎伸进去」, 「你小时候以为那只是风声」), which would not by itself count as reader address. The single explicit hypothetical audience, though, is enough to mark direct address, even though the story otherwise keeps its reader implicit."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story names several concrete external references: Martha's Vineyard, Oaxaca, papel picado (paper-cut flags), Oaxacan black pottery, marigolds, and a cereal-and-milk breakfast. The English phrase 'bruised skin' also appears. These specific cultural and geographic markers recur and add texture, but the story has no sustained literary, mythological, or historical allusions and does not rely on them to carry its meaning. Its allusive density is therefore more than minor (2) but well short of frequent or dominant (4 or 5)."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is largely filtered through the child's consciousness, with a few secondary threads: the parents' guarded phone calls and unspoken secret, the grandmother's death and funeral, and the teacher's and cousin's brief episodes. None of these develops into a fully independent arc with its own climax. They support the central pull toward 'that man' rather than forming multiple interwoven arcs or an ensemble, so 'one or two minor subplots' fits better than 'multiple interwoven subplots' or 'no significant subplots'."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator's habitual lying is presented with real sympathy as a defense against overwhelming perception and fear, and her intuitions are largely validated. The text also acknowledges the costs: the lies wound her mother, and the child's 'knowing too much' hollows her out. Her lying is neither celebrated as heroic nor condemned as a clear tragic flaw, and she is never cast as a subversive antihero. The stance is therefore morally mixed."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological at the level of plot events: island summer, the eight-year-old's first sighting of the man, the Oaxaca trip, the return to the island, the autumn dream, and the grandmother's funeral at nine. Its disruptions are moderate rather than sharp. The retrospective narrator repeatedly flashes forward with prolepses ('后来我才明白', '后来很少再提瓦哈卡'), and dream and memory passages blur temporal boundaries. The bathhouse section suggests time looping ('时间并不是向前走，而是在原地打圈'), and the closing lines fold past, present, and future together. These moves are frequent, but they are signposted and do not fully break the story's forward progression, so the score sits in the middle of the scale rather than at the high end."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensations and figurative images rather than named feelings. Examples include '胃里像灌进了冰水' (ice water in the stomach) when the narrator sees 'that man', '心像被一只冰冷的手轻轻捏了一下' (the heart squeezed by a cold hand), '喉咙像被那池冷水提前灌满' (throat filled with cold water), and 'you become like a waterlogged piece of wood, soft inside.' Explicit labels such as '恐惧' (fear) and '悲伤' (sadness) do appear, but they are sparse. Behavioral cues alone would miss the dominant somatic and metaphorical register, and the emotions are not consistently suppressed or ambiguous, since the narrator often states them plainly."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

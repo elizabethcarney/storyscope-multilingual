@@ -1,0 +1,96 @@
+{
+  "story_title": "Car Bomb",
+  "prompt_id": 1941,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story uses close third-person narration focused on Nell and includes dialogue between characters, but neither the narrator nor any character directly addresses the reader or audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify anything about addressing the reader or breaking the fourth wall. A lack of direct address is a stylistic choice by the writer, not something required by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits the office car park and the interior of Nell’s car, with brief but meaningful remembered settings including Nell’s flat, a restaurant in Ranelagh, and references to bed/home spaces. These create a small set of distinct locales rather than a single setting or a broad many-location regional sweep.",
+      "prompt_driven": true,
+      "prompt_basis": "Nell waits in her car for her lover Alex on a cold, rainy Dublin night ... the intense confrontation that erupts between them in the car park ... reaffirms their connection within the confines of the vehicle",
+      "prompt_reasoning": "The prompt explicitly fixes the action in Nell's car and in a car park on a Dublin night, which strongly determines a small location scope rather than a wide-ranging setting. Even if the exact count of locales includes writer-added memories, the assigned small-range value mainly follows from the prompt's confined setup."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural references, chiefly Dublin place-names and the Liffey, plus a minor biblical reference ('It’s biblical out there'). These allusions are present but not central to the prose texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt supplies Dublin as a setting and names Nell and Alex, but it does not require any explicit allusions to external texts, myths, brands, or cultural artifacts. The low allusion density is therefore a writerly choice rather than a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story begins with extended narration and interior setup, but a large central portion consists of back-and-forth quoted speech between Nell and Alex. Dialogue is frequent and substantial, though narration, description, and internal reflection still frame and interrupt it, so it does not fully dominate.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the intense confrontation that erupts between them in the car park, fueled by Nell's anger and Alex's bewilderment, leading to a raw and passionate reconciliation",
+      "prompt_reasoning": "The prompt requires an 'intense confrontation' and a 'raw and passionate reconciliation' between Nell and Alex in a confined shared space, which naturally calls for substantial direct exchange. While the exact proportion is still a craft decision, the assigned dialogue-heavy balance is mainly driven by the prompt's required interpersonal scene."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is tightly focused on a single conflict between Nell and Alex during one evening, with past incidents serving as backstory rather than developing separate secondary arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where Nell waits in her car for her lover Alex on a cold, rainy Dublin night, growing increasingly frustrated by Alex's prolonged absence and her own simmering resentments. Explore the intense confrontation that erupts between them in the car park ... leading to a raw and passionate reconciliation",
+      "prompt_reasoning": "The prompt specifies a single central situation, conflict, and reconciliation between two characters over one night in one main setting. That strongly constrains the story toward a focused main plot without substantive subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative validates Nell’s hurt and insight but also shows her cruelty and escalation; likewise Alex is both inconsiderate and vulnerable. The ending favors mutual recognition rather than framing either central figure as fully heroic or chiefly condemned.",
+      "prompt_driven": true,
+      "prompt_basis": "growing increasingly frustrated by Alex's prolonged absence and her own simmering resentments ... fueled by Nell's anger and Alex's bewilderment, leading to a raw and passionate reconciliation that strips away their daily tensions and reaffirms their connection",
+      "prompt_reasoning": "The prompt asks for Nell's frustration and resentments, Alex's bewilderment, and a reconciliation that reaffirms their connection. That setup encourages mutual complexity rather than a purely heroic or condemnatory stance, so the morally mixed evaluation mainly follows from the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main scene unfolds mostly in chronological order over one rainy evening, but it is repeatedly interrupted by brief flashbacks and recollections of earlier waits and the morning conversation. These shifts are clear and moderate rather than extreme or structurally disorienting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt presents a basically single-evening scenario but does not require flashbacks or temporal jumps. Any moderate chronological discontinuity comes from how the writer chose to supply backstory, not from the prompt itself."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration repeatedly names emotions directly—e.g., 'relief,' 'anger,' 'bewilderment,' 'fear,' 'embarrassed,' and 'angry'—rather than relying primarily on body cues or leaving feelings ambiguous.",
+      "prompt_driven": true,
+      "prompt_basis": "growing increasingly frustrated by Alex's prolonged absence and her own simmering resentments ... fueled by Nell's anger and Alex's bewilderment, leading to a raw and passionate reconciliation that strips away their daily tensions and reaffirms their connection",
+      "prompt_reasoning": "The prompt foregrounds emotional states and tensions—frustration, resentment, anger, bewilderment, passion, reaffirmed connection—which directly pushes the story toward explicit naming of emotions. The exact wording is up to the writer, but this value is mainly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

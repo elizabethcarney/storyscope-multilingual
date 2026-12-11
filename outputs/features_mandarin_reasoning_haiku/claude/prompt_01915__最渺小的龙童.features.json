@@ -1,0 +1,67 @@
+{
+  "story_title": "最渺小的龙童",
+  "prompt_id": 1915,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears in several scenes (Bert's taunts, Stina's announcement, Bege's treatment, the confrontation with Bert, Lana's and Stina's lines at the door), but most passages are long interior and descriptive narration. Quoted speech is brief and sparse relative to the whole, so it is present but not balanced with narration (option 3) and far from dominant (options 4 or 5)."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and close on Kewen, and it never turns to a reader with 'you' or an explicit audience. Characters speak only to one another (Bertrey's 'Hey, fishing village,' Stina's orders, Bege's 'Good girl'). The closing archival note is an in-world document addressed to no one outside the fiction. Nothing in the text acknowledges a reader as such, so 'direct address present' and 'yes' do not fit."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main arc is Kiwen's bonding with the dragon. Secondary threads exist but stay subordinate: Berty's hostility and envy, which escalates and ends in silence, and Lana's brief, sidelined presence. The story does not develop an ensemble of interwoven arcs, so 'multiple_interwoven_subplots_or_ensemble_arcs' is too strong, and the threads are substantive enough that 'no_significant_subplots' is too weak."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative endorses Kiwen without reservation. His quiet sincerity, his refusal to demand or grasp, and his trust in the letter are rewarded by the dragon's bond. The closing archive note ('属实', 'true') and the account of the dragon's later success confirm the story's approval. It shows no critical flaw, moral ambiguity, or subversion of the protagonist."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is a self-contained invented fantasy world (Benwell, the Blood Moon egg, the dragon bloodlines), so it rarely points to real external texts, myths, history, or brands. The clearest outside reference is the name 'Sol' (索尔), which echoes the Norse sun-word, and it is explicitly glossed in-world. The dragon-rider and hatchery-trial motifs are generic genre conventions rather than explicit allusions. That makes this one or two minor allusions, not several or a dense allusive texture."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly all present-tense action takes place within one site, the Benwell hatchery and training camp. Its sub-spaces (dormitory, stone wall, test rooms, corridors, infirmary, great hatchery) are parts of the same compound. The West Bank fishing village appears only as memory and is not physically inhabited, so it does not make the story multi-locale. The alternatives overcount distinct locales or treat the memory as a real destination."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main narrative moves forward chronologically from the night before the test to the hatching day and its evening. It is interrupted by several clearly signposted temporal jumps: the analepsis about Hailen Voss's recommendation letter (ch. 4), the historical record of the ancestral dragon's bonding (ch. 5), the flash-forward to Sol's later adult career and the naming (ch. 8), and the closing archival note set after the events. These jumps are frequent enough to shape the structure, but they are smooth and cued by transitional phrasing, so they do not sharply disrupt the chronological flow. A moderate score fits better than low or high."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often rendered through bodily sensation and figurative language rather than labels or bare action. Grief 'pierces his chest' when he touches the feather, the dragon's emotions arrive as a low vibration felt in the ribcage, the calm 'sinks' into him like a tide sound, and his tears fall after his body has reacted. Emotion words do appear in italicized strings (e.g., 好奇。困惑。不安。), but these are secondary to the embodied and metaphorical rendering that dominates the text. Behavioral cues alone and suppression/ambiguity are less characteristic, since the narration routinely names the felt sensation."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

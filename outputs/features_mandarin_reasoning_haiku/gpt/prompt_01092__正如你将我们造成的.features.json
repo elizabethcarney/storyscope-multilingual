@@ -1,0 +1,67 @@
+{
+  "story_title": "正如你将我们造成的",
+  "prompt_id": 1092,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly the entire story takes place inside one derelict roadside gas station, specifically the small back room the characters call the 'chapel.' Other places (a pharmacy, a hospital emergency room, a bridge, a childhood church Ben remembers, the church ruins the window came from) appear only as brief references or flashbacks. None of them is inhabited on the page, so the story does not meaningfully move among multiple locales."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The opening and closing sections are almost entirely descriptive narration of the gas station, the chapel, and the congregants. The middle, which contains the confrontation between Ben and Ryan, is heavily dialogue-driven, with long quoted speeches from both men and short exchanges among the group. Dialogue is substantial, probably around a third to half of the text, but it is interleaved with extended narrative description and interior framing. That fits a balanced mix better than dialogue-dominant (4 or 5), where narrative exposition would be minimal, or dialogue-rare (2), which does not match the extended exchanges."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in third person throughout and never turns to a 'you' outside the fiction. The second-person address ('你们', '你') appears only in dialogue, where Ryan and Ben speak to the congregation or to each other, so it is diegetic rather than addressed to the reader as such. The closing passages are generalized omniscient narration ('有些夜里，智慧不是回答…') with no reader-facing address."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story is built around an ensemble of wounded characters, each with a distinct backstory and personal arc: Mara's burn scars and her mother's fear, Jude's estranged daughter and his failed leg, Eli's addiction and the bridge railing, and Bem's own history with the disfiguring illness and his mother. These threads intersect at the candlelit gathering and resolve together, which is more than the one or two minor subplots that the other options describe."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently validates Ryan's worldview and conduct. It presents him as a compassionate, perceptive moral center who sees through Bem's rhetoric, honors the others' truths without flattery, and offers a redemptive alternative to despair. The text shows no critical flaw in him and does not undercut or deconstruct him. His humility, with no claim to certainty, keeps the stance from being fully triumphalist, but the overall evaluation remains affirmative rather than ambivalent, tragic, or antiheroic."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story draws on a steady stream of Christian cultural references: a 'chapel' and 'pastor', hellfire, angels tearing clouds, anointing with oil and laying on of hands, icons, a sacrament-like gift, and the Christian God. It also has a few broader echoes, such as the 'bride' of the highway and the 'wise' remark at the end. However, none of these are explicit allusions to named texts, specific myths, or identifiable historical or brand references, and the religious vocabulary mostly serves as setting and metaphor. That makes the texture more than 'one or two minor allusions' but short of the 'frequent allusions that shape the passage' or 'very dense allusive texture' levels."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves forward almost entirely in linear order within a single night, from midnight gatherings through Ben's arrival to the dawn ending. The only real temporal departure is Ben's embedded account of his past (the church, his mother, his illness), which is clearly signposted with past-tense markers and told in one block. Mentions of past events, such as Mara's childhood fire and Ben's habits, are brief recollections rather than disruptive jumps. These are occasional and smooth, so the disruption is mild rather than sharp or frequent, which places it at 2 rather than 1 or higher."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is conveyed mainly through bodily sensation and figurative language rather than labels. Characters' feelings appear as physical signs: Mara's knuckles whiten, Ben's breath quickens and his fingers scrape the armrest, Elie's Adam's apple moves and his shoulders drop, and Gideon's throat tightens. The narration also relies on metaphor, such as 'like iron dropped into a well' and 'like wax cooling.' Explicit emotion labels are rare. Pure behavioral description without bodily or figurative grounding is less dominant, and the emotions are not consistently ambiguous or suppressed, since they are often rendered vividly."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

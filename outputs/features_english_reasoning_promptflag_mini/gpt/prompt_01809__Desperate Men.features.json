@@ -1,0 +1,96 @@
+{
+  "story_title": "Desperate Men",
+  "prompt_id": 1809,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story is mostly narrated, but direct quoted speech appears regularly throughout key scenes—planning the escape, arguing over water and gold, and the final confrontation—so dialogue is frequent though not dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story about an escape and desperate journey, but it does not specify how much dialogue versus narration to use. The frequent dialogue value is a stylistic choice by the writer, not something directly required by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience; it stays in third person and does not use second-person apostrophe or explicit audience address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or any fourth-wall breaking. It only specifies the story premise and setting, so the lack of direct address is not specifically driven by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few explicit external references, mainly biblical or classical-sounding phrasing like 'provindence,' 'Kattegat,' and 'Papago,' but it does not rely heavily on outside texts, myths, brands, or historical artifacts to build its meaning. The texture is primarily original rather than allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not request any particular density of allusions to outside texts, myths, history, or cultural artifacts. Any minor references in the story would be optional stylistic additions rather than prompt-required content."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story spans several distinct locales within the Sonoran region: Yuma Territorial Prison, desert washes and lava fields, tinajas and wells, a fishing camp, the estuary/Colorado delta, and finally the Gulf waters. These are multiple meaningful physical settings, but they remain within one broader region rather than crossing regions or countries in any major way.",
+      "prompt_driven": true,
+      "prompt_basis": "the unforgiving Sonoran Desert becomes the ultimate judge for Otteson, Isager, Rodelo, and Rydberg, four convicts who escape Yuma Prison with stolen gold, forcing them into a desperate, parched journey where thirst, heat, and betrayal prove more deadly than the lawmen on their trail, as their pact to reach the sea crumbles under the sun's relentless gaze",
+      "prompt_reasoning": "The prompt clearly places the story in the Sonoran Desert and specifically mentions a journey to the sea, which implies movement through multiple locales within that region. The particular scope of several meaningful locations in one region is therefore strongly grounded in the prompt's required journey."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly linear and chronological, moving steadily from the escape to the final boat sequence. There are some brief retrospections and occasional time markers, but only mild, infrequent jumps rather than sharp, disruptive temporal shifts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt describes a mostly linear survival journey from escape to sea and does not call for flashbacks or time jumps. A mild chronological flow is therefore a consequence of the story premise, but the exact low level of discontinuity is still a writing choice rather than an explicit prompt requirement."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one main escape-and-survival arc, with only a few small secondary threads such as internal betrayal, pursuit by lawmen, and the individual fates of the four convicts. These interweave with the main plot but do not develop into fully separate subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on one main arc: escape from Yuma Prison, the parched journey, betrayal, and the failed attempt to reach the sea. It does not require multiple separate subplots, so the presence of only one or two minor secondary threads is a consequence of the main premise rather than an explicit prompt demand."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative ultimately judges its protagonist, Rydberg, and the group through a tragic lens: greed, desperation, and moral weakness lead to ruin, though Rydberg himself is somewhat more sympathetic than the others. The story is not affirming or antiheroic; it highlights human flaws and the consequences of compromised choices.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames the convicts' ordeal as a punishment-like descent in the desert, with thirst, heat, betrayal, and failure overtaking them, which naturally supports a tragic moral outlook rather than a heroic one. Still, the exact critical stance toward Rydberg is the story's interpretive choice, not directly stated in the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mostly through physical sensations and figurative language: thirst as cracked lips, swelling tongues, trembling bodies, heat as punishment, and fear/guilt as bodily reactions. Explicit emotion labels appear, but they are secondary to embodied description.",
+      "prompt_driven": true,
+      "prompt_basis": "the unforgiving Sonoran Desert becomes the ultimate judge ... forcing them into a desperate, parched journey where thirst, heat, and betrayal prove more deadly than the lawmen on their trail, as their pact to reach the sea crumbles under the sun's relentless gaze",
+      "prompt_reasoning": "The prompt strongly encourages a harsh survival story in the Sonoran Desert, where thirst, heat, and desperation would be vividly embodied in physical terms. That makes sensation-heavy emotional expression a natural consequence of the required setting and conflict."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

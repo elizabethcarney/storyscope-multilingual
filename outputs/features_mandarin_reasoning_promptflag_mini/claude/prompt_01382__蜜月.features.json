@@ -1,0 +1,96 @@
+{
+  "story_title": "蜜月",
+  "prompt_id": 1382,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains almost no explicit references to external texts, myths, brands, or historical/cultural artifacts beyond a few generic place references like the Vatican and a modern hotel setting. These are incidental rather than densely allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt specifies the setting and required events, but it does not call for external literary, historical, or cultural allusions. Any low or high allusive texture would be a writerly choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is primarily narrated in descriptive prose with substantial interior reflection and scene setting. Direct quoted speech appears repeatedly, but it is brief and intermittent rather than sustained, so dialogue is present but clearly secondary to narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt asks for a short story about Fanny and George's honeymoon and key emotional moments, but it does not specify whether the story should be mostly dialogue or narration. The dialogue-to-narration balance is left to the writer."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a handful of distinct places within one coastal town: the hotel/room and balcony, the town streets and squares, the hilltop church, the hotel terrace restaurant, and the road/next destination at the end. These are more than one locale but not a broad regional or international itinerary.",
+      "prompt_driven": true,
+      "prompt_basis": "跟随范妮和乔治度蜜月的经历展开。此时，他们精心构筑的幸福满足世界在一座阳光普照的欧洲海滨小镇里开始出现裂痕。请描写范妮日益加深的不安：乔治那些微不足道的烦恼，以及他对那些“外国家伙”不屑一顾的态度，最终在酒店餐厅露台上，一位老人的出人意料、带着忧郁色彩的歌声中，迫使她直面关于苦难以及他们自身幸福深度的问题。故事应捕捉他们浪漫理想与外部世界逐渐逼近的现实之间那种微妙的平衡，并以他们匆忙离去收束。你的故事必须大约2000字长。",
+      "prompt_reasoning": "True: the prompt clearly supplies a limited set of locales by placing the story in a seaside town and mentioning the hotel restaurant terrace as the climax. A handful of connected places within one town is therefore directly encouraged by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in third person and never speaks to the reader or audience directly. It reflects on characters and events, but does not use second-person address or explicit audience engagement.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt does not ask the narrator or characters to address the reader directly. It specifies plot, setting, and tone, but nothing about breaking the fourth wall."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has one main arc—Fanny's gradual awakening to moral unease during the honeymoon—with only a couple of brief secondary strands, such as the coffee incident and the encounters with the beggar woman and the elderly street musician. These function as related episodes rather than fully developed interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "请描写范妮日益加深的不安：乔治那些微不足道的烦恼，以及他对那些“外国家伙”不屑一顾的态度，最终在酒店餐厅露台上，一位老人的出人意料、带着忧郁色彩的歌声中，迫使她直面关于苦难以及他们自身幸福深度的问题。故事应捕捉他们浪漫理想与外部世界逐渐逼近的现实之间那种微妙的平衡，并以他们匆忙离去收束。",
+      "prompt_reasoning": "True: the prompt explicitly requires the central arc of Fanny's deepening unease, plus the incident of the old man's song and the couple's hurried departure. It does not require a complex subplot structure, so a story with one or two minor related strands is a direct consequence of the prompt's narrow focus."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not fully condemn George, since he is loving and genuinely affectionate, but it clearly critiques his prejudice, control, and refusal to see others. Fanny is sympathetic and awakening, yet the ending remains unresolved rather than triumphantly heroic or decisively tragic, creating a morally mixed stance.",
+      "prompt_driven": true,
+      "prompt_basis": "请描写范妮日益加深的不安：乔治那些微不足道的烦恼，以及他对那些“外国家伙”不屑一顾的态度，最终在酒店餐厅露台上，一位老人的出人意料、带着忧郁色彩的歌声中，迫使她直面关于苦难以及他们自身幸福深度的问题。故事应捕捉他们浪漫理想与外部世界逐渐逼近的现实之间那种微妙的平衡",
+      "prompt_reasoning": "True: the prompt centers on Fanny's increasing discomfort with George's dismissive attitude and on confronting suffering versus their happiness, which naturally pushes the story toward a morally mixed stance rather than a cleanly heroic or villainous one. The prompt itself supplies the tension that leads to ambivalence."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative moves in clear day-by-day increments (day 4, day 5, day 6, day 7, next morning), but it also includes reflective leaps and retrospective commentary. The temporal shifts are noticeable and recurring, though not chaotic or heavily fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt requests a short story about the honeymoon and specific turning points, but it does not require day-by-day jumps, retrospective leaps, or other temporal discontinuity. The chronology style is an authorial choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through physical sensations and figurative images: Fanny feels something 'expanding in her chest,' a 'loosened button,' a 'crack,' and a 'slightly open window.' The story relies more on bodily and metaphorical imagery than on explicit emotional labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt asks for Fanny's growing unease and a subtle balance between romantic ideal and reality, but it does not require emotions to be rendered through bodily sensations and metaphors rather than explicit labels. That is a stylistic choice by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

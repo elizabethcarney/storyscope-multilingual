@@ -1,0 +1,67 @@
+{
+  "story_title": "ಒಂದು ಜಾದೂಗಿಣಿಯ ಶಿಕ್ಷಣ",
+  "prompt_id": 1057,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the family home (kitchen, bedrooms, garden with the plum tree), the nursery school (classroom, play corner, yard with the oak and the pond), and briefly a hospital. These are a few clearly separate locales. The imagined 'kingdom' is a symbolic space rather than a physical location. The story never leaves the town's immediate sphere, so it does not reach the 'many within one region' or multi-regional options."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Direct speech appears regularly throughout: the Mrs. Dickens exchanges, the overheard conversation with Amma, the Malefisent dialogues, and the Sammy game. Still, large stretches are interior and descriptive narration (Lizzie's memories, the rain night, the tree and the bud). Dialogue is clearly more than rare, but it does not dominate or serve only as linking, so a balanced mix fits better than options 2 or 4."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close third person focused on Lizzie and never speaks to a 'you' reader or audience. Malefisent's italicized lines are addressed to Lizzie within the fiction, not to the reader. Even the closing italic passage describes Lizzie's actions and speaks to no outside audience. No character addresses the reader or audience as such."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: the Maleficent and Aurora characters from the Disney film, the Sleeping Beauty plot (the 'curse' and the wings returning), Elsa from Frozen, Spider-Man, the nursery rhyme 'Twinkle Twinkle Little Star', the Ravana (ravana bird) image, and the surname Dickens. These are spread across the text and do some work, but they do not dominate it. The narrative relies mainly on its own invented imagery of the young girl's inner world, the doll, and the tree, so the density sits at 'several allusions but not dominant' rather than 'frequent allusions that shape the passage' or 'very dense allusive texture'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized around Lizzie's central arc: adjusting to her sister's arrival and asserting her inner 'kingdom.' Secondary threads include the conflict with Mrs. Dickens and the school, the friendship with Sammy, and the parents' emotional distance. These are supporting strands that serve the main arc rather than a multi-character ensemble or several independent interwoven storylines, so 'one_or_two_minor_subplots' fits better than 'multiple_interwoven_subplots_or_ensemble_arcs.'"
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently validates Lizzie's perspective and inner strength. Adults such as Mrs. Dickens and the parents misread her, while the story frames her self-assertion, imaginative sovereignty, and emotional insight as admirable. It shows no tragic flaw or moral failing that she must overcome. Her arc ends in quiet triumph, with her 'kingdom' expanding and the family reconnecting on her terms. This favors an affirmative stance over ambivalence, critique, or subversion."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly rendered through bodily sensation and metaphor rather than labels or bare action. Lizzie's feelings appear as 'something lit up inside the chest' (ಎದೆಯ ಒಳಗೆ ಏನೋ ಬೆಳಗಿತು), 'something fell in the chest' (ಎದೆಯಲ್ಲಿ ಏನೋ ಬಿದ್ದ ಸದ್ದು), 'something grew hot in the chest', trembling hands, and sighs. Metaphors like 'a sun behind storm clouds' and 'a suppressed explosion becoming slow light' carry the emotional meaning. Explicit labels appear only occasionally (e.g., 'a happy sigh', 'not fear but surprise'), and pure behavioral description is secondary. The ambiguity option does not fit, since the emotional content is generally legible."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological, moving from Rosemary's arrival in August through the school year to February, with seasonal and month markers that keep the sequence clear. Disruptions are mild: the opening frames 'before' as recollection, and a few brief backward glances occur, such as the birthday gift memory and the earlier father's nightly habit. The narrative never sharply jumps or scrambles its timeline, so a low-to-moderate score fits better than a high one."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

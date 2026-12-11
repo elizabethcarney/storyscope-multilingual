@@ -1,0 +1,96 @@
+{
+  "story_title": "漫画家",
+  "prompt_id": 1180,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and does not rely on explicit references to external texts, myths, history, brands, or cultural artifacts beyond generic newspaper/comic-world details. The few mentions (e.g., newspaper, ads, revival-style comics) are part of the story’s own setting, not notable allusions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a story about Samuel Stane taking over a newspaper comic strip and does not specify any external myths, brands, historical events, or literary allusions. A low allusion density would be a stylistic choice by the writer, not something required by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays third-person and never directly addresses the reader or audience with 'you' or a similar explicit invocation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies the subject matter and themes, but it does not require or imply direct address to the reader. A story could satisfy the prompt with or without fourth-wall breaking, so this value is not directly prompted."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story is predominantly narrated prose, but it includes repeated direct conversations between Stans, Frieder, and others. Dialogue is substantial and recurring, yet narration and description remain equally prominent, making the overall balance mixed rather than dialogue-dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt does not prescribe how much dialogue versus narration the story should use. A balanced mix is a writing choice beyond the prompt's content requirements."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story mainly inhabits one dominant locale: the offices and interior spaces of the Late Bell newspaper building, especially Samuel Stane's back office and surrounding corridors. Other places like streets, a café, and his apartment appear briefly, but they are secondary and do not create a multi-local travel structure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt clearly centers the story in the office where Stane works, but it does not limit the story to a single locale. The near-single-location structure is an optional narrative choice, not an explicit prompt requirement."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is mostly linear, but it repeatedly interrupts the present with retrospective accounts of Arlington’s past, inserted notes, memories, and speculative reconstructions of his disappearance. These shifts are noticeable and recurring, though not so frequent or fragmented as to make the narrative strongly disordered.",
+      "prompt_driven": true,
+      "prompt_basis": "随着他逐渐翻看阿灵顿被遗忘的物品，以及无穷无尽地创作新素材，斯坦开始质疑艺术成功的真正代价，并思索自己的前任究竟遭遇了什么。",
+      "prompt_reasoning": "True. The prompt explicitly requires Stane to look through Arlington's forgotten belongings and to wonder what happened to his predecessor, which naturally invites retrospective material and temporal shifts around Arlington's past and disappearance."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one central plot line: Samuel Stane inheriting the Bubby comic strip, discovering the cost of sustaining it, and ultimately refusing to continue. There are secondary threads, such as the mystery of Arlington's disappearance and the contents of his notes and sketches, but they function mainly as supports to the main arc rather than fully independent subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "讲述塞缪尔·斯坦继承了为一家繁忙报纸绘制广受欢迎的“布比”连环漫画这一吃力不讨好的工作。他在寒冷、杂乱的办公室里工作，这间办公室原本属于神秘失踪的约翰·阿灵顿；斯坦面对编辑弗里德的持续施压，必须维持这部连环漫画惊人的更新速度和商业吸引力。随着他逐渐翻看阿灵顿被遗忘的物品，以及无穷无尽地创作新素材，斯坦开始质疑艺术成功的真正代价，并思索自己的前任究竟遭遇了什么。",
+      "prompt_reasoning": "True. The prompt builds a central plot about Stane inheriting the comic strip and adds a secondary mystery about Arlington's fate, so a main arc plus one minor supporting arc is directly encouraged by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately frames Stane's refusal to keep feeding the machine as a morally affirming choice. Even though he faces uncertainty and possible failure, the story presents his decision to leave as an act of regained integrity and selfhood, not as a flaw or antiheroic collapse.",
+      "prompt_driven": true,
+      "prompt_basis": "这个故事应当探讨创作产出与个人消解之间那条细得几乎看不见的界线，以及斯坦是否能够逃脱阿灵顿的命运。",
+      "prompt_reasoning": "True. The prompt asks whether Stane can escape Arlington's fate and frames the story around his questioning of the cost of success, which supports a morally affirming treatment of Stane's eventual refusal or resistance as the desired arc."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are mostly shown through actions, posture, dialogue, and physical reactions (e.g., silence, hesitation, trembling, facial expressions), rather than direct emotion labels or sustained bodily metaphors. The narrative often infers feelings from what characters do and say.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires emotional and psychological conflict, but it does not specify that emotions must be shown mainly through behavior rather than labels or metaphors. That is a stylistic implementation choice by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ರಾಷ್ಟ್ರೀಯ ಚಾಲನೆಯ ವಿಚಿತ್ರತೆಗಳು",
+  "prompt_id": 1089,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is abundant, with many rapid exchanges between father and daughter and with the mother. However, substantial stretches of narration carry the weight: the opening description of the maple trees and rain, the reflective passages on the father's notebook and the mother's remark, the account of the friend Maddy, the detail about Kerala and the father's immigration, and the closing interior meditation. Neither form clearly dominates, so the balance sits in the middle rather than tilting toward frequent dialogue with linking narration."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The driving lessons frame several interlocking threads: the father's secret job search and reluctance to move to Kansas, the mother's undisclosed bank job, the narrator's college applications, and the family's relocation dilemma. Each thread affects the others and is resolved through the family's shared conversations, so this is more than one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is sympathetic and perceptive, and the story closes on her growing self-possession, but she is also passive and withholding. She observes and records rather than acting decisively, and she keeps her mother's secret while exposing her father's. The narrative neither glorifies her as a heroic figure nor condemns her, so the stance is mixed rather than affirmative, critical, or subversive."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story's physical action stays within Squirrel Hill, Pittsburgh: the driveway, the car on the road, Maryland Avenue, the Office Depot and its parking lot, and the Fair Avenue home with its kitchen, porch, and dining room. Kansas, Kerala, and Manhattan appear only as remembered or prospective places and are not inhabited. Several distinct locales within one region fits better than a single location or a multi-regional spread."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is a close first-person account that speaks only to itself. Its few second-person forms are internal dialogue: the father's 'ಮಗಳೇ' ('my daughter') and the commands aimed at the narrator, all within the story world. Nothing addresses the reader or an audience as such, and the closing lines ('ಬ್ರೇಕ್ ನಿಧಾನ ಒತ್ತಬೇಕು') are the narrator's reflection rather than an appeal to a reader. The response uses 'no' because the format rules require 'yes' or 'no' for binary features, even though the value list names 'no direct address'."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in forward chronological order, following a week of driving lessons from Tuesday through Sunday to the family dinner. Disruptions are mild: brief analepses such as the mother's earlier remark, the father's account of emigrating from Kerala, and the 'the previous night' printing errand are embedded smoothly and not sharply. The recurring 'every Tuesday and Saturday' routine adds repetition rather than disorienting jumps, so the score is low, not 1, because the embedded past-tense recollections do interrupt the flow occasionally."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story names several external referents: Squirrel Hill, Maple and Marland Avenues, Office Depot, Carnegie Mellon, Pitt, Kansas State, Manhattan, and Kerala. Most function as realist setting or biographical detail rather than as allusions that drive meaning, and there are no clear myth, literary, or historical allusions. The density is therefore more than minimal but well short of shaping the passage, which fits 'several allusions but not dominant' better than 'frequent allusions that shape the passage.'"
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Most emotion is conveyed through observable action and gesture: the father closing the laptop quickly, a glance that tightens the lips, the mother setting down her teacup, the father removing and wiping his glasses, the narrator switching the radio off or turning it up. Explicit labels such as 'ಭಯ' (fear) and 'ಆತಂಕ' (anxiety) appear occasionally, and a few embodied sensations occur (the cold touch of the steering wheel, the 'cold touch' of the air), but these are secondary. The dominant mode is behavioral cues rather than labels, metaphors, or consistent suppression."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

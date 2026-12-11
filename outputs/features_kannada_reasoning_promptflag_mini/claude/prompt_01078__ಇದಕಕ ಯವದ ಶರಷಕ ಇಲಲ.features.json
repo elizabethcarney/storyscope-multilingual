@@ -1,0 +1,96 @@
+{
+  "story_title": "ಇದಕ್ಕೆ ಯಾವುದೇ ಶೀರ್ಷಿಕೆ ಇಲ್ಲ",
+  "prompt_id": 1078,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is introspective and self-addressed internally, but it does not directly speak to the reader/audience with second-person address such as 'you' in a direct, rhetorical way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story written from the narrator's point of view and asks for an internal, introspective struggle on a bus ride, but it does not ask the narrator to address the reader directly. So the absence of fourth-wall breaking is not specifically caused by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated interior monologue and descriptive reflection, with only occasional direct quoted speech (e.g., the mother’s message, the manager’s line, the large man’s phone call). Dialogue appears, but it is sparse compared with the extensive narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story centered on the narrator's internal experience and inner monologue during a bus ride, which naturally pushes the story toward narration over dialogue. However, it does not specify how much quoted speech should appear, so the exact dialogue-to-narration ratio is not directly dictated."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains virtually no explicit allusions to external texts, myths, history, brands, or recognizable cultural artifacts. Its references are internal and experiential rather than allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for mythic, historical, literary, or brand allusions. The focus is on a personal bus-ride experience and emotional exhaustion, so the low allusion density is not prompt-specified."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully moves across a bus stop, the bus interior, the street outside the protagonist's home, and the protagonist's home itself. These are a small number of distinct locales, not just one, but also not many or spread across regions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly centers the story on a bus ride home at night and mentions the narrator being in a bus seat with other passengers, which clearly supplies at least the bus interior as a primary locale. But the exact number of locales used over the course of the story is a storytelling choice, not fully fixed by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story mostly conveys emotions through small actions and physical behavior—e.g., tired posture, yawning, silence, looking out the window, sending a heart emoji—rather than direct emotional labels. There are some explicit feelings named, but the dominant mode is observed behavior.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt demands deep burnout, physical immobility, and internal struggle, all of which can be shown through embodied behavior and sensation. But it does not require any particular emotional-conveying style, so the dominance of behavioral cues is a stylistic choice rather than a direct prompt consequence."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single internal journey on one bus ride home, with only a few light secondary threads: the woman across the aisle, the man beside him, and the call/text with his mother. These function as thematic echoes rather than fully developed subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a main scenario with only a few supporting figures: the woman in the next seat and the large man beside her, plus the narrator's internal struggle. That does encourage at most minor side threads, but it does not explicitly require subplots, so the exact subplot density is not directly specified."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not frame the protagonist as purely heroic or flawed; instead it presents him as exhausted, isolated, and self-aware, with a subdued but compassionate interior life. The ending is gently affirmative, yet the overall stance remains mixed and reflective rather than strongly judgmental or celebratory.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about exhaustion, alienation, and a difficult search for human connection, but it does not dictate an evaluative moral stance toward the protagonist. The ambivalent moral framing is an interpretive choice by the writer."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear within one bus ride and one night, but it repeatedly interrupts that present-time flow with reflections, backstory, and abstract time-shifts (e.g., memories of earlier workday events, thoughts about the past self, and imagined future/return scenarios). These jumps are noticeable and recurring, though not highly fragmented or nonchronological enough for the maximum value.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a bus ride home at night and an exploration of burnout and absence, which may encourage reflective interruptions, but it does not ask for temporal jumps or discontinuous chronology. The degree of time-shifting is therefore not directly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 0,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

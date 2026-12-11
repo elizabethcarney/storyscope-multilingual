@@ -1,0 +1,67 @@
+{
+  "story_title": "咖喱牛",
+  "prompt_id": 2567,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly all of the action takes place on the Willow Creek Corner farm in Michigan: the cow pen, barn, porch, and pasture. Other places, such as the town, Wisconsin, Texas, and the minister's former parish by Lake Erie, appear only as passing mentions or hearsay. The story does not meaningfully move through several distinct locales, so the single-location option fits best rather than the two-to-four-locale or many-within-one-region options."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in short, scattered exchanges, such as '当心菲比', '原则？', '它被教坏了', and the closing remarks between Patience and the pastor. Most of the text is third-person narration and description of the farm, the cow, and the contraptions. Dialogue is clearly present but sparse, so it is neither balanced with narration (3) nor frequent and dominant (4 or 5), and it is not absent enough to qualify as almost no dialogue (1)."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit allusions: three named biblical books (《创世记》, 《约伯记》, 《利未记》), a Christian framing (a pastor, a wedding, 'a Christian cow'), and a passing reference to the Texas horse show. These are real and do some comic work, especially the Leviticus 'secret method' joke. They do not dominate, though. Most of the passage is driven by its own invented comic set pieces (the 'vice-pastor' scarecrow and the night 'admonition machine'), not by external texts. That places it above 'one or two minor allusions' but below 'frequent allusions that shape the passage'."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to the reader as 'you' or as an audience. The generic 'you' in lines like '你就会见他们抱着小腿' is a narrative generalization, not an address to the reader. The only direct address is between characters (e.g., '亲爱的帕蒂恩斯' from the pastor to his wife), which is character-to-character dialogue and does not count as addressing the reader or audience as such."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized around one main arc (the Reverend taming Phoebe). Secondary threads, such as the revolving door of hired hands who end up limping, the farm's failing finances against medical bills, and the blacksmith's lost crutch trade, add texture and comic commentary. They are brief and do not form multiple substantive, interwoven arcs or an ensemble structure, so 'one_or_two_minor_subplots' fits better than 'no_significant_subplots' or 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Reverend Hawkins is the central figure who resolves the farm's chaos through patient ingenuity. The narrator's comic irony toward his gaunt appearance and ridiculous contraptions does not undercut him. The ending endorses him: Aunt Patience concedes he deserves to be master of Willow Creek corner, and the narrator frames his method as wisdom ('the stubborn are persuaded to doubt themselves'). Critical, ambivalent, and subversive readings are weaker because the narrative never punishes his manipulation and closes on his vindication."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told almost entirely in chronological order: Aunt Patience inherits the farm, hired hands come and go, she marries Pastor Harkins, he confronts Phoebe, builds the decoy, then the night device, and the ending follows. The few leaps are smooth summary transitions rather than disruptive jumps: 'several autumns passed,' 'for the next seven days,' 'from then on.' The opening's generalized account of the hired hands briefly steps outside the immediate timeline, and the ending's closing image of the two 'night watchmen' gives a slight sense of ongoing time. These are mild and do not really scramble the sequence, so the level is low but not zero."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters' emotions are mostly shown through observable action. Phoebe's ears pin back, it kicks harder, then backs away and stops kicking. Workers hop out of the pen holding their legs. Pattie grips the doorframe and laughs until the chickens startle. Explicit labels such as '不安', '怒不可遏', and '敬畏万分' appear only occasionally, and the story rarely describes inner bodily sensations. The vivid metaphors mainly describe appearance and comic character types rather than conveying feeling, so the dominant mode is behavioral."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

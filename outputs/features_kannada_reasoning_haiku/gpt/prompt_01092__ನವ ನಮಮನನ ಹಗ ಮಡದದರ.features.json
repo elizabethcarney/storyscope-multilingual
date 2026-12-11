@@ -1,0 +1,67 @@
+{
+  "story_title": "ನೀವು ನಮ್ಮನ್ನು ಹೇಗೆ ಮಾಡಿದ್ದೀರಿ",
+  "prompt_id": 1092,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Dialogue is a major component, especially in the central exchanges between Ryan and Ben, which run for long stretches with short attributions. However, the text opens with extended descriptive narration (the station, the chapel, Ryan's appearance) and includes substantial narrative summary of Ben's past and the group's circumstances. Dialogue is frequent but does not dominate to the near-total degree of option 5, so the narrative linking is more than minimal."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The narrative's present action takes place entirely in one run-down chapel behind a closed highway service station. The surrounding gas station, highway and parking lot are only described from within that space. Other places, such as the hospital, Ben's former home, and the support groups he attended, appear only as memories or backstory and are not inhabited during the story."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and characters speak only to one another: Ryan to Ben, Ben to the circle, Mira to Ben. Nothing addresses the reader or an audience as such, and no passage breaks the frame to speak to 'you, the reader.' The story's only 'you' is a character's second-person speech inside the diegesis. The feature's value list includes 'no direct address' as the negative option, so I used that value rather than the generic yes/no format, which conflicts with this feature's own list."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story is built around a group of distinct characters, each with their own backstory and burden: Meera's guilt over a client's death, Jonas's inherited anger, Alma's grief for her dead children, and Ryan's brother. These threads are told in turn and feed into the central confrontation between Ryan and Ben. The ensemble structure is substantive rather than incidental, so 'one_or_two_minor_subplots' understates it."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Ben is given real pain and a sympathetic origin story, but the narrative also shows his culpability: he admits to hurting his wife and to corrupting others. The text does not condemn him outright or redeem him fully. It ends with his tentative movement toward his own voice and a possible vulnerability, so the stance toward him is morally mixed rather than affirmative, tragic-flawed, or subversive."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has few explicit allusions to external texts, myths, history, or cultural artifacts. Its main references are the chapel, cross, pastor, and 'holy language' imagery, which are generic religious setting rather than specific citations. The 'Master' figure evokes a tempter, and 'nihilism' is named once, but neither is developed as an allusion. The 'discord' musical term is a figurative frame, not an external reference. The texture is mostly internal metaphor and original imagery, so the allusive density is low, falling between 'one or two minor allusions' and 'several, not dominant'. I chose the lower value because the religious and philosophical references remain light."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The frame narrative moves forward in a largely linear sequence: arrival, dialogue, Ben's confession, then the tea scene and the ending. Disruption comes mainly from Ben's fragmented backstory, which the text describes as told 'in pieces' and which jumps between past marriage, hospital work, the wife's departure, and the fire. Those analepses are embedded and signposted by his speech, so they sharply interrupt the flow only briefly. The rest of the story stays in the present scene, so a low-to-moderate score (2) fits better than a high one."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and figurative language rather than named feelings. Examples include Ben's trembling shoulders, his tightened grip on the wheelchair handles, his swallowing, Almа's silent exhalation, and eyes described as holding 'soft blue fire' or 'hunted' looks. Metaphors such as 'a wounded beast's roar' and 'a face breaking like a shattered mirror' carry much of the emotional weight. Explicit emotion labels appear only rarely (e.g., Meera's 'bhayavagutthide'), and behavioral cues are present but usually fused with physical or metaphorical description. The story is not consistently ambiguous or suppressed, since emotions are openly rendered through the body."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ಅಮೆಚ್ಯುರ್ಸ್",
+  "prompt_id": 1123,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is narrated in third person and contains no moment where the narrator or a character directly addresses the reader or audience as such."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of distinct places: the Prague greenhouse, a small café, the police station, Huk’s apartment in Smíchov, and briefly a few referenced external places like Brno, Olomouc, Hanoi, and Ha Long Bay. However, the narrative is primarily anchored in a few recurring locales rather than many fully developed regions."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit cultural/geographic references—Prague, Žižkov, Charles Bridge, Vltava, Moravia, Hanoi, Ha Long Bay, and brand-like names such as Adidas—but these references support the setting rather than dominate the prose or create a heavily allusive texture."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial narration and description throughout, but dialogue appears regularly in key scenes, especially the confrontation, police station exchanges, and closing messages. It is not dialogue-dominant, yet it is more than rare, making the text a balanced mix."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly, such as fear, tears, anger, relief, and love-like feelings, rather than relying mainly on metaphor or only on actions."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly follows a clear chronological line, but it repeatedly jumps across time: six months earlier, the night of the raid, three days later, one week later, and then a concluding reflective leap beyond the main scene. These shifts are noticeable and somewhat frequent, though not so fragmented that the story becomes non-linear overall."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story centers on one main criminal-operation plot and one closely tied secondary arc: the relationship between Huk and Suong, plus the immediate complication of Emil’s gang raid. These interweave with the main investigation, but there are not multiple independent subplot threads or ensemble arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully exalts nor condemns Huk. He is compromised by deception and divided loyalties, yet also protective, emotionally sincere, and ultimately acts to save Suong. The ending frames him as morally mixed rather than purely heroic or tragic/antiheroic."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    }
+  }
+}

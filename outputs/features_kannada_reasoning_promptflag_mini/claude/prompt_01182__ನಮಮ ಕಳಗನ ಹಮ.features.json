@@ -1,0 +1,96 @@
+{
+  "story_title": "ನಮ್ಮ ಕೆಳಗಿನ ಹಿಮ",
+  "prompt_id": 1182,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial direct speech throughout most sections, with repeated exchanges between Derek, Claude, and Gary, but it still includes frequent narration, description, and interior reflection. Dialogue is prominent, yet not dominant enough to reduce narration to a minimal level.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story about the narrator and Claude ice fishing, and it frames the scene as a tense confrontation with accusations, suspicion, and shared guilt. That setup naturally encourages substantial dialogue, but the exact dialogue-to-narration ratio is still a stylistic choice by the writer rather than something directly specified."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains a few clear external references, mainly culturally specific details like the sheriff, fishing gear/brands, and the named fishers' context, but it does not rely heavily on myths, historical figures, brands, or literary allusions. Its texture is driven more by atmosphere and psychological suspense than by intertextual reference.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for mythic, historical, literary, or brand-heavy allusions. It mainly supplies a concrete setting and psychological premise, so any low allusion density would be due to the writer's execution, not a direct requirement of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and occasionally speaks to other characters, but it never directly addresses the external reader/audience as 'you'.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about specific characters and events, but it does not require direct address to the reader. Whether the narration addresses the audience is an independent stylistic decision."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is overwhelmingly centered on one main place: Bent Iron Lake and the adjacent fishing cabin. Although there are brief mentions of town-related contacts and the past incident, the meaningful action stays at the lake/cabin setting.",
+      "prompt_driven": true,
+      "prompt_basis": "ಬೆಂಟ್ ಐರನ್ ಸರೋವರದಲ್ಲಿ\n\nಹಿಮಮೀನುಗಾರಿಕೆ ಮಾಡುತ್ತಿರುವುದರ ಕುರಿತು",
+      "prompt_reasoning": "The prompt strongly anchors the story in one main place: Bent Iron Lake, with the frozen lake and cabin as the central setting. A single-primary-location story is therefore directly supported by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters' emotions are often stated directly with labels like 'kಳವಳ' (worry), 'ಭಯಾನಕ ಮೌನ' (terrifying silence), 'ಸುಳ್ಳು' (lie), 'ಕ್ಷಮೆ ಕೇಳುತ್ತೇನೆ' (I apologize), and explicit references to fear, guilt, and tension rather than being left mostly implicit.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt emphasizes guilt, suspicion, and how the cabin feels like a suffocating cage, but it does not require emotions to be stated explicitly rather than shown indirectly. The preference for explicit emotional labeling is a matter of the story's writing style."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps between the present investigation at the frozen lake and multiple flashbacks to the night of the death a year earlier, plus brief references to earlier months and the aftermath. These shifts are frequent, explicit, and structurally central, strongly disrupting linear chronology.",
+      "prompt_driven": true,
+      "prompt_basis": "ಜಿಮ್ಬೋನನ್ನು ಕೊಂದು ಅವನ ದೇಹವನ್ನು ಹೆಪ್ಪುಗಟ್ಟಿದ ನೀರಿನೊಳಗೆ ಮುಳುಗಿಸಿದ ಒಂದು ವರ್ಷದ ನಂತರ\n\nಅವರ ಹಂಚಿಕೊಂಡ ಅಪರಾಧಭಾವನೆ ಅವರನ್ನು ಎಷ್ಟರವರೆಗೆ ತಳ್ಳುತ್ತದೆ",
+      "prompt_reasoning": "The prompt explicitly places the story one year after the killing and asks the writer to explore that past death while the current fishing scene unfolds. This strongly invites flashbacks and non-linear movement between present and past."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one main mystery/confession arc, with only a few secondary threads: the raven as an eerie motif, the sheriff investigation, and the men’s strained friendships/family references. These support the main plot rather than functioning as fully separate subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on one main arc: the narrator and Claude at the lake, the memory of Jimbo's killing, and the strain of guilt and suspicion. It also explicitly includes the raven and the question of whether the ice can hold their secrets, which can support minor secondary threads, but the prompt does not require multiple substantive subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist as guilty but human: he helped cover up a death and lies repeatedly, yet the story emphasizes fear, guilt, loyalty, and shared responsibility. It neither fully condemns nor fully vindicates him.",
+      "prompt_driven": true,
+      "prompt_basis": "ಅವರ ಹಳೆಯ ಗೆಳೆತನ ಕಹಿ ಆರೋಪಗಳು ಮತ್ತು ನಿಧಾನವಾಗಿ ಹರಡುತ್ತಿರುವ ಅನುಮಾನಕ್ಕೆ ಕರಗುತ್ತ ಹೋಗುತ್ತದೆ.\n\nಅವರ ಹಂಚಿಕೊಂಡ ಅಪರಾಧಭಾವನೆ ಅವರನ್ನು ಎಷ್ಟರವರೆಗೆ ತಳ್ಳುತ್ತದೆ",
+      "prompt_reasoning": "The prompt explicitly asks to explore shared guilt, bitter accusations, and how far their guilt drives them, which naturally points to a morally mixed treatment of the protagonist rather than a purely heroic or purely condemnatory one."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 3
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "This has no Title",
+  "prompt_id": 1078,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Direct speech appears repeatedly in key moments ('You all right?', 'I don't think I can get up when I need to.', 'Help you up'), but most of the story is still the protagonist's interior narration and descriptive reflection, so dialogue is frequent without dominating.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly implies some dialogue because the narrator is on a bus with other people and the story is to explore connection with the woman and the fellow passenger, but it does not require a particular amount of quoted speech. The assigned level reflects the writer’s handling of scene interaction rather than a specific prompt mandate."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: primarily the bus, then the street/stop outside the bus, and finally the protagonist’s home flat. These are more than one locale but far fewer than many or regional settings.",
+      "prompt_driven": true,
+      "prompt_basis": "on a late-night bus journey home",
+      "prompt_reasoning": "This is directly prompt-driven: the story is required to take place on a late-night bus journey home, and the requested themes also imply arrival and home as part of the journey. That naturally limits the setting to a small set of locales."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or an audience as 'you'; any 'you' is internal dialogue or addressed to another character.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask the narrator to address the reader, so the absence of direct address is not specifically caused by the prompt. It is simply a stylistic choice by the writer."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains virtually no explicit references to external texts, myths, historical events, brands, or cultural artifacts. It relies on internal imagery and lived urban detail rather than allusive density.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for myths, historical references, brands, or other allusions. A low allusion density is therefore not directly specified; it is the writer's own stylistic decision."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The character’s emotional state is conveyed mainly through bodily sensation and metaphorical physical description: heaviness, subtraction, dampened circuits, inability to move, and the body giving way before language does. Explicit emotion labels appear, but they are secondary to the embodied depiction.",
+      "prompt_driven": true,
+      "prompt_basis": "experiences a profound, debilitating burnout that leaves them physically unable to move from their seat. Explore the narrator's fragmented internal monologue ... grappling with a pervasive weariness that makes even holding one's head aloft a monumental task",
+      "prompt_reasoning": "The prompt explicitly calls for physical debility and weariness, including being 'physically unable to move' and the struggle of 'holding one's head aloft,' which naturally encourages emotion to be conveyed through bodily sensation rather than abstract labels."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is structurally centered on one main arc—an exhausted narrator’s struggle to get home and accept help. The only secondary thread is the brief, meaningful interaction with the fellow passenger, which supports the main plot rather than developing into a separate subplot.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the central situation and the interpersonal struggle, but it does not require any subordinate plotlines. Having one or two minor secondary arcs is a writerly elaboration beyond what is explicitly asked."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is portrayed sympathetically and with vulnerability, but the story does not frame them as a traditional hero or a morally flawed antihero. The ending is compassionate and self-aware, emphasizing frailty, dependence, and partial recovery rather than outright affirmation or condemnation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story centered on burnout, vulnerability, and struggle for connection, but it does not specify the narrator should be treated with any particular moral stance. An ambivalent or mixed evaluative attitude is a narrative choice, not a direct prompt requirement."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it includes several noticeable temporal shifts and reorderings: recollections of past exhaustion, projections about the next stop and the terminus, and retrospective generalizations about months or years of burnout. These jumps disrupt chronology repeatedly, though not in a highly fragmented or constant way.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the narrator's fragmented internal monologue",
+      "prompt_reasoning": "The prompt explicitly asks for 'fragmented internal monologue,' which encourages temporal digressions and nonstraightforward chronology. The degree of discontinuity is not exact, but the repeated time shifts are clearly prompted by that instruction."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

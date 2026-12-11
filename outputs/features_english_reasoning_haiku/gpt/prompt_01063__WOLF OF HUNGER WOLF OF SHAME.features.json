@@ -1,0 +1,67 @@
+{
+  "story_title": "WOLF OF HUNGER, WOLF OF SHAME",
+  "prompt_id": 1063,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never addresses a reader or audience as such. There is no 'you' aimed at the reader, no 'dear reader,' and no meta-commentary on telling or listening. The only second-person address comes from characters speaking to one another, such as Luper's 'You are either very brave' or the wolf's 'You despise us,' which are dialogue within the fiction. The closest approach to the reader is the closing line's rhetorical question, which remains an interior reflection on the wolf's dilemma rather than an address to the audience. The schema lists 'no direct address' and 'direct address present' as options, but the binary format rule requires 'yes' or 'no', so I used 'no' as the equivalent of 'no direct address.'"
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no explicit allusions to named external texts, myths, historical events, brands, or cultural artifacts. Its world (Vex Trassilia, Luper Kyphrian, the clock-folk) is invented from scratch. Its fable-like structure and mechanical imagery draw on genre conventions rather than identifiable references, so no allusion is clear enough to score above 1."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales (the forest ridge, hidden stairs, the iron gate, the public fountain, boulevards, galleries, salons, the narrow unmarked district, the green-doored House of Shame, the black-ice canal, and the city's edge). These are not all one place, but they stay within a single northern region: the frozen forest and the city of Vex Trassilia beside it. That makes it many locales in one region rather than two to four separate locales or a multi-regional journey."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line follows the wolf's hunger, his entry into the city, and his reckoning with it. Luper's private fear and his winding ritual form a secondary thread, and the House of Shame episode is a discrete sub-arc. There are only about two such threads, none developed as full independent storylines, and no ensemble of interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not crown the wolf as heroic, nor condemn him through a tragic flaw, nor subvert him as an antihero. He survives by drinking the city's oil, a compromise the story treats as both sustaining and foreign. He pities the clock-folk, a judgment the narrative leaves open. The closing asks whether he is 'true' or 'deserving of mercy' without resolving it, so the stance toward him is deliberately mixed."
+    },
+    "TMP_ORD_010": {
+      "value": 1,
+      "reasoning": "The story moves almost entirely in straight chronological order, from dusk arrival through the fountain, the boulevards, the near-midnight visit to the House of Shame, the snowfall, and the return to the forest. The only backward reference is brief expository backstory (three days of hunting, the wolf's hunger), which does not disrupt the flow. There are no flashbacks, flash-forwards, or sharp temporal jumps, so the lowest value on the scale is the best fit."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears in several brief exchanges (the fountain, the House of Shame, the canal walk), but most paragraphs are descriptive or interior narration. The quoted lines are short and clipped, making up a modest share of the text. Option 3 overstates the dialogue share, and option 4 would require dialogue to drive the narrative more often than it does."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often conveys emotion through bodily sensation and mechanical metaphor rather than by naming feelings. Hunger is a 'second beast pacing inside him, gnawing his ribs,' and Luper's distress is rendered as 'a desperate chatter' in his ticking and springs 'nearly unwound.' Shame and pain appear as mainsprings, clenched jaws, and a stately tick. Explicit labels such as 'ashamed' and 'fear' appear only occasionally, and behavioral cues like covering the torso with forelegs are frequent but usually fused with bodily metaphor. Suppression is a theme (the city 'pretending'), but the text still makes the suppressed feeling physically legible, so 'consistently_ambiguous_or_suppressed' does not fit."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

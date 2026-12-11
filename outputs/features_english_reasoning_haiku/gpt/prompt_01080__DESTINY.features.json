@@ -1,0 +1,67 @@
+{
+  "story_title": "DESTINY",
+  "prompt_id": 1080,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is frequent and carries much of the story, especially in the Gran and Clara exchanges in the playhouse and the kitchen scene with Don. However, long stretches of narration interrupt it: the doctor's briefing, the description of the playhouse, Don's backstory, the Hearthside tour, and the closing years-later summary. Neither speech nor narration dominates, so the balance sits in the middle of the scale rather than at the dialogue-heavy end."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and past-tense, and it never turns to the reader as an audience. Gran's imperatives ('Don't write that down') and the pamphlet-style lines ('Do not step into the architecture of delusion') are addressed to Clara or quoted from professional materials, not to the reader. The story's 'you' appears only inside dialogue between characters. The listed options include 'no direct address' and 'direct address present', but the format rules require yes or no for binary features, so the answer is 'no', meaning no direct address to the reader."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's meaningful action centers on two main places: Gran's house and garden, with the playhouse at its far end, and the couple's home, which is glimpsed through phone calls and Don's spare room. Hearthside, the doctor's office, and the car appear briefly and mostly as places visited or discussed. All of these sit within one town, so the story does not span multiple regions or worlds. Because the physical world is concentrated in roughly two locales rather than many scattered ones, 'two to four' fits better than 'many within one region.'"
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: Treasure Island (Gran's reading lessons), the 'fascist house elf' jibe that evokes Harry Potter, the Cornwall magnet, Bara Brith, and the 'hostage negotiators' comparison. These are scattered and mostly brief. The passage's texture comes mainly from its own invented sci-fi vocabulary (shuttle, azimuth, crossing, VEIL/TIDE labels) rather than from allusion, so the allusions are present but not dominant or shaping the whole text."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Beyond the central story of Gran's decline and the care decision, the narrative develops a substantive second arc: Clara and Don's marriage, which drifts through his immersive-work absorption, a confrontation at the kitchen table, a reconciliation, and a changed marriage by the end. Further threads include Tom's death and grandfather's backstory, and the Hearthside placement plot. These arcs are woven together, with Don's withdrawal informing Clara's view of Gran's 'address' and the care decision, so they are more than one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Clara is sympathetic and the narrative affirms her choice to tear up the consent forms and keep Gran at home with support. However, she is also shown as defensive, evasive, and unkind: she snaps at Don, hides the Hearthside leaflet, and wishes him to be 'unplugged' from his worlds, while being prone to controlling urges. The story does not condemn or fully idealize her; it presents her as a loving but flawed caregiver whose choices carry both merit and cost."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly rendered through bodily sensation and figurative language: the doctor's words 'stirred in me like trapped insects,' desperation rises 'thin and metallic,' 'my throat closed,' 'my heart broke cleanly,' a knot of tension 'eased like a knot acknowledging fingers,' and the narrator 'gripped my cup too tightly' or has a 'shaking hand.' Explicit labels appear only occasionally (e.g., 'ashamed to name'), and behavioral cues (tea-making, tearing the forms) carry much of the meaning, but the dominant mode is embodied metaphor rather than action alone or ambiguity."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main timeline moves forward in clear order, but the story has a moderate number of embedded flashbacks: the playhouse's construction when Clara was six, Tom's death, the 1968 marigold argument, the post-wedding step scene, Don's early café days, and Clara's childhood fever. Each is signaled by memory cues and handled smoothly rather than fragmenting the sequence. The story also makes two larger forward leaps, the months of care that follow the refusal and the post-death coda. These are frequent and noticeable but not sharp or disorienting, so the disruption is moderate rather than high or minimal."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "燃烧的猫王",
+  "prompt_id": 1101,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in several exchanges (the bicycle and map scene, the Elvis and folklore conversations, the farewell at the door), but these are short and scattered. Large sections, including the reflective passages in sections four, nine, and ten and the closing coda, are pure first-person narration and interior commentary. Dialogue is present but clearly subordinate to narration, so it fits 'rare but present' better than a balanced mix."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator uses generic second person ('你') and once addresses 'you all' ('你们的默认设置') in the sense of the suburb's conformist norms, but never addresses the reader as a reader or audience. Phrases like 'I need to stop here' and 'in this place I should write an ending' are self-reflexive asides about the narration, not appeals to a reading audience. The story keeps its narrator-to-self or narrator-to-memory frame throughout."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story's meaningful action stays within one suburban region: Maple Leaf Road, 17号 (Lindy's house), the narrator's home and garage, the park at the end of the street, and the abandoned nursery reached by a dirt road. Several distinct spots are inhabited, but they are all part of the same suburb. Other places (the aunt's city, the college, later cities, Graceland, Sun Studio) are mentioned or summarized rather than inhabited, so they do not make the story multi-regional."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: Elvis Presley's 1953 Sun Studio recording, Graceland, Hollywood's golden age and vanished studios, a 1920s-style haircut, Gaslight-era photography, Bolivian textile practices, and the octopus-neuron article. The Elvis thread shapes one chapter, and Hollywood recurs as a motif. However, these references are not dense enough to dominate the texture; much of the prose relies on interiority, metaphor, and the narrator's own observations. That places the passage between 'several allusions but not dominant' (3) and 'frequent allusions that shape the passage' (4), and 3 fits better."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized around one central arc: Lindy's plan to burn the Elvis scarecrow at the nursery. Several secondary threads run alongside it: the narrator's unrequited infatuation, his reading of Hollywood and folklore lore, and the mother's death that surfaces late through the father's visit. These are substantive but subordinate and do not form a multi-character ensemble or several interwoven arcs, so 'one or two minor subplots' fits better than 'multiple interwoven subplots'."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator-protagonist is neither heroized nor condemned. He admires Lindy and actively helps with the burning, yet he feels dread, recognizes the act as close to violence, and admits he should perhaps have stopped it. His passivity and observing stance are shown with some self-awareness, and the closing refuses a verdict: he cannot say whether the burning was redemption, destruction, or something else, or whether it should have happened. That open moral uncertainty points to an ambivalent evaluation rather than a clear critique of a tragic flaw or a heroic or antiheroic framing."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main action of the summer runs in mostly linear order, from the moving van and first meeting through the friendship, the bonfire night, and the family revelation. The disruption comes from a retrospective adult frame: the narrator repeatedly steps forward ('很多年之后', 'years later', the coda with the stone and the vanished lot) and makes prolepses such as 'I never will know'. These jumps are frequent and reshape how the events are read, but they are signposted and do not scramble the chronology of the core story. That places the story in the middle of the scale rather than at the fragmented end."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often rendered through bodily sensations and extended metaphors rather than labels or pure action. The narrator's feelings surface as physical experience: a throat blocked from within, a stomach that tightens, a 'pebble striking glass,' a 'low fever' of dread, heat and cold as emotional texture. Simile is dense throughout, such as the lonely child compared to a small asteroid and the wind-scoured stone sinking into deep water. Explicit labels appear occasionally ('我迷恋林迪', '恐慌'), and Lindy's emotions are shown through behavioral cues like her silences and watching the fire, but these are the minority. Suppression is present ('我无法给它一个清晰的名字'), yet the story repeatedly gives the emotion a sensory or metaphorical body rather than leaving it consistently ambiguous."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

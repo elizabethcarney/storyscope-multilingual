@@ -1,0 +1,67 @@
+{
+  "story_title": "ರೇಷ್ಮೆ ಸ್ಟಾಕಿಂಗ್‌ಗಳ ಒಂದು ಜೋಡಿ",
+  "prompt_id": 2641,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales (the home kitchen and yard, city streets, a department store's second floor, a shoe section, a restaurant, a theatre, and a cable car), but all of them lie within a single city. That exceeds the four-locale ceiling of option 2, and nothing suggests travel beyond one region, so option 3 fits best."
+    },
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story is overwhelmingly narrated in close third person, with long passages of interior reflection, description of the city, and summary of Mrs. Sommers's budgeting and feelings. Direct speech is almost absent: the only quoted lines are the saleswoman's remark about the price and Mrs. Sommers's single question about the size. Dialogue is therefore far rarer than narration, which rules out the balanced, frequent, or dialogue-dominated options."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and close to Mrs. Sommers throughout. Nothing addresses the reader or audience as 'you'; the only second-person forms occur inside quoted speech, such as the saleswoman's 'Madam' and the children's 'Mother, where is this?', which are dialogue rather than direct address to the reader. The feature's value list names 'no direct address' and 'direct address present', but the format rules require 'yes' or 'no' for binary features, so I used 'no' to mean no direct address to the reader."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single line of action: Mrs. Sommers's one Saturday of spending, dining, and theatre-going, ending on the cable car. No secondary arcs or parallel storylines interweave with this main thread. Her family appears only as background obligations, not as developed subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is sympathetic toward Mrs. Sommers. It honors her dignity, her long years of sacrifice, and her brief reclaiming of self. It also presents her indulgence as a 'mild betrayal' and a 'pleasant deception' that leaves her family's needs unmet. The story neither celebrates her as a heroic figure nor condemns her as having a tragic flaw. It holds the pleasure and the cost in tension, ending with her return to duty."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has few explicit allusions to external texts, myths, history, or brands. Its references are mostly generic cultural artifacts: a cable car, a matinee theatre notice, silk stockings, and a restaurant with silver cutlery. None of these is a named external work or historical event, and none shapes the passage's texture. Several allusions are present but minor, so the story fits 'one_or_two_minor_allusions' rather than 'several_allusions_but_not_dominant'."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story runs mostly in chronological order across a single day, from Saturday morning through the shopping, lunch, matinee, and evening cable car ride. The only notable disruptions are brief retrospective passages: the paragraph on her past comfortable life before poverty set in, and a few reflective asides about her earlier self. These are short and smoothly woven in without sharp jumps, and the forward flow is never seriously broken, so the rating is low rather than moderate or high."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Mrs. Somers's emotions are mostly rendered through bodily sensation and figurative language rather than labels. Her fingers guard the money 'as if they might slip away,' the silk registers as cool water on the skin, her body feels a 'weight-release,' and her longing is described as a 'silent yearning' and a 'bodily demand.' Metaphors such as the dam-water flood, the arrow of conscience, and the stopped clock of the day carry feeling. Explicit labels occur only sparingly (e.g., 'guilt did not come,' 'regret'), and behavioral cues such as gestures and purchases support rather than dominate. Suppression is not the dominant mode, since her feelings surface clearly, though often indirectly."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

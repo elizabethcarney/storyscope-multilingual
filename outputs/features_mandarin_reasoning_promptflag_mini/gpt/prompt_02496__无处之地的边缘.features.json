@@ -1,0 +1,96 @@
+{
+  "story_title": "无处之地的边缘",
+  "prompt_id": 2496,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience as 'you'; it stays in third-person narration and character dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require direct address to the reader or audience. It specifies characters, setting, and events, but nothing about second-person narration or breaking the fourth wall, so this is a stylistic choice by the writer."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct locales: the town of Inbetween/Nowhere, the Very Memorial Library (including its underground archive), and the cliff-edge/world border beyond the town. These are a few clearly differentiated places, not just one room, but also not many separate regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "罗琳·卡拉韦（Lorraine Carraway）是无处之地（Nowhere）的非常纪念图书馆（Very Memorial Library）的图书管理员，她遇到了三只穿着考究、具有感知能力的狗——巴斯克维尔（Baskerville）、斑点（Spot）和罗孚（Rover）——它们正在寻找一部特定的、尚未写成的小说。在她的男友威尔（Will）沿着他们这个被建造出来的世界那真实的边缘爬下去后失踪，而那三只狗又在图书馆里肆意破坏，罗琳必须面对他们共享现实的谜团",
+      "prompt_reasoning": "The prompt clearly supplies a small set of locations: Nowhere, the Very Memorial Library, and the world’s real edge where Will falls away. That makes a two-to-four-locale structure a direct consequence of the required story events."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial direct speech throughout, especially in the dogs’ conversations with Roland and in the later exchanges about the world and the missing story, but narration and lush description still occupy a large portion of the text. Dialogue is frequent, though not dominant enough for a 5.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story with dialogue-capable setup, but it does not specify how much dialogue there should be. The frequent dialogue is an authorial choice rather than something explicitly dictated by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage is densely allusive: it invokes Sherlock Holmes's Baskerville imagery, editorial and theatrical conventions, and broader metafictional references to unfinished novels and story worlds. These references are frequent and structurally important, though not so overwhelming as to be the sole organizing principle.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does name specific allusive elements—Baskerville, an unrealized novel, a built world, and the shared reality mystery—which can encourage intertextual references, but it does not require dense allusion or any particular external texts or myths beyond the named dog Baskerville-like figure. The density is therefore not mainly prompt-determined."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is driven by one main arc—Ro琳’s search for Will and her decision to rewrite the world—with only a few secondary threads (the dogs’ quest, the town’s gradual erasure, and the library’s hidden archives) that support rather than interweave as independent subplot lines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a central plot involving Lorraine, the dogs, Will’s disappearance, and the mystery of their shared reality. It does not prescribe additional subplots beyond that, so whether the story has one or two minor supporting arcs is mostly a writerly choice."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The story ultimately frames Ro琳 positively: she chooses courage, authorship, and responsibility, saves the town from collapse, and is treated as a heroic protagonist whose risks are morally justified and life-giving rather than flawed or antiheroic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames Lorraine as the protagonist who must confront a mystery and decide how much risk to take, which supports a heroic reading. However, it does not explicitly require the narrative to evaluate her affirmatively or heroically, so this moral stance is not fully prompt-given."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across time: from the opening moment to a sustained flashback about Will, then back to the present, and it also invokes future-oriented manipulation as the story changes the world through writing. These shifts are frequent and sometimes sharp, clearly disrupting straightforward chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt contains events that naturally invite temporal disruption: Will has already disappeared after climbing down the world’s edge, and the story is about an untold novel and a shifting reality. Still, it does not require extensive flashbacks or sharp time jumps, so the high degree of chronological discontinuity is not directly specified."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly, such as '忧郁' (melancholy), '歉意' (apologetic), '困惑' (confused), '紧张' (tense), and '平静' (calm). Although there are also sensory metaphors, the dominant method of conveying character emotion is explicit labeling.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names the key emotional stakes—Lorraine must confront the mystery and decide how much risk to take—but it does not specify how emotions should be represented, whether through labels, sensations, or action. The dominant use of explicit emotion labels is therefore a stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

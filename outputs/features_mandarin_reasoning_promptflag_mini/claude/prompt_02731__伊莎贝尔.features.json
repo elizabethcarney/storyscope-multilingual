@@ -1,0 +1,96 @@
+{
+  "story_title": "伊莎贝尔",
+  "prompt_id": 2731,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is retrospective and self-referential, but it never directly speaks to the reader or audience using second-person address or explicit invocation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a first-person retrospective story ('叙述者回忆自己...'), which makes direct reader address unlikely, but it does not explicitly require or forbid breaking the fourth wall. So the absence of direct address is a stylistic choice rather than a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is grounded in original, self-contained realism and does not rely on explicit references to external texts, myths, historical events, brands, or cultural artifacts. Any place names or period details function as setting rather than allusion.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies an original neighborhood story with named characters and events, but it does not ask for references to outside texts, myths, brands, or historical/cultural artifacts. The low allusion density is therefore not directly supplied by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits Perro Street and its immediate surroundings, but it also meaningfully moves to other nearby places such as the hospital, the narrator's later home, and Isabel's apartment. These are several distinct locales, yet all remain within a relatively limited geographic and social sphere rather than spanning many regions.",
+      "prompt_driven": true,
+      "prompt_basis": "在一个衰败、充满种族主义的社区里长大的",
+      "prompt_reasoning": "The prompt clearly establishes a main community setting and several named scenes/locations tied to the required events: the degraded neighborhood, Split and Bone's home life, the murder, Norris Crane's suicide, and care for Isabel. That naturally supports a small set of distinct locales rather than one single place or a wide geographic spread."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single coming-of-age / memory-driven main arc centered on Danny, Split, and Isabel. It includes a couple of secondary threads—Marcus Weber’s killing and Norris Crane’s suicide—but they function as thematic incidents rather than full interwoven subplot arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "也见证了可怕的残酷事件，比如一名黑人少年的谋杀，以及诺里斯·克雷恩的悲惨自杀；在这样的世界里，连像利奥这样的家人也会被仇恨吞噬。请探讨叙述者如何在占上风的严酷与道德妥协之中，最终承担起照顾伊莎贝尔的责任",
+      "prompt_reasoning": "The prompt explicitly requires several secondary incidents besides the main arc: Split caring for Bone, the murder of a Black boy, Norris Crane's tragic suicide, and the narrator taking responsibility for Isabel. This makes one or two minor subplots or secondary arcs a direct result of the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative condemns racism, cruelty, and the corrosive effects of the neighborhood, but it does not present Danny as purely heroic or purely flawed. Instead, it offers a morally mixed, reflective stance: people are damaged by their environment, yet compassion and restraint still matter.",
+      "prompt_driven": true,
+      "prompt_basis": "请探讨叙述者如何在占上风的严酷与道德妥协之中，最终承担起照顾伊莎贝尔的责任",
+      "prompt_reasoning": "The prompt asks the story to explore the narrator's struggle amid harshness and moral compromise, not to present the protagonist as purely virtuous or purely blameworthy. That directly supports a morally mixed or ambivalent stance toward the central protagonist."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated in reflective prose, with only occasional direct quoted speech used at key moments. Dialogue appears repeatedly, but it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify dialogue level. It only asks for a short story about particular events and themes, so whether speech is rare or frequent is up to the writer, not directly determined by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is largely chronological, but it repeatedly jumps forward across years (childhood to adolescence, then adulthood, then later deaths and present-day visits). These shifts are clear and somewhat disruptive, though not so fragmented that the story becomes highly non-linear.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt calls for a retrospective memoir-like story about growing up and later events, which encourages movement across time, but it does not explicitly require repeated jumps or discontinuous chronology. The specific degree of temporal discontinuity is therefore not directly dictated by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly, such as 'hatred,' 'fear,' 'sad,' 'tired,' 'anger,' and 'dead inside.' Although there are also physical and behavioral descriptions, the dominant mode is explicit labeling of emotions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names several emotionally charged situations and themes, but it does not specify how emotions must be represented. Direct emotional labels versus metaphorical or behavioral expression is a stylistic decision left to the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "母亲还是继母",
+  "prompt_id": 1093,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story contains no explicit references to external texts, myths, named history, brands, or cultural artifacts. The custody dispute over a baby between two women echoes the biblical Judgment of Solomon, but that parallel is structural and never signaled in the text. Setting details like 慈善院, 巴贾林 and the northern line are invented or generic. The passage therefore has no clear allusions, which fits value 1 better than 2, since 2 requires at least one or two actual minor allusions."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The present-tense action takes place almost entirely in one railway station: the waiting hall, the gate, the platform, and the train. The story ends by walking to the station's police room, which is still inside the station. Other places (the market back alley, the garment workshop by the river, the village where Elena was ill, the mill lane where the midwife lives, the northern and southern routes) appear only in backstory or dialogue and are never inhabited. The station is the one meaningfully inhabited locale, so the story fits the single-location option better than the two-to-four-locale option."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and stays inside the scene. Its 'you' forms appear only in dialogue between characters, such as Harvedar's 'you' to the two women, and never turn toward the reader or an audience as such. The closing reflections on 'the word mother' are framed as the narrator's observations, not as an address to the reader. The response uses the value list's 'no direct address' option rather than the bare 'no', since the list is the stated authority for allowed values."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is frequent and drives the central confrontation between Sayа and Elina, with many back-and-forth exchanges. However, the narration is not merely linking: the opening scene-setting, the detailed physical descriptions, and especially the long interior passages on Havier's reasoning and the closing reflections carry substantial weight. Because the narration is more than minimal connective tissue, the balance fits 'balanced mix' better than 'dialogue is frequent with some narrative linking'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around a single custody dispute at the train platform. Secondary threads exist, such as Saya's caravan and the lost train ticket, Elena's factory job and illness, and the orphanage epidemic. These are backstory or contextual pressures rather than independent arcs that interweave with the main plot, so they fit minor subplots better than multiple interwoven or ensemble arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently presents Hawiljdar as humane, perceptive, and morally serious. He rejects simplistic condemnation, recognizes the desperation behind Elena's abandonment, and devises a compromise that protects the child's attachments. The ending affirms his insight that 'motherhood' is not a single legal category. His occasional threats of legal action are framed as pressure toward a just resolution, not as a flaw the narrative critiques, so the stance is affirmative rather than ambivalent or critical."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story runs almost entirely in chronological, real-time sequence: the station scene unfolds minute by minute as the train approaches, arrives, and departs. Backstory enters only through characters' testimony (the abandonment seven months earlier, the illness, the search), which is brief and clearly framed as recollection. The only forward leaps are a short look ahead to tomorrow's hearing and a closing image, and these are mild and do not fragment the sequence. The disruption is noticeable but gentle, so 2 fits better than 1 (which would mean no jumps at all) or 3 (which would mean frequent or sharp reordering)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and figurative language rather than labels or action alone. Examples include Haveerdar's '心里沉了一下', Yilena's 'shoulders trembling' and 'face deathly pale from humiliation', Sayi's 'eyes reddening', and metaphors such as the quarrel 'like two knives grinding sparks' and the frost on the window as hollow law. Explicit labels appear occasionally ('她恨', '愤怒'), and behavioral cues are frequent, but the dominant mode is embodied description and metaphor. Emotions are not consistently ambiguous or suppressed, since the narrator readily names and describes them."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

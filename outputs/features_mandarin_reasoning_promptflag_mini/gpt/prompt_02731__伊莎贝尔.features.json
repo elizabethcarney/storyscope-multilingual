@@ -1,0 +1,96 @@
+{
+  "story_title": "伊莎贝尔",
+  "prompt_id": 2731,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is overwhelmingly centered on one neighborhood/street and the adjacent houses, with other places (factory, bridge, school, clinic, garage) functioning as minor extensions of the same local setting rather than separate meaningful locales.",
+      "prompt_driven": true,
+      "prompt_basis": "写一个短篇故事，讲述叙述者回忆自己是在一个衰败、充满种族主义的社区里长大的，贫困和暴力是那里不变的常态。",
+      "prompt_reasoning": "The prompt specifies a single degraded community as the story's setting, and the listed events all occur there. That naturally supports a story concentrated in one primary locale rather than multiple distinct settings."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is reflective and first-person, but it never directly addresses the reader or an audience with second-person language such as 'you'.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a remembered first-person story but does not require direct address to the reader. A no-direct-address narration follows from the retrospective setup, not from any explicit instruction to address an audience."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is driven by original social realism and metaphor, with no clear references to external texts, mythic figures, historical events, brands, or recognizable cultural artifacts beyond generic institutions like churches, police, and factories. Any echoes are thematic rather than allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names characters and situations, but it does not ask for references to external texts, myths, history, brands, or cultural artifacts. So a lack of clear allusions is not specifically mandated by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated in exposition and reflection, with only occasional quoted speech such as Leo's remarks and other brief reported dialogue. Direct speech appears, but it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt requires dialogue-heavy scenes; it asks for a remembered, reflective short story about specific events and moral themes. That makes a mostly narrated, low-dialogue style plausible, but not directly specified."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative has one main throughline centered on the narrator’s moral awakening and care for Isabel, with a few smaller interwoven arcs involving Split, Bone, Darnell, Norris, and Leo, but these function as supporting examples rather than fully developed parallel subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "请探讨叙述者如何在占上风的严酷与道德妥协之中，最终承担起照顾伊莎贝尔的责任，揭示出在这片荒凉之中一种出乎意料、来之不易的温情。",
+      "prompt_reasoning": "The prompt does supply several supporting incidents and figures—Split and Bone, the murder, Norris Crane's suicide, Leo, Isabel—but it mainly directs a central arc about the narrator's responsibility for Isabel. Having only one or two minor subplots is therefore a reasonable consequence of the prompt's structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist is not framed as purely heroic or purely flawed; the story emphasizes guilt, passivity, and complicity alongside compassion and responsibility, presenting him as morally mixed and redeemed only partially through later action.",
+      "prompt_driven": true,
+      "prompt_basis": "请探讨叙述者如何在占上风的严酷与道德妥协之中，最终承担起照顾伊莎贝尔的责任",
+      "prompt_reasoning": "The prompt emphasizes harshness, moral compromise, and the narrator's eventual responsibility, which implies a mixed moral framing rather than a purely heroic one. The protagonist is to be shown amid complicity and tenderness, so an ambivalent moral stance follows from the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ emotions are often directly named in the narration (e.g., fear, shame, anger, tenderness, hatred, anxiety), rather than mainly inferred from metaphors or only from actions.",
+      "prompt_driven": true,
+      "prompt_basis": "嘴唇裂开的斯普利特对他残疾女儿骨头无的温柔却绝望的照料，也见证了可怕的残酷事件，比如一名黑人少年的谋杀，以及诺里斯·克雷恩的悲惨自杀；在这样的世界里，连像利奥这样的家人也会被仇恨吞噬。请探讨叙述者如何在占上风的严酷与道德妥协之中，最终承担起照顾伊莎贝尔的责任，揭示出在这片荒凉之中一种出乎意料、来之不易的温情。",
+      "prompt_reasoning": "The prompt explicitly names emotional states and moral feelings such as cruelty, tenderness, desperation, hatred, and warmth. That makes explicit emotion labeling directly supported by the prompt's content."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative moves repeatedly across time: childhood, fourteen, later winters, subsequent years, and finally the present. These jumps are noticeable and frequent, but the story still maintains a mostly linear throughline anchored by the narrator's retrospective account, so it is not maximally fragmented.",
+      "prompt_driven": true,
+      "prompt_basis": "请探讨叙述者如何在占上风的严酷与道德妥协之中，最终承担起照顾伊莎贝尔的责任",
+      "prompt_reasoning": "The prompt is framed as a retrospective account of childhood growing into later responsibility, and it references multiple life-stage events: growing up there, witnessing killings and suicide, and eventually taking care of Isabel. That encourages jumps across time rather than a strictly continuous present-tense chronology."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "我们脚下的冰层",
+  "prompt_id": 1182,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial and recurs across most sections (the bird exchanges in section one, the whiskey scene in section two, the lunch and supper confrontations, and the frozen-lake exchange in section seven). However, long stretches of interior reflection, backstory exposition, and atmospheric description carry much of the text, so dialogue does not dominate. That places it between 'rare but present' and 'frequent with narrative linking', closest to a balanced mix."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has very few explicit allusions to external texts, myths, history, or brands. The most notable echo is the tapping raven at the window, which recalls Poe's 'The Raven' but is never named or quoted. The remaining cultural touches are generic: whisky, tinned beans, a hunting knife, and a 1987 setting. Nothing shapes the passage the way frequent allusions would, so the density is low but not zero, which fits 'one or two minor allusions' better than 'several allusions but not dominant' or 'no clear allusions'."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Neither the narrator nor Klaude addresses a reader or audience as such. The narrator speaks to Klaude, to himself, and to the crow, and the closing section describes his act of writing without invoking a 'you.' The only reader-directed material is the author's note after the story's end ('作者注'), which sits outside the narration and is not a character's or narrator's direct address. The 'no direct address' option is the closest match to the rule's 'no' value, since the story does not address the reader directly."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's physical world centers on three distinct locales: Frozen Bend Lake (the ice and the lake's center), the hunting cabin on its shore, and the narrator's home dining room in the frame of the final section. The town and the 1987 summer memory at the same lake and cabin add little new physical ground. Three locales fits 'two to four' better than 'many within one region,' which implies a larger number of distinct sites than the text actually develops. The lake and cabin are the dominant settings, so the value is not 1, but the story does not range widely enough for 'many' or multi-regional."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one central line: the shared murder of Jimbo, its cover-up, and the narrator's slow move toward confession. Secondary threads exist, namely Abby's unresolved wait for her missing father, Clyde's insomnia and breakdown, and the raven as recurring motif. These are real but remain minor and are never developed into independent arcs. Only three characters are involved, so there is no ensemble structure, and the threads are not substantial enough to call the plot free of subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is complicit: he silently watches the killing and helps dispose of the body, and the text explicitly condemns his failure to stand up as a guilt deeper than the act itself. Yet the story does not simply condemn him. It frames him sympathetically, as a man trapped by a year of suppressed guilt, and ends with him moving toward conscience and confession, though the outcome is left open. The evaluation is therefore mixed rather than affirmative (he does not heroically resolve the situation), subversive (the narrative does not valorize his transgression), or a clear critical tragic flaw (the text leans toward moral reckoning and sympathy rather than a single fatal flaw as the story's verdict)."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly linear within a single winter day at the lake, but it has regular, clearly marked disruptions. Section 1 hints at a past event with '往年' and 'the crow,' section 2 includes a 1987 flashback, section 3 jumps back to last January's killing and then to the present, and the ending jumps forward to 'the third day' while the narrator writes. These shifts are signposted and their order is mostly recoverable, so they are noticeable but not sharply fragmenting. This fits a moderate level (3) rather than a fractured, highly disruptive structure (4–5)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily sensation and figurative language. The narrator's heart 'skips three beats' and his 'spine goes numb,' a feeling 'sinks' like a hook, and something 'drops' in his throat. Klaus's voice 'cracks' like ice, and his eyes hold a 'burned-out light.' The lake's ice serves as a recurring metaphor for fragile secrets. Explicit emotion labels are rare; the few that appear ('愧疚', '恐惧') are mostly negated or listed among possibilities. Behavioral cues such as shrinking shoulders and clenched fists support the pattern but do not dominate it, and the emotions are not consistently ambiguous or suppressed, since they are rendered vividly in the body and imagery."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

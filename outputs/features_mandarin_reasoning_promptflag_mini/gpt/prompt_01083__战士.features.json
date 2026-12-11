@@ -1,0 +1,96 @@
+{
+  "story_title": "战士",
+  "prompt_id": 1083,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in third person and no character or narrator directly addresses the reader or audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt never asks the narrator to address the reader, and it instead specifies a straight narrative about Ava and Mike. A third-person, non-addressing narration is therefore not directly dictated by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial narration and interior description, but also multiple dialogue exchanges between Ava and Mike throughout the middle and later sections. Dialogue is frequent, yet narration remains equally prominent, so the text is best described as a balanced mix.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story centered on Ava's trauma and connection with Mike, but it does not specify how much dialogue versus narration to use. The balanced dialogue-to-narration mix is a stylistic choice rather than a required consequence."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the roadside blast site, the forward base/medical area, the shower area, and the sleeping quarters. These are several locales, but all remain within one military camp region rather than spanning multiple regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "在一场简易爆炸装置袭击中侥幸生还、其装甲车辆被焚毁后，急切地寻求与迈克上尉之间一种绝望的、身体与情感上的连接。叙事应深入描写战斗创伤的赤裸余波，探讨军营淋浴间和睡眠舱室中的那种严峻亲密",
+      "prompt_reasoning": "The prompt explicitly supplies several settings: the IED attack, the armored vehicle, and then the barracks shower and sleeping quarters, which naturally supports a small number of locales in one base area."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and does not rely on explicit references to external texts, myths, historical events, brands, or recognizable cultural artifacts. Its imagery and military setting are original to the scene, with no clear allusive texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not request any external allusions, myths, brands, or historical references. A low-allusion passage is not a direct result of the prompt, only consistent with its self-contained military scenario."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it repeatedly disrupts the present with flashbacks to the explosion and immediate aftermath, then later moves to the night and dawn. These jumps are noticeable and meaningful, though not so frequent or fragmented as to be maximally disorienting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story about surviving an IED attack and then moving into aftermath and intimate recovery, which encourages some sequencing, but it does not explicitly require flashbacks or temporal disruption. The degree of chronology shifting is a writerly choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has one main arc (Ava's survival and emotional recovery after the explosion) plus a secondary romantic/intimate thread with Mike. There are no additional substantial subplots or ensemble arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on one main arc: Ava's survival and her desperate connection with Mike, with the shower and sleeping quarters serving as part of that same emotional thread. It does not explicitly call for any additional subplot structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative ultimately sympathizes with Ava and frames her actions as understandable under war trauma, but it does not present her as purely heroic or wholly innocent. It emphasizes survival, guilt, and emotional compromise in a morally complex wartime setting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt emphasizes combat trauma, desperate connection, and affirmation of life under death and destruction, but it does not specify a moral stance toward Ava as heroic, flawed, or mixed. The ambivalent moral framing is an interpretive choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story directly names emotions such as fear, relief, grief, sadness, and the need to cry, and characters also explicitly state emotional states ('I’m afraid to sleep,' 'I know'). Although bodily reactions and actions are present, emotions are most often conveyed through explicit naming and explanation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt calls for depicting trauma and emotional connection, yet it does not require emotions to be named explicitly rather than shown through body language or metaphor. Explicit emotion labels are therefore not directly prompt-determined."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

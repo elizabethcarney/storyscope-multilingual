@@ -1,0 +1,67 @@
+{
+  "story_title": "ಟೆನಿಸ್ ಪ್ರೇಮಿ",
+  "prompt_id": 1058,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Dialogue is a dominant mode throughout: many sections (e.g., eight and nine) are largely rapid exchanges between Meghana and Vikram, with short speech tags and little description. However, the narration is not minimal. Sections such as the opening, the account of their history, the analysis of their relationship, and the closing flight scene contain substantial expository and descriptive passages that frame the dialogue. This places the text between a balanced mix and dialogue-dominant, closest to frequent dialogue with narrative linking."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several real external references: the Madrid Open and Rome tournaments, the WTA rankings system, the Tennis Abstract software, the 1980 Wimbledon final documentary, the 'unicorn' startup idiom, and a passing cricket reference. These recur across the text, but they serve as texture rather than shaping the whole passage, so 'several allusions but not dominant' fits better than 'frequent' or 'very dense.' The main characters and their coach are fictional."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across several distinct places in different countries. Most of the action is in Madrid (hotel room 412, the tennis courts, a restaurant, the city streets at night). It also includes Bengaluru, where the couple first met, Mysore as Vikram's hometown, and an international flight home with Rome and Bengaluru ahead. The spread across Spain and India, plus the transcontinental flight, makes this multi-regional rather than a single region or a two-to-four-locale story."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The italicized coda breaks from the third-person narration with an apologetic address, \"ಕ್ಷಮಿಸಿ\" (\"excuse me\"), followed by a tennis-pun closing line. This speaks to an implied listener or reader outside the story world. The main body of the story is consistently third-person and does not address the reader, so the evidence is limited to this closing passage, but it is a clear instance of direct address."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Meghna's tennis career and her relationship with Vikram. The secondary threads, namely Alexei's coaching authority, the sponsorship and scheduling friction, and Vikram's data-analysis habit, recur and shape the central conflict. They are not developed as independent arcs with their own resolutions, so they fit 'one or two minor subplots' rather than an ensemble of interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Meghna is the focal consciousness and the narrative consistently validates her. She wins matches, reaches the semifinal, rises in ranking, and her boundary-setting ('you are not my coach,' 'sleep') is presented as reasonable and earned. Vikram's over-analysis and control are critiqued, but the story does not frame Meghna's flaws as tragic or her choices as subversive. Her stance is shown as self-possessed and admirable, with only mild friction rather than moral ambiguity about her."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. It moves forward through the Madrid tournament day by day, with clean chapter transitions. The only sharp disruptions are the opening in medias res (the post-match argument, which is then continued in chapter one), a single backstory paragraph about the 18-month-old Bengaluru meeting, and a brief flash-forward coda on the flight home. These jumps are few and clearly signposted, so they do not seriously disrupt straightforward chronological flow. That places the story at the low-disruption end of the scale, but above the minimum because of the opening and the backstory insertion."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are mostly conveyed through what characters do and say rather than named outright. Meghana's frustration shows in her slamming the racket, her closing the discussion with \"ವಿಕ್ರಮ್,\" and her shrugs and silences. Vikram's joy appears as him standing and raising his arm after the winner. Alexei's approval is a head nod, and the couple's affection surfaces in playful exchanges like \"ಮಲಗು.\" Some embodied imagery appears (e.g., his voice \"ಮೈ ತುರಿಸಿದಂತಾಗುವ,\" her back bent with fatigue), and a few labels occur (\"ಕಸಿವಿಸಿಗೊಳ್ಳಿಸುತ್ತಿತ್ತು,\" \"ಕಾಳಜಿ\"), but these are sparse. The dominant mode is observable behavior, so the alternatives of explicit labels, embodied metaphor as the main channel, or consistent ambiguity fit less well."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

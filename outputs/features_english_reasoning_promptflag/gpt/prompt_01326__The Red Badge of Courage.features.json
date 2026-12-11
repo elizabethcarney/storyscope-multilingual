@@ -1,0 +1,96 @@
+{
+  "story_title": "The Red Badge of Courage",
+  "prompt_id": 1326,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story does not address the reader as 'you' or otherwise speak directly to an audience within the narration; even the framing note offers options to the user but does not function as in-story direct address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any direct address to the reader or any fourth-wall device. A story about Henry Fleming in the Civil War can be written either with or without direct address, so this value reflects the writer's choice rather than an explicit prompt requirement."
+    },
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The text is overwhelmingly composed of narrated action, description, and Henry’s interior experience. Direct quoted speech appears only occasionally in brief exchanges, so dialogue is minimal rather than balanced or dominant.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore his internal torment as he struggles with the shame of flight, witnesses the grim reality of death, including Jim Conklin's demise, and grapples with the conflicting emotions of cowardice and a desperate desire for a \"red badge of courage\" amidst the smoke and din of battle.",
+      "prompt_reasoning": "The prompt emphasizes Henry Fleming's internal torment, fear, shame, and emotional struggle, which strongly pushes the story toward introspective narration rather than dialogue-heavy scenes. That makes a very low dialogue proportion mainly a consequence of the prompt's requested focus."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only limited explicit cultural/textual reference: the title-concept 'red badge of courage' and indirect Civil War framing. It does not build its style through frequent named allusions to myths, history, brands, or external texts.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story following Henry Fleming, a young Union soldier who idealizes battlefield glory but confronts his own overwhelming fear in the chaotic first engagements of the Civil War. Explore his internal torment as he struggles with the shame of flight, witnesses the grim reality of death, including Jim Conklin's demise, and grapples with the conflicting emotions of cowardice and a desperate desire for a \"red badge of courage\" amidst the smoke and din of battle.",
+      "prompt_reasoning": "The prompt explicitly invokes Henry Fleming, Jim Conklin, the Civil War, and the phrase \"red badge of courage,\" all of which are references supplied by the prompt itself. While it does not demand many allusions, the assigned low-but-present allusion density follows from those named elements."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is dominated by Henry’s central arc of imagined heroism, panic, flight, shame, and partial moral awakening. Secondary material exists mainly in minor supporting arcs such as Jim Conklin’s death and Wilson’s changed demeanor, but these remain subordinate rather than forming multiple fully interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story following Henry Fleming, a young Union soldier who idealizes battlefield glory but confronts his own overwhelming fear in the chaotic first engagements of the Civil War. Explore his internal torment as he struggles with the shame of flight, witnesses the grim reality of death, including Jim Conklin's demise, and grapples with the conflicting emotions of cowardice and a desperate desire for a \"red badge of courage\" amidst the smoke and din of battle.",
+      "prompt_reasoning": "The prompt mainly specifies Henry's central arc and also requires at least one secondary event involving Jim Conklin's death. That supports the presence of a primary plot with one or two minor subordinate arcs rather than multiple interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither celebrates Henry straightforwardly nor condemns him as purely fallen. It presents his cowardice, vanity, and self-deception critically, yet also grants him psychological complexity and the possibility of growth, ending in unresolved but genuine moral development.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story following Henry Fleming, a young Union soldier who idealizes battlefield glory but confronts his own overwhelming fear in the chaotic first engagements of the Civil War. Explore his internal torment as he struggles with the shame of flight, witnesses the grim reality of death, including Jim Conklin's demise, and grapples with the conflicting emotions of cowardice and a desperate desire for a \"red badge of courage\" amidst the smoke and din of battle.",
+      "prompt_reasoning": "The prompt requires that Henry both idealize glory and confront overwhelming fear, shame, cowardice, and desperate desire. That setup directly calls for a morally mixed treatment rather than a purely heroic or purely condemnatory one."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly chronological, moving from pre-battle expectation through one day of combat and its aftermath. There are a few retrospective references to Henry’s earlier imaginings and farm-field memories, but these are brief and do not sharply disrupt the forward temporal flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt presents a fairly linear sequence of events around Henry's early battle experiences, but it does not explicitly require a mostly chronological structure or forbid major time shifts. The assigned low discontinuity is therefore more a narrative choice than a direct prompt consequence."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration repeatedly names emotions directly—fear, anxiety, shame, joy, relief, self-contempt, horror, panic—rather than leaving them mainly to implication or ambiguity.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt strongly emphasizes Henry's emotional life, it does not require those emotions to be conveyed through explicit naming rather than metaphor, embodiment, or action. The specific mode of emotional expression is a stylistic choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through multiple meaningful locales—camp, marching fields, battle lines, woods, roads with wounded men, a dying field, and return to camp—but all remain within the same wartime regional theater rather than spanning distant regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story following Henry Fleming, a young Union soldier who idealizes battlefield glory but confronts his own overwhelming fear in the chaotic first engagements of the Civil War. Explore his internal torment as he struggles with the shame of flight, witnesses the grim reality of death, including Jim Conklin's demise, and grapples with the conflicting emotions of cowardice and a desperate desire for a \"red badge of courage\" amidst the smoke and din of battle.",
+      "prompt_reasoning": "The prompt fixes the story in the chaotic first engagements of the Civil War and mentions movement through battle conditions, which naturally confines the action to many nearby wartime locales within one region rather than distant settings. That makes this location scope mainly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

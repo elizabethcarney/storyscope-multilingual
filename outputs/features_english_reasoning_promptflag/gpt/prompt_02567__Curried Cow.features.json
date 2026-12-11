@@ -1,0 +1,96 @@
+{
+  "story_title": "Curried Cow",
+  "prompt_id": 2567,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is told in first person but never directly addresses a reader or audience with phrases like 'reader' or 'you'; it remains an internal retrospective narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, setting situation, plot outcome, and approximate length, but it does not require or forbid directly addressing the reader. So the absence of fourth-wall breaking is a writerly choice rather than a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story is predominantly narrated with substantial descriptive and expository passages, but it also includes recurring stretches of direct quoted speech from Aunt Patience, Reverend Huggins, and others. Dialogue is clearly present and important, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not prescribe how much dialogue the story should contain relative to narration. A balanced mix is compatible with the requested short-story form, but it is not directly specified."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered on Aunt Patience’s farm in southern Michigan, but it meaningfully inhabits several distinct spaces within that setting: the house/kitchen at supper and prayers, the barn and Phœbe’s stall for the main action, and adjacent farm areas like the granary/machine shed/yard. Jackson and Tecumseh are mentioned but not actually inhabited as scenes.",
+      "prompt_driven": true,
+      "prompt_basis": "transforming the chaotic Michigan farm into a place of relative peace",
+      "prompt_reasoning": "The prompt anchors the story in a Michigan farm and its transformation into relative peace, which directly constrains the story toward a small number of farm-related locales rather than many regions or worlds. The assigned value of two to four locales follows mainly from that farm-centered setup."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit cultural and textual references that shape its comic-elevated style: Old Testament/Leviticus/Jacob-Laban/Satan/serpent, Christian clerical language, Dutch platter, spiritualism, artillery/grapeshot, and place-based frontier references like Jackson and Tecumseh. These allusions are recurrent and stylistically important, though the story does not depend so densely on external references as to require them for basic comprehension.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt names Reverend Huggins and Aunt Patience, it does not ask for a heavily allusive style or require references to scripture, history, or other cultural materials. The density of allusion is therefore a stylistic choice beyond the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told mostly in linear order, moving from Aunt Patience’s marriage announcement into the Phœbe problem and then through the Reverend’s solution. There are some retrospective references to earlier events and brief summaries across days and weeks, but these do not sharply disrupt chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a basic before-and-after plot sequence—Phœbe faces a new challenge, Huggins devises a method, the farm is transformed—but it does not require flashbacks or temporal disruption. The mostly linear chronology is thus only loosely encouraged, not directly specified."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are chiefly shown through what characters do and how they physically react—Aunt Patience gripping the granary corner, Amos crowing, Ph\u000153be trembling, the Reverend pausing and smiling slightly—rather than through direct emotion labels or sustained inner sensation language.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions should be represented—whether via explicit labels, bodily sensation, behavior, or ambiguity. That dominant expressive mode is a narrative choice, not a direct prompt consequence."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the problem of Phœbe’s violent kicking and Reverend Huggins’s attempt to solve it. Secondary material exists—Aunt Patience’s surprising marriage and the gradual warming of her attitude toward her husband—but these are minor supporting arcs rather than multiple equally interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt supplies a main plot about Phœbe, Aunt Patience's marriage, and Reverend Huggins's ingenious deception, but it does not mandate any particular number of subplots. Having one or two minor secondary arcs is a compositional choice."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats Reverend Huggins as clever, effective, and admirable. His ingenuity restores order to the farm, earns community respect, and improves domestic life; the ending confirms his success rather than criticizing or morally undercutting him.",
+      "prompt_driven": true,
+      "prompt_basis": "devises an unconventional and highly ingenious method to finally subdue the notoriously recalcitrant Phœbe, transforming the chaotic Michigan farm into a place of relative peace",
+      "prompt_reasoning": "The prompt explicitly frames Reverend Huggins as successfully devising an 'ingenious' method that 'finally' subdues Phœbe and brings 'relative peace.' That wording strongly directs the story toward a positive, admiring stance on him."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

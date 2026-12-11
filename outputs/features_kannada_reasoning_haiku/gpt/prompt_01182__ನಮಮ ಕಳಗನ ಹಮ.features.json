@@ -1,0 +1,67 @@
+{
+  "story_title": "ನಮ್ಮ ಕೆಳಗಿನ ಹಿಮ",
+  "prompt_id": 1182,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted speech recurs throughout in substantial exchanges (the 'Light the fire' opening, the argument over the drowning, the final confrontation), so dialogue is clearly not rare. However, long descriptive and interior passages (the lake, the cabin, the memories of the night, the closing reflection) carry much of the text, so dialogue does not dominate or merely link narration. That places it between options 3 and 4, and the sustained narrative weight favors the balanced mix."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly all of the story takes place on Bent Iron Lake, in and around a single isolated cabin on the ice. The town, the home, and the police appear only as distant references or in the brief closing summary, so the story meaningfully inhabits one primary location rather than several distinct locales."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains almost no explicit allusions to external texts, myths, history, brands, or cultural artifacts. Its references are mostly generic or local: ice augers, tip-ups, kerosene, and a police inquiry. The closest candidates are the courtroom-style phrase 'ಸಾಕ್ಷಿ ಕುರ್ಚಿ' (witness chair) and the crow as an omen-like figure, which may faintly evoke literary or folk traditions without naming them. These are one or two minor touches, not a texture that relies on external references, so the score sits at the low end."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on the narrator, Clad, and the buried crime. Secondary threads exist but stay minor: the police inquiry that fades out, the mention of Jimbo's sister, and the crow as a recurring motif. None of them develops into an independent arc with its own resolution, and there is no ensemble of interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is complicit in Jimbo's death and later considers letting Clad drown to keep the secret, which argues against a heroic reading. He also makes a genuine effort to save Clad and is haunted by guilt in the final section, which keeps the text from fully condemning him. The narrative holds his guilt and his self-deception in tension, with no clear verdict of heroism, tragic flaw, or antiheroic subversion."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator never addresses an audience as such. Its one generic 'you' ('ನಿಮ್ಮನ್ನು ಪರಿಚಯಿಸಿಕೊಳ್ಳುತ್ತವೆ', 'ನಿಮ್ಮೊಳಗೆ ತಟ್ಟುತ್ತಲೇ') is an impersonal, universalizing second person, not an address to a reader or listener. Characters speak only to each other (Clad and the narrator), and the sentences 'ಕೆಲವರು ಸಾವುಗೆ ನಿಶ್ಚಲತೆ ಇದೆ ಎಂದು ನಂಬುತ್ತಾರೆ' refer to 'some people' in the third person. The 'yes' option would require direct reader or audience address, which is absent. The value is 'no' under the binary format rule; the closest listed alternative, 'no direct address', describes the same finding."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story mostly conveys feeling through the body and through figurative language. Examples include the narrator's heart skipping a beat, sweat running, a dry throat, legs going weak, a stomach filled with snow, and the lake as a creature that 'swallows the truth.' Explicit labels such as 'ಭಯ ಇದೆ' (I am afraid) and 'ನನ್ನ ಕೋಪ' (my anger) appear only occasionally. Behavioral cues alone are less dominant, and the emotions are not consistently ambiguous or suppressed, since they are often rendered vividly."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological within its present action: the return to the cabin, the ice-hole digging, the crow encounters, the second morning, and the final collapse all unfold in order. Disruptions come in moderate, mostly embedded forms: recurring memories of the fatal night (the fight, the rope, the sinking) surface in past tense, the opening refers back to 'a year ago,' and a brief coda jumps years forward to the narrator's later life. These jumps are signposted and do not fragment the sequence, so the disruption is noticeable but not sharp or constant, which fits a middle value on the scale."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

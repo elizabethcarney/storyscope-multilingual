@@ -1,0 +1,67 @@
+{
+  "story_title": "会思考的公牛",
+  "prompt_id": 1069,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Direct speech appears throughout: the opening exchanges with the bull, Veron's observations, the Christophe-Veron conversations, the Cisto speech, and the closing dialogue at the bar. However, large stretches are expository or descriptive narration, such as the biographical sections on Veron and Cisto, the bullfight sequences, and the coda. Dialogue is substantial but does not dominate, so the mix is roughly balanced. It is not rare (ruling out 2) and does not dominate the text (ruling out 4 and 5)."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit cultural references: the protagonist's name is drawn from the Egyptian sacred bull Apis, and the text names specific bullfighting conventions (banderillas, muleta, picadors, the 'third' stage), the Camargue, Catalan terms, and real towns and institutions. These references are numerous but mostly serve as setting and framing rather than dominating the texture. There are no literary quotations or extended intertextual echoes, so the density sits at 'several, not dominant' rather than 'frequent' or 'very dense.'"
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several substantive secondary arcs alongside the Apis narrative: Cristóbal's financial collapse that pushes the bull into the arena, Verón's academic arc and the controversy over his method, Chisto's personal reckoning and later book, the closing of the bullring, and the cat lineage. These arcs intersect at the arena scene and continue afterward, so this is not a minor-subplot structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Apis is the central figure, and the narrative consistently frames him as intelligent, dignified, and morally admirable. It presents his arena defiance as a deliberate, meaningful act that changes the story's direction, and it closes on his significance rather than any flaw. The text shows no critical distance toward him and no antiheroic subversion, so the stance is affirmative rather than ambivalent or tragic."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across several distinct places in two countries: the Camargue marsh and ranch in the Rhône delta, Montpellier (Vrouen's home and university), and the inland Catalan town of Sala de Palrolo with its arena, hotel, and town bar. It also refers to Barcelona, Madrid, and French and Spanish newspapers. Because the locales span multiple regions and cross the French-Spanish border, 'multi_regional_or_international' fits better than 'many_within_one_region' or 'two_to_four_locales'."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never turns to a 'you' who is the reader. It stays in third person and does not comment on its own act of telling. The closest cases are diegetic: Cristóbal and Vérron speak to the bull, and Chisto addresses the arena crowd during his speech. Those addresses are to characters inside the fiction, not to the reader as such. The final 'we' ('我们对这两种可能性都保持开放') is an unmarked collective voice, not an explicit address to the reader, so the binary value is 'no'."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are mostly shown through observable behavior: Christopher's hand whitening on the railing, Verooen pressing hard on his notebook, the crowd falling silent, a grandfather setting down his flag and leaning forward, Fustet's open-palm gesture. Explicit labels appear only occasionally ('羞耻', '平静', '认可'), and embodied metaphors are sparse. Behavior and action are the dominant channel, so this fits better than explicit labels, embodied sensations, or consistent ambiguity."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main action in Parts 2 to 4 (the lead-up to the arena and the fight) moves in mostly linear order. The story does jump across time at several points, though. It opens with an eleven-years-ago frame, flashes forward with 'three years later' and 'three months later,' and gives the coda a run of leaps ('five years later,' 'three weeks later,' the cat's fourteen years, the bull's sixteenth year, the closing of the arena five years on). These jumps are signposted and do not scramble causality, so the disruption is moderate rather than sharp. That places it above a fully chronological narrative (1 or 2) but well short of fragmented or nonlinear structure (4 or 5)."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

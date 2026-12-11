@@ -1,0 +1,96 @@
+{
+  "story_title": "业余者",
+  "prompt_id": 1123,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the cannabis grow house on the outskirts of Prague, the external police/raid location at the decoy warehouse and surrounding road, the police office/desk space afterward, and the protagonist’s rented apartment. These are more than one locale but not many or multi-regional.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires at least two key locales: '在布拉格郊外一处越南大麻种植屋里' and '一场经过精心策划的警方诱捕行动，一伙由埃米尔（Emil）带头的业余捷克罪犯冲进了那座诱饵仓库'. It also implies the police operation and aftermath, but it does not specifically require additional places like an office or apartment, so the exact 2_two_to_four_locales value is only partly prompt-grounded and mainly a story-level choice."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several clear external references, mainly culturally specific place names, institutions, and a few named characters and terms (e.g., Prague, Brno/Moravia context, Vietnamese language, police jargon), but it does not rely heavily on overt literary or historical allusions. The allusive texture is present and meaningful, yet not dominant enough for a higher score.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt directly supplies culturally and geographically specific references such as Prague, the Vietnamese grow house, and named Czech characters, which naturally produce some allusive texture. However, the exact density level is still a matter of how the writer handles those references, not something the prompt explicitly dictates."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never speaks to the reader/audience in the second person or otherwise directly addresses them; it remains in third-person narration and character dialogue only.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt only asks for a story about specific characters and events; it does not instruct the narrator to break the fourth wall or address the reader. So the absence of direct address is a default writing choice, not a prompt requirement."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains a substantial amount of narration and description, but it also includes recurring direct exchanges between Húkvald, Su翁, and the supervisor. Dialogue is frequent enough to shape key scenes, yet it does not dominate the text overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue the story should contain. It requires a short story and certain dramatic interactions, which makes dialogue likely, but the balanced mix level is still an authorial choice rather than a direct consequence of the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story mostly reveals characters' emotions through actions, pauses, posture, and small gestures rather than direct labels. Feelings like unease, trust, and ambiguity are shown by what they do and how they speak, not by explicit emotion naming.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about undercover work, love, betrayal, and violence, but it does not prescribe that emotion be conveyed mainly through action and gesture rather than explicit labels. That is a stylistic choice made in the story."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story centers on one main undercover-operation plot, with only a limited secondary arc: the developing relationship and mutual secrecy between Hu Kewald and Suong. There are no additional substantial interwoven subplots or ensemble arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly centers one main operation and one relationship thread: Hu\u0000kvald's undercover role, his belief he has found love with Suong, and the raid. The minor secondary arc of the relationship is strongly prompted, but the exact classification as only one or two minor subplots still depends on how the story is written."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not present the protagonist as purely heroic or morally condemned. Hu Kewald is competent and sympathetic, but he manipulates relationships for work and is trapped in deception; the ending leaves his emotional and ethical position unresolved rather than affirming or condemning him outright.",
+      "prompt_driven": true,
+      "prompt_basis": "少尉布热季斯拉夫·胡克瓦尔德（Břetislav Hukvald）——一名卧底警察——在布拉格郊外一处越南大麻种植屋里伪装成园丁时，以为自己已与线人苏翁（Suong）找到了真爱。按照一场经过精心策划的警方诱捕行动，一伙由埃米尔（Emil）带头的业余捷克罪犯冲进了那座诱饵仓库，迫使胡克去面对真挚情感与精心算计的背叛之间日益模糊的界线，以及突如其来的暴力和催泪瓦斯。",
+      "prompt_reasoning": "The prompt explicitly frames the protagonist in morally mixed terms: he is '一名卧底警察' pretending to be a gardener while believing he has found love, and the plot emphasizes '真挚情感与精心算计的背叛之间日益模糊的界线'. That directly supports an ambivalent moral stance toward him."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story moves repeatedly across a clearly marked multi-week timeline (first week, fifth week, eighth week, three months, the following day, the next Thursday/Friday, two weeks later) with several retrospective explanations. These shifts are frequent enough to disrupt a simple linear flow, though the narrative still remains mostly chronological rather than heavily fragmented or non-linear.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt describes a single dramatic incident and does not require any non-linear timeline, flashbacks, or time jumps. The frequent chronological discontinuity is therefore not caused by the prompt, but by the writer's decision to structure the story that way."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

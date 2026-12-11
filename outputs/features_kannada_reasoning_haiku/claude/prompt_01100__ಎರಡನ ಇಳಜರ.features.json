@@ -1,0 +1,67 @@
+{
+  "story_title": "ಎರಡನೇ ಇಳಿಜಾರು",
+  "prompt_id": 1100,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is frequent in the scene-based chapters (the first contact, the trap-field crossing, the encounter with the Asvan soldiers), with short exchanges carrying much of the action. However, large stretches are narrative: descriptive openings, the expository history of Siri-An and the Asvan war (chapter 5), embedded inscriptions and letters from Aya-Ri, and reflective closing passages. Neither speech nor narration clearly dominates, so a balanced mix fits best."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The story directly addresses its reader as a reader. Ayа-ri's embedded document opens with 'ಓದುತ್ತಿರುವ ಯಾರಿಗಾದರೂ — ಇದನ್ನು ನಂಬಿ' ('To whoever is reading this, believe it') and repeats 'ಯಾರಾದರೂ ಒಮ್ಮೆ ಓದಿ. ನಂಬಿ.' Brett's narration also names the audience explicitly: 'ನಾವು ಆ ಭವಿಷ್ಯದ ಓದುಗರು' ('we are those future readers'). The 'yes' / 'direct address present' option fits this, while 'no direct address' does not, since the address is explicit and not merely implied."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: the Greek etymology of 'Thalassia' (sea), the names Andromeda-Xi-7 and Aspasia (a historical Athenian figure), and the Edinburgh University mention. These recur but are mostly naming and framing devices rather than dense, texture-defining allusions, so they fall short of 'frequent allusions that shape the passage' (4). They are more than the one or two minor references that would fit a score of 2."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized around one linear expedition plot (discovery, decoding, flight, first contact). Secondary threads exist, such as Ayа-ri's buried record, Drake's security-driven skepticism, and the scientists' minor exchanges, but they are not substantive, independently developed arcs that interweave into an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Brett is presented as a wise, humane leader who reads Ayа-ri's message as a moral charge, chooses restraint over retaliation, and volunteers to approach the hostile ship unarmed. The narrative endorses his conduct and closes by celebrating his role in carrying Ayа-ri's hope forward. It does not frame him through a tragic flaw, moral ambiguity, or antiheroic subversion."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The physical action stays mostly on Thalassia: the ruined city, the field camp, the trap zone, and the landing site. The alien ship in orbit or at the landing site is a second setting, and Asphasia appears mainly through scans, a distant village, and a message. Several locales are meaningfully inhabited, but they remain within a small set, so the story does not range across many regions or worlds in a way that would justify the higher categories."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main narrative moves forward in clean chronological order, from the first landing through the cave discovery, the slab reading, the drone chase, and the parley. Temporal layering is mostly confined to embedded documents: Ayа-ri's slab messages and the summarized Siri-An/Asp history, which are clearly framed as recovered records of events about 12,000 years earlier. The coda jumps forward by one year and then two years, but these are clearly signposted. Because the disruptions are contained, signposted, and do not scramble the reader's sense of sequence, the score is low rather than middle or high."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is often rendered through bodily sensation and figurative prose rather than labels: a heartbeat that 'seems to stop' (ಹೃದಯ ಬಡಿತ ನಿಂತಂತಾಯಿತು), held breath, a voice that trembles or grows heavy, and silence described as 'a burden of thousands of years.' Explicit labels such as 'wonder' or 'alarm' appear too, and behavioral action is common, but the bodily and metaphoric rendering is the most consistent mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

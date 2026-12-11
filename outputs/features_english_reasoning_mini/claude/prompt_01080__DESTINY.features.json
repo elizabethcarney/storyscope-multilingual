@@ -1,0 +1,67 @@
+{
+  "story_title": "DESTINY",
+  "prompt_id": 1080,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays within the story world and does not directly speak to the reader or audience using second person or other explicit direct address."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main arc centers on Gran's shuttle project and Miriam's choice about whether to stop it. Don's VR/Archipelago storyline parallels this theme of escape and self-construction, but it remains secondary and lightly woven rather than forming multiple substantial subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not fully endorse or condemn the protagonist's choices. Miriam is sympathetic and thoughtful, but she is also uncertain and complicit in a possibly delusional project; the story ultimately holds her in a morally mixed, compassionate light rather than presenting a clean heroic or tragic judgment."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of recurring places: Miriam's home, Gran's house and yard with the shuttle playhouse, and the restaurant where Miriam meets Dr. Okafor. These are more than one locale but far fewer than many or multi-regional settings."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few cultural/technical references—e.g. the metaverse, VR, shuttle engineering, quantum mechanics, and the Hearthside brochure’s tech-sounding jargon—but it does not rely heavily on external texts, myths, history, brands, or named cultural artifacts. The allusive texture is present but minor rather than dominant."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted conversation throughout, including multiple extended exchanges (Miriam with Gran, Don, Dr. Okafor, Theo), but narration and description still make up a large portion of the text. Dialogue is frequent, though not dominant over the reflective narrative."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly chronological, but it repeatedly shifts to earlier moments through extended flashbacks (Gran's husband’s death, prior medical calls, past conversations) and then returns to the present. These jumps are noticeable and somewhat disruptive, though they are structured and not radically disorienting, so a high-but-not-maximal score fits."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ feelings are often named directly in the narration and dialogue, such as being 'scared,' 'happy,' 'afraid,' 'grateful,' and 'calm,' rather than being left mainly implicit through action or metaphor."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

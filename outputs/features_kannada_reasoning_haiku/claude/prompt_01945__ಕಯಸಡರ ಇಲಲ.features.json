@@ -1,0 +1,67 @@
+{
+  "story_title": "ಕ್ಯಾಸಾಂಡ್ರಾ ಇಲ್ಲ",
+  "prompt_id": 1945,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to a reader ('you' or 'dear reader'). The only second-person address (ನೀವು, ನೀನು) comes from characters speaking to one another inside the fiction: Arjuna to Cassandra and Cassandra to Arjuna. Nothing breaks the fictional frame to address an audience as such, so the binary value is 'no direct address' rather than 'yes, direct address present'."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits two physical locales: the circus grounds, including the tent and Cassandra's trailer, and Arjun's village, which has a shop, well, school and father's field. Troy, the Mediterranean and the sea appear only as remembered or mythic references and are not inhabited, so they don't add locales. The story is not confined to one location, but it stays within a single small region without moving across regions or worlds."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story repeatedly invokes external references: Troy, the Greek myth of Cassandra and Apollo's curse, the mermaid tradition tied to the Mediterranean and a sailor's betrayal, and the serpent image. These allusions shape the central parallel between the tattooed woman and her mythic namesake, and the closing notebook entries echo them. The density is high but not overwhelming, since the Kannada setting, the circus, and the boy's village remain the main texture, so 4 fits better than 5."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story alternates substantial exchanges between Arjuna and Cassandra (the trailer conversation about Troy, the mermaid, the sea, and the closing exchange about his future) with descriptive and interior narration of the fairground, the trailer, the village, and Arjuna's notebook. Dialogue is clearly more than rare, since it carries key thematic moments. Narration still takes up most of the word count and the dialogue is interleaved with long descriptive passages, so the mix is balanced rather than dialogue-dominated or dialogue-light."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single thread: Arjuna's brief encounter with Cassandra during the circus visit. The mermaid, Troy, and sea references are backstory or imagery that Cassandra explains, not secondary arcs with their own development. No other character has an independent storyline that interweaves with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative regards Arjuna warmly. It credits his courage in approaching Cassandra, his sensitivity to her world, and his quiet inner growth, and it closes on his resonance with her stories rather than on any flaw or moral failing. Arjuna is not a conventional hero and performs no heroic deed, so the stance is affirmative in tone rather than heroic in action. The story does not show moral complexity, a tragic flaw, or antiheroic subversion, which rules out the other options."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensations and figurative images rather than labels. Arjuna's 'chest was heavy' (ಎದೆ ಭಾರವಾಗಿತ್ತು), his breath is held (ಉಸಿರು ಬಿಗಿಹಿಡಿದು), Cassandra's laugh 'had descended to his kneecap bone', tears gather in his eyes, and his inner state becomes 'a new silence' and 'soot' that cannot be wiped away. Explicit labels are rare, and the one place where a feeling is named ('grief, or some other feeling') is hedged and ambiguous, so the story does not rely on consistent ambiguity. Behavioral cues appear too, but the dominant mode is embodied metaphor."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological. It opens with a brief, clearly marked step back to the first night of the circus visit, then moves forward to the third day, which gives a mild analepsis. The remaining time shifts are gentle: Cassandra's habitual 'nights at four' and mythic backstory are handled inside the scene, and her prophecy about Arjuna's future is spoken rather than narrated as a jump. Nothing sharply breaks the forward flow, so the disruption is low but not absent."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

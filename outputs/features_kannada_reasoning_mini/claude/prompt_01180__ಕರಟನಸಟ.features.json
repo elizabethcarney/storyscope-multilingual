@@ -1,0 +1,67 @@
+{
+  "story_title": "ಕಾರ್ಟೂನಿಸ್ಟ್",
+  "prompt_id": 1180,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains multiple substantial dialogue scenes between Stein and Fried, plus the interview with Jack Ricard, but it is still dominated by narration, description, and interior reflection. Dialogue is important and recurring, yet not frequent enough to outweigh the narrated passages."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a small number of external references—mainly the newspaper, the 1950s comic-strip industry setting, and a few brand-like artifacts (tires, dolls, calendars), but it does not rely heavily on overt allusions to specific texts, myths, or historical events. The texture is original and internally driven rather than densely referential."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is mostly third-person and does not directly address the reader or audience as 'you.' The only metatextual note is an author's note, which is not direct reader address within the story narration itself."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of recurring places: the Daily Chronicle office/comic strip workspace, Sam Stein’s apartment, and a few external references in Chicago and Boston. These are more than one locale but not many distinct settings spread across regions."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story’s main plot is interwoven with several substantive secondary arcs: the mystery of Alington’s disappearance, Stein’s development of his own creative voice, the legacy of 'Mister Pickles,' and the business pressure from Fried and the syndication system. These arcs repeatedly intersect and shape one another rather than remaining minor side threads."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative ultimately treats Stein neither as a triumphant hero nor as a flawed antihero, but as a mixed figure caught between responsibility, ambition, and self-preservation. The ending affirms his growth and compromise, while also preserving moral tension around commercialization and artistic compromise, making the stance morally mixed rather than purely affirmative or critical."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly, such as 'fear,' 'sadness,' 'pressure,' 'surprise,' 'relief,' and characters' inner states are often explicitly stated rather than only implied through action or metaphor."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly leaps across months and even a year-plus timespan, moving from November to December, January, February, March, April, October, and beyond, with several explicit time skips that significantly disrupt linear flow."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

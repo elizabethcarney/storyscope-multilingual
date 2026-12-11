@@ -1,0 +1,96 @@
+{
+  "story_title": "TREAD UPON THE BRITTLE SHELL",
+  "prompt_id": 2707,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by narration, description, and exposition, with direct speech appearing regularly in key scenes but occupying a relatively small proportion of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story about an expedition and discovery, but it does not require a narration-heavy style or a particular amount of dialogue. A low dialogue proportion is a writerly choice rather than something explicitly dictated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story begins in Coober Pedy and nearby outback/desert expedition sites, but later expands to Adelaide, Alice Springs, Port Augusta, the Flinders Ranges, and explicit global zones such as Kamchatka, the Andes, the Ethiopian Rift, South America, northern Canada, and the Indian Ocean. The setting therefore grows beyond one region into a clearly international spatial frame.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly anchors the story in the Australian outback and a sealed cave system there. While the assigned value includes later international expansion, that broader scope is not required by the prompt; only the outback cave descent and planetary-scale event are specified. The exact multi-regional realization is therefore not mainly prompt-driven."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage repeatedly invokes external cultural and historical frames—Jules Verne, hollow Earth theory, underworld myth, Dreaming traditions, airport-store documentaries, moon mission imagery, cathedral iconography, and broad mythic motifs like world eggs and sky serpents. These references help shape interpretation of the events, but the prose does not rely so densely on specific named allusions that it becomes an overwhelmingly allusive texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mentions ancient myths and a hollow Earth belief, which can invite allusive writing, but it does not require dense or frequent explicit allusions to external texts or cultural references. That density is the author's stylistic choice."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and never speaks to a reader or audience as 'you' in a direct rhetorical sense; any 'you' in the text occurs within character dialogue and not as narrator-to-reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives content and length requirements but does not call for direct address to the reader. The absence of fourth-wall breaking is therefore not a direct consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot follows Charlie joining the expedition, descending, triggering the awakening, and surviving the aftermath. Secondary material exists—especially the Fosberg obsession/revelation arc and the Joe/ancestral-knowledge thread—but these support the central plot rather than forming many fully independent interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where Charlie, an expert caver, is hired by the eccentric Dr. Fosberg to explore a mysteriously sealed cave system deep within the Australian outback. Following seismic anomalies and ancient myths, they descend into an immense abyss that Fosberg believes is part of a hollow Earth, only to uncover a terrifying, world-altering truth at its deepest reaches, forcing them to witness a planetary-scale catastrophe as their scientific curiosity unleashes an ancient, mythic entity.",
+      "prompt_reasoning": "The prompt lays out a single central narrative line: Charlie is hired, descends, uncovers the truth, and witnesses catastrophe. That naturally supports a main plot with at most limited side material rather than many interwoven subplots, so this value is mainly driven by the prompt's tightly specified storyline."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Charlie is treated sympathetically and often acts responsibly, but the narrative also stresses curiosity as a dangerous flaw and implicates the expedition, including Charlie’s participation, in a catastrophic awakening. The stance is neither purely heroic nor condemning him as chiefly tragic through a singular flaw.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires that scientific curiosity unleash an ancient entity and a catastrophe, which strongly pushes the protagonist away from a purely heroic framing. But it does not explicitly dictate the exact moral stance toward Charlie, and an ambivalent treatment remains a narrative choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly told in forward chronological order, moving from arrival, expedition, descent, escape, and aftermath. However, it includes several notable temporal disruptions: background summaries of Fosberg’s 23-year research, references to 1911 and ancestral sealing rituals, compressed global aftermath over weeks, months, and a year later, plus brief memory/vision-like intrusions. These jumps are meaningful but do not dominate the narrative enough to make chronology highly fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt describes a basically sequential chain of events—hire, explore, descend, uncover, witness catastrophe. It does not require flashbacks, time jumps, or a moderately discontinuous chronology. Those temporal structuring choices are not directly specified."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are most often shown through reactions, gestures, and conduct—Charlie’s immediate dislike, Nessa’s uncertainty, Rafi’s panic, Fosberg’s enrapturement—rather than frequent direct naming of emotions. There are some explicit labels, but behavioral cues dominate.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not prescribe how emotions should be expressed on the sentence level. Conveying emotion mainly through behavior and action is a stylistic decision by the writer, not an explicit prompt requirement."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

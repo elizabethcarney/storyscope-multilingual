@@ -1,0 +1,67 @@
+{
+  "story_title": "Walkdog",
+  "prompt_id": 1087,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story has several substantial dialogue scenes, notably the Eunice conversation about the mat and Walkdog, and the later exchange with Andrew. Long stretches of interiority, backstory, and descriptive narration, such as the opening flyer scene, the Walkdog folklore passage, and the creek-bank reflection, carry comparable weight. Dialogue is neither rare nor dominant, so the balanced option fits better than frequent dialogue with narrative linking or dialogue-dominated text."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves among many distinct locales, including the Bookman and Price houses on Turrell Avenue, the corner of Turrell and Scotland Road, the South Mountain Reservation and its creek, the Seton Hall library, and the hospital. Nearly all of them sit in one region, South Orange and the surrounding northern New Jersey suburbs. Georgia appears only as Eunice's past, not as a place the story inhabits. The number of locales exceeds the four-locale range, and none of them extends beyond a single regional setting."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close third person and never addresses the reader as 'you' or as an audience. The second-person 'you' appears only in generic statements ('the way you absorb anything that lives in a place', 'the way you work a sore tooth') or in dialogue between characters, such as Eunice's 'You understand me?' to Yolanda. Nothing turns to the reader directly, so this matches the 'no direct address' option, which the binary format renders as 'no'."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: real local places (South Mountain Reservation, Seton Hall library, South Orange, Scotland Road, Turrell Avenue), the Southern conjure tradition embodied in the mat and Eunice's Georgia background, and a passing mention of Spanish moss. The 'Walkdog' folklore is invented, and the mythology and descent-and-return motifs are implicit rather than named allusions. Because these references are real but do not shape the passage's overall texture, the density fits 'several allusions but not dominant' better than 'one or two minor' or 'frequent allusions that shape the passage.'"
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly focused on Andrew's disappearance and Yolanda's response. Secondary threads exist but stay minor: Eunice's concealed grief and her conjure mat, the folklore research through Gerald Osei's book, and the mother-daughter and friendship strands. None becomes an independent arc that interweaves substantively with the main plot, so the count sits at one or two minor threads rather than none or an ensemble."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative evaluates Yolanda sympathetically and ends affirming her growth. She faces the painful truth, grieves, and resolves to live with it, and Eunice's closing words (\"You're going to be something\") endorse her. Her flaws, including denial, wishful belief in Walkdog, and going alone into the woods at night, are presented with compassion as understandable responses to grief rather than as tragic failings the story condemns. Critical or ambivalent readings are weaker because the text does not undercut her or leave her moral standing in doubt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological but has several noticeable temporal jumps. It opens on the morning after the disappearance, then flashes back to the Tuesday police visit and the last sighting on Monday. It leaps forward eleven days to Andrew's return and again two weeks later, and it ends in a winter coda. The jumps are signposted by phrases like 'eleven days after' and 'for two weeks,' and the flashbacks are brief, so they disrupt the flow only moderately. This is more than occasional (not 1-2) but not a fragmented, sharply disordered narrative (not 4-5)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly rendered through bodily sensation and figurative language: Yolanda 'pressed her thumbnail hard into her palm,' feels 'heat in her face,' and experiences the understanding as 'a hand closing around her throat' and 'cold water.' Mrs. Bookman's grief is a 'structural failure' of the body. Metaphors such as the 'compass needle in her chest' and the 'sore tooth' carry feeling. Explicit labels do appear ('ashamed,' 'careful and sad'), and gestures like folded hands and pressed lips recur, but these are less common than the embodied and metaphorical rendering. Suppressed or ambiguous emotion is present, but the story usually makes it legible through the body rather than leaving it consistently opaque."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

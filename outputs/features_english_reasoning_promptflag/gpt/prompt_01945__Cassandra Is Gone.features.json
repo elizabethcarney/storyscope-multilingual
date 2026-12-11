@@ -1,0 +1,96 @@
+{
+  "story_title": "Cassandra Is Gone",
+  "prompt_id": 1945,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and never speaks to the reader as 'you' in the sense of addressing an audience; dialogue is between characters only.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require any direct address to the reader or audience, nor does it specify a metafictional or audience-facing mode. The absence of fourth-wall breaking is therefore a writerly choice, not something directly determined by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits the circus grounds outside the village and, more specifically, Cassandra’s trailer, with brief framing from the lane/field and the departing road. The imagined places in her stories are not actual inhabited settings of the narrative action.",
+      "prompt_driven": true,
+      "prompt_basis": "spends his last moments with her in her circus trailer. The child, desperate for Cassandra to reveal one more incredible story or to show her intricate body art again, grapples with her impending departure and the realization that her magical world is about to disappear from his life, leaving him behind in his mundane village. Explore the child's profound longing for the transient, fantastical life Cassandra embodies, and the boundary between her enchanting tales and the harsh reality of the traveling circus.",
+      "prompt_reasoning": "The prompt explicitly anchors the story in Cassandra's circus trailer during the child's last moments with her, and also situates that loss against the child's mundane village and her departure with the traveling circus. That directly supports a small set of real-world locations rather than a broad geographic scope."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "A substantial portion of the story is made up of direct quoted exchanges between Eli and Cassandra, especially in the trailer scene, but narration and descriptive exposition still frame and contextualize the dialogue throughout.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt creates a situation in which the child wants Cassandra to tell 'one more incredible story' or show him her tattoos, which makes dialogue likely, but it does not specify how much of the text must be direct speech versus narration. A dialogue-heavy balance is therefore not directly required by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main action unfolds mostly linearly over a single dawn farewell scene. There are brief backward references to the prior two weeks and embedded mentions of Cassandra’s supposed past lives, but these do not strongly disrupt the present-time chronology.",
+      "prompt_driven": true,
+      "prompt_basis": "spends his last moments with her in her circus trailer. The child, desperate for Cassandra to reveal one more incredible story or to show her intricate body art again, grapples with her impending departure",
+      "prompt_reasoning": "The prompt centers the story on the child's 'last moments' with Cassandra and her 'impending departure,' which naturally points toward a mostly continuous farewell scene. While it also mentions ancient myths and past lives, it does not require strong temporal jumps, so the low discontinuity largely follows from the prompt's specified scene focus."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration directly names emotions frequently, especially for Eli and Cassandra: 'fear,' 'grief,' 'anger,' 'tenderness,' and 'sorrow.' Although bodily and behavioral cues also appear, emotion is most commonly conveyed through explicit labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore the child's 'profound longing' and his grappling with Cassandra's departure, which mandates emotional focus, but it does not require that emotions be conveyed through explicit labels rather than imagery, behavior, or ambiguity. That specific expressive mode is a writerly choice."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The narrative stays tightly focused on a single farewell encounter between Eli and Cassandra. Background elements about the circus and Eli’s home life support the main arc but do not develop into separate substantive plotlines.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where a child, captivated by Cassandra's elaborate tattoos depicting ancient myths and past lives as a mermaid or trapeze artist, spends his last moments with her in her circus trailer. The child, desperate for Cassandra to reveal one more incredible story or to show her intricate body art again, grapples with her impending departure and the realization that her magical world is about to disappear from his life, leaving him behind in his mundane village.",
+      "prompt_reasoning": "The prompt is tightly centered on a single situation: a child spending his last moments with Cassandra in her trailer before she leaves. That strongly constrains the narrative toward one main arc and does not call for additional plotlines, so the lack of significant subplots is mainly prompt-driven."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Cassandra is treated with warmth and sympathy, but the story also exposes her illusions as partly fabricated and tied to hardship. The narrative neither condemns nor fully idealizes her, instead presenting her as complex, enchanting, and compromised by reality.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the child's profound longing for the transient, fantastical life Cassandra embodies, and the boundary between her enchanting tales and the harsh reality of the traveling circus.",
+      "prompt_reasoning": "The prompt explicitly asks the story to explore 'the boundary between her enchanting tales and the harsh reality of the traveling circus,' which pushes Cassandra away from simple idealization and toward a mixed portrayal balancing magic and hardship. That supports an ambivalent or morally mixed stance."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit external-cultural references, most notably 'the Atlantic' and 'Budapest in 1891.' Other mythic-seeming elements like mermaids, priestesses, and white bulls function more as invented or generalized motifs than as clear, sustained allusions shaping the passage.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes mythic material—'ancient myths' and past lives as 'a mermaid or trapeze artist'—but it does not specify any particular external mythic system, text, or historical reference density. A low level of explicit allusion is therefore not directly determined by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

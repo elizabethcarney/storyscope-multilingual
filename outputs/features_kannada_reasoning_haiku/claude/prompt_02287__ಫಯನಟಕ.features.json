@@ -1,0 +1,67 @@
+{
+  "story_title": "ಫ್ಯಾನಾಟಿಕ್",
+  "prompt_id": 2287,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by interior reflection, lengthy narrated analysis of possibilities, and descriptive exposition. Dialogue appears in many scenes, but it is typically short, clipped exchanges embedded in long passages of narration and the protagonist's speculation, so dialogue is not the dominant mode. Option 3 (balanced) would overstate the dialogue share, since much of the text consists of internal deliberation rather than spoken exchanges."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The main murder investigation is interwoven with several substantive secondary arcs: Brys's detention and the Trann route-change secret, Raphael Mosk's concealed Vlasov-era past and Mantikor key, Kachat's personal ties to Klusse and Obrien from the Academy and the Xing Star case, Zhang La's shifting testimony, and the Lamm treason revelation. These arcs feed back into the central plot and involve an ensemble of officers, so the option for a single minor subplot does not fit."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Yuri is a State Security officer who pursues procedural justice and resists Kachat's abuses, yet he is also embedded in the repressive system, withholds nothing from it, and ends by being rewarded with the Commissar post. The narrative neither exalts him as a heroic figure nor condemns him as a tragic flaw-driven character; it closes on the ambiguity of who decides mercy and notes that 'every person stands in the middle.' This moral mixture points to an ambivalent stance rather than affirmative, critical-tragic, or subversive readings."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never turns to a reader or audience. Second-person forms appear only inside the diegesis, as characters address one another (Kachat to Yuri, Yuri to Brис, the in-world orders from Saint-Just), and the closing epigraph is an invented legal code, not an address to the reader. The value list offers only 'no direct address', 'yes', and 'direct address present', and the response-format rule calls for yes/no, so I used the option that matches the story's lack of reader address."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The narrative is confined almost entirely to the superdreadnought Abhedya: its corridors, decks, bridge, quarters, interrogation cells and shuttle dock. Other places such as Haven's Prol Quarter, the Mantikor and Bass stellar positions, and the Xing Star and Im Las systems appear only as references in dialogue or files. None is inhabited by the characters, so the story does not meaningfully move between distinct locales."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage has several explicit allusions: the Saint-Just name and his ministry, the Russian-style patronymics and revolutionary vocabulary, the Manticore/Haven naval-state framing that echoes a well-known military sci-fi setting, and the Russian folk-music detail. These are woven into the world-building, but the story's texture rests mainly on its interrogation plot and original invented terms, so the allusions are present without dominating the passage."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in chronological order, with clear day-by-day and timestamped progression through the investigation. Disruptions are mild: backstory is delivered through exposition (the Xing Star case three years earlier, Rafael's Mantikor operation eight years earlier) and the epilogue skips six months ahead. These are occasional and gently handled rather than sharp, disorienting jumps, so the scale sits at the low-middle end."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are mostly shown through observable behavior: Kachat's pauses, his unchanging gaze, a cup trembling, a faint smile described as a 'shadow of a smile', Ryan's controlled weeping, and Brys's trembling on the bed. Explicit labels such as 'ಭಯ' (fear) appear only sparingly, and the story rarely uses sustained bodily metaphors. The ambiguity is real but secondary, since the cues are usually concrete and readable even when their meaning is unclear."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

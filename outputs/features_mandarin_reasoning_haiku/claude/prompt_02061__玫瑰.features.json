@@ -1,0 +1,67 @@
+{
+  "story_title": "玫瑰",
+  "prompt_id": 2061,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales, but all within one city and its riverside district: the old-town apartment, the abandoned warehouses at the old river port, a veterinary clinic, a riverside fish market, and cold storage No. 6 in the northern freight area. Because these are more than four meaningful locales, '2_two_to_four_locales' fits poorly. The story never leaves the city, so the multi-regional and multiworld options do not apply."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted speech recurs across every section, in exchanges with Qiaodi, the old fishmonger, Ma Liangde, and the police call. However, long stretches of interior narration, sensory description, and expository passages (the opening, the sensory-perception sections, the epilogue) take up much of the text. That places dialogue in the middle of the range: more than 'rare but present,' but well short of 'frequent with narrative linking' or 'dominant.'"
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never addresses an implied reader or audience as 'you' in a way that breaks the fictional frame. Second-person uses are directed at characters (Jodie's questions, the dog's imagined 'are you still coming?') or are generic asides ('you know it's there, but finding the entrance requires special knowledge'). The closing italic coda speaks in the first person ('I am Shen Mo, I am a finder of lost things') and does not explicitly address the reader. Because the binary value is 'yes' or 'no', 'no' is the correct choice."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story relies on very few explicit allusions to external texts, myths, history, brands, or cultural artifacts. Its supernatural elements (the 嗜苦者 entity, the 苦缚 ritual) are invented rather than drawn from real traditions. The text mentions only a handful of cultural touchstones, such as the 长明灯 image, the 玉镯 heirloom, and a loose echo of 'hell' in '经历过地狱的温柔'. These are minor and do not shape the passage's texture, so the density sits at the one-or-two-minor-allusions level rather than several or frequent."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the rescue of Rose from the ritual and the defeat of Ma Liangde. Secondary threads exist, including the fishmonger's confession about his sold dog, the professor's research on the ritual, and Shen Mo's backstory of his mother's accident. These are brief and serve the main line rather than forming multiple interwoven arcs or an ensemble, so 'one or two minor subplots' fits better than 'multiple interwoven' or 'none.'"
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently validates Shen Mo. He recognizes the ritual's logic, takes Rose's suffering onto himself at personal cost, and defeats the antagonist. The ending frames him as a compassionate seeker whose choices are vindicated, with Rose's free life as the result. Shen Mo has some emotional distance, but the story does not present this as a flaw, and it does not criticize him or leave his moral standing ambiguous."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensation and figurative language. Fear arrives as 'something twisted hard in the chest' and 'black water pouring in'; pain is 'like a soul being wrung dry by a hand'; the dog's bond is 'warm, like a mother's hand'; and the sensory thread is described as tightening, snapping like a rubber band, or being pulled taut. Explicit labels appear ('fear', 'remorse', 'she is not afraid'), but they are less frequent than these embodied and metaphorical renderings. Behavioral cues such as the tail wagging or hands pausing are secondary, and the emotions are not consistently ambiguous or suppressed."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. Section breaks move forward in clear, signposted steps ('消息在第二天上午来的', '玫瑰在诊所住了一周', 'the epilogue two weeks later', 'a Sunday in December'). The most abrupt temporal disruption is the vision sequence, where the dog's past is shown as a flashback with time accelerating and a 'tape torn' cut. The ending also contains a brief flash-forward-style coda. These jumps are sharp locally but few and clearly marked, so they do not substantially disrupt the overall chronological flow. That places the story at 2 rather than 3 or higher."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

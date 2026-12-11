@@ -1,0 +1,96 @@
+{
+  "story_title": "玫瑰",
+  "prompt_id": 2061,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and reflective, but it does not directly address the reader or audience as 'you' in an overtly conversational way. Any instances of 'you' are embedded in quoted dialogue, not narrator-to-reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a first-person story: '请从叙述者的视角写一篇短篇故事'. That makes direct reader address possible, but it does not require breaking the fourth wall or speaking to the audience as 'you'. So the absence of direct address is not dictated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of recurring places: the protagonists' apartment in the old城区, the abandoned warehouse / dock area, the veterinary clinic, and the fish market/cold storage area. These are distinct locales, but they all belong to one city and its riverfront, so it is not a many-region or international setting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt supplies several specific locales, including the riverbank abandoned warehouse area, an illegal dogfighting ruin, and the home setting implied by the narrator and roommate Jodie. However, it does not explicitly require the exact number of distinct locations used, so the 'two to four locales' value reflects the writer's selection rather than a mandated count."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains regular quoted exchanges between沈默, 乔迪, the veterinarian, and others, but it is still driven primarily by substantial narration, description, and interior explanation. Dialogue is frequent and important, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue the story should contain, only that it be told from the narrator's perspective and be about 5000 Chinese characters/words. The level of dialogue is therefore a stylistic choice, not a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story includes a small number of external references, mainly to民间宗教/ritual terminology and a few cultural markers (e.g., '法医摄影师,' '副教授,' '斗狗场'), but it does not heavily rely on named myths, historical events, brands, or intertextual quotations. The allusive texture is present yet minor and not dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes some specific genre and setting markers like '河边废弃仓库附近非法斗狗场' and '古老而恶毒的力量', but it does not require dense allusion to external myths, history, brands, or texts. The limited allusive texture is mainly a writer choice beyond the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is dominated by one main arc: rescuing Rose and confronting the occult dogfighting ritual. There are a couple of minor secondary threads, such as the investigation into the symbol, the role of Jodie, and Rose's recovery, but they all serve the central plot rather than forming fully independent subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly establishes one main plot: the narrator finds Rose, learns of her sacrificial past, and must face the Butcher and the shadow entity to protect her and stop further abuse. It does not ask for multiple secondary arcs, so the presence of only one or two minor subplots is a result of the writer elaborating the central mission rather than an explicit prompt requirement."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The story ultimately frames the protagonist positively: Shen Mo uses his ability to save Rose, confronts the villain, and helps stop the ritual and expose the abuse. Although he is morally aware and burdened, the ending is clearly validating and heroic rather than tragic, antiheroic, or morally mixed.",
+      "prompt_driven": true,
+      "prompt_basis": "专门寻找丢失的物品和动物。当叙述者在河边废弃仓库附近非法斗狗场的废墟中发现了一只重伤的比特犬——玫瑰时，一种心灵感应随之形成，揭示出这只狗的过去：它曾被献给古老而恶毒的力量作为祭品。随后，叙述者和他们的室友乔迪必须直面残暴的“屠夫”以及他所侍奉的阴影实体，冒着一切风险保护玫瑰，并阻止更多暴行。",
+      "prompt_reasoning": "The prompt frames the narrator as the protagonist who rescues Rose and confronts evil, which strongly encourages a heroic evaluation. The affirmative moral stance is therefore directly supported by the prompt's required rescue-and-confrontation arc."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through bodily sensations and sensory metaphors:沈默 feels chest pain,恐惧 as 'black water,' the dog's suffering as lines/threads, and the black entity as hunger and pressure rather than explicit emotion labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a dark, bodily, supernatural story involving injury, a psychic bond, sacrifice, and an oppressive shadow entity. That kind of material naturally invites emotions to be conveyed through physical sensation and metaphor, though the exact stylistic execution is still chosen by the writer rather than directly prescribed."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly chronological, but it includes several sharp temporal shifts: a backstory origin in childhood, a detailed embedded memory sequence from the dog's perspective, and an epilogue that jumps forward to recovery and later routine. These shifts disrupt linear flow more than lightly, though they are still controlled and easy to follow, so 4 fits better than the most extreme level.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires the story to include the discovery of Rose, the revelation of her past, and the later confrontation with the Butcher and shadow entity, but it does not explicitly require flashbacks, embedded memory sequences, or an epilogue. The chronological discontinuity comes from the author's storytelling choices."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

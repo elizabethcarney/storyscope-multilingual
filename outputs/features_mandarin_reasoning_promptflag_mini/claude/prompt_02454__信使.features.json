@@ -1,0 +1,96 @@
+{
+  "story_title": "信使",
+  "prompt_id": 2454,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and does not directly address the reader or audience; any second-person-like phrasing is absent.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify fourth-wall breaking, direct reader address, or a meta narrative stance. It asks for a short story about Walter, Henry, and Vic rescuing an owl, with no instruction to speak to the audience, so the absence of direct address is not directly prompt-driven."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story meaningfully inhabits several distinct locales, but they are clustered within one region: the Bighorn Mountains forest road, Bluegill campground area, Johnson County road, the town of Durant, and the later hospital/clinic setting. It is not just one or two places, but also not multi-regional or international.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly anchors the story in the Bighorn Mountains and around the rescue event, but it does not require multiple locales beyond that. Additional places like a town, road, or clinic are choices the writer may have added, so the multi-location scope is not directly specified."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains frequent dialogue throughout many scenes, especially in the road-trip and rescue sequence, but it still has substantial narration, description, and reflective interior passages. Dialogue is prominent, though not dominant enough to qualify as minimal exposition.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story emphasizing friendship, cold humor, and the rescue situation, which may encourage dialogue, especially among Walter, Henry, and Vic, but it does not require a particular ratio of dialogue to narration. The frequent dialogue level is therefore a stylistic choice beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes a small number of explicit external references, mainly to the U.S. Forest Service, the song/musical-cultural marker 'Naples folk song,' the Chevy/Ford vehicle brand, and the legal reference to the Migratory Bird Treaty Act. These are present but not dense enough to shape the whole passage, which is primarily driven by original scene-building and character dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt supplies no explicit external references, myths, brands, or historical allusions. Any allusions in the story, such as to specific agencies or brands, are incidental writerly additions rather than prompt requirements."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The story repeatedly breaks linear flow: it starts in the present, then moves back to earlier conversations, intercuts with explanatory sections, and ends with a labeled epilogue set three months later. These jumps are frequent and clearly disruptive to straightforward chronology, though the main narrative remains mostly understandable.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt describes a single main event sequence: the fishing trip ends, they encounter the trapped owl, and they try to rescue it before the septic truck arrives. It does not ask for flashbacks, time jumps, or an epilogue, so chronological discontinuity is not directly caused by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by one main arc: rescuing the owl and linking it to Walter’s unborn granddaughter. There are a few secondary threads—Walter’s reflections on his daughter and the pregnancy, plus the car ride banter between Henry and Vic—but they are minor and serve the central plot rather than forming multiple separate arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "故事应围绕他们设法在一辆化粪车到来之前救出这只猫头鹰展开",
+      "prompt_reasoning": "The prompt mandates one central plot arc: the trio must \"设法在一辆化粪车到来之前救出这只猫头鹰\" while exploring Henry's spiritual interpretation. That leaves little room for major subplots, so the presence of only one or two minor secondary threads is a direct consequence of the prompt's single-core plot."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats Walter as a sympathetic, decent protagonist whose choice to stop and help the owl is validated. He is not portrayed as flawed in a tragic sense or as an antihero; instead, the story affirms his care, his openness to connection, and his emotional growth toward his family.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames Walter as the sheriff and positions him in a sympathetic rescue scenario with friendship and humor, which naturally supports an affirmative treatment of him. However, the prompt does not explicitly instruct the story to morally validate him, so this evaluative stance is only indirectly suggested rather than directly specified."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story mostly conveys emotions through what characters do, how they speak, and small physical cues (e.g., pauses, gestures, tone, facial expressions), rather than explicitly labeling emotions or relying primarily on sensory metaphors.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for cold humor, friendship, and a spiritual tension between Henry's interpretation and the mundane situation, but it does not require emotions to be conveyed mainly through behavior rather than explicit labels or metaphor. That is a writing-level choice, not a direct prompt specification."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

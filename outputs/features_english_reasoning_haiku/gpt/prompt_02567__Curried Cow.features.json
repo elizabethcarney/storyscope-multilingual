@@ -1,0 +1,67 @@
+{
+  "story_title": "Curried Cow",
+  "prompt_id": 2567,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in a few clusters: the supper exchange about Phœbe, the brief lines about the milking pail and the Deacon, and Aunt Patience's closing speech. Most of the text is expository narration describing Phœbe, the household, and the Reverend's scheme. Dialogue is present but sparse, so it is neither balanced with narration nor dominant."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly all of the narrative action takes place on one Michigan farm, moving among its barn, stall, shed, loft, granary, and kitchen. Jackson and Tecumseh appear only as offstage references (a shopping trip, an excuse to leave), so they do not meaningfully inhabit the story. The farm is one primary location, not a set of distinct locales spread across the region."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator reflects on events (\"I do not claim she was reformed\"; \"Cows are close-mouthed\") but never addresses an audience as 'you' or 'dear reader.' The only second-person address, Aunt Patience's \"Young man, you may smile,\" is spoken to a character within the story, not to the reader. Nothing in the text signals awareness of a reading audience, so the story does not directly address the reader."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit allusions: the Old Testament naming of the Reverend, Jacob and Laban, Leviticus, the serpent and Satan, the 'Dutch platter' painting, the Tecumseh place name, the 'translated' image recalling Elijah or Enoch, and spiritualism. These recur across the text, but they serve as occasional ornament rather than the structuring texture. The comic description, rural detail, and the dummy-cow plot carry most of the passage, so the allusions are neither sparse (level 2) nor dominant (levels 4 or 5)."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told mostly in linear sequence: the marriage, the arrival, the first supper, three days of observation, the fourth-afternoon construction, the dawn trial, and the week of milkings all follow in order. Disruptions are mild. The opening backstory on Phœbe and the hired men is a brief expository digression, and a few forward glances ('Whether Phœbe ever wholly recovered...', the late-autumn incident told after the 'peace' summary) lightly anticipate later events without fragmenting the timeline. That is more than none, but far from frequent or sharp, so a 2 fits best."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the taming of Phœbe through the Reverend's stratagem. Two secondary threads run alongside it: Aunt Patience's changing attitude toward her husband, which moves from 'Brother Huggins' to 'Berosus' and is a real, if brief, arc, and the neighborhood's reactions, including Mr. Cutler, Mrs. Peavey, and the skeptic. These are substantive enough to count as subplots but are minor and not densely interwoven, so the ensemble option is too strong and 'no significant subplots' is too weak."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrator and Aunt Patience treat Reverend Huggins, the central protagonist, with admiration. His ingenuity solves a problem that defeated everyone else, the restored farm and Aunt Patience's approval affirm his success, and his closing moral ('sometimes the only way to conquer wickedness is to let it kick itself into belief') is endorsed. The comic tone and his use of deception keep a faint ironic distance, and the narrator's final uncertainty about Phœbe adds some ambiguity, but the overall stance is celebratory rather than critical, tragic, or subversive."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through bodily detail and figurative language rather than named feelings. Examples include the Reverend's neck rising 'with no intermediate flesh,' Phœbe's kick described as 'a cloven-footed thunderbolt,' the barn that 'held its breath,' and Aunt Patience gripping the granary corner with both hands. Explicit emotion labels appear only occasionally ('astonishment,' 'aversion,' 'dread'), and the story does not rely on pure action without interiority or on consistent ambiguity. The dominant mode is physical sensation and metaphor."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

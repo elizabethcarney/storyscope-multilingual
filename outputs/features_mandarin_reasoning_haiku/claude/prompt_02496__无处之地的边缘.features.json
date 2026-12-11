@@ -1,0 +1,67 @@
+{
+  "story_title": "无处之地的边缘",
+  "prompt_id": 2496,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is frequent in key scenes (the three dogs' arrival, the Yuan/Shi exchanges in Section V, the Section VII exchange about the blank pages, and the call with Wei). However, long stretches are narration or interior reflection: the opening description, the Section III reflection on dusk, the Section VI backstory, and Section X, which summarizes Luo Lin's spoken account in indirect speech rather than quoting it. Neither dialogue nor narration dominates, so the balanced option fits best."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is Luo Lin's quest to help Wil return and to write the book. Secondary threads exist: Wil's outside journey, the three dogs' search for the lost book, Editor Zhang Lei's brief call, Luo Lin's childhood memory of the edge, and the final girl seeking the book on edges. These are real but minor and mostly serve the central arc, so they are not an ensemble of interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats Luo Lin sympathetically and rewards her growth. She moves from a habit of suppressing knowledge to a public, open acceptance of the city's nature. She writes the book that anchors Wil and the world, and the ending presents her as an enlightened figure who passes the truth on to a child. Her self-criticism ('I lived on others' evidence') is framed as a step toward fulfilment rather than a fatal flaw, and the story does not undercut her."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly all of the story takes place inside the Non-Place Memorial Library (main hall, reading room, basement Anticipation Archive) and its front steps. The eastern boundary wall and the outside of the frame are only reported through phone calls and dialogue, and Wei's time outside is never dramatized. Because the library's multiple floors and rooms form one locale, the story meaningfully inhabits a single primary location rather than several distinct ones."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Neither the narration nor the characters address the reader as a reader or audience. The second-person 'you' appears only inside dialogue and generic speech (Wil's 'if you've ever tied cloth to a frame', Luo Lin's 'you're the ones'). The closing signage (books may be borrowed, the three dogs must give notice) is in-world notice text addressed to visitors within the library, not to the reader of the story. The dedication ('to all who live in built places') is a paratextual gesture inside the fiction and does not directly address the reader as such. The three-value list conflicts with the binary rule, so I've used 'no' as the closest fit for the absence of direct reader address."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several identifiable allusions: the hound named 巴斯克维尔 (Baskerville, from Conan Doyle's Hound of the Baskervilles), the spotted dog 斑点 (suggesting Dalmatians), the dog 罗孚 (Rover, a common canine name tied to Dalmatian-style fiction), the Windsor knot (温莎结) and 1940s detective fiction. The Borgesian 'library of all unwritten books' concept also evokes external literary traditions. These references are real and recognizable, but they are spread across the text rather than forming a dense allusive fabric. Most of the passage relies on its own invented mythology, so the allusions do not dominate, which rules out the 4 and 5 levels. They are more than the one or two minor references that a score of 2 would indicate."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly rendered through bodily sensations and figurative comparisons rather than named feelings. Examples include Luo Lin's chest tightening, her breath stopping, a lump in her throat, her eyes feeling hot, and her skin prickling. Wei's voice carries 'the third emotion with no ready word,' and the dusk is described as 'a sentence someone has edited.' Explicit labels such as 'pain' or 'confusion' do appear, but they are less frequent, and they often come paired with 'something that cannot be named.' Behavioral cues alone and consistent ambiguity do not dominate, since the narration does name sensations and offers concrete metaphors."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is largely chronological within its main timeline, with the afternoon, evening, and night of one day unfolding in sequence. Disruptions are moderate rather than sharp: the opening flags Wil's disappearance before the day's events, Luo Lin's ten-year-old memory surfaces as an embedded analepsis, Wil's earlier remarks are recalled, and the book-within-book entries glimpse the future. The coda then leaps forward a day and into a new scene with a child visitor. These jumps are frequent enough to unsettle the flow but are signposted and smoothly integrated, so they do not fragment the narrative."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

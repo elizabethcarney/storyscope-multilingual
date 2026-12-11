@@ -1,0 +1,67 @@
+{
+  "story_title": "ಬಾಬಾ ಯಾಗ ಮತ್ತು ಜಾದೂಗಾರನ ಮಗ",
+  "prompt_id": 1864,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial throughout: the Baba Yaga exchanges in sections 3, 4 and 6, and the confrontation with Kraal in section 8 are largely spoken. However, long stretches of narration and description, such as the Underworld landscape in section 2, the river crossings in section 7, the dream sequence in section 5, and the closing scene, carry much of the text. Neither speech nor narration dominates, so the balanced option fits better than 'frequent with narrative linking'."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story draws on several external sources: Baba Yaga and the chicken-legged house from Slavic folklore, the underworld as a realm of the dead, and the river-of-memory motif that echoes classical Lethe-type myths. These allusions recur and shape the setting, but they are not so dense that the passage depends on outside knowledge throughout. The story mostly invents its own cosmology, so 'several allusions, not dominant' fits better than 'frequent' or 'very dense'."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and stays inside Johann's perspective. Baba Yaga addresses Johann as 'ಮೊಮ್ಮಗ' (grandchild), a character-to-character address, not an address to the reader or audience. Phrases like 'ಓದಿದ' refer to characters reading within the diegesis. The closing italicized aphorism is a general statement, not a direct appeal to a reader. Nothing breaks the fictional frame to speak to the reader as such."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct sub-locales: Arnold's study, the underworld plain, Baba Yaga's walking house, the three rivers (white, red, black), the dead forest, and the border threshold. Most of these fall within the single region of the Underworld (Adholoka). The upper-world sections are brief, bookending the journey, so the story does not range across multiple regions or worlds. It is more than the two-to-four locales of option 2 because the underworld journey passes through many named places."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story follows one main line: Johann falls, is trapped with Baba Yaga, travels to Kroll, and returns. Secondary threads exist, including the father-son relationship, the mystery of who altered the treaty line, and the father's disordered magic habits. These are minor and mostly serve the central quest rather than running as substantive independent arcs with their own resolutions, so 'one or two minor subplots' fits better than 'multiple interwoven' or 'none'."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Johann's reckless experiment, which he undertakes carelessly by reading the wrong paper, causes the entanglement, so he bears real culpability. He also shows courage and a sense of justice in confronting Kroll and securing the treaty's restoration. The narrative keeps the cost visible: a blood trace remains as a permanent mark, and Baba Yaga's motives are self-interested and ambiguous. This mix of culpability, redemption, and lasting consequence points to a morally mixed stance rather than a fully heroic one or a tragic-flaw framing."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is largely chronological, moving from the fall, through the underworld arrival, the night's dream, the journey across three rivers, the meeting with Kraal, and the return to a morning ending. Disruptions are mild and mostly confined to brief analepses: the opening habitual flashback to the father's Tuesdays and Sundays, the three-month-old curse backstory, and memories surfacing as Johann crosses the rivers and eats. The dream sequence is a small, contained temporal blur rather than a sharp, repeated break. Because the disruptions are infrequent and smoothly integrated, a score of 2 fits better than 1 (perfectly linear) or 3 (regular, noticeable jumps)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly rendered through bodily sensation and figurative language rather than labels. Johann feels a weight on his chest when he passes the red river, a 'cold' then 'warm' sensation when the potion is poured over his head, and a dizzy 'girring' feeling in his voice. Yaga's softness appears as a 'tender part' in her voice, and Arnold's new look is described as something 'after seeing hardship.' Explicit labels are rare (e.g., 'ಕೋಪ ಅಲ್ಲ, ನಗು', 'not anger, but laughter'), and the story does rely on behavioral cues, but its dominant mode is embodied sensation and metaphor."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "Daughters",
+  "prompt_id": 1077,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly the entire story takes place inside Gene's house: the kitchen, living room, staircase, and Charlotte's childhood-era bedroom, all on one rainy October afternoon. The other places (Marcus's home, Dell's architecture firm, Pierce and Nicholas's home) exist only as offstage references and do not get inhabited on the page, so they don't make it a multi-locale story."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: the unfinished Sistine Chapel ceiling jigsaw, the Rose's lime juice brand, the Harry Potter-derived dinosaur name *Dracorex hogwartsia*, and the dinosaur-thinking motif. Together these give some allusive texture, but they are scattered and mostly serve characterization rather than shaping the passage. That fits 'several allusions but not dominant' better than a frequent or dense allusive texture (4 or 5), or the minimal presence of 1 or 2."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close third person on Dell and never addresses the reader or audience as such. Its generalizing second-person phrases ('the way you believe things that are true but difficult', 'the way you can hold on') are generic observations within the fiction, not appeals to a reader. No character speaks to a reader or audience, and the story has no prologue, epilogue, or authorial aside. The response uses 'no' because the format rule requires exactly 'yes' or 'no' for binary features, even though the feature description lists 'no direct address' as the non-direct option."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is spread throughout and forms a large share of the text, especially in the kitchen exchange with Gene, the gimlet conversation, the Charlotte bedroom scene, and the closing living-room exchanges. However, substantial stretches are narration: the opening rain and watch backstory, the list of Charlotte's prior thefts, and the reflective passages on Pierce's adoption and Dell's interiority. Dialogue is not dominant and does not reduce to sparse speech, so the balanced option fits better than frequent-with-linking or dialogue-dominant."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Dell and Charlotte's conflict over the stolen watch and money. Two secondary threads run alongside it: Pierce and Nicholas's two-year adoption process, which surfaces only in glimpses, and Dell's job and divorce, which are background. Gene's chrysanthemums and jigsaw puzzles add texture but no real arc. These are minor threads rather than multiple interwoven arcs or an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats Dell sympathetically and affirms her compassion, patience, and willingness to understand her daughter's motives while holding her accountable. Her flaws are mild: she delays the hard conversation, leans on a vague 'think about what you've done' discipline, and avoids discussing her grief. The story frames these as understandable human reactions rather than failings that undermine her. It ends with her steadily carrying the difficult fact of her life, which reads as an affirmed, if ordinary, heroism."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving through one October afternoon from morning rain to evening. It contains several backward reaches: the list of Charlotte's earlier thefts, the grandmother's history with the watch, the 'two weeks ago' revelation, Marcus giving the money the previous weekend, and the youthful memories of the friends in the living room. These are frequent but smoothly signposted and integrated, and none scrambles the order of events or sharply disrupts the forward flow. That places the story at the low-to-moderate end of disruption, not at the level of pronounced temporal fragmentation."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is most often rendered through bodily sensation and figurative language rather than labels or bare action. Dell feels Charlotte's expression as 'a small collision' and stores memories 'in the body.' Gestures like pressing fingers to her eyes, the knuckles 'red from the cold,' and Gene's belt-tying carry feeling. Metaphors such as 'the difficult and ordinary fact of her life' and the weather imagery frame the emotional state. Explicit labels appear only sparingly ('scared,' 'frightened'), and the story does not stay purely behavioral or ambiguous."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

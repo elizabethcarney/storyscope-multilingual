@@ -1,0 +1,67 @@
+{
+  "story_title": "Sleep",
+  "prompt_id": 1091,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in short, scattered exchanges (Ellen's whispered 'Louis,' the 'Take the flashlight' and 'Nothing?' / 'Nothing.' bedside lines, and 'Try to sleep'), but these make up a small share of the text. The bulk is interior reflection, sensory description, and memory. Dialogue is more than trivial, so 'almost no dialogue' fits poorly, but it is far from balanced or dominant."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The present-time action takes place entirely within one house: the bedroom, hallway, staircase, dining room, kitchen, and living room. Other places (the Beech Street house, the army barracks in Germany, a rented room, the duplex, the river route) appear only as brief memories and do not function as locales the story inhabits. The house is the single primary location, though the memories add some temporal and geographic depth."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is almost entirely free of explicit allusions to external texts, myths, or brands. The few external references are minor and incidental: the army barracks in Germany, the Christmas tree stand, and the calendar of lighthouses. None of them shapes the passage or invites intertextual reading, so the texture is not allusive enough for a higher score. Some reference to specific history or culture is present, so the score is above the lowest level."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close third person on Louis and never addresses the reader with second-person 'you' or an explicit audience. The only generalizing 'one' ('if one wanted reassurance') is impersonal, not a direct address. Ellen and the daughters speak only to Louis within the fiction, and the 'you' that appears in dialogue ('Maybe it's time to think about some support, Dad') is part of the diegesis. The story keeps its reader at an observational distance. Note that the format rules specify yes/no for binary features, while this feature's list offers three options; I used the option that matches the feature's own list."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main thread is Louis's nightly ritual of checking the house for an intruder that Ellen hears. Secondary threads exist: the daughters pressing for 'support' or assisted living, Louis's recurring memories of cold winters, and the house's accumulated history. These are substantive enough to color the story but remain subordinate to the central ritual. They do not form an ensemble of interwoven arcs, so 'multiple_interwoven_subplots_or_ensemble_arcs' is too strong and 'no_significant_subplots' understates the daughters' pressure and the memory threads."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathizes with Louis's devotion, endurance, and tenderness toward Ellen, but it does not present him as a simple hero. He indulges in the warmth of the blanket, performs the searches partly to manage Ellen's fear, and avoids naming her decline ('He tired himself with avoidance as much as with duty'). His sense of surrender and his unspoken refusal to face the future are shown without condemnation. The stance is compassionate but unresolved, so it fits 'ambivalent_or_morally_mixed' better than 'affirmative_heroic' or 'critical_tragic_flaw'."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily sensation and figurative language. Louis's fatigue is rendered as 'snow over a field' and 'a kind of country he inhabited,' and his distress shows in his heart labouring, his grip tightening, and his teeth striking together. Ellen's fear appears as 'a mixture of fear and certainty' and a 'grip... with surprising strength,' and her unease is written into her tense body. Explicit labels such as 'tired,' 'ashamed,' and 'fear' occur, but they are sparse and secondary to the physical and metaphorical rendering. Behavioural cues alone would miss the rich interiority, and the emotions are not consistently ambiguous or suppressed."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main present-action line (waking, checking the house, returning to bed) runs in clear chronological order. The story does interrupt it often with analepses: childhood winters, army barracks, the first layoff, the early marriage, the twenty-three-year-old walking home, and the daughters. Several of these are sharp shifts in time, but they are signposted by transitional phrases such as 'There had been winters...', 'Later there were other colds...', and 'He remembered another darkness then.' The jumps are frequent but smoothly managed, so they do not fragment the chronology, which places the disruption at a moderate level rather than a high one."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

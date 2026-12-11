@@ -1,0 +1,67 @@
+{
+  "story_title": "And You Shall Know Her by the Trail of Dead",
+  "prompt_id": 1108,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story alternates substantial quoted exchanges (Yuen's briefing, the reflection and construct confrontations, Rack's library conversation, the Voss meeting, the interface chat, the epilogue coffee scene) with extended interior narration, action description, and world-building passages (the Labyrinth's architecture, the fight choreography, Part Seven's reflections). Dialogue is neither rare nor dominant, and narration is not minimal, so the balanced option fits best."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The physical action stays within New Meridian and its districts: Rack's apartment, the industrial district facility, the van outside Castellan's site, the tech district, the neutral-district coffee shop, the academic district lab, and Rhye's apartment. These are many distinct locales, but they form one city and one region. The Labyrinth is a single virtual system with many rendered spaces, and the south coast appears only as a remembered past job. That rules out a single primary location, a two-to-four-locale count of only a few places, and multi-regional or multiworld settings."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains very few explicit allusions to external texts, myths, history, brands, or cultural artifacts. The title and the 'Labyrinth' name faintly evoke the Greek myth of the Minotaur, and the library of shelves holding books, scrolls, and memory chips loosely echoes a Borgesian library, but neither is developed or named. Brands and historical references are essentially absent, and the prose relies on invented worldbuilding rather than external cultural reference. This fits one or two minor allusions, not a passage shaped by allusion."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Neither the third-person narration nor any character addresses the reader or an audience as such. Dialogue is directed at in-story figures (Rack, the reflection/construct, Yuen, Voss, Portia). The 'you' used in narration and speech refers to Rhye or other characters, not the reader. The story's self-presentation is entirely diegetic. The feature's value list includes 'no direct address' and 'direct address present' alongside 'yes'/'no', so the binary format rule is applied here, and 'no' is the matching value."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main arc is the rescue of Rack from the Labyrinth, and it drives nearly all the plot. Secondary threads exist but stay minor: Rhye's buried past with Vorek and the shipping container, Yuen's legal cooperation, Dr. Voss's substrate research, and the Castellan trial. None of these develops into a full independent arc or an ensemble of interweaving storylines, so 'one_or_two_minor_subplots' fits better than 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative presents Rhye's flaws (burned bridges, a self-protective efficiency that treats people as liabilities) as things she confronts and overcomes. Her confrontation with the construct, her choice to take damage for a person rather than preserve herself, and her decision to testify and keep working for a cause all affirm her growth. The ending endorses her as a changed, admirable figure, which points to an affirmative rather than critical, tragic, or ambivalent stance."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often conveys emotion through bodily sensation and figurative physical description: Rhye's jaw tightens, her hand tightens on the blade, something 'loosened' in her chest, the words land 'with a weight Rhye felt in her chest,' and she lets out 'a breath she hadn't known she was holding.' Explicit labels appear occasionally ('genuinely uncertain,' 'losing her mind'), and some moments are purely behavioral (her chrome hand opening and closing), but the dominant mode is embodied sensation paired with metaphor. Emotions are not consistently suppressed or ambiguous, since they are regularly rendered in the body."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative moves almost entirely in chronological order, from the murder scene through the 48-hour preparation, the Labyrinth sequence, the extraction, and the aftermath. Disruptions are minor and smoothly integrated. Backstory surfaces through brief embedded recollections (the Vorek shipping container, the jacket, the four years with Rack) that do not interrupt the present-tense flow. The clearest jump is the signposted 'Epilogue: Seven Months Later,' a single, clearly marked forward leap. Only one fragment strays slightly from linear order: Part One briefly rewinds to Rack's last contact at 13:57. This is not enough to rate higher than a 2, since there are no fractured sequences, nonlinear reordering, or repeated disorienting leaps."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "The Days of Our Lives",
+  "prompt_id": 1818,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated rather than spoken. Direct dialogue appears throughout, but it is intermittent and brief compared with the long stretches of first-person reflection, description, and retrospective analysis.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story in which the unnamed narrator reflects on life with Lois, The Movement, and unraveling memories. That setup strongly encourages narration-heavy prose, but it does not require the amount of direct dialogue to be low; the dialogue ratio is a stylistic choice by the writer."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is retrospective and reflective, but it never directly addresses the reader or audience with second-person address such as 'you' in a direct, invocative way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a story about the narrator's life with Lois and the experience of questioning what is real, but it does not ask the narrator to address the reader directly. Avoiding fourth-wall breaking is therefore a choice, not a direct requirement."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story centers on the narrator and Lois, but it also weaves in several substantial secondary arcs: The Movement’s rituals and hierarchy, the boy in the cellar, the child in the white room, Mrs. Haskell’s disappearance, and the narrator’s recurring memory failures and notes. These are not mere side scenes; they interlock with and deepen the main plot.",
+      "prompt_driven": true,
+      "prompt_basis": "Lois, a woman whose erratic rages and violent outbursts are intertwined with strange rituals and a cult-like organization known as The Movement. The narrator, increasingly complicit and detached, must navigate their desolate shared house, Lois's brutal acts, and his own unraveling memories, questioning what is real as the constant ticking of Lois's watch marks their disturbing existence. Explore the creeping horror of a relationship where control and identity are systematically eroded, leading to unthinkable acts.",
+      "prompt_reasoning": "The prompt explicitly centers the story on Lois, The Movement, strange rituals, and the narrator's unraveling memories, which naturally invites multiple interwoven threads. The named cult-like organization and the need to explore disturbing acts and memory erosion make secondary arcs likely, though not every specific subplot listed is mandated."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not end by fully affirming or condemning the protagonist. The narrator is clearly complicit in Lois’s cruelty, yet is also victimized and psychologically dominated. The final stance is morally mixed: he is both harmed and implicated, with no clean heroic or antiheroic resolution.",
+      "prompt_driven": true,
+      "prompt_basis": "The narrator, increasingly complicit and detached, must navigate their desolate shared house, Lois's brutal acts, and his own unraveling memories, questioning what is real as the constant ticking of Lois's watch marks their disturbing existence. Explore the creeping horror of a relationship where control and identity are systematically eroded, leading to unthinkable acts.",
+      "prompt_reasoning": "The prompt explicitly says the narrator becomes 'increasingly complicit and detached' and asks for a relationship in which control and identity are eroded, leading to 'unthinkable acts.' That strongly points to a morally mixed or compromised protagonist rather than a clearly heroic one."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of physical places: the grocery store, the protagonist’s house (including kitchen, cellar, and back room), and briefly the station concourse/yard. These are distinct locales but not a large regional or international range.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly supplies a shared house as the main setting and mentions Lois's watch marking their existence there. It also implies the possibility of other places through the cult-like organization, but it does not require a specific count of locales. A small number of locations is therefore only loosely suggested, not dictated."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few external-reference-like elements, such as The Movement, a church, a convent school, and a Victorian novel, but these are mostly generic or internal to the story-world rather than dense allusions to outside texts, myths, history, or brands. The prose relies far more on original imagery and recurring motifs than on explicit allusive texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for any explicit allusions to external texts, myths, history, brands, or cultural artifacts. 'The Movement' is an in-story organization, not an outside reference requirement, so the story's low allusion density is not directly prompted."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly disrupts chronological flow with abrupt jumps across years, memory gaps, nested recollections, and uncertain reconstructions (e.g., 'three weeks or three months,' 'for three days after,' later flashbacks, and disputed versions of events). These shifts are frequent, sharp, and central to the story’s structure rather than occasional or mild.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires the narrator's 'unraveling memories' and questioning what is real, which can support non-linear time, but it does not explicitly require sharp chronological jumps or a fragmented temporal structure. The degree of discontinuity is a writerly implementation choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are usually shown through actions, posture, tone shifts, and bodily reactions (e.g., smiling, trembling, slamming, silence, breathing, violence), rather than direct emotion labels. Explicit emotion words appear occasionally, but they are not the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt emphasizes erratic rages, violent outbursts, detachment, and creeping horror, all of which are naturally conveyed through action and behavior. Still, it does not explicitly require that emotions be shown mainly through behavioral cues rather than stated directly, so this remains a stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

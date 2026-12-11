@@ -1,0 +1,67 @@
+{
+  "story_title": "The Days of Our Lives",
+  "prompt_id": 1818,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is self-reflexive and occasionally speaks to an implied interlocutor, but it does not directly address the reader or audience as 'you' in a way that constitutes direct address to the reader."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few explicit external references—The Movement, Portland, Tempe, Arizona, and a newsletter/ritual framework—but it does not rely heavily on recognizable outside texts, myths, brands, or historical allusions. The allusive texture is present but minor rather than dominant."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted dialogue throughout (especially between the narrator and Lois, plus Marcus and Petra), but it is still primarily narrated in reflective prose with long descriptive and introspective passages. Dialogue is frequent, yet narration remains dominant enough to rule out dialogue-dominant categories."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small number of places: Lois's house (including kitchen, bedroom, basement, garage), Marcus's apartment, and brief external locations like the gas station/road. These are distinct locales, but the narrative does not spread across many regions or countries."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The story repeatedly jumps across months and even an entire year, using sectioned leaps (March, June, July, August, September, October, November, December, January, then a year later in March) and retrospective framing that disrupts straightforward chronology very strongly."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on the narrator's entanglement with Lois and The Movement. There are a few secondary arcs—Petra's arrival/departure and Marcus's outside connection—but they remain subordinate and do not develop into multiple major interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist as a victim of abuse and coercion, but also shows complicity, passivity, and a troubling attraction to Lois's system before eventual escape. This produces a morally mixed, psychologically conflicted stance rather than a simple heroic or tragic-flawed judgment."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are most often conveyed through observable behavior, actions, and reactions (silence, rages, withholding, watching, leaving) rather than direct emotion labels or sustained bodily metaphor, though some introspective narration appears."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

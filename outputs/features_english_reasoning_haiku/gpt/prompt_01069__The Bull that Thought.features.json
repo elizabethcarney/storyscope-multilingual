@@ -1,0 +1,67 @@
+{
+  "story_title": "The Bull that Thought",
+  "prompt_id": 1069,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in the frame conversation between Voiron and Christophe and in a few brief exchanges (Roca's pitch, Chisto's one-word 'Toro'). However, most of the text is long expository narration, summary of the bullfight, and reflective commentary. The bullfight itself, which could have been rendered in dialogue, is narrated in summary. Dialogue is therefore present but sparse relative to narration, which rules out the balanced, frequent, and dominant options."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves between the Camargue marshes of France (the frame, Apis's birthplace, Voiron's ranch) and the Catalan town of Sant Romà de la Roca across the border in Spain. The truck journey between them and the return trip make the cross-border movement structurally important, so the story spans more than one region and crosses an international boundary. It does not fit 'two to four locales' as well, because that option implies a narrower, single-region scope."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and frames its claims impersonally ('one may make of that what one likes', 'One could say...', 'Animals stare'). Its only overt questions, such as 'What did Apis do, finally?', are rhetorical and do not name or address a reader. Every 'you' belongs to a character speaking inside the frame story (Voiron to Christophe, Chisto's 'You left me my face' to Apis), so the reader is never directly addressed. The value list for this feature has 'no direct address' rather than a plain 'no', so I used that label."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit allusions: the title figure Apis, the Egyptian sacred bull whose name carries mythic weight; the real matador Chisto and the Catalan and Camargue bullfighting traditions; the technical vocabulary of the corrida (derechazo, trincherazo, estatuario, estocada, indulto, montera); the 'ancient fables' a schoolteacher compares the event to; and a passing 'republic of beasts' echo. These are woven into the narrative, but the passage is driven mainly by its own invented events and reflective voice rather than by external texts, myths, or history. That places it above 'one or two minor allusions' and below 'frequent allusions that shape the passage' or a very dense allusive texture."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Beyond the central Apis–Chisto encounter, the story sustains several substantial parallel arcs: Roca's commercial ambitions and the sale that sets the event in motion, Voiron's remorse and later buyback, Chisto's altered career and retirement, Christophe's perspective, and the town's divided, evolving reactions across cafés, the church, and the alcalde's office. These arcs are braided through the narrative rather than being minor digressions, which rules out the lesser options."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is strongly admiring of Apis, presenting him as an intelligent 'critic' who exposes the complacency of the spectacle. However, it withholds full heroism: it refuses the saint/criminal binary, notes that his encounter has unsettling implications, leaves his impact on cruelty unresolved ('He did not abolish cruelty'), and grants that his nature is dangerous and capricious. The final evaluation is admiring but explicitly unresolved, which fits morally mixed better than affirmative heroism, critical tragic flaw, or subversive antiheroism."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story moves across time often. It opens in a frame narrative, shifts to Apis's birth and youth, and returns to the frame. Within the main corrida it adds frequent prolepses ('In later years people claimed,' 'Years later, Voiron retold it') and an extended aftermath spanning weeks, years, retirement, a late visit, and death. These jumps are clearly signposted and the core corrida runs in mostly linear order, so the disruption is noticeable and recurrent but not abrupt or fragmenting. That places it at a moderate level rather than the extreme end of the scale."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are mostly shown through what characters do and how they move. Apis's feints, stillness, and refusals carry his state, and Chisto's emotion appears in his changed posture and gestures, such as dropping the sword, removing his montera, and raising it toward the bull. Explicit labels do appear occasionally ('stung by remorse,' 'fear disguised as excitement'), and some passages use bodily detail ('pale now,' 'sides heaving'). However, these are less frequent than action-based cues, and the story rarely stays consistently ambiguous about feeling. The dominant pattern is behavioral."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

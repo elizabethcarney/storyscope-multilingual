@@ -1,0 +1,96 @@
+{
+  "story_title": "AS YOU HAVE MADE US",
+  "prompt_id": 1092,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and does not rely on explicit references to external texts, myths, brands, or historical/cultural artifacts. There are religious echoes and scriptural language, but no dense or frequent named allusions that shape the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for an original short story about Discards, Ryan, and Ben in a chapel setting, but it does not require explicit references to outside texts, myths, brands, or historical/cultural artifacts. Any allusiveness in the story would therefore be a stylistic choice rather than a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is overwhelmingly centered on one main place: the ruined service station chapel by the bypass. Other places are only mentioned in passing (market quarter, canal, Merrow Street, underpass, road north) as background or references, not as meaningfully inhabited locales over the course of the plot.",
+      "prompt_driven": true,
+      "prompt_basis": "the Discards gather at a gutted service station chapel at midnight",
+      "prompt_reasoning": "The prompt strongly centers the story in one place: the Discards gather at a gutted service station chapel at midnight. It does not ask the narrative to move through multiple locales, so a single-primary-location structure is directly prompted."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted exchanges, especially the extended confrontation between Ryan and Ben, but it still includes a large amount of narration and description setting scene, characterizing the chapel, and framing the dialogue. Dialogue is frequent, though not dominant enough to make it a mostly conversational text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a confrontation and exploration of Ben and Ryan's exchange, which naturally encourages substantial dialogue, but it does not explicitly require a particular dialogue-to-narration balance. The frequent dialogue is therefore only indirectly suggested, not directly specified."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience with second-person appeals; it remains third-person and scene-bound.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt requires direct address to the reader or audience. It specifies plot elements, characters, and tone, but not narration that breaks the fourth wall."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is mainly a single encounter and transformation arc centered on Ryan and Ben, with a secondary thread about the missing Gabriel. There are no multiple interwoven subplot lines or ensemble arcs beyond these limited side concerns.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives a main plot arc involving Ben's arrival and attempts to corrupt Ryan, along with a secondary concern about Ryan's world and suffering, but it does not require multiple subplots. A mostly single-arc story is a natural fit, yet not explicitly mandated beyond the central conflict."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative ultimately endorses Ryan's compassionate resistance to despair, but it does not present the protagonist as purely heroic in a simple moral mode; the story is shaped by trauma, moral complexity, and competing understandings of suffering. Its stance is affirmative toward Ryan's ethic yet mixed in tone rather than wholly celebratory or critical.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for Ryan's quiet wisdom to challenge Ben and reveal the true nature of their suffering and the world around them, which pushes the story toward an ultimately sympathetic view of Ryan, but it does not specify a fully affirmative or fully critical moral framing. The mixed moral stance remains a writerly choice within the prompt's conflict."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly—e.g., 'angry,' 'frightened,' 'grief,' 'satisfaction,' 'fear,' and 'hope'—rather than relying mainly on bodily sensation or purely behavioral cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require emotions to be conveyed through explicit labels rather than action or metaphor. It asks for psychological conflict and revelation, but the mode of emotional expression is not specified."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear, moving from one midnight chapel meeting to the next night, with a short flashback in Ben’s account. The temporal shifts are present but limited and not frequent or highly disruptive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a single midnight gathering and a new arrival, but it does not require flashbacks or any chronological disruption. Any limited time shifts would be an authorial choice rather than a direct prompt requirement."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

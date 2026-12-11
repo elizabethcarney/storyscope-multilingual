@@ -1,0 +1,67 @@
+{
+  "story_title": "ಹೂವುಗಳನ್ನು ಅತ್ತ ಹುಡುಗಿ",
+  "prompt_id": 1861,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story alternates between quoted speech and extended narrative exposition. Dialogue appears regularly in the villagers' requests, the lovers' pleas, the priests' demands, and the Panos and Olivia exchanges. However, long stretches of summary and description, such as the opening, the account of Olivia's flowers, and the closing reflection, carry much of the text. Dialogue is neither dominant nor rare, so the balanced option fits best rather than the frequent-dialogue option."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is narrated in the third person and never speaks to a 'you' who is the reader or audience. The second-person 'ನೀನು' and 'ನೀ' appear only in dialogue between characters (Panos to Olivia, villagers and priests to Olivia), so they address characters, not the reader. The closing lines are an impersonal narrative summary ('ಹಳ್ಳಿಯವರು ಇನ್ನೂ ಅವಳ ಬಗ್ಗೆ ಕಥೆ ಹೇಳುತ್ತಿದ್ದರು'), with no metafictional turn toward the reader. The allowed values here are 'no direct address' / 'yes' / 'direct address present', so I used the first; the 'yes/no' format rule would otherwise map to 'no'."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story explicitly names Greek deities (Demeter and Aphrodite) and sets itself in ancient Greece with a Greek-sounding village and names. These allusions frame the opening and shape the mythic atmosphere. However, they are few and largely confined to the opening, and the rest of the story relies on invented village life and interior emotion rather than external texts or myths. That makes them several but not dominant, which fits level 3 better than level 2 (only one or two minor references) or level 4 (frequent allusions shaping the whole passage)."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is anchored in the village of Elaion, but it meaningfully inhabits only a few distinct places: Olivia's home (where most of the action unfolds, including the petitions and the marriage), the temple with its sacrificial altar (the climax and the place of her collapse), and the seashore (a brief scene where Panos tries to lift her spirits). The village itself functions mainly as a backdrop. The story does not move across a broad region, and it does not stay in one place alone, so a count of two to four fits best."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story centers on Olivia's tears-into-flowers arc. Secondary threads, such as the young lovers' requests, the priests' pressure for a sacrificial offering, and the Panos-priest confrontation, recur and interweave with the main plot. None of them becomes a fully developed independent arc, so 'one_or_two_minor_subplots' fits better than 'no_significant_subplots' or 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "Olivia's inability to refuse others' demands, a form of boundless compassion, is shown to be the source of her suffering, her collapse, and the strain on her marriage. The narrative critiques this tendency rather than celebrating it. Her resolution comes from learning to set limits ('the boundaries of kindness'), so the story evaluates her flaw critically rather than presenting her as a simple heroine or a morally mixed figure."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves mostly in chronological order, from Olivia's childhood through the village's demands, her marriage, the temple crisis, and the spring ending. Its disruptions are mild: brief analepses to her childhood wound, mother's death, and brother's departure, plus a closing summary that returns to how the village remembers her. These are signposted and do not scramble the sequence, so a low rating fits better than a moderate or high one."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story mostly conveys emotion through bodily signs and figurative images rather than labels. Olivia's grief literally becomes flowers from her eyes, her voice 'breaks' (ಧ್ವನಿ ತುಂಡಾಗಿ), her heart produces a 'trembling' (ಕಂಪನ) of joy-fear, and her eyes are described as a dried garden. Each woman's inner state is rendered through physical sensation or metaphor, such as a sorrow-stone falling on happiness. Explicit labels such as 'ಭಯಪಟ್ಟಳು' (she feared) appear occasionally, but they are secondary. Behavioral cues are present but are usually tied to bodily or metaphorical description, and the emotions are not consistently ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

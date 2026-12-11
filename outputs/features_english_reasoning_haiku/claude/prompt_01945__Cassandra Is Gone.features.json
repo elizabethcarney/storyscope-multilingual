@@ -1,0 +1,67 @@
+{
+  "story_title": "Cassandra Is Gone",
+  "prompt_id": 1945,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears throughout in short, frequent exchanges between Eli and Cassandra, but long passages of narration carry much of the text: the description of the trailer and the tattoos, Eli's internal reflections, and the reported stories of the trapeze and the snowbound winter. Dialogue is substantial but does not dominate, so the balance sits in the middle rather than at the 'frequent with narrative linking' end."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is a single, continuous scene: Eli's final visit to Cassandra's trailer before the circus leaves. It follows one emotional thread (his farewell and the carrying of her stories) and contains no secondary storylines or ensemble arcs. The circus is only backdrop."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative regards Eli with warmth and approval. He is curious, attentive, and emotionally perceptive, and the story closes by affirming his choice to become a 'cartographer' who carries the world within himself. It presents no tragic flaw, moral failing, or ironic distance. The alternatives fit poorly: he is not a critically portrayed flawed figure, not morally mixed, and not an antihero."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has few explicit allusions to external texts, myths, or history. The most identifiable are the name Cassandra (a Greek mythic prophetess), the mermaid and sea-serpent imagery drawn from folklore, and the unnamed 'drowned city' that echoes Atlantis-type legends. These are light, mostly motif-level references rather than named or dense allusive texture. The passage relies chiefly on its own invented imagery and metaphor, so the allusive density is low, though more than none."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's present action moves among only a few distinct physical places: the village (grandmother's house and the church field) and the fairground, with Cassandra's trailer as the main interior. The coastal port, the snowbound town, and the drowned city in the tattoo are recalled or imagined, not inhabited, so they do not add meaningful locales. The count is closer to two or three core places than to a wide, many-site region, so 'two to four locales' fits better than 'many within one region' or a multi-regional scope."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "No character or narrator addresses the reader or audience as a reader or audience. The closing lines use generic second person ('You became its cartographer'; 'You mapped it onto the inside of yourself'), but this 'you' describes how one carries a lost world and does not acknowledge a reading act or a listener. Cassandra's 'Come in, little cartographer' and Eli's dialogue are addressed to characters within the fiction. The story's listed options also include 'no direct address', 'yes', and 'direct address present'. The binary format rule requires 'yes' or 'no', so I used 'no'. The generic 'you' is the main borderline element, and it is the reason I did not choose 'yes' outright."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in chronological order: Eli visits Cassandra's trailer on the night the circus leaves, and the scene unfolds in real time. Disruptions are mild and contained. Cassandra's recollections (the harbor swimming at nineteen, the snowbound winter with twelve spectators) are embedded as told stories, and Eli's earlier visits ('the previous afternoon,' 'two visits') are brief backward references. The closing lines briefly leap forward ('he understood that now he would') and a short coda ('He walked home through the dark, already drawing the map') returns to the present. These are gentle, expected shifts rather than sharp jumps that disrupt the flow, so the score is low but not the minimum."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensation and figurative language rather than labels. Eli's grief is rendered as 'a held-breath kind of quiet,' a feeling that 'felt too small and too large at the same time,' and a silence that is 'comfortable but weighted.' Cassandra's tiredness and kindness show in her face, and her fondness appears as 'a fond sigh.' Explicit labels are rare; the nearest is Eli's spoken 'I don't want you to go,' which is a line of dialogue rather than narration. Behavioral cues such as looking at his hands, wiping mascara, and pressing the card are frequent, but they usually sit alongside sensory or metaphoric description, which is why this value fits better than behavioral_cues_and_action_only. The emotions are indirect but not consistently ambiguous or suppressed, since the story often states what the characters feel in figurative terms."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

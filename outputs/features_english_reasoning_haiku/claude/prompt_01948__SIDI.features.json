@@ -1,0 +1,67 @@
+{
+  "story_title": "SIDI",
+  "prompt_id": 1948,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story's center is the single station at Vlodz, but it also meaningfully inhabits Vienna, Kraków, Zurich, Lyon, a village in the Dordogne, and a mountain crossing into Spain, with transit through Warsaw, Paris, and Łódź. These span several countries and regions, which exceeds the two-to-four-locale range. Abyssinia is an imagined place built from a book, not a locale the characters inhabit, so the multiworld option does not fit."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears in several scenes, most substantially in the Part One signal-box exchanges and the Part Five reunion, but most of the text is narrated summary, description, and interior reflection. Parts Three and Four, which cover years of the war and its aftermath, contain almost no quoted speech. Dialogue is therefore present but sparse relative to narration, which rules out the balanced mix and the dialogue-frequent options."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays inside the story world and never speaks to the reader or an audience as such. Its second-person 'you' appears only in dialogue or generic aphorisms ('Everything is far until you're there'), and the letters are addressed to Sidi, a character. The closing italic line is a narratorial coda, not an address to the reader. The format rules say binary features take 'yes' or 'no', but this feature's allowed values are 'no direct address', 'yes', and 'direct address present'. I used the listed value that matches the text; 'no' would be the equivalent binary answer."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: the Abyssinia book and Lake Tana, the King of Sweden anecdote, the German invasion of Poland, the Red Cross, and the 1946 date. None of them is dense or carries the whole texture, though. Most are brief setting markers rather than sustained allusions, and the Abyssinia motif, the story's main borrowed element, is only loosely allusive. That places it above one or two minor allusions but below a frequent, shaping allusive texture."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized around one main line, Sidi's bond with Jan and their shared return to Vlodz. Secondary threads exist, including her mother's and father's custody arrangement, Jan's family and his father's death, and Sidi's wartime resistance work with Henri. These are substantive but serve mainly to frame and motivate the central relationship rather than running as multiple independently developed arcs. That fits 'one or two minor subplots' better than 'multiple interwoven subplots or ensemble arcs.'"
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently admires Sidi's resilience, competence, and loyalty. It shows her enduring childhood displacement, becoming effective in resistance work and rescue, and keeping faith with Jan and the promise of Vlodz. Her flaws, such as compartmentalizing grief and withholding feeling, are presented as survival adaptations rather than moral failings. The ending rewards her with home and reunion, so the stance is affirming rather than critical, tragic, ambivalent, or subversive."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often conveys emotion through bodily sensation and figurative language: Sidi's 'small interior click,' the 'small, painful opening' in her chest, the 'great, wordless acknowledgment' she feels instead of crying, Jan's face 'opening, like a window,' and animal and natural metaphors such as the field mouse and the river shaped by rock. Explicit labels such as 'she was so tired' appear only occasionally. Behavioral cues (pressing her face to the glass, folding the map) are frequent but usually serve as vehicles for the embodied imagery. Emotion is partly suppressed at points, but the suppression is not consistent enough to count as the dominant mode."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely forward in chronological order. It makes several large time skips, such as the jump from the summer at fifteen to the war at sixteen, the seven-year gap before the 1946 letter, and the compressed 'each time' summaries in Part Two. However, each skip is clearly signposted ('She was not to see Vlodz again for seven years,' 'It was a Tuesday in November, 1946'), and there are no true flashbacks, nested timelines, or reordered sequences. The only mild disruption is the closing italic coda, which returns briefly to a seasonal image. The jumps are frequent enough to register but are smooth and do not sharply disrupt chronological flow, so a low-moderate rating fits better than a higher one."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

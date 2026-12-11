@@ -1,0 +1,67 @@
+{
+  "story_title": "Daughters",
+  "prompt_id": 1077,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is abundant, especially in the kitchen confrontation, the banter over the gimlets, and Charlotte's confession. However, substantial narration remains: the opening weather and house description, the backstory of the watch and Iris, the character sketches of Gene, Pierce, and Nicholas, Dell's interior reflections, and the closing scenes. Dialogue is neither rare nor dominant, so a balanced mix fits better than the 4 or 5 options."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "Nearly all the action takes place in Gene's house (kitchen, den, staircase, hall). The story also meaningfully moves Dell, Nicholas and Pierce to the school, where they meet Judith Mercer under the awning, and through the rain-soaked town in the car. The blue house is only a remembered and passed place. That gives roughly three distinct locales, which fits 'two to four' better than a single location, since the school and the drive are actually inhabited rather than merely mentioned, and better than 'many within one region', since the number of settings stays small."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story uses close third-person narration focused on Dell and never addresses an implied reader. Characters speak only to one another: Gene's 'Court is in session' and Nicholas's 'Madam, I will not be insulted' are directed at people inside the scene, not at an audience outside it. The story also contains no second-person narrative frame or rhetorical appeal to 'you, the reader,' so the answer is no direct address. The schema lists the options as 'no direct address' and 'yes, direct address present,' but the format rules require yes or no, so I have used 'no' for the first option."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The central plot (Charlotte's taking of the money and the watch, and Dell's confrontation over it) is braided with several secondary threads: Gene's grief over Iris's watch and his undercutting of Dell's discipline, Pierce's unpaid clients and his son's view of his mother's new husband, Nicholas's sister moving in and his failing real-estate sale, and Dell's divorce and the sold blue house. Several characters carry their own arcs that touch and shape the main plot. The threads are brief, but there are more than one or two, so 'one_or_two_minor_subplots' underrates them."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathizes with Dell, who is exhausted, grieving, and trying to do right by her daughter. It also shows her flaws: she is sharp and controlling with her father, dismisses Gene's attempts to comfort Charlotte, and drinks at two in the afternoon. The story neither condemns her as a tragic flaw nor lionizes her as heroic. It ends with her 'temporary competence against the dark' and a 'historic compromise,' which suggests a morally mixed evaluation rather than an affirmation or a subversion."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main action unfolds in a continuous, linear present (morning through evening), with clear time markers such as 'twenty past two' and 'twilight.' Disruptions are mild and contained. Backstory arrives in short, explanatory passages: the watch's history through Iris, the March move-in, and Charlotte's past thefts 'since she was four.' Dell's flashback-like memories of the divorce and of her youth are brief and do not fracture the sequence. Nothing like fragmented or achronological structure appears, so the score sits at the low-disruption end of the scale rather than the minimum."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several light external references: 'the Hague' (an international legal institution), 'vaudevillians in a flood' (a theatrical tradition), the gimlet (a cocktail with literary associations), 'Saved by the bell' (a television catchphrase), 'the nation thanks you for your service,' and the 'empire' quip. These are real cultural and historical touchpoints, so the passage is more than minimally allusive. They remain brief, mostly idiomatic, and do not shape the texture or structure of the narrative, so the density is not frequent or dominant enough for a 4 or 5."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensation and figurative language. Dell's feelings appear as physical states: 'her knees had gone uncertain,' 'cold and hot at once,' 'her throat tighten[s],' and arms 'folded so tightly she felt them ache.' Metaphor carries much of the rest, as in 'the hard cold irritation,' 'a sorrow so large it felt almost impersonal, like weather,' and 'the old grief there... a lodged familiar weight.' Behavioral cues such as Gene's furious polishing and Charlotte's shutdown are also frequent, but they usually support the sensory and metaphorical rendering rather than standing alone. Explicit labels appear only occasionally ('I am furious with you,' 'she hated it'), and the characters' inner states are not consistently ambiguous or suppressed, so the other options fit less well."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

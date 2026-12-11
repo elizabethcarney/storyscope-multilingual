@@ -1,0 +1,67 @@
+{
+  "story_title": "SECOND LANDING",
+  "prompt_id": 1100,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears throughout, in lab debates, the council chamber, the vault, and the Marshal confrontation, so it is clearly not rare. Long stretches of expository narration on history, worldbuilding, and landscape, such as the Thalassia-Aspasia backstory and the later aftermath summaries, keep it from dominating. The text sits near an even split between quoted speech and narrative exposition, and the other scale values overstate or understate one side."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across two planets in one binary system, Thalassia and Aspasia, plus orbital ships. Within those worlds it covers several distinct regions: Site Hecate's underground vaults, the expedition dome, the Kittiwake's forest landing site and river village, the western mesa city with its archive-house, and the ridge galleries. That breadth goes beyond a single locale or a region of one world. It stops short of the 5 option, since two planets in one system is not a multiverse or a large collection of worlds."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is written in close third person, centered on Brett Carstairs. Its narration never addresses the reader as 'you' or as an audience, and characters speak only to one another. The 'you' forms in dialogue (e.g., Moravec's 'Try not to breathe on history' and Rafi's 'You don't know that') are aimed at other characters, not the reader. The item's value list includes 'no direct address' and 'direct address present', but the binary format rule requires 'yes' or 'no', so I used 'no', which corresponds to the absence of direct address."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: the Greek names Hecate, Thalassia, and Aspasia (the last echoing the historical companion of Pericles), the historical vehicles zeppelins and caravels, the phrase 'Good God,' and the 'Kittiwake' bird name. Most of the texture, however, comes from invented world-names, terms, and lore (Sundering, Heaven Spears, Burners), so the allusions are present but not dominant. That fits 'several allusions but not dominant' better than either 'few or minor' or 'very dense.'"
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several substantive arcs at once: the Thalassian-Aspasian war history revealed through the crystal archives, Rafi's and Idris's shifting positions on contact, Yelena's airship fascination, Seraphel's gradual thaw toward Brett, the Air Marshal's rogue weapons plot, and the Talla portrait thread. Each arc develops across the middle and resolves in the final chapters, so this is an ensemble structure rather than a single main line with one or two minor side threads."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Brett is the moral center and the narrative endorses his choices: he stops the Heaven Spears by helping the Witness authority, pursues mutual understanding over conquest, and closes the story by placing Talla's portrait where it can be shared by both worlds. Mei's jab about his 'obsession' and his occasionally reckless impulses are minor, and the story treats them as human rather than as a tragic flaw that undoes him. The ambivalent option would require the narrative to weigh his conduct more evenly against harm, which it does not do."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is most often conveyed through bodily sensation and figurative physical language: Brett's 'pulse in his throat,' 'stopped breathing,' 'stomach turn over,' 'voice came out thin,' 'tears sting his eyes,' 'his blood turned to ice,' and Moravec's 'knuckles white around the armrests.' Explicit labels such as 'pity,' 'terror,' and 'hatred' appear but are much less frequent. Behavioral cues alone are common, but the story usually pairs them with a bodily sensation, and emotions are rarely suppressed or left ambiguous."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story runs largely in chronological order, with the expedition's discovery, reconnaissance, chase, and council scenes following one another. Jumps are signposted ('three days later', 'Weeks passed', 'half a year later', 'the aftermath stretched for days'). The main disruptions are the embedded vault recordings, which show the civilization's past, and the expository backstory of the Sundering, which is delivered in summary. These are clearly framed and do not scramble the main timeline, so the narrative is only occasionally and mildly disruptive, not sharply disjointed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

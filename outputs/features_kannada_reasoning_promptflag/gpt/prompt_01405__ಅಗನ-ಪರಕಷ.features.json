@@ -1,0 +1,96 @@
+{
+  "story_title": "ಅಗ್ನಿ-ಪರೀಕ್ಷೆ",
+  "prompt_id": 1405,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "A substantial portion of the story is made up of quoted speech, including the frame conversation and the embedded tale, but there is still significant narration, scene-setting, and descriptive exposition. Dialogue is frequent rather than merely balanced, yet it does not fully dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up a scene where Uncle Remus is preparing to tell a new Brer Rabbit story to specific listeners and where an unspoken conflict among those listeners must be subtly touched or resolved. That strongly encourages a lot of spoken exchange and storytelling, but it does not explicitly require a dialogue-heavy proportion rather than a more narrated treatment. So this value is not mainly fixed by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The main frame story stays around the yard/veranda/adjacent kitchen area of one homestead, while the embedded tale meaningfully inhabits the forest and its sub-places such as the pond edge, marsh, and pine tree area. These amount to a small set of distinct locales rather than a single place or a broad multi-regional setting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names participants and a storytelling situation but does not specify the physical setting of the frame scene or the locales inside the Brer Rabbit tale. Having two to four meaningful locales comes from the writer's staging choices, not from an explicit requirement."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never directly addresses the reader or audience as 'you' outside the scene. Dialogue is addressed only between characters, and the narration remains internally framed rather than breaking outward to the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or forbids it. The absence of fourth-wall breaking is therefore a stylistic choice by the writer rather than a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage is structured around recurring cultural and textual references to Uncle Remus, Brer Rabbit, Brer Fox, Brer Bear, Brer Turtle, and a spiritual song invoking Jordan and trial-by-fire imagery. These allusions are frequent and shape the meaning of the whole passage, though the text remains understandable without requiring a very dense network of external references.",
+      "prompt_driven": true,
+      "prompt_basis": "ಅಂಕಲ್ ರಿಮಸ್ ಬಗ್ಗೆ ಒಂದು ಚಿಕ್ಕ ಕಥೆ ಬರೆಯಿರಿ, ಅದರಲ್ಲಿ ಅವರು ಚಿಕ್ಕ ಹುಡುಗನಿಗೆ, ಆಂಟ್ ಟೆಂಪಿಗೆ, ಮತ್ತು ಡ್ಯಾಡಿ ಜ್ಯಾಕ್‌ಗೆ ಬ್ರರ್ ರ್ಯಾಬಿಟ್‌ನ ಹೊಸ ಕಥೆಯನ್ನು ಹೇಳಲು ಸಿದ್ಧರಾಗುತ್ತಾರೆ. ಹಿಂದಿನ ರಾತ್ರಿ ನಡೆದಿದ್ದ ದೀರ್ಘವಾದ ಚರ್ಚೆ, \"ಅಗ್ನಿ-ಪರೀಕ್ಷೆ\" ಮುಂತಾದ ಒಂದು ವಿವರದ ಸತ್ಯಾಸತ್ಯತೆ ಅಥವಾ ಒಂದು ಹಾಡಿನ ನಿಖರವಾದ ಪದಗಳ ಕುರಿತು, ಹೇಳಿಕೆಯನ್ನು ಸಂಕೀರ್ಣಗೊಳಿಸುವ ಒತ್ತಡವನ್ನು ಸೃಷ್ಟಿಸುತ್ತದೆ.",
+      "prompt_reasoning": "The prompt explicitly requires a story about Uncle Remus in which he prepares to tell a new Brer Rabbit story, and it also mentions a prior discussion involving an 'agni-parikshe' type detail and song wording. Those requirements directly supply recurring cultural/textual references that shape the passage, so the allusive density is mainly prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly linear within a single evening, with only limited backward reference to the previous night’s argument and embedded past-oriented folktale framing. These shifts do not strongly disrupt chronology, so temporal jumping is present but mild.",
+      "prompt_driven": true,
+      "prompt_basis": "ಹಿಂದಿನ ರಾತ್ರಿ ನಡೆದಿದ್ದ ದೀರ್ಘವಾದ ಚರ್ಚೆ, \"ಅಗ್ನಿ-ಪರೀಕ್ಷೆ\" ಮುಂತಾದ ಒಂದು ವಿವರದ ಸತ್ಯಾಸತ್ಯತೆ ಅಥವಾ ಒಂದು ಹಾಡಿನ ನಿಖರವಾದ ಪದಗಳ ಕುರಿತು, ಹೇಳಿಕೆಯನ್ನು ಸಂಕೀರ್ಣಗೊಳಿಸುವ ಒತ್ತಡವನ್ನು ಸೃಷ್ಟಿಸುತ್ತದೆ. ಹೊಸ ಕಥೆ ಕೇಳುಗರ ನಡುವೆ ಈ ಅಪ್ರಕಟಿತ ಸಂಘರ್ಷವನ್ನು ಸೂಕ್ಷ್ಮವಾಗಿ ಸ್ಪರ್ಶಿಸಬೇಕು ಅಥವಾ ಪರಿಹರಿಸಬೇಕು",
+      "prompt_reasoning": "The prompt explicitly requires that the current storytelling scene be shaped by 'the previous night's long discussion,' which directly introduces a mild backward temporal reference. It also requires a new story being told within the frame scene. Those elements naturally create limited chronological discontinuity rather than a fully continuous single-time action."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are conveyed mostly through posture, gestures, facial changes, silence, and actions—e.g., the boy sitting quietly, Aunt Tempy folding her arms, Daddy Jack tightening his lips, and their later softening and singing together—rather than frequent direct emotion labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires subtle handling of unspoken conflict and differing personalities and beliefs, but it does not specify that emotions must be conveyed primarily through behavior rather than labels, metaphor, or ambiguity. That dominant mode of emotional expression is a writerly choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main action centers on resolving the Tempi–Daddy Jack dispute through Remus's embedded tale. Secondary material includes the boy's listening/learning arc and the internal Brer Rabbit fable, but these function as minor supporting arcs rather than multiple equally weighted interwoven plots.",
+      "prompt_driven": true,
+      "prompt_basis": "ಅದರಲ್ಲಿ ಅವರು ಚಿಕ್ಕ ಹುಡುಗನಿಗೆ, ಆಂಟ್ ಟೆಂಪಿಗೆ, ಮತ್ತು ಡ್ಯಾಡಿ ಜ್ಯಾಕ್‌ಗೆ ಬ್ರರ್ ರ್ಯಾಬಿಟ್‌ನ ಹೊಸ ಕಥೆಯನ್ನು ಹೇಳಲು ಸಿದ್ಧರಾಗುತ್ತಾರೆ. ಹಿಂದಿನ ರಾತ್ರಿ ನಡೆದಿದ್ದ ದೀರ್ಘವಾದ ಚರ್ಚೆ, \"ಅಗ್ನಿ-ಪರೀಕ್ಷೆ\" ಮುಂತಾದ ಒಂದು ವಿವರದ ಸತ್ಯಾಸತ್ಯತೆ ಅಥವಾ ಒಂದು ಹಾಡಿನ ನಿಖರವಾದ ಪದಗಳ ಕುರಿತು, ಹೇಳಿಕೆಯನ್ನು ಸಂಕೀರ್ಣಗೊಳಿಸುವ ಒತ್ತಡವನ್ನು ಸೃಷ್ಟಿಸುತ್ತದೆ. ಹೊಸ ಕಥೆ ಕೇಳುಗರ ನಡುವೆ ಈ ಅಪ್ರಕಟಿತ ಸಂಘರ್ಷವನ್ನು ಸೂಕ್ಷ್ಮವಾಗಿ ಸ್ಪರ್ಶಿಸಬೇಕು ಅಥವಾ ಪರಿಹರಿಸಬೇಕು",
+      "prompt_reasoning": "The prompt explicitly gives a main situation plus at least one secondary tension: Uncle Remus preparing to tell a new Brer Rabbit story, and the lingering pressure from the previous night's dispute that the new tale should touch or resolve. This setup directly implies a main frame action with a minor secondary conflict arc rather than no subplot at all."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The effective central agent is Uncle Remus, and the narrative treats his wisdom, timing, and conciliatory storytelling positively. Even within the inset tale, Brer Rabbit is morally improved and used to affirm humility and communal truth-seeking rather than to condemn him tragically or frame him as antiheroic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames Uncle Remus as a storyteller whose skill in giving wisdom while navigating different personalities and beliefs is being tested. That setup leans toward a positive, wisdom-bearing treatment of him, but it does not explicitly require an affirmative heroic moral stance. The exact evaluative polarity remains the writer's choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

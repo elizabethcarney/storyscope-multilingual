@@ -1,0 +1,67 @@
+{
+  "story_title": "哭出花朵的女孩",
+  "prompt_id": 1861,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and past-tense throughout, describing Olivia, Panos, and the priest without ever turning to a 'you' that addresses the reader or audience. The only second-person 'you' appears in dialogue between characters (Panos to Olivia: '你不必每次都答应他们'), which is addressed within the fiction, not to the reader. The story's closing lines are a retrospective narrative reflection ('那是她记忆中，最美的一刻'), not an appeal to the reader. The allowed values are 'no direct address' and 'yes, direct address present'. Since the story contains no direct address of the reader, 'no direct address' is the applicable value. The instruction to answer binary features with 'yes' or 'no' conflicts with this value list, so I used the listed option."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears only in a handful of short exchanges: Panos's lines to Olivia ('你不必每次都答应他们', '你也是'), Olivia's reply, Panos's protest ('她不是神庙的工具！'), the priest's brief remark, and the final 'three days' exchange. Nearly all of the text is narrated summary, description, and interior reflection, with no extended scenes of conversation. Dialogue is therefore clearly present but rare, not 'almost none' (which would imply virtually no quoted speech) and not frequent or dominant."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of places: the village near Corinth where Olivia lives and where the crowds gather, the family home and its courtyard where the marriage and the key confrontations unfold, and the temple where she is asked to weep for seven days. The market and the sea appear only briefly, as background, so they do not add enough distinct locales to reach the 'many within one region' level. Everything stays within the Corinth area, so the story never moves to multi-regional or multiworld settings."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit allusions to Greek myth and place: Hera (the grace of the goddess), Apollo (the plea for mercy during a plague, which echoes the Iliad's plague of Apollo), Corinth as setting, and the priest Alexander. These references give the story a mythic texture. However, they serve mainly as backdrop for an emotional, character-driven narrative rather than dominating the passage or relying on dense intertextual reference, so the value is not 4 or 5. The allusions are more than the one or two minor ones of a 2."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line follows Olivia's gift and the demands placed on it. Two secondary threads run alongside it: her marriage to Panos, which carries real emotional weight and shapes her choices, and the parade of villagers, soldiers, and elders who seek her tears. These interweave with the main plot but do not form a full ensemble of independent arcs, so 'one or two minor subplots' fits better than 'multiple interwoven subplots or ensemble arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently admires Olivia's compassion, describing it as instinct and grace rather than vice. Her softness is named as a burden, but the story does not condemn it. Her choice to set a limit (three days, not seven) and to protect her own life is framed as wisdom and earned happiness, and the closing scene ('the most beautiful moment of her memory') affirms her. The critique falls on the priest's exploitation and the cost of self-erasure, not on her character, so the stance is affirmative rather than ambivalent or critical."
+    },
+    "TMP_ORD_010": {
+      "value": 1,
+      "reasoning": "The story moves almost entirely in chronological order: childhood at age seven, growing up, marriage at twenty, the first-month episode, the autumn conflict, and then the three days at the temple. Its time skips (age seven to adulthood, adulthood to marriage) are signposted summary transitions rather than disruptive jumps. There are no flashbacks, flash-forwards, or interleaved timelines, so the narrative flow is essentially straightforward. The lowest value fits best."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly rendered through bodily sensation and figurative comparison rather than labels. Olivia's grief becomes flowers falling from her eyes, her heart is compared to waterlogged bread, and the grandmother's sobbing eases 'like a receding tide.' Paonos's sorrow is shown as something 'broken' in his chest, and his relief is 'a wave finally breaking on the shore.' Explicit labels such as 恐惧 (fear), 神圣感 (sense of the sacred), and 愤怒 (anger) appear occasionally, but they are secondary. Behavioral cues like hand-holding and shoulder-touching support the imagery rather than carrying the emotional meaning alone, and the emotions are not ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "这酒开得太久，记忆已经变平了",
+  "prompt_id": 2694,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated in descriptive prose, with only a limited amount of direct quoted or directly rendered speech (mainly the repeated phrases like '呈现你的声音', '我还没见过'). Dialogue is present, but narration clearly dominates.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a 4000-character short story about Stiline, but it does not specify how much direct dialogue to use. The low dialogue proportion is therefore a stylistic choice by the writer rather than a required consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story includes a few explicit cultural-textual references, mainly invented in-world names and a handful of allusive labels (e.g., 'Aurev', '文迪米亚特里克斯 Σ', '共鸣集会'), but it does not rely on many external myths, real historical references, brands, or recognizable intertextual artifacts. The allusive texture is present but not dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names invented cosmic locations and events, but it does not ask for explicit allusions to external texts, myths, history, brands, or cultural artifacts. The limited allusiveness is not directly prompted."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to the reader or audience directly; it remains third-person and immersive throughout.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the story content and perspective focus, but it does not ask the narrator to address the reader directly. Remaining third-person and immersive is not explicitly required by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single philosophical-existential arc centered on Stiline's exhaustion and partial reawakening. There are a few secondary threads—especially the contrast with Sofite's youthful curiosity and the perspectives of other gathered beings—but they function as supporting motifs rather than fully developed interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "斯蒂琳前往位于文迪米亚特里克斯 Σ 的漩涡迷宫参加「共鸣集会」，打算呈现一种她相信能让所有人从凡俗的束缚中解脱的声音。请探索斯蒂琳深沉的疲惫，以及她带来终极终结的使命，同时也要写到其他代表所呈现的、既有毁灭也有重生的声音。",
+      "prompt_reasoning": "The prompt centers one main arc: Stiline's journey to the Resonance Assembly and her existential mission. It also explicitly asks to explore Stiline's fatigue and other representatives' voices of destruction and rebirth, which can support minor secondary threads, so this is largely prompt-driven."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not frame Stiline as purely heroic or flawed; instead it treats her yearning for rest as understandable and sincere while also challenging it through Sofite's curiosity and the possibility of continued engagement. The ending leaves her in unresolved suspension, making the moral stance mixed and contemplative rather than affirmative or critical.",
+      "prompt_driven": true,
+      "prompt_basis": "请探索斯蒂琳深沉的疲惫，以及她带来终极终结的使命，同时也要写到其他代表所呈现的、既有毁灭也有重生的声音。",
+      "prompt_reasoning": "The prompt explicitly asks for exploration of Stiline's deep weariness and her mission to bring ultimate ending, but also includes other voices of destruction and rebirth, which naturally invites a morally mixed stance rather than a purely heroic or critical one. The ambivalent treatment is strongly prompted."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across multiple distinct locales within a cosmic setting: the edge of the void, the remnants of earlier cosmic epochs, and especially the vortex maze of Vindemiatrix Sigma, plus the surrounding nebula and stellar environments. These are not all the same place, but they are still within one broad cosmic region rather than multiple worlds or universes.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly places the story in the vortex maze at Vindemiatrix Sigma, and the story's cosmic scope can reasonably expand around that setting. However, the exact level of locale variety is not required; multiple locales are possible but not mandated by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across vast stretches of cosmic time: from the 14th cosmic epoch back to the 7th and 11th, then to the 3rd and 9th epochs, with frequent retrospective shifts and layered temporal references. These jumps are sharp, recurrent, and structurally central rather than occasional.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requests a story about an ancient being across countless eras and a cosmic journey, which makes temporal shifts likely, but it does not explicitly require jumps among specific epochs or a strongly discontinuous chronology. The sharp temporal discontinuity is a writerly choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotions mostly through physicalized metaphors and felt states, such as 'bone marrow' loosening, 'density' contracting/expanding, 'trembling,' 'resonance,' and 'a grain of ember.' These embodied, atmospheric descriptions dominate over explicit labels or purely behavioral cues.",
+      "prompt_driven": true,
+      "prompt_basis": "请探索斯蒂琳深沉的疲惫，以及她带来终极终结的使命，同时也要写到其他代表所呈现的、既有毁灭也有重生的声音。",
+      "prompt_reasoning": "The prompt explicitly calls for Stiline's deep fatigue and an existential mission, which naturally invites emotion shown through bodily sensation and metaphor rather than simple labels. It also asks for a cosmic, philosophical tone, making embodied metaphorical emotion a direct consequence of the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

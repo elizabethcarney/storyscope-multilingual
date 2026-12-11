@@ -1,0 +1,96 @@
+{
+  "story_title": "ಅತ್ಯುತ್ತಮವಾಗಿ ಹೇಗೆ ಸೇವೆ ಸಲ್ಲಿಸಬೇಕು",
+  "prompt_id": 1085,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains almost no explicit references to external texts, myths, brands, or major cultural artifacts. It mentions a specific book title and historical events like Fort Sumter and Lincoln, but these function as historical setting rather than dense allusion.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt does require a specific book title, \"ಫ್ಯಾನಿ ಕ್ಯಾಂಬೆಲ್, ದ ಫೀಮೇಲ್ ಪೈರೇಟ್ ಕ್ಯಾಪ್ಟನ್,\" and a historical Civil War setting, but it does not require a dense network of external allusions. The low allusion density is therefore a stylistic choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story is mostly narrated prose, but it includes recurring direct speech in meetings, public discussions, and internalized quoted exchanges. Dialogue appears often enough to be prominent, though narration still clearly carries the structure and most of the exposition.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a short story about Emma and specifies themes and events, but it does not specify how much dialogue versus narration the story should contain. The frequent dialogue balance is a writerly choice."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly stays in Flint and its immediate civic spaces, but it meaningfully moves through several distinct locales: the main town streets, private homes/parlors of customers, the rented upstairs room, and public gathering places like the courthouse steps and meeting hall. These are more than one locale but not a broad regional or international span.",
+      "prompt_driven": true,
+      "prompt_basis": "ಫ್ಲಿಂಟ್‌ನಲ್ಲಿ ಅಮೆರಿಕದ ಸಿವಿಲ್ ವಾರ್ ಪ್ರಾರಂಭವಾಗುವ ಸಂದರ್ಭದಲ್ಲಿ, ಶಿಷ್ಟ ಸಮಾಜದ ನಡುವಲ್ಲಿ ಸಂಚರಿಸುವ",
+      "prompt_reasoning": "True. The prompt confines the story to Flint and its civic/social spaces, and specifically mentions Emma moving \"ಮಧ್ಯೆ ಸಂಚರಿಸುವ, ಶಿಷ್ಟ ಸಮಾಜದ\" and the locations tied to the Union Grays and Captain Morse. That naturally supports a small set of locales rather than a broad travel narrative."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience as 'you.' It stays in third person and internal focalization, with no explicit audience address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt does not request or imply direct address to the reader; it simply asks for a short story about Emma. Avoiding fourth-wall breaking is a stylistic decision not dictated by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one main plot—Emma's decision to enlist under a male identity—plus a small number of supporting threads: the Civil War context and her private attachment to the Fanny Campbell book. These do not develop into separate major arcs, so it is not an ensemble or multi-subplot structure.",
+      "prompt_driven": true,
+      "prompt_basis": "ತನ್ನ ನಿಜವಾದ ಗುರುತನ್ನು ಬಹಿರಂಗಪಡಿಸದೆ ಯೂನಿಯನ್‌ಗೆ ಹೇಗೆ \"ಅತ್ಯುತ್ತಮವಾಗಿ ಸೇವೆ ಸಲ್ಲಿಸಬೇಕು\" ಎಂಬುದರ ಆಂತರಿಕ ಸಂಘರ್ಷವನ್ನು ಅನ್ವೇಷಿಸಿ; ಆಕೆ ತನ್ನ ಅಮೂಲ್ಯ ಪುಸ್ತಕವಾದ *ಫ್ಯಾನಿ ಕ್ಯಾಂಬೆಲ್, ದ ಫೀಮೇಲ್ ಪೈರೇಟ್ ಕ್ಯಾಪ್ಟನ್* ನಿಂದ ಪ್ರೇರಿತವಾಗಿ, ಅದನ್ನು ಎಚ್ಚರಿಕೆಯಿಂದ ಕಾಪಾಡಿಕೊಳ್ಳುವ ರಹಸ್ಯವಾಗಿದೆ.",
+      "prompt_reasoning": "True. The prompt gives one main plot—Emma's internal conflict about serving the Union while disguised—and only one clearly secondary thread, her attachment to the book \"ಫ್ಯಾನಿ ಕ್ಯಾಂಬೆಲ್, ದ ಫೀಮೇಲ್ ಪೈರೇಟ್ ಕ್ಯಾಪ್ಟನ್.\" That makes a small number of minor subplots prompt-driven."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Emma sympathetically and frames her choice as brave and meaningful, but it also emphasizes the risk, deception, and moral complexity of her disguise. The ending affirms her resolve without fully endorsing the costs or resolving the ethical tension, so the stance is mixed rather than purely heroic or critical.",
+      "prompt_driven": true,
+      "prompt_basis": "ತನ್ನ ನಿಜವಾದ ಗುರುತನ್ನು ಬಹಿರಂಗಪಡಿಸದೆ ಯೂನಿಯನ್‌ಗೆ ಹೇಗೆ \"ಅತ್ಯುತ್ತಮವಾಗಿ ಸೇವೆ ಸಲ್ಲಿಸಬೇಕು\" ಎಂಬುದರ ಆಂತರಿಕ ಸಂಘರ್ಷವನ್ನು ಅನ್ವೇಷಿಸಿ",
+      "prompt_reasoning": "True. The prompt explicitly frames Emma's conflict as morally complex: she is to be followed in disguise, struggling with how best to serve the Union without revealing her identity. That setup pushes the story toward an ambivalent or morally mixed evaluation rather than a purely heroic one."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly (e.g., fear, anger, shame, excitement, relief, resolve), rather than relying mainly on metaphor or only on actions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies themes and events but not the method of emotional presentation. Directly naming emotions like fear, resolve, or shame is a stylistic choice by the writer."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly linear and chronological, but it includes several brief retrospections and anticipatory reflections (e.g., memories of past decisions, repeated reconsideration of future enlistment, and forward-looking concern about camp life). These temporal shifts are noticeable but not frequent or sharply disruptive enough to make the structure heavily fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a short story set at the start of the Civil War and mentions the aftermath of Fort Sumter, but it does not require retrospection, foreshadowing, or any particular degree of temporal discontinuity. The amount of time-shifting is up to the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

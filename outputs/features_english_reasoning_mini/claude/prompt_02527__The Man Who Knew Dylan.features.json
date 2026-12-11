@@ -1,0 +1,67 @@
+{
+  "story_title": "The Man Who Knew Dylan",
+  "prompt_id": 2527,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience as 'you'; it stays third-person and only includes character dialogue."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and does not rely on clear references to external texts, myths, historical events, brands as allusive devices, or recognizable cultural artifacts beyond the literal mention of a Mitsubishi television model. That brand/model naming functions as plot-specific object detail, not as an allusion-rich texture."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of recurring places: the yellow motel room, the snowy road/truck travel, and the Delacroix house including the living room, hallway, and cold back room/freezer. These are more than one single locale, but they remain within one region and are not many distinct settings."
+    },
+    "PER_DIA_001": {
+      "value": 5,
+      "reasoning": "The story is mostly narration and description, with dialogue appearing in several extended scenes but still occupying far less space than the continuous descriptive prose and interior commentary."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is dominated by one main arc—Crosswaithe’s television retrieval and moral awakening—with only one clear secondary thread: Carmie’s hidden freezer-body situation and the question of what to do about her father’s remains. There are no multiple interwoven ensemble arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The story ultimately treats Crosswaithe as morally complicated rather than purely heroic or condemnatory. He is a debt collector doing harmful work, but he shows empathy, refuses to report Carmie, and begins to change. The narrative is critical of his job and distance, yet not fully punitive or antiheroic."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ emotions are often named directly in the narration and dialogue, such as 'sorry,' 'anger,' 'exhausted certainty,' 'relief,' and 'fear,' rather than being left mainly to physical cues or ambiguity."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly proceeds linearly, but it includes several clear temporal disruptions: uncertainty about repeated mornings in the yellow room, a fabricated/uncertain backstory for Crosswaithe, and a late return to the present after reflective digressions. These jumps are noticeable and meaningful, but they do not create a highly fragmented or constantly shifting timeline, so a high-but-not-maximum score fits best."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

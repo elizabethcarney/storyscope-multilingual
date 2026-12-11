@@ -1,0 +1,67 @@
+{
+  "story_title": "给母亲的头发做霜染",
+  "prompt_id": 1098,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is abundant, especially in the family kitchen scenes and the phone calls with Barry and Sam, with short exchanges that carry much of the plot. However, the text also contains long stretches of narration: the opening description, Tom's professional backstory, the account of his relationship with Sam, the hairdresser scene's setting, and extended interior reflection. Dialogue does not dominate and is not rare, so a balanced mix fits better than frequent-with-linking or dialogue-dominated."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person close on Tom and never speaks to a 'you' who is the reader. Characters address one another, not the audience: the mother speaks to Tom ('你总是先踩一下刹车'), Barry calls Tom '亲爱的' within the phone call, and Sam speaks to Tom. The closing aphorism ('头发会出卖人。但有时，被出卖未必是坏事。') is a general reflection in the narrator's voice, not an address to a reader. Nothing signals awareness of an audience beyond the diegesis."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small number of locales: the Wellingham family house and its kitchen, yard, and old guest room in the small town, and the city (Tom's apartment, office, and workplace), linked by the drive between them. Other places, such as the underground salon on Saint Agnes Road and the seaside, appear only as offstage references. Since these locales are not many and the story stays within one country-scale region with no international movement, the best fit is two to four locales rather than many within one region."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: the books *Treasure Island* and *Animal Farm* on the shelf, the magazine *Business Observer* (商业观察), Polaroid photographs (拍立得), a 1990s soap-opera style, and a passing 'beauty pageant' reference. These are recognizable and do some cultural work, but they are scattered and the passage's texture comes mainly from its own invented imagery, family dialogue, and corporate-crisis plot. Several allusions, none dominant, so 3 fits better than 2 (too few) or 4 (too central)."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several substantial threads that interlock: the blackmail-style scandal (Barry, the anonymous photos, the masked party), the Sam relationship, the parents' marriage and the father's past, and the mother's hair-dye conflict. These threads feed into one another. The hair motif links the family comedy to Tom's public image, and the father's youthful dye story mirrors Tom's concealment. This is more than one or two minor subplots, so it fits the multiple-interwoven option better than the minor-subplot option."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither glorifies Tom nor condemns him outright. It critiques his image-management, his evasions, and his habit of letting others construct his public version. It also treats his private life, including his relationship with Sam and the masked gatherings, as legitimate and human rather than shameful. The ending offers reconciliation with his true self and family without fully resolving his responsibility for the concealment. That combination of critique and sympathy points to a morally mixed stance rather than an affirmative, tragic, or subversive one."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main present-day action moves in clear chronological order: arrival in the afternoon, dinner, the night phone calls, the next morning, the haircut, the afternoon call, and the drive back at dusk. Interruptions are brief and mild. Memories surface briefly (the twelve-year-old fish photo, leaving home at seventeen, the father's failed highlight in 1992, Sam's backstory), but they are embedded in the present scene without displacing it. Disruption is occasional and low in sharpness, so 2 fits better than 1 (strictly linear) or 3 (noticeably disruptive)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys Tom's inner states mainly through bodily sensations and figurative images rather than labels. Examples include 'a fire rising slowly from his stomach,' 'his chest loosening,' 'his eyes stinging,' 'knuckles whitening,' 'a vertigo of misaligned identities,' and the mother as 'a flagpole waiting to be struck by lightning.' Explicit labels such as 'shame' and 'anger' appear only occasionally, so 'explicit_emotion_labels' is not dominant. The emotions are not behavior-only or consistently ambiguous, since the narration frequently names what the body feels."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

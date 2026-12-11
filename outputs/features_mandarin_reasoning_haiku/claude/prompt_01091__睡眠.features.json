@@ -1,0 +1,67 @@
+{
+  "story_title": "睡眠",
+  "prompt_id": 1091,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears only in brief exchanges, such as '路易。', '楼下，又是那个声音', '没有，什么都没有', and '对不起，我又把你弄醒了'. Each line is short and sits within long passages of interior reflection, memory of the Siberian train, and description of the house. Dialogue is therefore present but clearly rare, ruling out the balanced, frequent, and dominant options."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is written in close third person, following Louis's perception and memory throughout. Its only second-person forms are spoken lines between characters, such as Margaret saying 'you can go buy mousetraps tomorrow,' which address Louis within the fiction and not the reader. The opening line '窗帘后面有什么' is an interior question, not an address to the reader. No narrator or character speaks to the reader or audience as such, so 'no direct address' fits better than 'yes' or 'direct address present.'"
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's physical action stays within one house (bedroom, stairs, living room, kitchen, pantry, laundry room, garage), which is the primary setting. However, the opening and a later passage place Louis in a 1987 freight car on a nameless Siberian railway branch. That memory is vivid and thematically central to his endurance of cold, so it counts as a second meaningfully inhabited locale. The story does not range further than these two, so the value is not 'many within one region' or 'multi-regional.'"
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has almost no explicit allusions to external texts, myths, brands, or cultural artifacts. The closest are the historical-geographic references to a Siberian railway in 1987, which anchor a personal memory rather than function as allusion, and a brief nod to a ritual-like bodily habit. Neither shapes the passage, so the density is low: one or two minor references, not several or a dense allusive texture."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is essentially a single nightly sequence following Louis's search of the house. Margaret's memory decline, the Siberian flashback, the doctor's warnings, and the house's decay are woven into the texture as backdrop and thematic echo, but none develops as an independent arc with its own progression or resolution. The one-or-two-minor-subplots option would require at least some secondary thread that moves on its own track, and the text does not supply one."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative admires Louis's steadfastness, tenderness, and quiet endurance, and frames his repetition as a chosen way of resisting the cold. It also marks his evasions: he never buys the mousetrap he promises, he refuses to voice what he suspects about Margaret's condition, and his resignation shades into avoidance. The text neither condemns him as a tragic flaw nor presents him as a straightforwardly heroic figure, so the stance is mixed."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story stays largely chronological within a single night, moving through the house room by room. Time jumps are few and mostly smooth: the opening leap to a 1987 Siberian train memory is sharp but brief and framed as drifting into sleep, and the backstory about buying the house and the 22-year timeline is delivered as reflective summary. The ending moves to 'tomorrow' in a natural projection. These are noticeable but not disruptive, so the level is low rather than moderate or high."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily sensation and figurative language rather than named feeling. Louis's dread and fatigue appear as cold in the feet ('冰。不是比喻'), the blanket's warmth seeping into his spine, and his body 'stiffening like a man thawing by the stove.' Wife's touch is 'a stone dropped into water,' and the night-time fear is rendered as memory-body reflexes. Behavioral cues (searching rooms, folding socks) are present but serve the sensory framing. Explicit labels are rare ('他不是一个容易愤怒的人'), and suppression is noted but not the dominant mode. Behavioral-only and ambiguous-suppressed options fit less well because the sensory and metaphorical rendering is consistent and central."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "Maggie Meriwether's Rich Experience",
+  "prompt_id": 1081,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial and recurs throughout: the Mme Floquet and Mrs. Preston exchange, the Serge bench conversation, the Baron's greeting, the Mme Floquet lake scene, and the mother phone call. However, long stretches are narration and interiority, including the opening description of the estate, Maggie's reflections on her French and Nashville, the catalogue of guests, and summaries of conversations such as the Flaubert discussion and the Isabelle and Henriot exchanges. Dialogue is neither rare nor dominant, so the balance sits at the midpoint rather than the frequent-dialogue end of the scale."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story has frequent explicit references to external texts, places, and cultural artifacts: Flaubert and Emma Bovary, Proust, Faulkner, O'Connor and Welty, the Parthenon replica in Nashville, the Ryman Auditorium, White Lily flour, Rue du Faubourg Saint-Honoré, the Musée d'Orsay, and the Rosa gallica/damascena debate. The Flaubert thread in particular shapes the central intellectual exchange between Maggie and Mme Floquet. The texture is not very dense, though: many references are brief and pass by as local color, and the story's main concerns are emotional and interpersonal rather than allusive. That places it at 'frequent allusions that shape the passage' rather than 'very dense allusive texture'."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is told in close third person with no narratorial 'you' aimed at a reader. Its second-person uses ('You look like someone who has been defeated by a garden,' 'You have been sitting on this bench...') are spoken by characters to Maggie inside the fiction, and the narration never turns to an audience as such. The feature's value list also conflicts with its 'binary' label; I chose the listed value that means no direct address, since the 'yes' and 'direct address present' options both imply the same thing."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's present-action settings are Magnamont, the Baron's estate near Chantilly (gates, south garden, bench, lake, terraces), and Maggie's Paris apartment in the Marais, which frames the story at its start and end. Other places, including the Institut Franco-Américain, Nashville, Belleville, Geneva, and São Paulo, appear only as remembered, mentioned, or discussed. That makes two to four meaningfully inhabited locales, not a broader multi-regional or multiworld spread."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story is built around an ensemble gathering, and several secondary threads receive their own development and touch Maggie's arc. These include Serge's translation of Vershkova, Mme Floquet's diplomatic past and her 'fear in the wrong room' story, the Baron's reasons for hosting, the Henriot brothers' rose argument, Isabelle de Sousa's trees and smell, and Céleste's absence. Each thread feeds into the main arc of Maggie recovering her French and sense of belonging, so the structure is interwoven rather than having only one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently sympathizes with Maggie and affirms her growth. Her social anxiety and the vanishing of her French are presented as understandable rather than as a flaw she must be punished for. Her small acts of courage, such as speaking French, sharing her grief and ideas, and reconnecting with people, are rewarded, and the ending closes on a note of self-recovery ('she was going to be fine'). The affirmation is modest rather than epic, but the stance toward her is clearly positive rather than critical, ambivalent, or subversive."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensation and figurative comparison. Maggie feels 'approximately the size of a walnut,' her French 'vacates the premises' like a locked room, and her anxiety is described as a stone dropped from a height. Mme Floquet's fear is described through a physical gesture and the body's response to anger. Explicit labels such as 'miserable,' 'terrified,' and 'homesick' appear occasionally, but they are secondary. Behavioral cues and suppressed ambiguity are not the dominant mode."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in forward chronological order, from the taxi arrival through the afternoon party to the taxi ride home and the next morning's phone call. Its temporal disruptions are small and contained: brief backstory about Céleste's invitation two Sundays earlier, the September memory of the dinner party, and embedded recollections from Serge's childhood and Mme Floquet's Washington years. These are handled through quick summary and do not fracture the sequence. The only forward leap is the closing section's next-morning shift, which is a clean transition. The jumps are frequent enough to register but mild, so 2 fits better than 1 or 3."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

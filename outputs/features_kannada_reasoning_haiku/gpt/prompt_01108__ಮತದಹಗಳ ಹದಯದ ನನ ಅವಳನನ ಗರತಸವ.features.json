@@ -1,0 +1,67 @@
+{
+  "story_title": "ಮೃತದೇಹಗಳ ಹಾದಿಯಿಂದ ನೀನು ಅವಳನ್ನು ಗುರುತಿಸುವೆ",
+  "prompt_id": 1108,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story is saturated with references to external cultural and technological artifacts: corporate brands and places (Blind Siren bar, Lower Spine, Sector-Node 17, Nava-Kalki Freeport), holograms, cyborg features (germanium lens, titan-carbon), and the Sanskritized-English technical vocabulary of cyberpunk fiction. It also draws on the cyberpunk genre's own canon (engrams, Core Narthex, Deep Reserve, Rotting Citadel), and on the broader myth of the drowned soul and the Charon-like crossing of a dead-world sea. These references shape the passage's world and structure rather than being isolated decorations. They are not so dense as to amount to a constant external-reference texture across the whole piece, which keeps the score from reaching the top of the scale."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is frequent, especially in sections 1, 3, 4, 6, and 7, where exchanges between Rai, Rack, Sena, and the Old Rai carry much of the plot. However, long passages of descriptive narration are equally substantial: the world-building opening, the combat choreography in sections 2 and 7, the dreamlike landscapes of sections 5, 8, and 9, and the interior reflection on Rai's psyche. Neither mode dominates, so a balanced mix fits better than dialogue-heavy (4) or dialogue-dominant (5)."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to a reader or audience. Every 'you' (ನೀನು) is spoken by one character to another, such as Rye and Rack, Haro and Rye, or Sena and Rye, or by the old Rye to Rye. Rack's 'ನಾನು ದಾಖಲಿಸಬೇಕು' is an in-world intention, not an address to readers. The story keeps its fictional frame closed. The response format requires a yes/no answer, so the option list's wording ('no direct address' / 'yes, direct address present') maps to 'no' here."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The physical action stays within one dystopian city: Lower Spine bar, the Harro data-silo rooftop and vault, Rai's lead-walled apartment above a repair garage, and Sena's lab in old metro tunnels. The later sections move into a nested virtual realm (Deep Reserve: the black-sea shore, the bazaar island, Rotting Citadel, the sprawling neural-track plain, the core shaft). That realm is one digital space with many sub-locales, not several distinct worlds, so the story neither spans multiple regions (option 4) nor separate universes (option 5), and it has well over four locales (option 2 undercounts)."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main thread is Rai's rescue of Rack. Secondary threads include Hallo's engram-harvesting operation, Dr. Sena's guidance and warnings, the marketplace woman who reveals the Citadel's mechanics, and the forgotten boy in the rail-yard. These are real secondary strands, but none develops into an independent arc with its own resolution, and no ensemble structure interweaves them. That fits one or two minor subplots rather than multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Rai is shown as a hired operative who has killed and sold people, and the narrative does not excuse this. It also gives her a real moral turn: she refuses to let her old, ruthless self dictate her choices, defends her loyalty to Rack as worth keeping, and absorbs the 'Old Rai' rather than destroying her. The story neither fully vindicates nor condemns her, so a morally mixed stance fits better than heroic, tragic, or antiheroic framing."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. It moves in clear sequence from the 02:14 meeting to the rooftop, the raid, the death, the recovery, and the descent into the Deep Reserve. The disruptions are few and mild: a 'three hours later' jump to the rooftop, a 37-minute unaccounted gap in the logs after the raid, and a vague sense that inside the engram time runs differently. Memory fragments and the 'old Rai' encounter add some non-linear texture, but they do not repeatedly scramble the timeline, so the score sits at the low-middle of the scale."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensation and figurative language: Rai's voice is 'dry like a metal edge,' her 'chest and heart' react, 'a cold feeling' settles over the room, her 'breath grows heavy,' her 'eyes tighten,' and anger is 'dense like broken stars.' The story does use some explicit labels (e.g., 'ಕೋಪ', 'ಅಸಹ್ಯ', 'ದುಃಖಕರ'), but these are less frequent than the embodied and metaphorical rendering. Behavioral cues are present but usually accompanied by a physical or figurative description, and the story does not keep emotion consistently ambiguous."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

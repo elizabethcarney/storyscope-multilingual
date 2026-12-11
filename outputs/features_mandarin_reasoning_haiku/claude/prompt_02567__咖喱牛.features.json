@@ -1,0 +1,67 @@
+{
+  "story_title": "咖喱牛",
+  "prompt_id": 2567,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in several short exchanges (Albert's 'Beyond?', Ben's remarks, Hawkins's brief lines, the 'Did she kick you?' exchange, and the final Patience–Hawkins dialogue), but most of the text is descriptive and narrative: the cow's character, the injury history, the wooden leg episode, and the reflective closing. Dialogue is present but sparse relative to narration, so it fits 'rare but present' better than a balanced mix."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly all the action takes place on Aunt Patience's farm: the cowshed, the barn, the yard, and the porch of the white farmhouse. Michigan appears only as a general backdrop ('密歇根的七月'), and the pastor's arrival by wagon is not dramatized as a separate locale. The story does not move between distinct places, so a single primary location fits better than two-to-four distinct locales."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has only a few explicit external references: the Bible-bookmark simile (圣经书页之间夹着的一根书签), the sermon and worship framing (布道, 晨间礼拜), and the faint scriptural echo of the docile lamb (羔羊). It also has a few cultural touches like the Michigan setting. These are minor and do not shape the passage, so the density is low rather than frequent or dense. Most of the figurative language is original rather than allusive."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never addresses a 'you' or an audience. Its comments ('这已经是密歇根七月里所能奢求的全部了') are general observations, not appeals to the reader. Characters speak only to each other (Albert, Ben, Patience, Beroseus), so neither narration nor character directly addresses the reader. The story's self-positioning works through irony and tone rather than explicit reader address. Note: the format rules call for 'yes' or 'no' on binary features, but this feature's listed values are the three shown; 'no direct address' is the applicable one, equivalent to 'no'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is the duel between Pastor Hawkins and Phoebe. Secondary strands exist: the hired hands' grievances and gossip, their speculation about Aunt Patience's marriage, and the wider list of Phoebe's victims. These are minor and mostly serve as framing and commentary rather than independent arcs that interweave with the main plot, so the story falls short of multiple interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative presents Pastor Hawkins as the central protagonist and affirms his approach: calm, patient, unflappable, and ultimately successful at taming Phoebe through steady non-reaction. His dignity is portrayed admiringly and his dry humor is treated as a virtue. The story does not frame him as flawed, morally compromised, or subversive, so the stance is affirmative rather than critical or ambivalent."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. It moves in clear sequence: the backstory of Phoebe's victims, the marriage, the arrival, the wooden-leg training, and the summer's aftermath. The only disruptions are brief retrospective summaries, such as the list of earlier victims recounted from Albert's March injury onward, and a small forward leap at the close (\"至少安静了一阵子\" / the rest of the summer). These are mild and do not fragment the timeline, so the score sits at the low-disruption end rather than at 1, since the opening backstory and the closing summary do shift time somewhat."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly rendered through bodily gesture and figurative comparison rather than labels. Phoebe's ear-flattening, hoof-scraping, and low confused lowing carry her mood, and similes do much of the work: Albert's limp is 'a reluctant waltz,' Harkins stands 'like a fence post nailed to the ground,' and Patience's smile hides 'the absurdity of the world.' Explicit labels such as 'confused,' 'ashamed,' and 'lost' appear occasionally, and the emotions are not consistently ambiguous or suppressed, so the other options fit less well."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

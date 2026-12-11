@@ -1,0 +1,67 @@
+{
+  "story_title": "Frosting Mother's Hair",
+  "prompt_id": 1098,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial throughout: the Sam exchange, the kitchen scene with his parents, the Barry phone call, the salon exchange, the drive home, and the closing dinner exchanges all run as extended back-and-forth. However, large stretches are narration and description, including the opening backstory of Tom's career, the room and house descriptions, the reflective passages about audiences and his life, and the summarizing final paragraphs. Neither dialogue nor narration dominates, so the balance sits in the middle rather than tilting toward frequent dialogue with light linking (option 4) or toward narration with rare speech (options 1 or 2)."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the Wellingham home and town of Briar Glen (house, kitchen, church, Satin Shears salon, cemetery hill) and Tom and Sam's Tribeca apartment in New York, which appears in memory and phone calls. Hoboken's maritime museum is reached only by phone and is not inhabited by the protagonist. This is more than a single location but well short of a multi-regional or multiworld scope, so two to four locales fits best."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains a recurring set of external references: brands (Aqua Net, Buick, Styrofoam), a historical event (the 1964 World's Fair annex), religious and art-historical touchstones (the annunciation, a saint's arm, a monk illuminating a manuscript, the Protestant work ethic), and the 'Bless This Home' sampler. These appear across the text, but they serve character and atmosphere rather than structuring the passage. The narrative relies mainly on its own domestic and interior detail, so the allusive texture is noticeable but not dominant, which rules out 4 or 5. It is more than the one or two minor references that would justify a 2."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person close on Tom and never addresses a 'you' who is the reader. Characters address one another: Sam to Tom ('You should put that on a tote bag'), Barry to Tom, and Mrs. Wellingham to Tom ('Thomas, we are not demented'). Nobody speaks to the reader or to an audience as such. The story's self-awareness works through its characters' wit and through indirect narrative commentary, not through direct address. The allowed values are 'no direct address' and 'yes, direct address present'. I used 'no' because the format rules require a yes/no answer for binary features, and 'no' corresponds to 'no direct address'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main arc is Tom's reconciliation with his parents about Sam. Two secondary threads run alongside it: Barry Wick's cola-bottle crisis, which is a comic episode resolved by phone calls and voicemails, and the mother's frosted-hair errand, which is a domestic set piece. Both are slight and largely separate from the central arc, so the story has one or two minor subplots rather than an ensemble of interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is sympathetic toward Tom and ends on a warm, reconciling note, which rules out a critical verdict. It also repeatedly critiques his habits of performance, euphemism, and 'strategic under-description' (his father's 'no prize for making everything abstruse', his mother's 'you could have too', his own 'stop performing' exchange with Sam). He is neither heroic nor subversive; he is a flawed man who partly improves, so the stance is mixed rather than affirmative or purely critical."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told largely in chronological order across a few days in Briar Glen: arrival, the next morning's call, the hair appointment, the afternoon phone call to Sam, the supper revelation, Sunday, and the final evening. Backstory arrives through brief, smoothly woven analepses (Tom's career, Ellen's death eleven years earlier, the years of 'strategic under-description', Barry's history). These digressions are mild and are anchored to the present scene, so they do not sharply disrupt the forward flow. The result is a low level of disruption, above the minimum only because of the recurring memory passages and the opening's compressed images."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly rendered through bodily sensation and figurative language rather than labels or action alone. Tom's feelings surface as heat rising in his neck, his eyes stinging when he laughs, and something 'give way with a small internal crack.' Relief is described as 'relief's less dignified cousin,' and his dread as 'the old juvenile awareness.' Explicit labels such as 'annoyed' and 'relieved' appear, but less often. Behavioral cues (sighing, laughing, lying back) support the pattern without being the main channel. Emotional states are also frequently carried by metaphors such as 'a room after static' and 'the chasm... had not closed.'"
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

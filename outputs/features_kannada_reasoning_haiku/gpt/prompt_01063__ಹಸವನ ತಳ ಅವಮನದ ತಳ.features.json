@@ -1,0 +1,67 @@
+{
+  "story_title": "ಹಸಿವಿನ ತೋಳ, ಅವಮಾನದ ತೋಳ",
+  "prompt_id": 1063,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never turns to a 'you' who is the reader or audience. The second-person 'you' (ನೀನು, ನೀ) appears only in dialogue, where Looper and the guards address the wolf, a character inside the fiction. Nothing in the text acknowledges a reader, writing, or storytelling act, so the binary feature is 'no'."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct spaces: the snowbound forest, the clockwork city of Vex Trasilia with its gates, streets, and assembly hall, and the hidden lower-district houses with red windows. These all sit within one frozen region, with the forest giving way to the mountain city, so the setting is a cluster of locales within a single region rather than multiple regions or worlds. Because the city's internal spaces multiply the count, it goes beyond the two-to-four-locale option."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted speech recurs throughout: the Lupur's introduction, the exchanges about the oil and meat, the guards at the gate, the wolf's questions, and the farewell. Long passages of descriptive and interior narration are equally substantial, including the opening, the city's appearance, the customs, and the scene at the lower-district windows. Because dialogue is neither rare nor dominant and is interleaved with extended narration, the balanced option fits better than the 'frequent with narrative linking' alternative."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story is largely self-contained. It builds its own invented world (Vex Trasilia, the 'Grade-seven clock oil', the 'Great Harmonic Bell') and draws on no identifiable myths, real history, brands, or named external texts. The only faint outside echoes are the generic 'ಜಂಗಲ' (jungle) and the familiar clockwork-creature trope, which are too vague to count as explicit allusions. That places it at the 'no clear allusions' end of the scale rather than 'one or two minor allusions'."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in chronological order: the wolf's hunt, his encounter with the clockwork wolf, his arrival in the city, the three nights of discovery, and his departure. The only departures from straight chronology are brief retrospective mentions, such as the name he lost 'many years ago' and the three days without prey, plus summary transitions like 'ಮುಂದಿನ ದಿನಗಳಲ್ಲಿ' (in the following days). None of these disrupts the flow, so the score is low but not the minimum, since a few backward glances and summarized spans are present."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys the wolf's emotions mainly through bodily sensation and figurative language: hunger 'runs two steps ahead of the mind' (ಹಸಿವು ಬುದ್ಧಿಗೆ ಎರಡು ಹೆಜ್ಜೆ ಮುಂಚೆಯೇ ಓಡುತ್ತದೆ), an empty belly 'booming like an empty pot,' and a stomach 'hurting in shreds.' The city's inner strain is rendered as a tightly wound spring about to snap. Some emotions are named outright (ಅಸಹ್ಯ, ದಯೆ, ಭಯ), but these are secondary. Explicit labels alone do not dominate, and the characters do not stay ambiguous or limited to action only."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line follows the wolf's hunger, his encounter with Looper, his time in the city, and his return. Two secondary strands sit alongside it: Looper's own confession that it is also wearing down, and the officials' secret rewinding, which the wolf witnesses. Both are brief and serve the theme rather than forming fully developed, interwoven arcs, so they fit 'one or two minor subplots' better than 'multiple interwoven subplots' or 'none.'"
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative endorses the wolf's choice to return to the wild and keep his hunger and scent, rather than surrendering to the polished, mechanical city. Its closing reflection (wildness as living with one's imperfection, perfection as a concealed crack) and his pledge not to lose himself present him as a sympathetic figure whose stance is affirmed. The story does not frame him as tragically flawed, subversive, or morally compromised, though he is a survivor rather than a conventional hero, so the affirmation is of his principled authenticity."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    }
+  }
+}

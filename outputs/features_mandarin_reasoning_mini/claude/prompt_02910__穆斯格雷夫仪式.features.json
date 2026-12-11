@@ -1,0 +1,67 @@
+{
+  "story_title": "《穆斯格雷夫仪式》",
+  "prompt_id": 2910,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial narration and description, but also regular quoted speech in key scenes (e.g., questions, accusations, explanations, and the ritual dialogue). Neither dialogue nor narration clearly dominates, so it reads as a balanced mix."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly moves among a small set of recurring places: the main manor house/interiors, the service wing/servants' rooms, the eastern oak grove, the bog, and the archive/land records. These are more than one primary locale but not a large regional or multi-regional spread."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and does not directly address the reader or audience with second-person apostrophes or explicit asides."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit external references—e.g., Cambridge, Latin, German, the Carolus Rex/Charles I historical allusion, Cromwell, the English Civil War, and biblical quotation from Job—but these references support the atmosphere rather than dominate the prose. The story is primarily self-contained gothic fiction with historical texture, so the allusive density is moderate rather than frequent or overwhelming."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is dominated by one main mystery, with a few secondary arcs: the romance and betrayal between Brenton and Rachel, and the backstory of the family secret. These interweave with the main investigation but do not form multiple equal-level subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats its central figures in a morally mixed way: Brenton is intelligent but exploitative and ultimately fatal; Rachel is betrayed yet enacts grim revenge; Musgrave is a keeper of tradition who also participates in concealment. The story does not frame one protagonist as purely heroic or purely villainous."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across multiple time layers: present investigation, past events from 20 years ago, 2 years ago, 8 months ago, 1645-1646, and later reconstructed chronology. These shifts are frequent and sharply disruptive to linear flow."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly, such as '快乐', '愤怒', '绝望', '沉默', '恐惧', and '悲伤', rather than relying mainly on ambiguous implication or purely physical description."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "机械兔的秘密本性",
+  "prompt_id": 2183,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in several scenes (the father at the race track, the girl at the pet-store lot, Xiaopig's loan demand, the calls with Cora, Old Mike's conversation), but these exchanges are short and sit within long stretches of interior reflection, summary, and description. Narration, backstory, and introspection take up most of the text, so dialogue is present but does not approach a balanced mix. The alternative of a balanced mix overstates how much of the text is speech."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close third person on Buddy and never addresses the reader as 'you' or as an audience. The second-person 'you' appears only in dialogue (Xiao Zhu, the girl, his father) and in a generalized reflection in the coda ('你知道它可能是假的…'), which reads as free indirect thought about the world rather than an address to the reader. No metafictional gesture breaks the frame to speak to a reader as such."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct physical locales: the Gracesville dog track, Little Pig's pink-tin house and backyard kennel, a pet-store parking lot, an abandoned warehouse lot on the north side, Kora's shelter on the east side, a roadside gas station, the outside-town warehouse where fights happen, and the track again years later. That is well beyond the two-to-four range. Nearly all of them sit within one city and its outskirts, and the only distant places (Texas bloodline, Tacoma, the 'north' mention) are backstory or passing references, so it is not multi-regional."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized around Buddy's debt to Little Pig and his struggle over the dogs. Secondary threads, such as the puppies placed with Cora, the old racetrack groundskeeper Mac's rescue contact, the poisoned antifreeze, and the father backstory, are real but subordinate. They support the central moral dilemma rather than forming multiple interwoven arcs or an ensemble, so the count is minor rather than multiple."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Buddy knowingly takes puppies to feed a fighting dog and deceives the girl and Cora, which the narrative does not excuse. He also refuses to poison Mac, tries to free the dogs, and makes a risky stand against Little Pig. The ending withholds certainty: he has not yet decided whether to use the note, and the hopeful and sorrowful readings are left open. The stance is therefore neither heroic, tragic in the sense of a fatal flaw, nor purely antiheroic."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: the name Moloch, which evokes the biblical child-sacrificing god and fits the dog-sacrifice theme; the Ford pickup brand; the Texas and Tacoma place references; and a Rottweiler and a 'hand-torn-from-flesh' type cultural framing around greyhound racing. These are real and somewhat meaningful, but they are sparse relative to the passage's dominant mode, which is interior, metaphorical, and concrete rather than allusive. That places it at 'several allusions, not dominant' rather than a dense allusive texture."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys Buddy's emotions mainly through bodily sensations and figurative images rather than emotion labels. Examples include '胃里有什么东西揪了一下' (something tightened in his stomach), 'a feeling crawling up his spine', 'eyes beginning to burn', 'lungs burning', and the recurring metaphors of a fishbone stuck in his throat, a fish hook, and a warm pebble he squeezes. Behavioral cues such as drinking whiskey, sitting in the car, and calling Cora also appear, but the dominant channel is embodied sensation and metaphor. Explicit labels are rare, and the emotions are not consistently suppressed or ambiguous."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly linear within its main present-day line, but it has several moderate disruptions. It opens with an 11-year-old memory before shifting to the 26-year-old present, then returns to the origins of the debt and the puppy-stealing scheme. The shelter scene is framed as a flashback to earlier that day, and the story ends with a three-year prolepsis to the racetrack's closing. These jumps are signposted and smoothly integrated, with no fragmented or heavily scrambled sequencing, so the disruption is noticeable but not sharp or frequent enough to warrant a 4 or 5."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

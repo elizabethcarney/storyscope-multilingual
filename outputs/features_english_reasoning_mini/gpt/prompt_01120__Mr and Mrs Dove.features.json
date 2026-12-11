@@ -1,0 +1,67 @@
+{
+  "story_title": "Mr. and Mrs. Dove",
+  "prompt_id": 1120,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated in exposition and interior reflection, with only a few extended dialogue scenes between Reginald and Anne. Quoted speech is present and important, but narration clearly dominates the text."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience with second-person commentary; it stays in third person and does not break the frame to speak to 'you'."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: Reginald’s English house and lane, the vicarage garden, Clara’s house, the station platform, and later distant locations in South America that are mentioned in retrospect. This is more than one or two locales, but not an expansive regional or international travel narrative."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely original and self-contained, with only mild cultural markers like Buenos Aires, South America, and a few generic institutional references (church, railway, vicarage). It does not rely on explicit literary, mythic, historical, or brand allusions in a way that shapes the style."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single romantic-psychological arc centered on Reginald and Anne. The only secondary thread is the repeated dove motif and its later correspondence, which functions more as symbolic reinforcement than as a separate subplot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Reginald sympathetically, but it does not endorse a triumphant or purely heroic resolution. Instead, it presents his love, restraint, and eventual growth as poignant yet incomplete, with Anne also framed as understandable rather than condemnable, producing an ultimately mixed, bittersweet evaluation."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story repeatedly jumps across time: it begins on the morning of Reginald's last day, moves forward through the day to the train departure, then skips years ahead to his life in Buenos Aires and Anne's later life. These shifts are substantial and recurrent, but they are still clearly organized around a main chronological thread rather than constant fragmentation, so the disruption is strong but not maximal."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly (e.g., 'fear,' 'relief,' 'pity,' 'amusement,' 'hurt,' 'devoted'), rather than relying only on bodily sensation or purely external behavior. Even when subtler moments appear, the narration repeatedly states the characters' emotional states outright."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

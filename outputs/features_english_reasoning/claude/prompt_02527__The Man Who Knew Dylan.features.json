@@ -1,0 +1,67 @@
+{
+  "story_title": "The Man Who Knew Dylan",
+  "prompt_id": 2527,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial stretches of descriptive narration and internalized exposition, but also many extended scenes of direct speech, especially between Crosswaithe and Carmie. Dialogue is prominent without overtaking the narrative overall."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the recurring yellow motel room, the snowy roads/truck journey through the rural area, the Delacroix house (including its living room and cold back room), and briefly the warehouse/second motel. These are several distinct locales, but not enough to count as many-within-one-region."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions and mental states directly—e.g., fear, exhaustion, relief, grief, suspicion, watchfulness, and sorrow—rather than relying mostly on action alone or sustained ambiguity."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The plot mostly unfolds in linear chronological order over a single day, from waking in the motel to the return at night. There are small reflective references to uncertain past time (his years on the job, possible father, habitual yellow rooms), but these are brief and do not sharply disrupt the forward progression."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never addresses 'the reader' or 'you' as audience; dialogue is only between characters, not aimed at the audience."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes only a small number of explicit cultural/brand references, chiefly 'Mitsubishi Diamond Series,' 'Ford F-250,' 'Lowe's,' and a geographic mention of Columbus. These function as realism/detail rather than a heavily allusive framework, so the texture has one or two minor allusive elements rather than sustained external reference."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the retrieval visit and moral encounter at the Delacroix house. Secondary material exists—especially Crosswaithe's emerging awareness of his possibly fabricated past and identity—but it serves as a limited parallel arc rather than a large ensemble or many interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully celebrates nor condemns Crosswaithe. He continues repossessing the TV and remains emotionally detached in important ways, yet he shows compassion, refrains from reporting Carmie, offers practical help, and experiences genuine moral awakening. This mixed ethical framing fits better than purely heroic, tragic-flaw, or antiheroic readings."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ವಯಸ್ಸಿನ ಕಾರಂಜಿ",
+  "prompt_id": 1088,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Most of the text is first-person reflective narration, historical exposition, and descriptive world-building. Dialogue appears in clustered scenes (the clinic doctor exchange, the technician conversation, the Daria cell scene, and the interrogation), but these make up a minority of the text. Dialogue is clearly present and important, but it does not approach a balance with narration, so 'rare but present' fits better than 'balanced mix'."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across several distinct places: an unnamed lower-level city district under bio-towers, the Caspian coast salt-reclamation farms, a launch ring over the sea, a transfer habitat, and the orbital station Sequene Orbital with its internal zones (residential rings, the Central Vault). Earth-based regions and orbital space are both meaningfully inhabited, which exceeds a single region and does not reach multiworld scope."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses the reader in the plural imperative and second person. In the section about the ring's secret, he asks \"ನಂಬುವಿರಾ? ನಂಬಬೇಡಿ.\" (\"Will you believe it? Don't believe it.\"), and earlier \"ಇದೀಗ ಕೇಳಿ ನಕ್ಕರೂ ತಪ್ಪಿಲ್ಲ\" (\"Even if you hear this now and laugh, it's not wrong\") speaks to a listening audience. These are explicit addresses to a 'you' outside the story, not merely internal dialogue. The binary format requires \"yes\", which corresponds to the \"direct address present\" option."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by a single central line: the narrator's search for Daria after the ring is destroyed. Secondary threads, such as the technician's gambling and log tampering, the security officials' interrogation and bargain, and the 'living archives' lore, are real but limited in scope and serve mainly to advance the main arc. They do not form multiple interwoven arcs or an ensemble."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative repeatedly exposes the protagonist's central failing: he ran when he should have stayed, and he keeps reframing that cowardice as necessity ('I had no choice', 'I ran'). The ending does not redeem him. He accepts debt-servitude and finds that Daria sees him as someone who 'left,' so the story judges his self-deception and flight critically rather than heroically or as morally neutral."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: the Caspian coast and the Black Sea-like 'sea' that has dried up, the 'divine comedy' remark, a 'Miracle Woman' and 'holy relic' phrasing, the 'ruler of kings' gold image, and the 'Dragon' street name for D-therapy. Religious and cultural vocabulary (cathedral, prayer, the 'witness' motif) recurs. However, the dominant texture is invented science-fiction terminology (Sequene Orbital, D-priming, living archives), and the allusions are scattered rather than shaping the passage. That places it at 'several allusions but not dominant' rather than frequent or very dense."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are most often rendered through bodily sensations and figurative images rather than labels. Examples include a dry throat (\"ಗಂಟಲು ಒಣಗಿತು\"), pressure rising in the chest, a sinking hollow in the stomach, a line that strikes like a sword, and the proximity of a black star for the bond with Daria. Explicit labels such as anger or joy appear occasionally, but they are secondary. Behavioral cues and suppression are present but do not dominate the emotional expression."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological, but it has several clear disruptions. The opening frame reveals the ring's destruction before the events that lead to it. A long analepsis returns to the youthful relationship with Dariya, including the theft and the separation. The later narrative then shifts forward by five years in a summary jump. These breaks are signposted with section markers and past-tense backstory cues rather than being disorienting, so the disruption is moderate in both frequency and sharpness."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

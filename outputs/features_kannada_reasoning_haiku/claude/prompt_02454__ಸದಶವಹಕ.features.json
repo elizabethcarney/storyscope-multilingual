@@ -1,0 +1,67 @@
+{
+  "story_title": "ಸಂದೇಶವಾಹಕ",
+  "prompt_id": 2454,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Quoted speech is a major mode throughout. Chapters 3, 4, 5, 7 and 9 are dominated by back-and-forth exchanges, often with only short dialogue tags. Narration still carries substantial weight: the opening landscape, the owl's appearance, Walt's memories of Martha and Stephanie, the cemetery-like interior reflections, and the closing scene. This is more than a balanced mix, since the dialogue drives most scenes, but it falls short of dialogue dominating with minimal exposition, because the descriptive and interior passages are regular and extended."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct locales, including the Clark's Fork riverbank, the Forest Service campsite and outhouse, the town of Dours (the Red Pony bar and the sheriff's office), and Walt's home with its rose garden. The hospital where Stephanie gives birth is reached by flight, so it lies outside Absorb County. All of these sit within Wyoming and the Bighorn Mountains region, with no shift to multiple countries or worlds, so the best fit is many locales within one region rather than two to four."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line follows the owl encounter, its release, and Walt's hope for Lola. Secondary threads are present but lightly developed: Stephanie's pregnancy, Vik's memory of her father's illness, Walt's grief for Marth, Henry's spiritual perspective, and the recurring Stand case with Frank Ferguson. None of these forms a fully developed, independently resolved arc, so they fit best as one or two minor subplots rather than multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Walt is a decent, grieving protagonist who responds to loss and uncertainty with openness, humility, and care. He does his practical duty (rescuing the owl, respecting Henry's perspective, honoring Marth's memory) and ends in a quiet, earned hope. The narrative affirms him rather than critiquing a tragic flaw or subverting him. His skepticism is kept, and the story leaves the omen's meaning to the reader, which softens the affirmation somewhat but does not make the evaluation critical or antiheroic."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving through one evening and the following morning in sequence. Disruptions are infrequent and mild: brief analepses such as Stephanie's call a month earlier, Marthа's death three years prior, and Vicky's father's illness, plus one clear flash-forward to the epilogue set six months later. These are signposted and do not fragment the narrative flow, so the score sits at the low-to-moderate end rather than the sharply disruptive end."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The italicized closing note before the 'ಸಮಾಪ್ತಿ' marker speaks to the reader directly: 'ಕಾಕತಾಳೀಯ ಅಥವಾ ಅಲ್ಲ — ಅದು ಓದುಗರಿಗೆ ಬಿಟ್ಟದ್ದು' ('Coincidence or not — that is left to the readers'). This is an explicit address to the reader as such, not just the implied reader of the narration. Within the story proper, the narration stays in close third person and never addresses a 'you' audience, so the direct address is confined to this framing coda. The binary format permits only yes/no, so 'yes' is the applicable value, not 'no direct address'."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensation and figurative language rather than labels or action alone. Walt's feelings surface as physical states: his chest 'opened a little' after the 'delivered' message, his back 'protests,' and Stefi's news glows in his chest 'like a steady, warm light.' Silence is described as 'firmly seated' between the friends, and grief is hinted through Martha's absence and a brief 'pause' rather than named. Explicit labels such as 'ನಿರಾಳ' (relieved) and 'ಹೆಮ್ಮೆಯ ನಗೆ' (proud laugh) do appear, but they are sparse. Behavioral cues like the gestures and the final faint smile are common too, but the metaphorical and sensory rendering of inner states is the dominant mode."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit external references: the Cheyenne owl tradition (\"mahe he\"), the Longmire-series setting and Absaroka County, brand and product names (Ram truck, Casper Star News, Sudoku, a cast-iron pan), and real Wyoming geography (Clarks Fork, Bighorn Mountains). These recur across the chapters but are mostly brief, functional touches rather than a texture that shapes the whole story, so the density fits 'several allusions but not dominant' rather than the higher levels."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

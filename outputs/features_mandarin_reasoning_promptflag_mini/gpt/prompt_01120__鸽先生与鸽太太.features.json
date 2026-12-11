@@ -1,0 +1,96 @@
+{
+  "story_title": "鸽先生与鸽太太",
+  "prompt_id": 1120,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains almost no explicit references to external texts, myths, history, brands, or cultural artifacts. It mentions places like London, Cambridge, and Euston, but these are setting details rather than allusive references. The prose is self-contained and does not rely on recognizable outside citations.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the story’s characters, emotional conflict, and symbolic pigeons, but it does not require any explicit references to outside texts, myths, history, brands, or cultural artifacts. A low allusion density is therefore not directly caused by the prompt; it is simply a stylistic choice available to the writer."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is narrated in the third person and never directly speaks to the reader or audience with second-person address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or audience. It only requires a short story about Reginald, Anne, and the pigeons, so the absence of fourth-wall breaking is not specifically prompt-driven."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial narration and descriptive interiority, but also repeated, meaningful direct conversations between Reginald and Anne. Dialogue is frequent enough to shape key scenes, though it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify a dialogue-heavy or narration-heavy form. It asks for a story that follows Reginald through his last day and includes his proposal and Anne’s laughter, which makes dialogue likely, but the particular balance between quoted speech and narration is a writerly choice."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct places, but all within one region/country: Bloomsbury in London, Chelsea, a countryside location in Cambridge, Euston station, the train south to Dover, and the English coast/landscape. It is not confined to one locale, yet it is not multi-regional or international in the narrative course.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly places the story in England and names the last day there, but it does not require several locales such as London, Cambridge, a station, and the coast. The scope across multiple places within one country is an elaboration beyond the prompt’s direct instructions."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single romantic farewell plot. The only secondary arc is the symbolic thread of the two pigeons, which supports the main relationship theme rather than functioning as a separate substantive subplot.",
+      "prompt_driven": true,
+      "prompt_basis": "跟随雷金纳德度过他在英格兰的最后一天，讲述他如何向安妮提出一场绝望而注定失败的求婚。探讨他内心的煎熬，以及尽管他明知自己并不适合她，却依然怀着无望的忠诚；同时描写安妮那莫名其妙的笑声，以及她的两只鸽子——鸽先生与鸽太太——所具有的象征意义，最终如何界定他们的未来。",
+      "prompt_reasoning": "The prompt centers on one main romantic and emotional arc: Reginald’s desperate proposal and its doomed outcome. It also explicitly adds the pigeons as symbolic elements, which supports the main plot rather than creating a separate substantive subplot, so this structure is directly encouraged by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Reginald sympathetically, but not as a triumphal hero: his devotion is sincere yet ultimately ineffective, and the ending validates neither conquest nor punishment. The tone is compassionate and mixed, emphasizing emotional truth, restraint, and mutual incompatibility rather than clear heroic affirmation or outright critique.",
+      "prompt_driven": true,
+      "prompt_basis": "探讨他内心的煎熬，以及尽管他明知自己并不适合她，却依然怀着无望的忠诚",
+      "prompt_reasoning": "The prompt requires an exploration of Reginald’s inner anguish, his hopeless loyalty, and the fact that he knows he is not suited to Anne. That necessarily pushes the story toward a sympathetic but conflicted or tragic treatment of the protagonist, rather than a heroic or purely condemnatory one."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through physical sensations and metaphorical imagery, such as a heart being 'gripped,' a chest feeling like being struck, the 'cold white light,' 'haze,' 'burning embers,' and the pigeon allegory. Emotions are less often stated as direct labels and more often shown through bodily feeling and symbolic description.",
+      "prompt_driven": true,
+      "prompt_basis": "探讨他内心的煎熬，以及尽管他明知自己并不适合她，却依然怀着无望的忠诚；同时描写安妮那莫名其妙的笑声，以及她的两只鸽子——鸽先生与鸽太太——所具有的象征意义",
+      "prompt_reasoning": "The prompt explicitly asks to explore Reginald’s inner torment and Anne’s inexplicable laughter, which naturally invites emotion to be conveyed through sensation, metaphor, and symbolic imagery rather than only through direct labels. The pigeon symbolism further reinforces that mode."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly linear over one departure day, but it includes repeated anticipatory leaps to earlier memories (first meeting, past relationship) and a brief future projection after the station scene. These shifts disrupt chronology somewhat, though not in a highly fragmented or constant way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt demands a story following Reginald through his last day in England, which implies a mostly linear chronology over that day. However, it does not require flashbacks to earlier meetings or a future projection, so the degree of chronological discontinuity is not directly specified."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

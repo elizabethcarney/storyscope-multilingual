@@ -1,0 +1,67 @@
+{
+  "story_title": "MOTHER OR STEPMOTHER",
+  "prompt_id": 1093,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted speech is a substantial share of the text, with exchanges between Bhupendra, Savitri, and Leela carrying the central confrontation. However, the story also has long stretches of pure narration: the opening platform description, Bhupendra's backstory, the interior reflections on the law, and the closing meditation on motherhood. Dialogue is not frequent enough to dominate, and it is not rare, so the balance falls in the middle rather than at either extreme."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story draws on a few cultural touchstones: the 'competing ragas' simile invokes Indian classical music, the 'Mohan' name faintly echoes Krishna, and 'the railway police manual' and the Banjara community reference real institutions and cultures. These are mostly setting details, though, not explicit allusions to external texts, myths, or history that shape the passage. The allusive texture is light, so 'one or two minor allusions' fits better than 'several allusions' or a dense allusive texture."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly the entire story takes place on Platform Three at Ajmer Junction, where the confrontation, the revelations, and the resolution all unfold. Other places (the hospital gate, a village forty kilometers east, Jaipur, Phulera, Jodhpur) appear only as remembered or referenced locations, not as places the narrative inhabits. The train is a brief arrival point rather than a setting the story moves through, so the story does not meaningfully span several locales."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and stays inside Bhupendra's perspective. The second-person 'you' appears only in dialogue between characters (e.g., Leela and Savitri, 'You threw this child away'), never in narratorial address to a reader or audience. The generalizing asides ('the way difficult things always do', 'the way crowds do') are impersonal observations, not appeals to the reader. The value is given as 'no direct address' because the listed options for this feature are not strictly yes/no, though the answer is clearly negative."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single dispute on Platform Three. Savitri's three-month search and Leela's dead daughter are backstory that feeds the central conflict rather than running as independent arcs. Bhupendra's reflections frame the scene but do not develop a parallel storyline, and the train delay is a pacing device. No secondary arc interweaves substantively with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative keeps both women morally complicated. Savitri abandoned her newborn at a hospital gate, though the story frames her as ill and in pain. Leela kept a child who was not hers, though she fed and loved him and the narrative treats her grief sympathetically. Neither is condemned or idealized, and the story ends by holding both claims at once ('All of it. All of it at once.') rather than affirming a heroic or tragic-flaw verdict on either protagonist."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main narrative moves forward in clear chronological order: the train delay, the confrontation, the testimony, the ticket purchase, and the train's departure. Disruptions are limited and mild. Backstory arrives through characters' testimony (Savitri's pregnancy and abandonment, Leela's lost daughter), and the story flags that Savitri's account is 'non-linear,' but the narration itself does not scramble the sequence. The one clear forward jump is the brief flash-forward, 'Bhupendra would describe differently to different people over the years.' Together these are occasional and unsharp, which fits a 2 rather than a 1 (strictly linear) or higher ratings (frequent, sharp disruption)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly rendered through the body and figurative language rather than named states. Leela's grief is located physically ('here... and here,' touching her sternum and abdomen), and her words 'seemed to cost her something physical.' Savitri's distress appears as a sound 'quieter than that, and therefore worse' and as hands that 'belonged to someone else.' Feeling is also carried by metaphor, such as the women's voices 'layered over each other like competing ragas' and Savitri's family turning 'like flowers from a cloud.' Explicit labels do appear ('desperate,' 'exhausted,' 'grief'), but they are sparse next to these embodied and figurative renderings. Behavioral cues are also prominent, but the story repeatedly grounds them in sensation and metaphor, which distinguishes this option from behavior-only or ambiguous conveyance."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "Baba Yaga and the Sorcerer's Son",
+  "prompt_id": 1864,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is frequent and carries key exchanges, such as the Johann and Baba Yaga banter, the market bargaining, and the closing words. However, substantial narrative passages separate these exchanges: the opening description of the Underearth, the summary of the failed attempts to free the hut, the journey montage, the market catalogue, and the coda. Dialogue does not dominate, and narration is not minimal, so the balance sits in the middle of the scale rather than at the dialogue-heavy end."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Neither the narration nor any character addresses the reader or an audience as such. The narrator stays in third person throughout and never uses \"you\" or \"dear reader.\" Baba Yaga and Johann speak only to each other, and the market's unseen seller speaks only to the characters. The closing lines describe Johann and Baba Yaga from outside rather than turning to the reader. The feature list offers \"no direct address,\" \"yes,\" and \"direct address present,\" but the binary format rule requires \"yes\" or \"no,\" so \"no\" is the value that corresponds to the absence of direct address."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story repeatedly draws on external folklore and tradition: Baba Yaga and her chicken-legged hut, the mortar and pestle, 'Little house, little house' as a nursery-tale formula, the world-ash (Yggdrasil), 'songs from before the moon was hammered flat,' a 'drowned princess' slipper, and the hermetic 'lower correspondences.' These allusions shape the plot, since the hut's rescue depends on folkloric speech conventions and the Market of Echoes is built on folk motifs. The text is not saturated to the point of a scale-5 texture, though. Much of the Underearth and the Market is invented, and many allusions are brief, so frequent, plot-shaping allusion fits better than very dense reliance on external references."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is a single quest: freeing the trapped hut by finding a severing word. Johann's arc, his fear of becoming his father and the question of whether magic can be done correctly, runs alongside it and feeds into the market scene. The story also touches on Baba Yaga's old debts and the notebook message, but these are brief threads rather than full parallel storylines. That makes one or two minor subplots more accurate than multiple interwoven arcs or an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Baba Yaga is the central figure, and the narrative neither condemns nor fully celebrates her. She is described as wise and wicked at once ('Wisdom and wickedness are sisters'), she admits to eating 'some' children, and she sets Johann to work and deals in debts and bargains. She also frees the hut, shows Johann a real kindness, and gives him a warning in return. The text leaves her moral standing open rather than settling it as heroic, tragic, or fully antiheroic."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story moves between two main settings: Johann's father's North Tower laboratory in the mortal world, and the Underearth. Within the Underearth it visits several named stops (the hut's trapped site, the Market of Echoes, the river, the field of sleeping teeth, the hollow hill), but these are episodic stops in one underground realm. The two principal locales and the handful of distinct places along the journey fit the two-to-four range better than a single region or a multi-regional or multiworld scope."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological, but it has several noticeable temporal breaks. The opening in medias res is followed by a clearly signposted flashback ('Three days earlier...'). Time is distorted inside the Underearth ('might have been hours or years'), and the journey is described as 'not linear.' The sharpest disruption is the abrupt cut back to the laboratory ('Then, all at once, everything changed'), which blurs whether the events were a dream. The coda then skips 'many years afterward.' These jumps are meaningful but moderate, so the score falls mid-scale rather than at the high end."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mostly through bodily sensations and figurative description rather than naming feelings. Baba Yaga's \"nose quivered with rage,\" Johann's \"ears went pink beneath the mud,\" his \"cheeks burned\" and \"teeth ached\" at the market, and her laugh that \"sounded like kindling catching fire in a crypt\" all show emotion through the body and metaphor. Explicit labels appear occasionally (\"reverent dismay,\" \"real delight,\" \"afraid\"), and behavioral cues such as leaping, screaming, or bowing are frequent, but the dominant mode is embodied and metaphorical. Suppression and ambiguity are not the main pattern, since feelings are usually visible on the body."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

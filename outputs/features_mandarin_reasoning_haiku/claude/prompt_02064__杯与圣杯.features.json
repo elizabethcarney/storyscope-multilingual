@@ -1,0 +1,67 @@
+{
+  "story_title": "杯与圣杯",
+  "prompt_id": 2064,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is told in third-person past tense with a detached narrator who never turns to the reader, makes asides to an audience, or breaks the fictional frame. The second-person 你 appears only in dialogue between characters (e.g., Elfrieda and Leonie speaking to each other, or Brigitta speaking to Elfrieda), which is internal address, not direct address of the reader. The binary option therefore resolves to 'no' rather than 'yes'."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial and recurs throughout: the exchanges in the abbot's study, the debate between Elfrida and Leonie on the road, the bandit scene, and the reunion with Brigitta. However, several long stretches carry little or no speech, most notably the forest description in Chapter 5 and the revelation in Chapter 6, which are almost entirely narrated. Dialogue is therefore neither dominant nor rare, and the story sits in the middle of the scale rather than at the 'frequent with narrative linking' end."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales: the herb shop in the village, the hilltop monastery, the road fork and beast path at Gray Ridge, the forest, the abandoned charcoal-burner's hut, the river crossing, the spring grove deep in Glastonbury-like forest, and then back to the village and monastery. These spaces are all within the single kingdom of Pascalmore, so it is not multi-regional or multiworld. The count exceeds the four locales of option 2, so option 3 fits best."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story repeatedly draws on external myth and religion. The Holy Grail (格拉尔之杯) is named and debated as the central object, and Cerridwen's cauldron (塞里德温的大釜) is an explicit reference to Welsh myth. Psalm 23, Christ's blood and resurrection, the Gospels, and Old Breton and Celtic script also recur. These allusions shape the plot and the characters' arguments, so the passage is more than a few incidental mentions. It falls short of 5 because the invented setting (Pascal Moor, Greyridge, Gralstone Forest) and the original imagery carry most of the texture, rather than relying on external references throughout."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main quest is carried by Elfrieda and Leonie, with a few secondary threads: Brigitte's blackening curse and her health, the starving ironsmith's family whose map and bread shape the journey, and the backstories of both women. These are substantive but not numerous, and none forms a full independent arc, so they fit 'one or two minor subplots' better than 'multiple interwoven subplots or ensemble arcs.'"
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Elfrieda is presented sympathetically throughout: she accepts a dangerous mission out of compassion, shares her bread and medicine, respects Leonie's differing faith, and helps heal the land. Her flaws (inexperience, some rigidity in her view of her master's wisdom) are gently resolved rather than dramatized as tragic, and the ending affirms her and the restoration she brings, so the stance is heroic rather than ambivalent, critical, or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told almost entirely in chronological order, moving from the first frost through the journey, the forest, the return, and the first snow. Disruptions are mild: short embedded backstories (Brigitta's past, Leonie's childhood, Elfrieda's mentor's history) and a brief flash-forward in the closing chapter ('等待春天', the planned spring visit). These are smoothly woven into the present action and rarely jolt the reader. Chapter breaks skip a few days or hours but stay linear. Nothing rises to a sharp, frequent disruption of straightforward flow, so the score is low but not the minimum, given the several analepses and one prolepsis."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensation and figurative comparison rather than labels or bare action. Examples include Brigitta's voice 'dry as gravel being crushed,' her face carrying 'fear, and something harder to bear than fear, certainty'; Alfrieda's 'chest' going quiet 'like sitting down after a long journey'; Leonie's tears falling silently; and the recurring similes ('like a fading lamp wick,' 'like an old woman weeping'). Explicit labels such as 'fear,' 'confusion,' and 'surprise' appear only occasionally, so they are not the dominant mode. Behavior-only and consistently suppressed or ambiguous emotion are also not the main pattern, since the narration gives frequent interior and bodily access to feeling."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

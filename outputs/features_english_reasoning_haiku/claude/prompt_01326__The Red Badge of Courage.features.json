@@ -1,0 +1,67 @@
+{
+  "story_title": "The Red Badge of Courage",
+  "prompt_id": 1326,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The excerpt is dominated by expository and descriptive narration (the army on the hills, the river, the fogs). Direct speech appears only once, in the tall soldier's brief quoted announcement, \"We're goin' t' move t'morrah—sure,\" plus a short plan he sketches. Dialogue is present but sparse. The rumor chain is reported indirectly, not quoted, which keeps the speech share low. This rules out option 1, since there is a real quoted line, and options 3 to 5, since speech is not balanced with or dominant over narration."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The excerpt is written in consistent third-person past-tense narration that describes the army, the river, and the tall soldier without ever speaking to a 'you' or 'dear reader.' The only dialogue is the tall soldier's speech to his company, which is addressed to fellow soldiers within the story, not to the reader or audience. The title and subtitle ('A Novel in the Tradition of Stephen Crane') frame the work, but they are paratext rather than narration or character speech addressing the reader, so the answer is 'no direct address' rather than 'yes, direct address present.'"
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The excerpt stays within one encampment: an army resting on hills beside a river, with company streets, a brook for washing, and distant hostile camp fires across the water. Division headquarters and the planned river movement appear only as rumor and plans, not as places the story inhabits. The original novel later moves to battle, but this text remains in a single camp locale."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage has only one or two explicit external references: the subtitle's invocation of Stephen Crane and the work it is modeled on, and the near-verbatim echo of Crane's opening paragraphs. Its other figures, such as the 'herald in red and gold' and the 'eyelike gleam' of campfires, are imagery rather than allusions to myths, history, or other texts. The allusive texture is therefore minor and does not shape the passage, which rules out the higher values."
+    },
+    "TMP_ORD_010": {
+      "value": 1,
+      "reasoning": "The visible excerpt moves in straight chronological order: the cold passes, the army wakes, a soldier washes a shirt, and he spreads a rumor. The chain of hearsay ('who had heard it from...') is embedded within the present scene rather than being a temporal jump, and the passage contains no flashbacks, flash-forwards, or sharp shifts. Because the excerpt is truncated, the score reflects only the visible text. Values of 2 or higher would require visible temporal disruption."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The excerpt conveys emotion mainly through bodily states and figurative language rather than labels. The army 'began to tremble with eagerness,' the soldier is 'swelled with a tale' and adopts the 'important air of a herald,' and his gestures are 'waving his garment bannerlike.' The camp fires are 'eyelike,' and the stream is 'of a sorrowful blackness.' Emotion is embodied and metaphorical. It is not conveyed through explicit labels alone, since 'eagerness' is the only near-label and it is paired with bodily trembling. It is not purely behavioral, because the metaphors and sensory imagery carry much of the emotional weight. It is not consistently ambiguous or suppressed, because the emotional states are openly displayed."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The excerpt follows essentially one line of attention: the army's rumors and the youth's dreams of battle. The tall soldier's rumor-spreading is a brief comic vignette, not a developed secondary arc that interweaves with the main plot. The story is truncated, so later subplots cannot be ruled out, but none are visible here."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The opening takes an ironic, detached stance. It mocks the tall soldier's pomposity and the army's credulous rumor-mongering while presenting the youth's eagerness with sympathy. Neither glorifying the protagonist's heroic aspirations nor condemning him outright, the narration holds the naive dreams and the critique of them in tension, which fits a morally mixed evaluation. The protagonist is barely developed in this excerpt, so the judgment is provisional."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    }
+  }
+}

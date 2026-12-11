@@ -1,0 +1,96 @@
+{
+  "story_title": "女巫的教育",
+  "prompt_id": 1057,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 5,
+      "reasoning": "The story is mostly narrated exposition and interior reflection, with only occasional brief quoted exchanges. Direct dialogue appears throughout, but it is sparse compared with the long stretches of descriptive narration and the child narrator's internal commentary.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story from Lizzie's point of view and mentions her feelings, the parents, Mrs. Diggins, and her imaginary solace in Maleficent, but it does not specify how much dialogue versus narration the story should use. A mostly narrated, lightly dialogic style is a writerly choice rather than a direct consequence of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and internally reflective, but it never directly addresses an external reader or audience with second-person address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story from Lizzie's perspective, but it does not require addressing the reader directly. First-person interior narration can avoid fourth-wall breaking, so the absence of direct address is not specifically prompted."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of recurring physical places: the family home (especially the kitchen, living room, bedroom, and nursery), the school classroom, and briefly the car/road during the ride home. These are more than one locale but not many enough to count as a broad regional or international span.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt implies a small, ordinary childhood setting through Lizzie's family life, her baby sister, and kindergarten teacher, which naturally supports home and school scenes, but it does not explicitly enumerate locations or limit the story to a particular number of locales. The specific count of two-to-four places is therefore only loosely suggested, not directly specified."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes a small number of explicit external references, especially the figure of Maleficent from Disney/folklore, but it is not saturated with outside allusions. The allusion is important to the narrator's imagination, yet the prose remains mostly original and internally focused rather than heavily referential.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly names '玛琳菲森玩偶' and '女巫“温柔”' as the source of Lizzie's consolation, which makes a Maleficent reference directly required. However, it does not call for additional dense allusion beyond that one figure, so the low-but-present allusive density is only partly prompt-based and not fully determined by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around one central arc: Lizzie’s growing awareness and control of her strange power in response to family neglect. There are only a couple of secondary threads, such as school conflict with the teacher and classmates, but they mainly reinforce the main plot rather than form separate substantial arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "跟随莉齐，她紧紧抱着自己的玛琳菲森玩偶，从女巫“温柔”的声音和强大的形象中寻求慰藉与认同，尤其是在她的父母和幼儿园老师迪金斯夫人似乎都不愿理会她日渐萌发的魔法身份时。探索莉齐鲜明的幻想世界与她初现端倪、无法解释的力量之间令人不安的交汇，最终以一个行动收束，这个行动暗示她的愿望也许正在现实中显现出来。",
+      "prompt_reasoning": "The prompt centers on one main arc: Lizzie feeling excluded after Rosemary's birth, seeking comfort in Maleficent, and confronting her emerging powers. It also specifically mentions her parents and Mrs. Diggins not paying attention, plus the final action hinting her wish may be manifesting. These elements support a main plot with only minor secondary threads."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully condemns nor fully celebrates the protagonist. Lizzie is sympathetically portrayed as neglected and misunderstood, but the ending also centers on the disturbing possibility that her resentment and powers could harm her baby sister. The story leaves her morally unsettled rather than affirmatively heroic or purely tragic.",
+      "prompt_driven": true,
+      "prompt_basis": "探索莉齐鲜明的幻想世界与她初现端倪、无法解释的力量之间令人不安的交汇，最终以一个行动收束，这个行动暗示她的愿望也许正在现实中显现出来。",
+      "prompt_reasoning": "The prompt asks for an unsettling intersection between Lizzie's fantasy life and her unexplained powers, ending with an action that suggests her wish may be becoming real. That setup naturally invites an ambivalent or morally mixed stance toward her, since her hurt is sympathetic but the outcome is disturbing rather than purely heroic."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story mostly unfolds in chronological order, but it repeatedly jumps through remembered incidents, brief retrospective explanations, and a dream sequence. These shifts are noticeable and affect pacing, though they are not so frequent or fragmented as to make the narrative highly discontinuous.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt outlines a story that should follow Lizzie over time: after Rosemary's birth, as she increasingly feels excluded, through her growing identification with Maleficent, and toward a culminating action. That structure encourages a mostly chronological progression with some room for remembered incidents, but the specific amount of temporal discontinuity is not directly specified."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed mostly through physical sensations and extended metaphors: the narrator describes anger as a 'hot black ball of yarn,' fear as a 'wet towel' or a growing 'black forest,' and emotions often appear as bodily reactions, smells, temperatures, and changes in light rather than direct labels alone.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly emphasizes Lizzie's subjective fantasy world, her seeking comfort in Maleficent, and the 'unsettling' intersection of imagination and power. That kind of story strongly invites emotion to be rendered through sensations, metaphors, and childlike embodiment rather than plain labels, but the prompt does not explicitly require that mode of expression."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

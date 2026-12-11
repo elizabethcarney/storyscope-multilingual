@@ -1,0 +1,67 @@
+{
+  "story_title": "鸽先生与鸽太太",
+  "prompt_id": 1120,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully moves among a small set of physical places: Reginald's kitchen/house in England, the path and route to Anne's house, Anne's house and garden in the Oxford outskirts, and a brief hotel room in India/while in transit. These are more than one but not many enough to count as numerous locales or multiple regions beyond England and the upcoming India destination."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and never speaks directly to the reader or audience with a 'you' addressed as the reader."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial narration and descriptive interior reflection, but also many extended dialogue exchanges between Reginald and Anne. Neither dominates completely, so the text is best described as a balanced mix."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains almost no explicit references to external texts, myths, historical events, brands, or named cultural artifacts beyond ordinary place-names like India, Oxford, and the general cultural signifier of Earl Grey tea. Its allusive effect is largely internal and literary rather than externally referential."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story often names emotions directly—e.g., 'love,' 'tiredness,' 'sadness,' 'joy,' 'fear,' and 'hesitation'—while also describing them clearly in narrative commentary, so emotions are most commonly conveyed through explicit labels rather than only through action or metaphors."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single emotional arc centered on Reginald’s confession and departure. The only secondary thread is the symbolic pigeon motif, which supports the main plot rather than functioning as a substantial independent subplot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Reginald sympathetically but not triumphantly: he is emotionally blocked, leaves because he cannot remain unchanged, and the ending is reflective rather than fully celebratory. The story closes with a nuanced, uncertain moral stance about departure as an honest choice, not a clear heroic victory or tragic condemnation."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it makes several noticeable time shifts: it moves from the morning of departure to the earlier three-year relationship background, then to the afternoon encounter, then to that night in the hotel, with an additional remembered flashback to three years earlier. These jumps are clear and disruptive enough to structure the story, though not so frequent or fragmented as to make chronology highly complex."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

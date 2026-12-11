@@ -1,0 +1,96 @@
+{
+  "story_title": "咖喱牛",
+  "prompt_id": 2567,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly stays on the Patience aunt's Michigan farm at Willow Creek Corner, but it also meaningfully includes the cow barn/yard area, the village/town where hired hands leave, and the nearby lake-region reference from where the minister comes. These are a small number of distinct locales, not one single place, and not a wide regional or international range.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly places the story on a Michigan farm and asks for events involving the cow, the farm hands, and the minister, so multiple on-farm locales are strongly implied. However, the exact count of two to four distinct locales is not directly specified by the prompt; that’s a storytelling choice."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays third-person and never speaks to the reader or audience directly. There are no apostrophes, commands, or second-person addresses.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for any direct address to the reader, nor does it specify a second-person or metafictional mode. It only requests a short story about particular events and characters."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few light cultural and textual references, such as biblical books like 'Genesis,' 'Job,' and 'Leviticus,' plus a mention of 'the South Dakota derby' equivalent no; however, these allusions are sparse and mainly serve as seasoning rather than shaping the whole prose texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt contains no requirement for biblical, historical, brand, or other external allusions. Any such references in the story would be an optional stylistic choice, not something the prompt supplies."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated exposition and description, with only scattered quoted lines of dialogue. Speech appears at key moments, but narration clearly dominates overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue the story should contain. It requires a short story and certain plot events, but the balance between quoted speech and narration is left entirely to the writer."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is dominated by a single main arc: the taming of Phoebe the cow. There are only a couple of small secondary threads, such as the town's reactions to the marriage and the two-step scheme with the dummy and night device, but they function as parts of the main conflict rather than independent subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly centers one main plotline: Phoebe the cow’s violence and Reverend Huggins’s ingenious solution. It does mention additional elements, but it does not require separate substantive subplots or multiple interwoven arcs, so the exact presence of one or two minor subplots is not directly prompt-specified."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately presents Reverend Huggins positively as a clever, patient problem-solver who restores order to the farm. Although he is comic and unconventional, the story endorses his ingenuity and frames him as the rightful, effective protagonist.",
+      "prompt_driven": true,
+      "prompt_basis": "请描写哈金斯牧师如何在自己那异乎寻常地修长的身形和庄严的神态之下，想出一种不寻常而又极其巧妙的方法，终于制服了那头臭名昭著、顽固不驯的菲比；并通过一个涉及无生命物体的巧妙骗局，把这座混乱不堪的密歇根农场变成了一个相对安宁的地方，至少安静了一阵子。",
+      "prompt_reasoning": "The prompt frames Reverend Huggins as the one who must devise a clever method to subdue Phoebe and restore order, which points toward a positive, successful protagonist. The affirmative heroic stance is therefore largely driven by the requested plot role."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story conveys emotions mostly through what characters do, how they react physically, and their spoken behavior (e.g., the cow’s kicking, the姑妈’s laughter, the牧师’s calm actions), rather than through explicit internal emotion labels or abstract metaphors.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions should be conveyed. It asks for events and characterization, but not for a behavioral-only emotional style, so that mode is a writerly choice rather than a direct consequence of the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly told in straightforward chronological order, with only a few moderate time shifts such as 'after several autumns,' 'three days later,' 'after seven days,' and a later jump to the long-term outcome. These transitions smooth over time rather than sharply fragmenting the narrative, so the temporal jumps are present but not frequent or highly disruptive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a single short story about a sequence of events, but it does not call for any particular time jumps or chronological discontinuity. The moderate temporal shifts are a structural choice by the writer, not something explicitly demanded by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

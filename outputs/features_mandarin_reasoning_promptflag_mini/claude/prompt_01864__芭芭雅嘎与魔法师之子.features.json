@@ -1,0 +1,96 @@
+{
+  "story_title": "芭芭雅嘎与魔法师之子",
+  "prompt_id": 1864,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never directly addresses the reader or audience as 'you'; any conversational 'you' appears only in character dialogue within the story world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any direct address to the reader, nor does it require second-person narration. A third-person, non-break-the-fourth-wall presentation is a writerly choice rather than something demanded by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit allusions to external folkloric and mythic material, especially Baba Yaga and the underworld/deep-world motif, but these references are not overwhelming or densely layered with many different outside texts. The allusions help shape the passage, yet the prose remains primarily original rather than citation-driven.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly names Baba Yaga and the underworld, which naturally invites folkloric allusion. The resulting allusive density, however, is not directly specified; it is only made likely by the subject matter, so the exact level of allusion is still a creative choice."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct dialogue is present throughout, but the story is still dominated by narration and descriptive exposition. Most scenes are narrated in detail, with quoted speech appearing intermittently rather than continuously.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about a specific encounter and journey, but it does not require a particular amount of dialogue versus narration. The balance of quoted speech and description is therefore not directly dictated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct locales, but they are all within a single overarching region/world: the underground world's seventh layer, the space between layers, the fourth/fifth-layer interval, and finally a pine forest on the surface. This is more than a few rooms or one fixed setting, but not multiple regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "芭芭雅嘎发现自己那只长着鸡腿的旋转房子卡在了地下世界，而笨手笨脚的魔法师之子约翰在一场失控的魔法实验之后从世界的屋顶坠落下来。探索他们这场出人意料的相遇，以及他们踏上的这段怪诞旅程",
+      "prompt_reasoning": "The prompt supplies several concrete locales: the underground world where Baba Yaga's house is stuck, the moment of John falling from the world's roof, and the ensuing journey. That makes a multi-location story likely, but the exact count and scope of locales is not explicitly fixed by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has one main arc—escaping the trapped chicken-leg house from the underworld—with only a couple of minor secondary threads: John’s accidental fall and the moon-shadow bottle. These support the central plot but do not develop into independent interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly requires one main plot: the unexpected meeting and bizarre journey of Baba Yaga and John. It does not ask for any secondary arc or subplot, so the presence of one or two minor subplots is a result of the storyteller's elaboration rather than a direct prompt requirement."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Baba Yaga and John with affection and admiration, but neither is framed as purely heroic or purely flawed. The story emphasizes curiosity, improvisation, and mutual help over moral judgment, resulting in an ultimately mixed, playful stance toward its protagonist(s).",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames Baba Yaga as 'known for wisdom and evil' and asks the story to explore reality versus dream in a strange world. That setup invites an ambiguous moral stance, but it does not explicitly require a morally mixed evaluation of the protagonist(s)."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across temporal layers and states: it moves from prior backstory (the house’s long history, Baba Yaga’s centuries), to the present accident, to extended liminal drifting where time becomes uneven, and to a later return that feels detached from ordinary chronology. These shifts are frequent and clearly disruptive to linear flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about an encounter and journey, but it does not specify temporal jumps, flashbacks, or chronologically disruptive structure. The discontinuous timeline is therefore not directly caused by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story mostly conveys characters' emotions by directly naming them or stating them plainly, such as laughter, sadness, surprise, and embarrassment, rather than relying mainly on ambiguous cues. While there are some bodily or behavioral details, the dominant mode is explicit description of feelings and reactions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require any particular method of conveying emotion. Explicit emotional labeling is a stylistic decision by the writer, not something directly specified by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

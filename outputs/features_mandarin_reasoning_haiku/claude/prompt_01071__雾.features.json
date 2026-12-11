@@ -1,0 +1,67 @@
+{
+  "story_title": "雾",
+  "prompt_id": 1071,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never addresses the reader as a reader or audience. Every second-person 'you' is spoken within the fiction: the alien entity's 'you are tired' messages are aimed at Cort, and the old man's and Cort's dialogue is directed at each other. The closing lines ('这件事，她应该知道') are third-person narration about Cort's daughter, not an appeal to the reader. The story keeps its own frame closed, so 'no direct address' fits better than 'yes' or 'direct address present'."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears in several scenes (the opening briefing, the doctor and deputy exchanges, the librarian, and the long phone call with the Old Man), but it is a small share of the text. Most of the story is descriptive narration, interior reflection, and internal 'concept-stream' passages (sections 2, 5, 6, 8, 9), so the balance tilts toward narration rather than a mix. The alternative 'balanced mix' overstates how much of the text is spoken."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "Most of the story takes place in and around Marshfield, Colorado, across many distinct sites: the police station, hotel, library, hospital, church, the mountain plateau with the alien structure, and the highway. The Washington, D.C. office appears only at the opening and closing, and the final destination is another Colorado city. The inhabited locales cluster in one mountainous region, so the story is not a single location, but it does not roam across multiple regions or worlds in any meaningful way. Venus is only referenced, not inhabited."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: the planet Venus as a namesake for the alien presence, the librarian's surname Nightingale (a nod to Florence Nightingale), the 'last human' framing that echoes post-apocalyptic fiction, and real-world markers like the US federal geological bureau, Highway 32, and the Himalayas. These are scattered across the text and do not dominate it. The narrative mostly relies on its own invented world, so the density sits at 'several, not dominant' rather than a texture built on external references."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Cole's investigation and destruction of the Venusian construct. The most substantial secondary arc is his estrangement from his daughter, which recurs through his memories, his resistance in the climax, and the closing visit. Other threads, such as the town's collapse, Dr. Berris's fading, and Nightingale's archive, are brief and serve atmosphere or setup rather than forming interwoven arcs, so there are not multiple interwoven subplots or an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative criticizes Cole's emotional repression (the 'iron box') and his use as a tool by his handler, but it ultimately affirms him. He resists the alien's seductive offer of death, chooses to destroy the construct at great personal risk, and moves toward repairing his relationship with his daughter. The closing emphasizes human love and endurance, presenting him as a heroic figure who earns redemption, rather than as a flawed figure who fails or as a morally ambiguous one."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told largely in chronological order, moving section by section from the briefing to the fog town, the investigation, the night march, the confrontation, and the aftermath. Disruptions are mild and infrequent: brief prolepses such as '柯特后来想' and 'He later wrote in the report', a few analepses into the wife's and daughter's past and the 1968 report, and the ten-years-earlier backstory delivered through Laoto's call. None of these fragment the sequence or force the reader to reassemble the timeline, so the disruption is low rather than frequent or sharp."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and figurative comparisons rather than labels. Examples include Cole's back going cold at the sight of the calm people, his hands trembling from the 'loosening' sensation, the old man's lips quivering, and the eyes like pebbles floating on water. The story does name some feelings directly ('骄傲和悲哀', '恐惧'), but these are less frequent than the physical and metaphorical rendering. The story is not mainly behavioral-only or consistently ambiguous, since its emotional states are usually made explicit through the body."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

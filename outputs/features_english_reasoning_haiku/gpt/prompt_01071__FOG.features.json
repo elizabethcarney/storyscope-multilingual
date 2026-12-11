@@ -1,0 +1,67 @@
+{
+  "story_title": "FOG",
+  "prompt_id": 1071,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is regular and important throughout: the Old Man briefing, Varn and Vale's exchanges, the Mercer cell scene, the phone call, and the Anna Harrow recognition all run as extended back-and-forth. However, long stretches of descriptive narration, interior reflection, fog imagery, and summary (the city's decline, the chamber, the aftermath) carry substantial weight, so dialogue is neither dominant nor merely linking narration. That balance fits the middle option better than 'frequent with narrative linking' or 'rare but present.'"
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person close on Curt throughout and never speaks to a 'you' who is the reader. The second-person and imperative lines are all spoken within the fiction: Curt to Mills ('Don't narrate me'), Vale to Curt ('Wrong answer'), Anna to Curt ('Do you know how obscene that is?'), and the Old Man's note ('Burn this'). Nothing breaks the fictional frame to address an audience as such. The allowed values for this binary feature include 'no direct address', so the value is 'no' under the yes/no format rule."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The main action takes place within one city and its basin: the ridge road, the courthouse command post, holding cells, the riverside docks, the observatory hill, the subway breach, and the alien chamber beneath the hill. These are many distinct locales, but all sit in one region. The story's other places (a sub-basement headquarters, a Belfast kitchen, Oran, Brussels) are mostly brief settings or memories rather than places the story meaningfully inhabits, so they do not push the count to multi-regional. The story is not a single locale (1) and the city is more than a few locales (2), so option 3 fits best."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several allusions: the Lovecraftian cosmic-horror cadence ('a sea under the sea,' 'the one beneath,' 'the mother under the hill'), the Oran setting, which echoes Camus's Algeria, the implied Venus behind 'Venerians,' the 'Winston' terrier name, and the 'Jesus Christ' exclamation. None is a sustained intertextual framework, though. The texture is driven mainly by the story's own invented mythology and by its ordinary genre conventions, so the allusions are present but not dominant."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line follows Curt's investigation and descent into the fog. Secondary threads run alongside it: the Old Man's concealed daughter, Vale's parallel research and her role in the rescue, the fate of the five prior agents, and Mercer's warnings. These threads feed the central plot, but none develops into a full independent arc or ensemble structure, so the count is limited rather than multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Curt is a heroic figure who finally refuses the alien's persuasion, defies the Old Man, and destroys the entity at great cost. The narrative, however, also shows him as manipulated, complicit in a superior's deception, and shaped by private grief and obedience. His closing reflections ('Nor in his loyalty') and the unresolved threat keep his moral standing mixed rather than wholly affirmed or condemned."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story runs largely in chronological order from the ridge-road arrival through the briefing, the courthouse, the fog expedition, and the descent to the chamber. Disruptions are occasional and mostly signposted. The briefing is recalled in past-perfect flashback ('The Old Man had briefed him in person'), and the Oran incident and the mother and father memories surface as brief, clearly marked analepses. The only sharp forward jump is the closing time-skip ('Weeks later...'), and it is a single gap rather than a pattern. The disruption is real but mild, so 2 fits better than 1 or 3."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensation and figurative physical imagery rather than labels or action alone. Curt's dread is shown as his scalp tightening and jaw locking, a pressure under his ribs, a cold bloom under his sternum, and a stumbling pulse. The Old Man's grief appears in trembling hands and paper-like skin, and the fog is described as pale flesh spread across a wound. Explicit labels such as 'irritation,' 'hatred,' and 'pitied him' appear occasionally, and behavior carries some weight, but the dominant mode is embodied sensation. The story is not consistently ambiguous or suppressed in its emotional rendering."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

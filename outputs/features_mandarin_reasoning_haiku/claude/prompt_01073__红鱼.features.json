@@ -1,0 +1,67 @@
+{
+  "story_title": "红鱼",
+  "prompt_id": 1073,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: the Cuba Libre cocktail, the Galveston Daily News, the BMW brand, the Dallas reference, and an echo of a religious image ('上帝盖的印章', God's seal). These recur across the text and add texture, but they do not structure or dominate the narrative, which relies mainly on its own images (the red fish, the stranded sofa, the tide). That profile fits 'several allusions but not dominant' better than the sparser 'one or two minor' or the denser 'frequent, shaping' options."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator uses generic second person ('你无法嘲笑他', '你只在别人嘴里见过的东西') and speaks 'I need to explain' to no one in particular, but never explicitly addresses the reader or audience as such. The only direct address is dialogue between Kirby and the narrator, which is character-to-character. The story stays inside its fictional frame, so the value is 'no' under the binary rule, which maps the 'no direct address' option."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted speech appears throughout, in short exchanges such as the 'Is it the red fish?' and 'I know' lines, the car-stuck argument, and the late-night talk about the father and the company. Long stretches are still unbroken narration and description: the opening on the sea wind and sofa, the red-fish backstory, the bonfire imagery, and the dawn and drive-home passages. Dialogue is neither rare nor dominant, so a balanced mix fits better than 2 (rare) or 4 (frequent, with narration only linking it)."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "Nearly all of the present-tense action takes place on one Galveston beach, which is the primary locale. The story also moves to a second physical space at the end, the drive over the Galveston causeway toward Houston. Other places, such as the bar where the red-fish story was told and the Dallas city where the father went, appear only as memories or backstory and are not inhabited. Because the story meaningfully occupies only about two distinct locales, not a wider set of places across the region, the two-to-four option fits better than a single location or many locales within one region."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the night-long quest for the red fish. Two secondary arcs run alongside it: Coby's failing company and its audit, and the narrator's unresolved contract renewal. Both are raised in dialogue and resolved only in the closing pages, and the father's abandonment is a backstory thread. These are substantive but limited in number and development, so they fit 'one or two' better than an ensemble of interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is warmly rendered and his loyalty to Coby is treated sympathetically ('我选择了相信他'). The text also exposes his passivity: he defers his contract decision, mostly follows Coby's lead, and is told at the end, 'you have to make a decision.' The story neither celebrates him as a heroic figure nor condemns him as a tragic flaw-driven character. Its stance is gentle and mixed, which fits ambivalence better than critical or subversive readings."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological within a single night, moving from the sand, to the bonfire, to the car incident, to the conversation, to the 2 a.m. catch, and to the morning drive. Temporal departures are infrequent and mild: brief, clearly signposted analepses (the father's red fish at age eight, the bar conversation at about twenty-four, the father's departure at twelve) and one short prolepsis ('再过几个小时'). None of these sharply scrambles the sequence, so the disruption is low rather than moderate or high."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensations and figurative language rather than explicit labels. Examples include warmth rising from the chest 'like someone striking a match on your ribs,' hands that feel numb from cold and alcohol, and metaphors such as the stranded 'creature' of the couch and the 'half moon' stain. Emotional states are often indirect: Kirby's gaze is described as a 'distilled liquid' of sadness and longing, and the narrator's grief is rendered through the sea and the fish. Behavioral cues (a hand on the shoulder, laughter, silence) are also frequent, but they usually sit alongside sensory or metaphorical framing. Explicit labels are rare, and the story is not consistently ambiguous, since the narrator often gives concrete, sensory access to feeling."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

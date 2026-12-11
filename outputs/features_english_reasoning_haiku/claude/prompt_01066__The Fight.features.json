@@ -1,0 +1,67 @@
+{
+  "story_title": "The Fight",
+  "prompt_id": 1066,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit external references: Gormenghast (Peake's novel, which drives a major thread), Handel's *Messiah*, the Elgin Marbles, Tennyson, Bach, Schubert, a penny dreadful, and a Roman senator anecdote. These are spread across the story, but most are brief mentions that serve characterization and setting rather than shaping the whole texture. That fits 'several allusions but not dominant' better than the denser 4 or 5, though the Gormenghast thread comes close to shaping the passage."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is present throughout, with lively exchanges in the scenes with Dan, his mother, Dr Percy, and Mrs Bevan. However, long stretches are given to narration and description: the inventory of the hallway, the account of Gormenghast, the explanation of the invented valley, and the reflective closing passages. Dialogue is neither rare nor dominant, and it is interleaved with substantial narrative exposition, which fits a balanced mix better than the 'frequent with narrative linking' option."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person retrospective narrator speaks about his past self and the events of Warmley but never addresses a reader or audience as such. Phrases like 'I should say' and 'I have only partially found words for since' are self-directed asides, not appeals to a 'you' outside the fiction. The only second-person address, 'Mother' and 'you' in dialogue or generic statements, is internal to the story. The story therefore does not directly address the reader, and 'yes' or 'direct address present' would misread the narrator's reflective voice."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Almost all of the story's meaningful action takes place inside or immediately around Warmley: the bathroom, the music room, the studio, Dan's room, and the garden gate. The playground behind St. Clement's and the narrator's home on Mirador Road appear only briefly, and the walk home is a short coda. The imagined worlds of Gormenghast and the valley are interior rather than physical locales. The story therefore inhabits one primary physical location, though it is not strictly a single room."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator conveys feeling mostly through bodily sensation and figurative language: the copper tang of blood, an eye that feels 'both terrible and magnificent', a face 'throbbing magnificently', the 'particular warmth' of being understood, the narrator tensing before Mrs Bevan's praise, and the air in Dan's room seeming 'thicker, older'. Behavioral cues (grinning, laughing, Dan's transforming grin) appear often but are secondary. Explicit emotion labels are rare and mostly hedged ('I had not expected to enjoy it'), and the emotions are rarely left ambiguous or suppressed."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in chronological order through a single afternoon, from the walk to Warmley through tea, the music session, the bedroom talk, and the mother's arrival at seven. Disruptions are infrequent and mild: a brief backstory about the penny dreadful and the cricket-bat incident, a retrospective aside ('something I did not have words for at the time and have only partially found words for since'), and a forward summary at the end covering nine days and four visits, followed by a later Saturday scene. These jumps are signposted and do not fragment the main flow, so the score sits at the low-to-moderate end rather than the high end."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several threads at once: the Geoffrey Marsh feud that opens the story, the Handel/duet lessons with Dr Percy, the collaborative world-building of the valley and Gormenghast, and the small arcs of Mrs Bevan's asparagus argument and Dan's mother's poetry debate. These threads interweave and resolve or continue together in the closing section, which points to an ensemble structure rather than one or two minor side threads."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narration treats the protagonist warmly and without moral censure. His provocation of Geoffrey (\"a blind carthorse could do better\") is framed with humour, and his imaginative gifts, sincerity, and capacity for connection are celebrated. The closing lines, which present him as 'completely understood,' affirm rather than undercut him. Alternatives like 'ambivalent' or 'critical' lack textual support because the story never questions his character or conduct."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    }
+  }
+}

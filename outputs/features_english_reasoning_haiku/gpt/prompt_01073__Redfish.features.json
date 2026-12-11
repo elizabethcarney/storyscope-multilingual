@@ -1,0 +1,67 @@
+{
+  "story_title": "Redfish",
+  "prompt_id": 1073,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly the entire story takes place on one stretch of Galveston beach at night. The lifeguard tower, the access road, and the fire and couch sites are all sub-spaces of that same beach. Other places, such as League City, San Luis Pass, and the narrator's apartment, appear only as memory or passing reference and are never inhabited. The alternatives of two to four locales or a regional scope overstate the story's physical footprint."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: the BMW brand, the Cuba libre cocktail, the 'altar boys' and 'scriptural dimensions' religious echoes, revival preachers, 'pirate dream,' the 'Civilization' and 'next kings' phrasing, and a paraphrase of 'History does not remember timid men.' These are spread through the text but none dominates it or shapes its structure. Its texture is mainly built from original metaphor and local detail, so the density sits in the middle of the scale rather than at the allusive extreme."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator never turns to a reader or audience as such. Second-person forms appear only in dialogue between Kirby and the narrator (\"Use your imagination,\" \"You ever think,\" \"Buddy, if no one asks\"), which addresses a character, not the reader. The narration is retrospective and self-contained, with no asides like \"you, dear reader,\" so the story does not acknowledge its audience. The closest case, the generic \"you\" in \"you can visit. You can't live there,\" is spoken by Kirby within the story."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "Several secondary threads run alongside the fishing night: Kirby's engagement and future father-in-law, the narrator's lost job and freelance drift, the mother, landlord, and former lover's messages, and the stranded BMW couple. None is developed into a full parallel arc. They stay as background pressures, with the BMW episode as the one embedded set-piece, so they read as minor subplots rather than an ensemble of interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is sympathetic and self-aware, but his avoidance, self-deception ('flexibility, transition, regrouping'), and complicity in the illegal rescue and the tower damage are not condemned or celebrated outright. The closing reflection ('contemptible and necessary,' 'We were no better for it') holds his evasions and his loyalty in tension, which points to a morally mixed stance rather than heroic affirmation, tragic flaw judgment, or fully subversive antiheroism."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in frequent short exchanges, but the story is dominated by long descriptive and reflective narration. Dialogue is perhaps a quarter of the text, with long passages of atmosphere, backstory, and interiority between the exchanges. That makes it more than rare but clearly less than a balanced mix, so the 'rare but present' option fits best."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in chronological order from arrival through fishing, the BMW rescue, the lost fish, and dawn. Its temporal disruptions are light: a few retrospective markers ('To this day I cannot say,' 'I remember thinking,' 'I say discovered') and a brief backward glance at Kirby's three-year obsession and at the narrator's recent job change. None of these jumps is sharp or frequent enough to break the straightforward flow, so the score sits at the low end of the scale rather than the middle."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly rendered through bodily detail and figurative language rather than named feelings. Kirby's disappointment shows up as his face 'looking older... but also cleaner' and as 'an expression almost tender' at the empty leader. The narrator's unease is shown through sensations and images such as 'the remains of my conscience,' 'the wind pasted his shirt to his back,' and 'a moral ambiguity' in a listing support. Explicit emotion labels are rare, so explicit_emotion_labels does not fit. Pure behavioral description is also insufficient, since much of the emotional force comes from metaphor and sensory imagery. Suppression is present (the narrator postponing his answers), but it is not the dominant mode across the story."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

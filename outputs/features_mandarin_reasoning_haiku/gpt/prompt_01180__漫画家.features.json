@@ -1,0 +1,67 @@
+{
+  "story_title": "漫画家",
+  "prompt_id": 1180,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue is present in several scenes, mainly between Stan and Fred and in Ada's conversation, but it is short and interspersed with long passages of narration, description, and interior reflection. Quoted speech makes up a small share of the text, well short of the balanced mix that option 3 would require, so 'rare but present' fits better than 'balanced'."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story is anchored in the Evening Bell newspaper building, but it meaningfully moves through many distinct locales within one city: the office and printing room, the snowy streets and tram routes, Stan's apartment, the west-side restaurant, the cemetery-side street, the bridge, a café, and the dreamed paper-street. These all sit inside a single urban region, so the story is not confined to one place (ruling out 1) and exceeds a handful of locales (ruling out 2). It stops short of multi-regional or multiworld settings (4 and 5)."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage has one clear external allusion: the 'match girl' (卖火柴的小女孩), which echoes Andersen's 'The Little Match Girl' and is used in Bubi's redrawn strip. Other cultural touches, such as Easter, the 'shade of Arlington' name, and 'marathon-style' commercial tie-ins, are generic or incidental rather than explicit references to external texts, myths, or brands. The texture is mostly self-contained, so the allusive density is low, well short of 'several allusions' or a shaping allusive texture."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narration itself refers to 'readers' only in the third person ('读者以为…', '读者爱他'), so it never addresses the reader directly. The one clear case is inside Arlington's unsent letter, which says '若有人读到这封信……请相信' ('if anyone reads this letter… please believe'). That is an imperative aimed at an imagined reader. Because the address is confined to a hypothetical reader inside a document, the value is a judgment call, but it is the closest match to direct address and better fits 'yes' than 'no direct address'."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative moves forward almost entirely in order, marked by clear time anchors (first week, second week, deep winter, late February, early March, the final night). Disruptions are mild and contained: brief prolepses ('直到后来，他才明白'), analepses into Arlington's past (the scrapbook, the twelve-year-old strip, the sketchbooks), dream sequences, and an embedded letter. These interrupt the flow without scrambling it, so the score is low but not the minimum, since the story does step outside the present line several times."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several substantive secondary threads alongside the main line: the Arlington mystery (the notebook, the sketches, the unsent letter), Stan's erosion of friendships and his neglected mother's letters, the colleagues' gossip that builds a chorus around Arlington, and the Easter 'Bubby treasure hunt' campaign that escalates the editorial pressure. These arcs interlock with Stan's central crisis rather than standing apart as a single minor digression, so 'one_or_two_minor_subplots' understates them."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathizes with Stan's awakening and honors his refusal to keep feeding the machine, but it does not present him as a clean hero. He is complicit for much of the story: he accepts the work, models himself on Arlington, reproduces the formula for money, and at one point coldly reproaches Arlington for his 'illness.' His ending is also uncertain: he may fail, grow poor, or regret it, and he has no clear future. The stance therefore weighs his integrity against his prior complicity, which fits a morally mixed evaluation better than 'affirmative_heroic' or 'subversive_or_antiheroic'."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through bodily sensation and figurative language: Stan's '背上起了一层细密的寒意' (a chill running down his back), his hands trembling, his '眩晕' (dizziness) on the steps, the 'lump' of unease, and the 'nausea' he feels when he catches himself seeing the world as material for jokes. Figurative comparisons carry much of the emotional weight, such as the office as a place where 'a flock of tired birds flaps its wings' and the mind as a well 'constantly drawing water.' Explicit labels appear occasionally (悲哀, 厌恶, 恐惧), and behavioral cues such as pacing, signing, and tearing up the drawings are frequent, but neither dominates. Ambiguity is present in the plot but not in the emotional rendering, which is usually legible through the body."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

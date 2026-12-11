@@ -1,0 +1,96 @@
+{
+  "story_title": "澳大利亚最著名的鬼魂",
+  "prompt_id": 1065,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks directly to the reader or audience; it describes events, characters, and consequences without using second-person address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the story content and required events, but it does not require any direct address to the reader or audience. A no-direct-address narration is therefore a writerly choice, not something explicitly supplied by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is primarily narrated in exposition and scene description, with only a small amount of direct quoted speech (e.g., no extended conversations, just a few reported lines such as Farley explaining what he saw). Dialogue appears, but it is not frequent enough to balance the narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about a specific supernatural event and crime, but it does not specify how much dialogue versus narration the story should use. A mostly narrated story with only a little quoted speech is not directly determined by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully moves among a small set of places: Campbell town, the road/old property by Fisher's land, the creek bank where the body is found, and the town courtroom/meeting places. These are more than one primary location but not enough to count as many regional locales.",
+      "prompt_driven": true,
+      "prompt_basis": "坎贝尔镇一位受人尊敬的农夫詹姆斯·法利在一个深夜于栅栏横木上遇见了弗雷德里克·费舍尔的幽灵形态；它那死寂的眼睛和可怕的哀号指向小溪，迫使法利面对这起超自然事件，而这事件揭露了一桩骇人听闻的罪行，并引导当局找到了费舍尔被肢解的尸体。",
+      "prompt_reasoning": "The prompt names Campbell town, the fence rail, the creek, and the discovery of the body by authorities, so it does supply multiple places that the story can inhabit. The resulting small set of locales is therefore largely prompt-driven."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and does not rely on explicit references to external texts, myths, historical events, brands, or well-known cultural artifacts. It uses original setting details and gothic motifs, but these are not clear external allusions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requests a gothic supernatural crime story, but it does not require explicit allusions to external texts, myths, history, brands, or cultural artifacts. Low allusion density is not a direct consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is essentially a single central mystery and revelation, with only a minor secondary arc around the town's investigation and rumor-driven suspicion. There are no multiple interwoven subplots or ensemble threads.",
+      "prompt_driven": true,
+      "prompt_basis": "讲述坎贝尔镇一位受人尊敬的农夫詹姆斯·法利在一个深夜于栅栏横木上遇见了弗雷德里克·费舍尔的幽灵形态；它那死寂的眼睛和可怕的哀号指向小溪，迫使法利面对这起超自然事件，而这事件揭露了一桩骇人听闻的罪行，并引导当局找到了费舍尔被肢解的尸体",
+      "prompt_reasoning": "The prompt mandates a single central sequence of events: the ghost encounter, the revelation of a crime, and the recovery of the dismembered body. It does not call for multiple side plots, so a story with only one or two minor secondary arcs is strongly supported by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately frames James Farley positively: he is honest, restrained, and pivotal in revealing the truth. The story’s moral stance validates his integrity and treats him as a reliable, commendable protagonist rather than criticizing him.",
+      "prompt_driven": true,
+      "prompt_basis": "坎贝尔镇一位受人尊敬的农夫詹姆斯·法利",
+      "prompt_reasoning": "The prompt explicitly centers 'a respected farmer' named James Farley as the protagonist and frames him as the one who confronts the event and helps lead authorities to the truth. That supports an ultimately affirmative moral stance toward him."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly linear, moving from the night of the sighting to the next morning's discovery and then to the later investigation and trial, but it includes a few retrospective references to Fisher's earlier disappearance and the backstory of the crime. These shifts are present but not frequent or sharply disruptive enough to be a high score.",
+      "prompt_driven": true,
+      "prompt_basis": "在一个深夜……并引导当局找到了费舍尔被肢解的尸体",
+      "prompt_reasoning": "The prompt establishes the main chronological anchors: one late-night encounter, the revelation of a crime, and the authorities later finding the body. It does not explicitly require flashbacks, but the event-to-investigation sequence naturally supports some modest backward references or later explanatory shifts."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion through physical sensations and vivid figurative language: Farley's throat feels 'blocked by ice,' his blood turns cold, he trembles, and the ghost's cry is described as rising from mud and a compressed chest. Emotional states are often externalized through bodily reactions and metaphors rather than directly labeled.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a dead-eyed ghost and a terrible wail, which invites embodied and metaphorical emotional description, but it does not explicitly require that the story convey emotion through bodily sensations rather than direct labels. That mode is a stylistic choice beyond the prompt's exact wording."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

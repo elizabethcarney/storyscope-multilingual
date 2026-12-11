@@ -1,0 +1,96 @@
+{
+  "story_title": "曼先生有些肉",
+  "prompt_id": 1107,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is framed as an oral tale told to a child, but it never directly addresses the actual reader/audience with second-person address. The 'you' used is within the embedded dialogue to the child listener, not to the external reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt requires a story narrated by a curious little boy and told by Uncle Remus, but it does not require direct address to the external reader/audience. Any lack of fourth-wall breaking is a stylistic choice, not something specified by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains repeated direct speech between the child narrator and 雷穆斯叔叔, plus quoted speech within the embedded tale. However, narration and descriptive framing still occupy substantial space, so dialogue is frequent but does not dominate completely.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者是一个好奇的小男孩，他听雷穆斯叔叔讲述一个关于兔子哥哥又一次狡黠伎俩的故事",
+      "prompt_reasoning": "True: the prompt explicitly requires a story where the narrator hears Uncle Remus tell a story, which strongly invites a framed conversation with dialogue. It also asks for the uncle to recount the trick, making quoted speech a direct result of the prompt structure."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear external allusions to named texts, myths, history, brands, or widely recognized cultural artifacts. References stay within the story’s own invented folktale world and generic social terms.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt specifies a folktale-like episode with Rabbit Brother, Fox Brother, and Mr. Man, but it does not ask for references to external works, myths, history, brands, or cultural artifacts. The absence of allusions is not directly dictated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a home yard at dusk, a forest edge/woods path where the trick with the meat occurs, and the surrounding tree line/bushes used for hiding. These are a small number of distinct physical locales, not just one, but also not many or spread across regions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt requires the story to include the hunt/trick involving Rabbit Brother, Fox Brother, and Mr. Man, but it does not specify any physical locations such as a yard, woods, or forest edge. The limited set of locales is a writerly choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story conveys emotions mostly through actions, gestures, and physical reactions rather than direct labels: e.g., the rabbit is 'hungry,' the fox's body language and the man's panic are shown through movements like swallowing, grabbing, shouting, and scrambling. Only occasional explicit labels appear, but the dominant method is behavioral and action-based.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False: the prompt asks for a story about survival and cleverness, but it does not require emotions to be conveyed mainly through action and behavior rather than explicit labels. That stylistic mode is not directly specified."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around one main trickster episode, with only a very small framing dialogue between the uncle and the child. There are no substantial secondary plotlines interwoven with the central action.",
+      "prompt_driven": true,
+      "prompt_basis": "写一个短篇故事，叙述者是一个好奇的小男孩，他听雷穆斯叔叔讲述一个关于兔子哥哥又一次狡黠伎俩的故事",
+      "prompt_reasoning": "True: the prompt explicitly centers one main tale about Rabbit Brother's trick, with the uncle telling the boy that story. This naturally supports a single central plot plus a small framing conversation, so the sparse-subplot structure follows from the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully condemns nor fully celebrates the protagonist's actions. Rabbit and Fox are portrayed as clever and resourceful under hunger, but the story also explicitly calls the act theft and leaves the moral question unresolved.",
+      "prompt_driven": true,
+      "prompt_basis": "这个故事应探讨生存与机智那种奇特的伦理：雷穆斯叔叔讲到兔子哥哥和狐狸哥哥如何合谋，用一根竹线和一块巧妙替换的石头欺骗曼先生，从而弄到他的肉，留下小男孩去思索在野外“偷窃”的定义",
+      "prompt_reasoning": "True: the prompt explicitly says the story should explore the strange ethics of survival and cleverness, and it specifically has the boy pondering the definition of \"theft\" in the wild. That directly points to a morally mixed, unresolved stance rather than a clear heroic or condemnatory one."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly narrated in a linear frame (evening conversation leading into a past event), but it includes a clear flashback to 'one day' in the past and occasional returns to the present commentary. These shifts are noticeable but not frequent or highly fragmented, so the temporal disruption is moderate rather than strong.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者是一个好奇的小男孩，他听雷穆斯叔叔讲述一个关于兔子哥哥又一次狡黠伎俩的故事",
+      "prompt_reasoning": "True: the prompt explicitly requires a framed telling, with the child narrator hearing Uncle Remus tell the story, and the requested episode is a past event recounted within that frame. This necessarily creates at least one flashback and a moderate chronological shift."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

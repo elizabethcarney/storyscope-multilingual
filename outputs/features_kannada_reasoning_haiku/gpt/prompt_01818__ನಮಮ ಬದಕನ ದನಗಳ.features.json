@@ -1,0 +1,67 @@
+{
+  "story_title": "ನಮ್ಮ ಬದುಕಿನ ದಿನಗಳು",
+  "prompt_id": 1818,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted speech appears throughout in frequent short exchanges, such as the lines with Lois and the bearded man. Most of the text, however, is extended first-person reflection, memory, and descriptive narration in long paragraphs. Dialogue is substantial but does not dominate, so a balanced mix fits better than frequent dialogue with linking narration or dialogue-dominated text."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is anchored in one house on the edge of a town, which is the primary space. Secondary locales include a bookstore basement where the movement meets, the nearby city the narrator and Lois travel to, the bus station and roads he walks, and the institution where he is later held. These form a small set of distinct places, not a wide regional or multi-world spread, so the story fits two to four locales better than many or multi-regional options."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story almost never invokes named external texts, myths, history, brands, or artifacts. Its references are mostly generic, such as the 'salt circle' and 'chalk marks,' which read as folkloric ritual props rather than explicit allusions. The only near-allusions are passing name-checks like 'Mabel or Miriam,' and the 'Movement' and 'Lois' are invented, not borrowed. That makes one or two minor allusions the best fit, not several or a dense allusive texture."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator tells the story in retrospect and speaks to no one as a reader or audience. The occasional generic 'you' (e.g., 'ನೀವು ಎಚ್ಚರಗೊಂಡು' in the closing sections, 'ನಿಮ್ಮ ಹೃದಯದ ತಾಳ') reads as a general statement about human experience rather than an address to the reader as such. The one borderline passage is the late generalized second-person reflection, but it does not frame the reader as a listener or addressee, so 'no direct address' fits better than 'direct address present'. Note that the instruction's binary rule asks for yes/no while the value list offers three options; I used the list value."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotional states are mostly conveyed through bodily sensations and metaphor: a breath that dissolves into the walls, the ticking watch felt against the skin, trembling hands, blood taste, nausea, and a memory likened to faces on water. The house is figured as a body with bones. Explicit emotion labels are rare (a few words like 'ಭಯ' or 'ಲಜ್ಜೆ'), and while behavior is often described and the narration is frequently ambiguous, the dominant channel is embodied sensation and figurative language."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around a single, tightly focused line of descent. Secondary threads, such as the narrator's failed escape attempts, his severed contact with his sister, the Movement's internal power struggle that ends in the bearded man's death, and the missing-object motif, run alongside the main arc but stay subordinate to it. They are not fully developed independent arcs, and there is no ensemble structure, so 'no_significant_subplots' undersells them."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is both coerced victim and culpable participant. He is worn down by manipulation and fear, yet he buries evidence, helps dispose of the dog and the bearded man's body, and strikes the blow that kills him. The retrospective voice indicts his willful not-knowing and his drift into complicity, but it also expresses pity, confusion, and the sense that he was reshaped by Lois. The text neither fully condemns nor absolves him, so it is morally mixed rather than a clean tragic-flaw verdict or an affirmation."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is largely retrospective and fragmented. A present-tense institutional frame (the narrator in care, answering questions, the nurse's note) recurs between sections and interrupts the past-tense account. Memory is repeatedly described as cracked, and the narrator often flags gaps ('ನೆನಪು ಅಲ್ಲಿ ಜಿಗಿತಗೊಳ್ಳುತ್ತದೆ'). The climactic killing is presented in at least two or three competing versions, and the narrator explicitly says the sequence cannot be ordered ('ಯಾವುದು ಮೊದಲು ಸಂಭವಿಸಿತು?'). Sudden jumps, such as the narrator found on the road with no memory of returning, are frequent. The text is not fully scrambled, since most events still unfold in a broadly recoverable order, so it falls short of the maximum of 5."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

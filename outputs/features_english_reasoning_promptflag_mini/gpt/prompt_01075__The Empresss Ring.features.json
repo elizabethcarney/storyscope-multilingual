@@ -1,0 +1,96 @@
+{
+  "story_title": "The Empress's Ring",
+  "prompt_id": 1075,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is retrospective and self-reflective, but it never directly addresses the reader or audience with a second-person appeal. Even the brief apostrophe to the self as a child is not direct address to the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a first-person retrospective story about the narrator's childhood loss and later life, but it does not require the narrator to speak directly to the reader. The absence of fourth-wall breaking is therefore a stylistic choice beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear cultural references and brand/name allusions, such as Woolworth’s, Arabia, and the Empress, but these are used sparingly and do not dominate the style. The texture is more original and reflective than densely allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names the 'Empress's Ring' and mentions Mimi's playhouse and the Lambeths' silver tumblers, but it does not ask for external allusions, historical references, or brand/cultural-artifact density. Any allusive texture is optional rather than required."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly retrospective narration and description, with only occasional direct dialogue reported in brief quoted or paraphrased form. Dialogue is present but not frequent enough to be balanced.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a reflective short story centered on internal longing and memory, which naturally favors narration over dialogue, but it does not explicitly dictate the amount of direct speech. The low dialogue proportion is a consequence of the writing approach, not a direct prompt requirement."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the narrator’s house/yard with the sand pile, Mimi’s playhouse in the Deacons’ garden, the Lambeths’ house/dining room, and later a shop window/antique dealer’s exterior. These are several locales but still clustered within one community, not a large regional or international range.",
+      "prompt_driven": true,
+      "prompt_basis": "the old sand pile, still finds herself haunted by its absence. Explore how this seemingly small childhood loss, a symbol of desired beauty and perfection, continues to shape her perceptions and experiences, influencing her longing for things like Mimi's perfect playhouse or the Lambeths' silver tumblers, and contrasting with the humble reality of her \"makeshift playhouse\" and \"sorry collection\" of adult possessions.",
+      "prompt_reasoning": "The prompt explicitly mentions several places that the story should include or contrast: the old sand pile, Mimi's playhouse, the Lambeths' silver tumblers context, and the narrator's 'makeshift playhouse' and 'sorry collection' of adult possessions. This makes a small number of distinct locales a direct consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is primarily a single reflective first-person arc centered on the lost ring and what it symbolizes. Mimi's playhouse, the Lambeths' tumblers, and Arthur function as illustrations of the same central longing rather than independent subplot lines with their own developments.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story about the narrator, who decades after losing her precious \"Empress's Ring\" in the old sand pile, still finds herself haunted by its absence. Explore how this seemingly small childhood loss, a symbol of desired beauty and perfection, continues to shape her perceptions and experiences, influencing her longing for things like Mimi's perfect playhouse or the Lambeths' silver tumblers, and contrasting with the humble reality of her \"makeshift playhouse\" and \"sorry collection\" of adult possessions. Delve into the quiet desperation of a desire that remains unfulfilled.",
+      "prompt_reasoning": "The prompt centers on one main arc: the narrator's decades-long haunting by the lost ring and the desire it represents. Mimi's playhouse and the Lambeths' tumblers are examples supporting that same theme, not separate plotlines. So the lack of subplots follows directly from the prompt's single-track focus."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist sympathetically but does not present her as purely heroic or flawed. It validates her longing and self-awareness while also acknowledging envy, snobbery, and dissatisfaction, resulting in a morally mixed, reflective stance.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story that explores longing, loss, and the persistence of unfulfilled desire, but it does not specify the narrator's moral stance or whether she should be treated sympathetically, critically, or ambivalently. The mixed evaluative posture is a writerly choice."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it repeatedly shifts across long spans of time: from childhood to adulthood, marriage, widowhood, and old age, with frequent retrospections and reflective leaps. These jumps are noticeable and structuring, though not so fragmented or abrupt as to make the chronology highly discontinuous.",
+      "prompt_driven": true,
+      "prompt_basis": "decades after losing her precious \"Empress's Ring\" in the old sand pile, still finds herself haunted by its absence. Explore how this seemingly small childhood loss... continues to shape her perceptions and experiences",
+      "prompt_reasoning": "The prompt explicitly requires a narrator who is 'decades after losing' the ring, and asks to explore how the childhood loss continues to shape later life. That necessarily implies movement across long spans of time between childhood and adulthood/old age, so the temporal discontinuity is prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narrator frequently names emotions directly, such as 'astonishment,' 'desperate,' 'envy,' 'weariness,' 'longing,' 'sorrow,' and 'tenderness,' rather than relying mainly on gesture or bodily metaphor.",
+      "prompt_driven": true,
+      "prompt_basis": "Delve into the quiet desperation of a desire that remains unfulfilled.",
+      "prompt_reasoning": "The prompt explicitly names the emotional register it wants: 'quiet desperation,' 'desire that remains unfulfilled,' 'longing,' and the continuing haunting of loss. Those requirements strongly encourage emotions to be stated directly rather than only implied through action or metaphor."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

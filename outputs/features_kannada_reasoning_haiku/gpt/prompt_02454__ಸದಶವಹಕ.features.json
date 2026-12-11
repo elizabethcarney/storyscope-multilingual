@@ -1,0 +1,67 @@
+{
+  "story_title": "ಸಂದೇಶವಾಹಕ",
+  "prompt_id": 2454,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never addresses the reader. Characters speak only to each other: Vick's jokes and the driver's remarks are aimed at companions or the driver, not at an audience. Vick's imagined 'official report' line is a hypothetical quip, not an address to readers. The feature's listed values ('no direct address' / 'yes' / 'direct address present') conflict with the binary yes/no format rule; I used 'no', which corresponds to 'no direct address'."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage has several external references: the Bighorn Mountains and Wyoming setting, the Cheyenne-language ritual with sage, the 'ninth wonder of God' joke, 'porta-potty exorcism' and 'sacred pumping' as religious parody, 'the pope' and 'priesthood', the 'duct tape' cultural trope, and the 'Great Horned' owl's Latin-style naming. These are spread across the text but none structures the whole passage, so the allusive texture is noticeable without being dominant. That places it at 3 rather than 2 (too few to matter) or 4 (shaping the passage)."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is abundant, with long runs of short, quick exchanges among Walt, Vick, Henry, Kedi, and the septic driver. However, the story also has substantial narration: an extended opening description of the landscape, long interior reflections on Walt's loneliness and fatherhood, and detailed scene-setting around the porta-potty and the ending. Dialogue and narration each carry significant weight, so the balance is mixed rather than dialogue-dominated or narration-dominated."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is essentially a single episode with one primary thread (the owl trapped in the porta-potty and its resolution). Secondary threads, such as Walt's reluctance to ask about the baby's name, Henry's metaphysical leanings, and the septic truck driver's brief appearance, are minor and serve mainly to color the main plot. They do not form multiple substantive interwoven arcs, so the count is one or two minor subplots rather than an ensemble of arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative regards Walt with warmth and sympathy and shows him growing. His guardedness, such as avoiding asking the baby's name and resisting the uncanny, is gently noted by Vic and Henry but never framed as a tragic flaw with destructive consequences. He ends by accepting the 'name' and the emotional stakes, and departs toward his granddaughter's birth. The stance is affirmative toward his humane, dutiful character. It is not ambivalent, since no real moral failing is left unresolved, and not subversive, since he is not undermined."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves forward in a largely linear present-tense sequence: the fishing scene, the porta-potty owl episode, the septic truck arrival, and the drive down the mountain. Temporal disruption is limited to a few brief embedded recollections (the daughter's phone call 'last week,' Walt's earlier promise to Vik, the memory of the dead) and one short forward projection at the end (Lola's future, 'about five years'). These are mild and do not disorder the main chronology, so the score is low but not the minimum."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story stays within the Bighorn Mountains of Wyoming. It moves through several distinct locales: the stream bank, the Forest Service picnic area with its porta-potty, the lower campsite, the descending road, and the distant town and hospital. These are numerous but all lie in one mountainous region, so option 3 fits better than the two-to-four count or the multi-regional options."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters' emotions are mostly conveyed through bodily sensations and figurative language. Walt's chest 'tightens' when he hears the name Lola, his throat 'tightens' during the phone call, and the news lands in him 'like a stone dropped into water,' with ripples. The narration also uses metaphor throughout, such as the stream flowing like 'a restrained word' and the owl's presence described as a lingering absence. Explicit emotion labels appear only occasionally, mainly in dialogue ('Fear?' 'A little.' 'Joy?' 'Yes.'), and behavioral cues like Walt gripping the steering wheel are secondary. The dominant mode is embodied and metaphorical rather than purely action-based or ambiguous."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

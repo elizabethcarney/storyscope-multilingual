@@ -1,0 +1,67 @@
+{
+  "story_title": "SWEET THREADS",
+  "prompt_id": 1054,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story is almost entirely self-contained. Its places (Scoter, the Dravan coast), plants (sorrow's-ease), and creatures are invented, and it never explicitly references real myths, history, literary texts, brands, or cultural artifacts. Its figurative language (similes like 'the color of a bruise' or 'like milk smells wrong a day before it turns') draws on everyday experience rather than external texts. At most, the honeysuckle and clover are real plants, which is not an allusion, so no clear allusions appear."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is frequent in several scenes, especially the breakfast exchange, the Therbin–Olgrun argument in Part Five, and Barta's confrontation. However, long stretches are narrative and descriptive: the town's arrival, Olgrun's solitary walk and counting of window boxes, the Preva visit, the night of counter-weaving, and the clearing and epilogue are mostly narration. Neither dialogue nor narration dominates, so a balanced mix fits better than the 4 (frequent dialogue with narrative linking) or 2 (rare dialogue) options."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "No narrator or character addresses the reader or an audience as such. The narration stays in close third person on Olgrun and Therbin, and the 'you' forms are all directed at fellow characters (e.g., Olgrun to Therbin, Barta's 'traveler' to Olgrun). The only closing gesture is the italicized '*End*' marker, which is a formatting convention, not an address to the reader. Because the binary format requires yes or no, I used 'no', which corresponds to the 'no direct address' option."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story's action stays within the town of Scoter and its immediate surroundings: The Mended Wheel inn, the central fountain square, the mill and eastern stream, the willow track, Preva's cottage and garden, and the western clover fields. Several distinct sites are meaningfully inhabited, but they all belong to one region. The story only gestures toward the Dravan coast and the southern provinces as remote origins, and the final departure is a road east rather than an arrival in a new locale. That rules out a single primary location, which would ignore the varied sites, and multi-regional or multiworld settings, which the narrative does not actually inhabit."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot (the poisoned flowers and the town's souring) is joined by a few secondary threads: the Olgrun–Therbin rift and reconciliation, Preva's guilt over unknowingly distributing the flowers, and the unresolved question of the merchant. These are substantive enough to matter but remain subordinate and are not developed as a full ensemble of independent arcs, so 'one_or_two_minor_subplots' fits better than 'multiple_interwoven_subplots_or_ensemble_arcs', which would require several richly developed parallel storylines."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Olgrun, the central protagonist, is warm, perceptive, and attuned to the bees and the people around him. He notices the magical danger first, confronts the source with compassion (recognizing Preva as a deceived victim rather than a villain), and makes a sincere apology after his argument with Therbin. The narrative attributes his one lapse, the argument, to the flowers' influence and treats him as admirable and restorative. Its stance is affirmative rather than critical, tragic, ambivalent, or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative proceeds almost entirely in chronological order, moving scene by scene from arrival to the epilogue. Disruptions are minor: a single prolepsis ('He would not see them again for two days, and when he did, they would have news'), a brief analepsis to Preva's acquisition of the seeds 'three weeks ago,' and Barta's offhand revelation that she noticed the flowers 'three days ago.' These are small, contained shifts that do not scramble the sequence, so the score sits at the low end of the scale."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often rendered through bodily sensation and figurative language: Olgrun feels 'a splinter' of irritation, Therbin's voice goes 'cold,' a 'warm swell of vindication' rises in Olgrun, the air has 'the specific weight' of an unsayable remark, and the town's silence is 'brittle' and 'pressurized.' Explicit labels appear (e.g., 'angry,' 'felt terrible,' 'irritability'), and behavioral cues such as glances, flinches, and hand-looking are common. But the story's dominant mode is embodied imagery and metaphor, so the other values fit less well."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

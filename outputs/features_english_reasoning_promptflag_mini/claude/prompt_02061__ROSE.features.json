@@ -1,0 +1,96 @@
+{
+  "story_title": "ROSE",
+  "prompt_id": 2061,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and occasionally speaks about the narrator’s own speech and thoughts, but it does not directly address the reader or audience with second-person address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story \"from the perspective of the narrator,\" which makes first-person narration likely, but it does not require direct address to the reader. So the absence of fourth-wall breaking is not directly specified by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains virtually no explicit references to external texts, myths, history, brands, or cultural artifacts beyond a few generic institutional references (e.g., police, DA, journalist). Its imagery and occult framework are original to the story rather than allusive, so the allusive density is minimal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies an original occult premise, but it does not ask for any external literary, historical, mythic, or brand references. A low allusion density is therefore not directly driven by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains frequent direct dialogue in many key scenes (phone calls, exchanges with Jody, the confrontation with Mast, vet/anthropologist discussions), but it still includes substantial narration and description throughout, so dialogue is frequent without fully dominating.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue the story should contain. Frequent dialogue is a stylistic choice made by the writer rather than a direct consequence of the prompt's required events and perspective."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of distinct physical places: Cass and Jody's converted Victorian on Delancey Street, the river district/warehouse on Crane Street, the veterinary clinic, and briefly the road/porch as transitional spaces. These are more than one locale but not many, and they all belong to the same city rather than spanning regions.",
+      "prompt_driven": true,
+      "prompt_basis": "the abandoned warehouses by the river, and the narrator, along with their housemate Jody",
+      "prompt_reasoning": "The prompt explicitly anchors the story in a small set of places: the abandoned warehouses by the river, and the narrator's home setup with Jody. That makes a two-to-four-locale structure a direct consequence of the prompt's required setting and action."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The main rescue plot is interwoven with several substantial secondary arcs: Jody’s research and coordination, the occult explanation of the dog-fighting operation, the journalistic/DA takedown of Mast, and Cass’s internal struggle with her gift and its cost. These arcs interact and advance together rather than remaining minor.",
+      "prompt_driven": true,
+      "prompt_basis": "a psychic connection forms, revealing the dog's past as a sacrifice to ancient, malevolent forces. The narrator, along with their housemate Jody, must then confront the brutal \"Butcher\" and the shadowy entities he serves, risking everything to protect Rose and prevent further atrocities.",
+      "prompt_reasoning": "The prompt requires not only the rescue of Rose but also the psychic revelation, the confrontation with the Butcher, and the need to prevent further atrocities. Those elements naturally generate multiple interwoven arcs beyond the main rescue plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Cass is portrayed sympathetically and heroically, but the narrative also emphasizes danger, cost, ambiguity, and her burden rather than a simple triumphant moral stance. The story condemns the antagonist and affirms Cass’s actions, yet its ultimate attitude toward her is reflective and mixed, not purely celebratory or critical.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly frames the antagonist and the danger, and it positions the narrator as protecting Rose, but it does not require the protagonist to be morally mixed rather than clearly heroic. That evaluative stance is an authorial choice beyond the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story directly names emotions such as crying, fear, relief, desperation, grief, and surprise, rather than mostly implying them through body language or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions must be rendered. Explicit emotion labels are a stylistic decision, not something dictated by the prompt's plot or viewpoint requirements."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it includes several notable temporal shifts: a backward-looking setup about Cass's long career, a jump from the Tuesday call to the next-morning search, a later flashback-like explanation of the weeks Rosie was missing, and an epilogue that leaps ahead to arrests, recovery, and closure. These shifts disrupt straightforward chronology more than a simple linear tale, but not at an extreme level.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require temporal jumps or a non-linear structure. Chronological discontinuity in the story is therefore not directly supplied by the prompt, even if the premise could support it."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

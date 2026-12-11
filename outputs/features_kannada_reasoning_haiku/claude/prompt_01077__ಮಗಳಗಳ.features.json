@@ -1,0 +1,67 @@
+{
+  "story_title": "ಮಗಳುಗಳು",
+  "prompt_id": 1077,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story takes place almost entirely within one family house and its immediate grounds: the kitchen, the upstairs landing, the blue room, the guest room, the veranda, and the garden. The only other spaces are a passing mention of a previous town and the car on the road outside, which are background rather than meaningfully inhabited locales. Its sense of place comes from one domestic setting over a single rainy day."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close third person, focused on Delphine and her family, and never speaks to a reader or audience as 'you' or 'dear reader.' The 'you' forms all occur within dialogue between characters (Delphine to Charlotte, Jeanne to Delphine, Nicolas to Delphine), so nothing breaks the fictional frame to address the reader. The value list gives three options and the format rules say 'yes' or 'no,' so I used the listed value that matches this case."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has only a few explicit external references: a single named allusion to Robin Hood ('ರಾಬಿನ್ ಹುಡ್'), a passing mention of anthropology as an academic field, and the gimlet cocktail. The 'Avrora' name may faintly evoke Sleeping Beauty, but the text does not develop it. These are one or two minor allusions, not a dense allusive texture, and none shapes the passage. The value is therefore 2 rather than 1, since Robin Hood is explicit and does a small amount of characterizing work for Nicholas."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Dialogue runs through nearly every scene: the kitchen confrontation, the veranda conversation, the stair scene with Charlotte, and the closing exchanges. Narration mainly links these exchanges with brief action tags, sensory description (rain, the garden, the light), and short backstory. Because the narration is substantial but not dominant, the text fits 'frequent dialogue with narrative linking' better than the balanced option, and it falls short of the dialogue-dominant option because of the descriptive passages."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main arc is Charlotte's theft and repair of trust, with the broken clock as its central image. Secondary threads exist: Pierce's grief for his late wife, Nicholas's serial divorces and loneliness, and Jean's bond with his granddaughter. These are brief, mostly sketched in one or two exchanges, and do not develop into full interwoven arcs, so they fall short of an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Delphine is the story's moral center. She balances firmness about the theft with empathy for her daughter, and she accepts her father's perspective and thanks him. The narrative closes with the family repairing itself and endorses her approach ('that is actually right'). Her stern moments are brief and not framed as tragic flaws, so the stance is affirmative rather than ambivalent."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in linear present-time, marked by clock-like progression (rain starts at 10:30, a half-hour later, the guests arrive around 1:15, the evening ends with dinner). Disruptions are mild and brief: short backstory asides about the clock's history, the grandmother's camera, Nicolas's marriages, and the Pearce family, plus a few section breaks. None of these displace the main chronology or create sharp cuts, so the rating sits at the low end of the scale rather than the middle."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are mostly shown through actions and small physical cues: Delle sets down her coffee cup, Charlotte stares at her fingers and hugs her mother's shoulder, Gene peels an orange and leans down to his granddaughter's level, and Pierce looks at the garden instead of Delle's face. Some explicit labels appear ('ಸ್ವಲ್ಪ ತಪ್ಪಿತಸ್ಥ', 'ನೋವು, ಮಮತೆ'), and a few embodied metaphors appear ('ಕಟ್ಟಿಗೆ ತರಹ ಇದ್ದಳು'), but these are less frequent than the behavioral cues. The story does not stay consistently ambiguous or suppressed, since its characters' feelings are generally legible from what they do."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

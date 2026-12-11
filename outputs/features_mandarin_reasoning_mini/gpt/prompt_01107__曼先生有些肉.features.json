@@ -1,0 +1,67 @@
+{
+  "story_title": "曼先生有些肉",
+  "prompt_id": 1107,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is framed as an oral tale told to a child, but it never directly addresses the actual reader/audience with second-person address. The 'you' used is within the embedded dialogue to the child listener, not to the external reader."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains repeated direct speech between the child narrator and 雷穆斯叔叔, plus quoted speech within the embedded tale. However, narration and descriptive framing still occupy substantial space, so dialogue is frequent but does not dominate completely."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear external allusions to named texts, myths, history, brands, or widely recognized cultural artifacts. References stay within the story’s own invented folktale world and generic social terms."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a home yard at dusk, a forest edge/woods path where the trick with the meat occurs, and the surrounding tree line/bushes used for hiding. These are a small number of distinct physical locales, not just one, but also not many or spread across regions."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story conveys emotions mostly through actions, gestures, and physical reactions rather than direct labels: e.g., the rabbit is 'hungry,' the fox's body language and the man's panic are shown through movements like swallowing, grabbing, shouting, and scrambling. Only occasional explicit labels appear, but the dominant method is behavioral and action-based."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around one main trickster episode, with only a very small framing dialogue between the uncle and the child. There are no substantial secondary plotlines interwoven with the central action."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully condemns nor fully celebrates the protagonist's actions. Rabbit and Fox are portrayed as clever and resourceful under hunger, but the story also explicitly calls the act theft and leaves the moral question unresolved."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly narrated in a linear frame (evening conversation leading into a past event), but it includes a clear flashback to 'one day' in the past and occasional returns to the present commentary. These shifts are noticeable but not frequent or highly fragmented, so the temporal disruption is moderate rather than strong."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

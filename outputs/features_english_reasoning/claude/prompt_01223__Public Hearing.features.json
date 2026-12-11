@@ -1,0 +1,67 @@
+{
+  "story_title": "Public Hearing",
+  "prompt_id": 1223,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never explicitly addresses 'the reader' or 'audience' with a second-person aside; all address is between characters within the story world."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Much of the story consists of extended quoted exchanges in the hearing and later conversations, but there is still substantial narration, scene-setting, and summary before, between, and after the dialogue. Dialogue is frequent and prominent, yet it does not fully dominate the text."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story begins primarily in the Senate hearing room in Washington and includes nearby spaces like the courtyard, marble corridor, Capitol steps, and Custer's ranch/home in the high desert West. It also meaningfully extends to events and consequences across multiple countries and world capitals, with explicit references to Germany, South Korea, Brazil, the UN, and global dissemination, making the setting clearly broader than one region."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit cultural and historical references—Washington/Senate procedure, Bureau of Land Management, Colorado State, the Holocaust, Soviet terror, Mao, Cambodia, Rwanda, the UN Security Council, and Capitol/White House institutions. These allusions help frame the argument, but the story remains primarily self-contained rather than relying densely on external reference for its effect."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Custer's public revelation and its consequences. Secondary arcs exist but remain limited: the grazing-permit dispute motivating him, and Priya Vasanthan's observer/scientific-validation thread. These support rather than rival the central line."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative gives Custer seriousness, intelligence, and partial vindication, but repeatedly stresses the terrifying, possibly civilization-ending risks of his act. It neither fully celebrates him as heroic nor condemns him as simply flawed or villainous."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly: Olvera is 'irritated,' Pell may feel 'awe' and 'horror,' reporters are 'thrilled and terrified,' Priya feels 'sick,' and Custer explicitly says he is 'frightened' and later 'terrifying' is confirmed. While behavior and bodily cues also appear, direct labeling is the dominant mode."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The main plot begins in a continuous hearing-day present, but the narrative repeatedly jumps to prior periods (six years ago, four years, three years, two years earlier, family history over decades) and then forward to aftermaths in the afternoon, days later, weeks later, months later, ten-year speculation, and closing retrospective framing. These shifts are frequent and meaningful, though still clearly signposted rather than maximally disorienting."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

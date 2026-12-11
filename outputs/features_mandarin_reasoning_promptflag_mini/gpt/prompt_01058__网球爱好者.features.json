@@ -1,0 +1,96 @@
+{
+  "story_title": "网球爱好者",
+  "prompt_id": 1058,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the tennis stadium/sports center where the match and press conference occur, the hotel room where the main conversation happens, and briefly the city street outside viewed from the hotel window. These are more than one locale but not a broad multi-regional span.",
+      "prompt_driven": true,
+      "prompt_basis": "探讨他们在比赛后的酒店房间里如何唇枪舌剑，他会评点她的表现和未来的雄心，而她则努力在球场上证明自己的价值。",
+      "prompt_reasoning": "The prompt explicitly requires the story to center on post-match hotel-room sparring and also mentions the match itself and the coach becoming a point of contention, so a small cluster of locations is directly encouraged. It does not specify a broad travel pattern, but it does supply the main places that would naturally produce this two-to-four-locale scope."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains virtually no explicit references to external texts, myths, history, brands, or cultural artifacts. Its imagery and allusions are generated internally from tennis and interpersonal dynamics, so the allusive density is minimal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a relationship-focused sports story and contains no requirement for myths, history, brands, or literary/cultural references. Low allusion density is therefore not a direct consequence of the prompt, but rather a stylistic choice by the writer."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and no character speaks directly to the reader or audience as 'you'; all 'you' references are within dialogue between characters.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the story type and subject matter but says nothing about addressing the reader directly. Whether the narration breaks the fourth wall is a separate stylistic decision not prompted here."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story alternates substantially between narrated description and extended quoted exchanges. Dialogue is frequent and important, but narrative exposition and interior commentary remain equally prominent, so it is neither dialogue-dominant nor mostly narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly invites a back-and-forth between the two characters in the hotel room and mentions her coach as a point of dispute, so frequent dialogue is expected. However, it does not require any specific dialogue-to-narration ratio, so the balanced mix is a writerly choice rather than a direct prompt requirement."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story conveys emotion mostly through actions, dialogue, and physical behavior (pauses, smiles, silence, gestures, tone) rather than explicitly naming feelings. Even when emotions are present, they are inferred from conduct and interaction patterns more than direct labels.",
+      "prompt_driven": true,
+      "prompt_basis": "讲述一位冉冉升起的网球选手如何周旋于她与年长伴侣——网球爱好者——之间复杂而常带戏谑意味的关系。探讨他们在比赛后的酒店房间里如何唇枪舌剑，他会评点她的表现和未来的雄心，而她则努力在球场上证明自己的价值。叙事应深入描绘微妙的权力动态，以及定义他们关系的那种独特的“喜爱”与挑战的交织，尤其是在她的教练阿列克谢成为争执焦点时。",
+      "prompt_reasoning": "The prompt emphasizes '唇枪舌剑', '复杂而常带戏谑意味的关系', and subtle power dynamics, all of which naturally encourage emotion to be shown through behavior, tone, and action rather than explicit labels. This mode is closely tied to the prompt's requested interaction style."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single-character-centered sports and relationship arc, with only a couple of secondary threads: her coaching dynamic with 阿列克谢 and the tension with 程砚. These interweave with the main plot but do not form multiple independent subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "以及定义他们关系的那种独特的“喜爱”与挑战的交织，尤其是在她的教练阿列克谢成为争执焦点时。",
+      "prompt_reasoning": "The prompt clearly establishes the main relationship arc and a secondary source of conflict involving the coach 阿列克谢. That makes one or two interwoven minor subplots a direct outgrowth of the prompt, even if their exact shape is left to the writer."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Lin澈 with sympathy and admiration, but also shows her flaws, uncertainty, and dependence on others' judgment. The ending is not purely celebratory or condemnatory; it presents her as admirable yet still conflicted and evolving, with the moral stance remaining mixed rather than fully heroic or tragic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a complex, teasing relationship and subtle power dynamics, which suggests moral or emotional ambiguity rather than a purely heroic or condemnatory stance. Still, the exact evaluative stance toward the protagonist is not explicitly dictated, so the mixed moral treatment is a creative choice enabled by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is mostly linear within one night after the match, but it repeatedly shifts back to prior events (how they met two years earlier, last winter with the coach, earlier training habits) and forward to the next day’s semi-final. These temporal moves are noticeable and sometimes interrupt the immediate present, though they are not constant or highly fragmented enough to warrant the maximum score.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt demands a short story about a rising tennis player and specifically situates part of it after a match in a hotel room, but it does not require flashbacks or temporal jumps. The discontinuous chronology is therefore not directly supplied by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

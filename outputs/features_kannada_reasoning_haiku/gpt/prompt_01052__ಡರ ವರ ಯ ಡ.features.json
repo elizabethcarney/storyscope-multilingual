@@ -1,0 +1,67 @@
+{
+  "story_title": "ಡ್ರೇ ವಾರಾ ಯೋ ಡೀ",
+  "prompt_id": 1052,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct quoted speech appears only in a few episodes: the old man's line about Daud Shah, the police officer's exchange, the middleman's question, and the final confrontation with Daud Shah. Most of the text is first-person reflection, memory, and description of places and events. Dialogue is therefore present but rare, not frequent (option 4) or balanced (option 3), and it is more than the almost-none of option 1."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales (the home village near the frontier, Peshawar, Khyber and Jamrud, Kohat, Rawalpindi, Lahore, Ambala, Attock, Dera Ismail Khan, and the border valleys), but nearly all sit within one broad northwest South Asian region. The crossing of the 'border' into British India is significant, yet it does not take the narrative to distant countries or other worlds, so 'multi-regional' overstates the scope."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story is densely anchored in real places and historical institutions: the Khyber Pass, Peshawar, Kissa Khwani Bazaar, Jamrud, Landi Kotal, Kohat, Attock, the Indus, Anarkali Bazaar in Lahore, Ambala, Dera Ismail Khan, Rawalpindi, the Company government, British law, and the railway. These references shape the setting and the moral argument, since the clash between tribal honour-justice and British legal procedure is central to the story. It falls short of a 5 because it has few explicit allusions to myths, literary texts, or brands, and most references are geographic and institutional rather than the layered intertextual density that a 5 would require."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses an audience in the second person: 'ನೀವು ಬ್ರಿಟಿಷರ ಕಾಗದದ ಕಾನೂನು ಓದುವವರಾದರೆ ಇಂಥ ಪ್ರಶ್ನೆಗಳು ಸುಲಭ' ('If you are one who reads the British paper law, such questions are easy'). This explicitly positions a reader outside the story. The story also refers to listeners ('ನನ್ನ ಕಥೆಯನ್ನು ಕೇಳುವವರು'), but the 'ನೀವು' address is the clearest case. The alternative, 'no direct address', does not fit because the narration turns to the reader at least once."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single linear line of pursuit: the narrator hunts Daud Shah from the wife's murder through Peshawar, Rawalpindi, Ambala and Dera Ismail Khan to the final confrontation. The side episodes (the police darogha, the drunken Sikh merchant, the bazaar informants) serve the central revenge arc and do not develop into independent secondary arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrator is the protagonist, and the narrative does not affirm his honour-driven revenge as heroic. He kills his wife, admits the act was driven by rage and inherited pride, and recognises that his hatred has hollowed him out. The closing reflections call tribal justice 'blind' and say he has killed part of his own soul. The narrative judges his obsessive wrath as the flaw that destroys him, though it stops short of a full condemnation, which keeps it from being purely subversive."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are mostly conveyed through bodily sensations and figurative language rather than labels. Examples include the heart tightening ('ನನ್ನ ಹೃದಯ ಒಮ್ಮೆಲೆ ಬಿಗಿದುಕೊಂಡಿತು'), a 'hot wind' rising inside him after five years, a 'crack' opening within him, a strange weariness 'like fifty years', and resentment described as a coal or a well that deepens with water. Explicit labels such as 'ಕೋಪದಿಂದ' (in anger) appear occasionally, but they are far less frequent than these embodied and metaphorical renderings. Behavioral cues are also present but usually accompany the bodily imagery, and the emotions are not consistently suppressed or ambiguous."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story has a retrospective frame: the narrator speaks from years later, and the opening and closing sections are reflective. The core plot then moves mostly in chronological order (marriage, the wife's killing, months of pursuit, Rawalpindi, Ambala, Dera Ismail Khan, the final confrontation). It also makes periodic leaps ('after the fifth year', 'many years have passed') and brief flashback recollections of the wife's face and the night of the killing. These jumps are noticeable but not frequent or abrupt enough to fragment the chronology, so a moderate rating fits better than 1, 2, 4, or 5."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

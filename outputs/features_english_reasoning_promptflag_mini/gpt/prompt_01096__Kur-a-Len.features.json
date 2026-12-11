@@ -1,0 +1,96 @@
+{
+  "story_title": "Kur-a-Len",
+  "prompt_id": 1096,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration speaks in a first-person voice and comments to the implied reader, but it does not directly address the reader or audience as 'you' in a way that constitutes direct address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story \"from the perspective of Gorel of Goliris,\" which makes first-person narration likely, but it does not require or imply direct address to the reader. Nothing in the prompt asks for breaking the fourth wall or speaking to an audience."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial narration and description, but direct dialogue appears regularly and often drives key scenes (interrogations, revelations, confrontation), making dialogue frequent without fully dominating.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story centered on investigation, political intrigue, and Gorel contending with others, which makes dialogue plausible, but it does not specify how much dialogue versus narration the story should contain. The 24,000-word length also does not determine this proportion."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit external references—gods, saints, necropolises, Seraph Gadashtill, and historical-sounding wars—but they are largely invented within the storyworld rather than relying on many clearly identifiable real-world allusions. Allusive texture is present, yet not dense enough to dominate the prose.",
+      "prompt_driven": true,
+      "prompt_basis": "Gorel of Goliris, a hardened exile and gunslinger recently appointed \"sheriff\" of Kur-a-len, the sprawling Garden of Statues. Gorel investigates a murder within this vast necropolis, uncovering a complex, ancient conflict between Seraph Gadashtill, the reanimating necromancer-king, a nameless god trapped as a \"gods' dust\" factory, and a mysterious princess.",
+      "prompt_reasoning": "The prompt explicitly supplies an invented mythic and historical setting with named entities like \"Kur-a-len,\" \"the Garden of Statues,\" \"Seraph Gadashtill,\" \"a nameless god,\" and \"a mysterious princess.\" This strongly encourages allusive, lore-heavy language, so the story's allusive texture follows from the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on several distinct places within the same city and its immediate surrounds: the sheriff’s office/Hall of Thresholds, House Talorem’s annex and conservatory, the lower vault market/streets, and the House of Broken Sleep. These are multiple locales, but all remain within Kur-a-len and its necropolis quarter rather than expanding to many regions or worlds.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names one main setting, \"Kur-a-len, the sprawling Garden of Statues,\" and implies a necropolis-centered investigation there. It does not specify how many distinct locales the story should inhabit, nor does it require multiple specific sites within the city."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters' emotions are shown mainly through actions, posture, dialogue, and physical reactions (e.g., laughter, hesitation, trembling, silence), rather than explicit labels or sustained metaphors.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt says Gorel is a \"hardened exile and gunslinger\" and that he \"must also contend with his own growing addiction to the potent dust,\" which supports indirect, behavioral or physical presentation of emotion. However, the prompt does not prescribe the exact mode by which emotions must be conveyed."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narration includes multiple notable temporal jumps and references to prior periods (exile history, earlier dreams, past encounters, old wars, and centuries-old backstory), but the core scene still mostly proceeds linearly from the murder investigation to the meeting at the hospice. The time shifts are disruptive and recurring, though not so constant as to make chronology completely fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly involves an \"ancient conflict\" and a necropolis history, which invites past events and backstory, but it does not require frequent chronological jumps or a disrupted timeline. That temporal structure is a storytelling choice beyond the prompt's direct demands."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The excerpt centers on one main investigative arc—Gorel probing Belis Talorem's murder and the hidden system behind gods' dust. There are a couple of secondary threads (the princess's identity and Gorel's addiction), but they function as supporting elements rather than fully interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Gorel investigates a murder within this vast necropolis, uncovering a complex, ancient conflict between Seraph Gadashtill, the reanimating necromancer-king, a nameless god trapped as a \"gods' dust\" factory, and a mysterious princess. As Gorel navigates this world of restless dead and political intrigue, he must also contend with his own growing addiction to the potent dust.",
+      "prompt_reasoning": "The prompt requires a murder investigation plus additional elements like the ancient conflict, the nameless god, the princess, and Gorel's addiction. Those elements naturally support at least a main plot with secondary threads, so the presence of one or two minor subplots is largely prompt-driven."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative presents Gorel as flawed, addicted, and compromised, but still capable of action, insight, and reluctant duty. The story does not fully celebrate him as heroic nor condemn him as tragic or antiheroic; it treats him as morally mixed.",
+      "prompt_driven": true,
+      "prompt_basis": "a hardened exile and gunslinger recently appointed \"sheriff\" of Kur-a-len\n\nAs Gorel navigates this world of restless dead and political intrigue, he must also contend with his own growing addiction to the potent dust.",
+      "prompt_reasoning": "The prompt explicitly characterizes Gorel as a \"hardened exile and gunslinger\" who is \"contend[ing] with his own growing addiction,\" which strongly points toward a morally mixed or compromised protagonist rather than a straightforward hero. The narrative stance, however, still depends on how the writer handles him, so the prompt only partially drives this value."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

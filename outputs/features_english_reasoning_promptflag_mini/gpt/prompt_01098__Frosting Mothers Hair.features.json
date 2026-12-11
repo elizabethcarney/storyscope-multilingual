@@ -1,0 +1,96 @@
+{
+  "story_title": "Frosting Mother's Hair",
+  "prompt_id": 1098,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person throughout and no character speaks directly to the reader/audience as 'you'.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story about Tom, his parents, the hair-frosting insistence, and the Barry Wick phone call, but it does not specify any direct address to the reader. So a no-direct-address narration is a writerly choice rather than something imposed by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many quoted exchanges, especially in the kitchen, over the phone, and at the salon, but it still includes substantial narration, memory, and description between dialogue sections. Dialogue is frequent, though not dominant over the whole text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story with several specific interactional elements (Tom visiting his parents, his mother insisting on hair frosting, and a bizarre phone call from Barry Wick). That setup naturally encourages a lot of dialogue, but it does not require any particular dialogue-to-narration balance, so the assigned proportion is not directly prompt-mandated."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes a few clear external references, but they are limited and not structurally dominant: the 1964 World’s Fair, Methodist church culture, New York/Tribeca, and brand-related corporate language. These allusions enrich the setting and satire, but the prose relies more on original scene-building and character detail than on dense external reference.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names character and situation only; it does not require allusions to the 1964 World’s Fair, Methodist culture, New York/Tribeca, or brand language. Those references are added by the writer and are not direct consequences of the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is mostly linear, but it includes several clear temporal jumps and shifts: references to past years in New York, memories of childhood and Ellen’s death, and a move from the arrival in Briar Glen to events over the following days. These disruptions are noticeable, though not constant or highly fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the return home and the phone call event, but it does not require flashbacks, retrospective references, or any particular amount of temporal jumping. The story's chronological discontinuity is therefore not directly dictated by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single domestic-psychological arc about Tom's return home, with only a couple of secondary threads: the comedic Barry-in-the-bottle crisis and the evolving revelation of Tom's relationship with Sam.",
+      "prompt_driven": true,
+      "prompt_basis": "entangled in his mother's insistence on having her hair frosted and receiving a bizarre phone call from Barry Wick, which forces him to grapple with the widening chasm between his public persona, his odd personal life with Sam, and the peculiar domesticity he has re-entered",
+      "prompt_reasoning": "The prompt explicitly includes the main domestic situation plus a bizarre phone call from Barry Wick and Tom's relationship with Sam, which makes a couple of secondary arcs likely. So the presence of one or two minor subplots is a direct result of the prompt's required events and character setup."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately affirms Tom rather than condemns him. He is portrayed as flawed and over-managed, but the story resolves with acceptance, honesty, and emotional reconciliation, presenting his growth sympathetically and positively.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames Tom sympathetically as a semi-retired executive returning home and struggling with family and identity, but it does not require the narrative to affirm him morally or to end in reconciliation. The affirmative stance is a choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully moves among a small set of distinct places: Briar Glen and the Wellingham house (especially the kitchen/front room/old bedroom/backyard), the salon Satin Shears, and briefly Hoboken via Barry’s museum location. These are more than one locale but not many or multi-regional.",
+      "prompt_driven": true,
+      "prompt_basis": "returns to his childhood home after a long absence to visit his parents, Mrs. Wellingham and Mr. Wellingham Sr., only to find himself entangled in his mother's insistence on having her hair frosted and receiving a bizarre phone call from Barry Wick",
+      "prompt_reasoning": "The prompt directly supplies multiple locales: Tom returns to his childhood home to visit his parents, and the story must also include the Barry Wick phone call and the domestic setting around his parents' house. This strongly supports a story moving among a small handful of places, even though the exact count of locales is still a storytelling choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story repeatedly names emotions directly—e.g., Tom feels 'dread,' 'relieved,' 'embarrass[ed],' 'annoyed,' and 'improbable'—and characters openly state their feelings in dialogue rather than relying mainly on only bodily cues or ambiguous behavior.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies Tom's emotional and social predicament, but it does not require that emotions be named directly rather than shown through action, sensation, or metaphor. The use of explicit emotion labels is therefore not directly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

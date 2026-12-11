@@ -1,0 +1,67 @@
+{
+  "story_title": "Muir on Shasta",
+  "prompt_id": 1109,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears in clusters across Parts One through Four, Six, Eight, and Ten, but it makes up a small share of the whole. Long stretches (Part Five, Part Seven, Part Nine, the Epilogue) contain almost no quoted speech, and the text is dominated by interior reflection, description, and summary. This is more than the near-absence of option 1, since exchanges are substantive and recurring, but far short of the balanced mix in option 3."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in third person throughout and never turns to a 'you' who is the reader. The second-person uses appear only in character dialogue addressed to Muir or Bixby (e.g., 'You'll find the fumaroles...') and in Bixby's paper, which is an in-world document addressed to geologists and not to the reader. The closing lines ('Both facts are extraordinary. Both facts are true.') are impersonal and do not address the reader as such. The value list gives 'no direct address' as the option, so I used it here, even though the instruction's binary format calls for 'yes' or 'no'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around a single event (the ascent, storm, and fumarole), so it has no multiple interwoven arcs. It does have one clear secondary arc, Bixby's shift from detached measurement to awe, along with the epilogue on his paper and the brief reflection on loggers and reformers in Part Nine. These are substantive but minor relative to the main line, so they fit 'one or two minor subplots' better than 'multiple interwoven' or 'none.'"
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently frames Muir with reverence: his risk-taking is 'precise' rather than reckless, his visions are presented as profound insight, and he ends as a prophetic advocate who will 'use the gift' and change how civilization understands nature. The epilogue's mild note of concern targets Bixby's methodology, not Muir. Nothing in the text critiques Muir's flaws or subverts his heroism, so the stance is admiring rather than critical, tragic, ambivalent, or antiheroic."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: real historical figures (John Muir, Jeanne Carr, the California Academy of Sciences), James Hutton's 'no vestige of a beginning' quotation and Siccar Point, Muir's real 1872 Yosemite earthquake and sequoias, and geological periods such as the Cambrian and Carboniferous. These are spread across the text rather than forming a dense allusive fabric. Its dominant mode is lyrical and philosophical rather than allusive, so the references support the historical frame without dominating the passage. That fits 'several allusions but not dominant' better than 'frequent allusions that shape the passage' (4) or 'very dense' (5)."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly all of the narrative takes place on one physical site, the summit fumarole of Mount Shasta, where the men shelter from the blizzard for hours. The Sisson Hotel and the ascent are brief openings on the same mountain. Other places (Yosemite, San Francisco, Sacramento, Washington, the Sierra) appear only as memories or thoughts, not as places the characters inhabit. The story's wider reach is temporal (deep time) rather than spatial."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main action (ascent, storm, fumarole, descent) moves in clear chronological order, which keeps the scale from going higher. Disruption comes from frequent prolepses (\"Muir would later describe,\" \"Bixby would later remember,\" \"he would spend years trying to describe\") and from the epilogue, which jumps months ahead to letters, a published paper, and a present-tense coda about the still-breathing fumarole. The deep-time sections are sharp leaps in scope, but they are experiential dissolutions rather than narrative cuts, so the overall disruption is moderate rather than pervasive."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often rendered through bodily sensation and figurative language rather than labels or action alone. Muir's awe and gratitude arrive as heat 'moving through his palms, up his wrists,' and his tears come with no named emotion. Bixby's vertigo is a 'physical sensation,' and the blizzard's cold is 'a presence, an entity with intentions.' The story does name some feelings ('happiness,' 'fierce affection,' 'determination'), but these are secondary to the sensory and metaphoric rendering. Emotions are rarely suppressed or ambiguous, and behavior alone does not carry them."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

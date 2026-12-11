@@ -1,0 +1,96 @@
+{
+  "story_title": "Charles Emile Jacque Poultry Among Trees",
+  "prompt_id": 1800,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience with second-person forms; it remains a first-person reflective account aimed inward, not outward.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires a first-person short story, but it does not ask the narrator to speak directly to the reader or audience. So the absence of fourth-wall breaking is a writerly choice rather than something explicitly supplied by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the yard/drive outside the house, the washhouse by the sink, and the remembered childhood setting in Eglish at the back step of the house. These are more than one locale but not many enough to count as a broad regional or international range.",
+      "prompt_driven": true,
+      "prompt_basis": "the narrator, tending to a \"slash-throat\" hen injured by the pointer Sherlock, reflects on a childhood memory of their father in Eglish expertly sewing up a chicken",
+      "prompt_reasoning": "True. The prompt explicitly supplies the present setting around the injured hen and the remembered childhood scene in Eglish, which naturally leads to a small number of distinct locales rather than a broad geographic spread."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated in reflective prose, with only a small amount of direct quoted speech such as brief commands and reassurance to the hen. Dialogue appears occasionally, but narration and description clearly dominate.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt does not specify how much direct dialogue the story must contain; it only asks for reflective narration and certain thematic elements. The low amount of quoted speech is therefore not directly dictated by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is structurally centered on one main incident—the injured hen and the narrator’s care for her—with a single secondary arc: the recollected childhood memory of the father sewing up a hen, which deepens the main action thematically. There are no multiple independent plotlines.",
+      "prompt_driven": true,
+      "prompt_basis": "tending to a \"slash-throat\" hen injured by the pointer Sherlock, reflects on a childhood memory of their father in Eglish expertly sewing up a chicken",
+      "prompt_reasoning": "True. The prompt mandates one main present-tense incident and one reflective childhood memory, which supports a main arc plus a minor secondary arc, rather than multiple independent subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately presents the protagonist in a positive light: he moves from vanity and self-conscious literary grandeur toward practical compassion, competence, and humility. The ending validates his growth and his caring action rather than critiquing him as tragic, flawed, or antiheroic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a shift in identity and unexpected dignity in care work, but it does not explicitly require the narrator to be framed as morally affirmative or heroic. That evaluative stance is an interpretive choice in the story's execution."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage is built around multiple explicit allusions and elevated references: Sherlock, Ovid, Jhangiri Mahal, emperor imagery, and recurring literary/historical language. These references meaningfully shape the style, though they do not overwhelm the narrative into a dense allusive collage.",
+      "prompt_driven": true,
+      "prompt_basis": "once fancied themselves an Ovid building a Jhangiri Mahal coop, now confronts a demanding practical reality that blurs the line between man and rooster. Explore the shift in the narrator's identity as they navigate the meticulous care of the hen with mash and mush-talk, finding unexpected dignity and connection in the workaday art of nurturing life amidst grand literary and historical allusions.",
+      "prompt_reasoning": "True. The prompt explicitly asks for grand literary and historical allusions and names specific references like Ovid and Jhangiri Mahal, so a high density of allusive texture is directly prompted."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative moves back and forth between the present-day chicken injury and an extended childhood memory of the father in Eglish. These shifts are fairly frequent and clearly interrupt linear chronology, though the story still has a dominant present frame rather than highly fragmented jumps.",
+      "prompt_driven": true,
+      "prompt_basis": "reflects on a childhood memory of their father in Eglish expertly sewing up a chicken",
+      "prompt_reasoning": "True. The prompt explicitly requires a present action plus a childhood memory, so some chronological back-and-forth is directly built into the story's structure."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion through physical sensation and figurative language—e.g., the hen's heart 'knocking through feather and bone,' the narrator's hands, shuddering, and vivid metaphors like 'a flock lifting'—rather than by straightforward emotional labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for reflection, dignity, and careful nurturing, but it does not specify that emotion must be conveyed through embodied sensations and metaphors rather than explicit labels or another method. That mode is a stylistic choice by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

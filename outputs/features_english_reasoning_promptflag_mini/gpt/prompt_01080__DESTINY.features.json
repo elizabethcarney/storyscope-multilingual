@@ -1,0 +1,96 @@
+{
+  "story_title": "DESTINY",
+  "prompt_id": 1080,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and occasionally apostrophizes absent people or speaks conversationally within dialogue, but it does not directly address the reader or audience as 'you'.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story in first person by \"the narrator,\" but it does not ask her to address the reader or audience directly. So the absence of fourth-wall breaking is a writerly choice, not something dictated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is overwhelmingly centered on Gran’s house and, more specifically, the garden/playhouse/shuttle area there. Other places like the doctor’s office, Hearthside, and a few brief phone-call settings appear, but they are secondary and do not constitute sustained distinct locales over the course of the narrative.",
+      "prompt_driven": true,
+      "prompt_basis": "the narrator, who must decide how to address her Gran's conviction that a modified playhouse, once her grandfather's shuttle, can transport them to another dimension where her deceased husband awaits",
+      "prompt_reasoning": "The prompt strongly centers the story on one main domestic setting: Gran's modified playhouse/shuttle and the home around it. That setup makes a single-primary-location story likely, even though a few other places could appear."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated prose with extensive reflective description and interior monologue. Direct quoted dialogue appears regularly, but it is broken up by long narrative passages rather than forming a dialogue-heavy scene structure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt specifies how much dialogue versus narration to use. It only requires a short story from the narrator's perspective, so the low-dialogue balance is not directly imposed by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit external-reference-like elements (e.g., medical terminology, Hearthside branding, cultural phrases like 'Holograms,' 'bus shelters,' 'Bara Brith,' and some allusive echoes of portals/crossings), but these do not dominate the prose. The texture is more driven by original metaphor and domestic realism than by dense outside allusions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes a few concrete elements that may invite light allusion or SF/care-facility imagery, but it does not require any specific external references, myths, brands, or cultural artifacts. Any moderate allusive density is therefore a stylistic choice beyond the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Gran’s decline and the narrator’s decision about her care. There is also a secondary arc about the narrator’s marriage to Don and his immersion in digital worlds, but it remains supportive of the central conflict rather than becoming a fully separate subplot web.",
+      "prompt_driven": true,
+      "prompt_basis": "the narrator grapples with the doctor's warnings about Gran's mental state and her husband Don's increasing immersion in virtual reality",
+      "prompt_reasoning": "The prompt clearly contains a main conflict and one major secondary strand: Gran's conviction about the playhouse/shuttle and the narrator's concern about Don's increasing immersion in virtual reality. That naturally supports one or two minor subplots rather than an ensemble web."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist, Clara, sympathetically but not as purely heroic. She makes difficult, morally complicated choices about Gran’s care, resists easy institutional solutions, and is shaped by grief and self-doubt. The ending affirms her humanity and compassion while acknowledging ambiguity rather than delivering a fully triumphant or sharply critical verdict.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt establishes a morally difficult caregiving decision and emotional conflict, but not the final ethical framing of the protagonist. An ambivalent or mixed stance comes from how the story is written, not from an explicit prompt instruction."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative moves frequently between present scenes, past memories, and later outcomes, with several explicit flashbacks and a substantial time leap to Gran’s death and the aftermath. These shifts are clear and recurring, but the story still maintains a mostly coherent chronology rather than constant fragmentation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for flashbacks, time jumps, or a non-linear structure. A chronology with significant discontinuity is a storytelling choice rather than a direct consequence of the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story regularly names emotions directly and plainly—e.g., 'anger,' 'tenderness,' 'relief,' 'grief,' 'guilt,' 'fear,' and 'sadly'—rather than relying mainly on bodily sensation, action-only cues, or sustained ambiguity.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for the narrator's grappling with multiple emotionally charged situations, but it does not specify that emotions must be named explicitly rather than shown through sensation or action. That mode of expression is not directly prompt-determined."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

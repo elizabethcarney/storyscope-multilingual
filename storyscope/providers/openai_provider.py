@@ -11,6 +11,10 @@ from storyscope.providers.base import LLMProvider
 logger = logging.getLogger(__name__)
 
 
+class IncompleteResponse(Exception):
+    """The model stopped before finishing (token limit, content filter, upstream error)."""
+
+
 class OpenAIProvider(LLMProvider):
     """Provider using the OpenAI API (GPT models)."""
 
@@ -20,7 +24,10 @@ class OpenAIProvider(LLMProvider):
 
         if not api_key:
             raise ValueError("OPENAI_API_KEY not set. Export it or set it in config/models.yaml.")
-        self.client = OpenAI(api_key=api_key)
+        # base_url lets this provider talk to any OpenAI-compatible server (e.g. vLLM on Modal)
+        # Optional per-call timeout in seconds (config key `timeout`); the SDK default is 600 s
+        extra = {"timeout": float(kwargs["timeout"])} if kwargs.get("timeout") else {}
+        self.client = OpenAI(api_key=api_key, base_url=kwargs.get("base_url") or None, **extra)
         self.reasoning_effort = kwargs.get("reasoning_effort")
 
     def generate(self, prompt: str, system: str = "", retries: int = 3, **kwargs) -> str:
@@ -47,10 +54,12 @@ class OpenAIProvider(LLMProvider):
                     # Stream chunks to disk as they arrive (restarts the file on retry)
                     call_kwargs["stream"] = True
                     parts = []
+                    finish = None
                     with open(stream_file, "w", encoding="utf-8") as f:
                         for chunk in self.client.chat.completions.create(**call_kwargs):
                             if not chunk.choices:
                                 continue
+                            finish = chunk.choices[0].finish_reason or finish
                             delta = chunk.choices[0].delta.content
                             if delta:
                                 parts.append(delta)
@@ -60,10 +69,16 @@ class OpenAIProvider(LLMProvider):
                 else:
                     response = self.client.chat.completions.create(**call_kwargs)
                     text = response.choices[0].message.content
+                    finish = response.choices[0].finish_reason
+                # A cut-off story must not be saved as a finished one
+                if finish != "stop":
+                    raise IncompleteResponse(f"Response stopped early: finish_reason={finish}")
                 if not text or not text.strip():
                     raise ValueError("Empty response from OpenAI")
                 return text.strip()
 
+            except IncompleteResponse:
+                raise  # retrying would likely hit the same limit (and uses up request quota)
             except Exception as e:
                 last_error = e
                 err_str = str(e)

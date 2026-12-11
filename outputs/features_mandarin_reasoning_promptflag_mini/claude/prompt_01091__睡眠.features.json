@@ -1,0 +1,96 @@
+{
+  "story_title": "睡眠",
+  "prompt_id": 1091,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear external allusions to texts, myths, history, brands, or specific cultural artifacts beyond ordinary references to time, place, and domestic life. Its imagery is original and internally generated rather than allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for any external references, allusions, or culturally specific artifacts; it only specifies a domestic, eerie story about Louis and his wife in an old house. So a low allusion density is not directly caused by the prompt, even if it is a natural fit."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story alternates between extended narration and several short blocks of quoted speech. Dialogue is present throughout, but the narrative interiority and description clearly occupy roughly equal weight overall rather than dialogue dominating.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives a narrative situation and emotional tone, but it does not specify how much dialogue the story should contain. A balanced mix is a writerly choice rather than something directly required by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and never addresses the reader or audience directly; all speech is between characters, not to an external listener.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt never asks the narrator or characters to speak to the reader, so the absence of fourth-wall breaking is not something explicitly supplied by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of places: the old house (bedroom, hallway, kitchen, laundry room, garage as parts of one primary locale) and the remembered 1987 Siberian railway freight car. These are distinct physical settings, but they do not expand into many regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "路易总是在半夜被妻子叫醒，因为她听见楼下有幻影般的声响。路易害怕离开电热毯的温暖，害怕把自己沉入冰冷的屋子里；他宁愿继续漂浮在支离破碎的梦境和关于过去与严寒艰苦搏斗的鲜明记忆之间。请描写他深沉的疲惫与沉默的认命：他一遍又一遍地重复着查看空荡房间的仪式，用手电筒照亮寂静，然后回到妻子身边，而在这栋年久失修的老房子静止的空气里，她对现实的把握似乎正变得越来越脆弱。",
+      "prompt_reasoning": "The prompt clearly centers the story in one main setting: the old house at night, with the downstairs area and bedroom implied. It does not require multiple locales, so a limited location scope follows from the prompt's domestic setup."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by one main arc: Louie's repeated nighttime investigations and his relationship with Margaret's fear. There are only minor secondary threads, such as his memories of the old winter journey and Margaret's possible cognitive decline.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt describes one central pattern of action: repeated nighttime checks of the house and the wife's fragile grip on reality. It does not call for subplots, so any minor secondary arc is not directly specified."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative presents Louie sympathetically as devoted and patient, but it does not frame him as a straightforward hero. Instead, it emphasizes endurance, resignation, ambiguity about the mysterious noises, and the emotionally mixed reality of aging and care.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly asks for Louis's deep fatigue and silent resignation, but it does not state an evaluative moral stance toward him. An ambivalent or morally mixed treatment is a consequence of the writer's interpretation rather than a direct prompt instruction."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps between the present-night scene, a past winter on the Trans-Siberian Railway, the house's earlier history, and projected tomorrow plans. These shifts are sharp and frequent, clearly disrupting linear chronological flow.",
+      "prompt_driven": true,
+      "prompt_basis": "他宁愿继续漂浮在支离破碎的梦境和关于过去与严寒艰苦搏斗的鲜明记忆之间",
+      "prompt_reasoning": "The prompt clearly instructs the story to move between present nighttime checks, memories of the past, and the tension between dream and memory. That invites frequent time shifts, though the exact sharpness and complexity of the chronology are not explicitly dictated."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotions through bodily sensations and figurative language—cold entering the feet, touch as a stone in water, warmth as an embrace, and drifting/floating states—rather than explicit labels like 'afraid' or 'sad'.",
+      "prompt_driven": true,
+      "prompt_basis": "路易害怕离开电热毯的温暖，害怕把自己沉入冰冷的屋子里；他宁愿继续漂浮在支离破碎的梦境和关于过去与严寒艰苦搏斗的鲜明记忆之间。请描写他深沉的疲惫与沉默的认命",
+      "prompt_reasoning": "The prompt strongly specifies embodied emotional states: fear of leaving the electric blanket's warmth, sinking into the cold house, drifting between dreams and vivid memories, deep fatigue, and silent resignation. That directly encourages emotion to be conveyed through sensations and metaphor."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "FOG",
+  "prompt_id": 1071,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes a few clear external references—most notably San Francisco, Chile, the Norwegian archipelago, and the Venerian/science-fiction resonance—but it is not densely allusive. These references support atmosphere and worldbuilding rather than dominating the prose or relying on a web of external texts, myths, brands, or historical artifacts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does require a specific science-fiction setup with an alien presence, a city, and 'the Venerian plan for Earth,' which can naturally lead to some setting-specific references. But it does not specify any particular real-world places, historical references, or external cultural artifacts. So the particular level of allusion density is not directly determined by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated in exposition and interior description, with direct dialogue used regularly but not dominating. Conversations drive key revelations, yet quoted speech remains clearly secondary to narrative explanation and Belfast's internal perspective.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story with atmosphere and internal conflict, but it does not specify dialogue quantity or whether the story should be narration-heavy. The quoted-speech proportion is therefore a stylistic choice beyond the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story centers on one main arc—Belfast investigating and confronting the fog—and only one clear secondary arc, his hidden past in Norway and the Old Man's use of him. There are no multiple interwoven subplot lines or ensemble strands.",
+      "prompt_driven": true,
+      "prompt_basis": "Agent Curt Belfast is dispatched to a city plagued by a mysterious fog causing mass suicides, unaware he is being manipulated by his superior, the Old Man, into a desperate and personal confrontation with an alien presence. Explore the unsettling nature of the fog, the alien's subtle thought control, and Curt's struggle with his own loyalties as he uncovers the terrifying truth about the Venerian plan for Earth and his unwilling role in humanity's last, grim stand.",
+      "prompt_reasoning": "The prompt outlines one main investigation and confrontation arc, plus a personal manipulation thread involving the Old Man. That supports at most one or two minor secondary arcs, so this value follows directly from the plot elements the prompt supplies."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Curt Belfast as competent and ultimately brave, but also as an instrument shaped and manipulated by others, with no fully triumphant or purely heroic framing. His choice is morally admirable, yet the ending emphasizes compromise, secrecy, and ongoing ambiguity rather than a clean heroic resolution.",
+      "prompt_driven": true,
+      "prompt_basis": "Agent Curt Belfast is dispatched to a city plagued by a mysterious fog causing mass suicides, unaware he is being manipulated by his superior, the Old Man, into a desperate and personal confrontation with an alien presence. Explore the unsettling nature of the fog, the alien's subtle thought control, and Curt's struggle with his own loyalties as he uncovers the terrifying truth about the Venerian plan for Earth and his unwilling role in humanity's last, grim stand.",
+      "prompt_reasoning": "The prompt requires Curt to be manipulated, to struggle with loyalties, and to have an unwilling role in humanity's last stand. That setup strongly encourages a morally mixed or ambivalent presentation rather than a cleanly heroic one."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience with 'you' in a conversational way. Any second-person pronouns occur inside quoted dialogue or character thought, not as narrator-to-reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt says nothing about directly addressing the reader or breaking the fourth wall. That feature depends on the writer's stylistic choice, not on the requested story elements."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story directly names emotions and states like fear, guilt, sorrow, calm, and anxiety, often stating them plainly rather than only implying them through action or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly asks to 'Explore' Curt's struggle with loyalties and the unsettling nature of the fog, but it does not specify how emotions must be conveyed. Whether the story uses explicit emotion labels versus metaphor or behavior is a matter of execution, not prompt requirement."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across time with sharp shifts: it moves from the present briefing to an earlier arrival, then to background history in Norway fourteen years earlier, then to a six-day outbreak timeline, and finally to an epilogue in the weeks that followed. These are frequent and structurally important temporal moves rather than minor flashbacks.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require any particular chronology or flashback structure. It asks for a short story about Curt in a city with fog and alien manipulation, but not for non-linear time jumps, so this temporal discontinuity is not directly prompt-driven."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of distinct physical locales: Millhaven city streets, the Millhaven Hotel, the Millhaven Civic Center basement, and brief references to the perimeter/checkpoints. These are more than one location but clearly not many separate regions or countries over the course of the plot.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a city and a confrontation with an alien presence, but it does not specify how many distinct locales the story should visit. The exact number of settings is a structural choice beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

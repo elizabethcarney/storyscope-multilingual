@@ -1,0 +1,67 @@
+{
+  "story_title": "G-孩",
+  "prompt_id": 2221,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in several exchanges: the flashback with Jiji and the fan, the first dinner with Leilei, the confrontation with the mother in the church, and the brief remark from the old man. However, these are interspersed among long stretches of description, city imagery, and Aiysha's interior reflection, which make up most of the text. Dialogue is clearly present but is a minority of the text, so the balanced (3) and dialogue-frequent (4) options overstate its share."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves among several distinct sites, including the ruined red-brick house, the burned church, the research institute's white building (in memory), the school and hospital, the old industrial district, and the reconstruction site. All of them lie within Chicago's South Side, so the story is multi-locale but confined to one region. It is not a single primary location, and it does not range across regions or worlds."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is largely self-contained and does not lean on external texts, myths, or history. The few outward references are minor: the real city of Chicago as a setting, and the 'Gamma children' label, which faintly echoes the gamma-radiation origin of pop-culture figures like the Hulk. Nothing else (such as a named text, myth, brand, or historical event) is alluded to in a way that shapes the passage, so the density sits at one or two minor allusions rather than several or a dense allusive texture."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person close on Aiisha and never turns to the reader. Every second-person 'you' appears inside dialogue and is addressed to a fictional character (Jiji, Leilei, her mother, the old man), not to an audience. The story's only address to 'you' is in her mother's speech, which is a character speaking to her daughter. The feature list gives 'no direct address' as a label, but the response format requires 'yes' or 'no' for binary features, so I used 'no'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on Aisha's guilt and grief. Its secondary threads are the mother reconciliation and the neighborhood's rebuilding. Both are substantial, but they mostly serve the protagonist's internal arc rather than running as independent, interwoven arcs with their own developments. Several other strands (the cat rescue, the old man, the Leilei and Jiji flashbacks) are brief. That makes one or two secondary threads a better fit than multiple interwoven subplots or an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathizes with Aisha and shows her growth, but it does not fully absolve her. Her delayed intervention and her choice to use the forbidden resonance field contributed to the deaths of Jiji and Leilei, and she still blames herself. The mother's line 'power is not omnipotent' and the closing acknowledgment that her guilt will 'always' remain keep her culpability and her redemption in tension, rather than presenting her as a clean heroic figure or a condemned one."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensations and figurative images rather than labels or pure action. Examples include 'a throat tightening' (喉咙发紧), 'eyes stinging with heat' (眼眶猛地一热), 'fingertips trembling' (指尖微微发抖), and 'the pain in her chest' (胸口的痛). Metaphors carry much of the feeling: names as 'shards of glass lodged in bone', a sharp remark 'like a thin, sharp blade', and being 'slapped by her own echo'. Explicit labels appear only occasionally ('她害怕', '她恨过他们'), and the characters' emotions are not consistently ambiguous or suppressed, since they are often openly voiced. Behavioral cues appear too, but the sensory and metaphorical layer dominates."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main present-day line (Aiysha's return to the ruined district, the church meeting with her mother, and the rebuilding scene) moves forward in order. Flashbacks are interleaved fairly often: Jiji's workshop memory, the first dinner at Jiji's home, the corridor encounter with Leiji, the attack and the coalition of forces, and her childhood nightmares. Most are clearly signposted ('那是去年夏天', '后来', '那时') and resolve back into the present without confusion. This makes the disruption moderate rather than sharp or pervasive, so it sits at the midpoint of the scale."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

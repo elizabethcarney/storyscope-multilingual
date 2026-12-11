@@ -1,0 +1,67 @@
+{
+  "story_title": "玛吉·梅里韦瑟的丰富经历",
+  "prompt_id": 1081,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial and recurs throughout: the Baron's greeting, the exchanges with Preston and Floquet, the conversation with Serge in the greenhouse, the 'ancestral questions' scene, and the farewells. However, long stretches of narration and interior reflection separate these scenes, including the opening description of the estate, the summary of the party's social texture, the lunch passage, and the closing reflections. Dialogue does not dominate, and it is not rare, so the mix is roughly balanced rather than frequent-with-linking or dialogue-dominant."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story's present action takes place almost entirely on the Magnamont estate near Chantilly, moving only among its sub-areas: the front steps, terrace, lawn, long gallery, maze, rear orchard and greenhouse. Paris and Nashville appear only as the character's past and memory, not as places she inhabits in the narrative. The estate therefore functions as the single primary locale, with 'two to four locales' rejected because the others are backstory rather than meaningfully inhabited settings."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: Strauss's 'The Blue Danube' played on the music box, the hymn 'Will the Circle Be Unbroken', Shakespeare recited as a national trope, the Paris opera and an ancient-style opera-house singer, tarot, the Kansas cornfield jab, and the Romanian prince and the Cannes masquerade. These add texture but do not shape the passage's structure. The narrative relies mainly on its own social and emotional world rather than on a dense web of allusions, so 'several but not dominant' fits better than 'frequent' or 'very dense'."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is written in close third person centered on Maggie, and the narration never addresses the reader or an audience as such. The second-person 'you' appears only in dialogue (Preston, Serge, Bolkov) and in one generalizing sentence near the end ('你必须先认出它属于自己'), which is a reflective maxim rather than an address to the reader. The response format rules call for yes/no on binary features, but the feature's own value list gives 'no direct address' and 'direct address present', so I used the feature-specific label."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized around Maggie's single arc of linguistic and social insecurity. Secondary strands exist, such as Serge's relationship with her, the Baron's party-games and his apology, and Preston's and Fleuquet's social maneuvering. These are substantive enough to color the story but remain subordinate to the main line and do not form a multi-thread ensemble, so the story does not qualify as having no subplots or as having multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently sympathizes with Maggie. Her anxiety and homesickness are treated as understandable, not as moral failings. She overcomes her paralysis by singing her own song and speaking from her origins, and the story closes by affirming her self-acceptance and sense of belonging. The mockery comes from the guests, not from the narrative's judgment of her, so the stance is affirmative rather than critical, ambivalent, or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in chronological order, from Maggie's arrival at Magnamont through the party, lunch, the garden meeting with Serge, the 'Nashville card game' performance, and her departure at dusk. The only temporal disruptions are brief, embedded memories: her recollections of Nashville kitchens, church, and childhood while she is at lunch, and a short account of Baron Bubnov's past failed automata. These are local and do not reorder the main plot, so the narrative is only slightly disrupted rather than sharply jumping across time. A score of 2 fits better than 1 because the memory passages do interrupt the present-tense flow briefly, though not enough to be a pronounced structural feature."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often renders emotion through bodily sensation and figurative language. Maggie's fear is a 'cold water' pouring over her head, her throat tightens, her face heats up, her fingers tremble, her stomach sinks, and her chest tightens and then loosens. Her disorientation is figured as words 'peeling off in chunks' and as 'startled birds' flapping away, and her warmth is a 'warm little stone' in her chest. Explicit emotion labels do appear ('想家的酸楚', '恐慌'), but far less often than these embodied images. Behavioral cues are present but secondary, and the emotions are not consistently ambiguous or suppressed, since Maggie's feelings are rendered vividly throughout."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

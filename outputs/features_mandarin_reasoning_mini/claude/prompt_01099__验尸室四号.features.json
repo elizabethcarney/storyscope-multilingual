@@ -1,0 +1,67 @@
+{
+  "story_title": "验尸室四号",
+  "prompt_id": 1099,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays third-person and never directly addresses the reader or audience as 'you'."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of places: the county park where Howard is bitten, the hospital emergency department/operating or recovery areas, and the morgue/autopsy room. These are distinct locales, but the narrative remains within one region and does not expand internationally or across many settings."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes a few culturally specific references, such as the Mohave/Mojave rattlesnake, Arizona, and medical/clinical references like ECGs and ICU procedures, but it does not rely heavily on external texts, myths, brands, or historical allusions. The allusive texture is present yet clearly secondary to the suspenseful narrative."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story is mostly narrated prose, but it contains repeated quoted exchanges throughout, especially in the hospital/operative scenes. Dialogue is frequent enough to shape the pacing, though narration still clearly dominates overall."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is dominated by one main survival/resuscitation arc, with only a small secondary arc about the hospital review/protocol change and the aftermath of colleagues' reactions."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The story ultimately treats Howard as fundamentally worthy and deserving of survival, and frames the narrative positively around his perseverance and the life-saving vigilance of Jennifer rather than condemning him."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it repeatedly jumps through time via large flashbacks (his earlier day in the park, the snakebite event, past medical training, and post-recovery future episodes). These shifts are noticeable and disruptive enough to create a strongly non-straightforward temporal flow, though not so fragmented as to be maximally chaotic."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly—'恐惧' (fear), '绝望' (despair), '感激' (gratitude), and similar states—rather than relying mainly on metaphor, action alone, or keeping emotions ambiguous."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

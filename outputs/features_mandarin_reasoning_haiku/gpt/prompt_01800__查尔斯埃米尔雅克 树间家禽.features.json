@@ -1,0 +1,67 @@
+{
+  "story_title": "查尔斯·埃米尔·雅克 树间家禽",
+  "prompt_id": 1800,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "Direct speech is nearly absent. The only quoted lines are the father's brief comfort to the hen (“好了，好了，你这傻东西…”) and the narrator's feeding words (“来，吃一口。你得自己帮帮自己…”). Nearly all of the text is first-person narration, reflection, memory, and description of the wounded hen, the workshop, and the narrator's thoughts on Ovid and Jahangir Mahal. Dialogue is a rare, minor element, not a balanced or frequent one."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's present action stays on one farm: the yard and vegetable plot, the tool shed where the hen is treated, and the box where she recovers. The father's farm at 'Egglish' is a remembered childhood locale, and the Mughal palaces of Jahangir Mahal appear only as images and imagination, not as places the narrator inhabits. That gives roughly two to four meaningful locales, not a multi-regional or multiworld range."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks in first person about his own memories, his father, and his care for the hen. The second-person pronoun 你 appears only in generic statements ('你轻声说话，并不全是为了安抚对方') and in lines the narrator speaks to the hen ('来，吃一口。你得自己帮帮自己'). Nothing addresses a reader or audience as such, and the text never breaks the frame to speak to whoever is reading. The story also never explicitly refers to a reader or listener, so 'direct address present' does not apply."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has a few explicit external references: Ovid and his *Metamorphoses* (奥维德, 变形) recur, and the Mughal site Jahangiri Mahal (贾汗吉里·玛哈尔) appears several times. They are thematically important because the narrator defines himself against this 'allusive' ornamentation. However, the references are limited to about two named sources, and the passage's main texture is plain domestic and farm realism (the hen, the wound, the father's stitching). That places it at 'several allusions but not dominant' rather than a passage shaped throughout by external texts."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main line moves forward in order: the attack, treatment in the shed, several days of care, and then weeks later the release. Two memory digressions interrupt it: the father stitching a fowl in Egelish, and the youthful Ovid and Jahangir Mahal reveries. Both are clearly signposted ('我忽然想起父亲', '多年以后') and return smoothly to the present. The jumps are noticeable but mild, so the score sits at the low-moderate end rather than the sharply disruptive end."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is the narrator's tending of the wounded hen after Sheloke's attack. Two secondary strands run alongside it: the memory of the father stitching a hen in Egypt-like village days (Egerlish), and the narrator's youthful fantasy of Ovid and Jahangir Mahal-style grandeur. Both are developed and tied to the central action, but neither is a full arc with its own resolution, so this is a small number of minor threads rather than an interwoven ensemble."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative critiques the narrator's earlier aestheticizing pretension ('gilding himself with grand names') but ultimately endorses his moral growth. He moves from spectator to the one who must personally care for and bear consequences, and the closing reflection frames this as a real, if modest, attainment of dignity. The stance is affirmative toward him. 'Heroic' is a loose fit given the story's deliberately unglamorous tone, and the stance is not ambivalent because the redemptive arc is clearly endorsed."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensation and figurative comparison rather than named feelings or bare action. The narrator's hands tremble from nervousness, the hen's heart pounds against his palm, and he shivers and hunches his neck from cold. The hen's eyes shine 'like a feverish person's,' her gurgling sounds 'close to humiliation,' and the scar is 'a clumsy but honest annotation.' Explicit labels appear only occasionally (e.g., 'fear,' 'dignity'), and the story is not consistently ambiguous, so the embodied option fits best over the alternatives."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

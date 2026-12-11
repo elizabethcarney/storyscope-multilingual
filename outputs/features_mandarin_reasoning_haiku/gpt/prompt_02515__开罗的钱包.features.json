@@ -1,0 +1,67 @@
+{
+  "story_title": "开罗的钱包",
+  "prompt_id": 2515,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial throughout. Scenes with Hani, Idris, Mariam, and Beatrice in the warehouse and under the ground are built from extended exchanges. However, much of the text is first-person narration, reflection, and expository description: the opening essay-like passages, the lists of known facts, the long descriptions of the chambers, and the closing summary. Dialogue is not the dominant mode, and narration does not merely link dialogue. The two modes are roughly balanced, which fits the middle value better than 'frequent with narrative linking' or 'dominates'."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story's present action is confined to Aswan and its immediate surroundings: the railway-station market street, a hotel by the river, Elephantine-side shanty town, a ruined administrative building, the mission hall, a demolished pump house, the quarry, the underground chamber, and an irrigation-canal station. These are many distinct locales within one region. Cairo, Siwa, Alexandria, Vienna, and South America appear only as remembered or reported places, not as sites the story meaningfully inhabits, so the story does not reach the 2-4 locale or multi-regional categories."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses a 'you' several times in the closing sections: '如果你问我，阿斯旺地下究竟有什么…' and '我写下这些，不是为了让你相信某种壮丽的秘密'. The story's opening frame also speaks to the requester ('如果你愿意，我可以继续扩展…'), and the final frame invites the user to reply '继续扩写'. The narration thus addresses a reader as such. The feature's binary format calls for 'yes' rather than the alternative 'no direct address'. The wording of the feature's value list ('direct address present') is a near-synonym of 'yes', so 'yes' is used here."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is the narrator's search for his sister Beatrix. Several secondary threads run alongside it: Lina's death and the buried trauma, the 'Cairo wallet' trafficking network, and the religious and ration-system conflict in Aswan (Hani, Mariam, Idris). These are substantive but mostly serve as revelations and backdrop rather than independently developed arcs with their own climaxes. Calling them an interwoven ensemble overstates them, and 'no significant subplots' understates them."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator, Karl, is a rationalist who comes to Aswan partly to deny his sister's claims. He is sympathetic, since his grief, duty, and gradual openness are presented with empathy, but the narrative also shows his rigidity, his condescension toward her testimony, and his dismissiveness. He ends by admitting his own limits without the story condemning him as a tragic flaw-bearer or celebrating him as a heroic figure. The stance is mixed and open-ended rather than affirming or subversive."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit references to external history, myth, and place: Philae, the Ptolemaic and pre-dynastic periods, the Fatimid 'Hand of Fatima' symbol, Siwa, Elephantine ('Elephant Island'), Vienna, and the German inscription 'Haus des Wartens'. Ancient astronomical observation and the 'ancient visitor' theme also draw on a wider cultural repertoire. However, these allusions serve as setting and texture rather than dominating the passage. Most of the density comes from invented concepts ('Cairo's wallet', the Lina record, the underground device), so the text does not reach the level where allusion shapes the whole passage (4) or relies on it very heavily (5)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily sensation and figurative language. The narrator's fear and dread appear as cold sweat on the back, a sinking heart, a dry throat, and cold fingertips. Characters are described through similes, such as the old Nubian man 'like a piece of charred wood' and Bea 'thin as a dried branch.' Explicit emotion labels such as 'anger' or 'sadness' occur but are sparse. Pure behavioral cues without interior framing and deliberately suppressed emotion are secondary to this pattern."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main action unfolds in a mostly linear sequence over a few days (chapters one through ten move forward in clear day-by-day order). The narrative does use recurring backward reach: the opening frames the story with a retrospective hook, the narrator recalls Vienna childhood memories, Bea's emails from three years and eleven months earlier, and Lina's backstory is delivered in a long retrospective monologue. Chapter eleven then jumps forward to an unspecified aftermath and summarizes weeks of later events. These jumps are signposted and do not scramble the causal order of the central plot, so the disruption is noticeable but moderate rather than sharp or frequent."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

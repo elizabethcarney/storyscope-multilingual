@@ -1,0 +1,96 @@
+{
+  "story_title": "Autopsy Room Four",
+  "prompt_id": 1099,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses the reader multiple times, e.g. 'You ask me, perhaps, why tell it at all?' and 'If you ever find yourself tempted...'. This is explicit reader/audience address, not just generalized commentary.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story 'from the perspective of Howard Cottrell,' but it does not ask for direct address to the reader. Fourth-wall breaking is therefore a stylistic choice beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story is almost entirely self-contained and does not rely on named external texts, myths, historical events, brands, or cultural artifacts beyond generic references like hospital equipment and golf. Any allusions are brief and incidental rather than structural.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not request any specific allusions to outside texts, myths, history, brands, or cultural artifacts. A mostly self-contained, low-allusion story is a likely writing choice, not something explicitly supplied by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated prose with extended interior monologue and description. Direct quoted dialogue appears repeatedly, but it remains a smaller portion of the text than narration, so dialogue is rare but present rather than balanced or dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story and a first-person perspective, but it does not determine how much dialogue versus narration the story should contain. The proportion of dialogue is a compositional choice left to the writer."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully occupies a small set of distinct places: the golf course/country club rough, the hospital corridors and autopsy room, and later the ICU/family consult room. These are more than one locale but not a broad regional or international sweep.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly names the central setting as 'Autopsy Room Four' and implies the opening location with 'awakens to find himself zipped inside a body bag on a gurney' being wheeled there. However, the additional locales such as golf course, ICU, or consult room are not specified, so the exact count of distinct locales is only partly prompted and not directly determined."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is overwhelmingly centered on Howard’s misdiagnosed death and survival. There are only a couple of minor secondary threads, such as his wife and son reacting to the crisis and the later institutional fallout, but no genuinely interwoven parallel subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers the main plot on Howard's paralysis, terror, and the overlooked snake bite. It does not require any subplot or secondary arc, though a writer could add minor family reactions or aftermath scenes. The presence of one or two minor subplots is therefore not directly prompted."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately frames Howard positively: he survives, is vindicated, and the story emphasizes his resilience, love for his family, and hard-won return to life. Although he is initially passive and frightened, the overall stance is sympathetic and life-affirming rather than critical or antiheroic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames Howard as the viewpoint protagonist in a horrific medical misunderstanding, but it does not instruct the story to vindicate him or take an affirmative heroic stance. That evaluative moral framing is an authorial choice beyond the prompt's specific event requirements."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often conveys emotion through physical sensations and metaphorical bodily language: panic as 'private weather,' terror flooding him, coldness, pressure, shallow breathing, and visceral descriptions of fear and relief. Direct emotion labels appear, but embodied sensation is the dominant mode.",
+      "prompt_driven": true,
+      "prompt_basis": "explore his mounting terror",
+      "prompt_reasoning": "The prompt asks for Howard's 'mounting terror' and 'desperate attempts to signal he is still alive,' which naturally invites embodied fear and visceral description. So the dominant emotional mode being conveyed through sensations and bodily metaphors is a direct consequence of the prompt's required emotional content."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly leaps across time with strong disruptions: it moves from the present autopsy room to the golf course collapse, then to retrospective family memories, then forward through recovery, and finally to later reflection months afterward. These shifts are frequent and sharply marked, not a mostly linear chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story about Howard awakening in the autopsy room and then discovering the snake bite, but it does not ask for extensive flashbacks, later recovery scenes, or other sharp time jumps. The high degree of chronological discontinuity is therefore not directly specified by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

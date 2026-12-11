@@ -1,0 +1,96 @@
+{
+  "story_title": "正如你将我们造成的",
+  "prompt_id": 1092,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience with second-person engagement. The closest it gets is reflective generalization and quoted dialogue among characters, not a direct address to 'you' as reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about characters in a specific setting and conflict, but it does not ask for any direct address to the reader or audience. So the absence of fourth-wall breaking is not directly caused by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is almost entirely self-contained and does not depend on outside texts, myths, historical events, brands, or recognizable cultural artifacts. The only references are generic and internal to the story world, so explicit allusion is essentially absent.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies an original short story with an invented setting and characters, but it does not request references to external texts, myths, history, brands, or cultural artifacts. Therefore the low allusion density is not directly prompt-mandated."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is overwhelmingly centered on one main place: the abandoned 'Star Gas Station' building, where all gatherings and key events occur. Although there are brief references to other locales (hospital, parking lot, company, small room, outside night), these are mentioned as memories or background rather than fully inhabited story settings.",
+      "prompt_driven": true,
+      "prompt_basis": "在午夜时分，残缺者们聚集在一座被掏空的加油站小教堂里",
+      "prompt_reasoning": "The prompt strongly centers the story in one location: the empty gas-station chapel. Even though the story could add other places, the prompt's setting specification makes a single-primary-location structure the natural result."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear and scene-based, with one clear time jump to 'three weeks later' at the end and a few brief references to past events inside dialogue. These shifts are present but not frequent or sharply disruptive enough to rate higher.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt describes a single confrontation and philosophical struggle in one main scene, with no explicit requirement for time jumps or a nonlinear structure. A mostly linear chronology is therefore only loosely implied, not directly specified."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains extensive direct dialogue across many scenes, often driving the conflict and philosophical exchange, but it is still framed by substantial narration and description of setting, bodies, and actions. Dialogue is frequent, though not dominant enough to replace narrative exposition.",
+      "prompt_driven": true,
+      "prompt_basis": "描述本如何绝望地试图击碎瑞安的精神，揭露他们生命中所谓徒劳无望的本质，以及瑞安的静默智慧如何挑战本自我施加的折磨",
+      "prompt_reasoning": "The prompt explicitly demands a dramatic confrontation and extended exchange between Ryan and Ben, including Ben's attempt to break Ryan's spirit. That kind of setup naturally encourages frequent dialogue, though the exact proportion remains a writerly choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized around one main arc: the arrival of 本 as a challenger, his confrontation with 瑞安, and his eventual shift toward joining the group. There are only a few secondary arcs, mainly 本’s backstory with the controlling figure and the recurring individual disclosures from other attendees, but they do not function as fully separate interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "一个新的残缺者到来了，本，一个扭曲的、脸上布满孔洞、坐在破旧轮椅里的男人，他声称自己是一个折磨人的“主人”的爪牙，被派来腐蚀瑞安。描述本如何绝望地试图击碎瑞安的精神",
+      "prompt_reasoning": "The prompt centers on one main arc: Ben arrives, attacks Ryan psychologically, and Ryan reveals a deeper truth. It also mentions the group gathered in the chapel, but it does not require any additional substantive subplot structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative ultimately presents 瑞安 as neither purely heroic nor deceptive: he offers comfort that may not be philosophically 'true' in the absolute sense, yet the story validates the human need for that comfort. The protagonist’s stance is therefore morally mixed and psychologically nuanced rather than fully affirmative, tragic, or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "以及瑞安的静默智慧如何挑战本自我施加的折磨，并揭示他们痛苦的真正本质以及他们周围这个世界的真相",
+      "prompt_reasoning": "The prompt explicitly asks for Ryan's 'silent wisdom' to challenge Ben and reveal the true nature of their pain and the world's truth, which points to a morally nuanced portrayal rather than a simple heroic or villainous one."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ feelings are directly named throughout the story (e.g., crying, fear, sadness, anger, relief, doubt). Emotional states are conveyed mostly through explicit statements rather than only through bodily sensations or purely indirect cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specifically require emotions to be stated explicitly rather than shown indirectly. It asks for despair, comfort, and challenge, but the mode of emotional expression is a stylistic choice, not a direct prompt constraint."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 2
+    }
+  }
+}

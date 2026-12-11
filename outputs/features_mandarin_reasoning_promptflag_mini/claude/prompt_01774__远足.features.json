@@ -1,0 +1,96 @@
+{
+  "story_title": "《远足》",
+  "prompt_id": 1774,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in third person and never directly addresses the reader or audience with 'you' or similar apostrophic address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for Jenny's perspective, but it does not require fourth-wall breaking or direct address to the reader. A non-addressing narration is a choice the writer could make while still satisfying the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated exposition and interior reflection, with direct speech appearing only in scattered moments (brief exchanges with the mother, grandmother, David, and Luisa). Dialogue is present, but it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story centered on Jenny's inner struggle and perspective, which tends to encourage narration and interiority over dialogue, but it does not explicitly require a low proportion of dialogue. The exact dialogue/narration balance is a writing choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on Jenny’s internal development and her understanding of fear, lying, and truth. There are only a couple of secondary threads—mainly the grandmother’s concern and the setting shifts to Oaxaca—but no fully developed interwoven subplot ensemble.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt focuses on one central arc: Jenny's fractured reality, lying, fear, and coming-to-terms with fate. It does not ask for multiple subplots, so the presence of only one or two minor secondary threads is not directly specified."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Jenny sympathetically while also emphasizing her evasions, repression, and morally ambiguous survival strategies. It does not frame her as purely heroic or tragic; instead, it presents a mixed moral stance toward her coping through lies and gradual movement toward truth.",
+      "prompt_driven": true,
+      "prompt_basis": "探究珍妮令人不安的撒谎习惯，以及她早熟得近乎解离的理解：那种弥漫在她存在中的恐惧，尤其是在“那个男人”出现时，以及在瓦哈卡那些奇异、反复出现的景观，或那座荒凉的浴场里，在那里时间和真相仿佛都会围绕着她扭曲。重点描写她在调和这些迥异经历时的内在挣扎，以及一种预定命运缓慢而不可避免的逼近。",
+      "prompt_reasoning": "The prompt explicitly asks to \"探究珍妮令人不安的撒谎习惯\" and her unsettling, dissociated understanding, which naturally supports a morally mixed or ambivalent treatment of her. The evaluative stance toward her is strongly guided by the prompt's emphasis on fear, lying, and inner conflict."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of distinct places: Martha’s Vineyard/Edgartown and its house/码头, Oaxaca and its hotel/market, and the bathhouse. These are more than one locale but not many enough to count as a broad regional or international sweep.",
+      "prompt_driven": true,
+      "prompt_basis": "珍妮的现实不断在无辜的马萨葡萄园岛童年假期与一个更具威胁性的成人世界之间碎裂。... 以及在瓦哈卡那些奇异、反复出现的景观，或那座荒凉的浴场里，在那里时间和真相仿佛都会围绕着她扭曲。",
+      "prompt_reasoning": "The prompt explicitly names multiple settings: Martha's Vineyard childhood vacation, Oaxaca, and the desolate bathhouse. That makes a small set of distinct locales directly prompt-driven."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear cultural references, such as Martha's Vineyard, Oaxaca, Día de los Muertos imagery, and The Vanity Fair (\"名利场\"), but these allusions are not dense or structurally dominant. The prose relies more on metaphorical invention and recurring motifs than on external references.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt itself supplies some concrete place-based and cultural references—Martha's Vineyard, Oaxaca, and the bathhouse setting—but it does not require a dense level of allusion. Any additional allusive texture beyond those named elements is a stylistic choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters' feelings are most often shown through gestures, actions, pauses, bodily reactions, and situational behavior (e.g., smiling, going quiet, avoiding steps, holding objects, swimming, looking away), rather than through direct emotion labels. The narration rarely states emotions plainly and instead lets behavior and physical sensation imply them.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt emphasizes Jenny's inner struggle and dissociated understanding, but it does not specify how emotion must be conveyed. Showing feelings through behavior rather than labels is an authorial technique rather than something directly required by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is mostly linear, but it repeatedly jumps across times and places: from the present summer on Martha’s Vineyard to last winter in Oaxaca, to remembered earlier episodes, then to the future-facing end of summer and the epilogue. These shifts are noticeable and recurrent, though not so abrupt or frequent as to fully fragment chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt directly asks for a story where Jenny's reality fractures between different times/places and includes recurring scenes in Oaxaca and the bathhouse, which strongly encourages non-linear movement across time. However, the specific degree of chronological discontinuity is still a storytelling choice rather than explicitly mandated."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

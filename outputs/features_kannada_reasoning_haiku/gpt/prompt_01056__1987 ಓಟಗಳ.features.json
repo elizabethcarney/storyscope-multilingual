@@ -1,0 +1,67 @@
+{
+  "story_title": "1987, ಓಟಗಳು",
+  "prompt_id": 1056,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue runs through the whole story in short, sharp exchanges between the narrator, David, and Teresa, and it carries key confrontations. But long stretches of reflective narration, sensory description, and interior commentary make up much of the text, so the story is neither dialogue-dominated nor rare in speech. Dialogue and narration are roughly balanced, which fits value 3 better than 2, 4, or 5."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of locales: the family home (opening and closing scenes), the car journey, and the Oaklawn-style racetrack, which is subdivided into the parking lot, lounge, paddock, and a service path beyond a gate. The racetrack dominates, but the home and car are structurally important, so the count is more than one primary location. It stays within a single town or region and does not span multiple regions or worlds, which rules out the higher options."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story's external references are sparse and mostly serve as setting rather than shaping the text. The real Oklahoma racetrack (Oakla), a passing mention of cinema and advertising, the bourbon and sparkling-water orders, and the horse names 'Silver Comet' and 'Bells of Mercy' are the only identifiable outside references. None of them carries an allusive weight comparable to a mythic or literary echo, so the passage is best described as having one or two minor allusions rather than several or a dense allusive texture."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator is a retrospective first-person child who reflects on his father and the Oaklawn day, but never turns to an explicit reader or audience (no 'dear reader', no 'you the reader', no appeal to listeners as such). Generalizing statements like 'children are silent witnesses' and 'people always watch' are reflective maxims, not direct address. The 'you' forms are used within the diegesis, toward the father (Andru's father) or Teresa, not toward the reader."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built on one central line: the day at Oaklawn and the father-son rupture. Secondary threads exist but stay minor: the Teresa thread (the date, the unavailable dates, her withdrawal), the father's past as a former model, and the mother's absence hinted at in family silence. None becomes a full independent arc, so 'no_significant_subplots' understates them, and 'multiple_interwoven_subplots' overstates them."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not reward or condemn either figure outright. The father's vanity, performance, and control are exposed, yet he is shown as fragile, fearful, and ultimately humanized at the end. The child narrator is perceptive and sympathetic, but also deliberately provocative, cruel in his words, and willing to wound his father. The closing reflection holds both as partly right and partly at fault, so neither 'affirmative_heroic' nor a one-sided critique fits."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main action of the Oakland day unfolds in strict chronological order, from the morning wake-up through the car ride, the races, the argument, and the return home. Temporal disruption is limited to a few brief prolepses and retrospective asides: the opening frame (\"1987ರ ಮಾರ್ಚ್... ಆಗ ನಿಖರ ಜ್ಞಾಪಕ ಇರಲಿಲ್ಲ\"), \"ಕೆಲವು ವರ್ಷಗಳ ನಂತರ ನಾನು ಅರಿತುಕೊಂಡದ್ದು\", and the closing \"ಕೆಲ ವಾರಗಳ ನಂತರ\" coda. These are signposted and gentle rather than sharp, so the score is low but not minimal."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is most often rendered through bodily sensation and figurative language: the father's mask 'held tight by pressure' near his eyes, a 'chill running through the stomach', a nerve tightening at the neck, the spine 'standing straight', the narrator's chest being struck by noise, and a 'needle' inside a smile. Explicit labels such as fear, anger, pride, and compassion do appear, and behavior like gripping shoulders or turning away is common, but the dominant mode is embodied sensation and metaphor. Emotion is not consistently suppressed or ambiguous, since the story repeatedly surfaces it, nor is it action-only."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

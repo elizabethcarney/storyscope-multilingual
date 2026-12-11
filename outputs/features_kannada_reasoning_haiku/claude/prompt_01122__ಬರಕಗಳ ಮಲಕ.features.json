@@ -1,0 +1,67 @@
+{
+  "story_title": "ಬಿರುಕುಗಳ ಮೂಲಕ",
+  "prompt_id": 1122,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial and recurs across many scenes, especially the exchanges in chapters 4, 5, 9, 10, and 12. However, large stretches are interior narration and descriptive passages, such as the opening train journey, the reflections in chapters 1, 8, and 13, and the descriptions of the house and the cracks. Neither dialogue nor narration dominates, so a balanced mix fits better than frequent dialogue with linking narration."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's center of gravity is Prentice's house in Jesmond, Newcastle, but it also meaningfully inhabits a train journey (past York), Newcastle Central Station with its Victorian ironwork, and a taxi ride. London, the starting and ending point, is framed through Emma's flat and the return train. This is more than one primary location, but it stays within about four distinct settings rather than spreading across many regions or worlds."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Emma's visit to Prentice and his deteriorating mental state. Secondary threads include Adrian's estrangement and abandonment of Prentice, Emma's past relationship with Prentice (the lost 'Beethoven and Italian sweets' version of him), and Prentice's stopped medication and therapy. These are substantive but subordinate and do not form multiple interwoven arcs or an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Emma is the narrative's focal character, and the story neither endorses nor condemns her. She shows real care and stays the night, but she repeatedly rationalizes the cracks as water damage, dismisses her own unease, leaves after a self-justifying decision, and ends by keeping the unexplained photo. Her sympathy, denial, and unresolved fear make the stance morally mixed rather than heroic or condemnatory."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story's explicit cultural references are sparse. The main one is Beethoven's Seventh Symphony, which Prentice plays in the earlier memory. The other named items (York, Newcastle, Jesmond, Victorian and Edwardian architecture, an octopus simile) mostly serve as setting or description rather than allusion to external texts, myths, or history. The passage does not rely on allusive density, so it fits the 'one or two minor allusions' level better than 'several' or 'frequent'."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Neither the narration nor any character addresses the reader or an audience as such. Dialogue is directed at specific characters (Emma and Prentice, Adrian in messages), and the narrator stays in close third person without turning to a reader. The closing italic coda is narrated in the same detached register and does not address a reader. The allowed value list includes 'no direct address' but not a bare 'no', so I used that label."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story runs almost entirely in chronological order across roughly two days: arrival, the house visit, the night, the next morning, and the train departure. Backstory arrives in brief embedded flashbacks, such as the two-years-ago memories of Prentice, the five-months-ago onset of the cracks, and the three-weeks-old message. A short forward coda closes the story. These are occasional and mostly signposted, so the narrative is largely linear with only mild disruption, which fits a 2 rather than a 1 or a higher value."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly rendered through bodily sensations and figurative images rather than labels. Emma's chest 'tightens' and 'sinks' (ಎದೆ ಕುಸಿಯಿತು), her throat constricts, her heart beats faster, and her fingers feel warm. Prentice's hands tremble. Feelings are also projected onto the house's cracks and the 'tightening' of memory. Explicit emotion words appear only occasionally, such as 'ಭಯ' or 'ಆಕರ್ಷಣೆ', and the story avoids naming Emma's feelings for Prentice ('ಪ್ರೇಮ ಎಂಬ ಪದ ಉಪಯೋಗಿಸಬೇಕಿರಲಿಲ್ಲ'). Behavioral cues and suppression also appear, but the dominant mode is embodied and metaphorical."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

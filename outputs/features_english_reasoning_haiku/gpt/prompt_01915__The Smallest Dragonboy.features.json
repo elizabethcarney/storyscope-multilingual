@@ -1,0 +1,67 @@
+{
+  "story_title": "The Smallest Dragonboy",
+  "prompt_id": 1915,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The entire story takes place within Benden Weyr. Its barracks, storeroom, infirmary, corridors, and Hatching Ground are all interior spaces of one dragonrider complex, and the Bowl rim and the winter sky are seen from there. The story never travels to other holds, cities, or regions, so the single primary location fits better than a multi-locale or multi-regional structure. The option '3_many_within_one_region' would suit a story that moves across a broader region, which this one does not."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story draws almost entirely on its own invented world: Weyrs, Faranth, fellis, numbweed, Impression, and Pernese customs. Oaths like 'Faranth's eggs' and the 'Pernese' references are internal to the setting, not explicit allusions to external texts, myths, history, brands, or cultural artifacts. Its imagery (sunlight through cloud, shells scattered on sand, a second heartbeat, banked fire) is original rather than allusive, so the passage has no clear external allusions at all."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Keevan's hope of Impressing a dragon. Beterli's bullying and eventual humiliation form one substantive secondary thread that interweaves with the main arc at several points, including the storeroom confrontation and the final sighting of Beterli. Mirrim's brief kindness and the infirmary healers' conflict with Keevan are smaller threads. The story does not sustain multiple interwoven arcs or an ensemble, so the count fits one or two minor subplots rather than multiple interwoven ones."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative sympathizes with Keevan throughout and rewards his perseverance. Its flaws, such as his simmering anger and his defiant refusal to stay put during the healing, are presented as understandable responses to humiliation and are never framed as the cause of his downfall. His growth moves him away from the desire for revenge toward dignity, and the ending affirms that he earned his place by being himself. He is not ironized, punished, or cast as antiheroic, and the story does not treat him as morally compromised."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close third person throughout and never turns to the reader or an audience. Its only generalizing lines, such as 'Let them' and 'Stories grew in the telling,' address the story's own world (the Weyr gossip) rather than the reader. Characters speak to one another (Beterli, Mirrim, Heth), never to a reader. The story therefore contains no direct address, so 'no direct address' fits better than 'yes' or 'direct address present.' The instruction calls for yes/no, but this feature's value list includes the three-way options, and I used the list's wording."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in bursts, mainly in the barracks confrontation, the storeroom scene, the infirmary exchanges, and the Heth passages. Long stretches are pure narration and interior reflection, such as the opening, the Hatching Ground description, and the nighttime musings. Dialogue is present throughout but clearly subordinate to narration, so it fits 'rare but present' better than 'balanced' or 'frequent.'"
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in chronological order, from the barracks taunts through the injury, the infirmary days, and the Hatching to the night in the barracks. The few disruptions are mild: an opening habitual summary of Keevan's past, a brief recollection of Beterli's earlier taunt, and a flash-forward-style 'Later—much later' transition. None of these sharply breaks the forward flow, so the score sits at the low-to-moderate end rather than the fragmented end of the scale."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Keevan's emotions are most often rendered through bodily sensation and figurative language: his face burns 'hotter than the kitchen hearths,' his heart 'climbed into his throat,' his stomach tightens, his throat tightens with rage, something 'sour twist[s] inside him,' and hope 'bloomed in him.' Explicit labels appear (anger, fear, dread, wonder), but they are less frequent than these embodied and metaphorical renderings. Behavioral cues alone would miss the interior sensation the narrator consistently supplies, and the emotions are not ambiguous or suppressed, since they are rendered vividly."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "公开听证会",
+  "prompt_id": 1223,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit external references and cultural artifacts, such as the U.S. Congress, specific news agencies like the Associated Press and CBS, and various institutions and countries, but these are used as realistic world-building rather than as a dense network of literary allusions. The texture is referential, yet not heavily dependent on mythic, historical, or intertextual citations.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story about a hearing before specific U.S. political institutions and figures, which may naturally lead to some institutional references, but it does not ask for any particular allusive texture or external-culture density. The assigned value reflects the writer's choice to include many real-world references beyond what is explicitly required."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience with second-person language; it remains third-person and reportorial throughout, even in its rhetorical passages.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story premise but does not request direct address to the reader or audience. Whether the narration breaks the fourth wall is a stylistic choice not dictated by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial narration and description, but also recurring direct speech in the hearing, the later private exchange, and the recorded address. Dialogue is important, yet it does not dominate the text, making the balance roughly even-to-narration-heavy rather than dialogue-dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt says the story should include a public hearing and explanation of the device, which makes dialogue likely, but it does not specify the balance of dialogue versus narration. The proportion is therefore not directly prompt-determined."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story begins in Washington, D.C. but quickly expands to many locations across the United States and beyond, including Ohio, Sweden, South Africa, New Jersey, Mississippi, Denver, Kansas, Chicago, New York, and references to Europe, making it clearly multi-regional/international rather than confined to one place or a few locales.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly centers one location, the public hearing before the Senate committee, and does not require a multi-regional sweep. The story's many locales are an expansion chosen by the writer rather than a direct consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The main crisis spawns many intertwined secondary arcs: political response in Congress, government containment efforts, public fear and copying, labor disputes, racial and social power shifts, local adoption of new rules, and ongoing hearings. These are not just minor digressions; they form multiple connected narrative threads around the central event.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks the story to explore the direct consequences after the shocking announcement and the struggle of existing power structures, which can support some secondary arcs. But it does not explicitly require multiple interwoven subplots, so this is mainly a writerly elaboration."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully condemns nor celebrates protagonist William R. Caster. It presents him as intellectually purposeful and possibly liberating, but also as someone who unleashes widespread danger and suffering. The ending remains morally mixed, framing him as both a radical revealer and a cause of chaos.",
+      "prompt_driven": true,
+      "prompt_basis": "既有权力结构在面对终极力量从国家骤然且不可逆转地转移到个人手中时陷入挣扎，迫使人类进入一个绝对自我约束或普遍混乱的新时代。",
+      "prompt_reasoning": "The prompt frames the central event in morally and politically ambiguous terms, emphasizing a world where power shifts from state to individual and leading to either self-restraint or chaos. That structure encourages an ambivalent treatment of William R. Caster rather than a fully heroic or villainous one."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across time: it moves from the hearing to later that day, then to specific clock times, then to the next day, third day, fifth and sixth days, weeks later, months later, and a year later. These are sharp, frequent temporal leaps that strongly disrupt linear flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for the story to focus on the direct aftermath of the announcement, but it does not require the many explicit time jumps and extended chronology. The temporal discontinuity is a structural choice beyond the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters' emotions are mainly shown through actions, posture, tone, and reactions (e.g., silence, hesitation, frantic movement, fatigue), rather than through explicit emotion labels or rich sensory metaphors. Even when feelings are named, the story usually emphasizes what characters do under stress.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a high-stakes political and social crisis, but it does not dictate how emotions must be expressed. The predominance of action-based emotional portrayal is a stylistic decision rather than a required feature of the premise."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

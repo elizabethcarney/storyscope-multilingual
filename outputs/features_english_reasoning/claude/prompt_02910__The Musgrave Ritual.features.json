@@ -1,0 +1,67 @@
+{
+  "story_title": "The Musgrave Ritual",
+  "prompt_id": 2910,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The text uses a framed, retrospective narrative voice ('the events I am about to describe,' 'Here ends the account') but never directly addresses the reader or audience as 'you,' 'reader,' or similar."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by descriptive and reflective narration, with only a few scenes containing direct quoted speech, mainly in the confrontation between Rachel and Brunton and a brief exchange with Musgrave."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage repeatedly invokes external historical and cultural reference points—Norman, the first Stuarts, Sabbath, catechism, Latin, constitutional history, kingship, legitimacy, and the Musgrave Ritual’s Sherlockian inheritance—so allusion is frequent and materially shapes interpretation, though the prose does not depend on a very dense web of named references in every paragraph."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered on Hurlstone Manor and its immediate estate, with repeated meaningful use of a few distinct locales: the manor interior (library, cellar, hidden chamber, servants' rooms), the mere on the grounds, and the nearby village/churchyard. Wales appears only briefly at the end and is not meaningfully inhabited on-page, so this fits two to four locales rather than a broader multi-regional structure."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—grief, fury, fear, uncertainty, sympathy, tiredness—especially for Rachel, Brunton, and Musgrave, rather than relying mainly on bodily metaphor, action-only cues, or sustained ambiguity."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main plot unfolds mostly in chronological order from autumn 1891 onward. There are some backward-looking summaries about family history, Brunton's years at the manor, and Rachel's prior relationship, plus reflective references to later consequences, but these do not sharply disrupt the forward temporal flow."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Brunton's discovery, concealment, and death around the hidden chamber. Interwoven around it are a limited number of secondary arcs, chiefly Rachel's love-betrayal-revenge/preservation arc and Musgrave's growing understanding of the family trust, but the story does not branch into a large ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Brunton is portrayed with sympathy and admiration for his intelligence and inner deprivation, yet he is also shown violating trust, considering theft, and helping cause his own downfall. The narrative neither fully celebrates him as heroic nor condemns him solely through tragic flaw; it preserves moral complexity."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    }
+  }
+}

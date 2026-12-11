@@ -1,0 +1,96 @@
+{
+  "story_title": "信使",
+  "prompt_id": 2454,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and the characters speak to each other, but there is no direct address to the reader or audience as such.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about specific characters and events, but it does not ask for direct address to the reader or any fourth-wall breaking. A third-person narration without audience address is therefore a writerly choice, not something required by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains frequent direct dialogue among the characters throughout, with quoted exchanges appearing regularly in many scenes. However, narration and descriptive exposition remain substantial and often frame or interrupt the dialogue, so speech is frequent but does not fully dominate.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt emphasizes a social, conversational rescue scene with Walter, Henry, and Deputy Vic, and it calls for cold humor and friendship, which makes frequent dialogue likely. Still, it does not explicitly require a particular dialogue-to-narration ratio, so the exact balance is not directly dictated."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains almost no explicit external allusions to texts, myths, brands, or historical/cultural artifacts. Its references stay largely inside the story world, with only very general cultural mentions rather than dense outside citation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt supplies a fairly self-contained realistic setup with a cat in a portable toilet and Henry's spiritual interpretation, but it does not require external literary, historical, mythic, or brand allusions. Any sparse allusiveness is therefore not directly prompted."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of places: the mountain parking area by the trailhead, the interior of the Forest Service portable toilet, and the road/downhill drive afterward. These are distinct and important, but they remain within one broader region rather than expanding to many locales.",
+      "prompt_driven": true,
+      "prompt_basis": "在比格霍恩山脉与他的夏安族朋友亨利和副警长维克·莫雷蒂结束一次钓鱼之旅后，遭遇了一桩古怪的状况——一只大角猫头鹰被困在林务局的移动厕所里。探究这一平凡现实与亨利的精神性解读之间的张力；亨利将这只猫头鹰视为一位与沃尔特尚未出生的孙女名字萝拉相连的“信使”。故事应围绕他们设法在一辆化粪车到来之前救出这只猫头鹰展开",
+      "prompt_reasoning": "The prompt explicitly confines the action to a small number of places: the Bighorn Mountains after a fishing trip, the Forest Service mobile toilet, and the arriving septic truck context. That naturally yields a story with two to four meaningful locales."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ feelings are often stated directly with emotion words or clear labels (e.g., anxious, amused, surprised, afraid), rather than being shown mainly through indirect bodily metaphors or only through action.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requests a story centered on a comic but emotionally legible encounter, and it explicitly highlights friendship and spiritual interpretation. However, it does not require that emotions be conveyed through explicit labels rather than action or metaphor; that is a stylistic choice."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear and scene-bound, but it includes a notable backward jump to Katie's earlier phone call about her pregnancy, plus repeated anticipatory references to future events (the baby, naming, telling her later). These temporal shifts are clear but not frequent or highly fragmented, so the disruption is moderate-to-high rather than extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a linear rescue story occurring before a septic truck arrives, and it mentions Walter's unborn granddaughter Lola, but it does not require flashbacks or temporal jumps. Any backward jump to a phone call or other chronology disruption is beyond what the prompt specifically supplies."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is mainly a single self-contained incident: rescuing the cat from the portable toilet and then connecting that event to Walter's impending grandfatherhood. There is one clear secondary arc involving Walter's daughter and the baby's name, but no multiple woven plotlines or ensemble arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "故事应围绕他们设法在一辆化粪车到来之前救出这只猫头鹰展开，突出冷幽默、友谊以及意外的灵性相遇交织在一起的氛围。",
+      "prompt_reasoning": "The prompt specifies one main incident—rescuing the owl before the septic truck arrives—with an additional linked family/spiritual thread about Lola. That directly supports a story with one main plot and at most one minor secondary arc."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats Walter sympathetically and affirmingly. He is shown as decent, dutiful, and emotionally developing, with the rescue of the owl and his acceptance of impending family change framed as meaningful growth rather than flaw or moral compromise.",
+      "prompt_driven": true,
+      "prompt_basis": "警长沃尔特·朗迈尔在比格霍恩山脉与他的夏安族朋友亨利和副警长维克·莫雷蒂结束一次钓鱼之旅后，遭遇了一桩古怪的状况……故事应围绕他们设法在一辆化粪车到来之前救出这只猫头鹰展开，突出冷幽默、友谊以及意外的灵性相遇交织在一起的氛围。",
+      "prompt_reasoning": "The prompt frames Walter as a sheriff and asks for a story about friendship, rescue, and an unexpected spiritual encounter. That strongly points toward an ultimately sympathetic, affirming treatment of the protagonist, rather than a critical or antiheroic one."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

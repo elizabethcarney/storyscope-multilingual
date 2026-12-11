@@ -1,0 +1,96 @@
+{
+  "story_title": "Flower, Mercy, Needle, Chain",
+  "prompt_id": 2800,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story spans Blackwheel Station plus fourteen different worlds, with travel between them as a major structural element. This is far beyond a small set of locales or one region, but it is still one universe rather than a multiverse.",
+      "prompt_driven": true,
+      "prompt_basis": "as she leaves Blackwheel Station to embark on a grim mission. Shiron must meticulously locate and eliminate descendants of Arighan's line across various worlds",
+      "prompt_reasoning": "The prompt explicitly requires Shiron to leave Blackwheel Station and locate descendants \"across various worlds,\" which directly drives a multiworld setting scope rather than a single or local setting. Even though the exact count of worlds is writer-chosen, the assigned broad value follows from the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in close third person focused on Shiron and never speaks to the reader as 'you' in an audience-addressing way; occasional generic 'you' formulations are figurative, not direct address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt specifies whether the story should address the reader or break the fourth wall. The absence of direct address is a stylistic choice by the writer, not something required by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by narration, reflection, and description, with several brief stretches of quoted speech between Shiron and Teshet, Orveth, and Pethara. Dialogue matters, but it occupies a clearly smaller proportion than the expository and interior narrative.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not prescribe how much dialogue the story should contain relative to narration. A reflective, mission-focused premise may encourage narration-heavy writing, but the specific dialogue proportion is not directly specified."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a small number of explicit external-style references, chiefly the symbolic use of Ω and faint genre-cultural resonances around immortality and cosmic destiny, but it does not rely on dense named allusions to myths, texts, history, or brands.",
+      "prompt_driven": true,
+      "prompt_basis": "a universe where all possible pasts funnel toward a single fixed ending, Ω",
+      "prompt_reasoning": "The prompt includes the symbol \"Ω,\" which directly introduces at least one explicit allusive or symbolic reference into the story world. That supports a low but present allusion density. The exact density remains partly stylistic, but the assigned presence of minor allusion is prompted by the prompt itself."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is primarily a single mission arc: Shiron travels to eliminate fourteen descendants. Secondary material exists in limited form through her relationship to Blackwheel Station/Teshet and the reflective backstory about Arighan and the Flower, but these function as minor supporting arcs rather than multiple fully interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story about Shiron, the ancient guardian of Arighan's Flower, as she leaves Blackwheel Station to embark on a grim mission. Shiron must meticulously locate and eliminate descendants of Arighan's line across various worlds, a choice she makes to prevent the Flower itself from being unmade. Explore the heavy burden of her unique immortality and the quiet grief accompanying her necessary violence",
+      "prompt_reasoning": "The prompt mainly specifies a single central mission: Shiron leaves Blackwheel Station to hunt descendants in order to protect the Flower. It also asks to explore her burden of immortality and grief, which can support minor secondary material, but does not require multiple major subplots. The assigned value of one or two minor subplots is therefore mainly a consequence of the prompt's narrowly focused structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Shiron with deep sympathy and seriousness, emphasizing sacrifice and necessity, but it never frames her actions as straightforwardly heroic. She repeatedly kills innocent people, acknowledges the terribleness of her acts, and the story sustains moral tension rather than fully condemning or celebrating her.",
+      "prompt_driven": true,
+      "prompt_basis": "a grim mission. Shiron must meticulously locate and eliminate descendants of Arighan's line across various worlds, a choice she makes to prevent the Flower itself from being unmade. Explore the heavy burden of her unique immortality and the quiet grief accompanying her necessary violence",
+      "prompt_reasoning": "The prompt explicitly frames Shiron's violence as both necessary and grief-laden, creating moral tension rather than simple heroism or villainy. That directly supports an ambivalent or morally mixed stance toward the protagonist."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration directly names emotions and feeling states repeatedly—grief, relief, joy, comfort, cruelty, and lines like 'she felt what she felt' and 'she was terrified'—so emotions are most often conveyed through explicit labeling rather than only metaphor, behavior, or suppression.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires the story to explore burden and grief, but it does not specify the technique for conveying emotion. Using explicit emotion labels rather than metaphor, behavior, or suppression is a writerly choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly presented in forward progression through Shiron’s journey, but it includes several substantial backward looks and compressions: references to ten thousand years of memory, the three-hundred-year deliberation, recollections of Arighan, and summary skips from world to world. These disrupt strict chronology somewhat, but not so sharply or frequently that the narrative becomes highly fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore Shiron's ancient immortality and mission across various worlds in a universe shaped by converging pasts toward Ω, which naturally invites some temporal summary, backstory, and nontrivial time handling. However, the exact moderate level of chronological discontinuity is not required; it is a partial but not strict consequence of the prompt. Since the task asks whether the assigned value is mainly a direct consequence, this should be treated as not prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

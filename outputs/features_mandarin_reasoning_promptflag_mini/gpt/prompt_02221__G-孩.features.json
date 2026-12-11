@@ -1,0 +1,96 @@
+{
+  "story_title": "G-孩",
+  "prompt_id": 2221,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely original in its imagery and worldbuilding. It contains a few internal cultural references like '伽马项目' and '心灵学研究院,' but these are story-specific inventions rather than clear external allusions to myths, history, brands, or other texts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires an original short story set in a specific fictionalized South Side aftermath, but it does not ask for explicit allusions to outside texts, myths, history, brands, or cultural works. So a low allusion density is not directly imposed by the prompt, even though the supplied setting is original."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to the reader or audience directly; it stays within third-person storytelling and character dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story about Aisha, her guilt, and her family conflict, but it does not require direct reader address or fourth-wall breaking. A standard non-addressing narration is therefore a writerly choice rather than something explicitly prompted."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is predominantly narrated in descriptive and interior prose, with dialogue appearing at key emotional moments but not continuously. There are several substantial exchanges, yet quoted speech does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story and gives plot and thematic content, but it does not specify how much dialogue versus narration the story should contain. A mostly narrated style with only some dialogue is not directly dictated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully moves among a few distinct places within the same urban region: the ruined South Side streets/house site, the burned church, and the rebuilding area at the district edge. These are more than one single setting, but not many enough to count as a broad multi-regional narrative.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly centers the story in Chicago's South Side ruins and includes additional required places through the narrative space of the story, but it does not enumerate a fixed number of distinct locales. A two-to-four-locale scope is a likely implementation choice, not a direct requirement."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story’s main arc is the protagonist’s guilt, reunion with her mother, and moral reorientation after the disaster. A secondary arc exists around the rebuilding of the South Side and the community response, but there are not multiple independent subplots interweaving at ensemble scale.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt focuses on one main arc—Aisha confronting guilt, family rupture, and the consequences of her powers—with some implied surrounding community rebuilding. It does not explicitly require multiple subplots, so a small number of secondary arcs is only indirectly suggested, not directly specified."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Aisha sympathetically as a traumatized, burdened protagonist whose actions saved many lives but also contributed to destruction and death. It neither fully condemns nor wholly glorifies her; instead it presents a morally complex, emotionally mixed evaluation.",
+      "prompt_driven": true,
+      "prompt_basis": "探讨她如何尝试调和自己巨大的力量及其意想不到的后果，在这个她独特的能力既带来混乱、又孕育一种新型家园可能性的世界里，寻求通往宽恕与归属感的道路。",
+      "prompt_reasoning": "The prompt emphasizes that Aisha is powerful, burdened by guilt, and coping with unintended consequences, while also seeking forgiveness and belonging. That supports a morally mixed treatment of her rather than a purely heroic or purely condemnatory one, so this evaluative stance is strongly driven by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly linear and chronologically grounded, but it includes several clear retrospective jumps: memories of childhood, the earlier relationship with the siblings, the disaster day, and the later confrontation with the mother. These shifts are noticeable and somewhat disruptive, but they do not create a highly fragmented or non-chronological structure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes several past and present elements—Aisha wandering the aftermath, being haunted by the deaths of Kiki and Leilei, and dealing with her parents and guilt—which naturally invite some flashbacks or temporal shifts. But the prompt does not explicitly require a particular degree of chronological discontinuity, so the specific level is not directly imposed."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotions through physical and sensory imagery—e.g., grief as 'shards of glass in her bones,' fear as a 'cold hand,' and the city as a wound-like, living ruin—rather than through plain emotion labels or only actions.",
+      "prompt_driven": true,
+      "prompt_basis": "她被基基和雷雷的逝去所萦绕，也在与自己强大的心灵能力搏斗；艾伊莎必须直面深重的愧疚，以及她与疏远父母之间破碎的关系。探讨她如何尝试调和自己巨大的力量及其意想不到的后果，在这个她独特的能力既带来混乱、又孕育一种新型家园可能性的世界里，寻求通往宽恕与归属感的道路。",
+      "prompt_reasoning": "The prompt explicitly asks for themes of guilt, loss, fractured family relationships, and the emotional burden of immense psychic power. Those requirements strongly favor emotions being shown through bodily and metaphorical imagery rather than plain labels, so this mode of expression is prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

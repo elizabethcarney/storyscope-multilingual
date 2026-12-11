@@ -1,0 +1,96 @@
+{
+  "story_title": "卡珊德拉走了",
+  "prompt_id": 1945,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in third person and no narrator or character speaks directly to the reader/audience as 'you'.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about a child and Cassandra, but it does not ask the narrator to address the reader directly. A third-person, non-addressing narration is a writerly choice rather than something required by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains multiple extended dialogue exchanges between Thomas and Cassandra, but they are interwoven with substantial narration, description, and reflective interior commentary. Dialogue is prominent, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue versus narration the story should use. It requires a short story and some interaction in Cassandra's trailer, which may encourage dialogue, but the exact proportion is not dictated by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage is built around repeated explicit mythic and cultural references—Poseidon, Icarus, the Aegean Sea, a Chinese Qin-era worker, a traveling European circus, and Cassandra as a name with classical resonance. These allusions are frequent and help shape the imagery and thematic structure, though the story remains readable without requiring specialized external knowledge.",
+      "prompt_driven": true,
+      "prompt_basis": "一个孩子被卡珊德拉身上精致繁复的纹身所吸引，那些纹身描绘着古老神话，以及她前世作为美人鱼或空中飞人的经历",
+      "prompt_reasoning": "This is strongly prompted: the story must involve Cassandra's tattoos depicting 'ancient myths' and her past lives as a mermaid or aerialist, both of which naturally invite mythic allusion. The prompt itself supplies the mythic content that can generate a dense allusive texture."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a few connected places: the inside of Cassandra's trailer, the nearby fairground/campsite with tents and wagons, the adjacent village with its lights and Thomas's home, and the road/northbound departure route. These are distinct but limited locales, not many separate regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "他在她的马戏团拖车里与她度过最后的时光 ... 把他独自留在他那平凡村庄里 ... 以及她那些迷人传说与流动马戏团残酷现实之间的界限",
+      "prompt_reasoning": "The prompt explicitly places the story in Cassandra's circus trailer and situates the child in his ordinary village, with the traveling circus as the nearby setting. That naturally yields a small set of connected locales rather than many places."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is tightly focused on a single emotional exchange between Thomas and Cassandra, with no distinct secondary plotlines beyond brief background details about the traveling circus and her past lives.",
+      "prompt_driven": true,
+      "prompt_basis": "他在她的马戏团拖车里与她度过最后的时光 ... 你不得不面对她即将离去，以及她的魔幻世界即将从他的生命中消失",
+      "prompt_reasoning": "The prompt centers a single episode: the child's final time with Cassandra as she is about to leave. It does not ask for subplots, so a story with no significant secondary arcs is directly encouraged by the prompt's focused emotional situation."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Cassandra with admiration and tenderness, but also with uncertainty about whether her stories are literally true. The ending presents her stance as both beautiful and sad, without fully endorsing or condemning her.",
+      "prompt_driven": true,
+      "prompt_basis": "请探索孩子对卡珊德拉所体现的那种短暂而奇幻的生活的深切渴望，以及她那些迷人传说与流动马戏团残酷现实之间的界限",
+      "prompt_reasoning": "The prompt calls for exploring the child's deep longing and the boundary between Cassandra's enchanting legends and the harsh reality of the traveling circus. That framing invites a mixed, tender, and sad treatment rather than a clearly heroic or critical moral stance."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly linear and confined to one evening, but it includes several marked temporal shifts: references to Cassandra's multiple past lives, a forward-looking departure the next morning, and an annual return next year. These jumps are noticeable but not frequent enough to fully disrupt the chronological flow.",
+      "prompt_driven": true,
+      "prompt_basis": "以及她前世作为美人鱼或空中飞人的经历 ... 她即将离去，以及她的魔幻世界即将从他的生命中消失",
+      "prompt_reasoning": "The prompt explicitly requires Cassandra's past lives and her imminent departure, which naturally introduces movement between present, past, and near future. A moderate amount of temporal shifting is therefore a direct consequence of the requested story elements."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ feelings are stated directly through dialogue and narration (e.g., Thomas is lonely, wanting the afternoon not to end; Cassandra is calm, serious, and reflective). Emotions are not mainly hidden in bodily sensations or only inferred from actions.",
+      "prompt_driven": true,
+      "prompt_basis": "请探索孩子对卡珊德拉所体现的那种短暂而奇幻的生活的深切渴望 ... 不得不面对她即将离去，以及她的魔幻世界即将从他的生命中消失、把他独自留在他那平凡村庄里的现实",
+      "prompt_reasoning": "The prompt directly asks for the child's deep longing and his forced confrontation with Cassandra's leaving, which encourages emotions to be stated plainly. This makes explicit emotional labeling a prompt-driven feature, even though the exact wording remains up to the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 6,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

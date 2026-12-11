@@ -1,0 +1,67 @@
+{
+  "story_title": "Sleep",
+  "prompt_id": 1091,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story contains repeated quoted exchanges between Louis and Ellen, but most of the text is narrated interiority, description, and memory. Dialogue appears regularly yet occupies a smaller portion than narration overall."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few mild external references—e.g., the army barracks in Germany and a calendar with lighthouses—but it is not built around allusion. Its style relies far more on domestic observation, memory, and interiority than on references to external texts, myths, brands, or cultural artifacts."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays third-person and never directly addresses the reader or audience with 'you' or equivalent direct address."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of connected places: the bedroom upstairs, the hallway/staircase, and the downstairs rooms (dining room, kitchen, living room/front hall) within the same house. It also briefly expands into memory locations from Louis's past, but these are recollected rather than primary present-day locales, so the story does not reach many-regional scale."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily one continuous domestic/marital plot centered on Louis responding to Ellen's nighttime fears. It includes brief secondary strands—memories of earlier winters, aging, and the daughters’ concern—but these function as background texture rather than distinct interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Louis is portrayed sympathetically as dutiful, loving, and exhausted, but the narrative is not purely affirmative or heroic because it emphasizes his helplessness, aging, and the unsettling possibility of Ellen’s decline. The ending is tender and compassionate, yet bittersweet and unresolved rather than triumphantly moral."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story mostly stays in one present-night frame, but it repeatedly interrupts that present with memory passages to earlier winters, marriages, and life stages. These jumps are noticeable and thematically important, though they do not create a highly fragmented or radically nonchronological structure."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotions mainly through physical sensations and figurative language: cold, warmth, pressure, fatigue, tightening grip, aching nose, and metaphors like weariness as a 'country' and darkness 'settling' over him. Direct emotion labels appear, but they are secondary to this embodied style."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

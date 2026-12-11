@@ -1,0 +1,67 @@
+{
+  "story_title": "Mr. Man Has Some Meat",
+  "prompt_id": 1107,
+  "author": "gpt",
+  "features": {
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is essentially a single episode: Brer Rabbit and Brer Fox steal Mr. Man's meat. The frame (the boy and Uncle Remus at dusk) structures the telling but does not function as a secondary plot arc, and no independent storyline interweaves with the main one."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative refuses a clean verdict on Brer Rabbit. Uncle Remus says he 'cheat[s] a friend same as an enemy' and that this 'ain't a virtue,' yet admits the small creature must outthink the powerful and that listeners 'clap when he live another day, even whilst we frown.' The boy's question 'Was Brer Rabbit bad?' goes unanswered, and the closing asks 'who is right?' The stance is neither heroic nor purely condemnatory, but explicitly morally mixed."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story alternates between extended narration and quoted speech. The opening scene-setting and the boy's reflections are long unbroken narrative passages, and the Uncle Remus tale includes substantial descriptive stretches, such as the rock-substitution sequence. The dialogue is nonetheless frequent and central, especially in the boy-and-Uncle-Remus exchanges and the embedded fable's back-and-forth between Brer Rabbit and Brer Fox. Neither dialogue nor narration dominates, so the balanced mix fits better than 'frequent with narrative linking' or 'dominates with minimal exposition.'"
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves among several distinct spots, all within one rural homestead and its surroundings: the yard, henyard, woodpile, kitchen, and garden in the frame; and the smokehouse, branch-side cane brake, rail fence, grass, and brush in the embedded tale. Because these are many locales within one region rather than separate regions or worlds, 'many within one region' fits better than the two-to-four option or a single primary location."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage refers to a body of external folklore through Brer Rabbit and Brer Fox, and the narrator's request to hear the tales again places the story within an existing oral tradition. Other explicit references are sparse: 'a saint study mischief,' 'Providence,' 'Eden-like' moral frames, and 'hunger is a kind of preacher.' These are several allusions, but the passage mostly builds its own self-contained world rather than relying on external texts, so it is not dominated by allusion (which would warrant 4 or 5) and is more than the one or two minor references of a 2."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person child narrator addresses no reader ('I remember all this...'), and no narration turns to an audience beyond the story. Uncle Remus addresses the boy within the frame ('honey', 'ef you got ears for hearin'', 'Dat is a question fit to keep a boy company'), but that is diegetic dialogue with a character, not direct address of the reader or audience as such. The feature's value list has no separate 'no' option, so 'no direct address' is the closest match. The response-format rule asks for 'yes' or 'no' for binary features, so this is a conflict in the instructions."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative runs almost entirely in chronological order. The frame (the boy and Uncle Remus at dusk) advances steadily, and the embedded Brer Rabbit tale is told as a linear sequence of events (meat hung, fishing line, rock substitution, theft, scattering). The only temporal disruptions are a brief retrospective note at the opening ('I remember all this especially') and a closing recap of the tale's images. These are mild and do not fragment the chronology, so the score sits at the low end of the scale rather than the middle."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotion is mostly carried by gesture and action rather than named feelings. Uncle Remus 'chuckled deep in his chest,' 'turned one eye on me,' 'glanced at me sidelong,' 'rubbed his chin,' and laughs 'in a tired, knowing way,' while Brer Rabbit and Brer Fox are shown through their deeds (squinting, snatching the strip, bowing his head solemnly). Explicit labels appear only occasionally ('I was troubled,' 'impatience'). Body-based metaphors such as the smell that 'drug him by de stomach' or the story 'stuck to me like burrs' are present but secondary, so embodied_sensations_and_metaphors is a weaker fit than behavioral cues as the dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "plot": {
+        "features_extracted": 2
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

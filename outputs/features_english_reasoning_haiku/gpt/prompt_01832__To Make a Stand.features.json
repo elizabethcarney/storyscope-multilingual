@@ -1,0 +1,67 @@
+{
+  "story_title": "To Make a Stand",
+  "prompt_id": 1832,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: Abilene, the historical Sand Creek ranch, the Spencer carbine as a named period artifact, the 'North Pole' joke, and Biblical allusions ('bad scripture,' 'church deacon,' 'penitents'). Together these add texture, but none of them dominates the passage or shapes its structure. The narrative relies mainly on its own invented world and psychology, so 'several but not dominant' fits better than 'one or two minor' (too few) or 'frequent, shaping' (too many)."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits about three or four distinct physical locales: the town of Mercy Crossing (street, store, hitching rail), the open winter plains of the flight, Benton's sod house, and Hurley's farm. Red Basin, Abilene, and Sand Creek are only mentioned, not inhabited. All stay within one frontier region, so the count is not multi-regional. Because the core locales number about three or four rather than a sprawling set across the region, the two-to-four option fits better than 'many within one region.'"
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial and recurs throughout: the street confrontation with Jake, the extended Benton conversation in the sod house, and the siege exchanges. However, long stretches of interior reflection, landscape description, and summary narration (the opening backstory, the flight through the storm, the closing meditation) prevent dialogue from dominating. Dialogue is neither rare nor the main mode, so the best fit is a balanced mix."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to a 'you' who is the reader. Generalizing lines such as 'There are moments when a man's life does not merely change but splits' and 'Later, people would say many things' are impersonal, not addressed to an audience. The second-person forms that do appear are spoken by characters to Hurley. Benton's 'Son, hiding in a sod house...' and 'Listen close, farmer' address a fictional listener within the story, not the reader or audience as such. The story keeps its frame closed, so the value is 'no direct address' rather than 'yes' or 'direct address present'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized around Hurley's flight, the Talbot pursuit, and the siege at the sod house. Secondary threads exist: Benton's backstory of lost family and ruin, Hurley's memories of Mary and his father, and Clara's brief rescue. These support and mirror the main arc but are not independently developed or braided throughout, and there is no ensemble structure. That fits one or two minor subplots better than none or multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathizes with Hurley's shift from passive submission to principled stand, and it closes on a hard-won, sober sense of self-possession. It does not present him as a clean hero, though. He kills Jake, and his defensive violence leads to Boone's death, Eamon's and Levi's wounds, and a cousin being struck down. The text repeatedly stresses the cost ('Men were dead,' 'Courage had not simplified anything') and his acknowledged accidental and guilty role. His earlier passivity is criticized, but the final stance is redemptive rather than purely condemnatory, which places the evaluation in morally mixed territory rather than affirmative heroism or tragic-flaw critique."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story mostly conveys emotion through bodily sensation and figurative language rather than labels or action alone. Fear is rendered as a physical state: it 'came cold,' 'made his arms heavy,' and produced 'the old hollowing in his chest.' Relief 'struck him so suddenly his knees weakened,' and his hands shake. Metaphors carry emotional weight, such as memory as 'a nervous tailor' and the instinct to retreat as a 'root buried deep in stingy ground.' Explicit labels appear only occasionally ('embarrassed,' 'Fear never came to him hot'), and the narration does not rely mainly on behavior alone or on ambiguity."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves mostly in straight chronological order, from the killing in Mercy Crossing through the snowstorm flight, the sod house, the Talbot siege, and the return to the farm. Temporal disruptions are present but mild and infrequent. Backstory arrives in brief analepses (Mary's illness, the father's beatings, the Abilene foreman, Benton's ranch), and a few prolepses flag future judgment ('Later, people would say...', 'He remembered, afterward...'). These are embedded in the present action rather than sharply cutting across it, so the flow stays easy to follow. That fits a 2 rather than a 1 (strictly linear) or a 3 (noticeable, regular disruption)."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

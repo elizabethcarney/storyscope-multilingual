@@ -1,0 +1,96 @@
+{
+  "story_title": "The Ape's Wife",
+  "prompt_id": 1116,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial narration and description, but direct dialogue appears regularly throughout key scenes and is woven into the action, making dialogue frequent though not dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story focused on Ann's fractured experience across multiple traumatic scenes, but it does not specify how much dialogue to include. Frequent dialogue is a stylistic choice rather than something explicitly demanded by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is largely third-person and no character or narrator directly addresses the reader/audience as \"you.\" There are rhetorical statements to unnamed figures in the story world, but not direct reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or audience. It specifies the protagonist, setting, and psychological conflict, but not a second-person or audience-facing narration style."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains many explicit references to external cultural material: King Kong/Skull Island lore, Broadway, New York, museums, vaudeville, Denham, Jack Driscoll, and newspaper-style/film-history echoes. These allusions are frequent and help structure the piece, though the prose is not primarily dependent on a dense web of unrelated outside references.",
+      "prompt_driven": true,
+      "prompt_basis": "Ann Darrow, the \"Ape's Wife,\" finds her reality fractured, cycling endlessly through traumatic memories and different versions of her life after the ape's death. From her jungle aerie high on Skull Island, to a desolate alcove in a New York City museum, and finally to a squalid sideshow tent",
+      "prompt_reasoning": "The prompt explicitly invokes the King Kong/Skull Island world, Ann Darrow, Jack Driscoll, New York, and a sideshow/museum trajectory, so a story rich in those allusions is directly invited by the source material named in the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story meaningfully inhabits several distinct locales, but they cluster around one main region of the Skull Island/New York axis: the Skull Island aerie/jungle, a New York museum alcove, and a sideshow tent/fairground, with additional brief related spaces like shipboard memories. This is more than two or four locales, but not fully multi-regional/international in the sense of sprawling across many countries.",
+      "prompt_driven": true,
+      "prompt_basis": "From her jungle aerie high on Skull Island, to a desolate alcove in a New York City museum, and finally to a squalid sideshow tent",
+      "prompt_reasoning": "The prompt explicitly requires several locales: Skull Island, a New York City museum, and a sideshow tent. That supports multiple distinct settings, but the value about the exact scope is still a classification of how broadly the story ranges, not something the prompt states directly."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is dominated by one central plotline—Ann's fractured struggle with identity and memory—while Jack, the ape, and the museum/sideshow episodes function mainly as secondary arcs or variations of the same conflict rather than fully independent subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers a single main conflict—Ann's struggle with fractured reality, loss, and identity—and names several settings and memories as parts of that conflict. It does not ask for separate substantive subplots, so the presence of one or two minor arcs is a consequence of the prompt's central premise rather than an explicit requirement."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The story does not endorse Ann or any other central figure as purely heroic; instead it presents a morally complex, trauma-shaped world where love, exploitation, survival, and coercion are intertwined. The ending affirms Ann's self-definition rather than a simple heroic triumph, keeping the moral stance mixed and nuanced.",
+      "prompt_driven": true,
+      "prompt_basis": "she grapples with the truth of her past, the loss of Jack Driscoll, and the identity the world has forced upon her. Explore her desperate struggle to distinguish between delusion and the grim realities of her present",
+      "prompt_reasoning": "The prompt frames Ann's experience in tragic, morally complex terms: her identity is forced on her, she grapples with truth and delusion, and the story should explore her desperate struggle. That invites an ambivalent moral stance, though the exact evaluation remains a writerly choice."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across major time periods and realities—jungle dawn, museum display years later, sideshow aftermath, ships and past episodes, and multiple speculative versions—often abruptly and without chronological signaling. These shifts are frequent, sharp, and structurally central rather than occasional, strongly disrupting linear order.",
+      "prompt_driven": true,
+      "prompt_basis": "finds her reality fractured, cycling endlessly through traumatic memories and different versions of her life after the ape's death",
+      "prompt_reasoning": "The prompt explicitly requires cycling through traumatic memories and different versions of her life after the ape's death, plus movement among Skull Island, a museum, and a sideshow tent. That strongly drives a highly discontinuous chronology."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through physical sensations and figurative language—e.g., Ann’s body feeling 'foreign,' relief and terror mingling in her hand, her breathing, trembling, laughter turning to sobs, and repeated sensory overlays of jungle, museum, and tent—rather than straightforward emotion labels or only external actions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for Ann's desperate struggle with fractured reality and traumatic memory, which makes embodied, sensory presentation of emotion very likely, but it does not explicitly prescribe that emotional mode."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

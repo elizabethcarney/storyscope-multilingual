@@ -1,0 +1,67 @@
+{
+  "story_title": "玛吉·梅里韦瑟的丰富经历",
+  "prompt_id": 1081,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is anchored in the Magnaumont estate near Chantilly, where most of the action takes place. It also moves through a few other physical locales: the car ride, and Paris at the start (the gallery opening, the Saint-Germain café) and the end (the drive back and the city at midnight). Nashville is present only as remembered space, not as a locale the story inhabits. That makes roughly two to four meaningful physical locales, not a single location and not a multi-regional or multiworld range."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial throughout: the exchanges with Specher, Preston, Florence, Baron, and the Specher-Maggie talk on the terrace are extended. However, long passages of description, memory, and interior reflection (especially sections one, six, seven, and eight) carry much of the text, so narration is not subordinate to speech. Dialogue is neither rare nor dominant, which fits a balanced mix better than frequent dialogue with linking narration or dialogue-dominated text."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person close on Maggie and never turns to a reader with 'you' or an explicit reader-address. The generalized 'you' in the closing passages ('你可以离开…') is a free-indirect or generic second person, not a direct appeal to the audience as such. Characters address one another (Zhesh, Prestonn, Bayron, Britney's texts), but no one addresses the reader or audience as a reader. The feature's value list has three options, so I used 'no direct address' rather than the binary 'no' the format rules mention. Under a strict yes/no reading, the answer would be 'no'."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story contains frequent explicit allusions that shape its meaning: 'Stardust' (Carmichael/Gorrell) is the emotional center of the climax; Rozanov's 'Fallen Leaves' recurs as a motif; Huckleberry Finn, Tennessee Williams, Flannery O'Connor's Andalusia, Eudora Welty's 'Why I Live at the P.O.', Gershwin, Pushkin's duel, Beauvoir, Versailles, Boucher, and Ravel/Satie/Debussy/Chopin all appear. They are woven into dialogue and reflection rather than dominating the texture, so the density is high but not at the level of a text built almost entirely on external references (level 5)."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main arc follows Maggie's struggle to speak French and find her footing at the party. Secondary threads run alongside it: her exchanges with Sergei, the social maneuvering of Madame Flaucher and Mrs. Preston, her mother's remembered advice, and the texts with Brittany. These are substantive enough to color the story but remain brief and subordinate, with no multiple interwoven arcs or ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative sympathizes with Maggie and frames her arc as a successful reconnection with her identity. Her failure to speak French is presented as a mild, forgivable shortcoming rather than a tragic flaw. She ends by playing 'Stardust' to a warm reception, and her final reflections on home and belonging are treated as earned insight. The story does not undercut her or present her as morally compromised, so the stance is affirmative rather than ambivalent or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in chronological order, marked by clear time stamps (2 p.m., 3:30, 5 p.m., 9 p.m., 10:30, the drive home, arrival near midnight). The opening scene at the champagne glass starts slightly in medias res before backtracking to the arrival, which is a mild disruption. Otherwise, the past appears only in brief, embedded memories: Nashville, the mother's advice, learning 'Stardust' at age nine, and the Ada Tuens lessons. These are smooth associative digressions that do not break the forward flow. The result is occasional, gentle temporal layering rather than frequent or sharp jumps, so the rating is low but not minimal."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is most often conveyed through bodily sensation and figurative language rather than labels or bare action. Maggie's language-loss is rendered as a 'sticky sound' with 'something stuck in her throat,' her near-tears come as 'so good she wanted to cry,' and her loneliness and home-sickness are carried by images like 'a weight she carries' and 'like blood.' The narration does name feelings at times ('感到一种奇怪的孤独', '意外的平静'), and behavioral cues like laughing or stepping back recur, but the dominant mode is embodied and metaphorical, so explicit labels and action-only alternatives fit less well. The story is not ambiguous or suppressed, since Maggie's feelings are openly rendered."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

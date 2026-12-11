@@ -1,0 +1,96 @@
+{
+  "story_title": "最渺小的龙童",
+  "prompt_id": 1915,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial narrated description and interior exposition, but also frequent quoted exchanges and telepathic dialogue between characters. Dialogue is important and recurrent, yet it does not dominate enough to make the text mostly conversational.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires a short story about Kivin, his bullying, his determination, the injury, and the dragon-bonding climax, but it does not specify how much dialogue versus narration the story should use. A balanced mix is a stylistic choice by the writer."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks directly to the reader or audience as 'you'; all second-person forms are internal dialogue between the dragon and the character, not narrator-to-reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a story in Chinese but does not request narrator-to-reader address or any fourth-wall breaking, so the absence of direct address is not specifically determined by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly unfolds across a small set of distinct places: the training field, the dragon stable/dragon house, the hatching chamber, and the healing room. These are more than one or two, but they all belong to the same settlement rather than spanning many regions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt mentions only a general setting, '本登威尔中' and '孵化场', plus the hatching event. It does not explicitly require multiple locales such as a training field, stable, hatching chamber, and healing room, so the specific scope of locales is a writer choice."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained fantasy worldbuilding and character drama. It does not rely on clear external-text, mythic, historical, brand, or pop-culture references; any echoes are generic genre conventions rather than explicit allusions.",
+      "prompt_driven": true,
+      "prompt_basis": "写一个短篇故事，故事中基文是本登威尔中最瘦小的龙童，他总是被像贝特利这样的年长候选人低估和欺负，却仍努力证明自己的价值。描写他在孵化场上想要打动一条龙的决心，即使一场严重的受伤威胁要让他错过龙蛋破裂、缔结终生羁绊的关键时刻，也依然如此，最终带来一个出人意料而又令人动容的印象。你的故事必须约5000字长。",
+      "prompt_reasoning": "True. The prompt is fully self-contained fantasy and specifies no external myths, brands, or texts to allude to, so a story with no clear allusions directly follows from the prompt's content and constraints."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear and chronological, moving from past setup to the injury, then the night before hatching, the hatching event, and an epilogue. There are a few brief retrospectives (e.g., the childhood memory of seeing the gold dragon, and a later-timeskip summary), but these do not repeatedly disrupt the main timeline or create frequent sharp jumps.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies the story events that must occur, but not the exact chronological handling. A mostly linear structure with brief flashbacks is a writerly decision rather than something directly required by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly, such as 'felt sad', 'almost cried', 'joy', 'nervous', and 'reluctant', rather than relying mainly on indirect body-language or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires emotional themes like determination, bullying, and an unexpected moving impression, but it does not require emotions to be stated explicitly rather than shown through action or metaphor. That expressive mode is a stylistic choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is structurally centered on one main arc: Kivin’s injury, his fear of missing the hatching, and the dragon choosing him. There are only minor secondary threads, such as his rivalry with Betli and the later brief note that Betli also bonds with a dragon years later, but they do not develop into substantial interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt mandates one central arc about Kivin's underestimation, injury, and bonding with the dragon. It does not require any secondary subplot, so the presence of one or two minor subplots is not directly prompt-driven."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately celebrates the protagonist. Kivin is framed as worthy, courageous, and morally admirable for his perseverance, gentleness, and loyalty, and the ending rewards him with successful bonding and future greatness rather than condemning him or presenting him as flawed in a tragic way.",
+      "prompt_driven": true,
+      "prompt_basis": "故事中基文是本登威尔中最瘦小的龙童，他总是被像贝特利这样的年长候选人低估和欺负，却仍努力证明自己的价值。描写他在孵化场上想要打动一条龙的决心，即使一场严重的受伤威胁要让他错过龙蛋破裂、缔结终生羁绊的关键时刻，也依然如此，最终带来一个出人意料而又令人动容的印象。",
+      "prompt_reasoning": "True. The prompt explicitly frames Kivin as an underdog who is bullied yet determined to prove his worth, and asks for an ultimately moving outcome. That setup strongly directs the narrative toward an affirmative, heroic treatment of the protagonist."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

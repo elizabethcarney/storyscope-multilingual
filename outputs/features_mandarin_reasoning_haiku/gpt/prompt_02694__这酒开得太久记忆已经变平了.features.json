@@ -1,0 +1,67 @@
+{
+  "story_title": "这酒开得太久，记忆已经变平了",
+  "prompt_id": 2694,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly expository and descriptive: long passages on cosmic history, the maze, the assembly hall, and the sound-effects are narrated without quotation. Direct speech appears only in short, scattered lines from the Voice of Arbitration, Fen Wang's heir, the Spore Gardener, the twin body, and Sidelin herself. These exchanges are brief and punctuate the narration rather than driving it, so dialogue is rare but present, not balanced or dominant."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is built almost entirely from invented cosmology (Wendimiatrix Σ, the Bell of Reversal, the Spore Gardener, the Burning King's heir). Explicit external references are scarce. The most identifiable are the Buddhist-derived 涅槃 (nirvana) in the list of resonances, and faint genre echoes such as 古神 (old gods) and 死星 (death stars). These are minor and do not shape the passage, so the density is low, though not zero. This fits 'one_or_two_minor_allusions' better than 'no_clear_allusions' because at least a couple of recognizable cultural or genre references appear."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never turns to a 'you' who is the reader. Second-person address appears only inside the fiction: the Resonance Throat's '诸位携声而来' and '请记得' are addressed to the assembled representatives, and Sultine's and others' lines are addressed to characters such as the Fire King's heir and the Spore Gardener. Nothing addresses the reader or audience as such, so the binary value is 'no'. The format rules require 'yes' or 'no' for binary features, so 'no' is used rather than the 'no direct address' label in the value list."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly all of the story's present-tense action takes place within one structure, the Wendimiatrix Σ vortex-maze and its assembly hall. Stella's journey in the coffin leads straight to the maze entrance, and the spiral corridor, the hall, and the simulated test spaces all belong to that same place. The vast cosmic backdrop and Stella's past wanderings through dead star graveyards, black hole horizons, and other civilizations are recounted as memory or summary rather than inhabited. Options 2 to 5 overstate the number of locales the story actually occupies."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative mostly proceeds in a straightforward chronological sequence: the assembly opens, each representative performs in turn, Stiline sings, the storm hits, and the ending follows. Disruptions are limited to a few expository leaps: the cosmic-scale opening summary, Stiline's ancient backstory, the recap of her twenty-seven eras of collecting 'tail-silence,' and the brief flash-forward at the close. Time manipulation (the rewinding bell) is diegetic and does not disrupt the narration's own order, so the story rates low on jump frequency and sharpness."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Stilin's quest to present her 'Lullaby' at the Resonance Assembly. The other representatives (the Fire King's heir, the Spore Gardener, the Reversal Bell monks, the Twin-Bodied) each get a single, self-contained episode that works as a thematic counter-argument, and they converge in the climax to shield her. Their contributions are real but brief, and none develops a substantive arc of its own, so the story has minor secondary threads rather than a multi-arc ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Stilin is framed sympathetically, and her weariness is treated as a legitimate response to an exhausted cosmos. The narrative does not simply endorse her, though. Her absolutist plan to end all existence is challenged by the Labyrinth, the other representatives, and her own doubt. She revises the Lullaby from a universal ending into a door available only to the exhausted, and she closes by acknowledging that continuers and ceasers each have their own courage. The protagonist is neither a heroic savior nor a condemned tragic flaw, but a figure whose stance is validated in part and tempered in part."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensations and figurative imagery rather than labels or bare action. Stellar's fatigue is rendered as something 'viscous' and 'inescapable', and her inner state appears as a 'string' that has been taut for ages and slightly loosens. Her chest stirs with 'a wave that could almost be called pain', and fear is described as a sense that 'nearly made her waver'. Emotional beats are repeatedly tied to physical or sensory correlates (the silence as 'a blanket delivered too late', the cold of the mycelium, the flicker of flame). Explicit labels appear only occasionally (e.g., '怜悯', '不屑'), and behavioral cues are secondary, so the metaphor-and-sensation mode is the most common."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ಒಂಟೆಯ ಬೆನ್ನು",
+  "prompt_id": 2683,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Dialogue is a major engine of the story. Many sections, especially the taxi negotiation, the costume exchanges, the reunion at the cart room, and the proposal, are built almost entirely from short, quick quoted exchanges. Narration is substantial in the opening, in the scene-setting of the club, and in the epilogue, but it mostly links and frames the speech rather than outweighing it. The text is not balanced in the sense of equal weight, and it does not reach the near-total dialogue dominance of option 5, because descriptive and interior narration remains throughout."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits three distinct physical locales: Perry's Fifth Avenue apartment (opening and epilogue), the yellow taxi (the ride and Lo Brad's commentary), and the Tallyho Club ballroom with its cart room (the central action). All are within Manhattan, but the story does not move across many separate sites within the region, so it fits the two-to-four range rather than the 'many within one region' option. Distant places such as Princeton and Birdland appear only as memories or passing references."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never addresses an explicit reader or audience. Second-person 'ನೀವು' appears only in generic similes and in characters' dialogue ('ನಿಮ್ಮ ಮನದ ಮನುಷ್ಯ', 'ನೀವು ಊಹಿಸಲಾರದ ಹೊತ್ತು'), which are generic rather than addresses to the reader. Rhetorical questions like 'ಆ ಜಗಳ ಏನಿತ್ತು?' are the narrator's own self-questioning, not reader address. The closing epigraph is attributed to a character and does not speak to the reader."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Beyond the Perry–Betty romance, the story runs several substantive secondary arcs that interweave with it: Lo Brad's fee negotiation and bodily discomfort inside the camel costume, Dan Dressler's courtship of Betty and his later role in the fake wedding, the Reedley/Trilby wedding-ceremony mix-up with its legal consequences, and Margaret Stanley's position among them. These form an ensemble structure rather than a single-thread plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Perry is shown with real faults: heavy drinking, passive avoidance of the relationship's future, a jealous and manipulative scheme to win Betty through a costume, and a rude reaction to Dressler. The narrative does not condemn him, though, and it grants him a sincere, self-aware proposal and a warm, comic resolution. That mix of flaw and earned sincerity fits neither heroic affirmation, tragic critique, nor full subversion."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story repeatedly names real cultural references: Fifth Avenue, Manhattan, Brooklyn Bridge, Scotch whisky, Standard Oil, the Princeton Art Club, the Tally-Ho Club, jazz, fox-trot and tango, the Birdland bar, and an Irish lullaby tune. These add period texture and a 1927 New York setting. They are not dense enough to form a very allusive texture, and the plot does not depend on decoding them, so the level is 'several allusions, not dominant' rather than 'frequent, shaping' (4) or 'very dense, relying on external references' (5)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often conveys feeling through bodily sensations and figurative images rather than labels or pure action. Examples include Perry's 'chest' sinking down a slope, a 'small fire burning in her chest', Betty's trembling hand, and a 'tree whose roots ran through his chest'. Explicit labels such as 'fear' appear only occasionally, and the story does not rely on action alone or on consistent ambiguity."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological. It opens in medias res with a brief analepsis about the quarrel and the three months of courtship, then proceeds linearly through the ball. The main disruptions are the opening frame, a few references back to the 'three months ago' history, and the epilogue, which jumps to the next morning and ends with a short coda on Mrs. Reedly's following day. These jumps are infrequent and mostly signposted, so they are not sharp enough to disrupt the overall flow, and a 2 fits better than a 3."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

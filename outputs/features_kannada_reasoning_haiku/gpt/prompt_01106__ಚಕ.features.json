@@ -1,0 +1,67 @@
+{
+  "story_title": "ಚಾಕು",
+  "prompt_id": 1106,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story takes place almost entirely within one family house: the kitchen, dining room, upstairs bedroom, the child's room, the study, and the hallway between them. The only other places are remembered in passing, such as the beach and garden photos stored in the camera, and the narrator never physically inhabits them. The setting stays confined to a single domestic space."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears only in short, scattered lines: the intruder's commands, the narrator's few replies, Bonnie's brief 'Amma?' and 'Sari, Amma!', and the final 'Good girl.' Most of the text is first-person interior reflection, memory, and descriptive narration, so dialogue is rare but clearly present. It is not almost absent (level 1), and it is far from balanced or dominant (levels 3 to 5)."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single continuous thread: the home invasion and its immediate aftermath. The narrator's reflections on her marriage, her memories, and the police statements serve the central event rather than forming independent secondary arcs with their own development. No separate subplot interweaves with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathizes with the mother and treats her compliance as a defensible protective strategy, but it does not present her as a clean heroine. She repeatedly questions whether she was brave, whether her choices were right, and whether her words to the intruder ('good girl' and her sustained obedience) made her complicit in some way. Her choices are framed as necessary yet morally costly, which fits a morally mixed evaluation rather than affirmative heroism, a fatal flaw, or subversion."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has only a few explicit external references: Christmas lights, a passing comparison to 'images in films' (ಚಿತ್ರಗಳಲ್ಲಿ ಕಾಣುವ ಅತಿರಂಜಿತ ಆಯುಧ), a tigress image ('ಹುಲಿಯಂತೆ'), a reference to a 'crime fiction' 'books' idea, and an exclamation to God ('ದೇವರೇ'). These are brief and minor, and none shapes the passage's texture. Several allusions appear, but they are not frequent or dominant, so the value is one_or_two_minor_allusions rather than higher levels."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks in first person to the story's world and characters. Her one direct second-person address, \"ನಿಮಗೆ ಕುಟುಂಬ ಇದೆಯಾ?\", is spoken to the intruder inside the fiction. The generic \"you\" in reflective passages (\"ನಿಮ್ಮ ನರಗಳು ಬೆಂಕಿಯಾಗಿದ್ದರೂ\", \"ನಿಮ್ಮ ಮಗುವಿಗೆ\") is aphoristic and generalized rather than addressing a reader or audience as such. Nothing breaks the fiction to speak to the reader, so the closest fit is \"no direct address\". Under the binary format rule this is recorded as \"no\"."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The core action is told in straight chronological order: the intruders arrive, demand valuables, the narrator leads them through the house, the child's voice interrupts, the men leave, and the police arrive. The disruptions are limited to a brief retrospective frame in the opening paragraph ('when I remember that moment now') and a flash-forward coda covering the following weeks and years. Those jumps are clearly signposted and do not scramble the main sequence, so the disruption is mild rather than sharp or frequent."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are mostly rendered through bodily sensations and figurative language: trembling hands, a cold feeling in the stomach, weakened knees, a heart that falls and then pounds, a dry throat, and a 'hold' on the finger. Metaphors such as 'a wave over the head' and 'a mask' carry the feeling. Explicit labels like 'fear' or 'shame' appear only occasionally, and behavioral cues are present but secondary to the interior bodily and metaphorical rendering."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

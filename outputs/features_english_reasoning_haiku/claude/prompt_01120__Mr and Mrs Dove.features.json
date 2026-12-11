@@ -1,0 +1,67 @@
+{
+  "story_title": "Mr. and Mrs. Dove",
+  "prompt_id": 1120,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story's meaningful physical spaces are all within London and its surroundings: Reginald's rooms on Clement's Lane, the walk to Kensington, the Pembridge Gardens house with its kitchen and conservatory, and the streets he walks home through. Surrey and Portobello Road appear only in memory or backstory. Portsmouth and Calcutta are future destinations that the characters never inhabit, so the story does not go multi-regional or international. Its locales are numerous but cluster in one city, which points to 'many within one region' rather than a small handful of distinct places."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears in the door and kitchen exchange and the conservatory conversation, but the story is dominated by long free-indirect narration: Reginald's interior reflection, the walk, and the descriptions of the doves and the house. Quoted speech is perhaps a quarter of the text, too much to call rare, but far from balanced or dominant. Of the given options, 'rare but present' fits best, since narration and interiority carry most of the text."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to a 'you' who is the reader. Every instance of 'you' is spoken within the story by a character to another character: Reginald's 'I want you to understand' and 'I'm not — I don't want you to think' are addressed to Anne, and Anne's 'You impossible man' and 'you should write to me from Calcutta' are addressed to Reginald. The story keeps its fictional frame closed and does not acknowledge an audience outside it, so the correct value is 'no' (no direct address). The schema lists three options but the format rules require yes/no for binary features, so I used 'no' to represent 'no direct address'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is centered on the Reginald-Anne romance. Its main secondary thread is the Mr. and Mrs. Dove strand, which develops across the story (the courtship history, the nest, the egg) and mirrors the human plot thematically. Gerald and Patterson appear only in passing. Together these make one or two minor subplots, not an ensemble of interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathizes with Reginald's courage in finally declaring his love and treats his self-awareness warmly. It also criticizes his cowardice and delay: he waited four years, admits he was 'too frightened' before, and Anne is 'angry with you for waiting until it was impossible.' The narrator calls his bravery 'either very brave or very stupid' and suspects the latter. He is neither heroized nor condemned, and the ending ('the honest territory between despair and hope') keeps his moral standing deliberately unresolved."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is largely realist and self-contained, with few explicit external references. The clearest allusion is the tortoise's name, Copernicus, which evokes the astronomer. Places such as Portobello Road, Kensington, Calcutta, and the Thames function mainly as setting rather than allusion, and the ship name Meridian is incidental. Because only one or two references carry any allusive weight and none shape the passage, the density is minor rather than several or frequent."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narrator most often names emotions directly: Reginald is 'envious' of the doves, 'resented' Anne's attentiveness, was 'frightened' when it was possible, and 'was not happy, precisely.' Anne is described as 'angry with you' and as laughing at things 'true simultaneously.' Embodied images appear too ('his heart did something complicated,' 'something in his chest'), but they are less frequent than direct labels. Behavioral cues carry much of the scene, but the narration usually states the feeling alongside the action. The ambiguity is mostly qualified rather than withheld, so suppression does not dominate."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative moves forward almost entirely in chronological order, following Reginald from pre-dawn to the walk home. Its temporal disruptions are mild and infrequent: the summary of four years of love, the backstory of the doves' acquisition at Portobello Road, and the brief prolepsis of the closing line ('He would write on the sixteenth'). These are embedded in reflection and do not disorient the reader or break the main sequence, so the score sits at the low end of the scale rather than the middle."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

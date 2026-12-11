@@ -1,0 +1,96 @@
+{
+  "story_title": "The Cup and the Cauldron",
+  "prompt_id": 2064,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and never addresses the reader as 'you' or 'reader'; characters speak only to each other, not to an audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any fourth-wall-breaking or reader address, nor does it require a narrative mode that would directly determine its absence. 'No direct address' is simply a normal authorial choice here, not something explicitly supplied by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage frequently invokes external religious and mythic material—Cerridwen, the Holy Grail, the Last Supper, the Holy Spirit, chi-rho marks, saints, abbesses, missionaries, and Christian symbolism. These allusions are not incidental; they structure the plot, themes, and character dialogue throughout.",
+      "prompt_driven": true,
+      "prompt_basis": "Elfrida's pagan vision calls for the Cauldron of Cerridwen, while Leonie's Christian revelation points to the Holy Grail.",
+      "prompt_reasoning": "The prompt explicitly requires central use of major mythic and religious referents: the Cauldron of Cerridwen and the Holy Grail, along with a pagan vision and a Christian revelation. Because those external traditions structure the story premise, a high allusion density follows directly from the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted speech across many scenes—meetings, campfire discussions, theological exchanges, and the climax—while still relying on significant narration and description. Dialogue is frequent but does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires two characters to travel together and reconcile opposing beliefs, which makes dialogue likely, but it does not specify how much of the text must be quoted speech versus narration. A dialogue-heavy balance is therefore a writing choice rather than a direct prompt consequence."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main quest is Elfrida and Leonie seeking the sacred object to heal the land. Secondary arcs include their interfaith relationship/developing mutual understanding and the smaller thread of Maren's illness and recovery, but these support rather than rival the central plot.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives a single main quest structure: Elfrida and Leonie must seek a mystical artifact to save the land and reconcile their beliefs. It does not explicitly require additional subplot lines such as side characters or secondary arcs, so the exact subplot density is not prompt-determined."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats the central protagonists, especially Elfrida as the leading focal figure, as sincere, brave healers whose actions save the land. Their flaws are minor and not the basis of a tragic or antiheroic judgment.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames Elfrida and Leonie as protagonists on a salvation quest for their dying land, which strongly cues a heroic treatment. However, it does not explicitly require an affirmative moral stance; the writer could have rendered them ambiguously or critically. So this value is not directly fixed by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear, moving from the rainy crisis through the journey and aftermath in chronological order. There are brief visions, remembered dreams, and a later epilogue jump of three months, but these do not strongly disrupt the straightforward temporal flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a straightforward quest sequence—dying land, visions, journey through forests, evading bandits, reconciling beliefs before the kingdom falls—which naturally supports linear chronology. Still, it does not explicitly specify timeline structure or forbid flashbacks, so the low discontinuity is not directly mandated."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct locales—Thornmere village, the healer’s cottage, the priory, the north road, the Ashwood, the bandit ridge, the three stones, the shadowless hill, the underground chamber, and the market square spring—but all remain within the same kingdom/region rather than spanning multiple regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "are compelled to seek a mystical artifact to save their dying land. The land is withered by endless rain and killing frosts, animals die, and people starve. Forced to travel together through dangerous forests and evade bandits, they must reconcile their opposing beliefs about the true nature of the sacred object before the kingdom falls.",
+      "prompt_reasoning": "The prompt explicitly calls for travel through dangerous forests, evading bandits, and acting before the kingdom falls, all in the context of saving their land. That premise directly implies multiple distinct locations within a single threatened region rather than one room or multiple worlds."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—terror, longing, humour, resolve, doubt, satisfaction—rather than relying mainly on bodily metaphor, action-only cues, or sustained suppression.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt establishes high-stakes suffering and ideological conflict, which makes emotional expression likely, but it does not dictate whether emotions are conveyed through explicit labels, bodily metaphors, behavior, or suppression. That stylistic mode is the writer's choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

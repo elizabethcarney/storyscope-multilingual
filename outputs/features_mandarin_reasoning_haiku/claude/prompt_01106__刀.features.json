@@ -1,0 +1,67 @@
+{
+  "story_title": "刀",
+  "prompt_id": 1106,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story takes place almost entirely within one home: the living room, kitchen, dining room, stairs, hallway, and the narrator's and daughter's bedrooms. Outside places (the library book, the flea market chair, the beach photograph, the grandmother's silver) appear only as memories or objects, not as settings the story moves through. The single house is the meaningful, continuous locale, so the answer is one primary location rather than several distinct locales."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in short, clipped exchanges (the intruders' commands, the 'Mom?' moment with Bonnie, the police officer, the breakfast exchange), but most of the text is first-person interiority, memory, and physical description. Dialogue is present throughout but far from balanced with narration, so option 2 fits better than the balanced option 3."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is narrated in first person and never addresses the reader as a reader or audience. The second-person 你 appears only in the narrator's internal voice, as self-address (e.g., 你不知道那个矮个子下一秒会做什么, 她刚才信了你), and in dialogue with the intruders or Bonnie. The closing italic coda reflects on the narrator's future ('以后的某天，我会解释') without turning to an outside reader. The prompt lists 'yes' and 'direct address present' as alternatives, but the binary format rule requires 'yes' or 'no', so 'no' is the applicable answer."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: the Norns and the World Tree of Norse mythology, which recur in sections two, eight, and ten and frame the narrator's thinking about fate; the Nikon brand name; the metro card; and a library book on Nordic myth. The Norns motif gives the passage some shaping force, but most of the text is interior, domestic, and realist, and the allusions are few and spread out. That fits 'several allusions but not dominant' better than 'frequent allusions that shape the passage' or a very dense allusive texture."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is a single, unified home-invasion episode. The secondary threads (the grandmother's silver, the father's photo, the Norse myth of the Norns, the letter opener in the drawer) work as motifs and reflections on one central situation rather than as independent arcs that develop and interweave with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is sympathetic and her love for her daughter is never in doubt, but the text does not simply affirm her. She complies with the intruders, hides and then leaves the letter opener in the drawer, and admits to a 'more selfish' fear of her own. She also cannot decide what to do with the knife at the end. The narrative holds her protective instinct and her self-interested compromises in tension rather than judging her as heroic, tragically flawed, or antiheroic."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story unfolds almost entirely in linear real time across one night and into the next morning. Disruptions are limited to brief analepses (the curtain from four years earlier, Bonnie's past illness, the photo on the wall), occasional retrospective framing ('事后我想', the closing 'future' coda), and a few small foreshadowing remarks. These are frequent enough to be noticeable but are short and never scramble the sequence of events. A 2 fits better than 1, since the retrospective frame and recurring memories do interrupt the flow, and better than 3, since there are no sharp, disorienting jumps."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are mostly conveyed through bodily sensations and figurative language: a trembling hand she presses flat, a heart that 'stops for a beat,' a throat that tightens, intestines 'twisted into a knot,' and tears that arrive without sound. Metaphors carry much of the feeling, such as the word 'friend' as 'a stone that doesn't fit,' the knife as a 'possibility' that becomes 'reality,' and the sentence about the child's face as 'a line of poetry.' Explicit labels appear only occasionally (e.g., 'shame,' 'worry,' 'fear'), and pure behavioral description or consistent ambiguity are not the dominant modes. The suppression is itself expressed through physical detail, so the embodied category fits best."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

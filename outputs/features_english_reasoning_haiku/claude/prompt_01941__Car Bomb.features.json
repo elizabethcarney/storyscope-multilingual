@@ -1,0 +1,67 @@
+{
+  "story_title": "Car Bomb",
+  "prompt_id": 1941,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly the entire story takes place in one location: a half-empty car park beneath the Jervis Centre in Dublin, where Nell and Alex talk and reconcile in the car. The other places, including the Capel Street restaurant, the flat, the Liffey, and the home they drive back to, appear only in memory, text messages, or closing mentions. They are not inhabited on the page, so the story does not meaningfully move between several locales."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has no allusions to literary, mythic, or historical texts, and no brand names. Its only external references are Dublin place names (the Jervis Centre, Capel Street, the Liffey), which mainly anchor the setting rather than evoke other works or cultural material. These are minor, so the density falls at 'one or two minor allusions' rather than 'no clear allusions.' The heron is a recurring image, not an allusion. The rating is 2 rather than 1 only because the Dublin landmarks give the text a light cultural grounding."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The opening third is almost entirely interior narration (the wait in the car, the texts, the heron photo), with little or no quoted speech. The car park confrontation and reconciliation are dialogue-heavy, with short exchanges and brief narrative beats between them. Overall the text is close to an even split, which rules out the mostly-narration and dialogue-dominant extremes. It is not clearly 'frequent dialogue with narrative linking' either, because the long interior passages carry much of the story."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is written in close third person, filtered through Nell's perception, and never addresses the reader or an audience as such. The only second-person language is generic (\"the kind of night that made the city feel like it had turned its collar up and walked away from you\"; \"the way you'd say a word in a language\") or is directed at Alex within dialogue. Nothing breaks the fictional frame to speak to a reader. The value uses the feature's listed option, though the binary rule's \"yes\"/\"no\" wording would otherwise suggest \"no.\""
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is a single, tightly focused scene between Nell and Alex. Hannigan, Ciara's birthday dinner, and the heron are context or motifs that explain the conflict, not secondary arcs that develop or interweave with the main plot. None of them receives its own progression or resolution, so 'one_or_two_minor_subplots' overstates their role."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is sympathetic toward Nell and treats her hurt as legitimate, but it does not present her as heroic. It gently notes her pride and petulance (sitting in the cold to 'be angry at me more efficiently', 'paying for that particular brand of pride') while also showing that Alex's neglect caused the rift. The stance is warm but balanced, not a clear celebration or a critique of a tragic flaw, and it is far from subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told almost entirely in real time, moving forward through the car park scene from 9:30 to the drive home. The few departures from chronology are brief, clearly marked memories: the dinner Nell left early, the heron photo sent on Tuesday, the weeks of rehearsed conversations, and the 3 a.m. waking. They are embedded in the present action without confusing the sequence, and the narrative returns smoothly to the present each time. This is more than none, since there are several analepses, but they are gentle and rarely disorienting, so a low score fits better than a middle or high one."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly rendered through the body and through figurative imagery. Nell's cold ankles and forehead against the wheel, her throat doing 'something inconvenient,' her eyes 'doing something she'd have preferred they didn't,' the knot in Alex's chest that loosens, and the rain as 'distant applause' all carry feeling through physical sensation and metaphor. Explicit emotion labels do appear, such as 'I was angry' and 'I think I've been scared,' but they are sparse. Behavioral cues like the hand-holding and kissing are frequent but usually sit alongside bodily or metaphorical description rather than replacing it. The emotions are not consistently ambiguous or suppressed, since both characters state their feelings openly in dialogue."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

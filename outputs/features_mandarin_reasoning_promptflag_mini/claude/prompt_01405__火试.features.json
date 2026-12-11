@@ -1,0 +1,96 @@
+{
+  "story_title": "《火试》",
+  "prompt_id": 1405,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration speaks about characters and events, but it does not directly address the reader or audience with second-person commentary or explicit audience invocation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story about Uncle Remus and the people listening to him, but it does not ask for any direct address to the reader or audience. So whether the narration breaks the fourth wall is a stylistic choice by the writer, not something the prompt requires."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted speech throughout the frame and the embedded tale, with many exchanges between characters. However, narration and description still regularly connect scenes and provide setting, so dialogue is frequent but does not fully dominate.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about Uncle Remus preparing to tell a new Br'er Rabbit story and to handle tension among the listeners. That naturally encourages a frame with conversation, but it does not specify how much dialogue versus narration the final story should contain. The balance is therefore not directly determined by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear external allusions to specific texts, myths, history, brands, or cultural artifacts beyond its own invented folktale framework. References to Br'er Rabbit are embedded in the storyworld and function as internal narrative material rather than as dense external allusion.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires a Br'er Rabbit story, which means references to that folklore cycle are built in. However, the feature is about allusions to external texts, myths, history, brands, or cultural artifacts; the prompt only supplies one named story tradition, not a dense network of outside references. So this low allusion density is not directly forced by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of places: the Wattden farm kitchen/house, Remus Uncle's small cabin, and in the embedded tale the forest village, hill/hollowed places, and a cave. These are several locales, but they remain within one general rural region rather than spanning many regions or countries.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the main characters and the storytelling situation, but it does not fix exact locations beyond the implied setting of a story about Uncle Remus. Any particular number of locales, such as a house, cabin, forest, or cave, is a choice made by the writer rather than something required by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around one main conflict about the correct wording of Br'er Rabbit's line, with a secondary embedded tale about the empty chair and community leadership. These are interwoven, but there are not multiple independent subplot threads.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does require one main conflict: a dispute from the night before about a detail's truthfulness, and it also requires the new Br'er Rabbit story to touch or resolve that conflict. But it does not call for a secondary embedded subplot or additional arc beyond that central setup, so the presence of only one or two minor subplots is not directly specified."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative ultimately treats the protagonist, Uncle Remus, positively for resolving conflict through wisdom and inclusion, but it also keeps a measured, morally mixed stance by emphasizing multiple truths and refusing a single definitive version. The ending is conciliatory rather than purely heroic or critical.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story that '巧妙地触及或化解听众之间这场未明说的冲突' and that tests Uncle Remus's skill while he navigates differing personalities and beliefs. That setup can support a nuanced or mixed moral stance toward him, but it does not explicitly require an ambivalent evaluation. The moral framing is therefore not directly dictated by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ feelings are mostly shown through actions, gestures, tone, and posture (e.g., silence, shifting expressions, tightening or loosening hands, pauses) rather than direct emotion labels or heavy sensory metaphors. Some explicit emotion words appear, but they are not the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt says the story should show Uncle Remus handling different personalities and beliefs and resolving tension, but it does not specify how emotions must be expressed. Whether emotions are conveyed mostly through gestures and actions rather than explicit labels is a stylistic choice, not a direct consequence of the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative makes several clear jumps across time: from the initial present evening to 'last night,' then to 'the next evening,' then into the framed folktale that spans multiple days (three days of arguing, day five to day seven, etc.), and finally back to the present aftermath. These shifts are frequent and noticeable, though still organized rather than chaotic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly includes a backstory from 'the previous night' and a current storytelling situation, and it also requires a new Br'er Rabbit story that can unfold as part of the tale. That makes some time shifting likely, but the prompt does not require the specific number or sharpness of temporal jumps found in the story. So the high discontinuity is not directly specified."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 0,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

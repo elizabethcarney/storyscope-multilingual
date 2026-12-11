@@ -1,0 +1,67 @@
+{
+  "story_title": "Muir on Shasta",
+  "prompt_id": 1109,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial narration and description, but also frequent direct dialogue throughout key scenes (especially the ascent, sheltering at the fumarole, and the concluding conversation), creating a fairly balanced mix rather than dialogue-dominant text."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is narrated in third person and later framed through letters and reports, but it does not directly address the reader or audience as 'you' in the narration itself."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit allusions that shape the narrative: John Muir, Mount Shasta, Yosemite, the 1875 blizzard, James Hutton, Siccar Point, the Academy of Sciences, and references to geological concepts and historical context. These are woven throughout, though the story is still primarily original narrative rather than an allusion-dense collage, so the density is high but not maximal."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the Sacramento Valley/Sisson Hotel area at the start, the ascent on Mount Shasta, the summit fumarole during the storm, and the post-storm summit/descent context. These are more than one locale but not many or multi-regional."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has one main arc (the ascent/survival on Mount Shasta) with a secondary companion arc around Bixby’s scientific perspective and its convergence with Muir’s revelation. There are not multiple ensemble-level subplots interwoven, just a minor companion thread."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately presents Muir as a morally admirable figure whose revelation leads to gratitude, ecological responsibility, and advocacy for the natural world. Despite his intensity, the story frames him positively and heroically rather than critically or antiheroically."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly and explicitly jumps across temporal scales: present action, flashbacks to earlier ascent, retrospective explanations, geological deep time, and epilogue references to later writings. These shifts are frequent and often abrupt, strongly disrupting straightforward chronological flow."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often conveys emotion through physical sensation and metaphorical experience—heat, cold, vertigo, dissolution, pressure, and bodily reactions—rather than through direct emotion labels or purely behavioral cues."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

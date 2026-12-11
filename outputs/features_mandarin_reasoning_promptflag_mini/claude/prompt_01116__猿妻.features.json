@@ -1,0 +1,96 @@
+{
+  "story_title": "猿妻",
+  "prompt_id": 1116,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is introspective and second-person is not used to directly address the reader or audience; any 'you' language is generalized or internalized rather than an explicit address to the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for fourth-wall breaking or direct address to the reader. It specifies Anne’s psychological situation and settings, but not narration that speaks to the audience."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits several distinct but limited locales: Skull Island, the New York Museum, the circus tent, and the New York restaurant/boarding or hotel spaces. These are more than two, but they remain within one broader regional frame rather than spanning many regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "从骷髅岛高处的丛林巢穴，到纽约市一座博物馆里荒凉的凹龛，再到一顶肮脏破败的马戏副业帐篷",
+      "prompt_reasoning": "The story’s locale variety is directly suggested by the prompt, which names several specific places Anne moves through: Skull Island, a New York museum, and a dirty, dilapidated circus side-show tent. That makes multiple distinct locales a prompt-supplied feature."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is centered on one main arc—Anne's struggle with memory, identity, and the meaning of her experience with Kong—while a few secondary threads (Jack, the museum/circus framing, and her reality-testing) support that core. They intertwine, but they do not develop into multiple independent subplot arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers a single main arc: Anne’s struggle with broken reality, trauma, and loss. It also mentions several major situations and relationships, but it does not require multiple independent subplot arcs; those are a writing choice rather than a direct prompt constraint."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not present Anne as purely heroic or flawed. It treats her as a traumatized, self-questioning protagonist whose perceptions are unstable, and ultimately validates her survival and self-definition without fully resolving moral certainties. The stance is sympathetic and mixed rather than celebratory or condemnatory.",
+      "prompt_driven": true,
+      "prompt_basis": "安·达罗——“猿妻”——在大猩猩死后，发现自己的现实支离破碎，自己在创伤记忆与不同版本的人生之间无尽循环",
+      "prompt_reasoning": "The prompt explicitly frames Anne as a tragic, suffering figure who is struggling with identity, truth, and loss, which naturally encourages an ambivalent or morally mixed stance rather than a purely heroic or condemnatory one."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The text alternates between extended narration/description and substantial quoted dialogue. Dialogue appears repeatedly in key scenes (museum, circus, conversation with Jack), but narration and interior reflection still occupy roughly the same overall weight, so it is best described as a balanced mix rather than dialogue-dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue the story must contain, only what it should be about. The dialogue-to-narration balance is therefore a stylistic choice, not directly dictated by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several clear allusions and references to external cultural material: King Kong, Skull Island, Empire State Building, New York Natural History Museum, Carl Denham, and the 'Beauty and the Beast' formula. These references are frequent enough to shape the texture and meaning of the story, but the prose is not dominated by dense allusive layering beyond this filmic/mythic frame.",
+      "prompt_driven": true,
+      "prompt_basis": "安·达罗——“猿妻”——在大猩猩死后\n从骷髅岛高处的丛林巢穴，到纽约市一座博物馆里荒凉的凹龛，再到一顶肮脏破败的马戏副业帐篷",
+      "prompt_reasoning": "The prompt explicitly invokes King Kong-related figures and settings and the human-versus-monster frame, which naturally supplies a number of external cultural references. Even so, the exact density of allusions is not fully mandated; only the core reference field is."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across times, locations, and mental states: from Skull Island to the museum, circus tent, memories of the past, and recurring dream cycles. These shifts are frequent, abrupt, and often disrupt linear chronology, with several nested flashbacks and looping returns.",
+      "prompt_driven": true,
+      "prompt_basis": "发现自己的现实支离破碎，自己在创伤记忆与不同版本的人生之间无尽循环\n从骷髅岛高处的丛林巢穴，到纽约市一座博物馆里荒凉的凹龛，再到一顶肮脏破败的马戏副业帐篷",
+      "prompt_reasoning": "The prompt explicitly asks for Anne’s experience across fractured realities and different versions of life, and it names multiple settings and looping trauma memory. That strongly implies disruptive time shifts and non-linear chronology."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mostly through physical sensations and figurative language—tightening in the chest, internal collapse, trembling hands, pressure, drifting, and metaphors like a shrinking balloon or cracked time—rather than direct labels alone.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly emphasizes Anne’s desperate struggle, trauma, loss, and fractured reality, which naturally encourages emotion to be conveyed through bodily and metaphorical experience. However, the specific choice to render emotion mainly through sensation and metaphor is still a stylistic implementation rather than a strict requirement."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 2
+    }
+  }
+}

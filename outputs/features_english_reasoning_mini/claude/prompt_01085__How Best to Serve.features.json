@@ -1,0 +1,67 @@
+{
+  "story_title": "How Best to Serve",
+  "prompt_id": 1085,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial quoted speech and many extended narrative passages. Dialogue appears repeatedly in meetings and conversations, but narration and interior reflection remain equally prominent, so it is best described as a balanced mix rather than dialogue-dominant or mostly narration."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience with 'you' or similar second-person address. It remains internally focused on the protagonist's perspective and thoughts."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct locales, but they are all concentrated in and around Flint, Michigan and nearby Michigan-adjacent places (Saginaw Street, courthouse square, Exchange Hotel, churchyard, Detroit referenced as a contact point). It is not limited to one room or building, yet it is also not broadly multi-regional over the whole narrative."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is structurally centered on Emma/Frank's decision to enlist, with only a few secondary threads interwoven: the shop business/logistics, brief interactions with Morse, Reid, and Mrs. Hartwell, and the symbolic role of Fanny Campbell. These add texture but do not form multiple independent arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately presents the protagonist positively as courageous, principled, and capable of meaningful service. Although her life involves disguise and tension, the ending validates her choice and frames it as heroic self-realization rather than moral compromise."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story moves mostly chronologically, but it repeatedly jumps backward and forward in time: from April 12 to April 13, then to April 15, then back to Emma's earlier history, then ahead over the next two weeks, then to Monday, Wednesday, and May 1. These shifts are clear and frequent enough to disrupt simple linear flow, though not so fragmented as to make chronology hard to follow."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit allusions that matter to its texture—Fanny Campbell, Marcus Aurelius, McGuffey's, Tennyson, Fort Sumter, Lincoln's call for volunteers, and biblical language—but they are not overwhelming or densely layered enough to dominate every paragraph. The story's style is shaped more by historical realism and inward narration than by constant external reference."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story directly names emotions and internal states repeatedly, such as 'afraid,' 'longing,' 'admiration,' 'tenderness,' and 'brave,' rather than relying mainly on metaphor or purely behavioral hints."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

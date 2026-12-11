@@ -1,0 +1,96 @@
+{
+  "story_title": "母亲还是继母",
+  "prompt_id": 1093,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is overwhelmingly centered on one main place: the train station platform and its adjoining waiting hall/office area. Although it briefly mentions the station’s interior spaces and nearby routes in dialogue, the action meaningfully remains within this single station locale throughout.",
+      "prompt_driven": true,
+      "prompt_basis": "在一处混乱的火车站台上",
+      "prompt_reasoning": "The prompt explicitly requires the story to be set \"在一处混乱的火车站台上\" and to keep the action focused there, so a single primary location is directly mandated."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial direct dialogue in the central confrontation, but it is still heavily supported by narration, description, and internal reflection, so it reads as a balanced mix rather than dialogue-dominated.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any dialogue-to-narration balance. It only asks for a short story with certain events and themes, so the amount of quoted speech is a stylistic choice by the writer."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays focused on the characters and events and never directly addresses the reader or audience with 'you' or equivalent second-person address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or audience. The story requirements are entirely about plot and characterization, so whether the narration breaks the fourth wall is not prompt-driven."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is grounded in immediate narrative detail and social realism, with virtually no explicit references to outside texts, myths, historical events, brands, or cultural artifacts beyond generic institutional terms like 'charity office' or 'station'. The allusive texture is minimal rather than referential.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt contains no instruction to use historical, literary, mythic, or pop-culture allusions. It asks for a socially grounded dispute at a train station, so low allusiveness is a writerly choice rather than a prompt requirement."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story centers on one main conflict—the disputed motherhood of the baby—with only minor secondary threads such as the station chaos, the legal procedure, and the impending train departure. These support the main arc rather than forming separate substantial subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies one central conflict: a custody dispute over a baby, with no request for additional subplots. Any minor supporting threads are optional narrative elaborations, not required by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not fully endorse or condemn either protagonist figure. It presents the birth mother as negligent but desperate, and the adoptive caregiver as protective but technically unlawful, ultimately treating both with sympathy and moral complexity rather than giving a single heroic or tragic judgment.",
+      "prompt_driven": true,
+      "prompt_basis": "偷窃与遗弃的指控之间，如何艰难地界定真正的母亲身份；并在火车驶离之际，让这两个绝望女人之间对照料产生出一种意想不到的理解",
+      "prompt_reasoning": "The prompt explicitly frames the situation as morally complex: the caretaker has raised the baby for seven months, the birth mother abandoned it, and Harvildar must distinguish between theft and abandonment. That setup directly calls for an ambivalent moral stance."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is mostly linear, but it contains several noticeable temporal shifts: references to events seven months earlier, prior illness, and backstory revealed through dialogue. These jumps clarify context but do not fully fragment chronology, so the disruption is moderate rather than extreme.",
+      "prompt_driven": true,
+      "prompt_basis": "一位巴贾林女人已经抚养了一个婴儿七个月，而孩子的生母曾经抛弃过它，如今却要求把孩子要回去",
+      "prompt_reasoning": "The prompt requires the story to cover events from seven months earlier, since one woman has been raising the baby for seven months and the birth mother's prior abandonment must be explained. That encourages some temporal backstory, though not a particular amount of discontinuity."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ emotions are directly named throughout the story, such as anger, shame, fear, grief, resentment, and tenderness, rather than being left only to gesture or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not prescribe how emotions must be conveyed. It requires an emotionally charged conflict, but not explicit emotion labels, so this is a stylistic decision by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

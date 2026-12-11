@@ -1,0 +1,96 @@
+{
+  "story_title": "Flower, Mercy, Needle, Chain",
+  "prompt_id": 2800,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person throughout and no character or narrator directly addresses the reader or audience with 'you' or equivalent direct address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not explicitly require direct address to the reader, and nothing in it specifies second-person narration. A third-person, non-addressing style is a writerly choice rather than a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated and described, with only occasional quoted exchanges between Shiron and Sen or Shiron and Eren. Dialogue is meaningful but clearly subordinate to extended exposition and interior narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about Shiron and her mission, but it does not specify how much dialogue versus narration the story should contain. A low-dialogue balance is therefore not directly determined by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is richly imaginative, but it does not rely on explicit external allusions to recognizable texts, myths, history, brands, or cultural artifacts. References like Omega, saints, or prayer wheels function as original worldbuilding motifs rather than clear external citations, so allusive density is low.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt contains no requirement for external allusions to other texts, myths, history, brands, or cultural artifacts. Any sparse allusiveness is a matter of the story's stylistic invention, not something the prompt explicitly supplies."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves from Blackwheel Station to the wet colony world Ilex Minor/Drosswake and references many other worlds, systems, and routes across the galaxy, so it clearly inhabits more than a few locales and spans multiple regions rather than a single place.",
+      "prompt_driven": true,
+      "prompt_basis": "as she leaves Blackwheel Station to embark on a grim mission. Shiron must meticulously locate and eliminate descendants of Arighan's line across various worlds",
+      "prompt_reasoning": "The prompt explicitly requires Shiron to leave Blackwheel Station and undertake a mission across 'various worlds,' which directly implies a multiworld scope. That makes a high location-variety value a direct consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by one main arc—Shiron’s mission to kill descendants of Arighan’s line to prevent Ω—but it contains a small secondary arc around her farewell and exchange with Abbot-Recorder Sen, plus the brief institutional/archival context of Blackwheel. These are supportive rather than fully separate subplots, so it is not an ensemble structure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centrally specifies one main arc: Shiron's grim mission to locate and eliminate descendants to prevent the Flower from being unmade. It does not explicitly request any secondary subplot, so a small supporting subplot structure is not directly dictated by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative presents Shiron as tragic and duty-bound, but she is also a killer of innocents and the story emphasizes the moral cost of her necessary violence. It neither fully condemns nor fully celebrates her; instead it frames her as a morally mixed protagonist acting under grim cosmic necessity.",
+      "prompt_driven": true,
+      "prompt_basis": "the heavy burden of her unique immortality and the quiet grief accompanying her necessary violence",
+      "prompt_reasoning": "The prompt frames Shiron as a necessary but grim killer, emphasizing her 'heavy burden' and 'quiet grief' while describing 'necessary violence.' This directly supports an ambivalent or morally mixed narrative stance toward her."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly proceeds forward in time, but it repeatedly interrupts linear flow with extensive retrospection, alternate-past references, and memory/possibility sequences (e.g., multiple possible pasts, prior deaths, earlier departures). These shifts are frequent and noticeable, though not so disorienting that the story becomes nonchronological throughout.",
+      "prompt_driven": true,
+      "prompt_basis": "in a universe where all possible pasts funnel toward a single fixed ending, Ω",
+      "prompt_reasoning": "The prompt explicitly invokes 'all possible pasts' and a universe where those pasts 'funnel toward a single fixed ending, Ω,' which invites temporal complication and discontinuity. The story's time shifts are therefore strongly rooted in the prompt's premise."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly, such as grief, fear, pain, gentleness, and despair, rather than relying mainly on implication or only bodily cues.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the heavy burden of her unique immortality and the quiet grief accompanying her necessary violence",
+      "prompt_reasoning": "The prompt explicitly calls for the 'heavy burden' and 'quiet grief' of Shiron's situation, which directly encourages emotions to be named outright. It does not require a specific stylistic mode, but explicit emotional labeling is clearly grounded in the prompt's requested themes."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "女皇之戒",
+  "prompt_id": 1075,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is a first-person, introspective memoir that never turns to a reader or audience as such. Its few second-person forms are generic or self-directed: 'any person could tell me this' (任何人都可以这样告诉我) and 'to accompany you through the rest of the road' (陪你走完剩下的路), which read as universal phrasing rather than an address to the reader. The 'no direct address' value fits better than 'yes, direct address present.'"
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is almost entirely interior reflection and description. Direct speech appears only three times: Mimi's remark about the German-bought dollhouse, the coworker's comment about drinking plain water from the glasses, and the vendor's 'take anything for two yuan.' Dialogue is present but rare, so it fits better than 'almost no dialogue' (which would suggest none or nearly none) and far better than any option where speech is balanced, frequent, or dominant."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales (the childhood street and sand pile, Miimi's house and its toy house, the narrator's successive apartments, the colleague's friends' old apartment in the north of the city, the flea market, the school-gate kiosk), but all sit within one city and its outskirts, such as the suburban landfill. It never leaves the regional frame, so it is not two-to-four locales, and it is not multi-regional or multiworld."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains only a few explicit external references: the IKEA brand (宜家, mentioned as a place where the narrator shops), the Persian carpet (波斯地毯) glimpsed in a picture book, and a passing mention of Germany as the source of a cousin's gift. None of these is a myth, a historical event, or a literary text, and none shapes the passage's structure. The 'Queen's ring' title is a playful invented name rather than an allusion. This fits 'one_or_two_minor_allusions' better than 'several_allusions_but_not_dominant', since the references are brief and incidental rather than a recurring allusive texture."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is structured as linked episodes rather than a single plot driven by one conflict. The Mimi episode (the dollhouse and the 'complete' home), the Lambeth glasses anecdote, and the flea-market ring encounter form secondary strands that echo the main ring motif. None of them develops into a fully independent arc with its own climax, so they are minor subplots, not an ensemble of interwoven arcs. 'No significant subplots' understates these recurring strands, and 'multiple interwoven subplots' overstates them."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is treated with empathy. Her longing is presented as a lasting wound, and the ending ('它不疼。它只是在。') accepts it rather than condemning it, which rules out 'critical_tragic_flaw' as the dominant stance. The text also marks her self-deception, as when she admits she has been 'pretending' she cannot articulate what she lacks, and her fixation on a five-cent toy and a self-imposed sense of unworthiness are shown with some distance. Neither heroic affirmation nor subversive antiheroism fits the restrained, reflective tone, so the evaluation is mixed: sympathetic yet not uncritical."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are mostly rendered through bodily sensation and figurative language rather than labels or action alone. Examples include 'a nearly physical pain' at Mimi's house, a sadness that is 'diffuse, like fog,' a feeling that is 'dull and persistent,' and the closing 'it is not painful, it only is.' Explicit labels such as 'sadness,' 'fatigue,' and 'frustration' appear occasionally, and the narrator sometimes admits to hiding feelings, but these are secondary. Behavior alone does not carry the emotional content, and the feelings are not consistently ambiguous or suppressed, since the narrator articulates them at length through imagery."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story moves between childhood (the 1970s-era sand pile and the lost ring at age nine), the intervening forty years, and a present-day flea-market frame. The shifts recur throughout: the Mimi memory from fourth grade, the adult relocations, the coworker anecdote, and the recent flea-market scene. However, each jump is clearly signposted by section breaks, phrases such as '四十年了' and '前些天', and a steady first-person retrospective voice, so the disruption is noticeable but not sharp or fragmentary. That places it at a moderate level, above a straightforwardly chronological narrative (1-2) but well below highly disordered or nonlinear structure (4-5)."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

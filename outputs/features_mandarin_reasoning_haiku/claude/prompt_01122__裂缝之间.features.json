@@ -1,0 +1,67 @@
+{
+  "story_title": "裂缝之间",
+  "prompt_id": 1122,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears regularly throughout, especially in the chapter-four and chapter-six exchanges, and is substantial in places. However, large stretches are interior reflection and descriptive narration (the chapter-one train passage, the wall and crack descriptions, Emma's night thoughts in chapter five, and the closing chapter-eight passage), so it is not frequent enough to dominate. The balance is mixed rather than dialogue-led (4 or 5) or narration-led (1 or 2)."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a few explicit external references: the brands Uber (优步) and Honda (本田), the cocktail gin and tonic, and the Victorian-era architecture and Gray Street as a local landmark. There are no literary, mythological, or historical allusions that shape the text. The allusive texture stays minimal, so the best fit is one or two minor allusions rather than several or a dense external-reference texture."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close third person, focalized through Emma, and never turns to the reader with second-person address or an explicit 'you, dear reader' gesture. Characters address only each other (Emma and Prentice, in dialogue), and the closing line ('窗外，纽卡斯尔的天空彻底亮了。') describes the scene without acknowledging an audience. The value is 'no' under the binary format rule, which matches the 'no direct address' option in the feature's value list."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "Most of the story takes place in one house in Jesmond, Newcastle, which is the primary locale. The narrative also meaningfully inhabits a train carriage, Newcastle Central Station, and the car ride through the city, with York and London appearing only briefly or as memory. That makes roughly three to four distinct physical locales, all within the North of England, so the count fits 'two to four' better than 'many within one region' (which implies a wider spread of places) or a single location."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Emma's visit to Prentice and the sealed cracks. Secondary threads add depth without forming an ensemble: Emma's past guilt and cowardice in their former relationship, the implied estrangement from Prentice's sister in Edinburgh, and the medication and treatment question. These are real but minor, and they do not form multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Emma (the focal protagonist) is self-critical: she calls herself a coward for abandoning Prentice five years earlier. The narrative does not condemn her, though. She shows real care by coming, calling a doctor, and writing a log entry. But the story also implicates her: she joins his ritual of sealing cracks, quietly validates his delusion by feeling the cold spot, and ends by wavering between rational concern and his frame. Her motives are presented as mixed, not clearly heroic or clearly tragic."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The present-day narrative moves forward almost continuously, from the train at York through Newcastle, the house, the night, and the morning. Backward reach is limited to brief, clearly marked recollections: the five-year-old breakup, the three-week-old phone call, and the 'two years ago' and '14 months ago' facts about the cracks. These are signposted and do not scramble the sequence. The dated pencil notes on the wall are presented as records, not as disruptive jumps. Sharp, disorienting temporal leaps are absent, so the disruption is occasional and mild rather than frequent or sharp."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensation and figurative description rather than labels or action alone. Examples include Emma's throat tightening ('喉咙紧了一下'), her stomach clenching, goosebumps on her spine, fingertips going cold, a racing heartbeat, and Prentice's voice as a 'drowning' struggle and a rope wearing thin. Explicit labels like '懦夫' and '疲惫' are sparse, and the story is not purely behavioral (it has interior monologue and dialogue), nor is it consistently ambiguous, since the characters' feelings are repeatedly rendered through the body."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

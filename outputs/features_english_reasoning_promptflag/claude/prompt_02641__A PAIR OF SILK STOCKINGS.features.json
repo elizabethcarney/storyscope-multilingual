@@ -1,0 +1,96 @@
+{
+  "story_title": "A PAIR OF SILK STOCKINGS",
+  "prompt_id": 2641,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains in third person and never addresses 'the reader' or 'you' as an audience; occasional generalizing phrases do not function as direct address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies story content, protagonist, and key events, but it does not require or forbid direct address to the reader. The absence of fourth-wall breaking is therefore a stylistic choice rather than a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several meaningful locales—Mrs. Sommers's home/kitchen, streetcar/cable car, dry goods store and departments within it, restaurant, theatre, and city streets—but all are within a single urban area rather than across multiple regions.",
+      "prompt_driven": true,
+      "prompt_basis": "beginning with the purchase of silk stockings. Follow her through a day of luxurious escape—from a fine restaurant to a theatre matinée—as she momentarily reclaims a sense of belonging and pleasure, only to conclude with a poignant longing for that feeling to last indefinitely on a cable car.",
+      "prompt_reasoning": "The prompt explicitly requires movement through several locations during the day of escape, including the purchase of silk stockings, a fine restaurant, a theatre matinée, and ending on a cable car. That directly drives a story with many locales within one urban region."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only limited explicit cultural reference points, chiefly the mention of a French play and vague references to literary magazines and theatre culture. These references lightly situate the social world but do not create a heavily allusive texture or depend on external knowledge.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for references to external texts, brands, myths, or cultural artifacts. Any low level of allusiveness comes from the writer's handling, not from an explicit prompt requirement."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single-day main arc centered on Mrs. Sommers's impulsive self-indulgence, with only minor secondary strands such as memories of her former life and brief social encounters that enrich but do not form major independent plotlines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a single main arc for Mrs. Sommers across one day of indulgence, but it does not explicitly require minor subplots. The presence of one or two minor secondary strands reflects the writer's elaboration beyond the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully condemns nor fully celebrates Mrs. Sommers's spending; it sympathetically validates her longing and temporary liberation while clearly acknowledging the unmet needs and consequences awaiting her at home.",
+      "prompt_driven": true,
+      "prompt_basis": "Mrs. Sommers, a mother familiar with hardship, finds herself with an unexpected fifteen dollars and, abandoning her frugal plans, yields to an impulse for self-indulgence... as she momentarily reclaims a sense of belonging and pleasure, only to conclude with a poignant longing for that feeling to last indefinitely on a cable car.",
+      "prompt_reasoning": "The prompt's wording encourages a bittersweet, sympathetic treatment by emphasizing hardship, self-indulgence, reclaimed pleasure, and a poignant ending. That strongly supports an ambivalent or morally mixed stance rather than simple praise or condemnation."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly told in straightforward chronological order over a single day, with only minor temporal disruptions: brief retrospective references to her planning over the previous day and a half and memories of an earlier life ('before the children'). These are clear and limited, so they do not sharply disrupt chronology.",
+      "prompt_driven": true,
+      "prompt_basis": "Follow her through a day of luxurious escape—from a fine restaurant to a theatre matinée—as she momentarily reclaims a sense of belonging and pleasure, only to conclude with a poignant longing for that feeling to last indefinitely on a cable car.",
+      "prompt_reasoning": "The prompt asks to follow her through a day of luxurious escape from one event to the next, which directly encourages a mostly chronological structure. However, it does not specifically require brief flashbacks; the low discontinuity value is mainly driven by the prompt's daylong sequence."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Mrs. Sommers's emotions are conveyed mainly through physical sensations and figurative language: the money feels 'alive,' hunger becomes lightheadedness, silk feels intimate, calm is 'levitating,' longing is 'almost physical,' and she holds the feeling 'like silk between her fingers.' While some feelings are named, the dominant mode is embodied and metaphorical.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires certain emotional beats—hardship, self-indulgence, reclaimed pleasure, poignant longing—but it does not dictate that emotions be conveyed specifically through embodied sensations and metaphors. That mode of expression is a stylistic choice."
+    },
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story is overwhelmingly narrated through descriptive and interior-focused prose. Direct quoted speech appears only a few times (e.g., the salesgirl, Mrs. Sommers buying stockings), so dialogue is present but very sparse relative to narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue to include. A mostly narrated, minimally dialogic story is one possible execution of the requested material, but not something directly required by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

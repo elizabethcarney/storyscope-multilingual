@@ -1,0 +1,67 @@
+{
+  "story_title": "The Tree",
+  "prompt_id": 2013,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "Direct speech is very scarce. The main quoted material is the repeated cry \"Oida! Oida!\" from the tree, plus a few brief murmurs such as \"Not chance. Recognition.\" and a single \"Oida.\" Nearly all of the text is retrospective, panoramic narration and description, delivered by a frame narrator who summarizes events and reported rumors rather than dramatizing exchanges between characters."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves among many distinct locales (the Maenalus grove and Kalos's tomb, the sculptor's workshop, Tegea, the village elders' settlement, the ravine and shrine), but they all lie within Arcadia. Places like Tegea, Mantinea, and the Arcadian valleys confine the action to one region. The story never leaves that region for multi-regional, international, or otherworldly settings, so options 4 and 5 do not fit, and the cluster is too varied to count as a single primary location (option 1) or a small handful of locales (option 2)."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator is a first-person witness who speaks of his own climb and of 'those who' make certain judgments, but never addresses the reader as 'you' or as an audience. Generalizing remarks such as 'Such judgments are made most confidently by those whom love... has spared' describe third parties rather than calling on the reader. No apostrophe or vocative appears, and the narrator's closing reflection is a personal meditation. The binary format calls for 'no,' though the option list also offers 'no direct address' as a label for this case."
+    },
+    "STY_ALL_017": {
+      "value": 5,
+      "reasoning": "The passage is saturated with explicit external references: real Arcadian and Peloponnesian places (Maenalus, Tegea, Orchomenus, Mantinea), the goddess Tyche and her standard iconography (battlements, rudder, cornucopia), the Delphic-Socratic 'Oida' ('I know') that drives the central motif, and mythic or literary names (Manto, Hylas, Hellenes). The Pausanian travel-narrative frame also depends on the reader recognizing classical sources. Nearly every paragraph draws on such references, and the story's meaning rests partly on them, so the texture is very dense rather than merely frequent."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line follows Musides, Kalos's death, the tree, and the Tyche image. Secondary threads exist, such as Hylas's wounding at the axe attempt, Manto's sighting, the elders' rationalizing explanation, and the narrator's frame visit. However, most of these are brief rumor-vignettes (the maiden's dream, the judge, the traveler) rather than developed arcs. The story does not weave together multiple substantive, interlocking subplots or an ensemble of arcs, so 'one or two minor subplots' fits best."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative treats Musides with sympathy but judges his excess. It describes him as 'too deeply visited by inward images to be prudent,' notes the 'something excessive' in his bond with Kalos, and shows his grief turning into a compulsion that leads him to bargain with the tree. His defining flaw is an inability to let love and loss go, which the story presents as the cause of his ruin. It is not wholly affirmative (he is not a heroic figure), nor subversive, and the ambivalence is tilted toward a critique of his tragic excess."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological, but it has regular, noticeable disruptions. The opening is a timeless descriptive present, and the backstory of Musides and Kalos arrives as a flashback. Prolepses such as 'the tale has never been untwined' and 'Some say...' gesture forward, and the seven-year gap after Kalos's death is compressed. The narrator's frame, which places the visit to the grove years later, reorders the telling in its closing sections. These shifts are clear and recurring but do not fragment the sequence, so the story sits at a moderate level rather than a sharply disruptive one."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is most often rendered through bodily sensation and figurative language rather than labels. The narrator conveys dread as 'the chill of spring water entering a grave' and describes Musides' grief through physical gestures and imagery such as kneeling and pressing both palms to the earth. Fear is described as something that 'embroidered itself' and 'grew opulent.' Explicit labels such as 'grief,' 'fear,' and 'pleading' appear only occasionally. Behavioral cues (circling the tree, refusing assistants, speaking at the tomb) are also prominent, but they usually come paired with sensory or metaphorical framing, which makes embodied rendering the dominant mode. Emotion is not consistently ambiguous or suppressed, since the narrator readily characterizes inner states."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

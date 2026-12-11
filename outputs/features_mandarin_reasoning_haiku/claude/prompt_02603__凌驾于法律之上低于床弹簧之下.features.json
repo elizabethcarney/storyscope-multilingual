@@ -1,0 +1,67 @@
+{
+  "story_title": "凌驾于法律之上，低于床弹簧之下",
+  "prompt_id": 2603,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales (the Washbourne guest rooms, the Squirrel and Acorn restaurant, the Sweet Inn motel's Room 204, the county courthouse, the Fox bakery, the eyeglass shop, and the sheriff's office), but all of them sit within one county and town. That rules out the two-to-four option, since the count clearly exceeds four, and the multi-regional option, since nothing leaves the local region."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never addresses a 'you' or the audience as such. Its closing lines ('用真钱付账。大多数时候。') are aphoristic summary, not an address to the reader. Characters speak to police, judges, and each other, never to the reader. The feature's listed values include 'no direct address', which fits; the binary 'yes/no' instruction in the format rules conflicts with these options, so I used the listed value."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story's allusive texture is minimal. Its absurdist world is almost entirely invented: the fictional 'Consumer Protection Act' clauses, the 'sweet-sugar' licence plates, and the horse-witness conceit. The few external touches are faint and light, such as the detective's name Homer Pruitt (a faint nod to Homer), the biblical-sounding Tobias, and the real-sounding county seat Dayton. These are incidental rather than shaping the passage, so the density sits at 'one or two minor allusions' rather than 'several' or 'frequent'."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears in episodic bursts, mainly in the sheriff-and-Kafu exchanges, the arrest scene, and the courtroom. Most of the text is expository narration: character sketches, the history of the Bo and Doxy duo, the donut-case digression, and the closing reflections. Quoted speech is a minority of the text, so it is present but not frequent, which fits the 'rare but present' option better than a balanced mix."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has a main case (the stolen mattress tags) with a few secondary threads: the retrospective donut-theft incident in section seven, the horse that wanders into the courtroom, and the clerk Gus's recording of it. These are episodic digressions that do not weave into the main plot's causal chain, so they are minor. The ensemble is not large or interwoven enough for the multiple-arcs option."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Sheriff Purdy, the closest thing to a central protagonist, is neither heroic nor condemned. He is wry and fond of the absurd, and he treats the petty criminals Bo and Doxie with a mix of amusement and sympathy while still enforcing the law. The ending, 'paid with real money, most of the time,' balances justice and comedy without a clear verdict. The narrator does not celebrate the protagonist as heroic, and the story is not a tragedy of his flaw."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological: the discovery, police response, chase, arrest, and trial follow one another in order. The few temporal leaps are clearly signposted and smooth rather than disorienting. Chapter 3 summarizes the duo's background without breaking the present timeline. Chapter 6 opens with an explicit 'three weeks later' transition. Chapter 7 is the sharpest break, a two-year analepsis to the donut incident, but it is triggered by the present courtroom scene and tied to it by a single thought. The ending briefly summarizes ongoing life in the town. None of these jumps seriously disrupts the story's straightforward flow, so the score is low but not minimal."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are mostly shown through action and gesture rather than named or sensed directly. Kangfort 'stood there for a long time without moving' and 'covered her mouth with a handkerchief'; Bo 'sighed like a child caught without homework'; Duxi is 'stunned into silence' by Puhr's calm; Puhr 'stared at him for three seconds.' Some explicit labels appear ('愤愤地说', '疲惫地说', '困惑而满意'), but they are sparse and secondary. The story rarely uses embodied sensations or metaphors for inner feeling, and its characters are not consistently ambiguous or suppressed, so the other options fit less well."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

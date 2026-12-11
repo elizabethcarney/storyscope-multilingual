@@ -1,0 +1,67 @@
+{
+  "story_title": "睡眠",
+  "prompt_id": 1091,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story contains no explicit allusions to named external texts, myths, historical events, brands, or specific cultural artifacts. Its imagery (the electric blanket, flashlight, old photographs, the stopped clock, the coal cellar) is generic domestic detail, and its similes (the frozen fish spine, the bird startled in the dark, the lungs of an old house) are drawn from everyday experience rather than from identifiable sources. The density is therefore at the lowest level, not the one-or-two-minor-allusions level."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story contains only about ten short quoted lines ('路易，你听见了吗？', '楼下有人。', '你去看看。', '别怕。', '没人。', '你确定？', '对不起……我真的听见了。', '我知道。'). Each is brief and separated by long passages of interior reflection, memory, and description of the house. Dialogue is present and structurally important at key moments, but it makes up a small share of the text. That fits 'rare but present' better than 'almost no dialogue', since the exchanges are meaningful and recurring, and better than any option where dialogue is balanced or dominant."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is a close third-person account of Louis's night, and no sentence turns to the reader as 'you' or acknowledges an audience. The only second-person address ('你听见了吗？', '你去看看', '别怕') is spoken by characters to each other, within the fiction. Under the binary format this is 'no', which corresponds to the 'no direct address' option."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The present-time action stays almost entirely in one house: the bedroom, hallway, stairs, living room, kitchen, and basement door. Memory and dream passages add a few more distinct places: the childhood town in the cold north with its frost-covered windows, the warehouse and dock where Louis worked, and his father's coal cellar. That makes roughly two to four meaningfully inhabited locales. The house dominates, so 'single primary location' is the closest alternative, but the memory settings are developed enough to exceed one place, and the story never spans multiple regions or worlds."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story runs on a single line: Louis's nightly checks of the house in response to his wife's perceived sounds. The memories of his youth, his childhood cold, and his father's cellar are reflective digressions that deepen the theme rather than developing independent arcs with their own conflicts and resolutions. No secondary storyline interweaves with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently honors Louis's steadfast devotion, presenting his repeated night vigils as a quiet, dignified duty ('一种沉默的值守') and closing on his endurance as the nearest thing to hope. Its heroism is understated rather than grand, and his brief resentment and sorrow are framed as human weariness, not as moral failing. The evaluative stance therefore affirms him rather than critiquing, complicating, or subverting him."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensation and figurative comparison. Examples include the wife's voice as 'a thread pulled too tight,' her 'trembling like a startled bird,' fatigue 'filling his limbs like wet sand,' a shiver with 'near-resentful weariness,' and her hand pressed to her chest 'as if to hold down a heart beating wildly.' Explicit labels appear only occasionally ('恳求', '悲伤'), and the story does not rely on behavioral action alone or on consistent ambiguity. The embodied and metaphorical mode is the dominant one."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main action unfolds in one continuous night in clear chronological order: waking, the wife's plea, the search of the rooms, and the return to bed. Time jumps are present but mostly smooth. Memories of youth, childhood, and the father's cellar are embedded in reflective passages, and brief forward glances (tomorrow morning, 'someday') are signposted and do not fracture the sequence. Because the jumps are occasional and rarely disorienting, the rating sits at the low-middle of the scale rather than the higher end."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "狂信者",
+  "prompt_id": 2287,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial and recurs throughout, especially in the interrogation scenes (Chapters 1–3, 5, 7, 10, 11, 13) and the Karsky/Grigorovich/Radamakher exchanges. However, long stretches are given over to narration, description, and interior analysis, such as Yuri's written lists and reflections in Chapters 8, 14, 17, 28, and 32. Neither speech nor narration clearly dominates, so the best fit is a balanced mix rather than frequent dialogue with light linking or dialogue-dominated text."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and close to Yuri's perspective. No character or narrator addresses the reader as 'you' or as an audience. The closing italic lines ('尤里·拉达马赫将会继续工作') are reflective summary, not direct address. The author's note and file-style afterword sit outside the fiction and are not narration or character speech, so they do not count. The story never breaks frame to speak to a reader."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly all of the story's action takes place aboard the superdreadnought *Invincible*, moving among its compartments, corridors, the cargo bay, and the observation areas. Other places (Haven headquarters, the Kometa system where Trigonov's brother works, a rear base, Proxima University) appear only as offstage references, messages, or background. The story does not meaningfully inhabit multiple distinct locales, so the single-primary-location value fits better than two-to-four locales or multi-regional settings."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has a clear external anchor: the background note places it in the Honor Harrington universe, and it borrows that series' institutions, ship names (Invincible), and planets (Haven, Grayson, Kormet, Proxima). The title echoes the Cold War 'Iron Curtain', and the People's Republic and political-police apparatus evoke Soviet history. However, these are mostly setting names and institutional borrowings rather than dense allusions that shape the prose's meaning. The passage relies on its own invented plot, so the allusive texture is present and recurring but not dominant, which fits a score of 3 rather than 4 or 5."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several substantive secondary arcs that interlock with the main investigation: Glyakov's anonymous letter and its motives, Trigonov's brother and the procurement leak, Kruko's hidden payments and his role as executor, Popov's headquarters-level cover-up, Petrovsky's transfer, and Yuri's own exposure and moral reckoning. Each feeds back into the central Karmindsky murder case, so this is an ensemble structure rather than one or two minor side threads."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not affirm Yuri as a heroic figure, since he remains a loyal instrument of a repressive state, witnesses executions, and ends by continuing his post. It also does not condemn him as a tragic flaw or subvert him as an antihero. His one act of principle, questioning the evidence against Petrovsky, is undercut by his self-interest, and the closing judgment ('接近对的') is explicitly qualified. The text holds his complicity and his moral effort in tension without resolving them into a single verdict."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly chronological. It opens at the discovery of the body and proceeds day by day through the investigation. The few temporal leaps are conventional summary transitions: 'three days later,' 'on the fifth day,' 'three months later,' and the epilogue's 'six months later.' Flashback-like material is brief, such as Karmindsky's past remarks and the background on Kramenko's shift. None of these jumps is sharp or disorienting, and the causal order of events is never scrambled, so the score sits at the low end of the scale."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are mostly conveyed through observable behavior: facial micro-movements, pauses, eye movements, posture, hand gestures, and vocal tone. Yuri and the interrogation subjects are read through these cues, such as Ikmin's brief facial 'reorganization' and Kosakovsky's sideways eye movement. Explicit emotion labels appear only occasionally (e.g., 'fear' in Tomin's or Pavel's reactions), and embodied sensations are sparse (Yuri's neck tightening, chest ache at the murder scene). Consistent suppression is a theme, but the story still externalizes emotion through action, so 'consistently ambiguous or suppressed' fits less well as the dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

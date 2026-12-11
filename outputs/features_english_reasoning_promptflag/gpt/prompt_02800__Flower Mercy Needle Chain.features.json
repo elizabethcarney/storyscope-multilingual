@@ -1,0 +1,96 @@
+{
+  "story_title": "Flower, Mercy, Needle, Chain",
+  "prompt_id": 2800,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Most of the text is descriptive and reflective narration centered on Shiron’s perceptions and thoughts. There are several dialogue scenes, especially with Sen and later with Eren Vale, but quoted speech occupies a relatively small minority of the overall story.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, tone, and approximate length, but it does not require a low-dialogue narration-heavy presentation. The assigned dialogue proportion reflects the writer's stylistic choice rather than an explicit prompt constraint."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story begins on Blackwheel Station, then moves through hinge-gates to Ilex Minor/Drosswake, and references an ongoing journey across multiple worlds and systems. The setting is therefore not just a few local sites or one region, but a clearly multi-world, interstellar span.",
+      "prompt_driven": true,
+      "prompt_basis": "as she leaves Blackwheel Station to embark on a grim mission. Shiron must meticulously locate and eliminate descendants of Arighan's line across various worlds",
+      "prompt_reasoning": "The prompt explicitly says Shiron must leave Blackwheel Station and locate descendants 'across various worlds,' which directly drives a broad multiworld setting scope rather than a single location."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in third person and never speaks to a reader or audience as 'you' in an addressive way; dialogue is between characters only.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or forbids it. The absence of fourth-wall breaking is therefore a narrative choice, not a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit cultural or quasi-historical references within its invented universe—e.g., Arighan’s Flower, Ω, Blackwheel’s abbots/nav-saints, and titles like 'prayer wheel' and 'cathedral gantries' that evoke broader religious-historical frames. These allusions help shape the atmosphere, but the prose does not rely densely on external real-world references, so a mid-level allusive density fits best.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story about Shiron, the ancient guardian of Arighan's Flower, as she leaves Blackwheel Station to embark on a grim mission. Shiron must meticulously locate and eliminate descendants of Arighan's line across various worlds, a choice she makes to prevent the Flower itself from being unmade. Explore the heavy burden of her unique immortality and the quiet grief accompanying her necessary violence in a universe where all possible pasts funnel toward a single fixed ending, Ω.",
+      "prompt_reasoning": "The prompt supplies invented proper nouns and concepts such as Shiron, Arighan's Flower, Blackwheel Station, and Ω, which naturally produce some degree of allusive texture in the story's language and imagery. That said, the exact density is still somewhat stylistic; however, the presence of several explicit lore references is directly rooted in the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is tightly centered on Shiron’s mission to kill Arighan’s descendants, but it includes limited secondary material: her farewell exchange with Sen and her internal/history-laden reflections on immortality and the Flower. These enrich the main arc without creating multiple fully interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt defines a central mission and thematic material, but it does not require any particular number of subplots. Having one or two minor secondary threads is a structural decision by the writer."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Shiron is presented with gravity, sympathy, and tragic burden, yet her actions are unmistakably horrific: she murders an innocent schoolteacher and prepares to continue. The narrative neither simply glorifies nor straightforwardly condemns her, instead framing her as morally torn and ethically compromised by necessity.",
+      "prompt_driven": true,
+      "prompt_basis": "to embark on a grim mission. Shiron must meticulously locate and eliminate descendants of Arighan's line across various worlds, a choice she makes to prevent the Flower itself from being unmade. Explore the heavy burden of her unique immortality and the quiet grief accompanying her necessary violence",
+      "prompt_reasoning": "The prompt explicitly frames Shiron's mission as grim, necessary violence accompanied by burden and grief, which strongly cues a morally mixed treatment rather than a straightforward heroic one. This evaluative stance follows directly from the prompt's wording."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and affective states directly—e.g., grief, fear, gentleness, comfort, courage, amusement, pain, and weariness—rather than relying mainly on ambiguity or only behavioral cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks the story to explore burden and grief, but it does not specify that emotions must be conveyed through explicit labels rather than imagery, behavior, or suppression. The dominant emotional-expression mode is therefore a stylistic choice."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly anchored in a forward-moving present, but it repeatedly disrupts chronology with sharp temporal shifts: references to centuries of prior departures, contradictory possible pasts, memory-visions, accumulated deaths, and transit sequences where alternate selves and timelines intrude. This is frequent and significant, though not so structurally fractured as to make chronology wholly dominant by discontinuity.",
+      "prompt_driven": true,
+      "prompt_basis": "in a universe where all possible pasts funnel toward a single fixed ending, Ω",
+      "prompt_reasoning": "The prompt explicitly situates the story in 'a universe where all possible pasts funnel toward a single fixed ending, Ω,' which directly encourages frequent temporal and causal disruption rather than simple linear chronology."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

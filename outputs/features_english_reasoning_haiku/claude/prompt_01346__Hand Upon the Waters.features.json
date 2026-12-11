@@ -1,0 +1,67 @@
+{
+  "story_title": "Hand Upon the Waters",
+  "prompt_id": 1346,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story contains no quoted speech. Joe is deaf and mute and Lonnie never speaks, so communication happens through gesture and observation. The only verbal content is a few italicized fragments read from Ballenbaugh's lips (*paper*, *property*, *boy*, *understand*), which are brief glimpses rather than dialogue. Nearly the entire text is interior narration, description of the river and hut, and summary of memories, so narration overwhelmingly dominates."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never addresses a reader or audience as such. Its second-person uses are generic ('you know a fish is still alive', 'Here is how you bait a hook', 'the way you learn to read bad handwriting'), which describe experience in general rather than speaking to the reader. The closing italicized aphorisms ('The river remembers everything.') are detached statements, not appeals to a listener. Joe's chapters are close third-person, and Joe, being deaf and mute, does not address anyone. No passage says 'you the reader' or invokes an audience."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story stays in one river valley region, but it moves among several distinct places: the hut and dock on the bank, the town with its dock and churchyard, the upstream country of narrow clear water, and the hollow in a cypress tree. The hut and dock dominate, but the story does not stay in a single locale, and nothing leaves the regional setting, so it fits 'many within one region' better than 'two to four locales' or 'multi-regional'."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story has almost no explicit allusions to external texts, myths, history, brands, or cultural artifacts. Its figurative language is drawn from the physical world of river, dock, weather, and body (the blind man in a familiar room, creases like old leather, a second skin). The only faint outside references are generic, such as 'people in stories could read lips' and a churchyard and preacher, which are setting details rather than allusions. Nothing clearly points to a specific external work or tradition, so the density is at the lowest level."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is Joe's effort to keep the hut after Lonnie's death, opposed by Ballenbaugh. Secondary threads run alongside it: the unexplained photograph of the woman, the tobacco tin of coins, Joe's memories of Lonnie's teaching, and the sale of the tin in town. These add texture and mystery, but they are minor strands rather than full interwoven arcs with their own development and resolution, so 'one_or_two_minor_subplots' fits better than 'no_significant_subplots' or 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently sympathizes with Joe and frames his loyalty, endurance, and defense of Lonnie's legacy as admirable. His physical confrontation with the men is presented as justified, a principled stand against erasure rather than a flaw. Ballenbaugh and the official arrangements are cast as the antagonistic, threatening forces. The text offers no real critique of Joe's character, so the stance is affirmative rather than ambivalent, critical, or subversive."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensation and river metaphor. Joe's grief settles 'layer by layer, the way silt settles to the bottom of still water.' Fear is 'fear's first cousin, a tightening, a premonition,' and his anger is 'a slow tightening, a gathering, like the river gathering itself above a falls.' Joe's inner states are read through the soles of his feet, his skin, and his stomach. Explicit labels such as 'grief,' 'fury,' and 'love' appear only occasionally and in lists. Behavioral cues, such as Lonnie's softened face or Joe's stillness, are present but secondary to the physical and metaphorical rendering."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves mostly in chronological order: Lonnie finds Joe, the seasons pass, Lonnie dies, Ballenbaugh arrives, and the hut is defended. Disruptions are mild and infrequent. The opening generalizes about Joe's early knowledge before the narrative begins, the heron episode is recalled as a precursor to Lonnie's death, and 'He had known something was wrong before it happened' steps back briefly. These are brief retrospective or summarizing moves that do not scramble the sequence. A short italicized coda sits outside the main timeline, but it is a thematic close rather than a sharp temporal jump. Overall the flow is largely linear with only occasional, gentle backward glances, which fits a score of 2 rather than higher."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

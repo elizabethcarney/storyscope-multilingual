@@ -1,0 +1,96 @@
+{
+  "story_title": "SECOND LANDING",
+  "prompt_id": 1100,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story spans multiple distinct locales across an interplanetary system and beyond: Thalassia, Aspasia, the Perihelion in orbit, the University of New Meridian, and references to Earth and Aravan. The plot meaningfully moves between planets, orbit, and later human worlds, so it is broader than a single site or a few nearby places.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires two planets, Thalassia and Aspasia, plus the expedition context and multiple linked plot events, so a broad spread of locales is directly built in. However, locations like the Perihelion, the University of New Meridian, Earth, and Aravan are not named in the prompt, so the specific multi-regional scope in the assigned value goes beyond what is explicitly supplied."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never directly addresses the reader or audience with second-person narration; it stays in third person and in quoted dialogue between characters.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where Brett Carstairs, a paleotechnologist on the Thalassia-Aspasia Expedition, finds a picture of a seemingly human girl in millennia-old ruins on the supposedly dead planet Thalassia, only to discover that its twin world Aspasia harbors a hostile, technologically primitive race who mistake his team for their ancient enemies, forcing them to evade deadly atomic booby-traps and relentless airship hunts while grappling with the impossible truth of the girl and the planet's violent history.",
+      "prompt_reasoning": "The prompt specifies a straightforward short story about Brett and does not request any second-person narration or reader address, so a lack of fourth-wall breaking follows naturally from the prompt's ordinary story framing."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated in exposition and description, with frequent but brief stretches of dialogue. Characters converse often, but quoted speech does not dominate the text overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a plot-heavy short story with many events and worldbuilding elements, but it does not specify how much dialogue versus narration to use. A mostly narrated, lightly dialogic balance is therefore a stylistic choice rather than a direct consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The plot interweaves several substantial arcs: the Thalassia archaeology investigation, the Aspasia first-contact and political conflict, the mystery of Kasara/Kessa and the archive, the deactivation of the guardian device, and the later historical revelation about human origins.",
+      "prompt_driven": true,
+      "prompt_basis": "Brett Carstairs, a paleotechnologist on the Thalassia-Aspasia Expedition, finds a picture of a seemingly human girl in millennia-old ruins on the supposedly dead planet Thalassia, only to discover that its twin world Aspasia harbors a hostile, technologically primitive race who mistake his team for their ancient enemies, forcing them to evade deadly atomic booby-traps and relentless airship hunts while grappling with the impossible truth of the girl and the planet's violent history",
+      "prompt_reasoning": "The prompt explicitly requires several major plot components: the ruin discovery, the hostile Aspasia race, the booby-traps, the airship hunts, and the revelation about the girl's impossible truth and the planets' violent history. That naturally supports multiple interwoven arcs, making this feature prompt-driven."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Brett is ultimately portrayed positively: diligent, morally motivated, and instrumental in uncovering truth and averting catastrophe. The narrative endorses his curiosity and persistence, and the ending frames him as part of a constructive, world-changing discovery rather than a flawed or antiheroic figure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers Brett as the protagonist and frames him as an investigator uncovering truth in dangerous circumstances, but it does not explicitly require a heroic or affirming moral evaluation. The positive stance is a likely story choice, not something directly specified by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit allusions and references to external cultural material: ancient Greek naming (Thalassia, Aspasia, perihelion), historical/scientific concepts (atomic weapons, interstellar travel history), and numerous quasi-archaeological/cultural artifacts and institutional references. These allusions are substantial and shape the worldbuilding, but the story is not built primarily as a chain of literary quotations or densely intertextual references, so 4 fits better than 5.",
+      "prompt_driven": true,
+      "prompt_basis": "Brett Carstairs, a paleotechnologist on the Thalassia-Aspasia Expedition, finds a picture of a seemingly human girl in millennia-old ruins on the supposedly dead planet Thalassia, only to discover that its twin world Aspasia harbors a hostile, technologically primitive race who mistake his team for their ancient enemies, forcing them to evade deadly atomic booby-traps and relentless airship hunts while grappling with the impossible truth of the girl and the planet's violent history.",
+      "prompt_reasoning": "The prompt itself supplies several major allusive elements, especially the mythic/classical names Thalassia and Aspasia and the historical-scientific framing of an archaeological expedition involving atomic booby-traps and ancient planetary history. That makes a relatively high allusion density directly supported by the prompt, though not every specific reference in the final story would be forced."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ feelings are often directly named in the narration and dialogue, such as exasperation, affection, hope, fear, guilt, and resignation, rather than being left only to physical cues or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story with fear, danger, mystery, and discovery, but it does not specify the method of emotional presentation. Whether emotions are directly labeled in narration is a stylistic decision beyond the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly proceeds linearly day by day, but it repeatedly jumps forward and backward across large spans of time: eight-thousand-year historical reconstructions, a four-year translation process, later five-year and seventeen-year epilogue advances, and archival flashbacks. These shifts are substantial and recurring, though still organized around a central chronological investigation rather than highly fragmented temporal play.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt itself does not require nonlinearity, flashbacks, or major time jumps. A chronology with archival reconstructions or epilogue leaps may fit the premise, but it is not explicitly mandated by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

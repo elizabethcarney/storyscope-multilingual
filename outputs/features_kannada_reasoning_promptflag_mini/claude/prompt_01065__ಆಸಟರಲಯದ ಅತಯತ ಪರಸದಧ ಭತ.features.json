@@ -1,0 +1,96 @@
+{
+  "story_title": "ಆಸ್ಟ್ರೇಲಿಯಾದ ಅತ್ಯಂತ ಪ್ರಸಿದ್ಧ ಭೂತ",
+  "prompt_id": 1065,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person throughout and does not directly speak to the reader or audience as 'you' or otherwise address them explicitly.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask the narrator to address the reader, so the absence of direct address is not specifically required by the prompt. It only specifies the plot events and that the story should be written as a short story."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated description and exposition, with only a few short quoted exchanges (e.g., Farley speaking to the constable and a brief quote from Farley). Direct dialogue appears intermittently but does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a narrative about a ghostly encounter and investigation, but it does not specify how much dialogue should appear. The low dialogue proportion is a stylistic choice by the writer rather than a direct prompt consequence."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly moves between a few connected places: Campbelltown streets and Farley’s home, Fisher’s property/farm, the police office, and the banks of Carramatt Creek. These are distinct locales but remain within one town and its immediate surroundings, so it is not many-regional or multiverse-scale.",
+      "prompt_driven": true,
+      "prompt_basis": "ಕ್ಯಾಂಪ್ಬೆಲ್ಟೌನ್‌ನ ಗೌರವಾನ್ವಿತ ರೈತ ಜೇಮ್ಸ್ ಫಾರ್ಲಿ, ಒಂದು ತಡರಾತ್ರಿ ಬೇಲಿ ಕಂಬದ ಮೇಲೆ ಫ್ರೆಡರಿಕ್ ಫಿಶರ್‌ನ ಭೂತೀಯ ರೂಪವನ್ನು ಎದುರಿಸುತ್ತಾನೆ; ಅದರ ಸತ್ತ ಕಣ್ಣುಗಳು ಮತ್ತು ಭಯಾನಕ ಹೂಂಕಾರವು ಹರಿವಿನ ಕಡೆ ತೋರಿಸುತ್ತವೆ, ಇದರಿಂದ ಫಾರ್ಲಿ ಅದ್ಭುತಾತೀತ ಘಟನೆಯನ್ನು ಎದುರಿಸಲು ಒತ್ತಾಯಗೊಳ್ಳುತ್ತಾನೆ, ಅದು ಒಂದು ಕ್ರೂರ ಅಪರಾಧವನ್ನು ಬಹಿರಂಗಪಡಿಸಿ, ಅಧಿಕಾರಿಗಳನ್ನು ಫಿಶರ್‌ನ ಅಂಗಭಂಗಗೊಳಿಸಲಾದ ಶವದ ಕಡೆ ಕರೆದೊಯ್ಯುತ್ತದೆ.",
+      "prompt_reasoning": "The prompt explicitly anchors the story in Campbelltown, mentions a fence post, and implies the creekside discovery, so it naturally supports multiple nearby locales. The exact count of two to four locales is still an implementation choice, but it is largely driven by the prompt's required settings and events."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story contains almost no explicit external allusions to texts, myths, history, brands, or cultural artifacts. It is an original ghost tale with local place names and period detail, but no dense referencing beyond ordinary setting markers.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for any explicit allusions to outside texts, myths, history, brands, or cultural artifacts. The lack of allusions is therefore not directly mandated by the prompt, even if the story's original ghost-tale style makes it likely."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is primarily a single mystery about Fisher's disappearance and murder, with only a minor secondary arc involving the police's initial skepticism and the later investigation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a single main plot: Farley encounters Fisher's ghost, confronts the supernatural घटना, uncovers a brutal crime, and authorities are led to Fisher's mutilated body. It does not require any secondary subplot, so the presence of only minor subplotting is not directly prompt-specified."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The story ultimately presents James Farley positively: he is courageous, morally clear, and instrumental in uncovering justice. The narrative endorses his role rather than criticizing him or framing him as antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "ಕ್ಯಾಂಪ್ಬೆಲ್ಟೌನ್‌ನ ಗೌರವಾನ್ವಿತ ರೈತ ಜೇಮ್ಸ್ ಫಾರ್ಲಿ",
+      "prompt_reasoning": "The prompt identifies James Farley as 'ಗೌರವಾನ್ವಿತ' and places him in the role of the one who confronts the supernatural mystery and helps expose the crime. That strongly points toward an ultimately favorable, heroic portrayal of the protagonist."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are mostly shown through actions and physical reactions—Farley’s trembling hands, halted steps, and the ghost’s silent gesture—rather than direct emotional labels or extended metaphor.",
+      "prompt_driven": true,
+      "prompt_basis": "ಅದರ ಸತ್ತ ಕಣ್ಣುಗಳು ಮತ್ತು ಭಯಾನಕ ಹೂಂಕಾರವು ಹರಿವಿನ ಕಡೆ ತೋರಿಸುತ್ತವೆ",
+      "prompt_reasoning": "The prompt requires eerie, visible ghost imagery with 'ಸತ್ತ ಕಣ್ಣುಗಳು ಮತ್ತು ಭಯಾನಕ ಹೂಂಕಾರವು ಹರಿವಿನ ಕಡೆ ತೋರಿಸುತ್ತವೆ,' which encourages emotions to be shown through bodily detail and action rather than explicit labels. The exact dominant mode is still a writing choice, but it is strongly supported by the prompt's imagery-driven setup."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological, but it includes a few clear temporal jumps: a backstory about Fisher’s disappearance, a shift from the night incident to the next morning and later weeks of investigation, plus an epilogue years later. These shifts are noticeable but not frequent or highly fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt itself lays out the story's temporal sequence: a late-night ghost encounter, then the supernatural investigation leading to the discovery of the body. It does not explicitly require flashbacks or later epilogues, so the exact degree of chronological discontinuity is not directly dictated by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

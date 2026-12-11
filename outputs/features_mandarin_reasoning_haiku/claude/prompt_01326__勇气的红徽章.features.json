@@ -1,0 +1,67 @@
+{
+  "story_title": "勇气的红徽章",
+  "prompt_id": 1326,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct sites (the Rappahannock camp, the river crossing, forest clearings, an abandoned farm, the Maple Ridge heights, Christopher's Farm, a cliff-side river, and a campsite near the front), but nearly all are in Virginia during one campaign. Home locales in New York and Ohio are only remembered, not inhabited, so the story does not reach the multi-regional level."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial throughout: extended exchanges with Wilson, Jim, Tom, the unnamed veteran, and the dying Jim recur in most chapters, so it is clearly not rare. However, long passages of narration, interior reflection, and description, such as the extended monologues on courage and shame and the battle descriptions, make up most of the text. That makes dialogue a meaningful but minority share, not frequent or dominant, which fits the balanced option best."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit external references: the Iliad, Napoleon's biographies, the American Revolution, the Bible, the historical battles of Antietam (安提特姆) and Chancellorsville (钱斯洛斯维尔), the Rappahannock River, and an epigraph from Ambrose Bierce. These are real and identifiable, but they are scattered and brief rather than shaping the prose. Most of the text relies on its own invented events and interiority, so 'several allusions, not dominant' fits better than 'frequent allusions that shape the passage' or a very dense allusive texture."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to a 'you' who is the reader. The opening dedication ('谨以此书献给所有曾在黑暗中颤抖…的人') is a conventional paratextual dedication to a general group, not an address to the reader. Second-person forms appear only in character dialogue (the veteran and Jim speaking to Henry) and in generic 'you' phrasing ('当你真正卷进画里…'), and the closing appendix describes the book in the third person ('本书约46,000字'). None of this directly addresses the reader as such."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Henry's internal arc, with a few secondary threads: Jim's death and his unspoken words to his father, Wilson's letter and his law ambitions, and Tom's backstory. These are substantive but supporting, and there is no true ensemble of interwoven arcs, so 'one_or_two_minor_subplots' fits better than 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Henry flees in battle and lies about it, which the narrative does not excuse. It also does not condemn him as a coward: it holds his cowardice and his later courage side by side, rejects the 'heroic' framing explicitly ('I am not the golden hero'), and affirms honest self-acceptance over either glory or shame. This rules out affirmative_heroic, critical_tragic_flaw, and subversive_or_antiheroic."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative mostly moves in a straight line across about a week of campaigning, from the winter camp through the march, the battles, and the return. Disruptions are limited and brief: the recalled memories of the mother's farewell and the oak-tree climb, a few dream sequences, and the prologue and afterword's forward-looking notes. None of these jump far or disorient the reader. A 1 would ignore these embedded recollections, and a 3 or higher would require frequent or sharp dislocations, which the story does not have."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed mainly through bodily sensations and extended metaphors: the heart tightens, the throat constricts, the stomach contracts, hands tremble, and the body feels 'like a machine.' Fear is rendered as cold rising through the chest, shame as a chest being opened and the heart squeezed, and Jim as a river-smoothed pebble. Explicit labels such as '恐惧', '羞耻', and '悲伤' also appear frequently, and behavioral cues like running or cleaning a rifle are present. However, labels are usually followed by a bodily or figurative rendering, so embodied sensation and metaphor is the dominant mode rather than explicit naming alone."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

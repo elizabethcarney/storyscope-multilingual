@@ -1,0 +1,67 @@
+{
+  "story_title": "ಇದಕ್ಕೆ ಯಾವುದೇ ಶೀರ್ಷಿಕೆ ಇಲ್ಲ",
+  "prompt_id": 1078,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story is overwhelmingly interior reflection and descriptive narration. Direct speech is nearly absent: a few brief quoted lines appear (the stranger's phone call, the mother's \"ಮರಳಿ ಬಾ,\" the text message \"ಮನೆ ತಲುಪಿದೆ\"), plus italicized inner thoughts. Nearly all of the text is narrated thought and sensory description, so the answer is almost no dialogue."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's present action moves through a small number of physical places: a bus stop, the night bus with its passengers, the streets seen through its window, and the narrator's home. The office and the hometown referenced by the mother appear only as memories or distant pulls, not as inhabited settings. Because the locales stay within one city and are few in number, the story does not fit the single-location or multi-regional options."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator uses second-person 'ನೀನು' only in generic or self-directed ways: the burnout metaphor ('ನೀನು ಮುಟ್ಟಿದರೆ ಸುಡುತ್ತದೆ') and the italic closing ('ನಿನ್ನ ಬಳಿಗೆ ನೀನು ಬರುವುದು'), which reads as the narrator speaking to himself. No passage addresses an external reader or audience as such, so the answer is no. The allowed values are inconsistent with the binary format rule, so I used 'no' per that rule; 'no direct address' is the equivalent option."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains only one or two minor explicit allusions to external texts or cultural artifacts. The clearest is the theological 'limbo' ('ಆಧ್ಯಾತ್ಮಿಕ ಲಿಂಬೋ'), which is used briefly as a metaphor. Other references are light and not allusive in the strict sense: 'burnout' is a concept rather than an external text, 'ಮರಳಿ ಬಾ' is a common idiom, and the 'Without it' phrasing is not clearly tied to a specific source. The texture is driven by interior metaphor (the 'ಕೆಂಡ' or ember image, the 'ಯಂತ್ರ' or machine self, the invisible rope) rather than by external reference, so the story does not reach the 'several allusions' level."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is almost entirely interior monologue during one bus ride. The mother's calls, the large passenger, and the woman in front are brief glimpses that serve the protagonist's reflection rather than developing into independent arcs. No secondary storyline runs alongside the main one."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is neither glorified nor condemned. He admits past arrogance and acknowledges that his burnout comes from choices he made, yet the narration treats him with compassion and ends on a small, tentative hope (the mother's heart, 'enough for that night'). It does not frame him as a heroic figure, nor does it frame his failings as a tragic flaw that dooms him. The stance is sympathetic but morally mixed."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's inner states are mostly rendered through bodily sensation and figurative language: an invisible rope binds his back to the seat, exhaustion sits on his chest, his neck muscles must 'release' something, his throat is 'dry' where speech is born, and tears won't come. Burnout is described as an ember beneath ash, and a loosened nail stands in for relief. Explicit emotion labels appear occasionally (shame, tiredness, 'loneliness'), but they are secondary. Behavioral cues are present but serve the sensations, and the emotions are not consistently suppressed or ambiguous, since the narrator names and reflects on them."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story mostly follows a linear sequence: the bus ride, the stops, the walk home, and the final text message. Temporal disruption is limited to mild, reflective digressions. The narrator recalls the day's office meeting, previously read articles about burnout, and the stranger's remark 'ಕಾಯಬೇಡ' after the fact. The closing section recalls earlier bus moments ('ನೆನಪಿಗೆ ಬಂತು'). These are brief, rarely jarring analepses rather than sharp, frequent jumps, so a low-to-moderate score of 2 fits better than 1 or 3."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

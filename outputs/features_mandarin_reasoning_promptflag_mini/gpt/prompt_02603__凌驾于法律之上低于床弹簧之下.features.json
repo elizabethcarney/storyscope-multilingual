@@ -1,0 +1,96 @@
+{
+  "story_title": "凌驾于法律之上，低于床弹簧之下",
+  "prompt_id": 2603,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to the reader or audience directly. It stays in third person and reports events and commentary within the story world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story in Chinese about specific characters and events, but it does not require breaking the fourth wall or direct reader address. The no-direct-address value comes from the writer's stylistic choice, not from any prompt instruction."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains regular direct speech throughout key scenes (investigation, interrogation, arrest, and courtroom exchanges), but it is still primarily driven by narration and descriptive exposition rather than sustained dialogue-only scenes.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue versus narration the story should contain. It requires a short story and some detailed plot elements, but the dialogue-heavy balance is a choice made by the writer, not something explicitly demanded."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly moves among a small set of places: Fordham/Comfort's employer's house, Washburn House, the 'Spoon and Fork' restaurant, the 'Blue Starling' restaurant, and the town court/jail. These are multiple locales, but all within one town/region rather than spanning many regions or worlds.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names several places and institutions that the story would likely inhabit, including Fordham's household, Washburn's house, Sheriff Homer Pugh's investigation, and the two criminals' activities. That said, it does not explicitly require a particular number of locales or a limited regional scope, so the assigned range is not directly specified by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is primarily a single detective case about stolen mattress labels, with one clear secondary arc involving the broader local legal absurdity and the criminal duo's prior label-trading scheme. There are not multiple fully interwoven subplot lines or ensemble arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "她发现沃什伯恩家里的床垫上那些非法的“请勿拆除”标签竟然被人以一种离奇的方式割掉了。详细描写之后由霍默·普赫警长展开的调查；他追捕罪魁祸首博·斯塔布斯和多克西·纳什——这对搭档的车牌是杏仁糖做的，而且还爱用床垫标签来结餐馆账单——并由此揭开一个世界：在这里，法律荒诞得像一匹马会回嘴，而一个面包店小偷仅仅因为吸吮甜甜圈里的果酱就被枪击。",
+      "prompt_reasoning": "The prompt clearly centers one main case: Comfort Tobias discovering the illegal mattress labels and Homer Pugh investigating. It also adds a secondary criminal duo and the broader satirical legal world, but it does not ask for multiple interwoven subplots. The one-or-two minor subplots value follows from the required case structure plus the extra worldbuilding elements."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately presents Comfort Tobias favorably: she is competent, principled, and helps restore order. The story ends by endorsing her practical vigilance and treats her actions as protective rather than flawed or morally dubious.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames Comfort Tobias as the focal character and asks for a story in which the sheriff investigates the criminals and reveals a surreal but law-bound world. It does not explicitly tell the story to praise Comfort or make her heroic, though her role as the discovering housekeeper strongly supports a favorable portrayal. The affirmative heroic stance is therefore only indirectly suggested."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are mostly shown through what they do, how they speak, and physical details (e.g., faces turning white, stern actions, clipped dialogue) rather than explicit emotion labels or interior feeling statements.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies events and absurd legal worldbuilding, but it does not prescribe how emotions should be conveyed. The behavioral, action-based emotional presentation is a stylistic decision rather than a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent, overt external-referential material that shapes the comic worldbuilding: legal-code allusions, pseudo-historical institutions, and cultural artifacts such as the May-breast, legal statutes, courtroom procedure, and brand-like commodity references. These references are not constant enough to feel densely encyclopedic, but they recur throughout and are central to the satire, more than a few isolated mentions.",
+      "prompt_driven": true,
+      "prompt_basis": "这对搭档的车牌是杏仁糖做的，而且还爱用床垫标签来结餐馆账单——并由此揭开一个世界：在这里，法律荒诞得像一匹马会回嘴，而一个面包店小偷仅仅因为吸吮甜甜圈里的果酱就被枪击。",
+      "prompt_reasoning": "The prompt explicitly requires an absurd legal world and includes highly specific surreal details: the mattress tags, almond-paste license plates, the criminals paying restaurant bills with mattress labels, and the world where laws are bizarre and a baker's thief is shot for sucking jam. Those mandated references create a strong allusive and satirical texture, so the density is prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is mostly linear, but it includes several noticeable jumps in time: a backstory about past laws and previous cases, a shift from the morning discovery to later that day, a next-day sting operation, and a concluding after-the-fact reflection. These are clear disruptions, though not so frequent or disorienting as to make the narrative highly fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story that follows an investigation and reveals a broader world, but it does not explicitly call for backstory, flashbacks, next-day shifts, or other chronological disruptions. Any temporal discontinuity is a storytelling choice rather than a direct requirement."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

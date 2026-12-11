@@ -1,0 +1,96 @@
+{
+  "story_title": "Baba Yaga and the Sorcerer's Son",
+  "prompt_id": 1864,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many stretches of direct quoted speech between Baba Yaga and Johann, plus a few other voiced utterances, but narration and description still occupy a substantial share of the text. Dialogue is frequent and important, yet it does not dominate the story completely.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up an encounter and a joint journey between Baba Yaga and Johann, which makes some dialogue likely, but it does not explicitly require a dialogue-heavy narration or any particular dialogue-to-narration ratio. A value of 4 reflects the writer's execution rather than a direct prompt mandate."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never addresses 'the reader' or 'audience' directly. Dialogue is between characters, and while the story is self-aware about stories and folklore, it does not break frame to speak to the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or audience, or for metafictional narration of that specific kind. The absence of fourth-wall breaking is therefore not directly caused by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a few distinct places rather than just one: primarily the Underearth, specifically the stuck hut site and the Market of Echoes within that realm, and then Johann’s father’s laboratory/tower in the upper world. This is more than a single setting but not broad enough to be many locales across one region or multi-regional travel.",
+      "prompt_driven": true,
+      "prompt_basis": "finds her spinning house on chicken legs stuck in the Underearth, when the clumsy sorcerer's son, Johann, falls through the roof of the world after a magical experiment gone wrong. Explore their unlikely encounter and the bizarre journey they undertake",
+      "prompt_reasoning": "The prompt explicitly requires at least two major settings: the Underearth and the place above from which Johann falls, described as 'the roof of the world.' It also requires a journey, which supports movement across locales. Thus a story with more than one meaningful location is directly grounded in the prompt, even if the exact count is the writer's choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is freeing Baba Yaga’s stuck hut. Secondary arcs include Johann’s accidental arrival and coming-of-age/self-definition struggle, plus the marketplace truth-payment episode, but these support rather than rival the central quest.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a central situation and journey, but it does not require any secondary arcs or subplots. The presence of one or two minor subplots comes from how the writer developed the material."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Baba Yaga with admiration, humor, and mystery, but also preserves her menace, cruelty, and morally slippery nature. She is neither simply heroic nor condemned as tragic or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "Baba Yaga, known for her wisdom and wickedness",
+      "prompt_reasoning": "The prompt explicitly frames Baba Yaga as 'known for her wisdom and wickedness,' which directly encourages a morally mixed portrayal rather than a purely heroic or purely condemnatory one. That wording strongly supports an ambivalent moral stance toward the protagonist."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage is built around frequent cultural and mythic references, especially the central allusion to Baba Yaga and her chicken-legged hut, plus world-ash and saint imagery. These allusions shape the reader’s framework for the story, though the passage remains intelligible without detailed outside knowledge, so it is not maximally dense.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where Baba Yaga, known for her wisdom and wickedness, finds her spinning house on chicken legs stuck in the Underearth",
+      "prompt_reasoning": "The prompt itself is built around a famous folkloric figure and her iconic house, so a high degree of mythic allusion is directly supplied by the prompt material. The allusive texture is therefore substantially prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are most often shown through what characters do and how they physically react—Baba Yaga snapping, spitting, laughing, Johann screaming, hesitating, blushing, staring—rather than through direct emotion labels. While a few labels appear, action and reaction dominate.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions should be conveyed—whether through explicit labels, bodily metaphor, behavior, or suppression. This feature is a stylistic choice by the writer, not a direct consequence of the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly readable in sequence, but it includes a clear flashback ('Three days earlier'), unstable duration markers ('hours or years'), non-linear travel in the Underearth, and a final leap to Johann's later life. These time shifts are frequent and meaningful, though not so fragmented as to make chronology wholly incoherent.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt invites dreamlike uncertainty by asking the story to question reality and dream in a world where rules blur, which can support temporal instability, but it does not explicitly require flashbacks, later-life leaps, or a high degree of chronological discontinuity. The assigned value depends on the writer's structural choices."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

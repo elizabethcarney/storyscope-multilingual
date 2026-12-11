@@ -1,0 +1,96 @@
+{
+  "story_title": "The Girl Who Cried Flowers",
+  "prompt_id": 1861,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to the reader/audience with second-person address or explicit invocation; it stays in third person and dialogue between characters.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for reader address or fourth-wall breaking; it only specifies Olivia’s story, her gift, and the emotional conflict. So the lack of direct address is not determined by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story is mostly narrated prose with several substantial dialogue exchanges, especially in the middle sections, but direct speech is not dominant overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a 'short story' but does not specify how much dialogue it should contain. The dialogue-to-narration balance is therefore a stylistic choice, not a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is centered almost entirely on one village, Elara, with repeated scenes in its courtyards, fields, threshold, and festival space. Although the sea and city are mentioned, they are not meaningfully inhabited as separate locales in the action.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets the story in ancient Greece and centers it on Olivia, but it does not require a single village or any specific number of locales. A one-location structure is an authorial choice beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several clear cultural and mythic references—Demeter, Apollo, the gods, and the wine-dark sea, plus a shrine-like framing—but these allusions support the setting rather than dominate the prose. The story is primarily original and self-contained, so the allusive density is moderate rather than frequent or textually dependent.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies ancient Greece, which naturally encourages mythic or historical references, but it does not explicitly require any allusions. The moderate allusive density is therefore not directly mandated."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is centered on Olivia’s exploitation and self-realization, with only a small secondary arc involving her marriage to Panos and the village’s demands. There are no multiple independent plotlines or ensemble arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does specify the central conflict involving Olivia, villagers, young lovers, priests, and Panos, which naturally encourages at most a limited number of supporting arcs. However, it does not explicitly require one or two minor subplots rather than a different structure, so this is not directly dictated."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Olivia sympathetically as both gifted and exploited, but also shows her enabling a harmful system by continually complying. It neither condemns nor idealizes her outright; instead it presents her as morally and emotionally mixed within a tragic social pressure.",
+      "prompt_driven": true,
+      "prompt_basis": "whose unique gift becomes a source of both wonder and immense personal burden",
+      "prompt_reasoning": "The prompt explicitly frames Olivia as 'a young woman... whose unique gift becomes a source of both wonder and immense personal burden' and asks for the conflict between her happiness and serving others. That setup strongly supports a sympathetic but mixed moral stance toward her rather than a purely heroic or condemnatory one."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion through physical and metaphorical imagery rather than direct labels alone: Olivia's grief produces flowers, sorrow 'moves through her like a river,' and her laughter leaves nothing behind. Emotions are consistently expressed via bodily manifestation and vivid metaphor.",
+      "prompt_driven": true,
+      "prompt_basis": "known for crying flowers instead of tears",
+      "prompt_reasoning": "The prompt explicitly builds Olivia's gift around crying flowers instead of tears and asks for a story about her sorrow and burden, which strongly invites emotion to be shown through bodily/metaphorical imagery rather than plain labels. This makes the assigned emotional mode a direct consequence of the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story mostly follows a linear chronology from Olivia's childhood discovery of her gift, through adulthood and marriage, to the festival climax and aftermath. It includes a few clear time shifts—most notably the flashback to age seven and references to past requests and memories—but these do not repeatedly fracture the narrative or create highly complex temporal jumps.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a coherent short story about Olivia's life and conflict, but it does not require flashbacks, skips in time, or any particular chronology. The level of temporal discontinuity is therefore not directly prompt-specified."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

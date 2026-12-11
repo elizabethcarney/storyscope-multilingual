@@ -1,0 +1,67 @@
+{
+  "story_title": "ಮರ",
+  "prompt_id": 2013,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Most of the story is third-person narration and description: the opening, the cemetery tree, the night walks, and the closing meditation. Direct speech appears in a few scenes: the recurring 'ಓಯಿದಾ' refrain, Theon's account of the tree and the failed felling attempts, Ergon's description of the bark and leaves, Mysides' line about the goddess's face, and the soldier's report. These exchanges are brief and scattered, so dialogue is present but rare rather than balanced with narration (3) or frequent (4)."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story's physical action stays in Arcadia: the Maenalus hills, the olive grove and grave, Musides' workshop, the king's temple where the statue stands, and the village below. Athens appears only as a remembered origin, not as a place the story inhabits. Several distinct locales exist, but they all sit within a single region, which fits this category better than a small set of locales or multi-regional movement."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never addresses the reader or audience as such. The second-person lines (\"ನನಗೆ ಗೊತ್ತು. ನಿನಗೂ ಗೊತ್ತು.\") are internal speech from Musides, most plausibly directed at the dead Kallos or the tree, not at the reader. The closing \"ನಾವು ಕೇಳಿಸಿಕೊಳ್ಳಲು ಸಿದ್ಧರಿಲ್ಲದಿದ್ದರೂ\" uses an inclusive, generalizing \"we\" rather than an explicit address to a reader. The binary options are only yes or no, so \"no\" is chosen because no direct address to the reader is present."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story repeatedly draws on Greek myth, history, and geography: Tyche (the goddess of fortune) and her statue, Mount Menalus (a sacred Arcadian mountain), Arcadia itself, Athens and its Agora, the sculptor's tradition of marble work, and King Philoppos (a Philip-like ruler). The transformation of a beloved man into a tree also echoes the Daphne/Apollo and Pan myths. These references shape the setting, the premise of the statue, and the story's meaning, so they are frequent and structurally important. They are not so pervasive that the passage depends almost entirely on external texts, which would warrant a 5, so 4 fits best."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line follows Musides, his grief for Kalos, and the tree's transformation. Secondary threads, such as Theon's account of the three woodcutters, the mute child, the boy Ergon's observations, the soldiers' search, and the king's failed wall, are brief vignettes that comment on the central story. They do not develop into independent arcs that interweave substantially, so 'multiple_interwoven_subplots' overstates them and 'no_significant_subplots' understates the Theon and Ergon episodes."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "Musides's guilt over being absent at Kalos's death drives an obsessive devotion that ends in his absorption into the tree. The story presents his fixation as the cause of his undoing and as the source of the harm that spreads to others, such as the woodcutters' injuries, the mute child, and the king's failed wall. The narration is sympathetic toward his grief, which keeps it from being purely condemnatory, but it does not affirm him as heroic, nor does it treat him as a subversive antihero. His flaw is the central moral failing that the tragedy turns on."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. Its time jumps are mostly clean forward leaps between sections, such as Musides' arrival six months earlier, the 'two months later' completion of the statue, and the next-morning disappearance. Backstory is delivered in brief, clearly marked passages (Kalos's death three years earlier, the tree's appearance the day after the burial, Theon's account of the three failed attempts). The opening and closing lines form a timeless frame, but they are short and do not scramble the sequence of events. This is not the constant or sharp disruption that would merit a 4 or 5, but it is more than the strictly linear flow of a 1."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters' inner states are mostly rendered through bodily sensations and metaphor rather than labels or bare action. Musides's heart pounds (\"ಹೃದಯ ಹೊಡೆದುಕೊಂಡಿತು\") and his breath stops (\"ಉಸಿರು ಸ್ತಬ್ಧವಾಯಿತು\"). The sound reaches \"his chest bones\" (\"ಎದೆಯ ಮೂಳೆಗಳ ಮೂಲಕ\"). Theon and Ergon swallow and tremble, and the soldier shakes (\"ನಡುಗಿ\"). Grief and guilt are carried by images such as roots, the tree's warm skin, and Collos's voice rising \"from the depths of the soil.\" Explicit emotion words like \"ದುಃಖ\" or \"ತಳಮಳ\" appear only occasionally, and behavior-only or suppressed/ambiguous treatments are less dominant than the physical and metaphorical rendering."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

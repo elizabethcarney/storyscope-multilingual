@@ -1,0 +1,67 @@
+{
+  "story_title": "ಇತಿಹಾಸ ಪಾಠ",
+  "prompt_id": 1528,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted speech is frequent, especially in the exchanges among the scholars and in Tsh'khara's presentation. However, long descriptive passages on the setting, the film footage, and the alien anatomy, along with reported and paraphrased expository narration, carry a large share of the text. Neither dialogue nor narration clearly dominates, so the balance is roughly even."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is largely self-contained science fiction with no explicit references to real external texts, myths, brands, or named historical events. Its only real-world cultural touchstones are a few generic Earth artifacts viewed through alien eyes: a cinema film strip, cigarette smoking, handshakes, and a fleeting mention of 'humans.' These are minor, unmarked, and do not shape the passage's texture, so 'one or two minor allusions' fits better than higher levels."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "A character directly addresses the audience as such. Tsh'khara opens with \"ಮಾನ್ಯ ಸಹೋದ್ಯೋಗಿಗಳೇ\" (\"Honoured colleagues\") and repeats \"ಸಹೋದ್ಯೋಗಿಗಳೇ\" later, speaking to the assembled hall as an audience. The closing lines also turn toward an addressee in the note's plea, \"ನಮ್ಮನ್ನು ಒಮ್ಮೆಯಾದರೂ ನೋಡಿ\" (\"at least look at us once\"). The narration itself stays in third person, so the direct address comes from the character's speech, not the narrator."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's physical present is one Venusian hall, the 59th floating layer of Sarakh-Vel, which dominates the narrative. A second meaningful locale is Earth, reached through the ice-buried vault eight kilometers down in the northern hemisphere and through the vivid archive footage of Earth's cities, interiors, and streets. Because the characters never physically go to Earth and the story does not cover many distinct places, it is not a single-location story, but it also does not span multiple regions or worlds with characters moving among them. Two locales fits best."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized around a single investigation of the Archive C-17 film. Secondary threads, such as the cut-out segments and their unknown curator, the hidden cylinder note, and the reinterpretation of the laughing scene, support the main inquiry but are not developed as independent arcs. Only one or two minor threads appear, so 'multiple interwoven subplots' does not fit."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Tshakhar Alen is the central figure of the scholarly inquiry. The narration presents him as wise, humble, and sympathetic. He revises his interpretations with integrity and closes with a reflective, reverent insight that the humans are remembered through their children's stories. The narrative endorses his stance rather than critiquing a fatal flaw, showing moral ambiguity, or subverting him."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological within its frame. A present-day lecture moves forward in order, with cuts between film segments, but these are not sharp disruptions. The main non-linear moves are analytic: the scholars repeatedly revisit the footage, earlier hypotheses are overturned by later analysis, and the final interpretation (the film as a children's lesson) is revealed only after the sealed last frames are unlocked. The narrative also shifts between the lecture, the ancient film, and the archive's history, and it returns to the present at the end. This is a moderate, recurring disruption of linear flow, not a frequent or sharp one, so 3 fits better than 2 or 4."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Most character emotion is shown through observable behavior: the scholars' laughter and head-tilting, the crowd's 'mocking' or 'approving' sounds, faces softening or lips parting, a child running and being lifted, and the closing 'mutual nod' of agreement. Explicit labels appear only occasionally (e.g., 'ಅಸಹ್ಯ-ಸಿಟ್ಟು', 'ಉತ್ಸಾಹದಿಂದ'), and a few embodied sensory metaphors occur (the 'smell of eagerness', tongues tasting the air), but these are less frequent than action-based cues. Emotion is rarely named or sustained as interior sensation, and it is not consistently ambiguous or suppressed, since the narrator interprets the cues clearly."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

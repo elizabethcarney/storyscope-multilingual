@@ -1,0 +1,96 @@
+{
+  "story_title": "骆驼的背",
+  "prompt_id": 2683,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and never directly addresses the reader or audience as 'you.' It includes a concluding epigraph-like quote, but that is not a direct address from the narration to the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly asks for a story about Perry's mishaps at a costume ball, but it does not specify any reader address or fourth-wall breaking. So the absence of direct address is not something the prompt itself requires."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains frequent direct dialogue throughout most chapters, with many extended conversational exchanges between Perry, Donnovan, Betty, and others. Narration and description are still substantial, but quoted speech is prominent and recurring, making dialogue frequent rather than merely occasional.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require a dialogue-heavy story, only a specific plot and tone. Frequent quoted speech is therefore a stylistic choice by the writer rather than a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct physical places: Broken House Bar, the taxi/streets of Fifth Avenue and other Manhattan roads, Talleyho Club, and later Anatole Cafe. These are more than one but far fewer than many locales, and they all remain within the same city.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names a few locations and scenes in Manhattan/Talleyho Club, which can support a small set of locales, but it does not specify the total number of distinct physical settings or confine the story to exactly two to four places. That count is an implementation choice."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several clear cultural and historical references—e.g., the Jazz Age, Fifth Avenue, Prohibition-era whiskey brands/situations, and allusions to social rituals of the 1920s—but these references support the scene rather than dominating it. The texture is allusive, yet it remains primarily a comic love story rather than an intertext-heavy pastiche.",
+      "prompt_driven": true,
+      "prompt_basis": "爵士时代这场戏剧化闹剧中",
+      "prompt_reasoning": "The prompt explicitly places the story in the Jazz Age and at a club masquerade involving a taxi driver, a snake charmer, and an elite social milieu, which strongly encourages 1920s cultural references. The moderate allusiveness is therefore at least partly prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story mainly follows Perry and Betty's romantic reconciliation, with one notable secondary thread: Earl Donovan's own perspective and backstory, which parallels but does not compete with the main arc. There are no multiple interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "讲述佩里·帕克赫斯特在与贝蒂·梅迪尔争吵后心碎不已，醉醺醺地决定以一只两人扮演的骆驼身份去参加化装舞会，并拉来一位愤世嫉俗的出租车司机充当他的后半身。随着在塔利霍俱乐部的马戏团主题舞会上夜晚展开，佩里顶着这身笨拙的伪装周旋于上流社会的狂欢之中，却发现自己被卷入一场与贝蒂——那位耍蛇女——的假婚礼，而这场婚礼竟以一种荒唐却无比真实的方式失控，迫使他面对自己混乱冲动所带来的意外后果，以及爵士时代这场戏剧化闹剧中自己情感的真实本质。",
+      "prompt_reasoning": "The prompt centers one main arc—Perry's heartbreak, the camel disguise, and the disastrous fake wedding—with no requirement for major secondary plotlines. A story with only one or two minor subplots is a natural result of those instructions."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Perry is presented sympathetically as lovable and sincere, but also as immature, reckless, and evasive. The narrative ultimately treats him as flawed but redeemable rather than purely heroic, tragic, or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "在与贝蒂·梅迪尔争吵后心碎不已，醉醺醺地决定以一只两人扮演的骆驼身份去参加化装舞会... 迫使他面对自己混乱冲动所带来的意外后果，以及爵士时代这场戏剧化闹剧中自己情感的真实本质",
+      "prompt_reasoning": "The prompt frames Perry as heartbroken, drunken, impulsive, and forced to confront the consequences of his actions, while also emphasizing his emotional truth. That setup naturally invites a mixed, sympathetic but critical treatment of him."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters repeatedly name their feelings directly: Perry is described as heartbroken, Betty says he is immature and not serious, Donovan speaks of sadness, love, and regret in plain terms, and the dialogue explicitly states emotions like love, fear, and happiness rather than relying mainly on implication or metaphor.",
+      "prompt_driven": true,
+      "prompt_basis": "在与贝蒂·梅迪尔争吵后心碎不已... 迫使他面对自己混乱冲动所带来的意外后果，以及爵士时代这场戏剧化闹剧中自己情感的真实本质",
+      "prompt_reasoning": "The prompt explicitly names Perry's heartbreak, Betty's anger, and the need for him to face his feelings, which makes explicit emotional labeling a likely direct outcome. It does not mandate this exact mode, but it strongly supplies emotionally named states for the story to use."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly follows a linear nighttime-to-morning sequence, but it repeatedly interrupts that flow with retrospection and temporal zooms (e.g., Donovan’s past with his wife, references to earlier events, and the later epilogue). These shifts are noticeable and somewhat disruptive, though not constant or highly fragmented, so the story fits a fairly high but not maximal level of temporal jumping.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt implies a single-night progression at the club and no explicit flashbacks or epilogue structure. Temporal discontinuity is therefore not directly required by the prompt and comes from the writer's handling."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

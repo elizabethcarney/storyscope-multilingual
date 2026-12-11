@@ -1,0 +1,67 @@
+{
+  "story_title": "ಜೋಡಿಯೊಂದಿಗೆ ಎಂದಿಗೂ ಒಂದು ಕೊಠಡಿಯಲ್ಲಿ ಇರಬೇಡಿ",
+  "prompt_id": 2651,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small number of distinct locales: the summer camp kitchen (the frame narrative, set among pines, a lake, and cottages) and the Harlem apartment where Ali lived with Joe and Fanny, including its kitchen, main room, and the street below. Other places, such as the breakfast diner, the bar, and the vegetable market, appear only briefly in Ali's recollections. The camp and Harlem are different regions, but the story does not range across many locations or regions, so the count stays within two to four."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit cultural and historical references: Harlem in a specific past era, jazz, blues records on a gramophone, a trumpet, and the horseshoe 'lucky' ring as a folk charm. These help set the period and atmosphere, but none is an intertext or myth that structures the narrative. Most of the imagery is generic kitchen and domestic detail. The allusive texture is present but not dominant, so 3 fits better than 2 (too sparse) or 4 (not frequent enough to shape the passage)."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted speech is substantial, mainly Ali's long embedded monologue, which is set in quotation marks paragraph by paragraph and makes up a large share of the text. The frame narration by the dishwasher is also extensive, and back-and-forth exchanges are brief (Ali-narrator, Joe-Fanny-narrator lines). The text is not dialogue-dominated because the speech is mostly one extended monologue rather than exchanges, and it is not rare because the quoted passages are long. A balanced mix fits best, rather than 'rare but present' or 'frequent with narrative linking'."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The story is mostly a framed narration in which Ali addresses the narrator, a character, not the reader. The closing passage, however, shifts to a generalized second-person plural imperative, \"ಜೋಡಿಯೊಂದಿಗೆ ಒಂದೇ ಕೊಠಡಿಯಲ್ಲಿ ಎಂದಿಗೂ ಇರಬೇಡಿ\" (\"Never be in one room with a couple\"), which speaks to an implied audience beyond the diegetic listener. Because the binary format allows only yes or no, I chose yes; the direct address is confined to this closing moral and the rest of the narration is not reader-directed."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story runs on a single causal chain: the affair leads to the ring discovery, the confrontation, the jump, and the injury. The missing ring and Joe's suspicion serve as escalating steps in that chain rather than as separate arcs with their own development. The kitchen frame is a setting, not a parallel storyline, so no substantive subplots interweave with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "Ali is the first-person narrator and protagonist, and the narrative clearly locates the cause of his downfall in his own moral failing. He admits that his 'inner lawyer' justified each step and calls this self-rationalization 'the real work of my fall.' Fanny's manipulation and Joe's anger are present, but the text does not shift blame away from Ali, and his closing lesson is a judgment on his own choices. The stance is critical of the flaw, not simply ambivalent or subversive."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensation and figurative language. Ali's pain is rendered as 'iron rods' driven into his ankles, his bones 'asking for old accounts' in the rain, and his body 'carrying' the story's pain. Jo's anger turns his face 'grey' rather than red, and Fanny's face is read as 'calculating fast'. Metaphors such as rent as 'a ghost on a living man's back' and truth as a ring 'lying in a room' carry feeling. Explicit labels appear only sparingly ('I was humiliated, and anger came'), and behavioral cues such as silence, stilled hands, and the leg movements are secondary. The story is not consistently ambiguous or suppressed, since the narrator often names and dwells on what he feels."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. The outer frame (the narrator washing dishes after dinner) moves forward steadily, and Ali's embedded account mostly follows the order of events: first weeks, the ring, the Sunday, the fall, the recovery. Disruptions are occasional and mild: brief prolepses such as 'ಮುಂದೆ ಏನಾಯ್ತು ಗೊತ್ತೇ?' and 'ಇಂದಿಗೂ ನನಗೆ ಖಚಿತವಿಲ್ಲ,' retrospective asides like 'ಈಗ ನೆನಸಿದರೆ,' and a few returns to the present of the frame. None of these sharply breaks the forward flow, so the rating is low rather than moderate or high."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

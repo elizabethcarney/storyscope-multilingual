@@ -1,0 +1,67 @@
+{
+  "story_title": "ಕಾನೂನಿಗಿಂತ ಮೇಲಾಗಿ, ಬಾಕ್ಸ್ ಸ್ಪ್ರಿಂಗ್‌ಗಳ ಕೆಳಗೆ",
+  "prompt_id": 2603,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears regularly, especially in the phone call, the Homer and Comfort exchange, the restaurant scene, and the confrontation at the warehouse. However, long descriptive and expository passages, such as the opening household portrait, the tag-cutting investigation, and the warehouse inventory, carry much of the text. Dialogue is neither rare nor dominant, so the balanced option fits best."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales (the Washburn house and staircase, the precinct office, the sweet-shop street, the Grand Lotus restaurant, the seamstress's shop, the north district, Tin Roof Avenue, Warehouse Nine, and the evidence room), but all lie within one unnamed city. That excludes the 1-2 to 4 locale options, since the count exceeds four, and it excludes multi-regional or multiworld settings, since the action never leaves the city."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never turns to the reader as 'you' or 'dear reader.' The second-person forms that appear ('ನೋಡಿ ಮುಖ್ಯಸ್ಥರೇ?', 'ನೀವು ಕೊನೆಗೂ ಬಂದೀರಾ') are spoken by characters to other characters (Bue to Homer, the servant to Homer). The imperative signs and tags ('ಪ್ರಶ್ನೆಗಳಿಲ್ಲ', 'ತೆಗೆದುಹಾಕಬೇಡಿ') are in-world texts, and the closing lines are Comfort's diary entry. None of these addresses the reader as an audience."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has few explicit external references. The closest are the real-world mattress-tag legal notice quoted in English ('UNDER PENALTY OF LAW THIS TAG NOT TO BE REMOVED EXCEPT BY THE CONSUMER') and the brief nod to the 'Grand Lotus' restaurant and donut culture. Most of the texture comes from invented names and self-contained metaphors rather than myths, history, brands, or other texts, so the passage has only one or two minor allusions and does not reach the 'several' or 'frequent' level."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built mainly around one investigation thread (the cut tags, the trail to Stubbs and Nash, the raid). Secondary episodes such as the traffic guard's report, the bakery backstory, the widow Creel's sewing clue, and the court messenger's horse are brief and serve the main line. They are not substantive independent arcs, and no ensemble of interwoven storylines emerges."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Homer Pew is the story's investigator and nominal protagonist. The narration is wry about him. He upholds the law and makes the arrests, yet he privately admits the law bends to power, and he concedes Doxy's point about the world's dependence on instructions. He is neither presented as a heroic upholder of order nor as a failed figure to be condemned, nor as a rebel. The closing reflections on Comfort's and Homer's modest insights leave his moral standing mixed."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological: it moves from one morning to the day's investigation, through the evening, to the next morning and a brief coda. It contains a few embedded retrospectives (the bakery shooting three weeks earlier, the lawyer's soup-trolley episode last winter, Bew and Doxy's past ticket scam) and a closing shift to the evidence room. These are brief and clearly marked, so they add some temporal texture without sharply disrupting straightforward flow. That places it at the low-middle of the scale rather than the disruptive end."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are mostly shown through gestures and physical actions rather than named or described through sensation. Examples include Comfort's face 'breaking' (grimacing) at the pink marzipan residue, her frowning (ಭ್ರೂಕುಟಿಲ), Homer's face hardening, and characters sighing, smiling, or laughing. Explicit labels such as 'ಅಸಹನೆಯಿಂದ' (impatiently), 'ಹೆಮ್ಮೆಯಿಂದ' (proudly), and 'ಆಶ್ಚರ್ಯಪಟ್ಟಳು' (was surprised) appear, but only occasionally. Embodied metaphors such as the shoulders being like coat hangers are fewer still. The story does not keep emotion consistently ambiguous or suppressed, since its characters' reactions are visible on the surface."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

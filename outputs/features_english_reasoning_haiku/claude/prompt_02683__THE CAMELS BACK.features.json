@@ -1,0 +1,67 @@
+{
+  "story_title": "THE CAMEL'S BACK",
+  "prompt_id": 2683,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales (Betty's doorstep on Millionaire's Row, the taxi, the Clement Street bar and its back room, the alley, the Tallyho Club's ballroom and terrace, Edelstein's shop, Perry's apartment, and the later Elm Street house), but all are within a single unnamed Midwestern city. That rules out a small set of two to four locales, since the count clearly exceeds four, and it rules out multi-regional or multiworld settings."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is central and frequent, especially in the Clement Street bar, the camel exchanges, the Betty-camel confrontation, and the proposal. However, long descriptive and summary passages carry much of the text, including the Tallyho Club setting, the costume construction, the aftermath, and the epilogue. Neither dialogue nor narration dominates, so the balanced option fits best."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and never addresses the reader as a reader. The epilogue's generalizing lines ('It is almost never too late to do something ridiculous,' 'Or perhaps there is no moral at all') are authorial reflection, not direct address. Benny's second-person remarks ('You'd be surprised which one works better') are generic speech to in-story passengers, not an address to the audience as such. Nothing breaks the fourth wall or says 'dear reader' or 'you, the reader.'"
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: the Pre-Raphaelite painters, the Jazz Age setting, the Book of Common Prayer wedding liturgy ('Dearly beloved', 'in sickness and in health', 'lawfully wedded'), the proverb in the title, the Fifth Avenue reference, and the 'Scotch' and 'Scotland' wordplay. These recur across the text. However, they remain background texture rather than organizing the passage. Most of the prose relies on invented names and places (Tallyho Club, Harrington and Sons, Edelstein's, Clement Street), and the emotional and comic action runs on its own invented logic. That places the density above 'one or two minor allusions' but well short of 'very dense allusive texture'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the Perry–Betty romance. Secondary threads exist: Benny's quiet philosophical arc and his closing reflection, George Van Tyne as a foil suitor, Marvell Scott and Henderson's improvised mock wedding, and Ragsdale's absence. These are brief and serve the central arc rather than forming independent, interwoven storylines or an ensemble with separate arcs, so they fit 'one or two minor subplots' better than 'multiple interwoven subplots.'"
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative is warmly affirmative toward Perry. It shows his flaws (cowardice, drinking, financial evasion, the 'terror' that stalls him for two years), but he overcomes them through a grand, if absurd, gesture of sincerity and commitment. The ending rewards him with marriage, a happy life, and an affirming moral about the value of bold, ridiculous courage. His heroism is comic rather than epic, but the stance is celebratory rather than critical, ambivalent, or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving through one evening in order. Disruptions are mild: the opening scene is followed by a brief backward reference ('That had been four hours ago'), and Part Nine ('Later—considerably later') and Part Ten (the morning after) are standard forward transitions. The most notable jump is the Epilogue, which leaps years ahead to the marriage and later life, but it is framed as a closing coda rather than a disruptive interruption. The overall flow stays straightforward, so the score is low but not minimal."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narrator frequently names characters' emotions outright: Betty is 'furious at someone you love,' Perry is 'terrified of you,' Betty and Perry are 'afraid,' Perry feels 'relief,' and Benny is 'moved.' Dialogue also states feelings directly ('I love you,' 'I was afraid'). Embodied and metaphorical rendering appears too ('something in Perry's chest did something complicated and painful'), and behavior often carries feeling (the click of the door, the laugh that starts in the eyes). Still, the most common channel is direct naming of emotion, so explicit labels outweigh the other options. Ambiguity and suppression are not the dominant mode, since the characters' feelings are largely legible."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

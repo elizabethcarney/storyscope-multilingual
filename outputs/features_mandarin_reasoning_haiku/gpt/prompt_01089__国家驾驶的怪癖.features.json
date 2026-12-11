@@ -1,0 +1,67 @@
+{
+  "story_title": "《国家驾驶的怪癖》",
+  "prompt_id": 1089,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves among many distinct places, including the family's apartment in Squirrel Hill, the streets and shops along Forbes and Murray Avenues, a shopping plaza with an Office Depot, Greenfield Bridge, Shadyside, the road-test course, and the parking lots. All of these sit within Pittsburgh and its immediate region. Kansas is a looming destination that is discussed and imagined but never physically inhabited, so it does not make the story multi-regional. The story therefore fits many locales within one region better than a single location or a multi-regional setting."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator never addresses an implied reader or audience as such. The second-person 你 appears only in generic statements about the father's manipulation and the nature of familiarity, such as 'you know every corner,' and these address no reader directly. The story is an interior, realist account of a daughter learning to drive, with no reader-directed frame, apostrophe, or metafictional aside. The closest alternative label, 'no direct address,' corresponds to this 'no' under the binary format rule."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in short, clipped exchanges during the driving lessons, the Office Depot scene, the kitchen conversation with the mother, and the final car conversation. However, most of the text is extended narration, description, and interior reflection on the father, the move to Kansas, and the family. Dialogue is present throughout but makes up a minority of the text, so it fits 'rare but present' better than a balanced mix or dialogue-driven structure."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit references to brands and cultural artifacts: Office Depot (a central plot location), the Honda the family car, a Subaru, Carnegie Mellon, Russian-language bookshops, and a passing nod to 'Western youth films.' These are concrete and recur, but they serve mainly as local texture and do not shape the passage's overall texture. That fits 'several allusions but not dominant' better than the sparse 'one or two minor' (2) or the densely allusive 'frequent, shaping' (4)."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is the daughter's driving lessons and the father's secret plan to move to Kansas. Secondary threads exist: the mother's reaction and household role, the brother's objection to changing schools, the grandmother's medical visits, and the father's immigrant identity and job search. These are developed mainly as support for the central conflict rather than as independent, interwoven arcs with their own resolutions, so 'one or two minor subplots' fits better than an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathizes with the daughter's resentment and her gradual awakening to her own agency, but it does not present her as heroic. She passively complies, lies to her mother ('没有多久'), suppresses her objections, and ends with only a vague, unnamed possibility of independence. Her flaws, such as evasion and quiet submission, are shown without being framed as a tragic error, and her resistance is ambiguous. The stance is therefore mixed rather than affirmative, tragic, or openly antiheroic."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving through one summer of driving lessons in a steady sequence. Temporal disruption is mild: a few retrospective framings ('那时候我还不知道堪萨斯究竟是怎么出现的'), brief analeptic recaps of the Kansas plan and the father's immigrant past, and a closing prolepsis ('那时我还不知道我们最终会不会去堪萨斯'). These shifts are signposted and smoothly woven into the present-tense-feeling narration rather than sharply cutting across the timeline, so the disruption is low rather than moderate or high."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's feelings are most often rendered through bodily sensations and figurative comparisons rather than labels. Examples include hands sweating on the wheel, fingers whitening on the steering wheel, a chill in the chest, and the sense of 'suffocating' or 'lacking oxygen.' Metaphors such as the father's words landing 'like stones hitting the windshield,' his pride-fatigue described as a flag and a knife, and the engine's hum as the family's anxiety carry most of the emotional weight. Explicit labels do appear ('焦虑', '愤怒', '怜悯', '羞耻感'), and behavioral cues like the father's 'tsk' and frown are frequent, but these supplement the dominant embodied and metaphorical mode rather than dominating it. The emotions are not consistently ambiguous or suppressed, since they are rendered vividly, and action alone is not the main channel."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "Isabelle",
+  "prompt_id": 2731,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated reflection and description, with only a handful of short quoted exchanges ('That girl's a burden,' etc.). Direct dialogue appears occasionally but does not take up much of the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires a short story about a narrator recalling a bleak neighborhood and specific events, but it does not specify how much direct dialogue should appear. A mostly narrated, reflective style is a writerly choice rather than something explicitly demanded."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses the reader multiple times, e.g. 'I don't know how else to begin except to say that' and 'What I will tell you is this,' which treats the audience as an explicit recipient.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a story about the narrator's memories and caregiving, but it does not ask the narrator to address the reader directly or use fourth-wall-breaking narration."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is almost entirely self-contained and literary, with no clear references to external texts, myths, brands, or historical/cultural artifacts beyond ordinary place names and generic social references. Any allusions are minimal and not structurally important.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies characters, setting, and events, but it does not require allusions to external texts, myths, history, brands, or cultural artifacts. A low allusion density is therefore not directly prompt-driven."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of places: Callahan Street/the neighborhood and houses on that block, the narrator's later apartment, and briefly the county/social-services context. These are more than one location but not many, and the narrative remains mostly within one local area.",
+      "prompt_driven": true,
+      "prompt_basis": "growing up in a decaying, racist neighborhood where poverty and violence are constants\n\nultimately takes on the responsibility of caring for Isabelle",
+      "prompt_reasoning": "True. The prompt explicitly supplies a local neighborhood setting and also mentions the narrator later taking on care of Isabelle, which naturally implies a small number of locales rather than many scattered settings."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is centered on a single main arc: the narrator's reckoning with Callahan Street, Split Lip's care for Renata, and the narrator's eventual assumption of that care. There are only a couple of secondary arcs—most notably the uncle Leo's ideological drift and the Marcus Teel killing—which support the central thematic development rather than forming fully interwoven subplot lines.",
+      "prompt_driven": true,
+      "prompt_basis": "Witnessing Split Lip's tender yet desperate care for his disabled daughter Boneless, alongside instances of horrifying cruelty like the murder of a Black teen and Norris Crane's tragic suicide, the narrator navigates a world where even family members like Leo become consumed by hate. Explore how the narrator, despite the prevailing harshness and moral compromise, ultimately takes on the responsibility of caring for Isabelle",
+      "prompt_reasoning": "True. The prompt explicitly names the main narrative arc and also points to a couple of supporting arcs: Split Lip's care for Boneless, the murder of a Black teen, Norris Crane's suicide, and Leo's hatred. That setup directly encourages one central plot with a few secondary arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The story ultimately treats its protagonist as reflective and morally burdened rather than heroic or villainous. The narrator acknowledges silence, complicity, and failure, but also growth and care; the ending is compassionate yet not exculpatory, making the stance morally mixed rather than affirmatively heroic or sharply critical.",
+      "prompt_driven": true,
+      "prompt_basis": "despite the prevailing harshness and moral compromise, ultimately takes on the responsibility of caring for Isabelle, revealing an unexpected, hard-won tenderness amidst the bleakness",
+      "prompt_reasoning": "True. The prompt explicitly asks the story to explore moral compromise, harshness, and the narrator's eventual tender responsibility, which naturally points to an ambivalent or morally mixed evaluation rather than a purely heroic or condemnatory one."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological, but it includes several clear jumps backward and forward: from the narrator's childhood to specific past events (Marcus Teel's death, Norris Crane's suicide, Leo's ideological change), then forward to 'eight years ago now' and the present caregiving frame. These shifts disrupt linear flow, though they are not constant or highly fragmented.",
+      "prompt_driven": true,
+      "prompt_basis": "recalls growing up\n\nWitnessing Split Lip's tender yet desperate care for his disabled daughter Boneless, alongside instances of horrifying cruelty like the murder of a Black teen and Norris Crane's tragic suicide\n\nultimately takes on the responsibility of caring for Isabelle",
+      "prompt_reasoning": "True. The prompt requires a recalled childhood, then later events involving Split Lip, Boneless, the murder, Norris Crane, Leo, and finally the narrator's taking responsibility for Isabelle. That necessarily involves moving across time within a retrospective frame."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters' emotions are most often conveyed through physical details, bodily sensations, and metaphorical imagery rather than direct labels. The story describes brightness in eyes, sounds that are 'close to laughter,' the smell of things giving up, and actions like carrying, sitting, and arranging hands as emotional expression.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires emotional and thematic content, but it does not specify that emotions must be conveyed through bodily detail or metaphor rather than direct labels. That stylistic mode is a choice beyond the prompt's explicit instructions."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 2
+    }
+  }
+}

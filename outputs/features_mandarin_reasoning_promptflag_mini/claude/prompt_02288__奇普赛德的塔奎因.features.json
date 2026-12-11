@@ -1,0 +1,96 @@
+{
+  "story_title": "《奇普赛德的塔奎因》",
+  "prompt_id": 2288,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit references to external texts and figures—Lucretius, Virgil, Aristotle, Ovid, Dante, Homer, Cambridge, and St. Paul’s Cathedral—yet these allusions support the scene rather than dominate it completely. The texture is strongly learned and intertextual.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story set in Cheapside/London with a learned writerly atmosphere, but it does not explicitly require the many literary and historical allusions listed in the feature. References such as Lucretius, Virgil, Aristotle, Ovid, Dante, Homer, Cambridge, and St. Paul's Cathedral are writer-added enrichments rather than direct prompt constraints."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story contains dialogue between characters, but it does not directly address the reader or audience with second-person appeals or narratorial intrusion.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a narrative about events in Wessel's house, but it does not ask the narrator to speak to the reader or break the fourth wall. Direct address would be an optional stylistic choice, not something specified by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial quoted exchanges between Vessell and the shoes, but it also has long stretches of narration, description, and reflective interior commentary. Dialogue is important, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt implies some dialogue because the shoe arrives and interacts with Wessel, but it does not specify how much quoted speech versus narration there should be. The balanced mix is a choice made in execution, not a direct requirement of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a primary interior locale (Wessel's room/study) and also includes several nearby urban locations in London, especially the alleyways, Cheapside streets, the pub, and the area around St. Paul's Cathedral. These are more than one location but still remain within a tight urban zone rather than spanning multiple regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "在懒散学者韦塞尔·卡克斯特那间杂乱拥挤的奇普赛德住处里，寻求绝望的避难。在穿过伦敦昏暗小巷的惊慌追逐、并险些从两个怀恨在心的花花公子手中逃脱之后",
+      "prompt_reasoning": "The prompt explicitly supplies the core locations: Wessel's cluttered Cheapside residence, the dark alleys of London, and the pursuit through those streets. This strongly constrains the story to a small set of nearby urban locales, making the assigned location variety directly prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly linear and anchored to one night into dawn, but it includes a few clear temporal shifts: brief references to earlier habits and past writing, then a move forward to 'much later' after the visitor leaves. These jumps are present but not frequent or highly disruptive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames a single-night sequence culminating in dawn, which encourages a mostly linear chronology. However, it does not explicitly require any temporal jumps or flashbacks, so the specific degree of discontinuity reflects the writer's structural choices."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story shows emotions mostly through actions, gestures, and dialogue rather than direct emotional labels. Fear, discomfort, curiosity, and admiration are conveyed by movement, tone, and behavior (e.g.,喘气, rushing to close the door, pausing, staring, writing), not by explicit named emotion terms.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does require actions and interactions that can be shown through behavior, such as the shoe seeking refuge and then asking for paper and pen, but it does not specify that emotions must be conveyed mainly through action rather than explicit labels. That is a stylistic outcome of the story, not a direct prompt instruction."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on one main incident: the soft shoe's arrival, its account of the chase, and the effect this has on Wessel. There are a few secondary strands—Wessel's stalled writing life, his reflections on literature, and the backstory of the two pursuers—but they function as minor thematic and character subplots rather than fully interwoven separate arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "在懒散学者韦塞尔·卡克斯特那间杂乱拥挤的奇普赛德住处里，寻求绝望的避难。在穿过伦敦昏暗小巷的惊慌追逐、并险些从两个怀恨在心的花花公子手中逃脱之后，软鞋却没有躲藏，而是索要纸笔，仔细写下当夜事件的叙述，迫使韦塞尔面对黎明将至时在自己屋檐下展开的、卑劣的人类欲望与高雅文学创作交织的令人不安的混合体",
+      "prompt_reasoning": "The prompt centers on one main incident: the shoe's flight, arrival, and insistence on writing down the night's events. It also gestures toward Wessel's forced confrontation with human desire and literary creation, which supports only minor secondary strands rather than multiple substantive subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not present the protagonist as purely heroic or purely flawed. Wessel begins as passive and self-neglectful, yet he becomes receptive to the soft shoe's argument and starts writing again. The ending is hopeful but not morally triumphant, and the story's stance toward him remains mixed, emphasizing change and uncertainty over judgment or celebration.",
+      "prompt_driven": true,
+      "prompt_basis": "懒散学者韦塞尔·卡克斯特... 软鞋却没有躲藏，而是索要纸笔，仔细写下当夜事件的叙述，迫使韦塞尔面对黎明将至时在自己屋檐下展开的、卑劣的人类欲望与高雅文学创作交织的令人不安的混合体",
+      "prompt_reasoning": "The prompt sets up an ambivalent situation: a lazy scholar, a pursued shoe, two hostile dandies, and an unsettling mix of low desire and high literary creation. That combination invites a morally mixed stance toward the protagonist, since the story must portray both his passivity and his awakening, which are embedded in the prompt's required conflict."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

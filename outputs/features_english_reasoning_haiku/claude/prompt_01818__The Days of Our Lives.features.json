@@ -1,0 +1,67 @@
+{
+  "story_title": "The Days of Our Lives",
+  "prompt_id": 1818,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Direct speech appears throughout, in exchanges with Lois, Petra, and Marcus, and in ritual call-and-response. Several sections, such as II, IV, VI, and XVI, are mostly reflective narration with little quoted speech. Dialogue is neither rare nor dominant, so the balanced option fits better than the frequent-dialogue or narration-dominant options."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on the narrator, Lois, and The Movement. Secondary threads exist: Marcus's friendship and calls, Petra's presence and eventual departure, Garrett's fate, and the car. These are real but remain peripheral and do not form an ensemble or multiple interwoven arcs that drive the plot independently."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is sympathetic as a victim of coercive control, but the story repeatedly depicts their passivity, their complicity in the rituals, and their failure to act, such as not calling Marcus back and not leaving sooner. The narrator's self-scrutiny is candid and unresolved, with 'I chose or I simply failed to act' left open. The stance is neither heroic nor condemnatory; it holds both victimhood and culpability in tension."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a few distinct places: Lois's house (with its kitchen, living room, back bedroom, and basement) dominates the narrative, and the closing section moves to Marcus's apartment in the city, with a brief drive and gas-station payphone stop in between. Tempe, Portland, and the January mountain gathering are only mentioned or planned, not inhabited. The story is not confined to one locale, but it also never spans many regions, so 'two to four locales' fits better than 'single primary location' or 'many within one region'."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator repeatedly addresses the reader as 'you' and anticipates a listener. In Section III he writes, 'You know I stayed because otherwise there would be nothing to tell.' Section XIII opens with 'What I'm going to tell you next,' and Section VI and others frame the narration as something being set down for an audience. Because the narration directly addresses an implied 'you,' the answer is yes, not 'no direct address.' The item's labels list 'yes' and 'direct address present' as separate options, but the response format for binary features requires 'yes' or 'no,' so I used 'yes.'"
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story almost never points to external texts, myths, history, brands, or cultural artifacts. Its references are internal (the Movement's newsletter, the watch, the forsythia) or generic (a drugstore notebook, a payphone, a gray sedan). Place names like Tempe and Portland are settings rather than allusions. The ticking watch may faintly echo the tell-tale clock tradition, but nothing in the text makes that an explicit allusion, so the passage fits 'no clear allusions' better than 'one or two minor allusions.'"
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving month by month from March through December, with dated anchors (the forsythia, Thursdays, the August call, the November Sunday). Disruptions are infrequent and mild: the retrospective narrator flags uncertainty and reconstructs Garrett's history in a brief backstory, and chapter XVI and the Coda jump forward to the escape and to a year later. These breaks are signposted rather than sharp or confusing, so the narrative flow stays mostly straightforward, which rules out a score of 3 or higher."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are most often conveyed through bodily sensation and figurative comparison rather than labels or bare action. Examples include the ticking 'present in a way... the way a splinter is present in a thumb,' a feeling 'like a door opening inside me,' being 'excavated,' anger as 'a fire that has been burning a long time on very little fuel,' and the ear that 'rang' after the slap. Explicit labels appear occasionally ('I felt grateful,' 'I was afraid,' 'envy'), and behavioral cues are frequent, but neither dominates. Ambiguity is present, but the story usually names a feeling through a sensory image before it admits uncertainty."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

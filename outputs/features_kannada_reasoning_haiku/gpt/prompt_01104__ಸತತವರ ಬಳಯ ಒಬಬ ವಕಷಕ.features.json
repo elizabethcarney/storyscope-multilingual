@@ -1,0 +1,67 @@
+{
+  "story_title": "ಸತ್ತವರ ಬಳಿಯ ಒಬ್ಬ ವೀಕ್ಷಕ",
+  "prompt_id": 1104,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in short, scattered lines: the wager exchange, a few exclamations from Jarrett, and brief replies from Nick and Lucas. Most of the text is interior monologue, sensory description, and narration of Jarrett's perceptions. Dialogue is present but clearly subordinate to narration, so the story fits 'rare but present' better than a balanced mix."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is set in San Francisco, with Nob Hill and Pacific Heights named as surroundings, but the narrative meaningfully inhabits one Victorian house, and within it mainly one back room on the upper floor. The city is backdrop rather than a set of locales the story moves through, so a single primary location fits better than multiple locales or a multi-regional setting."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person close, anchored in Jarett's perception, and never turns to a 'you' who is the reader or an audience. The second-person 'you' appears only inside dialogue: Luke and Nick speak to Jarett, and the corpse and the voice address Jarett within the fiction. Those are characters addressing characters, not direct address to the reader as such, so the binary answer is 'no'."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single line: Jarett's one-hour bet in the room. The friends (Lucas, Nick, Marla) appear only in the opening and in the locked-door moment. No secondary arc runs alongside Jarett's experience, so the narrative has no interwoven subplots or ensemble arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "Jarett's compulsion to prove himself rational and his pride in dismissing superstition, combined with the bet's machismo, drive him into the trap. The narrative punishes that hubris: his certainty collapses, and the ending implies he is caught in a repeating cycle. The story judges his flaw critically rather than celebrating him as heroic, condemning him as ambivalent, or rendering him as a sympathetic antihero."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story names real places (San Francisco, Nob Hill, Pacific Heights), uses an exclamation of 'Jesus', and draws on scientific and psychological vocabulary (agency detection, pattern completion, formaldehyde, rigor mortis, anatomical specimens, and the 'museum specimen' and 'cadaver' terms). It also leans on the broader haunted-house and ghost-story tradition. These references recur across the text, but none of them is the organizing principle of the passage, which relies mainly on its own psychological and atmospheric imagery. That places it at 'several allusions but not dominant' rather than frequent or very dense allusion."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main narrative moves forward in near-real time, with explicit clock checkpoints (11:07, 11:31) and a steady sequence of minutes. Disruptions are real but limited: a flash of a future or alternate scene (the vision of being locked in and found dead), fragmented memory-like images, the voice message that says 'you were already inside,' and the closing loop where the bedtime action and 'one hour' line recur. These are sharp enough to unsettle the chronology, but they are episodic rather than pervasive, so the middle of the scale fits best."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Jaret's emotions are mostly rendered through bodily sensation and metaphor rather than labels or action alone. Examples include 'a sour taste rising in his throat', 'his heart pounded hard', 'his breath stopped like scissors', 'his voice became a lump in his chest', and 'his hand stopped mid-air'. Explicit emotion words such as 'fear' or 'anger' appear only occasionally, and behavior is not the main channel. Emotion is not consistently suppressed or ambiguous; it is frequently and vividly embodied."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

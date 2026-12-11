@@ -1,0 +1,96 @@
+{
+  "story_title": "This has no Title",
+  "prompt_id": 1078,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is introspective and second-person-like in places only as a generic rhetorical mode, but it never directly addresses the reader or audience as 'you' in an explicit, audience-facing way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "True first-person interior narration is explicitly required by the prompt, but direct address to the reader is not mentioned or implied. The story can satisfy the prompt without ever breaking the fourth wall, so the absence of direct address is not specifically prompt-driven."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial direct dialogue only in the form of quoted thoughts and a few quoted phrases, but most of the text is interior narration and description rather than spoken exchanges. Dialogue is present but not dominant, so the balance is roughly mixed.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of the narrator\n\nExplore the narrator's fragmented internal monologue as they observe the woman in front with long dark hair and the plump big heavy fellow seated beside them",
+      "prompt_reasoning": "The prompt requires a story told from the narrator's perspective and emphasizes internal monologue, fragmented thought, and observation. That naturally pushes the story toward narration rather than dialogue, so a low dialogue proportion is a direct consequence of the prompt's form and focus."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few explicit external references, most notably Hemingway’s bankruptcy analogy and a passing reference to meditation apps, but it does not rely heavily on allusion. The style is primarily inward and observational rather than intertextually dense.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for any specific external references, cultural artifacts, or allusive style. Any allusions such as a Hemingway reference or meditation apps would be the writer's own addition, not something required by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the bus interior, the nighttime city streets seen through the window, and the protagonist's street/pavement at the end. These are more than one single location, but far fewer than many locales or multiple regions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a late-night bus journey home, which establishes the bus interior as the main locale and implies the destination home, but it does not require the additional city-street or pavement scenes. The limited number of locales is therefore only partially constrained by the prompt and not fully determined by it."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single internal arc of burnout and recovery, but it includes a couple of secondary strands: the anonymous woman in front, the sleeping man beside the narrator, and brief reflections on work exhaustion and connection. These are minor interwoven threads rather than fully developed subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt prescribes a single main situation: a bus journey home in which the narrator experiences burnout and struggles with connection. It does not call for subplots, so the presence of one or two minor secondary strands is a writerly elaboration rather than a direct prompt requirement."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats the protagonist kindly and supportively, ending with a small but meaningful act of endurance and self-recovery. The final stance is affirming rather than condemning, emphasizing the courage of getting off the bus and walking home.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames the story around debilitating burnout and the struggle to get home, but it does not specify the moral stance the narrative should finally take toward the protagonist. An affirmative or heroic evaluation is an interpretive choice beyond the prompt's explicit instructions."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story conveys emotion mostly through physical states, gestures, and actions—stillness, breathing, sleep, tears stinging, walking home—rather than explicit emotion labels or heavily metaphorical body sensations. Even when feelings are named, they are usually inferred from behavior and situation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt stresses physical incapacity, weariness, and fragmented internal monologue, which encourages emotion to be shown through bodily state and action rather than direct naming. However, it does not explicitly require that emotional expression be conveyed primarily through behavior only, so this remains a stylistic choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story mainly unfolds in a single bus ride with a mostly linear present-time frame, but it repeatedly pauses for reflections and brief temporal shifts (memory, comparisons to past habits, uncertainty about elapsed time). These are noticeable disruptions, though not frequent or sharply fragmented enough to rate higher.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt suggests a largely present-tense late-night bus journey with internal fragmentation, but it does not require any particular amount of temporal jumpiness. Time discontinuity may fit the requested fragmented monologue, yet the specific degree is not directly specified."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

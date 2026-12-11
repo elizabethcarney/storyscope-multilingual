@@ -1,0 +1,67 @@
+{
+  "story_title": "红鱼",
+  "prompt_id": 1073,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator never addresses the reader as a reader or audience. The second-person 'you' appears only in dialogue, when Kirby speaks to the narrator ('你知道吗', '你他妈不是认真的吧？') or the narrator speaks to Kirby. The closing reflections ('我们追逐的从来不只是红鱼') are general first-person-plural statements, not direct address to a reader. The story keeps its frame internal to the narrative. Since the binary format permits only 'yes' or 'no', 'no' is the correct value, corresponding to 'no direct address'."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly the entire story takes place on one Galveston beach over a single night: the hard-sand fishing spot, the bonfire, the stranded sofa, and the lifeguard tower. The city and the bridge appear only as departures, phone calls, and memories of debts, a divorce, and a mother's illness. They are referenced rather than inhabited, so the story does not meaningfully move among several distinct locales. The closing drive back toward the daytime world is a brief coda."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted speech recurs throughout, in short volleys between Kirby and the narrator (the toasts, the 'big red fish' speech, the divorce exchange, the tow-rope banter). Long stretches of interiority, scene description, and reflection still outweigh it, so dialogue is substantial but not dominant. That rules out 2, where dialogue would be rare, and 4 or 5, where it would frame or drive most of the text."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: the Cuba Libre cocktail, which the narrator explicitly plays on ('古巴自由这个名字在那一晚听起来像个笑话'); the BMW and other consumer brands; Galveston and the Gulf of Mexico as named places; and a theological comparison ('像是在讲一个神学问题'). It also has a mythic register ('像神话里某种古老印记', '神话正在迅速退潮') and an implicit echo of the big-fish-struggle tradition. These are numerous but none is dominant. The texture is mainly driven by the narrator's own imagery and the characters' actions, so the passage fits 'several allusions, not dominant' rather than a densely allusive texture."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is the night fishing trip for a red drum. Secondary threads run alongside it: the narrator's divorce papers, his mother's calls, and Kirby's unpaid rent, lost job, and landlord call. These thread through the story and are partly resolved in the coda, but they are minor, mostly backdrop, and do not form an ensemble of interwoven arcs. That makes one or two minor subplots a better fit than multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is treated with sympathy and self-awareness: he sees his failures in the divorce, his mother's illness, and his evasions. The ending explicitly denies moral improvement (\"我们都没变好\"), and the narrative neither celebrates him as heroic nor condemns him as a clear tragic flaw. The reckless spree at the lifeguard tower and his refusal to sign the papers are presented as both comic and culpable, so the stance is mixed rather than affirmative or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in chronological order, from dusk at the beach through the night's fishing, the catch, and the dawn departure. Its time jumps are mild and mostly signaled: brief backstory about Kirby's father, the narrator's divorce and mother's illness, and the bills and missed calls, which are woven into the present scene rather than cutting across it. The closing reflection ('那晚之后', 'I always remember') adds a small forward-looking frame, but it doesn't disrupt the flow. A 1 would require no retrospective material at all, which the backstory and closing reflection rule out, so 2 fits better than 1. The jumps are not frequent or sharp enough for 3 or higher."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through bodily sensation and figurative language rather than labels or pure action. Examples include the narrator's throat full of 'sugar and fire,' Kirby's voice trembling as he speaks, the tower creaking 'like an old man pulled out of a dream,' and the metaphor of the 'cling-on dog' used for the bridge. Explicit emotion labels are rare and mostly appear as qualifiers ('眼泪都出来了', '疲惫后的清明'). Behavioral cues such as drinking, shouting, and yanking the fishing rod are frequent but usually carry emotional meaning through sensory description. Emotions are never consistently suppressed or ambiguous, since the narrator often explains them directly, for example that the laughter came 'not because it was funny, but because it was too accurate.'"
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

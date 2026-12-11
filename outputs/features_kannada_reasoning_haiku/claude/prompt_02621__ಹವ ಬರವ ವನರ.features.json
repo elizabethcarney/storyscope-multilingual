@@ -1,0 +1,67 @@
+{
+  "story_title": "ಹೂವು ಬೀರುವ ವಾನರ",
+  "prompt_id": 2621,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears in most scenes: exchanges with Kathy, Aryan, Marsa, Byar Tal, Karim Sor, and Tang Kar. However, much of the text is long interior reflection, memory, and explanation between those exchanges. Dialogue is substantial but does not dominate, and narration is not minimal, so the balanced option fits better than 'rare' or 'frequent with narrative linking'."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological within an evening, with clearly signposted interruptions: memories of the simulator session, Tang Kar's rooftop remark, and the narrator's identity timeline (ages 15, 17, 20), plus a three-week epilogue jump. These analepses recur across several parts, which makes the frequency moderate. They are signaled clearly and do not confuse the sequence of events, so the disruption is not sharp, placing the story at the middle of the scale."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is centered on Ria's single introspective arc. Secondary threads, such as Aryan's past harassment and the friendship strain with Kathy, the mentor Barth Tal's lost navigation partner, and Tang Kar's conversation about being understood, run alongside it but remain brief and serve mainly to illuminate Ria's self-acceptance. They are not multiple substantive interwoven arcs or an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently validates Ria's growth. Ria moves from guarded withdrawal to naming the harm Aryan did, asserting their identity, and asking Kathy for real attention. The ending affirms this progress as a beginning rather than a failure. Ria's guardedness is presented sympathetically, not as a tragic flaw, and no moral ambiguity or subversive undercutting of the protagonist appears."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator (Ria) speaks only to the characters inside the story, and their second-person address ('ನೀನು') is always directed at Kathy, Aryan, Barr Tal, Tang Kar, or Master Karim Sor, never at a reader or audience. The generic 'you' in the quoted training maxims is addressed to a trainee within the fiction, not to the reader. The story's closing '*ಮುಗಿಯಿತು.*' is a narrative marker, not an address. The story therefore contains no direct address to the reader as such. The 'no direct address' option is the closest match to this value, but the binary format requires 'no'."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct places, including the Hoovu Beerava Vanara restaurant, the Gray Freighter pub and its engine room, the training school's evaluation room and cafeteria, a station garden, and the station's night corridors. Nearly all of these sit within one station (Common Station) and its immediate surroundings. The wherespace dimension is a conceptual space rather than a physical locale, so it does not push the count to multi-regional or multiworld, and the count exceeds the two-to-four range."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator, Riya, conveys emotion mostly through bodily sensations and metaphor. Examples include a tightening in the stomach when Aryan's name is mentioned, a racing heartbeat and a trembling 'mind-wall' after confronting Aryan, the 'glass wall' image at the party, and the recurring light, thread and wall metaphors. Explicit labels such as 'anger' and 'fatigue' appear but are sparse and mostly listed as observations of others' feelings. The emotions are not consistently suppressed or ambiguous, since the narrator often names and examines them, and the story is not built on action alone."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is set in an invented sci-fi world with invented names, places, and terms (Master Karim Sor, Elder Bloom, Eldra-berry, the Gray Freighter, wherespace). Explicit references to external texts, myths, history, or real brands are rare. The clearest cultural touches are the English-derived 'they/them' pronoun, the medical term 'intersex', and the 'shepherd bond' (kurigahi bandha) and bee-and-flower (bhramara) images, which are more figurative than allusive. These amount to only one or two minor allusions, not a texture that relies on external references."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "Third Day Lights",
+  "prompt_id": 1061,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is largely self-contained, built on invented names and an original cosmology (Kor, the Ashfield, the Glass Meridian, the Amber Hall). The main external reference is the name Israphel, which echoes the archangel Israfil from Islamic and Abrahamic tradition, plus perhaps a faint nod to the 'older demons' as a mythic category. There are no named myths, historical events, brands, or literary quotations that shape the passage. Since the allusions are few and minor rather than dense or structural, the value is 2 rather than 3 or higher."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears in short exchanges, mainly in Parts Two, Three, Four, Six, and Eight, but narration and interior reflection dominate the text. Whole sections, such as Part Five and most of Part Four, contain little or no quoted speech. Israphel's long account in Part Four is summarized in narration rather than rendered as dialogue. The story is not balanced toward dialogue, so the value is 2 rather than 3."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story's physical action stays within one region: the Ashfield desert and the castle Kor. Within that region it moves through many distinct sub-locales, including the highest tower, gatehouse, Amber Hall, east-wing room, the cellars, and the sealed chamber below the roots, plus the Glass Meridian and the eastern approach. The cosmic architecture of multiple universes is described at length but never physically inhabited, so it does not raise the value to multiworld. The story does not reach the two-to-four distinct-locale tier because the many rooms and zones are all inside one desert region."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never addresses a reader or audience as such. Its generalized 'you' ('the way you feel weather coming', 'the way you make peace with weather') is figurative and does not invoke the reader. All direct address is character-to-character, such as Naeve to Israphel or Kor's 'Come back, if you can.' This corresponds to the 'no direct address' option. The response format's yes/no rule for binary features was applied here, though the feature's value list also names 'no direct address' and 'direct address present'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Naeve's three tasks and her decision about Israphel's mission. The clearest secondary thread is Kor's arc, which runs from waiting in the room below the roots to choosing its own fate. The maggots and the Ashfield serve as atmosphere rather than arcs. Two secondary threads that do not form an ensemble fit best, so the ensemble option is too strong and 'no significant subplots' is too weak."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Naeve agrees to help Israphel consume universes, a morally fraught act. The narrative never condemns or fully endorses her choice. She explicitly says she does not think the work is right in any simple sense, yet she understands and accepts it, and she sets her own conditions (Kor is consumed last, she must understand what is preserved). The story presents her as a complex figure whose growth is real but whose ethics remain unresolved, which fits a morally mixed stance better than heroic, tragic, or antiheroic framings."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in chronological order: the approach, the meeting, three days of tasks, the revelation, the decision, and the departure follow one another. Disruptions are mild and infrequent. Naeve's brief retrospective catalogue of the dune shifts and fire-storms, Israphel's crossing 'three days ago' noted after the fact, and Kor's references to forgotten pasts are small backward glances. The Epilogue is a short flash-forward to the aftermath, but it is clearly framed and does not scramble the sequence. These are occasional, gentle temporal shifts rather than sharp, frequent jumps, so the rating sits at the low-moderate end of the scale."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly rendered through bodily sensation and metaphor rather than labels or action alone. Naeve's feelings arrive as geological strata (anger 'at the bottom, old and compressed', fear above it) and as 'the particular vertigo of encountering a problem larger than oneself'. Kor's grief is 'the structural equivalent of grief moving through the walls', shown as tremors and clenching. Israphel's expressions are described as 'a brief, involuntary vulnerability'. Explicit labels do appear, such as 'I am afraid' from Kor and 'she felt grief', but they are sparse compared with the sensory and metaphorical framing. Behavioral cues are present but usually accompanied by sensory description, and the emotions are not consistently ambiguous or suppressed, since they are often named or clearly rendered."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

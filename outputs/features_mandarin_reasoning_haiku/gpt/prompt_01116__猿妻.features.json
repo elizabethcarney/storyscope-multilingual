@@ -1,0 +1,67 @@
+{
+  "story_title": "猿妻",
+  "prompt_id": 1116,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial, not rare: the carnival barker exchange, the crowd taunts, the museum conversation with Jack, and the closing lines all carry real weight. Even so, long passages of interior reflection, scene description, and memory dominate much of the text, so dialogue does not dominate. The story sits between rare dialogue and dialogue-dominated, which makes the balanced option the closest fit."
+    },
+    "STY_ALL_017": {
+      "value": 5,
+      "reasoning": "The story is built on external references to the 1933 film King Kong. It reuses the names Ann Darrow, Jack Driscoll, and Carl Denham, and the Skull Island, Empire State Building, and 'Eighth Wonder' poster. Denham's line 'Beauty killed the beast' is quoted directly, and Ann is called 'Venus on the Empire State Building.' The circus tent, the museum of the ape's specimen, and the 'Beauty and the Beast' framing extend this network. Much of the meaning depends on the reader recognizing these borrowings, so the texture is very dense and reliant on outside texts, which places it at the top of the scale rather than at 'frequent' (4)."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person close on Anne and never turns to the reader with 'you' or an explicit audience address. The story's 'audience' (crowds, the carnival barker, reporters, the museum's visitors) exists inside the fiction. The one second-person line, '我知道你来过' near the end, is Anne speaking to the trauma as a figure in her own mind, not to the reader. The closing note ('如果今天是真的，就从这里开始') is written by Anne for herself. Nothing addresses the reader as reader or audience."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales: the Skull Island highland nest, the New York skyline and street where the fall occurs, a sideshow tent, a New York alley, a museum hall, and a final small New York bedroom. Most of these are tied to New York or its imagined extension, so the story inhabits many places within essentially one metropolitan region rather than crossing countries or worlds. Skull Island is a separate fictional landmass, which keeps this from being a purely single-region story, and the layered dream-like blending of spaces does not amount to a multiverse, so option 3 fits better than 2 (too few locales) or 4 (not multi-national)."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized around Anne's psychological arc, with a few secondary threads running alongside it: the carnival's exploitation of her story, Jack's conflicting fates across versions, and the museum and Kong-related imagery. These threads support the main arc but are not an ensemble of substantive interwoven arcs, so the count is limited and minor rather than multiple."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative directs its critique at the exploiters (the showman, the press, the audience) rather than at Anne. Her arc moves from being defined by others as a 'beauty' or 'bride' to naming herself, refusing to retell the story for them, and writing her own account. The ending presents her survival and self-recognition positively. Her anger and grief are rendered sympathetically, and no flaw is framed as the cause of her suffering, so the stance is affirmative rather than ambivalent or tragic."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative jumps repeatedly and sharply across time and place, often without transitional markers. It moves from Skull Island to flashback memories of the Empire State Building, then to a carnival tent, a museum, back to the island, and finally to a New York morning. Some shifts happen mid-sentence (the vines vanish and she falls into straw), and the story closes by layering three settings at once. This disruption of chronological flow is pervasive and central to the text, so the highest value applies."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and figurative comparison: Ann's chest feels heavy and her throat 'like swallowed fire', her spine goes cold, her heart 'shrinks', her breath catches, and her knees tremble. Metaphors are dense throughout (the 'mountain-like' corpse, the 'ice cracking across a lake', 'a rope of human life'). Explicit labels appear occasionally ('我恨你', fear, shame), and the characters do act, but the dominant mode is embodied sensation and metaphor rather than bare labels, pure behavior, or sustained ambiguity. Ambiguity exists mainly in the plot and memory, not in how emotion is rendered."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

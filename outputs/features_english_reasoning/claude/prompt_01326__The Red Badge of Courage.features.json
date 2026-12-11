@@ -1,0 +1,67 @@
+{
+  "story_title": "The Red Badge of Courage",
+  "prompt_id": 1326,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The passage is mostly descriptive narration about the army, landscape, and the tall soldier's actions, with only a short quoted speech near the end. Dialogue is clearly present but occupies a small proportion of the excerpt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The excerpt does not directly address the reader or audience with second-person appeals or explicit apostrophe; phrases like 'one could see' are impersonal rather than direct address."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains one clear external literary allusion in the heading to Stephen Crane and otherwise relies mainly on original descriptive prose rather than repeated references to myths, history, brands, or other cultural texts."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The excerpt only establishes the main wartime situation and the soldiers' anticipation of movement. It does not introduce any developed secondary arc or subplot beyond the central military setting."
+    },
+    "PLT_MOR_002": {
+      "value": "n/a",
+      "reasoning": "The provided text is only an opening fragment and does not yet establish a central protagonist's full arc or the narrative's ultimate evaluative stance toward that protagonist."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The excerpt mainly inhabits the army encampment on the hills by the river, but it also meaningfully references nearby physical sublocations such as the brook and the distant opposing hills with campfires. These are several connected locales within the same immediate area, not just one point and not a broad multi-regional span."
+    },
+    "TMP_ORD_010": {
+      "value": 1,
+      "reasoning": "The excerpt proceeds in a mostly continuous present-to-immediate-future sequence, moving from seasonal scene-setting to camp rumor without flashbacks, flashforwards, or major chronology disruption."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The excerpt conveys feeling mainly through what characters do and how they act: the army 'tremble[d] with eagerness,' soldiers watched the roads, and the tall soldier came 'flying back' and spoke 'pompously' with an important air. Emotions are inferred from actions and demeanor rather than sustained direct labeling or interior metaphor."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

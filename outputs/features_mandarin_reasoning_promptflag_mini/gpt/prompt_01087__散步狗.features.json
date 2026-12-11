@@ -1,0 +1,96 @@
+{
+  "story_title": "散步狗",
+  "prompt_id": 1087,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience as 'you' in a reader-facing way. Any second-person-like phrasing is absent; the story remains in third-person narration with dialogue between characters only.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a short story about Yolanda's struggle and local folklore, but it does not require direct reader address or any fourth-wall breaking. That feature would be a stylistic choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated in descriptive and reflective prose, with direct dialogue appearing only in a few brief quoted exchanges and utterances. Dialogue is present, but it is clearly rare rather than balanced or frequent.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies the subject matter and approximate length, but it does not require the story to have little dialogue. Dialogue proportion is a writing choice not fixed by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several clear cultural and textual references—e.g., biblical/church imagery, folklore about the 'walking dog,' and mentions of New Jersey, Newark, and local place names—but these allusions support the atmosphere rather than dominate it. The prose remains primarily original and figurative rather than densely intertextual.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt does explicitly invoke one cultural reference cluster—\"当地的民间传说\" and the named creature \"散步狗\"—but it does not require the particular density of allusions found in the story. Specific extra references such as church, biblical imagery, or New Jersey place names are not mandated in a way that fixes this density value."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly stays in South Orange town, but meaningfully moves through a handful of distinct places: Yolanda’s home/apartment, the Buchman old house, the fire-station/woods area, and town streets/shops like the library, church, and station-adjacent paths. This is more than one primary location but not a broad regional or international range.",
+      "prompt_driven": true,
+      "prompt_basis": "跟随新泽西州南橙镇的约兰达·普莱斯",
+      "prompt_reasoning": "True. The prompt explicitly anchors the story in South Orange, New Jersey, and also requires the grandmother's ritual element and local folklore context, which naturally supports a small set of locales within that town rather than a broad geographic sweep."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is dominated by one main arc: Yolanda’s search for Andrew. There are only a couple of secondary threads, such as the town legend of the 'walking dog' and the grandfatherly ritual of the prayer rug, but they function as supporting elements rather than fully developed subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "描写她如何挣扎于安德鲁·布克曼的创伤性失踪；她怀疑他是被那种名为“散步狗”的神秘生物带走了。这个叙事探讨她绝望的希望：当地的民间传说——包括关于“散步狗”绑架他人的故事，以及安德鲁祖母的招魂垫——能够提供一种魔法般的解释，甚至给出把他找回来的办法，而不是迫使她面对这样一个残酷的真相：这个世界曾伤害过他。",
+      "prompt_reasoning": "True. The prompt centers one main plot—Yolanda struggling with Andrew Buchman's traumatic disappearance—and adds only a few supporting elements like the \"散步狗\" legend and the grandmother's ritual object, which aligns with a main arc plus one or two minor supporting threads."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Yolanda sympathetically and as emotionally justified, but it also complicates her by showing her willingness to believe a monster over human explanations. The ending is neither purely triumphant nor condemnatory: it affirms her hope while acknowledging unresolved loss and the limits of her actions.",
+      "prompt_driven": true,
+      "prompt_basis": "这个叙事探讨她绝望的希望……而不是迫使她面对这样一个残酷的真相：这个世界曾伤害过他",
+      "prompt_reasoning": "True. The prompt explicitly asks for a story that balances Yolanda's desperate hope with the painful truth that the world harmed Andrew, which directly supports an ambivalent or morally mixed stance toward her. It asks for sympathy without simple triumph or condemnation."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly proceeds linearly, but it repeatedly jumps across time through backstory and explanatory flashbacks: the disappearance three months earlier, earlier trauma at age seventeen, the grandmother's past, and prior folklore history. These shifts are noticeable and recurring, though not so frequent or fragmented that the chronology becomes highly disrupted.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt implies some backstory about Andrew's disappearance and the folklore, but it does not require repeated flashbacks or sharp chronological jumps. The degree of temporal discontinuity is a narrative structuring choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly (e.g., fear, hope, grief, anger, longing) and explicitly states what characters feel, rather than relying mainly on body language or metaphor alone.",
+      "prompt_driven": true,
+      "prompt_basis": "描写她如何挣扎于安德鲁·布克曼的创伤性失踪……这个叙事探讨她绝望的希望",
+      "prompt_reasoning": "True. The prompt explicitly foregrounds emotional states such as \"挣扎,\" \"创伤性失踪,\" and \"绝望的希望,\" along with the contrast between a magical explanation and a cruel truth. That setup strongly points toward direct, explicit emotion naming rather than purely suppressed or indirect expression."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

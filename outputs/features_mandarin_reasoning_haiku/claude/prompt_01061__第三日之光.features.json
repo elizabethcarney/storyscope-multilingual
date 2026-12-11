@@ -1,0 +1,67 @@
+{
+  "story_title": "第三日之光",
+  "prompt_id": 1061,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never turns to the reader as 'you' or as an audience. The second-person 'you' appears only in dialogue between Naifu and Yisrafel, and the story's closing lines ('这不是比喻。这是出发。') are narrative statements, not appeals to a reader. Nothing in the text breaks the fourth wall, so the value is 'no', not 'yes'."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story stays almost entirely within one place: the castle in the desert, including its hall, tower, and walls. The surrounding desert is the same region seen from the castle, and the ending's walk outside is a brief departure rather than a second inhabited locale. The many universes, such as the time-looping world and the music-built world, are only described or discussed, never visited, so they do not count as physical locales the story inhabits. This rules out the multi-locale and multiverse options."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is frequent throughout, especially in the back-and-forth exchanges of sections two, four, and ten, where short quoted lines carry much of the argument. However, the narration is extensive: long descriptive passages (the burning desert, the hall's ceiling carvings), sustained interiority about Nefu's hidden center and the castle bond, and extended explanations of cosmic mechanics. Narration is not merely linking dialogue, so the text sits closer to a balance than to dialogue-dominant prose."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The clearest explicit allusion is the name 伊斯拉菲尔 (Israfil), the Islamic archangel associated with the trumpet of resurrection, which the story never develops. The 'wish-granter in the desert' premise echoes folk genie tales, but it is a premise rather than a named reference. The spiral, self-consuming lines (自我吞噬的线条) faintly evoke the ouroboros, but they are described generically. Because there are only about one or two minor allusions and none shapes the passage, the density fits the lowest allusive tier above 'none' rather than the 'several, not dominant' tier."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative runs almost entirely in chronological present-tense scene order: the meeting, the dialogue, the threat, the first swallowing, and the departure follow one another. The only disruptions are brief backward glances, such as the memory of the three-eyed lizard, the mention of earlier visitors, and the recollection of years in the castle. These are short, unobtrusive, and do not fracture the sequence, so the disruption is low but not zero, which fits a 2 rather than a 1."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensation and figurative language rather than labels or bare action. Examples include contempt that 'curls in her throat like a lazy snake,' the 'stone grinding stone' quality of her voice, the 'crack' in Esfandiar's voice, his heartbeat quickening 'very slightly,' and the castle's high-frequency 'pain' cry. Explicit labels appear occasionally ('她很愤怒,' '惘然,' '她笑了'), and the mask motif hints at suppression, but these are less frequent than the embodied and metaphorical rendering. Pure behavioral cues or consistent ambiguity do not describe the dominant pattern."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one main arc: Nev's persuasion of Nev the shapeshifter to devour collapsing universes. Two secondary threads run alongside it: the castle's evolving bond with Nev, which shifts from unease to alarm to consent, and the recurring motifs of the three-eyed lizard and the time-looping civilization. These enrich the theme but are not fully developed independent arcs, so they fit 'one or two minor subplots' better than 'multiple interwoven subplots or ensemble arcs.'"
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Nev begins with open contempt for humanity and cares only about her castle, which makes her acceptance partly self-interested. Her bargaining, including her conditions that the castle stay put and that Israfil witness and return to report, shows a pragmatic moral mind rather than pure heroism. The narrative neither condemns her nor canonizes her: it sympathizes with her loneliness and growth while leaving her motives mixed, and the cost of her choice (loss of self through absorbing universes) remains open. This is not a tragic-flaw framing, since her arc ends in acceptance rather than downfall."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    }
+  }
+}

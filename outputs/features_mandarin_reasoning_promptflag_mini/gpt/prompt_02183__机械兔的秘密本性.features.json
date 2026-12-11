@@ -1,0 +1,96 @@
+{
+  "story_title": "机械兔的秘密本性",
+  "prompt_id": 2183,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial narration and description, but direct dialogue appears at several key moments throughout the middle sections, creating a roughly balanced mix rather than dialogue-dominant or near-dialogue-free prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify the amount of dialogue, only the subject matter and that the story should focus on Buddy's inner struggle. A balanced mix of speech and narration is therefore a stylistic choice rather than a direct requirement."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration does not speak to the reader as 'you' in an authorial or conversational way. The closest instances are characters speaking to each other, not direct audience address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for direct reader address or any fourth-wall breaking. It only instructs the story content, so the absence of such address is not specifically determined by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small cluster of nearby places: the greyhound racetrack, the city streets/old neighborhood, the slaughterhouse/dog pen area, the bridge underpass, and the rescue point at the county edge. These are several distinct locales, but they stay within one urban region rather than expanding to multiple regions or worlds.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt supplies several concrete places or implied locales: the dog pen beside Moloch, the greyhound track with the mechanical rabbit, and the setting around Buddy's delivery of the puppies. That makes a small cluster of locales likely, but the exact count of distinct physical locations remains a writer's choice rather than an explicit instruction."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a small number of clear cultural references, such as the biblical-sounding name 'Moloch' and the greyhound-racing setup, but it does not rely on dense or sustained external allusion. Its imagery is mostly original rather than reference-heavy.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly includes the name '莫洛克' and the greyhound-racing image, which supply some allusive material, but it does not require a particularly allusive style or any specific external references beyond those already embedded in the setup. So the low-to-moderate allusion density is only loosely prompted, not directly mandated."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it includes several clear jumps across time: from childhood to adulthood, then to earlier background on his parents and his life before the main event. These shifts are noticeable and recur enough to disrupt a straightforward chronological flow, though not so frequently or abruptly as in a heavily fragmented narrative.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story about Buddy's inner struggle and contrasts his bleak reality with his ideal of the mechanical rabbit, but it does not ask for flashbacks or time jumps. Any chronological discontinuity is an implementation choice, not a direct consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one main arc—Buddy's moral crisis and partial redemption—but it also includes a small secondary thread about the girl's warning and the mechanics of the dog-running world. These elements support the main plot but do not develop into multiple substantial subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "通过巴迪把两只小狗送去悲惨的命运时的内心挣扎来展开情节：一个女孩先对他发出关于“收狗人”的令人毛骨悚然的警告，这让他开始考虑在莫洛克的狗窝旁放着的一壶防冻液。",
+      "prompt_reasoning": "The prompt specifies one main plotline—Buddy forced to act as an accomplice delivering puppies to Moloch—and one supporting thread involving the girl's warning about the 'dog catcher' and the antifreeze by the kennel. That directly supports a main arc plus one or two minor secondary threads."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Buddy is portrayed as complicit in cruelty for much of the story, yet he ultimately refuses to deliver the puppies and helps save them. The ending treats him neither as purely heroic nor as fully condemned, but as a damaged man making a late moral choice.",
+      "prompt_driven": true,
+      "prompt_basis": "他被迫充当帮凶，为残忍的“小猪”所拥有的一条凶恶斗犬莫洛克弄来小狗喂它。通过巴迪把两只小狗送去悲惨的命运时的内心挣扎来展开情节",
+      "prompt_reasoning": "The prompt asks for Buddy's internal struggle as he is forced into complicity, and it also includes the girl's warning and the antifreeze decision point, which set up a morally conflicted protagonist rather than a purely heroic or purely villainous one. The story's mixed moral stance is therefore strongly rooted in the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are mostly shown through what characters do, hesitate to do, or physically experience (e.g., trembling hands, silence, backing away, running), rather than through direct labels or elaborate metaphorical explanations.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly centers '内心挣扎' and contrastive imagery, which encourages emotions to be shown through actions, hesitation, and bodily behavior rather than labeled directly. However, the exact predominance of behavioral cues is still a craft choice, not something the prompt states outright."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

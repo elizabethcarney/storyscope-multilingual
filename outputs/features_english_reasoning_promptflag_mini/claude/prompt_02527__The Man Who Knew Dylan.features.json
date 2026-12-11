@@ -1,0 +1,96 @@
+{
+  "story_title": "The Man Who Knew Dylan",
+  "prompt_id": 2527,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience as 'you'; it stays third-person and only includes character dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt never asks the story to break the fourth wall or speak to the reader, only to tell Crosswaithe's story. So the absence of direct address is not specifically imposed by the prompt; it is simply a normal stylistic choice."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and does not rely on clear references to external texts, myths, historical events, brands as allusive devices, or recognizable cultural artifacts beyond the literal mention of a Mitsubishi television model. That brand/model naming functions as plot-specific object detail, not as an allusion-rich texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies plot elements and a few concrete objects, but it does not request allusive, reference-heavy writing. The low allusion density is therefore not directly driven by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of recurring places: the yellow motel room, the snowy road/truck travel, and the Delacroix house including the living room, hallway, and cold back room/freezer. These are more than one single locale, but they remain within one region and are not many distinct settings.",
+      "prompt_driven": true,
+      "prompt_basis": "awakens in a yellow room before setting out into a bleak, snow-dusted landscape to reclaim a projection TV. Follow his journey to a dilapidated house where he encounters Carmie and discovers a horrifying secret: her deceased father stored in a freezer.",
+      "prompt_reasoning": "The prompt explicitly supplies the main locations: Crosswaithe awakens 'in a yellow room,' then travels through a 'bleak, snow-dusted landscape' to 'a dilapidated house' where he encounters Carmie and the freezer secret. That naturally limits the story to a small set of locales."
+    },
+    "PER_DIA_001": {
+      "value": 5,
+      "reasoning": "The story is mostly narration and description, with dialogue appearing in several extended scenes but still occupying far less space than the continuous descriptive prose and interior commentary.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify the amount of dialogue. It asks for a short story and particular events, but not a dialogue-heavy or dialogue-light style, so the proportion is a writerly choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is dominated by one main arc—Crosswaithe’s television retrieval and moral awakening—with only one clear secondary thread: Carmie’s hidden freezer-body situation and the question of what to do about her father’s remains. There are no multiple interwoven ensemble arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives one main plot and one clear secondary horror revelation involving Carmie and the freezer. That supports at most a minor subplot, but the exact subplot count is still an interpretive choice rather than something explicitly enumerated by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The story ultimately treats Crosswaithe as morally complicated rather than purely heroic or condemnatory. He is a debt collector doing harmful work, but he shows empathy, refuses to report Carmie, and begins to change. The narrative is critical of his job and distance, yet not fully punitive or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore Crosswaithe's moral apathy and the surreal events that unfold as he grapples with this macabre situation",
+      "prompt_reasoning": "The prompt explicitly asks to 'Explore Crosswaithe's moral apathy' while also having him grapple with the macabre situation. That pushes toward a morally mixed or ambivalent treatment of him rather than a simple heroic or purely villainous framing."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ emotions are often named directly in the narration and dialogue, such as 'sorry,' 'anger,' 'exhausted certainty,' 'relief,' and 'fear,' rather than being left mainly to physical cues or ambiguity.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not instruct the story to use explicit emotion labels, but it does say to explore Crosswaithe's moral apathy and his grappling with the situation. That may invite psychological narration, yet the exact mode of emotional expression remains a stylistic choice."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly proceeds linearly, but it includes several clear temporal disruptions: uncertainty about repeated mornings in the yellow room, a fabricated/uncertain backstory for Crosswaithe, and a late return to the present after reflective digressions. These jumps are noticeable and meaningful, but they do not create a highly fragmented or constantly shifting timeline, so a high-but-not-maximum score fits best.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes a sequence of events and a surreal awakening, but it does not require temporal jumps, uncertainty about repeated mornings, or disrupted chronology. Any discontinuity is a writerly decision beyond the prompt's explicit content."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

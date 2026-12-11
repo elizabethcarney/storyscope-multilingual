@@ -1,0 +1,96 @@
+{
+  "story_title": "Sanatorium",
+  "prompt_id": 2337,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by descriptive and reflective narration, with only intermittent quoted exchanges between characters. Dialogue is clearly present and important in places, but it occupies a relatively small proportion of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, setting, themes, and approximate length, but it does not require a low-dialogue style. The proportion of dialogue versus narration is a stylistic choice by the writer."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never directly addresses the reader as 'reader' or 'you' in an audience-addressing sense. It uses an impersonal third-person mode centered on Ashenden, with occasional generalizing statements, but no direct appeal to the audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or forbids it. The absence of fourth-wall breaking comes from the writer's narrative choice, not from an explicit prompt requirement."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit external references—mainly geographic/historical-cultural mentions like Scotland, Inverness, Aberdeen, Edinburgh, India, Africa, Ceylon, Simla, and generic institutional/religious frames such as priests, monasteries, and theology. These enrich setting and social texture but do not create a densely allusive fabric or depend on outside texts for effect.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does supply a Scottish setting and named characters, which may naturally produce a few place references, but it does not call for any particular density of allusion. A sparse allusive texture is therefore not directly required by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered overwhelmingly on the Scottish sanatorium, but it meaningfully inhabits a few distinct spaces within and just around it: the verandas, rooms/corridors/lounge, and the path/bench by the birches above the burn. Other places like London, India, Aberdeen, Inverness, or Surrey are only mentioned in backstory, not inhabited in the present action.",
+      "prompt_driven": true,
+      "prompt_basis": "patients at a remote sanatorium in the north of Scotland, including the observing Ashenden, the cynical Mr. McLeod, and the determined Major Templeton, live out their days battling tuberculosis. The narrative should explore how the confinement and the looming presence of death intensify petty rivalries, such as those between Mr. McLeod and Mr. Campbell, and profound connections, like the unexpected love between Major Templeton and Miss Bishop, against the backdrop of medical routine and the harsh, beautiful landscape.",
+      "prompt_reasoning": "The prompt strongly centers the action in one main place, a remote sanatorium in the north of Scotland, and asks for events and relationships to unfold there and against its surrounding landscape. That directly constrains the story to a small number of meaningful locales rather than many regions."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Beyond the main Templeton–Miss Bishop romance, the story substantially develops the McLeod–Campbell feud, Ashenden’s observational/personal arc toward departure, and several secondary patient dynamics that shape the narrative as an ensemble sanatorium society.",
+      "prompt_driven": true,
+      "prompt_basis": "including the observing Ashenden, the cynical Mr. McLeod, and the determined Major Templeton, live out their days battling tuberculosis. The narrative should explore how the confinement and the looming presence of death intensify petty rivalries, such as those between Mr. McLeod and Mr. Campbell, and profound connections, like the unexpected love between Major Templeton and Miss Bishop",
+      "prompt_reasoning": "The prompt explicitly requires more than one major relationship arc: Ashenden as observer, the McLeod-Campbell rivalry, and the Templeton-Miss Bishop love story, all within the sanatorium society. That directly supports an ensemble structure with multiple interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The central focal character is Ashenden, and the narrative neither idealizes nor condemns him; it presents him as thoughtful, observant, sympathetic, and limited. If read through Templeton, the stance is still mixed rather than purely heroic, since his courage and tenderness are affirmed while his earlier carelessness and imperfect past are acknowledged.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt identifies Ashenden as 'observing' and names other characters with tonal descriptors, but it does not prescribe an ambivalent moral stance toward any protagonist. The evaluative attitude is the writer's interpretive choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—fear, happiness, hatred, compassion, envy, irritation, grief, tenderness, and love—rather than relying mainly on bodily metaphor, pure action, or suppression.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt asks the narrative to explore rivalry, love, confinement, and looming death, it does not dictate that emotions be conveyed through explicit labels rather than action, metaphor, or suppression. That is a stylistic decision beyond the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological, moving from Ashenden's first months through spring, summer, autumn, winter, and departure. There are some mild temporal compressions, retrospective background summaries, and forward-moving seasonal skips, but few sharp disruptions or major out-of-order jumps.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify chronology, flashbacks, or temporal structure beyond asking for a short story about life in the sanatorium. A mostly chronological order with mild compression is therefore not directly required."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

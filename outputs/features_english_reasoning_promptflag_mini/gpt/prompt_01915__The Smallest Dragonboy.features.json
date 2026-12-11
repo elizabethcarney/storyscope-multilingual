@@ -1,0 +1,96 @@
+{
+  "story_title": "The Smallest Dragonboy",
+  "prompt_id": 1915,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story is mostly narration and description, but it includes several substantial dialogue exchanges and many short quoted lines during the injury and Hatching scenes. Dialogue is frequent, though not dominant over the narrative exposition.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a \"short story\" about Keevan's struggle and includes a dramatic injury-and-Hatching sequence, which makes some dialogue likely, but it does not specifically require a dialogue-heavy style or any particular dialogue proportion. The balance between narration and quoted speech is a writerly choice."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays within Keevan's experience and thought, and no narrator or character directly addresses the reader or audience as 'you' in a direct, audience-facing way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or audience. It specifies the story content and tone, but not a second-person or self-aware narration mode."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is centered on Keevan’s injury, exclusion, and eventual Impression. The only notable secondary arc is the bullying conflict with Beterli, which supports the main plot rather than developing into a separate subplot.",
+      "prompt_driven": true,
+      "prompt_basis": "Keevan, the smallest dragonboy at Benden Weyr, strives to prove his worth despite being consistently underestimated and bullied by older candidates like Beterli. Explore his determination to impress a dragon on the Hatching Ground, even when a severe injury threatens to exclude him from the crucial moment when the eggs crack and lifetime bonds are formed, leading to a surprising and poignant impression.",
+      "prompt_reasoning": "The prompt explicitly centers the story on one main arc: Keevan's determination to prove himself, his bullying by Beterli, his injury, and the crucial Hatching moment. That setup does not require additional substantive subplots, so having only one or two minor secondary arcs follows directly from the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately endorses Keevan as worthy and resilient, framing his perseverance and Impression as a triumph over humiliation and physical setback. It treats him sympathetically and vindicates him rather than criticizing him or presenting him as morally compromised.",
+      "prompt_driven": true,
+      "prompt_basis": "Keevan, the smallest dragonboy at Benden Weyr, strives to prove his worth despite being consistently underestimated and bullied by older candidates like Beterli. Explore his determination to impress a dragon on the Hatching Ground, even when a severe injury threatens to exclude him from the crucial moment when the eggs crack and lifetime bonds are formed, leading to a surprising and poignant impression.",
+      "prompt_reasoning": "The prompt frames Keevan as an underdog who strives to prove his worth and culminates in a \"surprising and poignant impression,\" which strongly signals a sympathetic, affirming treatment of the protagonist. The story is meant to vindicate him rather than criticize him."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is overwhelmingly centered on Benden Weyr, with repeated movement between parts of the same Weyr complex (candidate barracks, infirmary, corridors, Hatching Ground, galleries, weyrling barracks). These are multiple spaces, but they belong to one primary location rather than separate regional settings.",
+      "prompt_driven": true,
+      "prompt_basis": "Keevan, the smallest dragonboy at Benden Weyr, strives to prove his worth despite being consistently underestimated and bullied by older candidates like Beterli. Explore his determination to impress a dragon on the Hatching Ground, even when a severe injury threatens to exclude him from the crucial moment when the eggs crack and lifetime bonds are formed, leading to a surprising and poignant impression.",
+      "prompt_reasoning": "The prompt names Benden Weyr and specifically places the action on the Hatching Ground there, so the story is constrained to one primary setting rather than requiring multiple distinct locales. Movement around the Weyr complex would still be within that single location scope."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several clear allusions to the Pern/Dragonriders setting and its in-world terms (Benden Weyr, Impression, Hatching Ground, Weyrlingmaster, Faranth), but it does not rely on a dense web of external references beyond that fictional milieu. The allusive texture is present and meaningful, yet not dominant in the way frequent cross-text or mythic allusions would be.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly situates the story in the Pern/dragonrider setting by naming Benden Weyr, the Hatching Ground, and dragons. Those setting terms naturally supply some in-world allusive material, but the specific density of allusions is still a choice of how the writer handles that world rather than something directly dictated."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly linear, but it includes several clear time shifts: extended backstory/retrospective passages about Keevan’s ongoing mistreatment and hopes, followed by a compressed sequence of days leading to the Hatching. These shifts interrupt chronology somewhat, but not in a highly fragmented or constantly jumping way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story that moves from Keevan's ongoing mistreatment and determination to the Hatching event, which implies a mostly forward-moving chronology with some backstory or buildup. It does not specify how often or sharply the narrative should jump in time, so the exact degree of discontinuity is not directly prompt-supplied."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently states emotions directly using labels like 'hope,' 'fear,' 'anger,' 'shame,' 'dread,' 'wonder,' and 'joy,' rather than mainly implying them through gesture or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about Keevan's determination, bullying, injury, and poignant impression, but it does not require a particular method of representing emotion. Whether the emotions are labeled directly or conveyed indirectly is a stylistic decision beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

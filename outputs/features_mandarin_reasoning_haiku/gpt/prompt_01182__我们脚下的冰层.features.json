@@ -1,0 +1,67 @@
+{
+  "story_title": "我们脚下的冰层",
+  "prompt_id": 1182,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in concentrated scenes, mainly the kitchen argument, the ice-hole confrontation, and a few short exchanges. Most of the text, including the extended flashback, interior reflection, and atmospheric description of the lake and cabin, is narration. Dialogue is a clear minority, though not rare, so it sits below the balanced midpoint."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator never addresses the reader or an audience as such. All second-person 你 usages are dialogue aimed at Klaud (e.g., 别装傻, 你真觉得...), and the narrator's reflections are internal or addressed to the story's events, not to a reader. The story's own reader-facing options are 'no direct address' versus 'yes' or 'direct address present', and the binary format rule requires 'no' here since no direct reader address occurs."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's present action unfolds in two physically distinct places: the frozen Curved Iron Lake (the fishing hole, the cracking ice, the drowning) and the lakeside cabin (the fire, the raven at the window, the floor collapse). The forest access road is briefly present at the start, and the town, a bar, and Klaude's garage are only mentioned in memory or dialogue. Because the two meaningful locales are the lake and the cabin, rather than one place or several regions, 2_two_to_four_locales fits better than 1_single_primary_location."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story contains no explicit allusions to named external texts, myths, historical events, brands, or cultural artifacts. Its references stay generic: whiskey, a stove, fishing gear, a sheriff, a pastor simile. The recurring raven could evoke Poe or folklore omens, but the text never names or cites any source, so it does not count as an explicit allusion. The imagery is self-contained and relies on invented, local detail rather than external references, which points to the lowest value."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is the cover-up of Jimbo's killing, unraveling through the confrontation with Klaus and the lake collapse. Secondary threads are present but secondary: the accusation over the stolen banknote, the sheriff's earlier questioning, and the father and marriage backstory. These are minor and do not interweave into a multi-arc ensemble structure, so they fit better than 'no significant subplots' or 'multiple interwoven subplots.'"
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrator is a murderer and accomplice who cannot escape his guilt. His flaws are violence, cowardice, and a willingness to let someone die to save himself, and the narrative makes these the engine of his downfall. The ending, in which the lake and the dead rise to claim him, judges him harshly rather than heroically. Some interiority and self-awareness keep it from being purely condemnatory, but it is not ambivalent or subversive: the moral failing is presented as the cause of his ruin."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly told in present-tense-style chronological order (arrival, night, next-morning ice fishing, the final collapse), but it has several clear analepses. The opening section looks back to 'a year ago' with Jim-Bo, and a long central flashback recounts the killing and the disposal of the body. Later, dialogue returns to last year's glove and the stolen money. These jumps are signposted ('一年前', '那天夜里' and 'the past' phrasing, '直到现在，我们又回来了') and do not scramble the sequence, so they are more than occasional but not the sharp, disorienting shifts that would merit a 4 or 5."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are mostly conveyed through bodily sensations and figurative language rather than labels. Examples include 'my stomach tightened,' 'my scalp went numb,' 'my heart nearly stopped,' a chill that lives 'in the bones and gums,' and 'a stone sank in my chest.' Metaphors such as 'like a pinned nail in the throat' and 'the ice remembers' carry the emotional weight. Explicit labels do appear ('I was furious,' 'I laughed angrily'), but they are sparse. Behavioral cues are frequent too, yet they are usually fused with physical sensation rather than standing alone. The emotions are not consistently ambiguous or suppressed, since they are often rendered vividly, so the embodied/metaphorical option fits best."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

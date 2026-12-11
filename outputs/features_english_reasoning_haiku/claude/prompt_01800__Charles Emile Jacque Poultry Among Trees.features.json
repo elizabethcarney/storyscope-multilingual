@@ -1,0 +1,67 @@
+{
+  "story_title": "Charles Emile Jacque Poultry Among Trees",
+  "prompt_id": 1800,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story contains virtually no direct dialogue. The only quoted speech is the narrator's italicized murmur to the hen (\"There now. Good girl...\"), which he himself describes as 'not quite words.' The father's soothing is rendered as 'not words exactly' and is paraphrased rather than quoted. Nearly all of the text is first-person reflective narration, memory, and description of the coop, the mash, and the hen's wound, so narration overwhelmingly dominates."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small number of distinct places: the present-day coop and shed where the narrator tends Ovid, and the childhood home in Eglish on the Dungannon road, where his father sewed up a hen on the kitchen table. The Jhangiri Mahal and Metamorphoses are imagined or textual references, not inhabited locales. Two to four locales fits better than a single location, since the childhood memory is rendered as a substantial, separate setting, and far better than a multi-regional or multiworld scope."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit allusions: Ovid (the named poet and the hen's new name), Metamorphoses, Daphne's transformation into a laurel, the Jhangiri Mahal and Mughal craftsmen, and the dog's name Sherlock, which evokes Holmes. Ovid recurs and shapes the story's reflection on change, so the allusions do some thematic work. However, the narrative rests mainly on its own domestic events and memories, with no dense external texture, so the allusions are not dominant. That points to 3 rather than 4 or 5, and it is well above 2 because there are more than one or two."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks in first person throughout and never addresses the reader as a reader or audience. The one nearby moment, 'This is the work that no one tells you about when you begin keeping chickens,' uses a generic 'you' for a hypothetical keeper of hens, not an address to the reader of the text. Its phrasing is a general observation rather than a direct appeal to the reader. The story's dialogue is italicized self-talk to the hen, not to the reader. The story therefore does not directly address its reader, so 'no' applies. The binary format also rules out the alternative labels in the value list."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main present-time action (the hen's injury, mashing, and tending in the shed at half-past six) runs in a clear, linear sequence. The story has one substantial analepsis, the childhood memory of the father sewing up a hen in Eglish, and a shorter backward reference to the abandoned Jhangiri Mahal coop project. Both are clearly signposted by phrases like 'There had been a hen then too' and 'I had thought of myself, in the years since.' They are digressive rather than disorienting, and the story returns cleanly to the present each time, so the disruption is occasional and mild rather than sharp or frequent."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is largely a single present-tense scene, but two secondary threads run alongside it: the childhood memory of the father sewing up a hen in Eglish, and the narrator's failed Jhangiri Mahal coop ambitions. Both bear on the central action and on his self-image. They are brief and subordinate, however, so they amount to one or two minor threads rather than multiple interwoven subplots or an ensemble."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is treated with affectionate irony. His literary pretensions and his wish to be 'a man of letters' are deflated, and he admits he wanted to be his father 'without doing the work.' Yet his practical care for the hen and his closing surrender to tenderness are presented sympathetically. The narrative neither celebrates him as a hero nor condemns him to a tragic fall, so his portrayal is mixed rather than heroic, tragic, or subversive."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's feelings are mostly rendered through bodily detail and figurative language rather than named emotions. Tenderness appears as a 'low, steady murmur' and 'a frequency... below language.' Grief and reassurance are carried by images like a 'sorrow that cost him nothing' and the 'burden of being a person' set down. Self-judgment comes through physical and sensory comparison, such as the mash described as 'medicinal' and the morning 'indifferent to my literary pretensions.' Explicit labels do appear ('humiliation,' 'shamed me,' 'considerable surprise'), but they are sparse, so explicit_emotion_labels is less apt. Pure behavioral action would ignore the extensive interiority, and the emotions are legible rather than consistently ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ದಿ ಕೈರೀನ್ ಪರ್ಸ್",
+  "prompt_id": 2515,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story repeatedly draws on real external references that shape its meaning: Strabo and Eratosthenes correspondence, Ptolemaic-era observatories, Sirius and Canopus, Greek Κάτω, the Aswan Dam and Nile flow data, Nubian heritage, Abu Simbel, and institutions such as Heidelberg University and the London Museum. These references drive the plot and the reasoning, but the passage relies more on its invented sci-fi material and the Stephen–Beatrice narrative than on a dense allusive texture throughout, so it falls short of level 5."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is a substantial share of the text, especially in the exchanges with Hafiz, Fatima, Beatrice, and Mahmoud, but it is interleaved with long narrative passages, interior engineering reflection, and extended diary entries. Dialogue neither dominates nor is rare, so the balanced option fits best; option 4 overstates the dialogue share and option 2 understates it."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves between Aswan (hotel, police station, Al-Matahaf street, Abbas's house, the hillside chamber), Cairo airport, Heidelberg and London (mentioned), and Berlin, where several chapters (27-30) are set. Aswan is the primary locale, but Berlin is a substantive second setting spanning two countries, so the story is multi-regional/international rather than a single or few-locale story. It does not leave the Earth, so option 5 does not fit."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly chronological. Stephen's arrival, the hotel stay, the police visit, the night expedition and the aftermath unfold in sequence. The main temporal disruptions are the embedded field diary (Jan–June 2037), read in the present and presented in date order, and Kairene Purser's 1889 diary, which is quoted as a document. There is also a brief dream sequence and a few summary leaps ('three days later', the one-year epilogue). These are noticeable but infrequent and do not scramble the story's order, so the score sits at the low-middle of the scale rather than the high end."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several substantive threads that interweave with the main quest to find Beatrice. Fatima's police investigation and her reported sighting, Mahmoud's fear and his son Musa's experience, Abbas's household, Hafiz's family history, the Kairene Purser diary thread, and Stephen's corporate dam assessment and Dimitri's verification all develop across the narrative. This is an ensemble structure, not just one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "Stephen's central flaw is his faith in quantification, and the narrative explicitly critiques it: the 'cement' of his calculating confidence is said to cut him off from the relational meaning of the river's 'cry' (the 'Mirror of Meaning' passages). His arc corrects this only partially, and the closing still shows him struggling to translate relation into data. The story judges his protagonism through the lens of this flaw rather than celebrating him as a heroic figure, though it does not make him fully tragic or subversive."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is most often conveyed through bodily sensation and figurative language: Hafiz's hand trembles at the mention of Beatrice, Stefan's voice catches, his chest is pressed against the diary, a fresh 'dry despair' hangs in the heat, and a message settles in his mind 'like desert dust.' Explicit labels such as 'fear' or 'joy' appear only occasionally, and pure action-only or consistently suppressed depictions are less frequent than these somatic and metaphoric renderings."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in third person throughout, and no character speaks to 'you' the reader or audience as such. The apostrophe-like moments are addressed to Stefan within the fiction ('ಸ್ಟೀಫ್, ಬಾ', Beatrice's messages, the diary), and the closing author's note speaks in collective 'we' ('ನಮ್ಮದು') rather than addressing the reader directly. Nothing breaks the fictional frame to address the reader."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

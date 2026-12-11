@@ -1,0 +1,96 @@
+{
+  "story_title": "Sentimental But True",
+  "prompt_id": 1068,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly unfolds in a small set of places: Rafiel/Cornwall (harbor, hotel, cliffs, cove), later Croydon at the Combers’ home, and briefly at the train station and Mrs. Penhaligon’s cottage. These are distinct locales, but not enough to count as many regions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires the story to be set in Rafiel, Cornwall, and to include Mrs. Comber vacationing there. That strongly drives at least the opening locale, but it does not specify additional places like Croydon, a train station, cliffs, or a cottage, so the exact two-to-four-locale scope is a writerly choice beyond the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person throughout and does not directly address the reader or audience with second-person address or explicit reader invocation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story but does not require any direct address to the reader, so the absence of fourth-wall breaking is not specifically caused by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is predominantly narrated in descriptive and reflective prose, with dialogue appearing at intervals for key exchanges. Quoted speech is important but not frequent enough to create a balanced or dialogue-heavy text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the characters and central emotional arc, but it does not dictate how much dialogue versus narration the story should contain. A narration-heavy style is therefore a choice beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few mild cultural references—place names like Cornwall, Croydon, Bath, Exeter, and a doctor’s title—but it does not rely on external texts, myths, brands, or historical allusion for its effect. The texture is primarily original and descriptive rather than allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names a setting and characters but does not ask for allusions to external texts, myths, history, brands, or cultural artifacts. The low allusion density is not directly required by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one main arc—Mrs. Comber's emotional awakening through Rags—with only a few small secondary strands, such as her tension with Freddie and the practical question of keeping the dog. These support the central plot rather than forming multiple independent subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly requires a main plot about Mrs. Comber's emotional journey and her bond with Rags, and it also mentions Freddie as part of the conflict. That supports a main arc with limited secondary tension, but the precise degree of subplot density is not explicitly specified, so this is only indirectly prompted."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately validates Mrs. Comber's choices and inner growth. Though quiet and domestic rather than grand, her rebellion against emotional repression is portrayed as morally right and life-giving, not flawed or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "her unexpected companionship offers her the deep affection and understanding her conventional husband, Freddie Comber, denies. Explore Mrs. Comber's emotional journey as her bond with Rags challenges her long-held loneliness and prompts a quiet rebellion against the stifling expectations of her life.",
+      "prompt_reasoning": "The prompt frames Mrs. Comber's bond with Rags as offering the affection and understanding her husband denies and asks to explore how the bond challenges her loneliness and prompts rebellion against stifling expectations. That strongly points toward a sympathetic, validating treatment of her as protagonist."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story repeatedly names emotions directly, such as 'lonely,' 'relief,' 'shame and relief,' 'angry,' 'defensive,' and 'comforted.' Characters' feelings are usually stated outright rather than only implied through body language or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on emotional states and asks to explore Mrs. Comber's emotional journey, which makes explicit emotional expression likely, but it does not specifically require the story to use labels like \"lonely\" or \"relief.\" The exact mode of conveying emotion is a stylistic choice."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly proceeds chronologically, but it makes several clear temporal moves: a retrospective account of Mrs. Comber's marriage and past child loss, a later 'years later' reflection, and an epilogue-like shift to Rags's death and old age. These jumps are noticeable and shape the story, though they are not constant or highly fragmented enough for the highest value.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require any flashbacks, time skips, or epilogue-like leaps. A chronology with jumps across Mrs. Comber's past, later years, and Rags's death is therefore not a direct consequence of the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

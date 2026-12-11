@@ -1,0 +1,67 @@
+{
+  "story_title": "正如你将我们造成的",
+  "prompt_id": 1092,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "All present-tense action takes place inside the abandoned Star gas station, which the group calls a 'chapel.' Other places (the hospital, Ben's office, his small room with the plant, the road outside) appear only as remembered or referenced backstory. The story does not move between locales in its narrative present, so the single-location option fits better than two-to-four locales, which would require meaningful scenes in several places."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is central: sections 2 through 6, 8 through 10, and parts of 12 are built largely from quoted exchanges with short tags. However, the opening (section 1), the descriptions of Ben's face and the wheelchair (section 2), Ben's interior-leaning account of his body (section 7), and the closing sections (11 and 12) contain long stretches of narration, description, and reflection. Because the narrative passages are substantial rather than brief linking devices, the mix is balanced rather than dialogue-dominated, though option 4 is a close alternative."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has almost no explicit allusions to external texts, myths, history, brands, or named cultural artifacts. The closest it comes are light religious echoes: the gas station is called a place for 'worship' (拜神的加油站) and a 'small chapel' (小教堂), and the language of 'salvation' (救赎) and 'hope as the cruelest lie' runs through the dialogue. These are thematic and generic rather than specific references to a text or tradition, and they do not shape the passage. Proverbial-style similes ('like water knows where to flow') are not explicit allusions. That makes one or two minor allusions a better fit than 'no clear allusions' (1), which would ignore the religious echoes, or 'several allusions but not dominant' (3), which would overstate them."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "In section one the narration shifts to second person (\"但这些都不是你真正注意到的东西。你真正注意到的是他站在那里的方式\"), addressing an implied 'you' who observes Ruan. This is a deliberate direct address that positions the reader as a witness. The rest of the story is third-person, dialogue-driven, or aphoristic (the closing line is a detached epigraph, not an address), so 'no direct address' would miss this passage. The address is brief and confined to the opening, so it is not a sustained frame, but it is present."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through the body and through figurative language. Examples include Lao Liu's crying in the parking lot, Xiao Mei's shoulders loosening, Ben's voice 'cracking' and his breath leaking through his facial holes, the 'ice thawing' under the river as a metaphor for his shift, and Ruian's six fingers as a metaphor for coping. The story does use explicit labels at times (e.g., 'fear' is named when Ben describes Ruian's controller), but these are much rarer than embodied cues. It is not behavior-only, since the text regularly interprets the sensations and metaphors, and it is not consistently ambiguous, since emotional shifts are often made fairly clear."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story is built around an ensemble of characters, each with a thread of their own: Lao Liu's hospital visit and tears, Xiaomei's dream of her whole face, Ayi's handwritten phone number, and the newcomer at the end. Ben's arc against the online manipulator, including the threatened photos and his eventual return, runs alongside the main confrontation with Ruian. These threads interweave through the gathering rather than standing as one main line with a single minor digression. The threads are brief, which keeps this from being a stronger reading, but the ensemble structure is the dominant feature."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Ruian is the central protagonist and the narrative sympathizes with him, but it does not present him as a heroic figure who wins the argument. Ben's accusation that he is selling false hope is never fully refuted, and Ruian admits he does not know whether meaning exists, saying his comfort both consoles others and consoles himself. Ruian's own refusal of 'elevation' and his admitted self-interest keep his moral standing mixed rather than affirmative or heroic. The narrative neither condemns him as a tragic flaw nor makes him antiheroic, so the ambivalent stance fits best."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story runs mostly in linear present-tense chronology: one gathering, then the next. Temporal jumps are few and mild. Ben's backstory (first hole at 32, his job, the online manipulator, the fifth hole) and Ruan's six-finger history at nineteen arrive through dialogue recollection rather than disrupting the scene's flow. The only real forward leap is the clean 'three weeks later' transition in section twelve. Because the jumps are infrequent and do not scramble the sequence of events, the score is low, not 3 or higher."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

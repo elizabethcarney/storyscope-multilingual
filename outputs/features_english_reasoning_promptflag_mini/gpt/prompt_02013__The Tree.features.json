@@ -1,0 +1,96 @@
+{
+  "story_title": "The Tree",
+  "prompt_id": 2013,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses the reader/audience at several points, e.g. 'I myself climbed Maenalus once...' and 'I have never returned,' which overtly positions the narration in relation to an implied listener/reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a story about the olive tree, Musides, Kalos, and Tyche, but it does not require first-person narration or direct address to the reader. The fourth-wall breaking comes from the writer's stylistic choice, not from any explicit instruction in the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated exposition and description, with only occasional direct quoted speech such as the tree’s repeated 'Oida! Oida!' and a few brief spoken lines from Musides. Dialogue is present but not frequent enough to be balanced or dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies subject matter and tone, but it does not specify how much dialogue versus narration the story should contain. The low dialogue proportion is therefore a compositional choice rather than a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits the Mount Maenalus grove and Kalos’s tomb, but also meaningfully includes Musides’s workshop, Tegea, and nearby roads/villages. These are several distinct places, though all within one region rather than many regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "the unsettling olive tree on Mount Maenalus\n\nconsidering the deep, if complex, bond between Musides and his deceased friend Kalos, from whose tomb the unnaturally large, man-shaped tree with its strange roots emerged",
+      "prompt_reasoning": "True. The prompt explicitly names several places and implied locales that the story should inhabit: Mount Maenalus, Musides, Kalos's tomb, and the olive grove. That naturally supports a small set of distinct but related locations."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit external references—Mount Maenalus, Arcadia, Tegea, Orchomenus, Tyche, and a few Greek cultural details—but they function as part of the story’s classical setting rather than as a heavy web of allusion. The texture is allusive, yet not so densely referential that the passage relies on external texts or myths to carry it.",
+      "prompt_driven": true,
+      "prompt_basis": "Mount Maenalus\n\nthe sculptor Musides and his marvelously fashioned image of Tyche\n\nthe deep, if complex, bond between Musides and his deceased friend Kalos",
+      "prompt_reasoning": "True. The prompt explicitly invokes classical and mythic material, including Mount Maenalus, Tyche, Musides, Kalos, and the Greek setting implied by the grove and tomb. Those references directly encourage an allusive classical texture."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is dominated by one central arc—Musides, Kalos, the tree, and the missing bronze image—with only a few secondary strands such as the villagers' reactions and the narrator's later investigation. These are supporting threads rather than fully developed interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the eerie circumstances surrounding the disappearance of the sculptor Musides and his marvelously fashioned image of Tyche, considering the deep, if complex, bond between Musides and his deceased friend Kalos",
+      "prompt_reasoning": "True. The prompt centers on one main narrative arc: the tree, Musides's disappearance, the image of Tyche, and Kalos's tomb. It also explicitly invites surrounding circumstances and relationship detail, which would likely remain secondary rather than forming multiple major subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The story treats Musides sympathetically as grief-stricken and artistically gifted, but also as obsessive and possibly complicit in a darker supernatural bargain. The ending does not fully condemn or glorify him, instead presenting a morally mixed, tragic interpretation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for eerie circumstances and a creeping dread around a malevolent natural force, but it does not specify the moral evaluation of Musides. An ambivalent or mixed judgment is a storytelling choice, not something directly required by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters’ emotions are conveyed mostly through physicalized imagery and metaphoric sensation rather than direct labels: grief is shown through actions, the tree’s cry is described as intimate and bodily, and fear is expressed through chills, posture, and environmental effects.",
+      "prompt_driven": true,
+      "prompt_basis": "The narrative should evoke the creeping dread of the olive grove, where a malevolent natural force seems to possess a grim knowledge of human affairs.",
+      "prompt_reasoning": "True. The prompt explicitly asks for a story that 'evoke[s] the creeping dread of the olive grove' and describes the tree as whispering and the natural force as possessing grim knowledge. That strongly points toward emotion being conveyed through sensory, bodily, and metaphorical imagery rather than explicit labels."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is mostly chronological, but it includes several noticeable temporal shifts: the opening legendary framing of the tree, then backstory about Musides and Kalos, then later eyewitness reports, then a first-person visit years later, and a retrospective concluding interpretation. These jumps are frequent enough to disrupt straightforward flow, though not in a highly fragmented or experimental way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt includes a sequence of required elements, but it does not call for temporal jumps, retrospective framing, or non-linear narration. The story's chronological discontinuity is therefore not directly specified by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 2
+    }
+  }
+}

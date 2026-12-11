@@ -1,0 +1,67 @@
+{
+  "story_title": "Muir on Shasta",
+  "prompt_id": 1109,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears throughout in short exchanges, especially in the opening meeting, the storm, and the fumarole conversations. However, long passages of interiority, scientific observation, landscape description, and reflective summary dominate the text, and the story's closing sections are almost entirely narration. Dialogue is clearly present but makes up a minority of the text, so option 2 fits better than a balanced mix."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Every direct address in the story is aimed at a character: Muir speaks to Bixby ('Jerome'), Bixby to Muir, and Muir to a future 'you' who is Bixby's century, not the reader. The narration never turns to a 'you' reader or comments on the act of reading. The closing 'us' and 'we' are inclusive generalizations about humanity rather than an address to the reader as such, so 'yes' and 'direct address present' do not fit. The ending's exhortations are the closest call, but they remain within the diegetic frame."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around one main thread, the fumarole survival. Secondary threads exist: Bixby's hidden identity and eventual departure, which closes with the torn page, and Muir's later years and the legacy of his ideas. These are real but subordinate, not multiple interwoven arcs or an ensemble, so 'one_or_two_minor_subplots' fits better than 'no_significant_subplots' or 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative presents Muir as a wise, courageous, and morally clear figure whose reverence, scientific rigor, and ethical vision are validated by the events. The story closes by affirming his insight and legacy. Minor notes of vanity or 'sinful' confidence are briefly acknowledged but never become a central flaw, and the text does not undercut him as tragic, ambivalent, or antiheroic."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's physical action is concentrated on Mount Shasta: the summit and its fumarole, the lower-slope lodge where the men first meet, and the sheltered pine camp and inhabited country on the descent. Those few distinct physical places, all in one region, fit the two-to-four range. Distant places (Scotland, Wisconsin, the future cities, the cosmos) appear only as memory or vision, not as places the characters inhabit, so they do not raise the count to multi-regional or multiworld."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story repeatedly draws on external references that shape its meaning. It is built on the real John Muir, with his Scottish boyhood at Dunbar, his Wisconsin years, and his known Sierra and Shasta writing. Jerome Bixby, a real science-fiction writer, is invoked through his profession, and the text alludes to screenplays, television, science-fiction magazines, atom bombs, and world wars. Other references include Providence, the Creator, the Red Banks, and the 'Keep erasing it' page. These allusions frame the central time-travel conceit and the preservation theme. However, the story mostly relies on its own invented narrative and internal imagery rather than dense, continuous citation, so it falls short of the very dense level (5)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mainly carried through bodily sensation and figurative language: Muir's 'fingers dulled,' 'the skin of his face seemed carved from frost,' tears that 'froze at the corners,' and Bixby's 'lips had gone blue.' Metaphor is central as well, as when the cold 'rendered surrender beautiful' or Bixby's voice shows fear 'nakedly.' Explicit emotion labels appear only occasionally (e.g., 'relief and revulsion,' 'indignation and pity'), so they are not the dominant mode. Behavioral cues and ambiguity play secondary roles and do not account for the bulk of the emotional rendering."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The core narrative moves in a mostly linear sequence: the climb, the storm, the fumarole ordeal, the night, the dawn, the descent, and the aftermath. Disruptions are real but contained. Brief flashbacks to Muir's Scottish boyhood and Wisconsin years interrupt the ordeal without reordering it. The night vision of deep time and future cities is a sharper break from chronology, and the closing section leaps years ahead, with a later storm and Bixby's vanishing. These jumps are significant, but they are framed and bounded, so the story is not fragmented overall. A middle-high rating fits."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

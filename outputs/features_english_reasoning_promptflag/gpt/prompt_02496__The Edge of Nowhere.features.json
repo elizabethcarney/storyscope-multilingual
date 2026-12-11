@@ -1,0 +1,96 @@
+{
+  "story_title": "The Edge of Nowhere",
+  "prompt_id": 2496,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never addresses the reader as 'you' in the sense of speaking to the audience, and no character speaks to a reader or audience. Occasional uses of 'you' occur within character dialogue or generalized narration, not as direct reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify whether the story should directly address the reader or break the fourth wall. Although the premise involves a constructed world and metafictional elements, that does not require direct audience address."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial stretches of direct quoted speech from Lorraine, the dogs, Will, and townspeople, but these are interwoven with equally substantial descriptive and expository narration. Dialogue is frequent and important, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up several confrontational and revelatory scenes involving Lorraine, Will, and the three dogs, which makes dialogue likely, but it does not require any particular dialogue-to-narration ratio. A balanced mix is a compositional choice by the writer."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit cultural/literary allusions—most notably the name 'Baskerville,' the mention of Conan Doyle, and 'Stevenson'—plus lighter genre-aware references, but these do not dominate the prose. The story’s texture is primarily self-generated rather than heavily dependent on outside references.",
+      "prompt_driven": true,
+      "prompt_basis": "three well-dressed, sentient dogs—Baskerville, Spot, and Rover",
+      "prompt_reasoning": "The assigned allusion density is partly influenced by the prompt because one of the dogs is explicitly named Baskerville, which inherently evokes Conan Doyle and Sherlock Holmes associations. However, the level of density beyond that is still a writerly choice; the value is mainly supported by a prompt-supplied name and premise."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story inhabits multiple meaningful locales within the same town/setting-region: the Very Memorial Library (reading room, catalog room, basement archive, hidden chamber, Room for an Unwritten Novel), the town square and streets of Nowhere, Lorraine’s house, the mill road/quarries, and the edge/underside of the world. These are numerous distinct places, but they remain centered in and around one local region rather than spanning multiple geographic regions or worlds in the usual travel sense.",
+      "prompt_driven": true,
+      "prompt_basis": "Lorraine Carraway, the librarian of the Very Memorial Library in Nowhere, is confronted by three well-dressed, sentient dogs—Baskerville, Spot, and Rover—who are looking for a specific, unwritten novel. After her boyfriend Will disappears by climbing down the literal edge of their constructed world, and the dogs vandalize the library",
+      "prompt_reasoning": "The prompt explicitly anchors the story in the Very Memorial Library in Nowhere and also requires action at 'the literal edge of their constructed world,' which directly implies more than one meaningful locale and a broader local setting. This strongly drives the story toward multiple distinct places within one overall region/world."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Lorraine, the unwritten novel, and the town’s ontological crisis. Secondary arcs exist—most notably Will’s flight beyond the edge and return, plus the town’s collective awakening of imagination—but they remain closely subordinate rather than forming a broad ensemble structure.",
+      "prompt_driven": true,
+      "prompt_basis": "After her boyfriend Will disappears by climbing down the literal edge of their constructed world, and the dogs vandalize the library, Lorraine must grapple with the mystery of their shared reality and decide what risks she is willing to take",
+      "prompt_reasoning": "The prompt specifies several plot elements: the dogs' search, Will's disappearance, the vandalized library, Lorraine's grappling with shared reality, and her decision about risk. That setup directly creates a main plot plus at least one or two secondary arcs rather than a wholly single-threaded narrative."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately endorses Lorraine’s growth from preservation to courageous participation. Though she is initially limited by caution, the ending frames her choices as admirable and transformative for both the town and the library, not as morally compromised or tragic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires Lorraine to confront mystery and decide what risks she is willing to take, but it does not prescribe whether the narrative should celebrate, criticize, or complicate her morally. An affirmative heroic stance is the writer's choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are usually shown through what characters do and how they physically react—Lorraine staring, gripping the stool, swallowing laughter, Will pacing or turning to the window, Rover making a profound exhalation—rather than primarily through direct emotion labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions should be conveyed stylistically. Whether emotion is shown via behavioral cues, explicit labels, metaphor, or suppression is a matter of prose technique, not prompt constraint."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main plot proceeds mostly in linear chronological order from the dogs’ arrival onward, with only mild temporal disruption. The narration includes retrospective background summaries ('sixteen years,' prior library oddities, courtship history) and a few vague references to past awareness, but there are no major flashbacks, nonchronological rearrangements, or sharp repeated time jumps.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out events in a natural sequence, which may encourage chronological narration, but it does not require a mostly linear timeline or forbid flashbacks and other discontinuities. The low level of temporal disruption is therefore a writerly structural choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

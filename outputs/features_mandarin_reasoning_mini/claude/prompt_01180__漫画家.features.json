@@ -1,0 +1,67 @@
+{
+  "story_title": "漫画家",
+  "prompt_id": 1180,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and never directly addresses the reader or audience as 'you.'"
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few explicit cultural references, such as Morandi and Rembrandt, plus a magazine/publication setting, but these allusions are sparse and not central to the prose's effect."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly proceeds linearly, but it repeatedly inserts time jumps across weeks, months, and years (e.g., '头三周', '第五周', '一月中旬', '三月初', '六月的一天'), and uses retrospective diary excerpts and forward skips. These shifts are noticeable and regular, though not so fragmented as to make the chronology highly disorienting."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story contains some direct quoted speech, especially in workplace exchanges, but most of the text is narration, description, and summarized interior reflection. Dialogue is present but clearly secondary rather than frequent or balanced."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story meaningfully centers on one main place: the newspaper office/workroom where Samuel Stein works, reads, and changes over time. Other places like the street, window view, and building hallway are brief supporting locales rather than distinct sustained settings."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single character arc about Stein taking over the comic; the only secondary thread is the mystery of Arlington's disappearance and his hidden artistic life, which supports the main plot rather than functioning as an independent subplot complex."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully idealizes nor condemns Stein. It presents him as diligent and ultimately growth-oriented, but also as someone who inherits another artist's work, blurs authorship, and only gradually distinguishes his own creative identity; the ending is reflective rather than triumphalist."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often conveys emotion through sensory detail and metaphorical description, such as the dripping heat pipe sounding like a tired living thing, the office cold, the chair’s worn shape, and feelings of fear, sadness, and relief expressed via physical sensations and spatial images rather than direct emotion labels."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

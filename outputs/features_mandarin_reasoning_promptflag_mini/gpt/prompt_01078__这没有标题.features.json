@@ -1,0 +1,96 @@
+{
+  "story_title": "这没有标题",
+  "prompt_id": 1078,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains self-contained and never speaks to a reader or audience as 'you'; it only narrates the protagonist's internal thoughts and observations.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a first-person narrative from the narrator's perspective, but it does not ask the narrator to break the fourth wall or address the reader directly. So the absence of direct address is a consequence of the story choice, not an explicit prompt requirement."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage relies on metaphor and sensory description, but it makes almost no explicit references to external texts, myths, historical events, brands, or cultural artifacts. Any allusiveness is internal and symbolic rather than referential.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about an exhausting bus ride home and focuses on inner monologue and the theme of 'home'; it does not require any allusions to external texts, myths, history, brands, or cultural artifacts. A low allusion density follows from the prompt's content, but is not explicitly dictated by it."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated interior monologue and descriptive prose, with only a few short direct speech exchanges near the end (e.g., \"下车啊？\" and brief replies). Dialogue is present but occupies only a small proportion of the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a narrative from the narrator's perspective and emphasizes internal monologue, which naturally favors narration over dialogue, but it does not explicitly require a particular dialogue ratio. The few quoted exchanges are an authorial choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully moves through a small set of locations: the nighttime bus, the street/stop outside, the apartment building stairwell/landing, and the narrator's home interior. These are distinct, but the narrative remains concentrated within one city and one night, not a wide regional or multiworld span.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly centers the story on '一次深夜乘公交回家的旅程' and the struggle to get home, which directly implies a bus and the homeward setting. It does not explicitly require the stairwell or apartment interior, so the exact scope of 2-4 locales is only partly prompt-based and not fully determined by it."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is structurally centered on one main situation: the narrator's struggle to get off the bus and make it home. There are a couple of brief secondary threads, such as the childhood memory of getting lost and the reflections on home, but they serve the main arc rather than forming fully developed subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a single main event: a late-night bus ride home interrupted by overwhelming fatigue and an inward struggle about being trapped and seeking connection. It does not explicitly ask for subplots, so the presence of only one or two minor secondary threads is not directly prompted."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist is presented sympathetically, but the narrative is less about heroic triumph than about vulnerability, shame, and fragile endurance. The ending is hopeful and affirmative, yet it remains modest and unfinished, so the stance is morally mixed rather than purely heroic or critical.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for exploration of vulnerability, being 'stuck,' 'losing it,' and struggling for human connection, but it does not dictate an evaluative stance toward the protagonist as morally mixed or otherwise. That ambivalent moral coloring is a result of the story's treatment, not a direct prompt requirement."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mostly through physical sensations and figurative language: fatigue is described as wet sand, lead, cement, a stone, and a collapsing house. The narrator’s feelings are also shown through bodily heaviness, trembling, shallow breathing, and difficulty moving, rather than direct emotional labels alone.",
+      "prompt_driven": true,
+      "prompt_basis": "身体上竟无法从座位上起身。描写叙述者支离破碎的内心独白：他们看着前方长着一头浓密黑发的女人，以及坐在旁边的那个胖乎乎的、体格庞大、沉重的家伙，同时与一种无处不在的疲惫搏斗，这种疲惫让人连把头抬起来都成了一项艰巨的任务。",
+      "prompt_reasoning": "The prompt explicitly demands description of an overwhelming physical fatigue and a body that cannot rise from the seat, with fragmented inner monologue and the effort of lifting the head becoming a task. That strongly pushes emotion to be conveyed through embodied sensations and physical metaphor."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly follows a single continuous night-commute sequence, but it includes several notable backward/associative jumps: a childhood memory of getting lost in a mall, reflections on earlier work fatigue, and repeated shifts between present bus ride, imagined home, and generalizations about 'home.' These interruptions are meaningful but not constant or highly fragmented, so the temporal disruption is strong but not maximal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a present-moment bus-ride story with internal monologue about home and exhaustion, but it does not explicitly ask for flashbacks or non-linear jumps in time. The temporal discontinuity is therefore a stylistic choice rather than a direct prompt consequence."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

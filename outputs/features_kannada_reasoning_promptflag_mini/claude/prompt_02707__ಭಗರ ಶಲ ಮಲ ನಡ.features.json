@@ -1,0 +1,96 @@
+{
+  "story_title": "ಭಂಗುರ ಶೆಲ್ ಮೇಲೆ ನಡೆ",
+  "prompt_id": 2707,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains frequent quoted exchanges between Charlie and Fosberg throughout most sections, but these are interspersed with substantial narration and descriptive exposition, so dialogue is frequent without fully dominating.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story about Charlie and Dr. Fosberg on an underground expedition, which naturally invites some dialogue, but it does not specify how much dialogue versus narration to use. The frequent dialogue in the story is therefore a stylistic choice rather than a direct requirement of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to the reader or audience directly. It stays within the story world and third-person narration, with no second-person address or explicit audience invocation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story in the third person about Charlie and Dr. Fosberg, but it does not ask for any direct address to the reader. The absence of fourth-wall breaking is simply a normal consequence of standard narrative prose, not something explicitly supplied by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story includes several explicit external references, especially to Aboriginal mythology (Anangu, Vaidhoolpa, Tipta Malka), geological/scientific terminology, and a named university/city setting. These allusions are meaningful but not densely layered enough to dominate the entire passage, so the texture is best described as several allusions rather than a heavily allusive style.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly asks for a story in Australia’s outback involving a cave system, ancient mythic lore, and a scientist-character, so some mythological and scientific references are strongly suggested. However, the specific density of allusions and any particular external names or references are not prescribed, so the exact allusive texture is not directly prompt-determined."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly moves between a small number of distinct places: Sydney (office/cafe), the outback road/trip, and the underground cave/burrow complex. These are meaningfully separate locales, but not many enough to count as a broad regional or international spread.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly supplies the main locales by placing the story in Australia’s inland desert and in a buried cave system, and it also implies the expedition setting. But the precise count of distinct meaningful locales, such as any office or city scenes, is not directly specified, so the exact location variety is partly a writerly choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is mainly a single expedition plot. The only secondary arc is the gradual backstory of Foesberg's academic obsession and lost career, which supports the main investigation rather than functioning as a separate subplot.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly specifies a main expedition plot: Charlie is hired, they follow seismic anomalies and myths, descend into a cavern, and uncover a world-changing truth. It does not require any secondary subplot structure, so whether there are one or two minor subplots is not directly driven by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Charlie is portrayed positively, but the ending is morally mixed: the protagonists choose secrecy and suppression of truth to protect the world. The story admires their restraint, yet it also frames their decision as a compromise rather than a purely heroic or purely critical resolution.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires that the protagonists discover a catastrophic truth and that Charlie's scientific curiosity helps unleash an ancient mythic entity, which can support a morally mixed ending. Still, the prompt does not specify the evaluative stance toward Charlie, so the ambivalent moral framing is a choice made in execution rather than a direct prompt instruction."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ emotions are directly named throughout the story (e.g., fear, surprise, satisfaction, admiration, hesitation, anxiety, relief), rather than being left mostly implicit through action or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a dramatic adventure and horror-inflected revelation, but it does not tell the author how to present emotion. The use of explicit emotion labels in the story is therefore not directly compelled by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across different time spans: present-day framing, 'nine days later,' 'the next morning,' 'two hundred years ago' implied via the 1920 recording, 'eight thousand years ago,' 'five years of records,' and a three-month epilogue. These shifts are frequent and significant, though the story still largely follows an overall linear expedition chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a single short story about an expedition and revelation, but it does not require extensive time jumps or a non-linear chronology. The story's many temporal shifts are therefore not a direct consequence of the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 0,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

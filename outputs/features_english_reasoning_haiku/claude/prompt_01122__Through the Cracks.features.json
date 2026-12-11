@@ -1,0 +1,67 @@
+{
+  "story_title": "Through the Cracks",
+  "prompt_id": 1122,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial and recurs throughout, especially in the kitchen confrontation, the crack-viewing scene, and the dinner conversation. However, large stretches are non-dialogue narration: the opening train journey, the flashbacks to the couple's history, the taxi ride, the extended description of the house and its sealed joins, and the closing morning sequence. Dialogue is neither rare nor dominant, so the balanced option fits better than either the 'frequent with narrative linking' or 'dialogue dominates' options."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close third person on Emma and never turns to the reader. The second-person 'you' appears only in character dialogue, such as Prentiss telling Emma 'You're making the face you make' and Emma telling him 'You need help.' Nothing addresses the reader or audience as such. The instructions also say binary features take 'yes' or 'no', but the feature's own value list offers 'no direct address' as the negative option, so I used that label."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the London flat and Emma's sister's home in Bethnal Green (with the King's Cross train), the train route north, and Prentiss's Jesmond house in Newcastle, where most of the narrative unfolds. The action stays concentrated in one house, with the back bedroom as its focal point. The two cities are separate regions, which rules out 'many within one region', but the story does not range widely enough to count as multi-regional or international."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has few explicit allusions to external texts, myths, history, or brands. Its references are mostly settings and place names (King's Cross, Shoreditch, Islington, Jesmond, the Tube, the Metro) and a few passing cultural touches (a daguerreotype comparison, Victorian and Georgian architecture, a 'God help me' exclamation). None of these is a named literary, mythic, or historical allusion that shapes the passage. The texture relies on the story's own invented symbolism rather than external reference, so 'one or two minor allusions' fits better than 'several' or 'frequent'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line follows Emma's visit to Prentiss and the escalating cracks. Two secondary threads run alongside it: the backstory of their failed relationship and Emma's therapy and self-rigor, and the arc of recruiting a physicist (Dr. Yuen). These are substantive but subordinate, and there is no ensemble of interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Emma is sympathetic: she is rigorous, takes Prentiss seriously, and chooses to stay and help. The narrative also frames her choice as a love that may be indistinguishable from self-destruction, and she repeatedly overrides her own therapeutic judgment. Her final act (calling the physicist, leaving a note) is both caring and a continuation of the entanglement. The text neither condemns nor fully vindicates her, so the stance is mixed rather than heroic or purely tragic."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily sensation and figurative language. Emma's 'heart doing something irregular,' the cold that 'radiated' from the crack, and Prentiss's 'something move through his face' all render feeling physically. Metaphors such as water waiting behind a dam, the thinning messages 'like the last trees at the edge of a forest,' and Prentiss as 'a man in a daguerreotype' do the same work. Explicit labels appear only sparingly ('frightened,' 'relieved'), and behavioral cues are present but usually paired with bodily or figurative description. Emotion is not consistently ambiguous or suppressed, since the narration does name and render feelings clearly."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, following Emma's single day and night from the King's Cross train to the next morning. Disruptions are modest and well signposted: the opening section recalls the two-year separation and the scroll through old messages, the gallery meeting is recounted in a clearly marked flashback, and Prentiss's history is told in dialogue ('From the beginning, then'). The story also ends with a brief 'For now' coda that slightly unsettles the timeline. These are occasional and mostly smooth returns to the past rather than frequent or sharp disruptions of chronological flow, so the rating sits at the low-moderate end of the scale."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

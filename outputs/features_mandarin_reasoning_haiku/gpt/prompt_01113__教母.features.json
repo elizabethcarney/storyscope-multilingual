@@ -1,0 +1,67 @@
+{
+  "story_title": "教母",
+  "prompt_id": 1113,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and omniscient, and it never turns to a reader or audience as such (no 'you the reader', no authorial aside to a listener). The second-person 你 appears only in dialogue between Elodie and Gabriel, Elodie's and Gabriel's speech is addressed to each other, and the story's generalizing statements (e.g., 'in this kind of place, death is a neighbor') are impersonal reflections, not appeals to the reader."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains almost no explicit allusions to external texts, myths, history, or brands. The main cultural touchpoints are the card game cribbage (克里比奇), which is a named game rather than a literary allusion, and generic Christian religious references (church, priest, confession, prayer, 'May God have mercy on him'). These are background texture, not allusions that shape the passage. The density fits 'one or two minor allusions' rather than a richer allusive texture."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's meaningful physical spaces are few and clearly defined: Elodie's cottage, where the card game and confession happen, and Nigel-Luc hut on the hillside, where the killing and the cover-up take place. Secondary places (the village church and square, the nearby town, the southern harbor where Gabriel later works) appear mainly as brief references or offstage destinations. That makes two to four meaningful locales rather than a broad regional sweep or a single location alone."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial and structurally central. The card-game opening, the confession, the argument over concealment, the constable's questioning, and the final farewell are all rendered in extended exchanges. However, the narration is heavier overall, with long reflective passages, summary, and interiority, especially in the later sections (the years of guilt, the illness, the epilogue). Dialogue is therefore more than 'rare' but does not 'dominate,' which places the text at the midpoint of the scale."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensations and figurative images. Examples include '血液在耳边轰然作响' (blood roaring in her ears), '胸口像被冰水浇了一下' (chest struck as if by icy water), '舌头上像压着一枚冰冷的钉子' (a cold nail on her tongue), '心里那根弦绷得笔直' (a taut string in her heart), and grief rendered as '沉铁坠进井里' (sinking iron in a well). Explicit emotion labels appear occasionally, and behavioral cues such as clenched fists and hands trembling are frequent. Still, the dominant mode is embodied sensation and metaphor, so the other options fit less well."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Several substantive secondary threads run alongside the central cover-up: Louise's pregnancy and exposure, Antoine's other victims (the miller's son, the widow Adèle), the constable's investigation, Gabriel's gradual collapse and eventual departure, and Elodie's illness and moral decline. These threads feed into and alter the main plot rather than sitting as brief asides, so the story is more than one-or-two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Elodie is presented with sympathy: her motive is protective love, and the narrative insists she is not a villain. It also refuses to exonerate her. She knowingly burns evidence, fabricates an alibi, and alters the scene, and the story shows the damage this causes, including the miller's son's ordeal and Louise's miscarriage. Her final self-recognition ('she has become someone she cannot forgive') and the closing image of a game with no winner hold both her love and her culpability without a clear verdict. That rules out affirmative_heroic and subversive_or_antiheroic, and a critical_tragic_flaw reading is too narrow for a stance that keeps sympathy and condemnation in balance."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The core night scene (the card game, the confession, the cover-up) unfolds in near-linear order. Disruption comes from embedded analepses (Gabriel's childhood, the backstory of Louise and Antoine) and from summary leaps (\"第二天\", \"几天后\", \"那年冬天\", \"春天到来时\", \"第二年夏天\"). The most jarring jumps are the late flash-forwards: the death is announced in advance, and the coda moves to \"多年后.\" These are frequent and sometimes abrupt, but they are signposted and do not fragment the narrative, so the disruption is moderate rather than sharp or constant."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

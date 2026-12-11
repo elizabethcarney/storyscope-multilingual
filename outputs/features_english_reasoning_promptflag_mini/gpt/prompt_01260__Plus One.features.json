@@ -1,0 +1,96 @@
+{
+  "story_title": "Plus One",
+  "prompt_id": 1260,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 5,
+      "reasoning": "The story contains extensive quoted speech and back-and-forth conversations throughout, especially in the middle and later sections, with narration mostly functioning to frame and connect dialogue rather than dominate it.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires a short story about Amelia, pregnancy, family reactions, publishing, and shifting self-perception, but it does not ask for a dialogue-heavy style. A high dialogue-to-narration ratio is a stylistic choice the writer could make beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several clear cultural/literary references—Joan Didion, Eula Biss, Jenny Offill, Lydia Davis, Substack, Target, Brooklyn publishing-world markers—but they function mainly as texture and social setting rather than dominating the prose or requiring outside-reference decoding.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt does not request literary allusions, brand references, or cultural texture. References like specific authors, publishers, or brands would be optional stylistic additions rather than something explicitly required by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays third-person and does not directly address the reader or audience with second-person apostrophe. Any 'you' language is quoted speech or generalized, not direct address to the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies the story content and perspective focus, but it does not require direct address to the reader or audience. A lack of fourth-wall breaking is a default narrative choice, not something driven by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The story repeatedly leaps across months and stages of pregnancy and early motherhood, with noticeable skips (March to May/June/July, then through trimesters, birth, postpartum, and later spring/summer). These shifts are frequent and substantial, clearly disrupting straightforward chronological flow.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore Amelia's journey through pregnancy, navigating the surprised reactions of her traditional family and high-achieving friends, and the publishing world that struggles to categorize her new identity.",
+      "prompt_reasoning": "True. The prompt explicitly asks for Amelia's journey through pregnancy and related life changes, which naturally involves progression over time rather than a fixed moment. That makes a heavily time-jumping structure a plausible consequence of covering the required stages of pregnancy, family reaction, and publishing-world fallout."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small set of recurring places in New York: Amelia’s Brooklyn apartment, cafés/restaurants and other city spaces, fertility clinic/doctor’s office, and her mother’s home in New Jersey. These are distinct locales but not many enough to count as broad regional or international movement.",
+      "prompt_driven": true,
+      "prompt_basis": "following Amelia, a young writer in New York\n\nnavigating the surprised reactions of her traditional family and high-achieving friends, and the publishing world",
+      "prompt_reasoning": "True. The prompt directly anchors the story in New York and specifies key setting elements: Amelia as a young writer in New York, her traditional family, and the publishing world. This supports a small set of recurring locales such as her apartment, city venues, and family spaces."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often conveys emotion through bodily feeling and metaphorical physical states, such as nausea, exhaustion, tightness behind the eyes, vertigo, weather moving over water, and other somatic descriptions, rather than simply labeling feelings directly.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for Amelia's shifting self-perception and emotional arc, but it does not specifically dictate that emotions be expressed through bodily sensations and metaphors rather than explicit labels. That mode of emotional expression is a stylistic choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is centered on one main arc: Amelia’s struggle to write her book and her decision to have and raise a child with Seth. There are a few secondary threads—family reactions, publishing pressure, and the legal/coparenting logistics—but they support the central plot rather than developing into separate major subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt includes several required elements besides the main arc—family reactions, friends, publishing world, pregnancy, and the unconventional baby arrangement—but it does not explicitly require additional subplot density. Whether these become minor subplots or are folded into the main plot is up to the writer."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Amelia sympathetically but not as purely heroic; her motives are mixed, including escape, fear, ambition, and genuine desire. The ending is affirmative about her growth, yet it also emphasizes compromise, uncertainty, and the unresolved messiness of her choices, making the stance morally mixed rather than fully heroic or critical.",
+      "prompt_driven": true,
+      "prompt_basis": "overwhelmed by the pressure to finish her long-overdue essay collection, decides to have a baby with her gay friend Seth as an unconventional escape\n\nExplore Amelia's journey through pregnancy\n\ngrappling with the reality of her decision and what it truly means to 'have it all' outside the expected path",
+      "prompt_reasoning": "True. The prompt explicitly frames Amelia's decision as unconventional, pressured, and tied to escape, while also asking to explore what it means to 'have it all' outside the expected path. That setup naturally encourages an ambivalent or morally mixed treatment of the protagonist rather than a purely heroic or purely critical one."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 2
+    }
+  }
+}

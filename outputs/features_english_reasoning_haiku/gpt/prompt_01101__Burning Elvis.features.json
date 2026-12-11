@@ -1,0 +1,67 @@
+{
+  "story_title": "Burning Elvis",
+  "prompt_id": 1101,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 5,
+      "reasoning": "The story is saturated with named external references: Garbo, Joan Crawford (including the wire-hanger anecdote), Montgomery Clift, Jean Harlow, Barbara Stanwyck, Dietrich, Bette Davis, Peter Lorre, Joan Bennett, Elvis and Graceland, Queen Christina, Billie Holiday, Edith Piaf, and brands such as Evening in Paris and Oldsmobile. Film trivia, saints, medieval straw-king rites, and Lindy's index-card 'facts' drive both the characterization and the plot. The allusive network is not decorative; it shapes the whole passage, so the densest value applies."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales (the suburban street and both houses, the derelict nurseries, the school, the library, the church lot, the town festival grounds, the Devlins' house on Maple Drive, a motel forty miles away), but all are within one town and its surrounding region. Ohio and Arizona appear only as backstory or remote mentions, and Culver City only as a trivia reference, so the story does not meaningfully inhabit multiple regions. That rules out the single-location and two-to-four options, which undercount the spaces, and the multi-regional option, which overstates the geography."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial throughout, especially in the scenes with Lindy (the cat exchange, the movie night, the nurseries, the cherry conversation), and it is never rare. Long reflective and descriptive passages, particularly the opening, the account of the fire's aftermath, and the closing meditation, keep narration dominant in places. Taken as a whole, the text sits between the two poles rather than leaning strongly toward either, so 'balanced mix' fits better than 'frequent with some narrative linking' or 'rare but present.'"
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator reflects on memory, guilt, and the Lindy story, but never speaks to a 'you' who is the reader or an audience as such. Phrases like 'I should say here' and 'I do not know now' are self-reflexive rather than addressed to readers. The generic 'you' appears only in idiomatic or hypothetical speech (e.g., Lindy's 'If you told me to walk into fire...', 'If you insist on making it vulgar'), which is dialogue or general observation, not direct address to the reader. The story's self-awareness is reflective, not performative toward an audience."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on the narrator's relationship with Lindy. Its secondary threads (Lindy's father leaving, the narrator's parents' tensions, the Devlin fire and its aftermath, the neighborhood's changed mood) are substantive but subordinate, and they feed the main arc rather than forming a separate, interwoven ensemble of arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Lindy is the story's central figure, and the narration neither condemns nor glorifies her. It admires her intelligence, tenderness, and aesthetic intensity while stating plainly that she burned a family's home and killed a woman. The narrator's own retrospective self-doubt, and the refusal to let explanation become excuse, keep the moral evaluation unresolved rather than settled as tragic flaw, heroism, or pure antiheroism."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is told mostly in chronological order, from the summer Lindy arrives through the autumn, winter, and spring to the June visit and the Devlin fire. Disruption comes mainly through frequent prolepsis that foreshadows later events ('Years later the sentence would return to me,' 'Even now I mistrust this memory') and through the sharp cut forward to the adult narrator's present-day reflections. These jumps are heavily signposted and do not scramble the sequence of events, so the disruption is moderate rather than severe."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are most often rendered through bodily sensation and figurative language rather than labels or bare action. Examples include feeling 'flush all the way to the ears,' desire that 'enters thought the way weather enters the body,' the 'atmospheric pressure' and 'sinking of oxygen' when Lindy ignores him, and shame as 'an excellent solvent for dialogue.' Explicit labels appear occasionally ('I fell in love,' 'I do not know whether to accuse or forgive'), and Lindy's behavior is often described with physical cues, but the dominant mode is embodied metaphor. Emotions are not consistently suppressed or ambiguous, since the narrator often voices them directly through sensation."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

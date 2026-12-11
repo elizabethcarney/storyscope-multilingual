@@ -1,0 +1,67 @@
+{
+  "story_title": "ಚಾಕು",
+  "prompt_id": 1106,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly the entire story unfolds inside Harriet's house: the kitchen, hallway, dining room, bedrooms, and living room. The only other places are the street outside, glimpsed through the window, and a police call made from the house. Nothing suggests travel between distinct locales or regions, so the story inhabits one primary location."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is told in close third person through Harriet's consciousness. Its italicized interior thoughts are addressed to herself (\"ನೇರ ಕೂಗಬಾರದು\", \"ನಡುಗಬಾರದು\"), not to the reader. The closing italic coda describes the house and its walls in third person and does not speak to a reader or audience. Nothing in the text addresses the reader as such. The format rule asks for \"yes\" or \"no\", but this feature's allowed values are \"no direct address\" and \"yes, direct address present\", so I used the listed value."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single line: the home invasion, Harriet's attempts to protect her daughter Bonnie, the robbery, and the aftermath. No secondary arc or ensemble thread runs alongside it. Side material such as the mother's silver and the police report serves the main line rather than forming separate subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Harriet is the narrative's moral center. Her composure, deception, and willingness to sacrifice possessions to protect Bonnie are presented as sound choices. The text explicitly rejects self-blame ('ನ್ಯಾಯೀಕರಣ ಅಲ್ಲ. ಸತ್ಯ.'), and it ends on her steadiness and everyday strength. Her fear and grief are acknowledged, but no tragic flaw or moral failing is critiqued, so the stance is affirmative rather than ambivalent or critical."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in chronological order, from the Tuesday evening knock through the intrusion, the search, the theft, the police call, and the next morning. Disruptions are minor and local: brief recollections such as the fish dinner 'yesterday' and the mother's bangles, a few lines of interior flashback, and a short closing coda. None of these reorders the main sequence or sharply disorients the reader, so the score sits at the low-to-moderate end of the scale."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted speech recurs throughout the story, in the intruder exchanges, the Bonie exchanges, the police-related scenes and the morning dosa conversation. Much of the text, however, is narration and italicized interior monologue rather than spoken lines. Dialogue is more than rare but less than dominant, so a balanced mix fits better than frequent dialogue with narrative linking (4) or rare dialogue (2)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly rendered through bodily sensation and figurative language rather than labels or bare action. Examples include the throat tightening ('ಗಂಟಲು ಕಟ್ಟಿತು'), a stone sitting in the throat ('ಗಂಟಲಲ್ಲಿ ಕಲ್ಲು ಕೂತ ಹಾಗಾಯಿತು'), the heart skipping a beat, trembling in the bones and body, the thaw-ice metaphor for fear covered by a thin layer of calm, and the 'burning firewood' metaphor for her mind. Explicit labels such as 'ಭಯ' and 'ದುಃಖ' appear occasionally, and suppression is a recurring theme, but the dominant channel is embodied sensation and metaphor rather than labels, pure behavior, or consistent ambiguity."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has a few explicit external references: the National Geographic brand (the camera was 'for a National Geographic assignment'), the Himalayas as a simile for steadfastness ('ಹಿಮಾಲಯ ಪರ್ವತದ ಗಟ್ಟಿತನ'), and the hare-and-tortoise fable that Harriet tells Bonnie. That makes roughly three allusions. They are not dominant, though. Most of the texture comes from interiority, domestic detail, and psychological tension, so the density is more than 'one or two minor' but well short of 'frequent allusions that shape the passage'."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

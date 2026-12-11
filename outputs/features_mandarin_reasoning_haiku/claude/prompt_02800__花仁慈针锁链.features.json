@@ -1,0 +1,67 @@
+{
+  "story_title": "花，仁慈，针，锁链",
+  "prompt_id": 2800,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "5_multiworld_or_multiverse",
+      "reasoning": "The story moves across many distinct worlds: the Black Wheel Station, which sits at the intersection of all world-lines; the first world 'Yingu Thirteen' with its underground city; the seventh world, a water world of floating islands; the fifteenth world, a snowy town; and the liminal 'interval' between worlds. The narrative explicitly frames its action as crossing worlds, with the numbered worlds and the Ω convergence making the multiverse structure central, so this fits better than a multi-regional or single-region reading."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never addresses the reader with 'you' or an explicit audience. The second-person forms that do appear are spoken dialogue between characters (Xilong and Moisha's '你是谁？' and 'You feel the sea speaks at night?'), or Xilong's one-sided address to the flower, which is an object within the story rather than the reader. The narration keeps a closed, interior frame throughout. Because the schema's binary rule requires 'yes' or 'no', 'no' is the correct mapping for 'no direct address'."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears only in a few brief exchanges: Heron's farewell to the flower, the short Q&A with Moxie on the bridge ('你是谁？' / '一个旅行者'), and the tavern conversation with Pokut. Most of the text is narration and interior reflection, so dialogue is rare. It is not absent, though, since three scenes contain actual spoken exchanges, which rules out the 'almost no dialogue' option. It also does not reach the balanced or dialogue-driven levels."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story almost entirely builds its own invented vocabulary (黑轮站, 守花者, 间隙, 阿里汗之花) and does not explicitly reference external texts, myths, history, brands, or artifacts. The main possible allusions are the Greek letter Ω, which carries eschatological resonance (as in 'Alpha and Omega') but is used as a fictional term, and the generic 背诗 (reciting poems), which names no specific work. This is one or two minor allusions, not a dense allusive texture, so the scale value is 2 rather than 1 or 3."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is largely episodic, with each world's target forming a self-contained vignette. Two secondary threads recur: the Ali Khan bloodline (the surname linking each target and the flower's origin) and Xilong's questions about her mortality and whether the flower's purpose could change. Both are minor and never become substantive interwoven arcs with their own resolutions, so 'one_or_two_minor_subplots' fits better than 'no_significant_subplots' or 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither glorifies nor condemns Xilong. She carries out killings of ordinary people on the flower's behalf, yet the text frames this with deep grief, a rule to kill quickly and painlessly, and a compulsion to remember each victim. She questions her own endurance and the inevitability of her task without reaching a verdict. The stance is sympathetic yet unresolved, which points to moral ambivalence rather than heroic affirmation, a tragic flaw, or an antiheroic subversion."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological. Its sections move through successive worlds in sequence (Ⅱ Yingu Thirteen, Ⅳ the water world, Ⅵ the snowbound world), and each episode advances in order. The disruptions are mild: a brief flashback to Hilong's first death in Ⅲ, a few forward glances toward Ω and 'the end' in Ⅳ and Ⅴ, and a frame structure that opens and closes at the flower. These are light, non-disorienting jumps rather than sharp, repeated dislocations, so the score is 2 rather than higher."
+    },
+    "AGENT_EMO_009": {
+      "value": "consistently_ambiguous_or_suppressed",
+      "reasoning": "Heron's emotions are rarely named outright. Her grief is repeatedly muted or withheld: she feels 'a void' rather than pain, her sorrow is 'diluted to near transparency,' and it is 'more still than sadness' with 'no tears, no trembling.' Her questions about whether the eternal task is worth it are left unresolved. Embodied sensations (a tightened throat, a chill wind) and metaphors (rivers and stones, the sea that 'speaks') appear, but they mostly signal suppression rather than open emotional expression, and behavioral cues like touching the glass are sparse. Suppression and ambiguity therefore dominate the emotional register."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

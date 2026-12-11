@@ -1,0 +1,67 @@
+{
+  "story_title": "我们这一生的日子",
+  "prompt_id": 1818,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is confined almost entirely to one house at the end of a deserted road, moving among its kitchen, living room, bedroom, stairwell, storage room, and attic. Outside places (the street, the Movement's absent headquarters, the photographed supermarket and streets, the flashed memory of an office) appear only as brief, non-inhabited glimpses. The house is the meaningful locale, so the single-location option fits better than a multi-locale category."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is a first-person account that never turns to the reader as an audience. All second-person 你 appears in dialogue aimed at the narrator (Lois's commands, the voice on the phone). Lois's 你们 ('you people') is a generalized remark about humanity within the story, not an address to the reader. No text breaks frame to speak to a reader or audience as such."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears in short exchanges throughout, but long descriptive and interpretive passages dominate. Lines like Loyce's instructions, the phone call, and the storeroom confrontation are brief and sparse against paragraphs of narration, exposition, and interior reflection. The text is narration-heavy rather than balanced or dialogue-driven, so 'rare but present' fits better than 'balanced' (3) or 'frequent' (4), though the dialogue is not truly rare."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story contains no clear, named allusions to external texts, myths, historical events, brands, or specific cultural artifacts. Its comparisons are generic or invented: 'a figure like an ancient mural' is a loose simile rather than a reference to a specific work, and 'Movement' (运动), the 'experiment report,' and the 'observation' notebooks are fictional constructs. The texture relies on its own invented world rather than external reference points."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows one continuous line: the narrator's captivity under Lois, the escalating abuse, the storage-room discovery, and the final confrontation and phone call. The secondary elements (the movement's visitors, the prior subject marked 'failed', the observation notebooks, the phone calls) are facets of the same central mystery rather than independent arcs with their own development and resolution."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is largely a victim of coercion, abuse, and identity erasure, which invites sympathy. He also kills Lois, possibly in self-defense, and the text hints that he may himself be an observed or 'integrated' subject, or even a former observer who signed the attendance record. The narrative neither wholly vindicates nor condemns him, and his guilt, innocence, and identity remain unresolved, which points to a morally mixed evaluation rather than heroic, tragic-flaw, or antiheroic framing."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological, moving forward through summarized stretches ('后来', '从那以后') and a clear escalation. Disruption is moderate rather than pervasive. The main jumps come from the retrospective frame, the revelation of earlier 'observation periods' in the storage room, and the fragmented, non-linear memory rendering of the killing and its aftermath. The closing section also loops back to the opening sounds and images. These sharp breaks are concentrated in the climax and ending rather than spread across the whole narrative, so a middle value fits better than either a mostly linear (1–2) or heavily fractured (4–5) reading."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotional states are mostly rendered through bodily sensations and figurative comparisons rather than named feelings. Fear appears as cold skin ('我浑身冰凉'), a burning throat, a racing or hollow body, and 'the ticking sounds like a nail driven into my teeth.' Emotional texture comes through metaphors such as 'like a living thing buried in snow' and 'like a paper soaked in water, ink bleeding.' Explicit labels like '害怕' and '吓得' appear only occasionally, so they are not the dominant mode. Behavioral cues are also prominent, but they usually come paired with sensory or metaphorical description, which makes embodied_sensations_and_metaphors the best fit."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

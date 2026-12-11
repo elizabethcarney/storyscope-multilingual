@@ -1,0 +1,67 @@
+{
+  "story_title": "Burning Elvis",
+  "prompt_id": 1101,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in concentrated scenes, mainly the Lindy conversations on the steps, at the record player, and on the Sunoco curb. Long stretches of Parts Four and Five, the Coda, and many descriptive passages contain no quoted speech. Narration and reflection clearly dominate, so dialogue is present but not balanced with narration and does not frame the story."
+    },
+    "STY_ALL_017": {
+      "value": 5,
+      "reasoning": "The story's central structure depends on external references. Lindy's 'education' is built on real figures (Lupe Velez, Peg Entwistle, Frances Farmer, Gia Carangi, Bobby Driscoll, Marilyn Monroe), and the Hollywood sign's history drives a key scene. The Elvis effigy and 'Vegas Elvis' carry the emotional logic of the plot. Further allusions appear throughout: Fitzgerald, Plath, James Agee, Peter Pan, Catholic purification rites, Lupe Velez's myth, and brands such as UNITED VAN LINES, Sunoco, and Gatorade. The allusions are not incidental decoration but the material the characters think with, which fits the top of the scale rather than the 'several but not dominant' level."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The narrative meaningfully inhabits many sub-sites within a single suburb, Meadowbrook: the two adjacent backyards, the kitchen and bedroom windows, the Sunoco station, the strip mall on Route 9, the derelict nurseries at the end of Birch Street, and the hospital two towns over. Ohio, Columbus, and the Hollywood and Greenwich Village locations appear mostly as remote backstory or told stories rather than inhabited places. Because the story stays within one regional area while moving among many distinct locales, 'many within one region' fits better than 'two to four locales' or 'multi-regional.'"
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks to an implied audience through phrases like \"I want to be clear\" and \"I want that on record,\" and comments on the story's own genre (\"in the kind of story this seems to be\"). However, the narration never uses second-person address or otherwise names a reader as such. These are self-directed assertions and self-reference rather than direct address, so \"no direct address\" fits better than \"direct address present.\" The value list here differs from the \"yes\"/\"no\" rule for binary features, so I used the listed value."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Lindy's arc: her arrival, her ritual, and her suicide attempt. Secondary threads exist, including the narrator's unreciprocated feelings, his parents' domestic life, the Hollywood vignettes, and Lindy's later life in Columbus. These are real but mostly serve the central arc rather than running as independent, substantive subplots. The story does not interweave multiple ensemble arcs, so 'multiple_interwoven_subplots' is too strong, and 'no_significant_subplots' understates the narrator's emotional thread."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator reveres Lindy, calling her 'more alive than anyone I had known' and presenting the burning as beautiful and serious. The story does not condemn her or frame her as a critical tragic flaw. It also refuses a clean verdict: the ritual failed, her suicide attempt is left unexplained, the note is never revealed, and the narrator doubts whether her 'okay' signaled completion or farewell. Admiration and unresolved moral unease coexist, so the stance is mixed rather than heroic or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot (Parts One through Three) moves in a largely linear sequence, from the arrival in June through the August burning. The story does, however, use a retrospective frame: an older narrator writes from years later, with prolepses such as 'I was wrong about that... But I didn't know it yet' and the foreshadowed suicide attempt in Part Four. Part Five adds a sharper analepsis, the photograph taken on August 9th and revealed only after the tragedy, along with the later drive to Meadowbrook and the Coda's present-tense reflection. These jumps are signposted and moderate rather than fragmented, so the disruption is noticeable but not extreme, which places it at the middle of the scale."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mostly through bodily sensation and figurative language rather than labels. The narrator's feelings show up as physical sensations, such as the orange juice going warm, 'something shift in my chest,' a 'held breath,' and a 'tectonic' feeling. Lindy's inner states are rendered through physical signs like wet gray eyes, a stiff posture, and a face that 'softened and ran.' The dominant imagery of burning, light, and fire carries much of the emotional meaning. Explicit labels such as 'I felt' appear but are sparse, and pure behavioral description is secondary to the metaphorical and sensory layer. Lindy's emotional center is partly sealed, but the story still expresses it through sensory and figurative cues rather than through consistent ambiguity alone."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "死者旁的守望者",
+  "prompt_id": 1104,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in only a handful of exchanges: Harlow's wager terms, Jarrett's brief shouts at the door and the room, the dead man's whispered lines, and the knocking-and-whispering climax. Most of the text is interior monologue, sensory description, and action narration. Dialogue is present and dramatically important, but it is clearly sparse relative to narration, so it is not balanced (3) or frequent (4/5), and it is not absent (1)."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has only a few explicit external references: real San Francisco locales (North Beach, Oakland docks, the cable car, Victorian houses), a brief Alaska drilling-rig mention, and a passing nod to a medical school and church incense. These are setting details rather than allusions to external texts, myths, or history that shape the passage. The story is largely self-contained, so 'one or two minor allusions' fits better than 'several allusions but not dominant'."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and close to Jared's perspective, and it never turns to a 'you' who is the reader. The second-person uses ('你要和它同处一室', '你可以点火') appear only in Harlow's dialogue and the rules, addressed to Jared inside the story. Jared's outbursts ('如果你们在整我') are aimed at unseen characters, not the audience. No character or narrator breaks the fiction to address the reader as such, so the value is 'no' rather than 'yes'."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "Most of the story takes place in one house on a San Francisco hillside street, but it also opens in a North Beach underground card room, which is a meaningful scene that sets up the wager. The house's window reveals a dark sea and the dead's otherworld at the climax, a distinct space the protagonist briefly 'inhabits.' Past locales (Oakland docks, Nevada, Alaska) are only recalled, not inhabited. That makes two to four meaningful locales, not a single primary location."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single line: Jared's wager, the night in the house, and his entrapment. Hallow's earlier 'previous guardians' and the bar-room setting are backdrop, not secondary arcs with their own development. No parallel storyline interweaves with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "Jared's overconfidence and pride drive the plot. He dismisses his own fear, signs the contract out of wounded pride at Hallow's contempt, and ignores the warning to stay put. The narrative stays critical of this flaw, and his self-assurance leads directly to his doom. It does not present him as heroic, and he is not an antihero whose values the story subverts. The ending, in which he becomes the next hollow guardian, confirms that his hubris is punished."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological within its central night. The main disruptions are a brief retrospective step back to the card game three hours earlier, a few flash-forward hints, and a sharp final jump to the next morning that reframes the events as a completed handover. Those breaks are noticeable but infrequent, so the score is moderate rather than high."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensation and figurative language rather than labels or action alone. Jared's fear shows up as cold spreading up his spine, teeth chattering, a stomach that tightens, a pressure in the ears, and blood that seems to freeze. Metaphors carry the emotional texture, such as fear as 'fine sand' filling the body and dread as a 'blade' or a 'tide.' Explicit labels like '恐惧' and '绝望' appear occasionally, and behavior such as running, shouting, and recoiling is frequent, but the dominant channel is embodied sensation and metaphor. The emotions are not consistently suppressed or ambiguous, since they are rendered vividly and repeatedly."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

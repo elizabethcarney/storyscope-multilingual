@@ -1,0 +1,96 @@
+{
+  "story_title": "The Tennis Lover",
+  "prompt_id": 1058,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial quoted dialogue between Mara and Adrian, but it is also heavily interwoven with narration, description, and interior reflection. Neither mode clearly dominates; they appear in a fairly balanced mix.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly asks for \"verbal spars in hotel rooms after matches\" and a relationship built on teasing and challenge, so a substantial amount of dialogue is directly required. However, the prompt does not specify the exact dialogue-to-narration balance, so the assigned middle value is only partly prompt-driven."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a few distinct places: the Linz tournament setting (courts/arena), the tournament hotel room and corridor/elevator spaces, and brief backstory references to Rabat and Cluj. These are more than one locale but not many across multiple regions in the present action.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires the story to center on a tennis player and her partner after matches, which strongly suggests courts, tournament spaces, and hotel rooms, but it does not specify a limited number of locales or any particular venues like Linz, Rabat, or Cluj. The specific locale count is a story choice beyond the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never directly speaks to the reader or audience with second-person address or explicit audience invocation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or any fourth-wall breaking. The story is therefore not using a feature that the prompt explicitly supplies."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main arc is Mara’s tournament match and her evolving relationship with Adrian, with only one clear secondary line: the conflict over coach Alexei and whether she should alter her training/tournament schedule. There are not multiple substantial subplot strands or an ensemble of interwoven arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly centers one main arc: the player navigating her relationship with her older partner while pursuing success on court, with Alexei becoming a point of contention. That makes a small number of secondary strands likely, but the exact presence of one or two minor subplots is not explicitly required beyond the coach conflict."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not cast Mara as purely heroic or flawed; it presents her as talented, anxious, and conflicted, and ends with her gaining self-awareness rather than moral judgment. The story is also morally mixed in its treatment of Adrian and Alexei, acknowledging both support and manipulation, so the overall stance remains nuanced and ambivalent.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a nuanced relationship with \"fondness\" and challenge, and a story about a player striving to prove her worth, which encourages a mixed, non-judgmental stance. Still, the exact ambivalent moral treatment of the protagonist is an interpretive choice rather than something directly specified."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains almost no explicit allusions to external texts, myths, history, brands, or cultural artifacts. References are mostly internal to the tennis world and the fictional setting (e.g., tournaments, rankings, hotel life), not allusive in a broader cultural sense.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for any external literary, historical, mythic, or brand allusions. A low-allusion style is therefore not directly prompted; it is simply a natural way to write this tennis-centered story."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear and scene-bound, following one evening after Mara’s quarterfinal win with a few brief background references to earlier events. It uses occasional retrospective explanation, but there are no frequent or sharply disruptive time jumps, so the temporal disruption is mild rather than moderate or high.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requests a short story about a tennis player and her relationship dynamics, but it does not require a particular chronology or temporal structure. A mostly linear sequence after a match is a narrative choice, not a direct consequence of the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion through bodily reactions and figurative language—e.g., Mara’s flushed face, buzzing legs, tightening chest, and the 'vibration' after a match—more often than through direct emotion labels or purely behavioral cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires emotional tension, teasing, and a struggle to prove worth, which makes embodied emotional expression plausible, but it does not specifically require that emotions be conveyed through bodily sensations and metaphors rather than labels or dialogue. That stylistic choice comes from the writing, not the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 0,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

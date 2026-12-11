@@ -1,0 +1,67 @@
+{
+  "story_title": "ಯಾಂತ್ರಿಕ ಮೊಲದ ಗುಪ್ತ ಸ್ವಭಾವ",
+  "prompt_id": 2183,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in several scenes (the phone call in Part 2, the shelter confrontation in Part 4, the exchange with Little Pig in Parts 8 to 11, and the call with Linda in Part 13), but these are short and scattered. Most of the text is interior monologue, reflection, and descriptive narration, so dialogue is clearly present but far from balanced with narration."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct physical locales: the dog track outside Santa Cruz (in memory), Little Pig's farm and shed on the Salinas road, Bud's home, an animal shelter, a village farm, and the highway between them. Most of these sit in one regional area, the California central coast. Denver is mentioned as the daughter's location but is not inhabited, so the story does not become multi-regional. Because the locales are numerous rather than just two to four, 'many within one region' fits better than 'two to four locales.'"
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Buddy's debt to Little Pig and the puppies' fate. Secondary threads include Linda's danger and the shelter volunteer's warning, the childhood race-track memory, and Mohlak's own situation. These are substantive but secondary, and none is a fully developed interwoven ensemble arc, so 'one or two minor subplots' fits better than 'multiple interwoven subplots'."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Buddy is complicit: he has repeatedly supplied puppies to be fed to Mohlak and only partly reverses course. He spares the puppies and refuses the poisoning, but the motives are left murky, the debt is unresolved, and he is still bound to Little Pig. He also ends by promising to bring two more puppies to Linda. The narrative neither glorifies him as a hero nor condemns him as a villain; it holds his sympathetic impulses and his culpability together."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrative body never addresses the reader. Its second-person 'ನೀನು' is Buddy's interior dialogue with himself, and the girl's 'ನೀನು' is spoken to Buddy within the fiction. The closing authorial note, however, speaks directly to readers in the imperative ('ಪ್ರಾಣಿ ಕ್ರೌರ್ಯ ಕಂಡರೆ ಸ್ಥಳೀಯ ಅಧಿಕಾರಿಗಳಿಗೆ ತಿಳಿಸಿ', 'report it to local officials'). That is a direct address to the audience as such, so the text as presented includes it. The value is 'yes' rather than 'no direct address' on that basis. Note that the binary format rule calls for 'yes'/'no' while the listed values name 'no direct address', so the choice between them is a judgment call."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story opens with a 7-year-old memory, then jumps 36 years forward to the present, and later moves back to a flashback about the debt two years earlier. Recurring returns to the childhood memory of the tin rabbit interrupt the present-day sequence. Still, the core action (Wednesday shelter, Saturday puppies, evening at the shed, night reflection) runs in mostly linear order. These disruptions are noticeable but moderate, not constant or sharply fragmenting, so 3 fits better than 2 or 4."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story repeatedly relies on named external references that shape its meaning. The title and the nickname-as-symbol device draw on the Moloch myth, which the narrator explicitly glosses as a child-sacrificing deity. The mechanical rabbit and greyhound track are a cultural artifact that anchors the protagonist's memory and recurs as a motif. Brand names (Marlboro Red, Ambien-style product detail, the Marlboro smoke image) and real places (Santa Cruz, Salinas River, Denver, Martin County) add a documentary layer. These are frequent and structurally important, but the passage is not built almost entirely on external texts, so it falls short of the very dense level 5."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily sensation and figurative language rather than labels. Buddy's stomach turns ('ಹೊಟ್ಟೆ ತಿರುಗಿತು'), his gut is wrung like a cloth ('ಕರಳು ಹಿಂಡಿದಂತೆ'), the debt hangs on his neck like a stone, and the cold steering wheel against his forehead 'felt good.' Explicit labels appear only sparingly (e.g., 'ಸಂತೋಷ', 'ಭಯ'). Suppression appears too ('ಕಣ್ಣೀರು ಅನುಭವಿಸಲಿಲ್ಲ', 'ಅಳಲಿಲ್ಲ'), but the story mainly signals feeling through the body and metaphor rather than through consistent ambiguity or action alone."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

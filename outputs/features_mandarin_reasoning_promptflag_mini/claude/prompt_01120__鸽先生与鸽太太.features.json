@@ -1,0 +1,96 @@
+{
+  "story_title": "鸽先生与鸽太太",
+  "prompt_id": 1120,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully moves among a small set of physical places: Reginald's kitchen/house in England, the path and route to Anne's house, Anne's house and garden in the Oxford outskirts, and a brief hotel room in India/while in transit. These are more than one but not many enough to count as numerous locales or multiple regions beyond England and the upcoming India destination.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story about Reginald's last day in England and his proposal to Anne, which strongly suggests at least England and Anne's setting, but it does not specify how many distinct locales the story must inhabit. The exact count of two to four locales is a writerly choice rather than something directly mandated."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and never speaks directly to the reader or audience with a 'you' addressed as the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story but does not ask for direct address to the reader or any metafictional narration. The absence of fourth-wall breaking is therefore not a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial narration and descriptive interior reflection, but also many extended dialogue exchanges between Reginald and Anne. Neither dominates completely, so the text is best described as a balanced mix.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify dialogue proportion. It requires certain scenes and emotional material, which could be handled with more or less dialogue. A balanced mix is therefore an authorial choice, not directly imposed by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains almost no explicit references to external texts, myths, historical events, brands, or named cultural artifacts beyond ordinary place-names like India, Oxford, and the general cultural signifier of Earl Grey tea. Its allusive effect is largely internal and literary rather than externally referential.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for any external allusions, myths, historical references, or named cultural artifacts. The low allusion density is not directly prompted; it reflects the story's stylistic choices."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story often names emotions directly—e.g., 'love,' 'tiredness,' 'sadness,' 'joy,' 'fear,' and 'hesitation'—while also describing them clearly in narrative commentary, so emotions are most commonly conveyed through explicit labels rather than only through action or metaphors.",
+      "prompt_driven": true,
+      "prompt_basis": "探讨他内心的煎熬，以及尽管他明知自己并不适合她，却依然怀着无望的忠诚",
+      "prompt_reasoning": "The prompt explicitly asks the story to '探讨他内心的煎熬' and portray '安妮那莫名其妙的笑声' and Reginald's '无望的忠诚', which invites clear emotional articulation. The story's use of explicit emotion labels is therefore strongly driven by the prompt's requirement to foreground inner suffering and emotional conflict."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single emotional arc centered on Reginald’s confession and departure. The only secondary thread is the symbolic pigeon motif, which supports the main plot rather than functioning as a substantial independent subplot.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on one main arc: Reginald's final day, his desperate failed proposal, and the symbolic role of the pigeons. It does mention those pigeons, but not as a separate substantive subplot. The presence of one or two minor secondary threads is mostly an outcome of how the writer elaborated the required elements."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Reginald sympathetically but not triumphantly: he is emotionally blocked, leaves because he cannot remain unchanged, and the ending is reflective rather than fully celebratory. The story closes with a nuanced, uncertain moral stance about departure as an honest choice, not a clear heroic victory or tragic condemnation.",
+      "prompt_driven": true,
+      "prompt_basis": "向安妮提出一场绝望而注定失败的求婚。探讨他内心的煎熬，以及尽管他明知自己并不适合她，却依然怀着无望的忠诚",
+      "prompt_reasoning": "The prompt explicitly makes Reginald a tragic figure by describing the proposal as '绝望而注定失败' and emphasizing that he knows he is not suited to Anne yet remains loyal. That naturally leads to an ambivalent or morally mixed evaluation of him, sympathetic but not triumphant."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it makes several noticeable time shifts: it moves from the morning of departure to the earlier three-year relationship background, then to the afternoon encounter, then to that night in the hotel, with an additional remembered flashback to three years earlier. These jumps are clear and disruptive enough to structure the story, though not so frequent or fragmented as to make chronology highly complex.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly frames the story around '他在英格兰的最后一天', which requires a day-spanning chronology and likely some movement through the day's stages. However, the specific pattern of flashbacks and time jumps is not dictated; the value reflects the writer's structuring choices beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

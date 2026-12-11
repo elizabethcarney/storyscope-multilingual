@@ -1,0 +1,96 @@
+{
+  "story_title": "Good for the Soul",
+  "prompt_id": 3142,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person throughout and does not directly address the reader or audience with a 'you' or similar apostrophe.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the story should be a short story about Father Ledet navigating moral dilemmas, but it does not require any direct address to the reader or audience. Third-person narration is a writerly choice rather than something explicitly supplied by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted speech throughout, especially in the key scenes with the phone call, confession, confrontation, and ending, but it is still primarily driven by narration and description rather than dialogue alone.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story and outlines several dramatic scenes, but it does not specify a high dialogue-to-narration ratio. Whether the story is dialogue-heavy or mostly narrated is left to the writer."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains almost no explicit external allusions beyond generic religious references (e.g., catechism, Prodigal Son) that are integral to the setting rather than pointed references to outside texts, myths, brands, or historical artifacts. These do not amount to a dense allusive texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mentions Louisiana Catholic elements and specific characters, but it does not ask for external allusions, cultural references, or intertextual texture. Any amount of allusion is an added stylistic choice."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of recurring places: the rectory/church complex, the town of St. Odilon, the road/River Road and ditch, and the Arceneaux house. These are multiple locales but still within one local region, not many regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "a brandy-loving priest in a small Louisiana town, as he navigates a series of escalating moral dilemmas. After a drunk-driving accident on his way to administer last rites to Clyde Arceneaux, Father Ledet finds himself entangled in a secret about a stolen car, revealed in confession. Explore how he is pressured into a \"good deed\" that ultimately leads to public humiliation and confronts his understanding of faith, duty, and true absolution, especially when Patrolman Vic Garafola is involved.",
+      "prompt_reasoning": "The prompt explicitly supplies a small Louisiana town, the accident on the way to Clyde Arceneaux, the confession, and Patrolman Vic Garafola's involvement, which naturally confines the story to a few local places. A limited set of locales is therefore strongly prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The main arc about Father Ledet’s accident and moral compromise is interwoven with several secondary arcs: T-Boy Melancon’s stolen-car confession, Doreen LeBlanc’s coerced employment and social humiliation, Vic Garafola’s abuse of leverage, Clyde Arceneaux’s deathbed scene, and the bishop’s disciplinary response. These arcs all affect one another rather than remaining minor or isolated.",
+      "prompt_driven": true,
+      "prompt_basis": "After a drunk-driving accident on his way to administer last rites to Clyde Arceneaux, Father Ledet finds himself entangled in a secret about a stolen car, revealed in confession. Explore how he is pressured into a \"good deed\" that ultimately leads to public humiliation and confronts his understanding of faith, duty, and true absolution, especially when Patrolman Vic Garafola is involved.",
+      "prompt_reasoning": "The prompt requires several plot elements and complications: the accident, Clyde Arceneaux, the stolen car secret in confession, the pressured good deed, public humiliation, and Vic Garafola's involvement. These demands encourage multiple interwoven secondary arcs rather than a single simple plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Father Ledet as flawed but not wholly condemned. He lies, drinks, and mishandles the situation, yet also performs genuine pastoral care and shows growth, repentance, and increased honesty. The ending is corrective and redemptive without making him a straightforward hero or a purely tragic failure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames Father Ledet as a flawed priest facing moral dilemmas, but it does not dictate the final evaluative stance toward him. The mixed, ambivalent treatment is a narrative choice beyond the prompt's explicit requirements."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly—e.g., Father Ledet feels shame, fear, relief, indignation, and frustration—and also uses explicit emotional descriptors for other characters, making emotions most commonly conveyed through direct labels rather than purely through action or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt calls for moral dilemmas and humiliation, which may invite emotional emphasis, but it does not require emotions to be named explicitly rather than shown through behavior or metaphor. The use of explicit emotion labels is therefore not directly prompt-supplied."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly chronological and scene-based, but it includes several moderate jumps ahead in time (e.g., later that night, next morning, days later, weeks later, one month later, late autumn). These shifts disrupt linear flow at a noticeable but not constant rate, so the temporal jumping is moderate rather than minimal or highly fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a sequence of events, but it does not specify jumps in time or non-linear chronology. Moderate temporal discontinuity is a structuring choice rather than a direct consequence of the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

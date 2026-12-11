@@ -1,0 +1,67 @@
+{
+  "story_title": "多带一个",
+  "prompt_id": 1260,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves among many distinct locales, including Amelia's Brooklyn apartment, Seth's Crown Heights home, downtown Manhattan bars, a West Village restaurant, Brooklyn cafés, fertility and prenatal clinics, a hospital, and the mother's suburban home in Connecticut. These are all in the New York metropolitan region, so the story is not multi-regional or international. Trips abroad (Berlin, Iceland) appear only as hypotheticals, so they do not count as inhabited locales. Because the number of meaningful locales is well beyond four, 'two to four' is too few."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: the Whitney Museum (惠特尼博物馆), Google Calendar as a metaphor, Pinterest for nursery images, Charlotte's Web (《夏洛的网》) read to the baby, and the Brooklyn/Manhattan/Crown Heights/Greenwich Village geography. These are spread across the text and add cultural texture, but they do not shape the passage's structure or meaning. The dominant mode is interior realism and dialogue, so the allusions are noticeable but not dominant. This fits 'several allusions but not dominant' better than 'frequent allusions that shape the passage' or 'very dense'."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial throughout: the opening text-message exchange with Seth, the apartment conversation, the calls with the mother and father, the lunch with the editor Lena, and the birth-room exchanges all rely on direct speech. However, much of the text is long interior and summary narration, such as the pregnancy-stage overviews, the catalogue of friends' reactions, the account of the post-birth weeks, and the closing reflections. Dialogue is neither rare nor dominant, so the balanced option fits better than the frequent-dialogue option."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is told in third-person close narration centered on Amelia. Every instance of second person ('你') is dialogue between characters, such as Seth's or her mother's lines, and none is aimed at the reader. The narration never turns to an audience or acknowledges a reading act. The closing 'writing' motif is about Amelia's own text, not an address to the reader."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several substantive threads alongside the main arc of Amelia's pregnancy and reinvention: the stalled manuscript and her editor Lina's shifting expectations, the mother's and father's responses and their evolving relationship with her, the friendship circle's reactions, and Seth and Marcus's co-parenting partnership, which develops its own logistics and tensions. These threads interweave and affect each other, so the structure is ensemble-like rather than a single line with minor asides."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Amelia's decision is impulsive and partly self-serving, as her mother and her own admissions suggest, yet the narrative treats her with sympathy and does not condemn her. It also gives weight to critics who call her privilege a cushion, and it ends with her growth and self-acknowledged contradictions, not with a heroic affirmation or a tragic downfall. The stance is therefore mixed: she is neither a flawed tragic figure nor an unambiguous heroine."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensation and figurative language. Examples include the rain on the window 'like tears that could not be wiped away,' the email smile 'like a rusted nail,' a stab in her chest, her breath stopping when she feels the fetal kick, her heart being 'lightly bumped,' and her pregnancy as 'a continuous low fever plus mild sea disaster.' The story does use explicit labels at times ('她感到委屈又释然', '这件事让她感到轻松，又失落'), but these are less frequent than the embodied and metaphorical passages. It is not behavior-only, since interiority is central, and it is not ambiguous or suppressed, since feelings are rendered vividly."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological. It moves forward through the decision, the pregnancy, the birth, and the postpartum period, with summary time-skips ('那之后的几周', '第八个月时', '伊莱扎三个月大时') that move the timeline along without disorienting the reader. The only clear disruptions are a brief prolepsis in the opening line ('阿米莉亚是在一个雨夜做出决定的'), a retrospective note about the eventual book's history, and a final return to the one-year birthday and the night of the story's present. These are smooth and framed, so the narrative jumps across time occasionally but without sharp disruption of chronological flow. That fits a low-to-moderate rating rather than a 1 or a higher score."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

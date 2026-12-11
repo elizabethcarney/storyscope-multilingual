@@ -1,0 +1,67 @@
+{
+  "story_title": "ವೈನ್ ಅನ್ನು ತುಂಬಾ ಹೊತ್ತು ತೆರೆದೇ ಬಿಟ್ಟಿದ್ದಾರೆ ಮತ್ತು ನೆನಪು ಸಮತಟ್ಟಾಗಿದೆ",
+  "prompt_id": 2694,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is built almost entirely from invented cosmic entities (Kry-or, Thrill, Anthra, Ell-Zin, Wa-sar) and invented concepts like the 'Stillness Song' and 'Sonority Gathering'. The few external references are light: 'Windemiatrix Σ' borrows the name of a real star (Beta Virginis), 'Labyrinth' faintly echoes the Cretan myth, and 'a children's song with the same lines repeated' is a passing generic comparison. These are one or two minor allusions rather than a texture that relies on external references, so the value is 2 rather than a higher score."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in several scenes (the assembly speeches in Parts 3, 5, 7, and the exchange with Anthra in Part 6), but most of the text is interior reflection, cosmic description, and third-person narration. Dialogue is a minority of the text, so it is present but not balanced with narration or dominant."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story's physical action stays inside one cosmic region, Windemiatrix Σ, but moves through several distinct locales: the universe's edge where Stilleen begins, the Mealstrum Labyrinth and its entrance, the central sonority hall, the labyrinth's empty corridors where she sees her reflection, and the space outside the labyrinth at the end. Cosmic drift and past universes appear only as remembered or referenced places, not inhabited ones, so 'multiverse' is not the right fit. The count of locales exceeds four, which rules out option 2."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single arc: Stilleen's deliberation over her song and her eventual decision. The council voices (Cry-Or, Thrill, Anthra, Ellz-zin, Wa-sar) function as thematic debate and foils for her reasoning, not as independent storylines with their own arcs and resolutions. Anthra's doubt about the unwilling is a question raised within her arc, not a subplot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathizes with Stilleen's exhaustion and grants her the story's wisdom and final gesture. It also questions her: her original plan would end all existence for everyone, and the council and Anthra challenge her right to impose that on others. She revises her stance by releasing the song as an optional invitation rather than a binding end, but the ending stays quiet and open. Because she is neither clearly vindicated as a heroic figure nor condemned for a fatal flaw, the stance is best described as morally mixed."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to the reader as such. Second-person address occurs only inside the fiction: Stilene addresses the assembly members ('ನಿಮ್ಮಲ್ಲಿ ಹಲವರು', 'ನೀವು ಇಲ್ಲಿ ಧ್ವನಿಗಳ ಬಗ್ಗೆ ಮಾತಾಡಿದ್ದೀರಿ'), and Anthra and Thrill speak to her. The italic coda's question 'ಬಿಡಲು ಸಿದ್ಧ ಇದ್ದೀಯಾ?' is an interior, invitational voice within the story's cosmology, not a breach toward the reader. The closing italic paragraph is third-person summary. No metafictional turn breaks the fictional frame to address the reader. Because the value list has no plain 'no' option, 'no direct address' is the closest match."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological within its present-tense scenes, moving through the gathering in sequence (arrival, speeches, recess, performance, departure, epilogue). Disruptions are limited to a few retrospective passages: Stilin's memories of past eons in Part 1, the recollection of discovering the song in Part 4, and brief references to earlier ages. These are mostly embedded as reflection rather than sharp cuts, so the disruption is occasional and mild. A score of 1 would ignore these recollections, and 3 or higher would require frequent or abrupt jumps that the text does not contain."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and metaphors: Stilleen's soul 'folded into four' under the weight of stones on her chest, her body's rays 'bent from exhaustion', a 'bitter' smile, a 'tremor' of inner uncertainty, and the 'weight of responsibility' described as a light weight. Explicit labels such as 'ದಣಿವು' (fatigue) and 'ಭಯಪಡುತ್ತೇನೆ' (I fear) appear but are secondary. Behavioral-only and ambiguous/suppressed options do not fit, since the interiority is rendered vividly and often."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

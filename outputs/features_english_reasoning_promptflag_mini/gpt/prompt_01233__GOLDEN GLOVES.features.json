@@ -1,0 +1,96 @@
+{
+  "story_title": "GOLDEN GLOVES",
+  "prompt_id": 1233,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and does not rely on identifiable external texts, myths, brands, or historical/cultural references. It includes a few place names and general cultural markers, but no sustained allusive network.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires a story about a boxer, his injury, and his pregnant wife, but it does not ask for any specific external allusions, cultural references, brands, myths, or historical references. A low allusion density would be a stylistic choice by the writer, not something supplied by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a few recurring physical places: the apartment/home, the obstetrician’s office and then the hospital labor/delivery room. The boxing gym/armory appears in backstory, but the narrative’s meaningful action is concentrated in two to four locales rather than many or multi-regional settings.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies the core situation and characters, but it does not prescribe how many settings the story must meaningfully inhabit. The move between home, medical office, hospital, or flashback locations is a narrative choice rather than an explicit requirement."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial direct dialogue in extended domestic and labor-room scenes, but it is still predominantly narrated prose with long reflective passages and description, making the balance roughly even rather than dialogue-dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a short story about a specific emotional situation, but it does not specify the amount of dialogue versus narration. A roughly balanced dialogue-narration mix is an authorial decision beyond the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is dominated by one main arc—Annemarie’s pregnancy and childbirth—but it is interwoven with one substantial secondary arc: the narrator’s boxing injury and its long-term psychological impact. There are no additional major subplot threads beyond these two.",
+      "prompt_driven": true,
+      "prompt_basis": "the narrator, once a promising Golden Gloves boxer whose career ended abruptly with a brutal knockout punch from Roland Bush Jr., finds his past trauma resurfacing as his wife Annemarie approaches the final days of her pregnancy",
+      "prompt_reasoning": "True. The prompt explicitly supplies the main plot elements: the narrator's boxing trauma and Annemarie's late pregnancy approaching childbirth. A story centered on those two threads, with at most a minor secondary arc, directly follows from the required content."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The story ultimately treats the protagonist with sympathy and affirmation. Although he is flawed by fear and overcontrol, the narrative frames his growth toward presence, care, and emotional honesty as meaningful and redemptive rather than condemnatory.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt sets up the protagonist's fear, trauma, and vulnerability, but it does not state the story must ultimately affirm or vindicate him. Whether the narrative treats him heroically, tragically, or ambivalently is left to the writer."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration uses first-person reflection and direct speech between characters, but it never addresses the reader or audience as 'you' in a direct apostrophic way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt says nothing about narration addressing the reader; it only requests a certain story premise and themes. Whether there is direct fourth-wall address is not dictated by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion through bodily states, physical imagery, and metaphors—such as Annemarie as a \"weather system,\" the narrator’s \"pressure flash,\" and fear described through dizziness, heat, tension, and bodily reactions—rather than direct emotion labels alone.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the narrator's profound anxiety and sense of vulnerability, stemming from his own physical history of pain and deformity",
+      "prompt_reasoning": "True. The prompt explicitly asks to \"Explore the narrator's profound anxiety and sense of vulnerability, stemming from his own physical history of pain and deformity,\" which strongly points toward emotion being conveyed through bodily sensation and metaphor rather than purely abstract labels."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across major time periods: the present pregnancy and labor, the speaker’s earlier boxing career, the concussion aftermath, and the couple’s meeting two years later. These shifts are frequent and substantial, clearly disrupting linear chronology rather than merely providing occasional brief flashbacks.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies a story premise and asks for a short story of about 5000 words, but it does not require extensive chronological jumps or flashbacks. Time discontinuity is a structural choice made by the writer, not something directly imposed by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "多愁善感却真实",
+  "prompt_id": 1068,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears regularly throughout: Freddie's opening lines, the Penrose exchanges, the maid's remarks, the doorway confrontation, and the long bedroom argument. However, large stretches are interior reflection, landscape description, and summary of Marian's inner life, such as the passages on Cornwall, her loneliness, and the dog's habits. Dialogue is neither rare nor dominant, so the mix is balanced rather than dialogue-heavy (4 or 5) or dialogue-light (2)."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story uses a consistently third-person, close narration centered on Marion. Neither the narrator nor any character addresses the reader or an audience as such. The only second-person speech is dialogue between characters (Freddie, Marion, Mrs Penrose, the maid) and the dog is never addressed as a reader proxy. The binary instruction says to answer yes or no, but the allowed values here are 'no direct address' and 'yes'/'direct address present', so I used the listed value that matches the textual evidence."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "Almost all of the story's action takes place in and around the Cornish village of Rafel: the inn, the town street, the beach, cliffs, the lighthouse path, the inn's back alley and woodshed. These are many distinct sub-locales within one region. London is the marital home and the place she must return to, but it appears only in memory and in Frederick's letters, not as a site she inhabits. That rules out a 'two to four locales' reading, since the Cornish sub-locales are too numerous and the London home is not a meaningfully inhabited locale."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has very few explicit external references. Cornwall is a real place, and the setting carries Edwardian-era details such as telegrams, a bank background, and a 'Sunday' ledger. There are no named brands, myths, or quoted works. The 'old lighthouse' and 'Marion's' suffocating domesticity may faintly echo well-known modernist or Victorian-domestic texts, but nothing is explicit. The passage relies on invented local texture (Lafael, the 'Swallow Inn') rather than external cultural references, so it fits the one-or-two-minor-allusions level better than a more allusive rating."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main arc is Marion's awakening through her bond with the dog and her break with Freddie. Several secondary threads run alongside it: Mrs Penrose's warmth and observations, the maid's remarks about the dog, the aunt's birthday gift, and the letters that frame Freddie's control. These are real but subordinate and do not form a multi-arc ensemble, so 'one or two minor subplots' fits better than 'multiple interwoven subplots' or 'none'."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently sympathizes with Marion and frames her defiance (refusing to strike the dog, ending the marriage's terms, tearing up Freddie's letter, choosing to 'live for herself') as an earned, dignified awakening. Her earlier passivity is shown as a product of constraint rather than a fault she must answer for, and the closing passage presents her courage as a quiet heroism. Freddie is the antagonist, and the text does not present Marion's choices as morally dubious or self-destructive, so the stance is affirmative rather than critical or ambivalent."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told almost entirely in linear chronological order, moving day by day from Mavis's arrival in Rafel through Freddie's visit and departure. Disruptions are infrequent and mild: the opening summarizes fifteen years of marriage as background, the narrator briefly recalls Freddie's habits and past life in passing, and the closing section makes a short flash-forward ('在许多年之后'). These jumps are brief and do not fragment the sequence, so the score sits at the low end of the scale rather than at 1, since there are a few clear departures from strict chronology."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly rendered through bodily sensations and figurative images rather than labels. Examples include 'her chest felt tightened by something' (胸口像被什么勒住), 'her palms were full of sweat and her legs went weak', 'a stone dropped into a well that hadn't rippled in years', and 'like a long-suppressed person finally exhaling'. Explicit labels such as 委屈 or 惶然 appear occasionally, but they are much less frequent than these embodied and metaphorical renderings. Behavioral cues are present but usually paired with bodily or figurative description, and the emotions are not consistently ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "多带一个",
+  "prompt_id": 1260,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales, including Brooklyn apartments, a Vietnamese restaurant, the Brooklyn Bridge, a French restaurant, Flushing's dry cleaner, a New Jersey home, Prospect Park, and a Brooklyn bookstore. All of them sit within the New York metropolitan region. Hong Kong appears only as a remembered past in a grandmother's comment, so it does not make the story multi-regional or international. No fantasy or multiverse setting is present."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Direct dialogue recurs across most parts: the opening texts with Seth, the restaurant proposal, the family video call, the Julia and Ben coffee exchanges, Dennis's lunch, the mother's visit, and the reading-event exchange. However, large stretches are summary, interior reflection, or journal writing, such as Parts Four, Six, and Eight, and the letter to Leo. Speech is therefore neither dominant nor rare, which fits a balanced mix rather than the frequent-dialogue or dialogue-dominant options."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close-third on Amelia and never speaks to a 'you' who is the reader. The letter to Leo and the dedications address fictional or named figures, not the reader. The only borderline element is the closing '后记说明' note, which speaks about the story from outside the fiction but does not directly address the reader as such. Under the binary rule, the answer is 'no', though that note is the nearest case."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains a steady run of explicit references: Joan Didion (the 'next Joan Didion' comparison), Brecht ('这很布莱希特' and the Verfremdungseffekt idea), Deleuze, Montaigne, Sylvia Plath's poetry collection, Rachel Cusk's 'Becoming a Mother', Toni Morrison, Alice Munro, Patricia Highsmith, Instagram, and Word/.docx. The 'Utopia' title and 'utopia agreement' also echo Thomas More. These are mostly brief name-drops or object references that color characters' talk and setting rather than structuring the whole narrative. That makes them more than one or two minor allusions, but not the dominant, passage-shaping texture that would merit a 4 or 5."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several substantial threads alongside the main arc of Amelia's book and pregnancy: Seth's evolving fatherhood, the strained and then deepened relationship with her mother Margaret, her sister Kristina's commentary, friendships with Julia and Ben that test her identity, and the editor Dennis's pressure. These threads develop across multiple parts rather than serving as brief asides, forming an ensemble structure. The alternatives fit less well because the subplots are not minor or absent."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither glorifies Amelia nor condemns her. It shows her impulsive, wine-fueled decision to have a child, her habit of avoidance and self-deception, and her tendency to treat her life as material. It also gives her real growth, honesty, and grace, such as her candid final book and her reconciliation with her mother. The text explicitly leaves the choice's rightness open ('the difference between a mistake and a brave decision is not as clear'), which rules out affirmative_heroic, critical_tragic_flaw, and subversive_or_antiheroic."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving from March through the pregnancy, birth, and publication over roughly fifteen months. Its jumps are mostly clearly signposted: section breaks, month markers ('六月底', '九月', '利奥三个月大的时候'), and explicit backward references, such as the opening's two-year-earlier dinner flashback. The letter to Leo and the closing frame add a mild temporal layering, but these disruptions are infrequent and smoothly integrated, so they do not sharply break straightforward chronological flow. This points to a low-moderate level rather than the frequent, disorienting jumps that would warrant 4 or 5."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names feelings directly, as in 'her fatigue' ('这么疲惫'), 'a sense of unease' ('不舒服'), 'a feeling of fear' ('恐惧'), 'a sense of comfort' ('安慰'), and 'a sense of detachment' ('疏离感'). Embodied metaphors ('a paper city collapsing', 'eyes lit up', 'eyes stinging') and behavioral cues (crying, reheating soup, assembling the crib) are also prominent, but the explicit labeling of inner states recurs most often and most consistently across the story. Suppression and ambiguity are present but are not the dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

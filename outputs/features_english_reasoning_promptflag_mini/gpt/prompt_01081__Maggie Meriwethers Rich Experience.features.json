@@ -1,0 +1,96 @@
+{
+  "story_title": "Maggie Meriwether's Rich Experience",
+  "prompt_id": 1081,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays third-person and never directly addresses the reader or audience with 'you' or a comparable direct address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a story about Maggie at a lavish Sunday gathering and asks for her discomfort and eventual belonging, but it does not require breaking the fourth wall or directly addressing the reader. So this value is not determined by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated prose with extensive description, interior reflection, and summary, while direct quoted dialogue appears regularly but occupies a smaller portion of the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story and describes plot and emotional beats, but it does not specify how much dialogue versus narration should be used. The dialogue proportion is therefore a stylistic choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits several but still only a few distinct places: Maggie’s Paris pension/near Parc Monceau, the train and carriage journey, and Magnamont in Chantilly (house, gardens, lake, terrace). These are distinct locales, but not enough to count as many within one region or multi-regional.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly names the main setting as Magnamont in Chantilly and frames the story around attending the Sunday gathering there. It does not require multiple meaningful locales, so the limited location scope is not directly specified by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear cultural references and historical/social allusions—Parisian salon culture, Baron von Bubnoff, Nashvillian background, a hymn, and scattered European nationalities—but it does not rely heavily on external texts or dense intertextual reference. The allusions support atmosphere rather than dominating the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes a few explicit cultural markers—Maggie as a young American from Nashville, the French estate setting, and named guests like Mme Floquet and Mrs. Preston—but it does not call for dense allusion or external references beyond those details."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single character arc centered on Maggie's social and linguistic growth. Serge provides a secondary relational thread, and Mrs. Preston functions as a supporting influence, but there are not multiple interwoven subplot lines or an ensemble structure.",
+      "prompt_driven": true,
+      "prompt_basis": "Maggie, feeling utterly out of place and homesick, struggles with a sudden inability to speak French, making her an invisible outsider amidst the sophisticated, gossiping international guests like Mme Floquet and Mrs. Preston. Explore Maggie's deepening social discomfort, her brief connection with the eccentric Serge, and her eventual triumph of finding her voice and cultural belonging.",
+      "prompt_reasoning": "The prompt centers on one main arc: Maggie’s discomfort, language trouble, connection with Serge, and eventual triumph. It explicitly mentions Serge as a brief connection and the social circle around her, which supports only a minor subplot structure rather than multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately affirms Maggie’s courage, adaptability, and self-acceptance. It treats her as a sympathetic protagonist whose vulnerability becomes strength, and ends by validating her growth rather than criticizing her as morally flawed or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore Maggie's deepening social discomfort, her brief connection with the eccentric Serge, and her eventual triumph of finding her voice and cultural belonging.",
+      "prompt_reasoning": "The prompt explicitly frames Maggie as the protagonist and asks for her eventual triumph and finding belonging, which strongly points to a sympathetic, affirmative treatment of her. That evaluative stance is built into the requested story arc."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story mainly reveals emotions through actions, posture, speech behavior, and situational reactions—e.g., Maggie’s silence, blushing, laughing, withdrawing to the window, singing, and later speaking more confidently—rather than through direct emotion labels. Some internal feelings are named, but they are less central than the embodied and behavioral presentation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for Maggie’s discomfort, invisibility as an outsider, and eventual triumph, but it does not specify the narrative technique for conveying emotion. Whether emotions are shown mostly through action and behavior is a stylistic choice not dictated by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly chronological, but it contains several notable shifts: a brief backstory about Maggie’s arrival in France and past life in Nashville, then returns to the Sunday at Magnamont, then later jumps ahead to 'Weeks later' and an ending epilogue-like reflection. These are not constant or highly fragmented jumps, but they do occur regularly enough to disrupt straightforward flow in a moderate way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story about a Sunday gathering and Maggie's arc, but it does not require flashbacks, time jumps, or an epilogue structure. The chronological discontinuity is therefore not directly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

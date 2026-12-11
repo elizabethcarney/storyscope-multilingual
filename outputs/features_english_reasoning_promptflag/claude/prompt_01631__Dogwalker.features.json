@@ -1,0 +1,96 @@
+{
+  "story_title": "Dogwalker",
+  "prompt_id": 1631,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by first-person narration, introspection, and descriptive exposition. There are multiple direct-speech scenes, but quoted dialogue occupies a relatively small portion of the total text rather than forming a balanced or dialogue-heavy structure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies perspective, characters, setting, and major plot events, but it does not require a low-dialogue narration-heavy balance. That proportion is a stylistic choice by the writer rather than a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story meaningfully inhabits many distinct locales—Marcelline's diner, Dogwalker’s apartment, Hunt’s parking garage, the storage facility, Goo Boy’s apartment, Celestine’s basement, streets and neighborhoods—but they are all within Greensboro and its immediate urban area rather than across multiple regions.",
+      "prompt_driven": true,
+      "prompt_basis": "in the dark, grimy underworld of Greensboro",
+      "prompt_reasoning": "The assigned value follows directly from the prompt's setting constraint: the story is to unfold in 'the dark, grimy underworld of Greensboro,' which strongly grounds the narrative in many places within one city/region rather than multiple regions."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural or institutional references—Greensboro, federal systems, church, therapists, military applications, and a few brand-like place names—but it does not rely on sustained literary, mythic, or historical allusion. External references are present yet minor relative to the overall prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for allusions, references, or any intertextual texture. Any low level of allusion comes from how the story was written, not from an explicit prompt requirement."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot proceeds mostly forward from meeting Dogwalker to the aftermath, but it is repeatedly interrupted by embedded past histories, retrospective summaries, and explanatory temporal layering inside character reads. These shifts are noticeable and frequent, yet they do not fully fragment chronology or make the overall sequence hard to follow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt implies a sequence with backstory and aftermath, it does not specify flashbacks, nonlinear structure, or disrupted chronology. The degree of temporal jumping is therefore a narrative choice, not directly prompted."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Goo Boy and Dogwalker becoming entangled with Hunt and the Meridian Collective, then retaliating after the betrayal. Secondary arcs exist but do not form a large ensemble structure: Dogwalker’s post-wipe recovery and Goo Boy’s growing capacity for friendship/moral responsibility are substantive but remain tightly subordinate to the central line.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a central plot line involving Goo Boy, Dogwalker, Jesse H. Hunt, the failed scheme, and vengeance, but it does not require any particular number of subplots. Having only minor secondary arcs is not directly specified."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Goo Boy sympathetically and gives him moral growth, but it does not present him as purely heroic. He participates in coercive criminal dealings, uses invasive mind-reading, and pursues extra-legal revenge/exposure. The ending affirms his humanity and connection without fully cleansing the ethical ambiguity of his actions.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore his cynical alliance with the ex-pimp Dogwalker, as they navigate a dangerous scheme to procure high-level \"clean green\" ID cards from a paranoid federal agent named Jesse H. Hunt in the dark, grimy underworld of Greensboro. The story should delve into how their venture's catastrophic failure transforms Dogwalker into a brain-wiped \"goo machine,\" leaving Goo Boy consumed by a desperate desire for vengeance",
+      "prompt_reasoning": "The prompt's premise pushes toward moral complexity: Goo Boy is allied with 'the ex-pimp Dogwalker,' they are engaged in a 'dangerous scheme' to procure IDs in a grim underworld, and Goo Boy seeks vengeance. Those elements directly support an ambivalent or morally mixed stance toward the protagonist rather than a purely heroic one."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story repeatedly names emotions directly—terror, guilt, grief, rage, loneliness, sorrow, paranoia, peace—rather than relying primarily on implication alone. While there are also metaphors and behavioral cues, direct emotion labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks the story to 'delve into' the catastrophic failure and Goo Boy's desire for vengeance, but it does not require emotions to be conveyed mainly through explicit labels rather than action, metaphor, or suppression. That mode of expression is a stylistic choice."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses an implied reader multiple times with second-person formulations such as 'By the time I've looked at you for three seconds, I know things about you' and 'I know the password you use for your banking account,' which function as explicit audience-directed address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a first-person-like framing only insofar as it says 'from the perspective of Goo Boy,' but it does not require direct address to the reader or fourth-wall breaking. That is an optional rhetorical choice beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

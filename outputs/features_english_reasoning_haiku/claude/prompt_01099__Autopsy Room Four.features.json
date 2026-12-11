@@ -1,0 +1,67 @@
+{
+  "story_title": "Autopsy Room Four",
+  "prompt_id": 1099,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct locales: the Springbrook Country Club golf course (seventh hole and rough), the county medical examiner's office (Autopsy Room Four, corridors, elevator), the hospital (ER, ICU, a regular room), and the family home and driveway. That is roughly four locales, which fits the two-to-four range. The helicopter-delivered antivenom from a hospital three hours away is mentioned but never inhabited, so it does not push the count into the multi-regional category. The number is too high for a single primary location and too low for 'many within one region.'"
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses the reader as an audience. The clearest case is 'I want to tell you about the paralysis, because I think it is important to understand it,' which explicitly frames the telling as addressed to a listener. The narration also repeatedly slips into generalized second person ('You are there. You are completely, entirely, terribly there.'; 'You notice everything.'), and the closing sections speak to the reader in the same way. The story does not stay within an enclosed fictional frame. I chose 'yes' rather than 'no direct address' because the binary format requires one of those two options, and the address is present. The value list also offers 'direct address present' as a label for this same case."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial, not rare. The autopsy-room exchanges between Harlow, Sandra, and the clipboard readings, the Vasquez and hospital scenes, and the visits from Harlow, Sandra, and Melissa together make up roughly a quarter to a third of the text. The story is still dominated by the first-person interior narration of the paralysis, so it is not dialogue-dominant. Option 3 fits best. Option 2 undersells how much speech appears in the key scenes, and option 4 overstates it because the narration still leads."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains only a handful of explicit external references: a Ford pickup, fantasy football, the Wyeth North American Coral Snake Antivenin brand, the scientific name Micrurus fulvius, and the idiom 'healthy as a horse.' These are incidental and do not shape the passage's texture, which relies mainly on interior detail, simile, and clinical register. That fits 'one or two minor allusions' better than 'several allusions but not dominant,' which would require a denser or more consequential set of references."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is mostly a single linear thread centered on Howard's paralysis, rescue, and recovery. Secondary arcs exist but are brief and subordinate: Sandra's guilt over nearly missing the bite and her redemption through asking the question, Dr. Harlow's apology and protocol reform, and the home-life thread with Liz and Melissa. These are substantive enough to count as minor subplots but do not form multiple interwoven arcs or an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative presents Howard sympathetically throughout, framing his ordeal as a struggle for survival and treating his final resolve to live fully as admirable. His one real flaw, half-attentiveness to his daughter, is acknowledged and corrected within the story, and the ending affirms him rather than critiquing him. The stance is not subversive, tragic, or morally mixed."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological. The autopsy-room sequence runs in real time, and the hospital recovery and homecoming are narrated in order with clear signposts ('I spoke for the first time on the third day,' 'I went home on the eighth day'). Disruptions are few and mild: the opening starts in medias res, the morning and snake-bite memories surface in fragments during the autopsy, and the coda is a brief flash-forward. None of these scrambles the sequence sharply, so the score is low rather than middle or high."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly rendered through bodily sensation and figurative language: the 'full-body flinch' at hearing his own death discussed, the scream that 'built up somewhere behind my sternum like steam in a sealed pipe,' hope that 'surge[s]' in the chest 'so violent it was almost indistinguishable from pain,' a 'stone' sitting in his chest, and something that 'broke open' when his fingers moved. Explicit labels appear occasionally ('I had never felt so alone,' 'absolute, primal terror'), but they are secondary. Behavioral cues alone are not the main mode, and the emotions are not ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

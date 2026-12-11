@@ -1,0 +1,67 @@
+{
+  "story_title": "ಸಾರ್ವಜನಿಕ ವಿಚಾರಣೆ",
+  "prompt_id": 1223,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears in several scenes (the hearing, the Geneva meeting, Tibaro and Custer's exchanges, the Stockholm debate, the final porch conversation), but many sections are expository narration or summary, such as Parts 2, 4, 9, 11 and 13, with no or minimal quoted speech. Dialogue is neither rare nor dominant, so a balanced mix fits best."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across many countries and continents: Washington D.C. and a Nevada ranch and motel, then Munich, Singapore, Karachi, Moscow, Geneva, Stockholm, Malawi, Mumbai, Bangkok, Mexico City, and Brazil. These are concrete, meaningful settings that shape the plot, so the story is multi-regional and international. It stops short of option 5 because it stays in one shared Earth, with no multiworld or multiverse dimension."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: Max Weber's definition of the state's monopoly on force, the Prometheus myth (developed across a full exchange in Part 9), Newton and Einstein, and real media brands (CNN, Reuters, BBC, Fox News, Twitter). It also invokes the Capitol and the Dirksen-style Senate building. These are scattered and mostly brief rather than shaping the whole texture, so the density sits at 'several allusions, not dominant' rather than 'frequent' or 'very dense'."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several substantive threads at once: Custer's and Tibbaro's political arc, Raj's scientific and moral reflection, Franz and Hans in Munich, the Singapore clinic, the Karachi water project, the Moscow FSB officer, the Mexican cartel killings, Martha Msale in Malawi, and the Stockholm conference. These interweave through the shared QCE technology and close with an ensemble reflection, so 'one or two minor subplots' undersells them."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Custer's act releases a technology that both saves lives (Singapore, Karachi, Malawi, Brazil) and enables assassinations and abuse. The narrative refuses to condemn or celebrate him outright. Tibbaro calls him 'the beginning' of the harm, while Raj and Martha frame the outcome as a shared human choice. Custer's motives are sympathetic, his grief over the cost is real, and the ending leaves the moral verdict open."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to the reader. Characters address only diegetic interlocutors: Custer to the committee, Tibaro to his aide and to his colleagues in the Senate speech, and Marthа Msale to the Stockholm assembly. The one 'audience' address, 'ಸಹೋದ್ಯೋಗಿಗಳೇ' in Tibaro's speech, is internal to the story's world and does not break the frame toward the actual reader. The closing 'ಮುಗಿಯಿತು' is a conventional end marker, not an address. The schema's 'no direct address' and 'direct address present' labels were not used because the format rules require 'yes' or 'no' for binary features."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are most often shown through action and small physical gestures rather than named. Tibaro 'sat up straight' and 'raised a hand' to stop security, Custer 'looked at the ground' and 'set down his cup,' and Tibaro 'laughed a bitter, tired laugh.' Explicit labels are rare, appearing mainly in the summary list of 'anger, crying, hope, fear' in Part 8. Embodied metaphors such as 'his face went pale' and 'his voice fell' occur only occasionally, so the dominant mode is behavioral cues. Ambiguity is not consistent enough to justify the suppressed category."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story moves forward largely in order, with each section explicitly labeled by elapsed time (37 minutes, fifty-two hours, day five, day eleven, one month, three months, eighteen months, two years). These signposted leaps are frequent and sizable, so the chronology is regularly advanced. However, the jumps are clearly marked and smooth, with no flashbacks, nonlinear reordering, or abrupt disorientation. The parallel cuts in Part 4 are spatial rather than temporal. The final section steps back to 'that same week' after the two-year jump, a mild disruption. Overall this is a moderate level of temporal jumping, not sharp or constant dislocation."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

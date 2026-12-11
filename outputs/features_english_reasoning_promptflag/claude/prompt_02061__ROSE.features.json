@@ -1,0 +1,96 @@
+{
+  "story_title": "ROSE",
+  "prompt_id": 2061,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by first-person narration, description, and interior reflection. There are several direct speech exchanges, but they are brief and intermittent rather than sustained or scene-dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a first-person perspective and a sequence of events, but it does not require any particular amount of direct dialogue versus narration. A low-dialogue balance is a stylistic choice by the writer, not a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of recurring physical places: Cass and Jody's Delancey Street house, the river district warehouse area on Crane Street, and Dr. Osei's emergency animal clinic. These are distinct and narratively significant locales, but the story does not range across many sites or regions.",
+      "prompt_driven": true,
+      "prompt_basis": "When the narrator discovers a grievously wounded pit bull, Rose, amidst the debris of illegal dogfights near the abandoned warehouses by the river, a psychic connection forms, revealing the dog's past as a sacrifice to ancient, malevolent forces. The narrator, along with their housemate Jody, must then confront the brutal \"Butcher\" and the shadowy entities he serves",
+      "prompt_reasoning": "The prompt explicitly requires at least several key locales: the abandoned warehouses by the river, the narrator's house shared with Jody, and later confrontation scenes connected to protecting Rose. This directly supports a story inhabiting a small set of distinct locations rather than a single setting or a wide-ranging geography."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only one or two light external-cultural references, such as Cartesian coordinates and a saint/general comparison, but it is not built from explicit references to myths, texts, brands, or historical artifacts. Its supernatural frame is largely original rather than overtly allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt mentions ancient malevolent forces, it does not specify any external myths, texts, brands, or historical references. The low density of explicit allusion is therefore not directly caused by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator is self-aware and explanatory, but never directly addresses 'the reader' or 'you' as an audience in a metafictional sense.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story 'from the perspective of the narrator,' which sets point of view, but it does not call for direct address to the reader or metafictional narration. The absence of fourth-wall breaking is thus not directly specified by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological, moving from the initial call through rescue, surgery, grounding, and aftermath. There are a few retrospective references and brief future-looking phrases ('I would learn later'), but these do not strongly disrupt linear flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out events in a sequential chain—discovery, psychic revelation, then confrontation—which strongly encourages a mostly chronological structure. That said, it does not strictly forbid flashbacks or nonlinear framing, so the assigned low discontinuity is only loosely implied rather than directly required."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the rescue of Rose and severing the occult connection. Secondary material exists—Jody's investigative/legal coordination and the friendship dynamic with Cass—but these support the central line rather than forming multiple fully interwoven arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "When the narrator discovers a grievously wounded pit bull, Rose, amidst the debris of illegal dogfights near the abandoned warehouses by the river, a psychic connection forms, revealing the dog's past as a sacrifice to ancient, malevolent forces. The narrator, along with their housemate Jody, must then confront the brutal \"Butcher\" and the shadowy entities he serves, risking everything to protect Rose and prevent further atrocities.",
+      "prompt_reasoning": "The prompt is tightly centered on one main action line: finding Rose, learning her past through the psychic connection, and confronting the Butcher and the forces behind him. That setup directly favors a main plot with only limited room for secondary arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Cass is ultimately framed as courageous, compassionate, and morally justified. The ending validates her sacrifices and actions as necessary to save Rose and stop Mast, rather than condemning or heavily problematizing her conduct.",
+      "prompt_driven": true,
+      "prompt_basis": "The narrator, along with their housemate Jody, must then confront the brutal \"Butcher\" and the shadowy entities he serves, risking everything to protect Rose and prevent further atrocities.",
+      "prompt_reasoning": "The prompt frames the narrator and Jody as trying to protect a wounded dog and prevent atrocities while opposing a brutal villain and malevolent forces. That explicit moral setup strongly drives an affirmative, heroic stance toward the protagonist."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—fear, relief, gratitude, desperation, grief, and being frightened—rather than relying mainly on implication alone. While there are also bodily cues and actions, direct labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt contains high-stakes and emotionally charged events, but it does not dictate how emotions must be expressed stylistically—whether through explicit labels, bodily metaphor, or action cues. The assigned mode is therefore a writerly choice rather than a direct prompt effect."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

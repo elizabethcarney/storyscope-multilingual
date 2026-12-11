@@ -1,0 +1,67 @@
+{
+  "story_title": "ಶ್ರೀಮಾನ್ ಮತ್ತು ಶ್ರೀಮತಿ ಡವ್",
+  "prompt_id": 1120,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: Reginald's third-floor room in England, the Bradley house and its garden with the pigeon cage, the street between them, and finally the ship's deck at sea as it leaves England. India is the destination but is never inhabited. These are more than one locale, but they fall within roughly four distinct settings and do not span multiple regions or worlds."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to a reader or audience as 'you.' The second-person 'you' appears only in dialogue, where Reginald and Ann address each other, and in Reginald's unsent letter, which is addressed to Ann. No passage turns to the reader directly. The instruction's binary format calls for 'no,' which matches the 'no direct address' option."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has very few explicit allusions to external texts, myths, history, or cultural artifacts. Its references are mostly internal: the 'Mr. and Mrs. Dove' pigeons, the mallige (jasmine) motif, and generic mentions of 'adventure poetry' (ಸಾಹಸ ಕಾವ್ಯ) and 'literature'. The surname Melbourne may faintly evoke a historical figure, but the text does not lean on it. This amounts to one or two minor allusions, not several or a dense allusive texture."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted speech appears in every major scene: the pigeon exchange, the tea-room proposal, the garden conversation, and the farewell at the door. Dialogue is substantial, not rare. Long passages of lyrical description, interior reflection, and italicized inner voice still outweigh it, so the text is not dialogue-dominant. Among the options, a balanced mix fits best, though narration leans heavier."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and metaphor rather than labels. Reginald's feelings appear as a tightening chest ('ಎದೆ ಒಂದು ರೀತಿ ಸಂಕುಚಿಸಿತು'), a voice that breaks mid-sentence, and the heat of a teacup against his palm. Anne's state is rendered through extended natural metaphors, such as the lake whose depths cannot be read and the water trying to become a lake. The story does use some explicit labels ('ನಿರಾಶೆ? ಹೌದು'), and Anne's smile is deliberately ambiguous, but those are secondary. Pure behavioral description and consistent suppression are less dominant than the sensory and metaphorical rendering."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows one central thread: Reginald's proposal to Anne and its aftermath. The doves are a recurring symbolic motif that mirrors the romance, not a subplot with its own arc. Anne's inner life is glimpsed but never developed into a secondary storyline, so 'one_or_two_minor_subplots' overstates the structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Reginald sympathetically: he is honest, grateful, and sincere, and Anne calls him a good man. It also marks his limitations clearly. He is inarticulate in love, delays and avoids speaking, and leaves with only a passive, unsent letter as his commitment. The story neither celebrates him as a heroic figure nor condemns him as a tragic flaw-driven character, so it sits between the two."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. It moves forward through one September morning and its afternoon, with only a few disruptions: a brief flashback to the first meeting with Ann two years earlier, a summary of later encounters, and a forward jump to the ship the following morning and the closing coda. These jumps are gentle and clearly signposted, and none fractures the linear flow, so the score is low but not minimal."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

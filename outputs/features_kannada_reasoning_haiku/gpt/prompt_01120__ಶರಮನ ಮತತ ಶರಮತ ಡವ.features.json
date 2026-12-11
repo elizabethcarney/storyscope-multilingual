@@ -1,0 +1,67 @@
+{
+  "story_title": "ಶ್ರೀಮಾನ್ ಮತ್ತು ಶ್ರೀಮತಿ ಡವ್",
+  "prompt_id": 1120,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech is confined mostly to the garden scene with Ann and a few brief exchanges (the coffee-house question, the greeting). Most of the text, including the opening description, Reginald's interior reflection, and the closing meditation, is narration. Dialogue is present and central to the plot but makes up a minority of the text, so it fits 'rare but present' better than 'balanced mix,' which would imply a closer split."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story moves through a small set of specific places: a London boarding house, a street in London, Anne's garden in a quiet road outside the town centre, the harbour or shipping centre, and the ship at sea. These are four or five concrete locales, all within England, with the sea voyage as an endpoint. That fits the two-to-four range better than a broad regional sweep, since the narrative lingers on a few named spaces rather than traversing many towns or regions."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and past-tense, focused on Reginald and Ann. The only second-person 'you' appears in dialogue, where Ann and Reginald address each other, not the reader. The story's generalizing remarks ('ಮಾನವ ಜೀವನದ ಅತಿ ವಿಚಿತ್ರ ಲಕ್ಷಣಗಳಲ್ಲಿ ಇದೇ ಒಂದು', 'ನಾವು ... ತಡಗೊಳಿಸುತ್ತೇವೆ') are impersonal reflections and never turn to an addressee outside the fiction. Note: the feature's value list ('no direct address' / 'yes' / 'direct address present') does not match the stated yes/no format; I used the listed value that matches the story."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has few explicit allusions to external texts, myths, history, or brands. The most noticeable are the church bell, the 'thorn in the flesh' image (a faint echo of a scriptural phrase), and the dove symbolism, which carries conventional Christian associations. These are minor and do not shape the passage's texture, so 'one_or_two_minor_allusions' fits better than 'several_allusions_but_not_dominant'."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single line: Reginald's final day in England, his marriage proposal to Ann, her refusal, and his departure. The pigeons and the garden serve as symbolic framing rather than as a secondary storyline with its own arc. No other character has an independent arc that interweaves with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narration is sympathetic toward Reginald but repeatedly marks a flaw in him: his self-dramatizing sense of tragedy, his 'pride' in his despair, his loyalty that binds him to his own suffering, and his self-judging inner 'court.' Ann names his fault directly, and the closing reflection frames his insight as a 'bitter honor' and a painful recognition of his inadequacy. He is neither affirmed as heroic nor cast as a villain, so the stance is critical of a tragic flaw rather than ambivalent or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological: a single day moves from the morning wake-up, through the walk to Ann's garden, the proposal and rejection, the afternoon at the lodging, and the evening departure by ship. Disruptions are light and brief. Short retrospective glances ('since the first day', 'since the first visit') and a closing forward leap to 'many years later' and to Ann's evening in the garden are the only real breaks in order. They are infrequent and do not scramble the main sequence, so the score sits at the low-disruption end of the scale rather than the middle."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and figurative language rather than labels. Examples include the heartbeat becoming 'asahaja' (unnatural) and calm, 'a thorn clinging to flesh' for lasting regret, a 'chill of stillness' after the proposal, the 'ache' of the heart, and the dove imagery standing in for the characters' inner conflict. Behavioral cues (adjusting the hat, gloves, scattering grain) also appear, but the dominant mode is embodied sensation and metaphor. Explicit labels such as 'bhaya' (fear) and 'duhkha' (sorrow) occur occasionally but are not the main method, and the emotions are not consistently ambiguous or suppressed, since they are rendered vividly."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

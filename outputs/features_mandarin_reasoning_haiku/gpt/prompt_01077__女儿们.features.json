@@ -1,0 +1,67 @@
+{
+  "story_title": "女儿们",
+  "prompt_id": 1077,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is written in close third person, and the narration never turns to the reader as 'you' or as an audience. The second-person forms ('你看', '你还好吗', '你会去吗') are all spoken by characters to other characters inside the fiction, such as Charlotte, Delia, and Pierce, so they do not address the reader as such. The closing narration stays with Delia's inner world and does not step outside the frame."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is dense in several scenes (the confrontation with Charlotte, the kitchen exchange with Gene, the friends' arrival and the martini conversation), but long stretches of narration carry the text. The opening rain description, Delle's interior reflections on her divorce, the analysis of the men's evasions, and the closing images all stand as substantial non-dialogue passages. Because dialogue and narration each take a large share, the text fits a balanced mix better than frequent dialogue with linking or dialogue-dominated narration."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Almost the entire story takes place in one location: Gene's house, moved through its kitchen, the upstairs bedrooms, the living room, and the porch, all on one rainy afternoon and evening. The apartment, the clinic, and the bar are only mentioned in passing and are not inhabited, so the story does not meaningfully move between multiple locales. Rooms within one house are not distinct locales in this sense."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit cultural references: the Polaroid-style 拍立得 (a brand-named artifact), the martini ritual, the 'failed detective film' and 'like a movie' comparisons, the church offering plate, the 'capitalism' quip, and the 'Sunken ship' image. These recur across the text, but none is a dense allusive layer or a foundation the passage depends on. The surrounding prose is mostly interior and domestic, so the references are not dominant, which rules out 2 (too few) and 4 or 5 (too dense to be incidental)."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Several secondary arcs run alongside the central mother-daughter theft conflict and interlock with it: Nicholas's unpaid rent and missing cash, Pierce's clinic facing sale or merger, and Gene's long-buried regret and alcoholism. Each arc touches the main plot (the stolen money and objects) and the others, which fits an ensemble structure rather than one or two minor side threads."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Delia is treated sympathetically: she is exhausted, tries to be fair, and takes responsibility at the end. The narration also names her flaws directly, including her tendency to forgive until things become unmanageable and her habit of letting losses go unexamined. She is neither clearly heroic nor a tragic figure undone by a single fault, so a morally mixed evaluation fits best."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story runs almost entirely in chronological order across a single rainy afternoon into evening. Disruptions are few and mild: brief backstory on the divorce three months earlier, the 'bank of Delle's childhood' shoebox memory, and a short aside about the grandfather's watch. These are short, clearly signposted, and do not scramble the sequence. A rating of 2 fits occasional, gentle temporal departures rather than sharp or frequent jumps."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly rendered through bodily sensations and figurative language: Delia's 'chest sinks' (胸口一沉), 'stomach slowly sinks' (胃慢慢沉下去), a vein jumping at her temple (额角跳了一下), eyes warming from the gin (眼眶微热). Metaphors carry feeling throughout, such as Pierce's blunt sympathy 'like a dull knife' (没开刃的刀), the rain-streaked windows as diverging lives, and Kolas's laughter 'with a crack in it' (笑里有道裂缝). Explicit labels appear occasionally ('疲惫', '愤怒'), and behavioral cues are frequent, but the dominant channel is embodied sensation and metaphor. Emotions are not consistently suppressed or ambiguous, since characters' feelings are repeatedly made legible to the reader."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

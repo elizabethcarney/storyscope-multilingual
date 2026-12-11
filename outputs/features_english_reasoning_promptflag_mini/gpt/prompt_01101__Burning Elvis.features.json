@@ -1,0 +1,96 @@
+{
+  "story_title": "Burning Elvis",
+  "prompt_id": 1101,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story contains some direct dialogue, especially in key scenes with Lindy, but most of the text is narration, description, and reflective commentary. Dialogue is present enough to matter, yet it does not approach a balanced or dialogue-driven distribution.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require a particular amount of dialogue. It asks for a short story about the narrator, Lindy, and the ritual/burning aftermath, but it leaves the balance of quoted speech versus narration entirely to the writer."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of distinct places: the narrator’s house and street, Lindy’s house/room next door, the derelict nurseries, and later the school/festival and Devlins’ house. These are several locales, but they all remain within one suburb rather than expanding regionally or internationally.",
+      "prompt_driven": true,
+      "prompt_basis": "an observant adolescent in a quiet suburb, whose world becomes irrevocably altered by the arrival of Lindy next door... culminating in their bizarre ritual of setting an Elvis effigy ablaze in the derelict nurseries",
+      "prompt_reasoning": "The prompt specifies a quiet suburb, next door, and the derelict nurseries, which clearly establish at least several local settings. It also implies some movement to different places through the required story events, so a small set of suburban locales is strongly prompt-based."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear external references—especially to classic film stars, titles, and cultural items like Garbo, Joan Crawford, Elvis, Graceland, and old movie magazines—but these allusions are concentrated around Lindy’s obsessions rather than woven densely throughout the whole narrative. They shape some imagery and motif, yet the texture is not predominantly allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mentions old Hollywood and Elvis, which encourage some cultural references, but it does not explicitly require a dense allusive texture or a large number of outside references. The limited number of allusions is therefore not directly dictated by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks in a reflective first-person mode and sometimes generalizes to 'you' impersonally, but never directly addresses the reader or audience as such.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires the story to be told from the narrator's perspective, but it does not ask the narrator to address the reader directly. So the absence of fourth-wall breaking is prompt-compatible, not prompt-required."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by one main arc— the narrator’s fascination with Lindy and the escalation toward the fire/arson event— with only a small number of secondary strands (school gossip, the neighborhood’s reaction, the family tensions) that support rather than independently develop into major subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Follow the narrator's deepening, unrequited fascination with Lindy, a girl obsessed with old Hollywood, obscure knowledge, and the concept of \"burning\" to achieve redemption, culminating in their bizarre ritual of setting an Elvis effigy ablaze in the derelict nurseries. Explore the lingering emotional aftermath as the narrator struggles with the elusive nature of memory and the shock of a devastating, senseless act.",
+      "prompt_reasoning": "The prompt centers one main arc: the narrator's fascination with Lindy, the ritual with the Elvis effigy, and the aftermath. It does not call for multiple substantive subplots, only the central storyline and some emotional aftermath."
+    },
+    "PLT_MOR_002": {
+      "value": "subversive_or_antiheroic",
+      "reasoning": "The narrative does not ultimately affirm Lindy as heroic or merely flawed; it treats her as charismatic, destructive, and morally destabilizing, emphasizing her obsession, manipulation, and the arson that kills a woman. The stance is fascinated but finally condemnatory and unsettling, fitting a subversive or antiheroic evaluation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly suggests a morally unsettling story culminating in a devastating, senseless act, and it frames Lindy as an obsessive figure tied to burning and ritual. However, it does not explicitly require a subversive or antiheroic evaluative stance toward the protagonist; that moral handling is still a writerly choice."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across time: it begins before Lindy arrives, then moves through weeks, autumn, winter, spring, the burning incident, and later years, with frequent retrospection and commentary from the adult narrator. These shifts are not just occasional flashbacks but a core structural device, often interrupting linear flow with memory-based leaps and reflective digressions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for lingering aftermath and memory struggle, which encourages retrospective narration and time movement, but it does not explicitly require sharp chronological discontinuity or frequent jumps across time. The heavy nonlinearity is not directly specified."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story usually shows emotion through what characters do, how they speak, and physical gestures rather than direct emotion labels. Lindy's feelings are conveyed via actions, tone, posture, facial expression, and ritual behavior; explicit labels appear only occasionally and are not the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions should be conveyed stylistically. It requires a first-person perspective and emotional content, but not that emotions be shown mainly through behavior and action rather than explicit labels."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

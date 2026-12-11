@@ -1,0 +1,96 @@
+{
+  "story_title": "FOUNTAIN OF AGE",
+  "prompt_id": 1088,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and self-reflective, but it does not directly address the reader or audience as 'you' in an addressive way. Instances of 'you' are generic or rhetorical, not direct audience address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story \"from the perspective of the cynical, unnamed narrator,\" which supports first-person narration, but it does not require direct address to the reader or audience. So the absence of fourth-wall breaking is not specifically dictated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully moves across a small set of distinct places: Dome Nine/the apartment, the renewal clinic, the tea cellar/cemetery, and the shuttle/orbital transfer leading to Sequene Orbital. It is not confined to one locale, but it also does not span many regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "a futuristic world of bio-engineered domes and space orbitals\n\nAfter a robo-dog accidentally destroys his treasured ring containing her hair and kiss, he undergoes a costly renewal to travel to the exclusive Sequene Orbital, where D-treatment promises extended life but not true youth",
+      "prompt_reasoning": "The prompt supplies several concrete settings and movement between them: the futuristic world, the bio-engineered domes, the space orbitals, the renewal location, and Sequene Orbital. That makes a small set of distinct locales very likely, though the exact count and scope remain story choices."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes a few clear external-cultural references, such as 'noir' as a genre marker, 'robo-dog' / 'orbital' futuristic milieu, and a handful of named invented institutions, but it does not densely rely on allusions to recognizable external texts, myths, history, brands, or artifacts. The style is mostly original and self-contained rather than allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt itself is largely original and does not ask for explicit references to outside texts, myths, history, or brands. Any low allusion density comes from the story's own style rather than a prompt requirement."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story is mostly narrated prose, but it includes repeated direct dialogue scenes and quoted exchanges throughout, making dialogue frequent though not dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt specifies how much dialogue the story should contain. It requires a short story with a specific premise and voice, but the balance of quoted speech versus narration is left open."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot centers on one main arc: the narrator’s journey to Sequene Orbital to confront or recover something connected to Daria. There are a couple of secondary strands—his debt-funded renewal and his backstory with Daria—but they function as supporting context rather than fully interwoven subplot lines.",
+      "prompt_driven": true,
+      "prompt_basis": "as he embarks on a final, desperate quest to find Daria and reclaim a tangible piece of his past\n\nAfter a robo-dog accidentally destroys his treasured ring containing her hair and kiss, he undergoes a costly renewal to travel to the exclusive Sequene Orbital",
+      "prompt_reasoning": "The prompt strongly centers one main arc: the narrator's final quest to find Daria and reclaim the lost ring/past, plus the travel to Sequene Orbital. It does not call for separate subplots, so the presence of only minor supporting strands is a consequence of the prompt's single-track premise."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is presented as cynical, formerly criminal, and obsessed, yet also emotionally wounded and driven by grief and longing. The story neither fully condemns nor fully celebrates him; it treats him as morally compromised but sympathetically human.",
+      "prompt_driven": true,
+      "prompt_basis": "from the perspective of the cynical, unnamed narrator, a former crook\n\nas he embarks on a final, desperate quest to find Daria and reclaim a tangible piece of his past",
+      "prompt_reasoning": "The prompt explicitly describes the narrator as \"cynical\" and \"a former crook,\" while also framing him in a desperate, obsession-driven quest tied to loss and memory. That combination directly encourages an ambivalent or morally mixed treatment of the protagonist."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The narrator’s emotions are usually shown through actions and observable behavior—crying on the bathroom floor, killing the robo-dog, selling possessions, traveling to Sequene—rather than through explicit labels or metaphorical bodily descriptions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotion must be conveyed stylistically. It gives character traits and events, but not whether feelings should be labeled, metaphorized, or shown mainly through action, so this is not directly prompt-determined."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving from the dog destroying the ring, to the decision to travel, to the renewal clinic, then the shuttle departure. There are a few retrospections and memory-driven backstory sections, but they are controlled and infrequent rather than sharp, frequent time jumps.",
+      "prompt_driven": true,
+      "prompt_basis": "After a robo-dog accidentally destroys his treasured ring containing her hair and kiss, he undergoes a costly renewal to travel to the exclusive Sequene Orbital",
+      "prompt_reasoning": "The prompt outlines the story sequence in a straightforward way: the dog destroys the ring, then the narrator undergoes renewal to travel to Sequene Orbital. That encourages a mostly chronological narrative with limited flashback, though the exact handling of time is still a writing choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 3
+    }
+  }
+}

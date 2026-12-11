@@ -1,0 +1,96 @@
+{
+  "story_title": "ವಾಕ್‌ಡಾಗ್",
+  "prompt_id": 1087,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience with second-person commentary. Any imperatives or quoted speech are directed to characters within the story, not to the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about Yolanda Price, Andrew Bookman, Wakdog, and local folklore, but it does not require any direct address to the reader or audience. So a no-direct-address narration is a writerly choice rather than a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted dialogue and extended back-and-forth conversations, especially between Yolanda and Maybelle, but it still includes a large amount of narration, description, and internal reflection. Dialogue is frequent, though not dominant enough to make the text mostly conversational.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the subject matter and approximate length, but it does not prescribe a dialogue-heavy structure. The amount of dialogue versus narration is therefore not directly determined by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few explicit external references, mainly to local cultural items and place names such as the Jersey Devil, Seton Hall, and New Jersey-specific locales, but these allusions are occasional and do not dominate the texture of the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly calls for local folk elements, including 'ವಾಕ್‌ಡಾಗ್' and 'ಆಂಡ್ರೂನ ಅಜ್ಜಿಯ ಕಂಜರ್ ಮ್ಯಾಟ್,' and it is set in South Orange, New Jersey. That naturally invites some allusions, but the exact density of explicit allusions remains a stylistic choice rather than a required feature."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small cluster of places in and around South Orange: Yolanda's apartment/home area, Andrew's and Grandma Mabel's house on Willow Avenue, the rail station and tracks, the public library, and Mercer Street. These are several distinct locales, but they remain within one town/region rather than expanding across multiple regions or countries.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly anchors the story in South Orange, New Jersey, and mentions the key setting elements of Yolanda's search and the local folklore. However, the exact number of distinct locales used across the story is not specified, so the two-to-four-locale structure is only loosely encouraged, not directly required."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is mainly a single investigation into Andrew's disappearance, with only a couple of secondary threads: Yolanda's consultation with Maebel and her personal grappling with memory, grief, and the local legend. These support the main arc rather than developing into fully separate subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a central plot about Yolanda's struggle over Andrew's disappearance and her hope for a magical or folkloric explanation, but it does not specify secondary arcs or subplots. The presence of one or two minor subplots is therefore not directly dictated by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Yolanda sympathetically and courageously, but it also reveals her limitations and the story's central truth is morally mixed: Andrew is neither innocent saint nor simply deservedly lost, and the tale blends supernatural belief with human wrongdoing. The ending neither fully affirms nor condemns the protagonist, instead emphasizing complexity, grief, and partial understanding.",
+      "prompt_driven": true,
+      "prompt_basis": "a story about; following Yolanda Price in South Orange, New Jersey; where she struggles to confront the shocking disappearance of Andrew Bookman, and suspects he may have been taken by a hard-to-catch creature called the Wakdog; this narrative should explore her desperate hope that local folklore—stories of the Wakdog's abductions and Andrew's grandmother's conjure mat—might offer her a magical explanation, or even a way to bring him back, rather than facing the cruel reality of the world that harmed him.",
+      "prompt_reasoning": "The prompt frames Yolanda as a protagonist who is 'struggl[ing]' and 'desperately' hoping for a supernatural answer, while also confronting 'the cruel reality of the world.' That setup strongly points toward a morally mixed, ambivalent treatment of the central character and the situation."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ emotions are often named directly or plainly described (e.g., fear, anger, grief, shame, hope, sadness), rather than only inferred from actions or bodily metaphors.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt foregrounds Yolanda's 'struggles,' 'desperate hope,' and the 'cruel reality' she fears, which encourages emotions to be stated plainly. Still, the choice to express those emotions mostly through explicit labels is not strictly required by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly proceeds in chronological order, but it includes several clear time jumps and retrospective moves: repeated references to past childhood stories, the earlier disappearance night, historical archive entries from decades earlier, and later weeks/months after the main investigation. These shifts are meaningful and somewhat frequent, though not so fragmented or constant as to make the story highly nonlinearly structured.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a single short story about a disappearance and folklore, but it does not specify a nonlinear timeline or time jumps. Chronological discontinuity is a structural choice beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

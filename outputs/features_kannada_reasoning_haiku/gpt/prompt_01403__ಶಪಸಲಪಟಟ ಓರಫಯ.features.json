@@ -1,0 +1,67 @@
+{
+  "story_title": "ಶಪಿಸಲ್ಪಟ್ಟ ಓರ್ಫಿಯೋ",
+  "prompt_id": 1403,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial in the Danayi visit, the Revisher exchanges, and the closing scene with Jeck, so it is clearly more than rare. However, large stretches are descriptive or interior: the opening portrait of the beige life, the Cenobite world, the vision of alternate lives, and the aftermath. Dialogue and narration therefore sit in rough balance rather than dialogue dominating."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small number of distinct locales. The primary setting is Lindsay's flat, with its beige walls, hallway, and bedroom. The second is the Cenobite otherworld, which has stone walls, a black mirrored floor, a long temple-like hall, and a mirror room, though these are sub-spaces of one realm. Morocco and other cities appear only as remembered or hypothetical places, not inhabited locales. The story therefore uses about two to four locales rather than many regions or multiple worlds."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The fictional narration is third-person and never addresses a reader, and no character speaks to an audience. Characters address only each other (Lindsay, Danayi, Jeck, Revisher). The only direct address to 'you' appears in the assistant-voiced preamble and closing offer outside the fiction, which are framing rather than narration or character speech. The 'no' value is therefore the best fit, though the framing text is a borderline case if it is counted as part of the story."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story is built on an explicit external source: the Hellraiser franchise. It names the Cenobites, the puzzle box, and the leader 'Revisher' (Pinhead), and the Cenobite imagery and Lament Configuration-style box mechanics shape the whole central episode. Smaller cultural references reinforce this, including tarot, a Moroccan market, escape-room and mindfulness-box jokes, and the 'Oh my god' exclamation. The allusions frame and structure the passage, but they arrive mostly as one dominant source rather than a dense, layered web of many distinct external references, so a 4 fits better than a 5."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around a single linear arc (Lindsay's stagnation, the box, the Cenobites' confrontation, and her return). Secondary threads exist, such as Jek's relationship with her, Janai's mysterious past and role, and the alternate-life visions. They are supporting strands rather than multiple substantive, interwoven arcs or an ensemble structure, so 'one_or_two_minor_subplots' fits better than 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative locates Lindsay's central problem in a moral and psychological flaw: she suppresses her own desires, mistakes safety for love and numbness for peace, and avoids confronting her inner life. The story critiques this self-erasure directly through the Cenobites' revelations. It does not celebrate her as heroic, nor does it make her a fully subversive antihero. Her ending, in which she begins to change, is framed as a hard-won awakening after a flaw is exposed, which fits a critical stance rather than an ambivalent one."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through bodily sensations and figurative language: Lindsey's 'heartbeat skipped' (ಹೃದಯ ಬಡಿತ ತಪ್ಪಿತು), 'nerves like wires of fire,' 'hands still trembling,' 'breath held tight,' and the flat, 'dead stillness' of the flat described as beige. Explicit emotion labels do appear (e.g., 'ನಾನು ಖುಷಿಯಾಗಿಲ್ಲ', 'ಭಯ'), but they are less frequent than the embodied and metaphorical rendering. Behavioral-only and consistently ambiguous options fit less well, since the story repeatedly names physical and metaphorical states directly."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The outer frame is largely chronological: the flat, the Dana visit, the box opening at 2:35 a.m., the cenobite realm, and the return to the flat the next morning all follow in order. Disruption is moderate and concentrated in the middle. The cenobite section offers a cascade of memory flashes (yellow raincoat, first kiss, the Dana meeting), a set of parallel 'other lives' presented as a list rather than a sequence, and time that collapses or dilates ('days, or hours, or minutes; time collapsed there'). The coda then jumps forward to 'some nights' later. These jumps are frequent within the dream sequence but not sharply disorienting to the reader, so a mid-range score fits better than a high one."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

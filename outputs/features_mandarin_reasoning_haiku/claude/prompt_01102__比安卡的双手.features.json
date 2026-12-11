@@ -1,0 +1,67 @@
+{
+  "story_title": "《比安卡的双手》",
+  "prompt_id": 1102,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully moves between two distinct physical locales: the supermarket checkout where Lan first sees the hands and the old family house with its walled garden, basement, and the girl's room. The house is subdivided into several spaces, but these are parts of one building rather than separate locales. The story never leaves the city's immediate neighborhood, so 'many within one region' or 'multi-regional' do not fit, and a single location would ignore the shift from workplace to house."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and never addresses a reader as 'you' or as an audience. The second-person '你' appears only in dialogue, aimed at Lan or other characters. The closing aphorism ('那扇门，对于某一类人，永远是开着的') is a generalizing statement rather than an address to the reader. The story therefore has no direct address, so 'no direct address' fits better than 'yes' or 'direct address present'. The binary format asks for yes/no, but this value is the one in the provided list that matches the text."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Narration and interior description dominate nearly every section, including the opening, the house-moving passage, the ritual, and the coda, which are almost entirely narrated. Dialogue appears in concentrated exchanges (the cashier scene, Ah Hong's gossip, the conversation with Bianca about her hands, the basement talk with the grandmother) but in short, clipped lines. It is recurrent rather than frequent, so it falls short of balanced, and far short of dialogue-dominated."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story names no external texts, myths, historical events, brands, or cultural artifacts. The supermarket, honey, oats, and cash register are generic, and the folk-style notions of a dwelling 'will' and a hand-container are invented rather than drawn from a specific tradition. The closing line about a door that is always open may faintly echo parable-like literary motifs, but it is too diffuse to count as a clear allusion, so the passage's figurative language stays internal and self-contained."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving through numbered sections from November through March, April, and May, then to the final climax. Disruptions are mild: prolepses such as 'he later tried countless times to describe that moment' and 'he would later move into that house,' plus a brief flash-forward in the epilogue to a new character and a later period. These are signposted and do not scramble the sequence or create confusion, so the disruption is occasional and gentle rather than frequent or sharp."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around one main thread (Lan's fixation on the hands and his merging with them). Secondary threads exist but stay light: Bianca's inner life, the mother's family history and craft, Lan's resignation from his job, and the courier woman who inherits the house in the coda. None of these develops into a substantial parallel arc that interweaves with the main plot, so this is closer to one or two minor subplots than to multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Lan's surrender of selfhood is rendered with both seduction and unease. The narrative shows his self-erasure as something he chooses and even welcomes ('像是回家'), and it never punishes him or explicitly condemns him, so it does not frame him as a tragic flaw. The text also keeps the horror present: the mother's 'container' language, the warning that most people collapse, and the coda's cyclical repetition with a new victim. The stance is therefore neither affirmative nor cleanly critical; it holds fascination and dread together, and Lan is neither a hero nor an antihero in the usual sense."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and figurative comparisons rather than named feelings. Lan's reaction to the hands is rendered as a cold river sensation, a chill rising up his spine, and a trembling hand. His longing is shown as 'like honey in iced water,' and his stillness as 'a tongue of stone.' Explicit labels appear only occasionally, such as '嫉妒' (jealousy), '恶心' (disgust), and '失落感' (a sense of loss), and these are sparse next to the sensory imagery. Behavioral cues and suppression are present but secondary to the embodied and metaphorical rendering."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

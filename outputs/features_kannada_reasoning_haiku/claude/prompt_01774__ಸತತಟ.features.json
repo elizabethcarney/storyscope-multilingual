@@ -1,0 +1,67 @@
+{
+  "story_title": "ಸುತ್ತಾಟ",
+  "prompt_id": 1774,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears only in brief, scattered exchanges: the mother's call to Jenny, Jenny's greeting, a few lines at dinner, the mother's questions at the bedside, and a few self-addressed utterances at the mirror. Nearly all of the text is interior reflection, memory, and descriptive narration, so dialogue is present but rare. It is not enough to justify 'almost no dialogue' because the brief exchanges do carry key plot beats."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and interior. Jenny addresses herself, her mother, Dr. Clark, and the mirror, but never speaks to a reader or audience as such. Her statements like 'ನಾನು ಹೇಳಬೇಕಾದ ಒಂದು ಕಠಿಣ ಸಂಗತಿ ಇದೆ' ('there is a hard thing I must tell') are confessional self-address, not reader address. The closing italic passage is third-person and descriptive. The story therefore does not directly address the reader, so 'no direct address' applies, expressed as 'no' under the binary format rule."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has only a few explicit external references: Harry Potter (a named book the narrator says she wants to read), Martha's Vineyard and Oaxaca as real places, and passing mentions of a stock market, golf, and a school library book. Most figurative language is generic (a stone dropped in a well, a stopped clock, a fish thrown back), not allusive. The references are present but minor and do not shape the passage, so this fits 'one or two minor allusions' better than 'several allusions but not dominant'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is mostly a single interior thread following Jenny. Secondary strands exist but stay small: the mother's gradual, partial awareness ('I'm here'), the notebook of five pages, and the recurring Oaxaca fantasy. None of them grows into an independent arc with its own complications, so they are minor and do not make an ensemble of interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Jenny's lying with sympathy, presenting it as a 'protective shield' formed around abuse. It does not celebrate her as a heroic figure, and it does not frame her lying as a simple tragic flaw to be condemned. It also shows her self-deception ('I don't know which Jenny I am') and her partial, unfinished movement toward truth. The stance holds compassion and critical distance together, which fits a morally mixed evaluation."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story keeps a broadly linear spine, organized as numbered days from arrival to return home. Disruptions are frequent but mostly smooth. Memories of the night three years earlier, dream and imagined sequences in Oaxaca, and the meditation on time as a pool where all ages coexist are woven into present-day scenes rather than cutting sharply across them. The italic closing frame is the most abrupt shift, but it is brief. This is more than a straight chronology but well short of fragmented or disorienting temporal jumps, so a moderate rating fits."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Jenny's emotions are mostly conveyed through bodily sensations and figurative images: a stone dropped into a well stirs her stomach, a folded cloth describes her smile, a toothache-like fear persists, her muscles clench and her body freezes like a stopped clock, and tears are described as a single drop after years. Explicit labels appear only occasionally (e.g., 'I was frightened,' 'bitter laugh'). Behavioral cues are present but are usually interpreted through metaphor, and the emotions are not consistently ambiguous or suppressed, since Jenny articulates her inner states at length."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The physical action stays on Martha's Vineyard, moving among the family house (the upstairs bathroom, the bedroom, the kitchen), the beach, a restaurant, and the mall and school mentioned in passing. That is many locales within one region. Oaxaca, Mexico, is a dream and memory space rather than a place the character physically inhabits, so it does not raise the count to multi-regional. It is far more than the 2-4 locales of option 2, and the story never moves across the world in the physical plot."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

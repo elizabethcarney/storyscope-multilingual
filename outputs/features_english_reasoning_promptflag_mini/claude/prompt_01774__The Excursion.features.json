@@ -1,0 +1,96 @@
+{
+  "story_title": "The Excursion",
+  "prompt_id": 1774,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story is overwhelmingly narrated in descriptive and reflective prose, with only occasional brief quoted exchanges. Dialogue is present but sparse compared with the extensive narration and interior commentary, so the text is mostly narration rather than a dialogue-driven scene.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story centered on Jenny’s inner fragmentation and dread, but it does not require sparse dialogue or narration-heavy prose. The low dialogue proportion is a stylistic choice by the writer, not something explicitly specified by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration occasionally uses second person generically ('you'), but it does not directly address the reader or audience as an implied interlocutor; it remains internal and descriptive rather than apostrophic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story from Jenny’s perspective, but it does not ask for direct address to the reader. Any absence of fourth-wall breaking is therefore not directly dictated by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references and place-based allusions, especially to Oaxaca, Martha's Vineyard, Paris, the 7th arrondissement, the Eiffel Tower, and copal smoke as a cultural detail. These allusions help shape the texture of the passage, but they do not dominate it in the way a heavily allusive or intertextual work would.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly names several settings and motifs that naturally invite allusion: Martha's Vineyard, Oaxaca, the baths, and 'the man.' However, the specific density of additional references such as Paris, the 7th arrondissement, or the Eiffel Tower is not required by the prompt, so the allusive texture is only partly prompt-based and not the exact density value itself."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story meaningfully inhabits several distinct locales: the ferry, the rented house on Martha's Vineyard, South Beach/other beaches on the island, the kitchen/porch/second bedroom, the imagined 'baths,' and flashback scenes in Oaxaca. These are many places, but they are clustered around one main region of Martha's Vineyard plus one strongly recurring nonlocal past setting, rather than spanning multiple countries or regions in a broad travel narrative.",
+      "prompt_driven": true,
+      "prompt_basis": "a young girl whose reality constantly fragments between an innocent childhood vacation on Martha's Vineyard and a more menacing, adult world. Explore her unsettling habit of lying and her precocious, almost dissociative, understanding of the dread that permeates her existence, especially in the presence of \"the man\" and the strange, recurring landscapes of Oaxaca or the desolate baths",
+      "prompt_reasoning": "The prompt explicitly supplies multiple locales: Martha's Vineyard, Oaxaca, and the desolate baths. That makes a story inhabiting several distinct places strongly prompt-driven, even though the exact count and emphasis among them are writer choices."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around one central arc—Jenny’s shifting awareness of David and her mother’s relationship—with only a few secondary strands (her memories of Oaxaca/Consuela, the baths motif, and the father/Paris fiction). These interweave with the main plot but do not develop into fully separate subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a central conflict and a few recurring elements, but it does not call for any secondary subplot structure. The presence of one or two minor arcs is therefore a writerly elaboration rather than a direct requirement."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Jenny sympathetically and affirms her perceptiveness and survival, but it also leaves her mother and David morally complicated rather than purely villainous or heroic. The ending is reflective and mixed, emphasizing uncertainty, partial truths, and the necessity of lies/care rather than a clear moral judgment.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore her unsettling habit of lying and her precocious, almost dissociative, understanding of the dread that permeates her existence\n\nFocus on her internal struggle to reconcile these disparate experiences and the slow, inevitable creep of a predetermined fate.",
+      "prompt_reasoning": "The prompt pushes toward an ambivalent moral stance by asking for Jenny's internal struggle, her lying, and the 'slow, inevitable creep of a predetermined fate.' That framing invites sympathy without a simple heroic or condemnatory ending, so the mixed moral evaluation is largely prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters’ emotions are usually shown through sensory and metaphorical language—cold feet, red dust in her lungs, the weight of stones, machine sounds, tides, and white light—rather than by direct emotion labels. Feelings are inferred from bodily sensations and symbolic descriptions.",
+      "prompt_driven": true,
+      "prompt_basis": "a young girl whose reality constantly fragments\n\nExplore her unsettling habit of lying and her precocious, almost dissociative, understanding of the dread that permeates her existence\n\nFocus on her internal struggle to reconcile these disparate experiences",
+      "prompt_reasoning": "The prompt emphasizes Jenny's internal experience, dread, dissociation, and an unsettling atmosphere, which naturally supports emotion being conveyed through sensation and metaphor rather than direct labels. The exact dominant mode is still a stylistic realization, but it is strongly implied by the prompt's focus on subjective, fragmented consciousness."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps between present ferry/house/beach scenes, Oaxaca memories, the 'baths,' and future-tinged reflections within the same paragraphs. These shifts are frequent, abrupt, and highly disruptive to linear chronology, making temporal fragmentation a defining feature of the story.",
+      "prompt_driven": true,
+      "prompt_basis": "whose reality constantly fragments between an innocent childhood vacation on Martha's Vineyard and a more menacing, adult world\n\nand the strange, recurring landscapes of Oaxaca or the desolate baths, where time and truth seem to warp around her\n\nFocus on her internal struggle to reconcile these disparate experiences and the slow, inevitable creep of a predetermined fate.",
+      "prompt_reasoning": "The prompt directly requires fragmented reality between different places and states of being, plus recurring landscapes like Oaxaca and the baths. That makes non-linear, temporally disruptive storytelling highly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 4
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "Amateurs",
+  "prompt_id": 1123,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial narrative exposition and scene-setting, but dialogue appears regularly throughout key scenes and often drives the emotional and plot developments. Quoted speech is frequent, though it does not dominate over narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story centered on undercover interactions, an informant romance, and a police sting with gang violence. Those ingredients make dialogue likely and useful, but they do not require the story to have a frequent dialogue-to-narration balance specifically; that is a choice of execution."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small cluster of Prague locations: the Letňany warehouse, Kaufland parking lot, Horní Počernice decoy warehouse, Wenceslas Square restaurant, and briefly an apartment balcony. These are multiple locales, but all within one city/region rather than spanning many regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "while posing as a gardener in a Vietnamese marijuana growhouse on the outskirts of Prague. Following the meticulously planned police sting operation, a gang of amateur Czech criminals led by Emil storms the decoy warehouse",
+      "prompt_reasoning": "The prompt explicitly sets the story in one main place and a small number of supporting places around Prague: an undercover operation in a growhouse on the outskirts of Prague, plus the storming of a decoy warehouse. That constrains the story to a limited cluster of locales rather than many regions."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or an audience with 'you' in an interpellating way; any second-person usage is within dialogue or reported speech, not narrator-to-reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct reader address or fourth-wall breaking. It specifies subject matter and setting, but not narration style in that respect."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few mild external references, such as the Czech crime novel title, Kaufland, and a specific police/organizational context, but it does not rely heavily on allusion. These references support realism more than an allusive texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt supplies specific named entities and realistic criminal/police context, but it does not ask for an allusive style or references to external texts, myths, or brands. Any light allusion density is incidental to the chosen setting rather than required."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one main undercover-operation plot, with a small number of secondary arcs: the growing romantic relationship between Huk and Suong, and the decoy-warehouse/police-operation complication. These interweave with the central plot but do not form multiple independent ensemble threads.",
+      "prompt_driven": true,
+      "prompt_basis": "First Lieutenant Břetislav Hukvald, an undercover police officer, believes he has found true love with Suong, his informant, while posing as a gardener in a Vietnamese marijuana growhouse on the outskirts of Prague. Following the meticulously planned police sting operation, a gang of amateur Czech criminals led by Emil storms the decoy warehouse, forcing Huk to confront the blurring lines between genuine affection and calculated betrayal amidst the unexpected violence and tear gas.",
+      "prompt_reasoning": "The prompt mainly defines one central plot: an undercover officer in a growhouse during a sting, with a romance involving his informant and the raid by Emil's gang. Those elements imply at most a couple of secondary arcs, not multiple independent subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Huk sympathetically but does not present him as purely heroic: he lies for his job, manipulates Suong, and withholds the truth, while Suong is both a criminal-adjacent insider and an informant with understandable motives. The ending is humane and hopeful, but morally nuanced rather than fully affirmative or clearly critical.",
+      "prompt_driven": true,
+      "prompt_basis": "forcing Huk to confront the blurring lines between genuine affection and calculated betrayal",
+      "prompt_reasoning": "The prompt explicitly asks for Huk to confront blurred lines between genuine affection and calculated betrayal, which pushes the story toward moral ambiguity rather than a clean heroic or villainous stance. The character setup also makes him an undercover officer in a deceptive operation, supporting a mixed evaluation."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story repeatedly names emotions directly (e.g., 'shock,' 'calculation,' 'cold clarity,' 'patient skepticism,' 'focused attention'), rather than relying mainly on body sensations or only on actions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names emotional states and relational feelings directly, especially 'believes he has found true love' and the need to confront emotional conflict. That setup encourages explicit emotional labeling, though the exact method of conveying emotion is still a stylistic choice by the writer."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly chronological, but it includes several noticeable time shifts: a backstory introduction, a five-week discovery, an earlier three-month planning period, a mid-story acceleration to Friday, and an epilogue that jumps ahead weeks and then months. These shifts are frequent enough to disrupt linear flow, though not so extreme or constant as to make the story highly fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a single story premise and required events, but it does not require flashbacks, leaps in time, or any particular chronological structure. Time jumps are a narration choice rather than a direct consequence of the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

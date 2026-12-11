@@ -1,0 +1,67 @@
+{
+  "story_title": "被诅咒的奥尔菲欧",
+  "prompt_id": 1403,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and does not directly address the reader or audience with second-person خطاب; any 'you' appears only inside character dialogue or quoted speech within the story."
+    },
+    "PER_DIA_001": {
+      "value": 5,
+      "reasoning": "The story is largely narration and descriptive prose, but it contains substantial quoted dialogue throughout multiple key scenes (Lindsay/Danai, Lindsay/Pinhead, Lindsay/Jack). However, narration still clearly dominates overall, so the best fit is the highest dialogue-heavy option short of dialogue truly dominating."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: Lindsay’s apartment (including kitchen, bedroom, living room), the building’s lobby/outside entrance where Dana appears, the otherworldly domain with its corridors and torture chamber, and a few brief adjacent interior spaces implied within that domain. These are more than one locale but not a wide regional or international spread."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit external references, especially to the Hellraiser mythos (Pinhead/钉头鬼, Cenobites, puzzle box, pain/pleasure ideology), plus a few literary and cultural allusions such as Sylvia Plath and the conventional puzzle-box horror tradition. These references are significant and shape the text’s atmosphere, but they do not overwhelm the story to the point of dense allusive layering."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by one central arc: Lindsay’s confrontation with emotional numbness, the puzzle box, and her return to feeling. There is a secondary relational thread with Jack and a small support thread involving Darnay, but they function as extensions of the main arc rather than multiple interwoven subplot lines."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative ultimately treats Lindsay sympathetically and affirms her growth, but it does not frame her as purely heroic or morally exemplary. It presents her as compromised, frightened, and self-suppressing, while also acknowledging Jack’s good qualities and the mixed emotional costs of change. The stance is reflective rather than triumphalist."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly (e.g., fear, pain, longing, interest, relief, love, cry), and characters explicitly state what they feel and want, rather than relying mainly on indirect bodily cues or ambiguous suppression."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly proceeds in chronological order, but it contains several sharp temporal shifts: brief future references, extensive retrospective explanations, and especially the non-linear, fragmented account of the domain experience. These jumps disrupt straightforward flow fairly often, though not to the level of a fully discontinuous timeline."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

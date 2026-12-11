@@ -1,0 +1,67 @@
+{
+  "story_title": "NEVER ROOM WITH A COUPLE",
+  "prompt_id": 2651,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears only in a handful of brief lines ('You ever room with a married couple?', 'Don't,' 'My ankles...', 'He had a look on his face...', 'You think Joe ever figured out the truth of it?', 'Joe figured out enough'). Most of the text is narration or Allie's retold account in indirect speech, so dialogue is clearly present but rare. It is not 'almost none' because the key exchanges are dramatized through direct quotation, and it is far from frequent or dominant."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is narrated in first person by a dishwasher who recounts Allie's story to no one in particular. Allie speaks to the narrator within the scene (\"You ever room with a married couple?\", \"He wanted me to understand that\"), and the narrator never turns to an external reader or audience with phrases like \"you, dear reader\" or \"let me tell you.\" The only second-person address is in-scene dialogue directed at a fictional listener, which does not count as addressing the reader as such."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has no explicit allusions to literary works, myths, or famous brands. Its external references are mostly setting markers: the 1952 date, Harlem, 131st and 145th Streets, the post office, and playing numbers. These add period texture but are not allusions that shape the passage. Its figurative language is mostly original simile and metaphor (the tenant metaphor, the hurricane comparison), not borrowed reference. That makes the allusive density minor rather than absent, so the value is 2 rather than 1, and nowhere near the frequent or dense levels of 4 or 5."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of locales: the Camp Waukesha kitchen (the frame narrative), the Harlem apartment on 145th Street (the central flashback), and briefly the alley and hospital where Allie lands after his fall. Virginia and 131st Street appear only as passing references. The action is not spread across many places within one region or across several regions, so the two-to-four category fits best."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is essentially a single nested anecdote centered on Allie's affair, injury, and flight. The camp kitchen frame (heat, potatoes, Mrs. Petersen, baseball talk) provides atmosphere rather than a parallel arc. Fannie's borrowed ring is a plot mechanism within the main story, not a separate subplot with its own development."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Allie is culpable: he enters an affair with his friend's wife and flees in a way that causes his injuries. The narration, however, is self-exculpating and wry. He insists he never touched the ring and frames the affair as something that 'happened' to him. The ending, 'Joe figured out enough,' is pointed, and the story never fully excuses or condemns him, which fits a morally mixed stance rather than a tragic flaw or heroic affirmation."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story has one clear temporal jump: a frame set in mid-July 1952 at Camp Waukesha, which shifts into Allie's account of events three years earlier and returns to the kitchen. Within the embedded account, events mostly unfold in chronological order (October move-in, December arrangement, January ring incident, fall, hospital stay). The only mild disruption is that the ring's backstory, that Fannie borrowed it weeks earlier, is revealed after the confrontation, a small retrospective explanation rather than a sharp dislocation. The jumps are infrequent and gentle, so the score sits at the low-middle of the scale."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Allie's emotions are mostly conveyed through observable behavior: gripping the railing with both hands, the mechanical rhythm of peeling potatoes, setting down the peeler and looking at his hands, and his facial expression as the narrator reads it. Explicit labels appear only sparingly ('mechanical resignation,' 'mild philosophical resignation'), and character-internal bodily sensation is limited (the 'hands were not steady' detail is the closest). Figurative language like 'a hurricane means well' describes Joe's character more than the emotional states of the characters themselves, so embodied_sensations_and_metaphors fits less well. The ambiguity of the ending is a matter of withheld information rather than a consistent suppression of emotion, so consistently_ambiguous_or_suppressed does not fit."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

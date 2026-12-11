@@ -1,0 +1,67 @@
+{
+  "story_title": "The Red Badge of Courage",
+  "prompt_id": 1326,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "Direct quoted speech is minimal. The only quoted lines are Henry's \"Jim!\", Jim's \"Hello, Henry,\" and his \"Let be, Henry. Let be.\" Nearly everything else is rendered as free indirect narration, summary, or description, such as the reported talk of the wounded and the soldiers' rumors. The dialogue is far too sparse for the balanced, frequent, or dominant options."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales (the winter camp, dawn fog-filled fields, the first engagement at a fence line, woods, a squirrel-filled wood, roads with ambulances, a surgeon's station, the field where Jim dies, the crowded road, and the campfires at night). These all lie within one rural battle region, with no travel between distant regions or countries, so it exceeds the two-to-four-locale option but does not reach multi-regional scope."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The text opens and closes with an assistant-style frame that speaks directly to the user: \"I can do either of these right now,\" \"If you want, I can also...\" This is direct address to the audience as such. The Crane-style story proper contains no second-person address or narrator-to-reader appeals, so the \"yes\" rests on the framing material, which is part of the presented text."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story centers on Henry's inner arc, with a few secondary threads that run alongside it: Jim Conklin's death, Wilson's shift from boasting to quiet sympathy, and the tattered soldier's brief presence. These are real but minor and do not form multiple interwoven arcs or an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither glorifies nor condemns Henry. It shows his flight and shame, his vanity and craving for a 'red badge,' and his self-excusing rationalizations, while also granting him a hard-won, nuanced understanding that courage and cowardice coexist in every soul. The closing note holds his failings and his hope together, so the evaluative stance is mixed rather than heroic, tragic-flawed, or antiheroic."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage has several explicit external references: the named Stephen Crane style and the 'red badge of courage' motif, both drawn from Crane's own novel, which the story recasts with the same characters (Henry Fleming, Jim Conklin, Wilson). It also has lighter allusions to God's anger, a 'fate's crooked gift,' and the sleepwalker and ancient-instinct imagery. These references are real but not dominant. The texture is mostly carried by the narrative's own imagery rather than by dense external citation, so the score sits in the middle of the scale rather than at the top."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story's main narrative moves almost entirely in chronological order, following Henry from dawn through the day's battles, Jim's death, and the night's aftermath. The only real disruptions are brief retrospective reflections, such as the opening account of his earlier war-dreams, the recollection of his flight in the final section, and the list of images he sees again while lying awake. The meta-preamble before the story is a framing device rather than a temporal jump within the narrative. Because these breaks are few, brief, and do not scramble the sequence of events, a low rating of 2 fits better than 1 or any higher value."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often rendered through bodily sensation and figurative language rather than named feelings. Henry's panic 'rise in him with the speed of a flood,' his legs are 'shameless traitors,' his heart 'hammered,' his mouth 'became dry,' and shame 'arrived not as one feeling but as an army.' Explicit labels such as 'fierce joy,' 'envy,' and 'horror' appear, but less often than these embodied and metaphoric renderings. Behavioral cues carry much of the rest, but the narration usually pairs them with bodily or figurative description, so behavior-only conveyance does not fit as well."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

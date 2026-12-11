@@ -1,0 +1,96 @@
+{
+  "story_title": "Sleep",
+  "prompt_id": 1091,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story includes repeated quoted exchanges between Louis and Margaret, but most of the text is narration, description, and interior reflection. Dialogue is present and important, yet it does not dominate the page.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires a short story about Louis being woken repeatedly and investigating the house, but it does not specify how much dialogue versus narration to use. The low dialogue proportion is a stylistic choice by the writer, not something explicitly required by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in third person and never speaks to the reader or audience directly; all address is between characters.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a story about Louis and Margaret, but it does not require or imply direct address to the reader. Whether the narration stays away from fourth-wall breaking is an independent writing choice."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small cluster of connected spaces within one house: the bedroom, hallway/stairs, kitchen, dining room, and basement. These are distinct locales, but they are all part of the same domestic setting rather than many separate regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "a man routinely woken by his wife in the middle of the night because she hears phantom noises downstairs",
+      "prompt_reasoning": "True. The prompt explicitly situates the story in and around the house: Louis is woken in bed, goes downstairs, investigates the empty rooms, and returns upstairs. That naturally yields a small set of connected domestic locales."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and realistic, with no notable references to specific external texts, myths, historical events, brands, or cultural artifacts beyond ordinary objects and a single generic allusion to a survey crew in Minnesota. The craft-fair rooster and pharmacy thermostat are details, not allusions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a realistic domestic story with cold, weariness, and fragmented memories, but it does not call for external allusions. A near-total lack of allusion is a stylistic decision beyond the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story mainly follows one central nighttime episode, with only a small secondary thread about Louis's memory of past cold and Margaret's possible fear or anxiety. These elements deepen the main plot but do not form separate substantial arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt centers one main situation: Louis being woken, investigating, and returning to his wife. It mentions his memories of cold and his wife's fragility, but it does not require separate substantive subplots, so the presence of even minor secondary arcs is a writerly elaboration."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Louis sympathetically as caring and dutiful, but it also leaves uncertainty about whether Margaret's fears are valid and whether his practical skepticism is enough. The ending is emotionally unresolved rather than fully affirming or sharply critical.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore his deep weariness and quiet resignation ... and returning to a wife whose grip on reality seems increasingly fragile amidst the stillness of their aging home",
+      "prompt_reasoning": "True. The prompt explicitly frames Louis as weary and resigned while also emphasizing that his wife's reality seems increasingly fragile. That setup encourages an ambivalent treatment rather than a purely heroic or critical one."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is mostly linear, but it includes a substantial flashback to forty years earlier and a smaller time marker to eighteen months ago. These shifts are noticeable and interrupt the present-night sequence, though they are not constant or highly fragmented, so the disruption is fairly strong but not extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt does ask for memories of past struggles with extreme cold, which may lead to flashbacks, but it does not specify how often or how sharply the story should jump in time. The degree of chronological disruption is a choice made by the writer."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed mainly through bodily sensations, temperature, physical tension, and metaphors of cold/warmth rather than direct labeling; for example, Louis feels cold as something in his skin and lungs, and Margaret’s fear is shown through her grip and stillness.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore his deep weariness and quiet resignation as he performs the ritual of investigating the empty rooms, illuminating the silence with his flashlight, and returning to a wife whose grip on reality seems increasingly fragile amidst the stillness of their aging home",
+      "prompt_reasoning": "True. The prompt explicitly asks to explore Louis's weariness and the cold he dreads, plus his wife's fragile state, which strongly invites emotions to be shown through bodily sensation, temperature, and physical ritual rather than direct emotional labels."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

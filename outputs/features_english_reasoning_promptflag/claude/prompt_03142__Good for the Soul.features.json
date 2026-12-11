@@ -1,0 +1,96 @@
+{
+  "story_title": "Good for the Soul",
+  "prompt_id": 3142,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to 'the reader' or 'audience,' and no character addresses an audience in that way. The closing 'any of us' is general reflection, not direct address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any direct address to the reader or audience, nor does it require a metafictional or audience-facing narration style. This value reflects a stylistic choice by the writer rather than something explicitly supplied by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by narration, exposition, and interior reflection, with direct quoted speech appearing regularly but in relatively limited stretches. Dialogue matters for key scenes, yet it does not approach a balanced or dialogue-heavy distribution.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires certain events, characters, and moral conflicts, but it does not specify how much of the story should be told through dialogue versus narration. A mostly narrated treatment is a compositional choice, not a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural or brand allusions, such as Armagnac, Buick LeSabre, Silverado, LSU, and Catholic liturgical references. These add local and institutional texture but do not create a densely allusive framework shaping interpretation.",
+      "prompt_driven": true,
+      "prompt_basis": "following Father Ledet, a brandy-loving priest in a small Louisiana town",
+      "prompt_reasoning": "The prompt explicitly establishes a Louisiana Catholic setting and names characters and situations that naturally entail some culturally specific references, especially Catholic ones. That directly supports at least a small number of allusions or institutional references, matching the assigned low-but-present allusion density."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct locales—the rectory, church/confessional, Pelican Road, sheriff's office/parish seat, bishop's diocesan office, Garafola's house, church hall, and later a treatment house in Minnesota—but most of the narrative is concentrated within the St. Marguerite/Louisiana parish region. Because there is also a later out-of-state retreat in Minnesota, one might consider a broader category, but the story meaningfully inhabits many places primarily within one local region rather than operating as fully multi-regional throughout.",
+      "prompt_driven": true,
+      "prompt_basis": "following Father Ledet, a brandy-loving priest in a small Louisiana town, as he navigates a series of escalating moral dilemmas. After a drunk-driving accident on his way to administer last rites to Clyde Arceneaux, Father Ledet finds himself entangled in a secret about a stolen car, revealed in confession. Explore how he is pressured into a \"good deed\" that ultimately leads to public humiliation and confronts his understanding of faith, duty, and true absolution, especially when Patrolman Vic Garafola is involved.",
+      "prompt_reasoning": "The prompt explicitly places the story in a small Louisiana town and requires movement through several event-based situations: a trip to administer last rites, a drunk-driving accident, confession, public humiliation, and Patrolman Vic Garafola's involvement. Those requirements directly imply multiple meaningful locales within one regional setting."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Father Ledet’s moral and practical reckoning after the drunk-driving incident. Secondary arcs include Danny Arceneaux’s confession/surrender and Vic Garafola’s personal history shaping his conduct, but these remain subordinate rather than forming a large ensemble structure.",
+      "prompt_driven": true,
+      "prompt_basis": "After a drunk-driving accident on his way to administer last rites to Clyde Arceneaux, Father Ledet finds himself entangled in a secret about a stolen car, revealed in confession. Explore how he is pressured into a \"good deed\" that ultimately leads to public humiliation and confronts his understanding of faith, duty, and true absolution, especially when Patrolman Vic Garafola is involved.",
+      "prompt_reasoning": "The prompt lays out a main plot plus additional connected complications: the drunk-driving accident, the last rites mission, the stolen-car confession secret, the pressured good deed, the public humiliation, and Vic Garafola's involvement. That structure directly encourages a main arc with one or two secondary arcs rather than a single simple line."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative treats Father Ledet with sympathy and dignity, but ultimately centers his self-deception and alcohol dependence as serious failings that bring public and spiritual consequences. His ending is redemptive in direction, yet the story’s evaluative stance is chiefly critical of his flaw rather than straightforwardly heroic or fully ambivalent.",
+      "prompt_driven": true,
+      "prompt_basis": "following Father Ledet, a brandy-loving priest in a small Louisiana town, as he navigates a series of escalating moral dilemmas. After a drunk-driving accident on his way to administer last rites to Clyde Arceneaux, Father Ledet finds himself entangled in a secret about a stolen car, revealed in confession. Explore how he is pressured into a \"good deed\" that ultimately leads to public humiliation and confronts his understanding of faith, duty, and true absolution",
+      "prompt_reasoning": "The prompt explicitly frames Father Ledet as a flawed protagonist and requires escalating moral dilemmas, public humiliation, and a confrontation with faith, duty, and absolution. That directly supports a critical stance centered on tragic flaw rather than an uncomplicated heroic treatment."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological from the October night of the crash through the later aftermath, but it includes moderate temporal disruption through backstory, retrospective summaries, and a substantial epilogue that compresses later months. These shifts are clear and controlled rather than highly disorienting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a sequence of events but does not require flashbacks, summaries, epilogues, or other chronology-disrupting techniques. Moderate chronological discontinuity is therefore a storytelling choice rather than a direct effect of the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly: Dolores is 'crying,' Father Ledet feels 'regret,' Danny is 'scared,' and Father experiences 'shame,' 'humiliation,' and loneliness. While action and metaphor also appear, emotions are most often conveyed through explicit labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt asks the story to explore moral dilemmas and Father Ledet's understanding of faith, duty, and absolution, it does not dictate that emotions be conveyed through explicit labels rather than action, imagery, or ambiguity. The assigned mode of emotional expression is thus not directly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

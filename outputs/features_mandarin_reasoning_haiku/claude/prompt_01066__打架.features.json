@@ -1,0 +1,67 @@
+{
+  "story_title": "打架",
+  "prompt_id": 1066,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears throughout: the opening exchange with Dan, the Percy rehearsal, Mrs. Bevan's questioning, and the closing with the narrator's mother. However, long stretches are given to narration and description, including the house's exterior and interior, the painting of the purple forest, the narrator's reflections on the 'well' and the 'inverted library,' and the closing passages. Speech is substantial but does not dominate, and it is not confined to brief narrative linking, so the balance sits in the middle of the scale."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator's \"you\" and the phrase \"这话要是说给贝文太太听\" are hypothetical or aimed at characters. Every direct second-person address (\"你的黑眼圈\", \"你看，这是紫水晶\", \"你们这首二重唱\") is spoken by a character to another character, and the narration never turns to an implied reader or audience. The closing lines (\"这就够了\") are reflective and stay within the story world. Note that this feature is labeled binary but lists three values, so I used the listed value rather than yes/no."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small number of physical places in one town: the school playground and nurse's station, the Wamley house (with its hallway, dining room, studio, and living room), and Hazel Lane with the mother's pickup corner. The rooms within Wamley could be read as many locales, but they form one building. The imagined inner worlds (the purple forest, the inverted library, the well) are not physical locales. Because the physical settings fall within two to four distinct places, this is closer than 'many within one region,' though the choice is somewhat borderline."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: the nursery song 《两只老虎》 (a cultural artifact central to the plot, repeated and reworked), musical terms (ritardando, forte, con spirito), the Victorian architectural style, the planet Saturn in the '土星' simile, and a Western-style 'Victorian' house with a bowler-like hat. However, these do not dominate the texture. The prose relies mainly on invented imagery, domestic detail, and original metaphor (the inverted library, the purple forest, the well), so the density falls at 'several but not dominant' rather than 'frequent' or 'very dense'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has a few secondary threads: the Roger Moores fight, which is left open; Mrs. Bevan's recurring interference and her piano anecdote; and the rehearsal and performance with Percy. None of these becomes a fully developed, interwoven arc. The main line is the growing friendship with Dan, carried mostly by the shared painting of the well. The secondary threads are minor and mostly episodic, so the count is one or two, not an ensemble of interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently sympathizes with Olly and never judges him critically. His fight is framed as a justified, even 'polite' response to Roger's provocation, and his self-deprecating humor is affectionate rather than condemning. He ends the story having gained a friend, a shared imaginative project, and a sense of belonging, with the narration endorsing his inner life and his openness. The stance is warm and affirming rather than tragic, subversive, or morally conflicted, though his heroism is modest and understated rather than grand."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, following one afternoon from the fight and the nurse's office through Persy's rehearsal, Mrs Bevan's visit, and the mother's pickup at 5:05. Disruptions are light and few: a retrospective opening frame ('那天打架，说到底…'), brief analepses such as '后来我发现那些是他收集的矿石标本' and '我事后想了很久', and a single forward jump to 'the next day' at the end. These are sparse and do not fragment the sequence, so the rating sits at the low end of the scale rather than the middle."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensation and figurative comparison rather than labels. Olly's state is shown through the taste of rust on his lip, the throbbing of his eye, and the cold of the purple crystal. Other characters' feelings are rendered through images such as Mrs. Bevan's voice being 'like a trumpet in a string quartet,' the house 'breathing' or 'stretching,' and Dan's hands feeling like 'a handful of small bird claws.' Explicit labels appear only occasionally (e.g., 'I began to like this place,' 'we were puzzled'), and the story does not rely on consistent ambiguity or suppression."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

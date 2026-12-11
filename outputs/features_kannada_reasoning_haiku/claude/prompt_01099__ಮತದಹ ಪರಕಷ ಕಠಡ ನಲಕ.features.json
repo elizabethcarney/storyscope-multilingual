@@ -1,0 +1,67 @@
+{
+  "story_title": "ಮೃತದೇಹ ಪರೀಕ್ಷಾ ಕೊಠಡಿ ನಾಲ್ಕು",
+  "prompt_id": 1099,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct locales: the Delta-area swamp where Cottrell is bitten, the county office, the hospital morgue (Examination Room Four), the ICU, and the family home. All of these sit within one regional setting (Middlesex County and its surrounding area) with no travel to other countries, worlds, or distant regions. Because the locales are numerous rather than just two to four, 'many within one region' fits better than 'two to four locales.'"
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: National Geographic and Smithsonian as named publications, the 1998 article, the biblical 'Samaritan' (ಸಾಮರಿಟನ್), the clinical concept of locked-in syndrome, and the 'Happy Hav' workplace nickname. These are real and noticeable, but they are supporting details rather than the main texture. Most of the passage relies on internal monologue, sensory detail, and procedural medical description, not on a dense web of allusions. That places it above 'one or two minor' and below 'frequent allusions that shape the passage.'"
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by a single main thread: Cottrell's struggle to signal that he is alive before the autopsy. Secondary threads, such as his estranged daughter Rachel waiting at home, the ex-wife's departure, and the hospital staff's budget and scheduling chatter, are present but brief and do not form substantive interwoven arcs. That places the story above 'no_significant_subplots' but well short of 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative presents Cottrell as a disciplined, resourceful, and ultimately vindicated protagonist. He keeps his mind clear under pressure, works methodically to communicate, and is rescued. His flaws are not a driver of his downfall, and his survival is framed as the result of his own persistence, so the stance is affirmative rather than critical, tragic, ambivalent, or subversive."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Most of the story is interior narration of Havard's sensations, thoughts, and memories, especially in parts 1, 3, 5, 6, 7, 9, and 10. Quoted speech appears mainly in the hospital sections (parts 2, 4, 8, 11, 13, 14, 17, 18), and those exchanges are short, mostly from other characters, with little narrative linking. Dialogue is present throughout but occupies a minority share, closer to rare than balanced. Havard himself speaks very little until the late chapters."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is told in close third person, and the narration never speaks to a 'you' who is the reader or audience. Characters address one another (the morgue staff, Dr. Fernandez speaking to Havard, Rachel), but those are in-world exchanges, not direct address to the reader as such. The coda's letter is an internal document, not an address to the reader. The listed values are inconsistent with the binary rule, so I used 'no' for the absence of direct address, following the response format rules."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The core present-moment narrative moves forward in near-chronological order, from waking in the body bag to the autopsy room and then recovery. Disruption comes from a few clearly marked memory sections (Parts 3, 5, and 7) that backtrack to the snake bite, a 1998 article, and his estranged family, plus a brief flash-forward coda three months later. These jumps are signposted and recurring but not frequent or sharply scrambled, so a moderate rather than high score fits."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly rendered through bodily sensation and metaphor rather than labels or action alone. Fear is described as a seed that sprouts and takes root, with a sensation of acid boiling in the chest. Pain is felt as muscle tension and a tightening in the chest, and rage as a churning, surging feeling. Explicit labels such as 'ಭಯ' (fear) and 'ಕ್ರೋಧ' (anger) do appear, but they are secondary. Behavioral cues are present, such as the finger movements and the humming, but they serve mainly as physical expressions of inner states rendered through the body."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

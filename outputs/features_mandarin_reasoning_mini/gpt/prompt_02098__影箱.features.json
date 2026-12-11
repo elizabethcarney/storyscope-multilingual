@@ -1,0 +1,67 @@
+{
+  "story_title": "《影箱》",
+  "prompt_id": 2098,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to the reader or audience directly; it remains fully third-person and immersive, addressing only characters within the story world."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted exchanges between the four men, especially during the confrontation, but these are interwoven with long stretches of narration, exposition, and descriptive scene-setting. Dialogue is frequent, yet it does not dominate the text."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on the London Bloomsbury townhouse sitting room and its hidden adjoining密室, with important flashbacks to an Egyptian tomb and later references to other European locations. However, the present action mainly inhabits two to four distinct physical locales rather than many separate regions."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit allusions and cultural references, especially to London social life, Egypt, mummies, ancient tombs, and terms like 'Shaddowwes Box,' but these references serve the story rather than dominate it. The texture is allusive, yet not densely dependent on external texts or a large web of named sources."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story repeatedly names emotions directly (e.g., fear, anger, fatigue, calm, dread, pity), and characters often state their feelings or emotional states explicitly rather than relying only on subtext or bodily cues."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one main revenge plot. There is also a secondary arc about the protagonist's identity concealment and the history of the Egyptian expedition, but these function as backstory and setup rather than multiple interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative frames the protagonist as both a wronged victim and a morally dark avenger. While his retaliation is understandable and presented with a strong sense of justice, the story also emphasizes its cruelty, obsession, and psychological corruption, so the stance is not fully affirmative or purely tragic-critical."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly linear within the present-night frame, but it includes a substantial flashback to events 16 years earlier in Egypt and several retrospective references to intervening years. These temporal jumps are meaningful but not constant or highly fragmented, so the disruption to chronology is moderate rather than extreme."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

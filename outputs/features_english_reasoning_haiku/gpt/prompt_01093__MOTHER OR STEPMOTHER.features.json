@@ -1,0 +1,67 @@
+{
+  "story_title": "MOTHER OR STEPMOTHER",
+  "prompt_id": 1093,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly all of the narrative action takes place on Platform Number Three of one railway station, including the confrontation, the questioning, and the departure. Other places (the temple tank, the bazaar, the caravan ground, the widow's kitchen near the old bridge) appear only in characters' backstory or testimony, not as settings the story dramatizes. The train carries the women away, but the story ends on the platform, with the station master and Bhairon Singh left behind. The story therefore inhabits one primary physical locale, not a set of distinct locales."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to a 'you' who is the reader or audience as such. Characters address each other: Bhairon speaks to the two women ('Listen to me,' 'Names.') and to the station master, and the women argue with one another. The only 'you' lines are in-world dialogue aimed at characters, not at the reader. The response-format rules call for 'yes' or 'no' for binary features, but this feature's allowed values are three-way, so I used the closest listed option, 'no direct address.'"
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Dialogue is a major mode throughout, especially in the central confrontation, where rapid exchanges between Sita, Rukma, and Bhairon Singh dominate. Substantial narration remains, including the opening scene-setting, Bhairon's background, and the closing reflection. That narration mostly links and frames the dialogue rather than outweighing it, so the story fits 'frequent dialogue with narrative linking' better than a balanced mix or a dialogue-dominated text with minimal exposition."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several allusions to external cultural material, but none dominates the texture. The name Sita evokes the Ramayana, and her exile and trial echo its themes of abandonment and doubt. The name Mohan points to Krishna. The central device, a contested child divided between two claimants and a judge who proposes a resolution, echoes the Judgment of Solomon, and the 'tearing him in two' line makes that echo explicit. There are also passing references to the goddess and to sadhus and shrines. These allusions are woven into a realist, largely self-contained narrative and are not dense enough to shape the passage throughout, so the best fit is 'several allusions but not dominant' rather than frequent or very dense."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the custody dispute over the infant. Secondary threads are present but remain subordinate: the station master's pressure to clear the platform, Bhairon's memory of his widowed sister and daughter (which supplies the resolution's model), and the caravan's need to catch the train. These are substantive enough to add texture and motivate the ending, but they do not form multiple interwoven arcs or an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Bhairon Singh is the central protagonist, and the narrative endorses his arc. He begins as a rigid believer in order and ends by recognizing that truths can arrive divided, and his improvised mercy is presented as sound and worthy ('an experiment in mercy'). The story does not punish him for acting outside strict law, though it gently shows the limits of his authority through the station master's challenge. Its stance is sympathetic and affirming rather than critical, tragic, ambivalent, or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main action unfolds in a largely linear sequence on one platform over a single noon-to-departure span. Backstory arrives through clearly signposted accounts (Sita's and Rukma's testimonies, Bhairon's memory of his daughter's infancy), and a brief flash-forward closes the story. These analepses and the closing prolepsis are noticeable but few and cleanly framed, so they do not sharply disrupt chronological flow. Higher values would require more frequent or disorienting jumps."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story mostly conveys emotion through bodily sensation and figurative language. Sita's eyes are 'red as if she had... spent all morning weeping,' her voice 'cracks,' and her face 'had gone white.' Rukma's 'jaw hardened' and her 'throat worked.' Bhairon feels 'irritation rise' and 'sweat gathered under his cap.' Metaphors carry much of the feeling: the women are 'locked horn to horn,' Sita reaches 'like someone reaching over the edge of a well,' and Bhairon feels a reconciliation 'like a shift in wind before rain.' Explicit labels appear only occasionally ('horror,' 'wonder, or sorrow, or both'), and behavioral cues are present but usually paired with bodily detail. Emotions are not consistently suppressed or ambiguous, so that option does not fit."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

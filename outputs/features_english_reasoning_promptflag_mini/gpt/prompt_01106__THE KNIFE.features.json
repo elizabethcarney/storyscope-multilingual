@@ -1,0 +1,96 @@
+{
+  "story_title": "THE KNIFE",
+  "prompt_id": 1106,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is internally referential and largely avoids explicit outside allusions. It contains no notable references to myths, history, brands, or cultural artifacts beyond generic mentions like films and police, which function as comparisons rather than true allusive texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a domestic home-invasion story from Harriet's perspective, with no requirement for any outside references, allusions, brands, myths, or historical/cultural citations. So a low allusion density is not directly forced by the prompt, even if it is a natural stylistic choice for this kind of story."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration speaks about the reader in a reflective, essayistic way at times, but it never directly addresses the reader or audience with second-person apostrophe or explicit direct address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story from Harriet's perspective and does not instruct the narrator to address the reader. A non-direct-address narration is therefore a choice, not an explicit prompt requirement."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is primarily narrated prose with extensive interior reflection and description. Direct quoted speech appears regularly in key moments, but it does not dominate the text; narration and interior access clearly outweigh dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue versus narration the story should contain. It requires a short story and certain events, but the balance of quoted speech and narration is left to the writer."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story overwhelmingly centers on one house, especially the kitchen, hall, dining room, staircase, and bedroom within it. Other places are only briefly mentioned in passing (police, neighbors, outside street) and do not function as meaningful additional locales.",
+      "prompt_driven": true,
+      "prompt_basis": "a home invasion by a lanky red-haired man and his accomplice",
+      "prompt_reasoning": "The prompt strongly centers the action in one house during a home invasion, naming interior spaces like Harriet's bedroom and the house itself. That makes a single-primary-location structure directly prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on the home invasion and the mother's efforts to protect Bonnie. There are only minor secondary strands, such as the husband's arrival and the police investigation, but they function as aftermath and support rather than fully developed subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mainly requires one central plot: Harriet coping with the invasion and protecting Bonnie. It does mention secondary elements like valuables and the man in the bedroom, but it does not explicitly call for additional subplot arcs, so the limited subplot density is not directly imposed."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative presents the protagonist as both courageous and compromised: she protects her daughter, but also complies with the robbers, feels shame, and questions her own choices. The ending is sympathetic and not condemnatory, yet it remains morally complex rather than purely heroic or tragic-flawed.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the deep internal conflict between Harriet's desperate attempts to protect Bonnie and her own psychological rationalizations when faced with the man with the knife in her bedroom.",
+      "prompt_reasoning": "The prompt explicitly asks for 'deep internal conflict' and 'psychological rationalizations' as Harriet tries to protect Bonnie while facing the intruders. That setup naturally pushes toward a morally mixed, sympathetic-but-compromised stance rather than a purely heroic one."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear and scene-based, but it repeatedly interrupts the present action with retrospective reflection ('I have revisited that brief walk...', 'There are moments one returns to...') and later expands into aftermath and memory. These jumps are noticeable and affect pacing, though they do not create a highly fragmented or heavily nonchronological structure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require flashbacks, retrospective jumps, or disrupted chronology. It asks for a short story about a home invasion, but the amount of temporal discontinuity is a separate structural choice by the writer."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story conveys emotion mostly through bodily reactions, gestures, and actions—e.g., trembling hands, forced calm, clutching Bonnie, the narrator's physical stillness and compliance—rather than explicit emotion labels or sustained metaphorical descriptions. Emotions are often inferred from what characters do and how they speak.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for internal conflict and psychological rationalization, which concerns interiority, but it does not specify that emotions must be conveyed mainly through physical behavior and action rather than explicit labels or metaphor. That mode of expression is therefore not directly dictated by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

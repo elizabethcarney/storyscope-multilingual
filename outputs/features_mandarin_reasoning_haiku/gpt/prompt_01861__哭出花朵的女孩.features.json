@@ -1,0 +1,67 @@
+{
+  "story_title": "哭出花朵的女孩",
+  "prompt_id": 1861,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never turns to a 'you' who is the reader or audience. The second-person 你 appears only in dialogue between characters (the priests and villagers speaking to Olivia, Panos speaking to her). The closing references to 'later stories' and what 'people come to say' are impersonal retrospective framing, not an address to the reader."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly summary and exposition about Olivia's gift, the villagers' demands, and Panos's role. Direct speech appears only in a handful of short exchanges: the suppliers' 'just one flower' lines, the villagers' pleas, and the Olivia–Panos argument about fate and offering. That is more than the near-absence described by option 1, since several dialogue exchanges do occur. But it falls well short of a balanced mix, and dialogue never drives scenes or dominates the text, so option 2 fits best."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story stays within one region: a village at the foot of Arcadia. Its locales are the village itself, the temple and its steps, the stone house at the village edge with its rosemary and sage, the olive grove, and a neighboring village. These are several distinct places, but they all sit within one small area. Distant visitors are mentioned without any story action taking place there, so the story does not reach multi-regional or multiworld scope, and the many distinct spots rule out a two-to-four-locale count."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains only a few explicit external references: the place name Arcadia (a classical pastoral allusion), the name Panos (possibly evoking Pan), and the olive grove and temple setting. Its mythic flavor comes mostly from generic motifs such as priests, sacrifice, and divine favor rather than named myths, historical events, or cultural artifacts. Those references are too sparse to shape the passage, so the density sits at the minor end rather than the several-allusions or dense-texture levels."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Olivia's exploitation by the village and priests. The Panos marriage thread is a real secondary arc that interweaves with it, since their marriage strain drives the climax. Other figures (the young lovers, the widow, the sick child's family, the priests) appear mostly as brief vignettes rather than developed arcs, so the story does not sustain multiple interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative sympathizes with Olivia's kindness but explicitly critiques her inability to refuse. Her self-sacrificing compulsion to satisfy others' needs causes her suffering and damages her marriage. The closing line, that goodness which only turns outward will hollow her into 'an empty garden,' frames her flaw as the thing she must learn to overcome. This favors a critical reading over a purely affirmative or ambivalent one, and the story does not treat her as antiheroic."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told largely in chronological order, moving from Olivia's birth through her growing fame, marriage, the spring sacrifice, and the aftermath. Disruptions are minor and few: the opening frames the birth through what her mother later recounted, the 'legend' passage summarizes years at once, and the closing paragraphs look forward to 'later stories' and the village's future memory. These are brief prolepses and summaries rather than sharp, repeated jumps, so the disruption is low, not absent (which would be 1)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensation and figurative language. Olivia's sorrow becomes flowers from her tears, her heart is 'a block of ice' kept at her chest, her hands are cold and trembling, her voice is 'as light as ashes', and Panos's helplessness is 'on the verge of shattering'. Explicit labels appear occasionally ('厌恶悲伤', '渴望幸福', '负罪的痛感'), and behavioral cues such as her lowered head and her going out to the temple steps also appear. Still, the dominant mode is embodied metaphor, so the other options fit less well."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

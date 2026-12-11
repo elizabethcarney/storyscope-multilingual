@@ -1,0 +1,96 @@
+{
+  "story_title": "Australia's Most Famous Ghost",
+  "prompt_id": 1065,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks directly to the reader or an audience; it remains third-person and observational throughout.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story about James Farley encountering Frederick Fisher’s apparition, but it does not ask the narration to address the reader directly. A third-person, non-immersive narration is a writerly choice, not something explicitly specified by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains one clear historical/cultural reference to Frederick Fisher and the Campbelltown setting, but it does not rely on a dense network of allusions. The style is mainly original narrative rather than intertextual.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names Frederick Fisher and Campbelltown, which encourages some historical reference, but it does not require a densely allusive style. The level of allusion beyond those named elements is up to the writer."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story is mostly narrated exposition and description, but it includes several direct quoted speech moments such as Farley saying 'Fisher?' and references to spoken testimony. Dialogue is present enough to matter, though it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the main events and characters, but it does not say how much dialogue to use. The proportion of quoted speech versus narration is therefore a stylistic choice rather than a direct consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is driven by one main arc—Farley’s encounter leading to the discovery of Fisher’s body—with only a slight secondary thread of the town’s rumors and investigation, not multiple interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a single main plot arc: Farley encounters Fisher’s ghost, the event exposes a crime, and authorities find the body. It does not specify additional subplots, so the presence of only one or two minor secondary threads is prompt-compatible but not explicitly required."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The story ultimately endorses Farley’s honesty and courage: he reports what he saw, helps expose the murder, and is framed as a trustworthy agent through whom justice is achieved.",
+      "prompt_driven": true,
+      "prompt_basis": "James Farley, a respected farmer in Campbelltown, encounters the spectral form of Frederick Fisher on a fence rail late one night, its dead eyes and terrifying moan pointing toward the creek, forcing Farley to grapple with the supernatural event that exposes a heinous crime and leads authorities to Fisher's mutilated body",
+      "prompt_reasoning": "The prompt presents James Farley as a respected farmer who is forced to grapple with the supernatural event and leads authorities to Fisher's mutilated body, which strongly points toward a morally affirmative portrayal. His role in uncovering the crime is built into the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of places: Campbelltown/township, the rural road and surrounding paddocks near Fisher’s property, the creek bank where the body is found, and the home/town meeting spaces where Farley reports what he saw. These are several distinct locales, but all remain within one region rather than ranging widely.",
+      "prompt_driven": true,
+      "prompt_basis": "James Farley, a respected farmer in Campbelltown, encounters the spectral form of Frederick Fisher on a fence rail late one night, its dead eyes and terrifying moan pointing toward the creek, forcing Farley to grapple with the supernatural event that exposes a heinous crime and leads authorities to Fisher's mutilated body",
+      "prompt_reasoning": "The prompt explicitly situates the story in Campbelltown and requires the creek and the site of Fisher's body discovery, which naturally implies several nearby local locales rather than just one. The limited set of places is therefore a direct consequence of the prompt's required setting and events."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly linear, moving from Farley’s ride, to the apparition, to the next day’s search and aftermath. It includes a small number of temporal shifts, such as moving from the night scene to the next morning and later to 'for years afterward,' but these are limited and not sharply disruptive to the overall chronology.",
+      "prompt_driven": true,
+      "prompt_basis": "encounters the spectral form of Frederick Fisher on a fence rail late one night, its dead eyes and terrifying moan pointing toward the creek, forcing Farley to grapple with the supernatural event that exposes a heinous crime and leads authorities to Fisher's mutilated body",
+      "prompt_reasoning": "The prompt requires a nighttime encounter, a subsequent exposure of the crime, and the later discovery of the body, which inherently creates a mostly linear sequence with a small amount of time progression. However, the exact handling of any flashbacks or later summary is not specified, so only the basic chronological shape is prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story conveys emotion mostly through visible reactions and physical behavior—Farley’s shaking hands, tightened throat, trembling horse, and the constables retching—rather than through direct emotional labels or sustained internal metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires visible supernatural fear and investigation, but it does not specify that emotions must be shown mainly through bodily reactions instead of labels or internal reflection. That is a stylistic choice by the writer, not a direct prompt constraint."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

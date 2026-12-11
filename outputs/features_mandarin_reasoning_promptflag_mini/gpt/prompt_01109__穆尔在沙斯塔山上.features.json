@@ -1,0 +1,96 @@
+{
+  "story_title": "《穆尔在沙斯塔山上》",
+  "prompt_id": 1109,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience as 'you' in a presentational, second-person sense. Any 'you' in the story occurs within the character’s imagined or internal dialogue, not as narration addressing the external reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the content and setting of the story, but it does not require the narrator or any character to address the reader directly. So the absence of fourth-wall breaking comes from the writer's choices, not from the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the summit/high slopes of Mount Shasta, the lower descent/forest line, and the nearby sheltering rock ledge/rock overhang used afterward. These are distinct physical locales, but not a wide regional or international range.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires only a mountain-top survival scenario: Muir and Bixby are \"被困在沙斯塔山的山顶\" and hiding in a mud vent. That strongly points to one main locale, and perhaps nearby variations around the summit, but not to multiple distinct locales. The exact number of locales is still a storytelling choice."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story is primarily narration and description, but it includes recurring direct speech between Mu尔 and Bixby, especially during the mountain sequence. Dialogue is frequent enough to shape scenes, though it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story with Muir and Bixby in an ordeal, which makes dialogue plausible, but it does not specify how much direct speech should appear. The dialogue proportion is therefore not directly dictated by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear external references, chiefly to John Muir and his writings/legacy, but it does not rely on a dense network of allusions. Its texture is primarily original descriptive prose rather than intertextual reference.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names John Muir and Jerome Bixby and invokes Muir's experience of nature, which can invite some historical or literary reference, but it does not require explicit allusions beyond those names. The low allusion density is thus not directly specified by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single survival-and-revelation arc centered on Muir and Bixby on the mountain. There are a few secondary threads, such as the contrast between scientific observation and spiritual awe, but they function as thematic layers rather than substantial separate subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt is centered on a single survival event and a related inner struggle, so it naturally suggests a mostly unified plot with at most one thematic secondary thread. That said, whether the story includes one or two minor subplots is still a writerly choice rather than an explicit prompt requirement."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately presents Muir positively: he is courageous, reflective, and morally enlarged by the ordeal. Although he is challenged and humbled, the story affirms his character and vision rather than criticizing a fatal flaw or treating him as antiheroic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly focuses on Muir's inner struggle and transformative vision, which encourages a sympathetic portrayal, but it does not directly state the story's moral stance toward him. The affirmative heroic treatment is an interpretive choice, not a required prompt feature."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story directly names emotions and mental states such as fear, awe, shame, gratitude, and terror, rather than relying mainly on indirect behavioral cues or purely somatic description.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore Muir's inner struggle between scientific observation and transcendent experience, but it does not specify that emotions must be explicitly labeled rather than shown indirectly. The mode of emotional expression is therefore not directly dictated by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly and sharply jumps across time: from the present mountain episode to extended flashbacks, then to an intense visionary sequence spanning geologic eras, and later back to the aftermath and years-later reflection. These shifts are frequent and strongly disrupt linear chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly calls for a vision of \"深远的地质时间\" and a deep internal conflict during the mountain ordeal, which naturally invites major temporal shifts beyond the immediate present. However, the exact frequency and sharpness of chronological discontinuity are not explicitly required, so the extreme level is not directly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 0,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

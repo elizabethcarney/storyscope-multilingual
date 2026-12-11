@@ -1,0 +1,96 @@
+{
+  "story_title": "咖喱牛",
+  "prompt_id": 2567,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to a reader or audience directly; it remains third-person and observational throughout.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about specific events on a farm, but it does not ask for direct reader address or any fourth-wall breaking. So the absence of direct address is a writerly choice, not something required by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted speech and repeated dialogue exchanges, but narration and descriptive exposition still dominate overall, so dialogue is frequent rather than balanced or dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story of about 2000 Chinese characters/words and specifies certain events, but it does not require a particular amount of dialogue. The balance between dialogue and narration is therefore not directly prompt-determined."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and does not rely on overt references to external texts, myths, history, brands, or cultural artifacts. It uses a few general religious and regional terms, but these are not explicit allusions in the strong sense required for a higher score.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt itself names a farm in Michigan and characters like Phoebe, Patience Aunt, and Reverend Huggins, but it does not ask for allusions to external texts, myths, history, brands, or cultural artifacts. The lack of dense allusion is not directly imposed by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly stays on Patience Aunt's farm, but it meaningfully uses a few distinct physical places within that setting: the white farmhouse/porch, the barn, the cowshed, and the surrounding farmyard. It does not move across many regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "这座混乱不堪的密歇根农场",
+      "prompt_reasoning": "The prompt clearly anchors the story to one main setting: a chaotic Michigan farm. It also implies movement within that farm as Phoebe, the hired hands, and Huggins interact there. So the limited number of locales is directly encouraged by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story conveys characters' emotions mostly through actions, posture, and physical reactions (e.g., staring, kicking, silence, posture changes) rather than explicit emotion labels or highly metaphorical inner descriptions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies plot events and character traits, but it does not dictate that emotions must be shown mainly through action and behavior rather than explicit labels. That is a stylistic choice made by the storyteller."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly proceeds chronologically, but it includes several clear time jumps and compressed sequences: from the initial incidents in March to the later marriage and arrival in July, then onward through repeated days ('the third day,' 'the next day,' 'the tenth day,' 'the fourteenth day,' 'that summer'). These shifts are noticeable and affect pacing, though they do not create a highly fragmented chronology.",
+      "prompt_driven": true,
+      "prompt_basis": "而当帕蒂恩斯姑妈嫁给了瘦骨嶙峋的贝罗苏斯·哈金斯牧师时，它又迎来了新的挑战。请描写哈金斯牧师如何在自己那异乎寻常地修长的身形和庄严的神态之下，想出一种不寻常而又极其巧妙的方法，终于制服了那头臭名昭著、顽固不驯的菲比；并通过一个涉及无生命物体的巧妙骗局，把这座混乱不堪的密歇根农场变成了一个相对安宁的地方，至少安静了一阵子。",
+      "prompt_reasoning": "The prompt requires a story covering multiple events over time, including Phoebe's earlier rampages and then the later arrival of Huggins after Patience Aunt's marriage. That naturally invites a chronological structure with time jumps, though the exact degree of discontinuity is still a storytelling choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has one clear main arc—Phoebe vs. Huggins—and only a small secondary thread about the farm workers observing past injuries and the aunt's marriage. These side elements support the central conflict but do not develop into fully separate subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "当帕蒂恩斯姑妈嫁给了瘦骨嶙峋的贝罗苏斯·哈金斯牧师时，它又迎来了新的挑战。请描写哈金斯牧师如何在自己那异乎寻常地修长的身形和庄严的神态之下，想出一种不寻常而又极其巧妙的方法，终于制服了那头臭名昭著、顽固不驯的菲比；并通过一个涉及无生命物体的巧妙骗局，把这座混乱不堪的密歇根农场变成了一个相对安宁的地方，至少安静了一阵子。",
+      "prompt_reasoning": "The prompt centers on one main conflict: Phoebe causing injuries and Huggins finding a clever way to subdue her. It also mentions the aunt's marriage as the context for Huggins's arrival, which can function as a small supporting thread. So the presence of one or two minor subplots is largely prompted by the story requirements."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately presents the protagonist Huggins positively: he is calm, patient, resourceful, and successfully resolves the conflict without cruelty. The story rewards his restraint and cleverness, framing him as admirable rather than morally mixed or flawed.",
+      "prompt_driven": true,
+      "prompt_basis": "请描写哈金斯牧师如何在自己那异乎寻常地修长的身形和庄严的神态之下，想出一种不寻常而又极其巧妙的方法，终于制服了那头臭名昭著、顽固不驯的菲比；并通过一个涉及无生命物体的巧妙骗局，把这座混乱不堪的密歇根农场变成了一个相对安宁的地方，至少安静了一阵子。",
+      "prompt_reasoning": "The prompt explicitly frames Huggins as the figure who will cleverly and successfully subdue Phoebe and bring peace to the farm. That strongly points toward a positive, heroic narrative stance toward him."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

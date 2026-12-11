@@ -1,0 +1,96 @@
+{
+  "story_title": "女皇之戒",
+  "prompt_id": 1075,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is reflective and self-addressed, but it never directly speaks to the reader or audience using second-person address or explicit invocation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a reflective short story about loss and longing, but it does not require direct second-person address to the reader. The assigned 'no direct address' value could easily result from the writer's stylistic choice rather than any explicit prompt instruction."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully returns to a small set of places: the street/sand pile where the ring is lost, the narrator’s home/interior spaces, 米米’s house, the old apartment/home reference, and the old goods market. These are distinct but limited locales rather than many regions or multiple worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "在旧沙堆里丢失她珍贵的“女皇之戒”数十年后\n\n米米那座完美的小房子\n\n兰贝斯一家那套银质玻璃杯\n\n她那间“凑合搭建的玩具屋”以及成年后“寒酸的一点收藏”",
+      "prompt_reasoning": "True. The prompt explicitly supplies several locales that the story must inhabit or reference: the old sand pile where the ring is lost, MiMi's perfect little house, the Lambeth family's silver glasses, the narrator's toy house, and her adult collection. That naturally supports a limited set of distinct physical locations."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated in reflective prose, with only a few brief quoted exchanges (e.g., with MiMi and the coworker, plus the shopkeeper). Dialogue appears, but it is sparse and not structurally dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt does not specify how much dialogue the story should contain; it only asks for thematic content and length. Sparse dialogue is therefore a stylistic choice by the writer, not a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few minor external references, such as 'IKEA' and 'Germany,' but it is not built around allusions to texts, myths, history, or cultural artifacts. The style relies much more on inward memory and metaphor than on reference density.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt contains no requirement for external allusions, brands, myths, or historical references. Any references like IKEA or Germany would come from the writer's own invention, so the low allusion density is not directly prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single reflective arc centered on the lost ring and its lifelong emotional residue. There are a few secondary illustrative episodes, such as the childhood visit to Mi Mi's house, the comparison with the Lambeth family's home, and the old-market encounter, but these function as thematic echoes rather than fully developed interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "讲述叙述者在旧沙堆里丢失她珍贵的“女皇之戒”数十年后，至今仍被它的缺失所萦绕\n\n影响她对诸如米米那座完美的小房子或兰贝斯一家那套银质玻璃杯之类事物的渴望，并与她那间“凑合搭建的玩具屋”以及成年后“寒酸的一点收藏”形成对照",
+      "prompt_reasoning": "True. The prompt centrally requires a main arc about the lost ring and asks to compare that loss against a few specific illustrative objects and memories. That setup encourages at most minor secondary episodes rather than multiple interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is presented neither as a hero nor a morally flawed antagonist. The ending emphasizes psychological complexity, longing, and unresolved attachment, with the narrative inviting sympathy and self-questioning rather than a clearly affirmative or critical moral judgment.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a tragic, introspective exploration of longing and loss, but it does not specify the narrator should be morally mixed rather than heroic or critical. The evaluative stance is a matter of narrative treatment, not a required feature from the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story mostly follows a reflective, linear progression from childhood to adulthood, but it repeatedly inserts retrospective jumps and memory-based returns to earlier moments. These shifts are noticeable and meaningful, yet they are not frequent or sharply disruptive enough to make the chronology highly fragmented.",
+      "prompt_driven": true,
+      "prompt_basis": "数十年后，至今仍被它的缺失所萦绕\n\n探讨这场看似微小的童年失落",
+      "prompt_reasoning": "True. The prompt explicitly spans childhood loss and its effects 'to this day,' which requires movement across time from past to present. It also asks to compare childhood objects with adult possessions, making some retrospective time shifting intrinsic to the task."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed mostly through bodily sensations and figurative language: 'a kind of physical pain,' 'like fog,' 'hollow,' 'heavy,' 'warm,' and comparisons to light, water, and blue color rather than direct emotion labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks to '深入描写一种始终未能实现的欲望所带来的静默绝望,' but it does not specifically require that emotion be conveyed through bodily sensations and metaphors. That mode of expression is a stylistic choice rather than an explicit prompt constraint."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 3
+    }
+  }
+}

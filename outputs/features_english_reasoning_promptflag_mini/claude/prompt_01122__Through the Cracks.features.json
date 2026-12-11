@@ -1,0 +1,96 @@
+{
+  "story_title": "Through the Cracks",
+  "prompt_id": 1122,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of physical locales: London (train departure and past relationship context), Newcastle/Jesmond (the present main setting), the house itself, and briefly the station/taxi route. These are more than one locale but not a large regional or international range.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires a train journey to Newcastle and a visit to Prentiss's Jesmond home, so multiple locales are built in. However, the exact count of distinct locales beyond those required is a writerly choice, not fixed by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in third person and never speaks directly to the reader or audience; any second-person language is absent.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a story \"from the perspective of Emma,\" which supports a first-person or close perspective, but it does not explicitly require or forbid direct address to the reader. The absence of fourth-wall breaking is therefore a stylistic choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story has substantial direct dialogue in many scenes, especially the long conversation between Emma and Prentiss, but it is still dominated by narration, description, and Emma's interior thoughts. Dialogue is neither rare nor overwhelming, making it a balanced mix.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up a confrontation and likely dialogue between Emma and Prentiss, but it does not specify how much of the story should be dialogue versus narration. The balanced proportion is a result of execution rather than a direct prompt requirement."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several external-cultural references—London and Newcastle place names, the Tube, gallery opening, Jesmond, and a few academic/technical allusions—but they are not densely packed as true allusive texture. They support realism and setting more than they dominate the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names locations and characters and invokes a psychological-horror premise, but it does not ask for cultural, historical, or literary allusions. Any such references in the story are optional embellishments, not directly prompted."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it repeatedly interrupts the present journey with extended retrospective sections: the breakup two years earlier, the first meeting, the emergence of the cracks over prior weeks, and explanatory backstory. These time shifts are noticeable and sometimes lengthy, though they do not create a heavily fragmented or nonchronological structure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires Emma on a train to Newcastle and then confronting Prentiss in Jesmond, with his condition and the background of their estrangement to be explored. That makes some backstory necessary, but the degree of chronological jumpiness is not specified, so the level of discontinuity is not directly prompted."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on Emma's reunion with Prentiss and the strange crack in his house. There are a few secondary arcs—her remembered breakup, his isolation, and her decision to seek outside help—but none develops into a separate substantial subplot.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers the main plot on Emma meeting Prentiss and confronting his belief that reality is tearing apart. It does not require any additional substantive subplot structure, so the presence of only minor secondary arcs is a compositional choice rather than a direct prompt effect."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Emma sympathetically but not as a purely heroic figure; she is cautious, skeptical, and emotionally conflicted. Likewise, Prentiss is neither vindicated as a hero nor condemned as delusional, and the ending leaves the truth unresolved, producing a morally and psychologically mixed stance rather than a clearly affirmative or critical one.",
+      "prompt_driven": true,
+      "prompt_basis": "reluctantly agrees to meet her estranged ex-boyfriend Prentiss, a man obsessed with the belief that reality is tearing apart. As Emma confronts Prentiss's decaying physical and mental state in his dilapidated Jesmond home, exploring the cracks he has compulsively tried to seal, she must grapple with her lingering attraction to him and the horrifying possibility that his delusions about something 'coming through the cracks' might be true.",
+      "prompt_reasoning": "The prompt asks for Emma to grapple with lingering attraction and the possibility that Prentiss's delusions may be true, which strongly pushes toward an ambiguous moral and psychological stance. The mixed evaluative treatment of Emma and Prentiss follows directly from that setup."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often conveys emotion through physical sensations and metaphorical language: Emma feels cold, hearts doing 'irregular' things, pressure in the house, and emotional states are described through atmospheric and bodily imagery rather than explicit labels alone.",
+      "prompt_driven": true,
+      "prompt_basis": "As Emma confronts Prentiss's decaying physical and mental state in his dilapidated Jesmond home, exploring the cracks he has compulsively tried to seal, she must grapple with her lingering attraction to him and the horrifying possibility that his delusions about something 'coming through the cracks' might be true.",
+      "prompt_reasoning": "The prompt explicitly calls for Prentiss's decaying physical and mental state, Emma's lingering attraction, and a horrifying possibility, all of which naturally invite embodied, atmospheric emotional expression. The prompt does not dictate the exact mode, but it does strongly favor sensations and metaphors over blunt labels."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

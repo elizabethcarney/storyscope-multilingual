@@ -1,0 +1,96 @@
+{
+  "story_title": "WOLF OF HUNGER, WOLF OF SHAME",
+  "prompt_id": 1063,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person throughout and does not directly address the reader or audience with second-person language or explicit invocation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt never asks for direct address to the reader; it simply specifies the story content and setting. So the absence of fourth-wall breaking is a writerly choice, not something required by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is rich in imagery and allegorical atmosphere, but it does not rely on explicit references to outside texts, myths, history, brands, or other cultural artifacts. Any echoes are internal to the invented setting rather than direct allusions, so the allusive density is minimal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt supplies an original fantasy setting and thematic elements, but it does not ask for external allusions to texts, myths, brands, or history. A low allusion density is therefore not directly prompted."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains several quoted exchanges between the wolf and Luper, but these are interwoven with substantial narration and descriptive exposition. Dialogue is important, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story with specified events and characters, but it does not specify how much dialogue versus narration to use. The balance of dialogue is a stylistic choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on two main physical locales: the ice forest and the city of Vex Trassilia, with a few sub-areas inside the city such as the ridge, streets, and the House of Shame. This is more than a single location but not a broad multi-regional or international itinerary.",
+      "prompt_driven": true,
+      "prompt_basis": "a lone wolf, faint with hunger in his ice-covered forest, ventures into the glittering city of Vex Trassilia with the clock-wolf Luper Kyphrian",
+      "prompt_reasoning": "The prompt explicitly names two main locales: the wolf's 'ice-covered forest' and the city of 'Vex Trassilia,' so a story centered on two to four meaningful locations is directly prompted."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story follows a mostly linear sequence from dusk arrival to nighttime departure, with only a few small temporal markers like 'for three days' and 'near midnight.' It does not use frequent or sharply disruptive time jumps, so the temporal shifting is minimal rather than pronounced.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about a specific journey and does not call for flashbacks or nonlinear structure, so a mostly linear chronology is not directly dictated by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on the wolf's journey into Vex Trassilia and his encounter with Luper Kyphrian. There is a small secondary arc about discovering the city's hidden dependence and shame, but no multiple interwoven plotlines or ensemble structure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a central journey and several required thematic beats, but it does not explicitly call for subplots or secondary arcs. Any minor subplot density is a result of the writer's construction rather than a direct requirement."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not fully endorse or condemn the protagonist; instead, it presents the wolf as sympathetic and changed by experience, ending on uncertainty about identity, truth, and mercy. The tone is reflective and mixed rather than purely heroic, tragic, or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "leading him to question the true cost of their artificial perfection and his own identity",
+      "prompt_reasoning": "The prompt asks for the wolf to grapple with customs and question 'the true cost' of artificial perfection and his own identity, which encourages an introspective and morally mixed treatment rather than a purely heroic or condemnatory one."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotions primarily through bodily sensations and figurative language: hunger is a 'second beast,' fear appears as ticking and a 'thin' voice, pain is described through strained mechanisms, and shame through physical concealment and recoil rather than direct emotion labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt emphasizes hunger, strange customs, hidden shame, artificial perfection, and identity crisis, all of which naturally support emotion being shown through sensation and metaphor. It does not explicitly require this mode, but it strongly suggests an embodied, atmospheric presentation of feeling."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

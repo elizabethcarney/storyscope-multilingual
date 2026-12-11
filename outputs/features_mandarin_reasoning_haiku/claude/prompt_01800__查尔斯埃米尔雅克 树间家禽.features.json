@@ -1,0 +1,67 @@
+{
+  "story_title": "查尔斯·埃米尔·雅克 树间家禽",
+  "prompt_id": 1800,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech is nearly absent. The narrator speaks one quoted line to the hen (\"没事的，就是一点点，快好了。\"), and the neighbor's \"割喉状\" appears as a single quoted term. The vet's words, the father's silence, and the hen's behavior are all reported or described rather than quoted. Dialogue is present but rare, so option 2 fits better than option 1, which would require essentially no dialogue, and better than the higher options, which require dialogue to be frequent."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks to the hen (\"没事的，就是一点点，快好了\") and reflects on his own mind, but never addresses the reader or audience as such. The generic 你 in lines like \"你不知道它从哪里渗进来\" and \"把你钉在某个具体的夜晚\" is impersonal rather than an appeal to a reading audience. The self-aware remark \"那太文学化了，我不想这么说\" comments on the narration's own language, not on the reader. No direct reader address is present, so the answer is no."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit allusions: Ovid's Metamorphoses and his exile poetry (mentioned repeatedly), the Mughal palace Jahangiri Mahal and Emperor Jahangir at Agra Fort, and the dog's name Sherlock, which echoes a famous detective. These shape the narrator's reflections in the middle sections, but they do not dominate. The main texture stays domestic and personal (the injured hen, the father's stitching, the cornmeal paste), so the allusive density is more than incidental but short of the frequent, shaping level of 4."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The present action unfolds in one domestic space: the backyard, the kitchen, and the wooden box. A second locale, the Welsh village of Egleyish in the narrator's childhood, is inhabited through extended memory. Agra Fort and Rome/exile appear only as imagined or referenced places, not inhabited ones, so the count stays within two to four meaningful locales rather than rising to a multi-regional or many-within-one-region pattern."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story opens in medias res with a rewind ('我是说') that corrects the first sentence, then moves through several associative analepses: the childhood memory of the father sewing a rooster in Egglish, the Ovid and Jahangir Mahal digressions, and a reflective return to the night. It ends with a three-day ellipsis. These jumps are frequent but are smoothly motivated by the narrator's associative thinking and are signposted by the single night's continuing action, so they do not sharply break chronological flow. A moderate score fits better than a low one (the jumps are real and recurrent) or a high one (the core timeline stays legible)."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is built around a single incident: the hen's injury, its night of care, and its recovery. The father's memory and the Ovid and Taj Mahal digressions are reflective interpolations rather than secondary arcs that develop and interweave with the main plot. None of them has its own progression or resolution that runs alongside the central thread, so the story does not meet the threshold for even minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is not framed as heroic, since the care they give is quiet and partly accidental, and the vet does the actual stitching. The narrator's grandiose fantasies of a Taj Mahal-style coop and of Ovidian poetic ambition are gently satirized, which works against an affirmative reading. The ending, however, affirms the narrator's humbler commitment to small, attentive repair over grand design, so the stance is sympathetic but self-aware and mixed rather than clearly heroic, tragic, or subversive."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotional states are mostly rendered through bodily sensation and figurative language rather than named feelings. Examples include kneeling by the box with a palm warmed by the hen's feathers, standing 'dumbfounded' under the lamp, and a sense of 'boundaries dissolving' that is conveyed through images like water seeping through a riverbed and a downward gravitational pull. Explicit labels do appear ('有些惊慌', '揪心', '羞愧' for the dog), but they are sparse compared with the sensory and metaphorical rendering. Behavioral cues (the father's silent stitching, the hen's obedience) carry meaning, but they are not the dominant channel, and the emotions are not consistently ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

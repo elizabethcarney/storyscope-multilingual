@@ -1,0 +1,67 @@
+{
+  "story_title": "杯与圣杯",
+  "prompt_id": 2064,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial direct speech in many scenes, especially between Aelfrida and Leoni, but it is still mostly carried by narration and description rather than dialogue alone."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is narrated in the third person and never directly addresses the reader or audience with 'you' or similar second-person address."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct locales within one kingdom and border region: the initial village and monastery area, the western borderlands near marsh and old forest, the ancient wood, King's Hill, the river crossing, and the lost subterranean priory. These are meaningfully different settings, but they all remain within the same regional landscape rather than spanning multiple countries or worlds."
+    },
+    "STY_ALL_017": {
+      "value": 5,
+      "reasoning": "The passage is densely shaped by explicit external references: Christian liturgy and scripture (圣母赞歌, 圣餐杯, 主受难之夜, 亚利马太的约瑟), Arthurian/Grail tradition (圣杯, 渔王, 荒芜之地), and Celtic myth (塞里德温, 大釜, 德鲁伊). These allusions are not occasional decoration; they structure the entire plot and symbolic system."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story often directly names emotions and mental states such as fear, anger, shame, relief, exhaustion, and sorrow, rather than relying mainly on indirect bodily cues or actions."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is driven by one main quest—finding and restoring the sacred vessel—with only a small number of secondary threads, chiefly the friction and eventual reconciliation between the two protagonists' religious interpretations."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The story ultimately endorses its protagonists as compassionate, courageous agents of renewal. Though they begin in conflict, the narrative resolves by affirming their shared purpose, their moral growth, and their success in healing the land and community."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across time: it opens with a seven-month drought timeline, then moves through repeated month markers (third, fifth, sixth, seventh month), then shifts to specific same-day and next-day events, followed by multi-day travel, a return over weeks, and then a future epilogue many years later. These frequent and noticeable temporal shifts strongly disrupt straightforward chronological flow."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

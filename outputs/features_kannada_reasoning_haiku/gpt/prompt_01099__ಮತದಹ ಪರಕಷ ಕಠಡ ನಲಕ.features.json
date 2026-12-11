@@ -1,0 +1,67 @@
+{
+  "story_title": "ಮೃತದೇಹ ಪರೀಕ್ಷಾ ಕೊಠಡಿ ನಾಲ್ಕು",
+  "prompt_id": 1099,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's present-tense action moves through a small set of distinct physical spaces: Howard's home back doorstep (the bite site), the ER/ambulance route, the morgue (Room Four), and the ICU where he wakes. Earlier memories (his mother's kitchen, the rail journey, the South where he grew up) are recalled rather than inhabited. Four or fewer meaningful locales fit better than a broader multi-region or many-within-one-region pattern, since the story stays within one hospital-and-home sphere without extended travel across a region."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in short bursts, mainly staff exchanges in the morgue and ICU sections, such as the nurse's and doctors' lines and the 'ಕೊಠಡಿ ನಾಲ್ಕು' and 'ಸ್ಕಲ್ಪೆಲ್' exchanges. Most of the text is first-person interior narration, sensory description, and reflection. The dialogue is present and drives key moments, but it is a minority of the text, so option 2 fits better than the balanced or dialogue-frequent options. It is not zero, so option 1 does not fit either."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is a single first-person account centered on Harward Cottrell's paralysis, burial-adjacent ordeal, and survival. Secondary figures (the nurse, the doctor, the young assistant, the wife Mary, childhood memories) serve as context or emotional texture rather than developing independent arcs that interweave with the main plot. No distinct secondary storylines are developed."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative presents Cottrell sympathetically, as a victim of a systemic error who endures terror and asserts his humanity ('I am alive', 'I was listening'). It does not frame him through a tragic flaw, moral ambiguity, or antiheroic subversion. Among the options, the affirmative stance toward his perseverance and dignity fits best, even though he is not a conventional hero."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several external references, including the Biblical 'great flood' (ಮಹಾಪ್ರಳಯ), 'Oh my God' and 'Christ' as exclamations, 'pure soul' and 'resurrection' (ಪುನರ್ಜನ್ಮ) framings, the 'life flashes before one's eyes' saying, and brief cultural and zoological markers such as cottonmouth, copperhead, and rattlesnake. These appear across the text but do not dominate its texture, which relies mainly on interior sensation, clinical register, and metaphor. That places it at 'several allusions, not dominant' rather than a densely allusive or allusion-shaped passage."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and almost entirely immersed in the protagonist's experience. Its second-person 'you' ('ನೀನು ಇಲ್ಲಿದ್ದೀಯೆ') is self-address, not a turn to the reader. The closest approach is the coda's imagined future reader ('ಯಾರಾದರೂ ... ಓದಿದರೆ'), but that reader is referred to in the third person and never addressed as 'you'. The text never breaks frame to speak to an audience, so 'no direct address' fits better than 'direct address present'. Because this is a binary feature, I've used 'no' rather than the 'no direct address' label, though the listed values are inconsistent with the binary format rule."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main present-tense line (waking in the body bag, morgue, revival, ICU) mostly moves forward in order. Disruptions include the opening that begins with the name and then steps back to the pre-bite memory of the snake strike, the embedded childhood and marriage recollections, and the ICU coda that flashes forward to reflection on later nights. These jumps are signposted and smoothly integrated rather than abrupt or fragmenting, so the disruption is moderate rather than sharp or frequent."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are mostly rendered through bodily sensation and figurative language: the 'cold stone' of dread, the mind 'falling into hell,' the body as a rebellious 'republic,' the soul 'colliding' toward the doctors, and inner 'earthquakes' of fear. Explicit labels such as 'ಭಯ' (fear) and 'ಭೀತಿ' (terror) do appear, but less often and usually as support for these sensory images. Behavioral cues are present but secondary, and the emotions are not consistently ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

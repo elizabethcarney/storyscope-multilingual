@@ -1,0 +1,96 @@
+{
+  "story_title": "What Becomes of the Third-Hearted",
+  "prompt_id": 1216,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and reflective, but it never directly addresses the reader or audience as \"you\" in an explicit reader-facing way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story in which the narrator searches for Shelby and Tara in a collapsing world, but it does not ask the narrator to address the reader directly. A no-direct-address result is therefore a stylistic choice rather than something required by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is highly original and imagistic, but it contains no clear external allusions to specific texts, myths, historical events, brands, or cultural artifacts. References like tide pools, coral, and grief are thematic and internal to the story rather than allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt supplies surreal imagery and named characters, but it does not require any explicit allusions to outside texts, myths, history, brands, or cultural artifacts. A low allusion density is not directly determined by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated prose with rich description and reflection. Direct dialogue appears repeatedly but is brief and intermittent, not enough to create a balanced or dialogue-heavy text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story focused on a narrator's search and surreal landscape, but it does not specify how much dialogue to include. The dialogue-to-narration ratio is therefore not directly prompt-controlled."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits several distinct but closely related locales: the glass-sand landscape, the coral formations/cathedral, the singing walls, and the final threshold of the dissolving sky/potential-sky. These are more than one primary location but remain within a single surreal region rather than multiple separate regions.",
+      "prompt_driven": true,
+      "prompt_basis": "a world quietly ending, with sand turned to glass and skies crumbling, desperately searching for their partner Shelby and stepdaughter Tara. Explore the surreal landscape filled with coral growths and singing walls, while a mysterious Woman with sculpted starlight eyes watches",
+      "prompt_reasoning": "The prompt explicitly names several settings the story must include: a world ending with sand turned to glass and skies crumbling, a surreal landscape with coral growths and singing walls, and the Woman watching. That naturally supports a small number of related locales rather than one or many regions."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is dominated by one central plot thread—finding Shelby and Tara and understanding the third heart—with only a couple of secondary strands: the symbolic world-collapse mystery and the revelation about the woman and the three hearts. These are intertwined with the main arc rather than developing into separate substantial subplot lines.",
+      "prompt_driven": true,
+      "prompt_basis": "desperately searching for their partner Shelby and stepdaughter Tara. ... hinting at the secret of the narrator's third heart, a metaphorical compass guiding them through grief and a dissolving reality towards their loved ones",
+      "prompt_reasoning": "The prompt centers one main arc: the narrator searching for Shelby and Tara, with the third-heart mystery and the Woman as supporting elements. That structure is supplied by the prompt, which asks for a story about that search and revelation rather than multiple separate subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The story ultimately frames the protagonist positively: he completes a meaningful journey, reunites with his family, and gains self-understanding. Although he has emotional shortcomings and past disconnection, the ending emphasizes growth, love, and purpose rather than condemnation or antiheroic framing.",
+      "prompt_driven": true,
+      "prompt_basis": "desperately searching for their partner Shelby and stepdaughter Tara ... guiding them through grief and a dissolving reality towards their loved ones",
+      "prompt_reasoning": "The prompt frames the narrator sympathetically, as someone grieving and searching for loved ones, and it directs the story toward that journey through grief and toward reunion. That makes an ultimately affirmative treatment of the protagonist a direct consequence of the prompt's emotional setup."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative repeatedly disrupts linear time through uncertain day counts, retrospective backstory, and temporal compression ('three days before I understood,' 'eleven days. Or three,' 'the fourth day, or the seventh'), but it still maintains an overall forward trajectory rather than constant radical fragmentation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story about a world ending and a journey through a dissolving reality, but it does not require non-linear time jumps or temporal discontinuity. A heavily fragmented chronology would be an additional stylistic choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed primarily through bodily and sensory imagery like the singing glass underfoot, pressure in the chest, a grief that 'learned to point,' and hearts as compass-like sensations, rather than direct emotion labels.",
+      "prompt_driven": true,
+      "prompt_basis": "a world quietly ending, with sand turned to glass and skies crumbling ... Explore the surreal landscape filled with coral growths and singing walls ... the secret of the narrator's third heart, a metaphorical compass guiding them through grief and a dissolving reality towards their loved ones",
+      "prompt_reasoning": "The prompt explicitly asks for grief, a metaphorical compass, surreal landscape details, and the narrator's emotional search for loved ones. While it does not mandate metaphorical embodiment in exact terms, the emotional mode is strongly driven toward sensory and figurative expression by phrases like 'quietly ending,' 'singing walls,' and 'grief.'"
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "The Days of Our Lives",
+  "prompt_id": 1818,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial, with many short exchanges in kitchen, cellar, and interrogation scenes. However, long stretches of retrospective narration, such as the descriptions of the house, the Movement's workings, and the meditations on memory and complicity, carry much of the text with little or no quoted speech. Dialogue is neither rare nor dominant, so a balanced mix fits better than frequent-with-linking or dialogue-dominant."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains few explicit allusions to external texts, myths, history, brands, or cultural artifacts. The most concrete references are minor: a 'Victorian novel with half the pages missing,' 'spiritualist pamphlets' and 'outdated medical manuals' read aloud, a 'stage magician' simile, a convent school, and a brief 'Jesus' exclamation. None of these shape the passage's structure or meaning, and the text relies mainly on its own invented symbols (the watch, the ticking) rather than on outside references. This fits one or two minor allusions better than a denser or more shaping allusive texture."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story centers on one rented house, but it also moves through a discount grocery, the yard and alley, Mrs. Haskell's neighboring house, the river and streets of the town, a white van, and a clinic 'two counties away.' It closes in a city station concourse. These sites form one regional world of town, house, and nearby city rather than distant regions or multiple worlds. The house dominates enough that 'single primary location' or 'two to four locales' could also be argued, but the many named sites within one region fit best."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Neither the narrator nor any character addresses the reader or an audience as such. The second-person 'you' appears only in generic statements (\"if one can call it living\") or in dialogue aimed at the narrator within the fiction, such as Lois's \"You're asking the wrong question\" and Mrs. Haskell's \"dear.\" The closing lines turn inward, with the narrator saying their own name to an empty concourse, not to a reader. The value is given as \"no direct address,\" since the binary rule's \"no\" and the listed options do not match exactly."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main thread is the narrator's descent under Lois. Secondary threads exist, such as Mrs. Haskell's wary withdrawal and haunting return, the boy in the cellar, the child, and the woman in the yard. But these function mainly as episodes that escalate the central relationship rather than as independent arcs with their own developments. There are only a couple of minor threads that run alongside the main plot, so the 'multiple interwoven subplots' option overstates the structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is both victim and participant. They lie to neighbors, assist with the cellar and the burial, and admit 'I know what complicity is.' The text explicitly refuses absolution ('This is not an absolution') but also explains how coercion, exhaustion, and repetition wear down agency, and it frames the narrator's guilt with sympathy rather than condemnation. That mix of culpability and understanding fits a morally mixed stance better than a critical tragic-flaw verdict, an affirmative heroic one, or an antiheroic subversion."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative disrupts chronological flow constantly and sharply. It opens from a retrospective vantage and repeatedly flashes forward ('Years later I dreamed...', 'Later, much later, I would find a thin white scar', 'Months later it had disappeared'). Memory gaps interrupt scenes ('Here the memory breaks again'), and the narrator offers alternative versions of the same events ('Sometimes I remember... Sometimes I remember...'). Sections are doubled or contradicted, such as the three competing accounts of the house's rental history. The final section circles back to the present, and the story ends in an ambiguous station encounter that may be a dream. The frequency and sharpness of these disruptions are pervasive, not occasional, which fits the top of the scale."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are most often rendered through bodily sensations and figurative comparisons rather than labels or bare action. Examples include 'My stomach tightened and released,' 'Something in my chest gave a violent twist,' 'The room seemed to tilt, a boat catching a wake,' and the cat's cry 'like a rusted hinge forcing open.' Explicit labels appear occasionally ('I was absurdly ashamed,' 'I began to cry'), and behavior is frequently described, but these are less common than the somatic and metaphorical registers. The emotional states are not consistently ambiguous or suppressed, since the narrator reports and dwells on feeling, and Lois's emotions are conveyed largely through her expressions and actions."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

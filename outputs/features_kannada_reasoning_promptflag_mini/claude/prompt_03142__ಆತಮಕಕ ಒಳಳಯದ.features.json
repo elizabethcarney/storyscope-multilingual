@@ -1,0 +1,96 @@
+{
+  "story_title": "ಆತ್ಮಕ್ಕೆ ಒಳ್ಳೆಯದು",
+  "prompt_id": 3142,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and does not directly address the reader or audience with second-person language.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a narrative story but does not require any direct address to the reader or audience. A third-person, non-addressing narration is a writerly choice rather than something specified by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story includes a few explicit external references, mainly Catholic concepts and texts such as the 'Sigillum Sacramentale,' 'Psalm 51,' the breviary, and the sacrament of confession. These allusions shape the moral framework, but they are not dense enough to dominate the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifically centers the story in Catholic sacramental practice and clerical moral conflict, which naturally invites references like confession, final rites, and forgiveness. That said, the exact density of allusions is not required by the prompt, only the subject matter is, so the specific value is not directly determined by it."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is overwhelmingly centered on one town, La Fortune in St. Martin Parish, Louisiana. While it includes a few nearby specific sites like the church, roads, a clinic, and the courthouse, these are all within the same local region and function as parts of a single primary setting rather than meaningfully distinct locales.",
+      "prompt_driven": true,
+      "prompt_basis": "ಲೂಯಿಸಿಯಾನಾದ ಒಂದು ಸಣ್ಣ ಪಟ್ಟಣದಲ್ಲಿ",
+      "prompt_reasoning": "The prompt explicitly confines the story to \"ಲೂಯಿಸಿಯಾನಾದ ಒಂದು ಸಣ್ಣ ಪಟ್ಟಣದಲ್ಲಿ\" and names only local events within that same setting, so a single primary locale is directly supported by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story is mostly narrated in prose with substantial descriptive and interior passages, but it also contains frequent direct dialogue in many scenes (confession, conversations with the police, parish council, and townspeople). Dialogue is prominent enough to be a balanced mix, though narration still clearly dominates overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue versus narration the story should use. It calls for a short story about events and conflicts, but the proportion of quoted speech is left to the writer."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one central plot line, with a few secondary threads such as the car theft, the town's suspicion, and the individual lives of Clyde, Rene, and Fleming. These are meaningful but remain subordinate to Father Ledet's moral crisis, so they are not multiple interwoven major subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires several plot elements, but it does not specifically call for subordinate arcs or interwoven subplots. The presence of one or two minor subplots is a structural choice beyond the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Father Ledet as fundamentally compassionate and principled, but also places him in a morally complicated situation where his choices create unintended consequences and public suspicion. The ending is neither fully celebratory nor condemnatory; it recognizes both his integrity and the ambiguity of his actions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames Father Ledet as a protagonist undergoing moral crises and a confrontation with his understanding of faith, duty, and forgiveness. However, whether the narration ultimately judges him ambivalently, heroically, or critically is not explicitly dictated by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story mostly unfolds in a linear sequence, but it repeatedly jumps back and forth over recent days and weeks through brief retrospections, reflections, and later revisiting earlier events. These shifts are noticeable and sometimes interrupt forward flow, though they are not so extreme or constant as to make the narrative highly fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require flashbacks, retrospections, or any particular time-jumping structure. It supplies a sequence of events, but the amount of chronological discontinuity is a narrative-choice outcome, not a prompt requirement."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story repeatedly names emotions directly, such as 'fear,' 'shame,' 'pity,' 'grief,' 'peace,' and 'repentance,' rather than mainly relying on metaphor or only on actions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for Father Ledet's moral struggles and his understanding of faith, duty, and forgiveness, but it does not specify whether emotions should be named directly or conveyed indirectly. The use of explicit emotion labels is therefore not directly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

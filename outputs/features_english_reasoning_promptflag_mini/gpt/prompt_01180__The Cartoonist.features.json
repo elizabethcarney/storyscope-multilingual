@@ -1,0 +1,96 @@
+{
+  "story_title": "The Cartoonist",
+  "prompt_id": 1180,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of places: the newspaper building/cartoon room, Samuel's furnished room on Lexington Avenue, and a few nearby related locations like the West 112th Street rooming house and the street/river outside. These are distinct but limited locales, not a broad regional or international range.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the newspaper office where Stein works and the inherited office of John Allington, but it does not require the additional rooming-house or street/river locales. A small number of locations is plausible from the prompt, but the exact location variety is a storytelling choice."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience as 'you' in a conversational or intrusive way. It stays in third person and remains within the story world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct reader address or fourth-wall breaking, and it simply frames a conventional short story premise. So the lack of direct address is not specifically dictated by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story includes substantial narration and description, but direct dialogue appears regularly throughout key scenes (Stein with Fried, interviews, confrontations). Neither mode clearly dominates; it is a fairly balanced mix.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story about workplace pressure and Stein's investigation of Allington's fate, which can support dialogue, but it does not specify how much dialogue versus narration to use. The balance is a stylistic choice."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains a few external-cultural references, mostly to newspapers, brands, merchandise, and one biblical-like phrase ('daily resurrection'), but it does not rely heavily on allusion. References such as 'The Saturday Review,' 'Hudson' ferry line, and commercial products are minor rather than structurally dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mentions a newspaper comic strip and the named strip 'Blubby,' but it does not require any particular density of external allusions. Any references to publications or brands are incidental to the premise rather than mandated."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across substantial spans of time: from Samuel’s first day at the paper to the first week, then later in February, March, months later, and finally to a postcard from Vermont. These shifts are frequent and clearly disrupt a straightforward linear present.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify a fragmented timeline or multiple time jumps; it only asks for the story’s subject matter and themes. The discontinuous chronology is therefore a writerly choice, not a direct requirement."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Samuel taking over Blubby and uncovering Allington's fate. There are a few secondary threads—Allington's disappearance, Miriam/the rooming house, and the hidden notebook pages—but they all support the central arc rather than forming multiple independent subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly requires the main arc of Samuel inheriting the strip and wondering what happened to Allington, but it does not call for any specific number of subplots. Minor supporting threads are optional."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Samuel sympathetically as he resists exploitation and grows more self-aware, but it also shows his compromises and the moral ambiguity of working within the commercial machine. The ending is hopeful, yet not purely heroic or purely tragic.",
+      "prompt_driven": true,
+      "prompt_basis": "the story should explore the thin line between creative output and personal dissolution, and whether Stein can escape Allington's fate",
+      "prompt_reasoning": "The prompt asks the story to explore 'the thin line between creative output and personal dissolution' and whether Stein can escape Allington's fate, which supports an ambivalent moral treatment of the protagonist. That thematic framing directly encourages a mixed, neither purely heroic nor purely condemnatory stance."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters' emotions are often named directly (e.g., 'amused,' 'exhaustion,' 'fear,' 'jealousy,' 'shame,' 'amusement,' 'hardened'), rather than being left only to implication or shown solely through bodily cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions should be conveyed, only the basic conflict and themes. Whether the story uses explicit emotion labels is a stylistic decision beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "第二次着陆",
+  "prompt_id": 1100,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story mainly unfolds across many distinct but closely connected locales within the same dual-planet system: underground ruins, a crashed landing site, a ravine, a hidden station, subterranean transport networks, the deep core facility, and the orbital ship. These are numerous places, but they remain within one region/system rather than spanning multiple independent regions or worlds beyond the dual-world setting.",
+      "prompt_driven": true,
+      "prompt_basis": "在据称已经死亡的行星塔拉西娅上、千年以前的废墟中，发现了一张看似人类女孩的照片，却随后发现它的双生世界阿斯帕西娅栖息着一个充满敌意、技术落后的种族，他们把他的团队误认为自己的远古敌人，迫使他们一边躲避致命的原子陷阱和不懈追踪的飞艇猎队",
+      "prompt_reasoning": "True in broad outline: the prompt requires the story to stay within a specific dual-planet adventure setting, including Tarassia, Aspasia, ancient ruins, and pursuit through traps and aerial hunters. That strongly suggests multiple locales within one connected region/system, though the exact count and scope are still writer's choices."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The plot has several substantial interwoven arcs: the excavation mystery, the pursuit by the aerial hunters, the historical revelation about the two worlds, and Lilly? actually Leona's awakening and political aftermath. These are more than one or two minor subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "发现了一张看似人类女孩的照片，却随后发现它的双生世界阿斯帕西娅栖息着一个充满敌意、技术落后的种族，他们把他的团队误认为自己的远古敌人，迫使他们一边躲避致命的原子陷阱和不懈追踪的飞艇猎队，一边努力面对关于那个女孩以及这颗行星暴力历史的不可思议真相",
+      "prompt_reasoning": "The prompt clearly supplies more than one major story line: discovery of the photo, the hostile twin-world pursuit, and the need to uncover the girl's and planet's violent history. It does not explicitly require an ensemble structure, but it does require multiple intertwined narrative threads."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist, Bret, as fundamentally sympathetic and inquisitive, but not purely heroic; the story emphasizes complexity, historical guilt, and morally tangled systems rather than a clean heroic triumph or tragic flaw leading to condemnation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives a sympathetic explorer protagonist and a morally complicated historical mystery, but it does not specify the narrative's final evaluative stance toward Bret. An ambivalent or morally mixed treatment is a writerly choice rather than something directly required."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains almost no explicit references to external texts, myths, historical events, brands, or cultural artifacts beyond its own invented worldbuilding. Its allusive density is very low, so 'no_clear_allusions' fits best.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt is an original science-fiction premise and does not ask for any explicit allusions to external texts, myths, brands, or cultural references. Low allusive density is therefore not something the prompt directly requires."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrative directly addresses the reader/audience in the prefatory framing, e.g. 'If you愿意, I can continue...' and 'If you want, I can directly continue writing,' which is explicit direct address rather than purely diegetic narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the writing prompt asks the narrator to address the reader directly. Any fourth-wall breaking would come from the story's style choice, not from the premise itself."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across deep time: it begins in the present expedition, then reveals events from 1,200 years earlier through documents, memories, and historical exposition, and finally returns to the present with a wake-up from the past. These shifts are sharp and structurally important, not minor flashbacks.",
+      "prompt_driven": true,
+      "prompt_basis": "在据称已经死亡的行星塔拉西娅上、千年以前的废墟中，发现了一张看似人类女孩的照片，却随后发现它的双生世界阿斯帕西娅栖息着一个充满敌意、技术落后的种族...一边努力面对关于那个女孩以及这颗行星暴力历史的不可思议真相",
+      "prompt_reasoning": "Highly discontinuous time structure is strongly supported by the prompt, which explicitly places the story in the present expedition and in the distant past around the ancient ruins and the planet's history. However, the degree and frequency of jumps are still not fully dictated by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly with clear labels such as fear, anger, grief, surprise, and reluctance, rather than relying mainly on bodily metaphors or only on actions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions must be conveyed. Explicit emotion labels are a stylistic choice; the premise only requires certain dramatic events and relationships."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated exposition and descriptive action, with dialogue appearing regularly but not dominating the text. There are several extended conversation scenes, yet the overall balance clearly favors narration over quoted speech.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt says to write a short story of about 21,000 words, but it does not require a particular amount of dialogue versus narration. The dialogue proportion is therefore not directly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

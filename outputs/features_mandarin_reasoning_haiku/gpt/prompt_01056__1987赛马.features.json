@@ -1,0 +1,67 @@
+{
+  "story_title": "1987，赛马",
+  "prompt_id": 1056,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears throughout: the father and Teresa exchange lines, the boy and father argue at the concession stand and the rail, and the ending has a short closing exchange. It is not rare, so option 2 fits poorly. Long interior reflection and descriptive passages, such as the mood at the track, the persimmon backstory and the closing memories, do pull the balance toward narration. Still, the exchanges are regular and substantial enough that option 3 fits better than option 4, where dialogue would be frequent with only light narrative linking."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator is an adult looking back on a childhood afternoon, but never turns to a 'you, reader' or addresses an audience as such. Generic second-person constructions ('你会先注意到姿态的人', 'you know the stage backdrop is just boards') are general observations about people, not direct address to the reader. No character addresses an audience, and there are no apostrophes or framing statements about the act of telling. The 'no' value fits better than 'yes' because the story keeps its frame internal and never breaks to speak to the reader."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized around one central thread: the father's persimmon quest, his performance for Trace, and the son's act of defiance at the racetrack. Secondary strands exist but remain subordinate: the mother's persimmon-tree memory, the father's unexplained need to appear in control at home, and the brief Harold encounter. These are minor and serve the main arc rather than forming separate, interwoven storylines, so no multiple interwoven subplots or ensemble arcs are present."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative clearly critiques the father's vanity, deception, and performative control, including his gambling, his staged charm for Trace, and his scapegoating of the son. It does not condemn him outright, however. He is shown as afraid, lonely, and capable of partial honesty ('You're right,' 'I don't like people thinking I don't know'), and the closing reflection is compassionate and open-ended. The stance is sympathetic yet critical rather than heroic, purely tragic, or subversively antiheroic."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story names several external cultural referents: the Buick brand, the Daily Racing Form, the real Oaklawn racetrack, the cities Dallas and Houston, Louisiana, and the Easter and Christmas-style church gatherings. Together these ground the setting and add period texture (1987). They are scattered rather than structuring the passage, and the story's central symbol, the persimmon, is an invented motif rather than an allusion. That makes the density more than one or two minor references but well short of a dense allusive texture."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is anchored at the Oaklawn racetrack, which includes its stands, corridors, vendor stalls, and parking lot. It also meaningfully returns to a few other places: the family's small-town home and kitchen (where the persimmon hunt and the closing scene take place), and the car on the drive. Other places, such as the grandmother's backyard, the mother's family home, and Dallas or Houston, appear only in memory or passing mention and do not count as inhabited locales. Because the story stays within a handful of distinct places rather than spreading across a region, two to four locales fits better than one, many-within-one-region, or multi-regional options."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main action follows a mostly linear sequence across one afternoon at the racetrack, from the parking lot through the races to the drive home. The story does step outside that line a few times: a prologue-like retrospective frame ('多年以后'), backstory about the 1986 persimmon obsession and the father's grandmother's yard, a memory of the mother's childhood tree, and a closing flash-forward ('几年后') to the father buying persimmons. These jumps are clearly signposted and blend smoothly into the surrounding scenes rather than fracturing the chronology, so the disruption is occasional and mild rather than sharp or frequent, which fits 2 better than 3 or 1."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensation and figurative language. Andrew feels 'a very cold thing sinking from his chest,' the father's shoulders go 'stiff as a wooden board,' his hand on the cup tightens, his face flushes red and white, and his smile 'cracks' to show 'rough wood grain' beneath. Metaphors carry much of the emotional weight, such as the child as a 'small dog tied to an invisible rope' and the father as a man who has 'put himself on the outside like a coat.' Explicit labels appear occasionally (恼火, 羞耻, 慌张), but they are secondary. Behavioral cues are present but usually paired with bodily or figurative description, and the emotions are not consistently suppressed or ambiguous, since they are often made vivid."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

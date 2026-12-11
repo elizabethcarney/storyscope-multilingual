@@ -1,0 +1,96 @@
+{
+  "story_title": "死者旁的守望者",
+  "prompt_id": 1104,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience as 'you'; it stays in third-person perspective and only includes dialogue addressed to other characters within the story world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story about Jarret's ordeal, but it does not specify fourth-wall narration or direct address to the reader. So the absence of direct address is a writerly choice, not something demanded by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few external-reference-like elements (e.g., legal/contractual and cultural details such as San Francisco neighborhoods, a Victorian house, and a poker/gambling milieu), but it does not rely heavily on explicit allusions to myth, literature, history, or brands. Its texture is driven more by atmosphere and suspense than by intertextual reference.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up an eerie San Francisco gambling-horror scenario, which may encourage some setting-specific references, but it does not require any external allusions, myths, brands, or historical/cultural references. The low allusion density is therefore not directly prompt-supplied."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains recurring quoted exchanges between Jarret and Marco, plus the final door-side exchange, but much of the text is still devoted to narrative description, interior reflection, and suspense-building exposition. Dialogue is substantial, yet it does not dominate the story.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a psychological horror short story about Jarret's experience, but it does not require a particular balance of dialogue and narration. The amount of quoted speech is a stylistic choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a few distinct places: the front area/entrance of the Victorian house, the upstairs locked bedroom where most of the action occurs, and the exterior street/parking area in San Francisco at the beginning and end. These are more than one but still within a small set of locales, not many separate regions.",
+      "prompt_driven": true,
+      "prompt_basis": "贾雷特的经历：他被独自锁在旧金山一处无人居住的房屋里一间昏暗的房间中，和一具据称是尸体的东西关在一起",
+      "prompt_reasoning": "This is strongly implied by the prompt: Jarret is locked in a house in San Francisco, in a dim room, with a corpse-like object. That naturally yields a small set of locales, mainly the house interior and the San Francisco exterior, so the limited locale count follows from the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by a single main arc—Jarrett surviving the overnight vigil—plus a small secondary thread about the mysterious package and unknown observers. There are no multiple independent subplot lines interwoven at ensemble scale.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on one main situation—Jarret's imprisonment and psychological breakdown—and does not ask for multiple subplots. Any secondary mystery threads would be optional embellishments, not required by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not present Jarrett as purely heroic or purely flawed. He is skeptical, prideful, and drawn into a shady betting game, yet he also endures fear, reasons through the situation, and survives. The ending leaves him morally and psychologically altered rather than clearly vindicated or condemned.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt presents Jarret as a participant in a sinister gamble and focuses on his endurance and fear, but it does not define him morally as heroic, flawed, or mixed. The ambivalent stance is an interpretive choice rather than a direct prompt requirement."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly moves in linear order through one night, but it repeatedly interrupts that flow with section breaks, elapsed-time markers, and small ellipses ('about two hours later,' 'time continues') that create noticeable jumps and pacing shifts. These disruptions are significant but not extreme enough to be constant or highly fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about one ordeal and does not specify any temporal jumps or sectioned chronology. The use of noticeable time skips or discontinuity is therefore not directly dictated by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are mostly shown through what they do, their physical reactions, and dialogue cues (e.g., trembling, freezing, pacing, forced breathing, silence) rather than explicit emotion labels or sustained metaphors.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly asks to depict Jarret's psychological collapse, his struggle between reason and primal fear, and escalating torture-like events. That kind of horror setup naturally pushes emotion into physical reactions and behavior, though the prompt does not literally require only behavioral expression, so this is only indirectly supported."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

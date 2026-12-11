@@ -1,0 +1,96 @@
+{
+  "story_title": "And You Shall Know Her by the Trail of Dead",
+  "prompt_id": 1108,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial narration and description, but direct dialogue appears frequently throughout major scenes and drives key interactions. Dialogue is not dominant enough to reach the highest category, but it is more than a balanced mix.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story centered on Rhye's mission and journey, but it does not specify how much dialogue versus narration to use. The frequent dialogue in the story is therefore a stylistic choice rather than a direct consequence of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and does not directly address the reader or audience with second-person appeals or explicit audience callouts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt describes the story's premise and characters, but it does not ask for any direct address to the reader or audience. A non-fourth-wall-breaking narration follows from ordinary story writing, not from an explicit prompt instruction."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story is highly allusive in atmosphere and genre, but it does not rely on explicit references to outside texts, myths, historical events, brands, or recognizable cultural artifacts. Its imagery is largely original worldbuilding rather than external allusion.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt calls for a cyberpunk-like rescue story in a virtual reality system, but it does not require explicit references to outside texts, myths, history, brands, or cultural artifacts. Low allusion density is not directly mandated by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits several distinct but closely connected locales: the undercity broker room/Sable Row, the dive clinic under the abandoned aquarium, the virtual architecture of Saint Vitrum, and later the weather-control annex safehouse. This is more than one primary location, but not a wide regional or international sweep.",
+      "prompt_driven": true,
+      "prompt_basis": "must enter a dangerous virtual reality system to retrieve her partner, Rack, after his physical body is destroyed by a mob boss. Explore Rhye's journey through this distorted digital landscape",
+      "prompt_reasoning": "The prompt explicitly supplies only a few key locations: the physical world where Rack is lost, the dangerous virtual reality system Rhye enters, and the journey implied through that digital landscape. Having roughly two to four meaningful locales is therefore a direct consequence of the setup."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ emotions are frequently stated directly in the narration and dialogue, such as anger, relief, sadness, regret, fear, and loyalty, rather than only implied through body language or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore Rhye's journey and her grappling with loyalty and the cost of rescuing Rack, but it does not specify that emotions must be stated explicitly rather than shown through action or metaphor. That mode of emotional expression is a writing choice beyond the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The main rescue/heist plot is interwoven with several secondary arcs: Rhye and Rack’s relationship, the extraction/ledger dissemination plan, Juno’s broker agenda, Mercer’s technical support role, and Sar’s escalating antagonism. These strands actively shape one another rather than serving as minor side notes.",
+      "prompt_driven": true,
+      "prompt_basis": "Rhye, a cynical cyborg mercenary, must enter a dangerous virtual reality system to retrieve her partner, Rack, after his physical body is destroyed by a mob boss. Explore Rhye's journey through this distorted digital landscape, fighting a past, more ruthless version of herself, and grappling with her unexpected loyalty and the cost of rescuing Rack and the data.",
+      "prompt_reasoning": "The prompt directly contains multiple plot strands: Rhye rescuing Rack, the dangerous virtual reality journey, fighting a past version of herself, and grappling with unexpected loyalty and the cost of rescuing Rack and the data. These naturally produce multiple interwoven subplots or secondary arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Rhye is portrayed as ruthless, violent, and morally compromised, but also loyal, protective, and ultimately motivated by a sincere desire to expose abuse. The narrative neither fully condemns nor fully glorifies her; it presents her as damaged but principled in a mixed moral frame.",
+      "prompt_driven": true,
+      "prompt_basis": "Rhye, a cynical cyborg mercenary, must enter a dangerous virtual reality system to retrieve her partner, Rack, after his physical body is destroyed by a mob boss. Explore Rhye's journey through this distorted digital landscape, fighting a past, more ruthless version of herself, and grappling with her unexpected loyalty and the cost of rescuing Rack and the data.",
+      "prompt_reasoning": "The prompt frames Rhye as a 'cynical cyborg mercenary' but also requires her loyalty and emotional reckoning over rescuing Rack. That mixed moral stance is strongly suggested by the prompt's characterization and conflict, making the ambivalent evaluation of her morally mixed rather than purely heroic or condemnatory."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative makes several clear jumps across time: it opens with a past memory of Rhye at fourteen, then moves to 'Years later,' then continues into the immediate mission, with additional embedded flashbacks and memory scenes during the dive. These shifts are frequent enough to disrupt straightforward chronology, though the story remains mostly anchored to a central present-time retrieval plot rather than constantly time-jumping at the maximum level.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story about Rhye's journey and past self, but it does not require flashbacks, opening with an earlier memory, or any particular chronological structure. The temporal discontinuity is a structural choice beyond the prompt's explicit requirements."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

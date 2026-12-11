@@ -1,0 +1,96 @@
+{
+  "story_title": "雾",
+  "prompt_id": 1071,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience with second-person apostrophe. Any 'you' in the story is directed within character dialogue or internalized conceptual voice, not to the external reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about Kurt Belfast, but it does not require direct address to the reader or any fourth-wall breaking. The assigned 'no direct address' value is therefore a stylistic choice of the story, not something explicitly demanded by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains frequent quoted exchanges between Kurt and the old man, as well as shorter dialogues with local officials, but it is still carried by substantial narration, description, and internal reflection. Dialogue is frequent, yet not dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the core premise, tone, and approximate length, but it does not ask for a dialogue-heavy structure or any particular dialogue-to-narration balance. Frequent dialogue is an authorial implementation choice rather than a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: Washington, D.C. (the office and later return), Marshfield, Colorado (the town), the northern VN-7 site in the mountains, and briefly other nearby points like the library and hotel within the same region. This is more than one primary setting but not many regions or countries.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires one main city under mysterious fog, plus the agent being sent there and confronting the alien presence, but it does not specify a fixed number of locales. The story's exact set of Washington, D.C., the city, and related sites is a narrative choice beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear external references, such as Venus/Venusian framing, C-4, and allusions to standard intelligence and sci-fi conventions, but it does not rely on a dense web of named myths, texts, brands, or historical references. The allusive texture is present yet secondary to the story's original imagery and plotting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mentions a 'mysterious fog,' 'alien existence,' and 'Venusians,' which may encourage science-fiction references, but it does not call for explicit allusions to outside texts, myths, history, brands, or cultural artifacts beyond the original alien premise. The low allusion density is not directly mandated."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is driven by one main investigation, with a small number of supporting arcs: the old man's hidden plan, the earlier VN-7 history, and the protagonist's personal/family thread. These interweave, but they do not function as multiple fully developed secondary plots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a main plot about Kurt being sent to the fog-bound city and uncovering the Venusians' plan, and it also explicitly includes his loyalty struggle and his boss's manipulation. That supports a small number of secondary arcs, but it does not specifically require the exact subplot structure or density; those are the writer's organizational choices."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Kurt is ultimately framed as capable, brave, and emotionally redeeming, but the story also emphasizes that he is manipulated and used by his superior, and his actions are morally entangled with a covert, deceptive system. The ending admires him without making him purely heroic or purely flawed.",
+      "prompt_driven": true,
+      "prompt_basis": "请描写这片浓雾令人不安的本质、外星人微妙的思维控制，以及柯特在揭开维纳斯人针对地球的可怕计划和自己在不情愿中扮演的人类最后、阴沉抵抗角色时，对自身忠诚的挣扎",
+      "prompt_reasoning": "The prompt explicitly makes Kurt a manipulated operative caught in a personal, desperate conflict with an alien presence and asks for his struggle over loyalty. That setup naturally supports an ambivalent or morally mixed treatment of the protagonist."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through physical sensations and figurative language: 'warm fog,' '松动感,' '宇宙的拥抱,' '像被允许停下来了,' rather than directly labeling feelings.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for the fog's unsettling nature, subtle mind control, and Kurt's internal struggle, all of which strongly invite emotion to be conveyed indirectly through sensation and metaphor. However, it still does not explicitly require that mode, so the precise predominance of embodied imagery remains a writerly choice rather than a direct prompt constraint."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it includes several clear temporal jumps: a three-week lead-up to the town’s crisis, a ten-year-and-deeper retrospective about prior investigations, references to twenty-two years of history between Curt and the old man, and repeated shifts between present investigation and backstory. These disruptions are noticeable and recurring, but they do not become constant or highly fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt indicates a single short story with a present-time investigation and some revealed backstory, but it does not require notable temporal jumps or a discontinuous chronology. The specific amount of back-and-forth time shifting is not directly specified."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

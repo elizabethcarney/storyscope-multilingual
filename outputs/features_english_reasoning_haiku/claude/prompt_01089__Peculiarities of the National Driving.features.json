@@ -1,0 +1,67 @@
+{
+  "story_title": "Peculiarities of the National Driving",
+  "prompt_id": 1089,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue carries the car-lesson scenes through short, rapid exchanges (\"Check the other one.\" / \"I did.\"), and the kitchen and driveway conversations add more. However, long narrative passages separate these exchanges: the Squirrel Hill and Tehran backstory, the research into Wichita, and the reflections on leaving the neighborhood. Dialogue is neither rare nor dominant, and it sits within substantial narration, so the balanced option fits better than the frequent-dialogue option."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story's physical action stays within Squirrel Hill and greater Pittsburgh: the family home, the car routes along Hobart, Forbes, Beacon, Shady, and Murray, the park, the Office Depot, the library, and the Giant Eagle. These are many distinct sites, but they all belong to one region. Tehran and Wichita are referenced but never physically inhabited in the story's present, so they do not count as meaningful locales. The set is too varied for '2_two_to_four_locales' and too local for multi-regional or multiworld options."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is a close first-person narrative with no passage that speaks to a reader or audience as such. The second-person 'you' appears only in dialogue between father and daughter ('You can drive and be distracted') or as generic phrasing ('you could know a place so well'), not as an address to the reader. The feature's value list has no plain 'no' option, so 'no direct address' is the closest match."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit references to external brands, places, and cultural artifacts: the Camry, Giant Eagle, Starbucks, Office Depot, Studio Ghibli films, Carnegie Mellon, Pitt, and the parable-like bicycle story. These are mostly used as concrete local texture and do not dominate the passage or shape its meaning. That puts it above one or two minor allusions but below a frequent, shaping allusive texture."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is the father's possible move to Wichita. Secondary threads, including the narrator's Pitt application, her friendships with Priya and the neighborhood, her brother's distance at Carnegie Mellon, and the mother's health and routines, are touched on briefly and do not develop into independent arcs. They support the central conflict rather than running as substantive, interwoven plots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is perceptive, self-aware, and sympathetic, and the story takes her side in the family conflict. She is not framed as a heroic figure, though. She withholds information, spies on her father at Office Depot, reads his legal pad, and keeps silent to protect herself, and the narration acknowledges these failings without condemning them. Her stance is portrayed as understandable and partly justified, but not uncomplicatedly admirable, which fits a morally mixed evaluation better than an affirmative, critical, or subversive one."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main timeline runs in order, from the 7:14 lesson through the Beacon Street detour, the Office Depot stop, and the noon return home. Embedded flashbacks appear regularly: the father's arrival from Tehran, the bicycle memory, six weeks of Office Depot visits, the night of researching Wichita, and the Sunday park walks. These are signaled with past-perfect or habitual phrasing ('He had been driving,' 'I knew this because,' 'had told this story at every dinner party'), so they rarely jolt the reader. Jumps are frequent but smooth and do not scramble the chronology, which rules out a 4 or 5. They are more than incidental, so 1 is too low."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's inner states are most often rendered through bodily sensation and figurative language: a 'familiar tightening' when she anticipates correction, a question 'sitting in my chest for six weeks like a stone,' a 'loosening' in her father's face 'like a window opened and quickly closed,' and understanding that arrives 'like a photograph developing.' Explicit emotion labels are rare, and behavioral cues (checking mirrors, the calibrated silence) are frequent but usually serve as external signals of feeling rather than the main vehicle. The story is also suppressive in places, but the suppression is typically expressed through physical and metaphorical description rather than being left wholly ambiguous, so 'consistently_ambiguous_or_suppressed' fits less well."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

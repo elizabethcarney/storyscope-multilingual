@@ -1,0 +1,67 @@
+{
+  "story_title": "A PAIR OF SILK STOCKINGS",
+  "prompt_id": 2641,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales (the home kitchen, Benson's dry goods counter, the store's back room, a restaurant, a theatre, and the street car), but all are within one unnamed city. That exceeds the two-to-four count of option 2 and stays well short of the multi-regional or multiworld options, so 'many within one region' fits best."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story contains only a handful of directly quoted lines: the salesgirl's 'Those are lovely, aren't they?' and 'Two dollars the pair,' and Mrs. Sommers's 'I'll take two pairs.' The exchange with the woman in the hat is summarized in indirect narration rather than quoted. Dialogue is therefore present but rare, and the text is dominated by narration and interiority. Option 1 is close, but the quoted lines are real and not negligible, so 'rare but present' fits better than 'almost no dialogue.'"
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is written in third-person close narration centered on Mrs. Sommers, and it never addresses the reader with second-person 'you' or invokes an audience. Its generalizing constructions ('the way one steps off a ledge,' 'the way one breathes,' 'which is perhaps the most honest kind of weeping') are impersonal observations about human experience, not direct appeals to a reader. Nothing in the text acknowledges the act of reading or speaks to a 'you' as audience, so the 'yes' and 'direct address present' options are not supported."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains almost no explicit allusions to named external texts, myths, history, or brands. The closest candidates are the unnamed 'French play' at the theatre, the 'literary kind' of magazines, and the cable car, which situates the story in a period and place without naming a specific work or artifact. The 'general surveying a battlefield' and 'Icarus-like' imagery are similes rather than allusions. The external references are minor and do not shape the passage, so the value falls at 'one or two minor allusions' rather than 'no clear allusions'."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single line: Mrs. Sommers's day with fifteen dollars, from the shop to the restaurant, the theatre, and the cable car. The children, the landlord, and the household arithmetic are background pressures rather than secondary arcs with their own development. No subplot interweaves with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is deeply sympathetic to Mrs. Sommers. It presents her indulgence as a reclaiming of selfhood and withholds judgment, and it notes she feels no regret. It also keeps the moral cost visible: the money was meant for her children's shoes and coat, she 'did not think about the children,' and tomorrow's hardship is clearly acknowledged. The story neither celebrates her as a heroic figure nor condemns her as a tragic flaw, so the stance is mixed rather than affirmative, critical, or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 1,
+      "reasoning": "The story moves almost entirely in linear sequence across a single day, from the morning shopping trip through lunch, the matinée, and the evening cable car ride. Section breaks mark transitions within the same day rather than leaps across time. The only backward glances are brief: a passing memory of owning silk stockings 'before the children,' and a note that she had been planning 'for a day and a half.' Forward projections ('Tomorrow the children would need breakfast') are sparse and do not disrupt the main chronology. Nothing in the narrative is sharply out of order, so the disruption is minimal."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Mrs. Sommers's emotional states are most often rendered through bodily sensation and figurative language. The money feels 'like holding something alive,' her want produces 'lightheadedness,' the silk makes her feel 'absurdly, taller,' her eyes are 'wet' during the play, and her longing is 'so precise it was almost physical.' Her decision is compared to stepping 'off a ledge' and her planning to breathing. Explicit labels do appear ('strange, levitating calm,' 'She did not regret it'), but they are secondary to the body-centered and metaphoric rendering. Behavioral cues alone would miss the interiority, and the emotions are not ambiguous or suppressed, since the narration openly tracks them."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

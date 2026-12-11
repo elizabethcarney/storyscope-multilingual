@@ -1,0 +1,67 @@
+{
+  "story_title": "Mr. Man Has Some Meat",
+  "prompt_id": 1107,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks to an in-story listener ('Uncle Remus' and the child narrator), but there is no direct address to the external reader or audience as such."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story has a substantial amount of quoted speech between the child narrator and Uncle Remus, but it is still interwoven with a larger amount of narration and descriptive framing, making it a balanced mix rather than dialogue-dominant."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit cultural references, especially to the Uncle Remus/Brer Rabbit folklore tradition, plus a few idiomatic and proverbial references such as 'thick as thieves' and 'dead as a doornail.' However, it does not rely on a dense web of outside texts or historical/brand references, so the allusive texture is noticeable but not dominant."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully moves among a small set of distinct places: the porch where the frame story is told, the road by the river, the riverbank, the smokehouse/market-related setting, and the market itself. These are more than one but not many regions."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by a single main scam plot, with only a small secondary layer of tension about whether Brer Rabbit and Brer Fox trust each other and how the narrator interprets the theft."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully condemns nor fully celebrates the protagonists. It presents their actions as theft by ordinary standards, but also frames their cleverness with folk-tale amusement and leaves the moral judgment unsettled."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly told in a straightforward chronological frame, with one embedded anecdotal flashback to the prior Friday and a few retrospective summary lines. The temporal jumps are present but limited and not sharply disruptive, so the narrative only lightly departs from linear flow."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ emotional states are mostly stated directly or named through labels like 'lonesome,' 'practical,' 'fearful' implied by 'dead as a doornail,' and Uncle Remus’s 'smiled,' 'chuckled,' and 'considered' reactions rather than being shown only through pure action or heavily metaphorical bodily description."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

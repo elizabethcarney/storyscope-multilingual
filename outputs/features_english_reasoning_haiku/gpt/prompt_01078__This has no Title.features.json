@@ -1,0 +1,67 @@
+{
+  "story_title": "This has no Title",
+  "prompt_id": 1078,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the night bus (the dominant setting), the pavement and bus shelter at the stop, and the narrator's flat at the end. The city streets are a backdrop, and the workplace appears only in memory. The city is a single region, but the narrative does not move through many separate locales, so the count falls in the two-to-four range rather than 'many within one region'."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears only in one extended exchange with the man beside the narrator, roughly ten short quoted lines in a text of several thousand words, plus a few brief spoken phrases. The bulk is interior monologue and descriptive narration, so dialogue is clearly present but rare. It is not 'almost none' because the exchange with the stranger is a substantial dramatic turn, which rules out option 1."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story's second-person forms are internal or generic. The narrator's inner voice addresses the self ('You need to stand up at your stop', 'You are sitting on a bus'), and 'You should have stopped sooner, someone might say' is a hypothetical bystander's remark. The fellow passenger's 'You all right?' is dialogue within the fiction. Nothing acknowledges a reader or audience as such, so the value is 'no direct address' rather than 'yes, direct address present'."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several light external references: 'biblical' effort, 'priests' and 'shrine' (religious imagery), a 'bomb-disposal expert', an 'anatomy book', a faint Rapunzel echo in the 'hair... a rope' line, and the 'theatre' and 'actors who had forgotten their lines' imagery. These are scattered and brief, and none shapes the passage's texture. Its dominant mode is interior, metaphorical and sensory rather than allusive, so the density fits 'several allusions but not dominant' better than 'one or two minor' or 'frequent allusions that shape the passage'."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story follows one continuous timeline: a single bus ride from the second stop to the narrator's door. Disruptions are minor and mostly reflective rather than structural. Brief memory recollections (the 'last undamaged feeling,' the work-as-theatre passage, the imagined future of the grocery-bag man) and occasional anticipatory glances ('watched my own stop approach in memory') interrupt the flow without displacing the main sequence. The chronology is sharply disrupted only rarely, so a low score fits better than a middle or high one."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotional state is conveyed mainly through bodily sensation and figurative language: a 'mountain lying gently over every limb', 'a black wash came over my vision', 'words lifted from a basement', 'pale, dampened, as if some weather had settled in the circuits', and 'the seat receive me with its old foam sigh'. Explicit emotion labels appear only occasionally ('childish grief', 'hated myself a little', 'felt betrayed'), so they are not the dominant mode. Behavioral cues are present, but they usually come with bodily or metaphorical description. Emotion is not consistently ambiguous or suppressed, since the narrator reflects on and articulates the feelings in detail."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single continuous line: the narrator's collapse on the bus, the stranger's help, and the walk home. The woman with the dark hair and the man with the grocery bag function as momentary foils rather than arcs with their own development. The narrator's work history and past 'mimicry' are backstory, not a parallel storyline, so no substantive secondary arcs interweave with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is sympathetic and compassionate toward the narrator's exhaustion and endurance, and it closes by affirming their small, continued effort ('Monumental, absurd, necessary'). It is not heroic in a triumphant sense, however: the narrator lies ('Yes,' about having someone waiting), admits to self-contempt ('hated myself a little'), and describes surrender as 'ugly and often sweet.' The narrator's self-suppression ('Do not make trouble') is presented as a damaging inherited voice, but without a clear verdict of tragic flaw. The stance is therefore mixed, weighing compassion and self-reproach together."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    }
+  }
+}

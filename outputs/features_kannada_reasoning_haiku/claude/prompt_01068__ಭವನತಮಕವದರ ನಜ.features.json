@@ -1,0 +1,67 @@
+{
+  "story_title": "ಭಾವನಾತ್ಮಕವಾದರೂ ನಿಜ",
+  "prompt_id": 1068,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit cultural references: Tate Gallery and St Ives, Barbara Hepworth's bronze sculpture, Brahms (whistled in the bath), claret wine, Dover, and Brussels. These recur and add texture, but they are scattered and do not drive the narrative. The text stays centred on its interior, symbolic, and domestic concerns, so the density is 'several allusions, not dominant' rather than a texture built on external references."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is frequent and carries key scenes, especially the Freddy-Rafiel exchanges in chapters 3, 9, 10, and 21. However, long stretches of interior reflection, landscape description, and narrated memory (chapters 1, 2, 7, 8, 13, 15) keep narration substantial. Dialogue is not dominant and not rare, so the balanced option fits best."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Narration stays in third person close to Rafiel and never addresses the reader as 'you' or as an audience. The second-person address appears only inside dialogue and diary entries, and it is aimed at the dog Ragz or at Freddy, never at the reader. The story is therefore not directly addressing a reader, so the answer is 'no'. The allowed values also list 'no direct address' and 'direct address present', which conflicts with the binary rule to answer 'yes' or 'no'. I followed the binary rule, and 'no' corresponds to 'no direct address'."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves between distinct English regions: the Cornwall cottage, the cliff, and St Ives in the first half, and the London home, the London animal shelter, and the road between them in the second. Brussels is only mentioned and never inhabited, so the story stays within England. Its locales are many and span more than one region, which points to multi-regional rather than a single-region or two-to-four-locale pattern."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main arc is Rafiel's awakening within her marriage, carried by her encounter with Ragz. Secondary threads are present but secondary: Fred's Stanley case and his professional life, Madeline's comment on the dress, and the later shelter and Mart thread. There is no ensemble of interwoven arcs, so 'one_or_two_minor_subplots' fits better than 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently sympathizes with Rafiel and frames her growth as admirable. Her small defiances (sheltering Ragz, wearing her mother's dress, speaking her mind, volunteering at the shelter) are presented as moral awakening, and the closing letter affirms her self-realization. The story is critical of Fred and the marriage's constraints, but it does not portray Rafiel's choices as flawed or morally compromised, so 'critical_tragic_flaw', 'ambivalent_or_morally_mixed', and 'subversive_or_antiheroic' fit less well."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story runs almost entirely in chronological order. Chapters advance forward in clear, elliptical steps (three days, a month later, December, New Year, February, April), and the few retrospective moments are brief, such as the summary of the three days in Cornwall in chapter one. Diary entries and imagined scenes return to the Cornwall cliff, but they are reflective rather than structurally disruptive. The jumps are real but mild and rarely disorienting, which fits a low-to-moderate rating rather than a 1 or higher."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily sensation and figurative language. Rafiel's feelings appear as a tightened chest ('ಎದೆ ಬಿಗಿದ'), a heart that tightens, a 'mocking thread' drawn inside her, and a 'smoke' that lessens. Freddy's emotional life is rendered as an 'ಅಸ್ಥಿಪಂಜರ' (skeleton) conversation with no flesh, and 'ಆಯಾಸ' is a label stuck over an inner wound. Behavioral cues such as touching hair, hand-licking, and tail-wagging are also common, and some emotions are named outright ('ಏಕಾಂಗಿ', 'ಮೆಚ್ಚುಗೆ'). However, the sensory and metaphorical rendering of inner states recurs most consistently across the text."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

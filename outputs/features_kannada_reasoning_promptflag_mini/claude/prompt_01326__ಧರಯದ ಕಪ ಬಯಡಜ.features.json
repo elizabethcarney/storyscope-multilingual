@@ -1,0 +1,96 @@
+{
+  "story_title": "ಧೈರ್ಯದ ಕೆಂಪು ಬ್ಯಾಡ್ಜ್",
+  "prompt_id": 1326,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and does not directly address the reader or audience with second-person language or explicit audience address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a third-person story about Henry Fleming, but it does not require or suggest any direct address to the reader. So the absence of fourth-wall breaking is not something the prompt itself determines."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is primarily a single coming-of-age war arc centered on Henry Fleming. Secondary threads exist, such as his friendships with Jim, Wilson, and Tetter, but they function as supporting episodes rather than distinct interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers the story on Henry Fleming and a single main arc: his fear, flight, and confrontation with courage during the Civil War. It does mention Jim Conklin and the battle context, but it does not require multiple subplots, so the low subplot density is not directly prompt-specified."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The story ultimately treats Henry neither as purely heroic nor purely condemnatory. It acknowledges his fear, flight, and lies, but also his growth, return to battle, and earned maturity, resulting in a morally mixed, nuanced stance.",
+      "prompt_driven": true,
+      "prompt_basis": "he departs the shame of having fled, witnesses the harsh reality of death, including Jim Conklin’s end, and reflects on his conflicted feelings between cowardice and a desperate desire to earn the \"red badge of courage\"",
+      "prompt_reasoning": "The prompt explicitly requires Henry's inner conflict between cowardice and a desperate wish to earn courage, plus his fear and shame. That setup strongly implies an ultimately mixed, ambivalent moral stance toward him rather than a purely heroic or purely condemnatory one."
+    },
+    "PER_DIA_001": {
+      "value": 5,
+      "reasoning": "The story contains repeated quoted exchanges throughout almost every chapter, with dialogue driving scenes, characterization, and plot movement. Although there is narrative description and interior monologue, the amount of direct speech is very high and often dominates the presentation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for dialogue-heavy narration, specific conversations, or a particular speech pattern. A high amount of direct dialogue would be a stylistic choice rather than a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 5,
+      "reasoning": "The passage explicitly relies on multiple external cultural references throughout: the American Civil War, the Union and Confederacy, Potomac, Homer's Iliad, Achilles, Greek and Roman warriors, and Stephen Crane's The Red Badge of Courage. These allusions are not occasional decoration but shape the narrative's framing and interpretation, so the texture is very dense and heavily referential.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly names the American Civil War, Union army, Henry Fleming, and the \"red badge of courage,\" and it also invokes the source work's literary frame. Those references make some allusive texture likely, but the prompt does not require a very dense web of extra-textual allusions to myths or other works. The dense allusive style is therefore not directly required by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly moves among a small set of distinct locales: the Union camp by the Potomac River, the battlefield/woods/open roads, and the nearby village/abandoned houses. These are more than one but not many enough to count as a broad regional or international sweep.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the core settings: the Union army battlefield environment, the \"battlefield,\" and the \"smoke and uproar\" of the Civil War. It does not enumerate a precise set of locales, but it does clearly anchor the story in a limited war setting rather than many broad locations."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters’ emotions are most often conveyed through bodily reactions and metaphorical language: Henry’s stomach turns, hands tremble, face burns, hearts sink, and fear is described as clouds, snakes, fire, and stains. The story uses explicit emotion labels too, but the dominant mode is embodied sensation and metaphor rather than plain naming or only action cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly emphasizes Henry's bodily fear and emotional conflict in the chaos of battle, which naturally encourages emotion to be conveyed through sensations and metaphor. Still, this is more an indirect stylistic consequence than an explicit requirement."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across time: it moves from the present camp morning to past memories, then back to the present, then forward to the next day, and later cycles through many battle days and nights with frequent flashbacks and anticipatory scenes. These shifts are sharp and numerous, strongly disrupting straight chronological flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about Henry Fleming's experience in the early battles of the Civil War, but it does not require flashbacks, temporal jumps, or non-linear narration. Frequent chronological discontinuity is therefore not directly driven by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

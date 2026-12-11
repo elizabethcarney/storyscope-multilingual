@@ -1,0 +1,96 @@
+{
+  "story_title": "基尔罗伊到此一游",
+  "prompt_id": 1079,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration uses a general 'you' at times, but it does not directly address the reader as an audience in a conversational or intrusive way. There is no explicit apostrophe to 'reader' or 'you, reader' style address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story about an unnamed narrator veteran in a veteran hospital old-age ward, but it does not ask for any direct address to the reader. So the absence of fourth-wall breaking is not specifically compelled by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit external references—historical wars, military settings, and a few named texts like 'The Psalms'—but these allusions support the atmosphere rather than dominating the prose. The texture is more driven by invented memory, symbolism, and scene-making than by dense intertextual reference.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a veteran hospital, old-age ward, ghosts, and a forgotten Victorian park, which may encourage some historical atmosphere, but it does not explicitly require external allusions or named cultural references. The moderate allusive density is therefore a writerly choice rather than a direct prompt consequence."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial narrative exposition and description, but dialogue appears regularly throughout many scenes, especially in the later action sequences and group interactions. It is not dialogue-dominated, yet direct speech is frequent enough to create a clear balance with narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt calls for a short story centered on a veteran narrator and his comrades, with confrontation and teamwork, which naturally invites some dialogue, but it does not specify any dialogue-to-narration balance. The balanced mix is not directly imposed by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of connected places: the veteran hospital old-age ward, the hospital's service corridors/interior spaces, and the adjacent memorial park/iron gate area. These are distinct locales but all within one institutional complex, so it is more than a single location but not many or multi-regional.",
+      "prompt_driven": true,
+      "prompt_basis": "住在退伍军人医院老年病区的老兵\n\n以及那座被遗忘的维多利亚风格公园",
+      "prompt_reasoning": "The prompt explicitly limits the story to the veteran hospital old-age ward, the hospital setting, and the forgotten Victorian-style park. That directly supports a small set of connected locales rather than many regions."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story is built around an ensemble cast with several intertwined arcs: the haunting of the hospital, the mystery of the memorial garden and black door, the recovery and eventual death of Perival, the restoration of forgotten names, and the ongoing communal effort to preserve memory. These secondary arcs are substantive and interwoven rather than minor.",
+      "prompt_driven": true,
+      "prompt_basis": "他要面对一种悄然逼近的“黑暗”，这种黑暗威胁要夺走住户们的灵魂，首先是珀利瓦尔·哈维下士。\n\n叙述者和他那些同样年迈的战友，包括喧闹不休的伯恩赛德，必须利用他们与医院里的幽灵之间独特的联系，以及他们自己冷峻的幽默感，进行最后的坚守。\n\n他们的目标不仅是保护自己所剩无几的生命，更是守护历史本身的记忆与精神，尤其是由约翰逊护士和那座被遗忘的维多利亚风格公园所体现出来的那一切。",
+      "prompt_reasoning": "The prompt requires several narrative elements that can develop into separate arcs: the looming darkness, first taking Perival, the veterans' defense with ghosts, and the preservation of memory/history tied to Nurse Johnson and the park. This strongly encourages multiple interwoven subplots or ensemble arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately frames its protagonists—especially Johnson nurse and the veterans—as morally worthy and courageous. It endorses their resistance to oblivion, their care for one another, and their preservation of names and history, with no strong critique of their central moral stance.",
+      "prompt_driven": true,
+      "prompt_basis": "必须利用他们与医院里的幽灵之间独特的联系，以及他们自己冷峻的幽默感，进行最后的坚守。\n\n他们的目标不仅是保护自己所剩无几的生命，更是守护历史本身的记忆与精神",
+      "prompt_reasoning": "The prompt frames the veterans, Nurse Johnson, and their struggle as a last stand to protect life, memory, and spirit, which clearly points toward a heroic moral stance. The affirmative treatment of the protagonists is directly supported by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story most often states emotions directly with labels like fear, anxiety, sadness, relief, and concern, rather than relying mainly on pure action cues or only metaphorical bodily description. Although there are some embodied descriptions, explicit emotional naming is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for old veterans facing darkness and relying on dark humor, which suggests emotional states, but it does not require that emotions be stated explicitly rather than shown indirectly. The dominance of explicit emotion labels is a stylistic choice beyond the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The story repeatedly jumps between present-night action, prior wartime memories, older hospital history, ghostly appearances from different eras, and later aftermaths over months, with frequent non-linear insertions and retrospective explanations that strongly disrupt straightforward chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require a nonlinear structure or time jumps. It specifies a short story about a present struggle, and any frequent chronological disruption would be an authorial choice rather than something directly prompted."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 3
+    }
+  }
+}

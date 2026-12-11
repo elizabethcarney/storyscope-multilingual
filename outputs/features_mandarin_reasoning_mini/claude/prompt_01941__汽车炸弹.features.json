@@ -1,0 +1,67 @@
+{
+  "story_title": "汽车炸弹",
+  "prompt_id": 1941,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is mainly confined to one core locale: the rainy parking garage/parking lot on Great Canal Street in Dublin, with the car itself as the immediate interior space. Other places like Cork are only referenced in memory and do not become present settings in the narrative."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in third person and the characters speak to each other, but there is no direct address to the reader or audience."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains extensive quoted exchanges between Nell and Alex, especially in the central conflict and resolution, but it is still framed by substantial narration, scene-setting, and interior reflection. Dialogue is frequent and important, yet not dominant enough to make the text mostly direct speech."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few mild cultural/geographic references (e.g., Dublin, Cork, the Grand Canal Street area), but it does not rely on dense allusive material or explicit references to external texts, myths, brands, or historical events. The allusions are present as setting details rather than a shaping intertextual texture."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one central conflict about lateness, communication, and feeling neglected, with only brief secondary references to prior incidents (the missed restaurant booking and the trip to Cork). These function as supporting backstory rather than independent, interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not present Alex as purely heroic or purely flawed. It critiques his unreliable communication and selfish impact on Nell, but also validates his care, exhaustion, and sincere remorse. The ending is reconciliatory and balanced rather than judgmental."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear and scene-bound, but it repeatedly jumps backward to earlier incidents (last week, last month, the Cork trip) to contextualize the present argument. These are clear temporal disruptions, though they are limited in number and do not create a heavily fragmented chronology, so a 4 fits better than the maximum."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story directly names emotions such as anger, fatigue, worry, and relief, and characters also verbally state feelings like 'I’m in here' concern, 'I’m tired,' and 'I care.' Emotional states are therefore conveyed most often through explicit labels rather than only actions or metaphors."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "Plus One",
+  "prompt_id": 1260,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few explicit external references, such as Fitzgerald, Ibsen, The Great Gatsby, Nora Helmer, and John Grisham, but these are occasional rather than pervasive and do not dominate the prose texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the basic premise, characters, setting, and themes, but it does not ask for any particular external references or allusions. References like Fitzgerald, Ibsen, The Great Gatsby, Nora Helmer, or John Grisham would be the writer's own choice, not something required by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted conversation throughout, especially in key turning points, but it is still framed by extensive narration and description. Dialogue is frequent, yet narration remains dominant enough that it does not become a dialogue-heavy or mostly dramatic-text piece.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about Amelia's journey, but it does not require a dialogue-heavy presentation. The amount of quoted speech is a stylistic choice beyond the prompt's explicit requirements."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story meaningfully moves through many distinct locales, but they are concentrated in one broad region: New York City and nearby Connecticut. Key settings include Bushwick, Astoria, Midtown, the West Village, Park Slope, Crown Heights, the East Village, and suburban Connecticut.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly places Amelia in New York and mentions the publishing world, her family, and friends, but it does not specify multiple detailed locales. The exact spread across Bushwick, Astoria, Midtown, and so on is not directly prompted."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and does not directly address the reader or audience as 'you'; even the embedded retrospective/metafictional passages speak about Amelia or use general statements, not direct reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt calls for direct reader address or fourth-wall breaking. The story being third-person or not addressing the audience directly is not specified by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story interweaves several substantial arcs beyond the main pregnancy/writing plot: Amelia's creative block and revision, her co-parenting arrangement with Seth, family acceptance conflicts with her mother and his mother, and the publishing-world response to her evolving manuscript.",
+      "prompt_driven": true,
+      "prompt_basis": "overwhelmed by the pressure to finish her long-overdue essay collection, decides to have a baby with her gay friend Seth as an unconventional escape. Explore Amelia's journey through pregnancy, navigating the surprised reactions of her traditional family and high-achieving friends, and the publishing world that struggles to categorize her new identity.",
+      "prompt_reasoning": "This is directly supported by the prompt, which requires several distinct strands: Amelia's essay-collection pressure, pregnancy with Seth, reactions from family and friends, the publishing world's response, and her shifting self-perception. These naturally create multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately endorses Amelia's choices and growth, framing her as brave, self-aware, and truthful rather than flawed in a tragic or antiheroic sense. Her final resolution is presented positively as an earned, authentic life and artistic breakthrough.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore Amelia's journey through pregnancy, navigating the surprised reactions of her traditional family and high-achieving friends, and the publishing world that struggles to categorize her new identity. The story should delve into her shifting self-perception as she trades nights out for nesting, grappling with the reality of her decision and what it truly means to 'have it all' outside the expected path.",
+      "prompt_reasoning": "The prompt strongly frames the story around Amelia's growth and self-discovery, including exploring her journey and what it means to 'have it all' outside the expected path. That makes an affirmative treatment of her choices likely and prompt-based."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative makes several clear jumps across months and years, moving from the initial deadline crisis to conception, pregnancy, birth, the newborn period, publication 18 months later, and an epilogue. These shifts are substantial and recurrent, but the story still largely preserves chronological sequence rather than using highly fragmented or disorienting time cuts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt implies a progression through pregnancy and a change in Amelia's life, but it does not explicitly require time jumps across months, years, publication timing, or an epilogue. The chronology and extent of discontinuity are writerly choices."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story repeatedly names emotions directly, such as Amelia being 'scared,' 'happy,' 'terrified,' and Seth being 'glad' and 'scared.' Emotional states are stated outright far more often than only shown through bodily sensations or ambiguous cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for Amelia grappling with pressure, surprising reactions, and shifting self-perception, but it does not specify how emotions should be conveyed. Direct emotion labels versus more implied methods are stylistic choices not dictated by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

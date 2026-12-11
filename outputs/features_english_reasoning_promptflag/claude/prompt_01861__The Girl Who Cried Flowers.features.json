@@ -1,0 +1,96 @@
+{
+  "story_title": "The Girl Who Cried Flowers",
+  "prompt_id": 1861,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to 'the reader' or 'audience,' and no character directly addresses an external audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any direct address to the reader or audience, nor does it require a metafictional mode. A third-person story without fourth-wall breaking is a writerly choice, not a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Most of the story is narrated in descriptive prose with only a few short exchanges between Olivia and Panos. Dialogue is clearly present and important, but it occupies a relatively small proportion of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story that details Olivia's burden and marital conflict, but it does not prescribe how much of the text should be dialogue versus narration. The relatively low amount of dialogue is therefore not directly required by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered in one village region, but it meaningfully inhabits several distinct places within it: the village of Elara, Theron's field, Olivia and Panos's home/courtyard, and the public festival/marketplace setting. It is more than a single location, but not many locales across multiple regions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt fixes the broad setting in ancient Greece and implies at least a community context through villagers, young lovers, priests, and Olivia's marriage, but it does not require exactly two to four distinct locales. The number of meaningful physical settings is a compositional choice beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent cultural and mythic allusions that shape its texture and setting, including Demeter, Apollo, the gods, and the Homeric-sounding phrase 'wine-dark sea.' These references are recurrent and important to the story’s atmosphere and social logic, though the passage does not depend on a very dense network of external references.",
+      "prompt_driven": true,
+      "prompt_basis": "about Olivia, a young woman in ancient Greece known for crying flowers instead of tears",
+      "prompt_reasoning": "Because the prompt explicitly sets the story in ancient Greece and includes priests, villagers, and a quasi-mythic miraculous gift, it directly supplies a classical-historical frame that naturally drives frequent mythic or cultural allusions. The assigned high allusion density is therefore mainly rooted in the prompt's specified setting and premise."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Olivia's exploitation and eventual refusal of her grief-gift. Secondary material exists but remains limited: her marriage conflict with Panos and the village/festival pressure function as minor interwoven arcs rather than a large ensemble of distinct subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Detail how her benevolent nature, coupled with the increasing demands of villagers, young lovers, and priests for her sorrow-born blossoms, forces Olivia into a constant state of sadness. Explore the profound conflict that arises within her marriage to Panos",
+      "prompt_reasoning": "The prompt explicitly requires not just Olivia's burden but also village demands and a marital conflict with Panos, which creates at least one or two secondary arcs around the main premise. That directly supports the assigned value of one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately endorses Olivia's decision to stop sacrificing herself for others. Her refusal at the festival and reclaiming of ordinary laughter are framed as necessary, healthy, and morally right rather than blameworthy or tragic.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up Olivia as benevolent and burdened, but it does not require the narrative to affirm her morally in the end rather than portray her as tragic, mixed, or otherwise. The ultimately affirmative stance is an interpretive authorial choice, not directly specified."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly chronological, but it includes clear time jumps and retrospective summary: Olivia's discovery at age seven, the gradual escalation of demands, her nineteenth year of marriage, and compressed passages covering years. These disrupt strict scene-by-scene chronology somewhat, but not in a highly fragmented or confusing way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story that covers an ongoing burden, increasing demands, and marital conflict, which may encourage some summary over time, but it does not explicitly require moderate chronological jumps or a particular temporal structure. The degree of discontinuity is therefore not directly prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story most often names emotions directly with labels such as sorrow, joy, sadness, guilt, fury, disappointment, and understanding, even though it also includes some imagery and behavioral cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly centers Olivia's sadness, longing for happiness, and conflict with duty, but it does not dictate that emotions must be conveyed primarily through explicit emotion words rather than imagery, action, or ambiguity. That expressive mode is a stylistic decision by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "Honeymoon",
+  "prompt_id": 1382,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never directly addresses the reader or audience as 'you' or otherwise invokes them.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about Fanny and George on their honeymoon with a specific emotional arc, but it does not require or suggest direct reader address. Third-person narration without fourth-wall breaking is a writerly choice rather than something specified by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains essentially no explicit references to external texts, myths, history, brands, or recognizable cultural artifacts. It is largely self-contained and original in its imagery and situation, so allusion density is minimal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the characters, setting, conflict, and ending, but says nothing about explicit allusions to outside texts, myths, history, brands, or cultural artifacts. Minimal allusiveness is therefore not directly prompted."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is primarily narrated in descriptive and reflective prose, with quoted speech appearing intermittently in short exchanges. Dialogue is present throughout, but it never takes over the text or forms long conversational scenes.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story and mentions key moments and dialogue possibilities, but it does not specify how much dialogue versus narration to use. A mostly narrated texture with occasional speech is a stylistic choice not directly mandated."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of connected places: the hotel terrace/balcony, the harbor and town streets, the rocks/beach for swimming, the room, and the coastal road at departure. These are distinct locales but all remain within the same coastal region, not multiple regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "a sun-drenched European seaside town\nhotel-restaurant terrace\nculminating in their hasty departure",
+      "prompt_reasoning": "The prompt clearly supplies a limited set of locales: a \"sun-drenched European seaside town,\" the \"hotel-restaurant terrace,\" and the couple's movements through that town before their departure. This makes a small number of distinct but connected settings directly prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story centers on Fanny's internal shift in understanding happiness and marriage, with only a couple of secondary threads: the waiter Paolo's quiet presence and the old man's song. These enrich the main arc but do not develop into fully separate plotlines.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore Fanny's growing unease as George's trivial concerns and dismissive attitude towards the \"foreign fellows,\" culminating in the unexpected, melancholic song of an old man on the hotel-restaurant terrace, force her to confront questions about suffering and the depth of their own happiness.",
+      "prompt_reasoning": "The prompt centers one main plot arc—Fanny's unease and the fraying honeymoon—with a few required secondary elements such as George's concerns and the old man's song. That supports one or two minor subplots, rather than a single isolated arc or a large ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative is not condemning George or glorifying Fanny; it presents her awakening with sympathy while also showing George as genuinely kind. The ending leaves the protagonist in a morally and emotionally unsettled space rather than a clearly heroic or tragic one.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore Fanny's growing unease as George's trivial concerns and dismissive attitude towards the \"foreign fellows,\" culminating in the unexpected, melancholic song of an old man on the hotel-restaurant terrace, force her to confront questions about suffering and the depth of their own happiness.\nThe story should capture the delicate balance between their romantic ideal and the encroaching realities of the outside world",
+      "prompt_reasoning": "The prompt asks for a delicate emotional and moral balance rather than a purely laudatory or condemnatory stance: it emphasizes Fanny's unease, George's dismissiveness, and questions about suffering and happiness. That naturally pushes the story toward a mixed, unsettled evaluative tone."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly linear and unfolds over a short honeymoon period, but it does include a few noticeable time shifts and compressions (\"three weeks married,\" \"over the past ten days,\" \"the next morning,\" \"on a Thursday\"). These are present but not frequent or deeply disruptive, so the temporal jumps are moderate rather than sharp and constant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt implies a mostly linear honeymoon story with a progression from bliss to unease to departure, but it does not explicitly require time jumps, compressed chronology, or discontinuous narration. Any moderate temporal shifts would come from the writer's execution, not the prompt itself."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mostly through physical sensation and metaphorical description—e.g., Fanny feels a 'rush of tenderness,' a 'vertiginous sense,' wet eyes, and happiness compared to light on water—rather than direct emotion labels or purely behavioral cues.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore Fanny's growing unease\nan unexpected, melancholic song of an old man\nThe story should capture the delicate balance between their romantic ideal and the encroaching realities of the outside world",
+      "prompt_reasoning": "The prompt strongly encourages emotions to be rendered through Fanny's growing unease, the \"sun-drenched\" setting, the melancholic song, and the contrast between romantic ideal and reality. Those cues support embodied, atmospheric emotional expression rather than direct labels."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 2
+    }
+  }
+}

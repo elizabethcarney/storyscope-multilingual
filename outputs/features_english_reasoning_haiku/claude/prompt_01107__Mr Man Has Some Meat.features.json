@@ -1,0 +1,67 @@
+{
+  "story_title": "Mr. Man Has Some Meat",
+  "prompt_id": 1107,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted speech appears regularly, both in the frame conversation between the narrator and Uncle Remus and in the animal exchanges within the tale. However, much of the text is descriptive or narrated, including the narrator's framing of the porch setting, Uncle Remus's unquoted retelling of the tale, and the closing reflection. The dialogue is substantial but does not dominate, so the balance sits in the middle rather than at the frequent-dialogue or dialogue-dominated end."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is built around a single caper: the Rabbit and Fox scheme against Mr. Man, from the plan through the swap to the feast. The frame dialogue between the narrator and Uncle Remus is a conversation, not a subplot. No secondary arc runs alongside the main plot, so the story has no significant subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not condemn or celebrate Brer Rabbit outright. Uncle Remus concedes that Mr. Man and the law would call the act theft, while Rabbit would claim innocence, and he closes with 'the forest got its own arithmetic.' The narrator ends uncertain whether the world holds other kinds of moral reckoning. Rabbit's cleverness is admired, but the moral verdict is left open, which fits a morally mixed stance better than heroic, critical, or fully antiheroic framing."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator speaks only to Uncle Remus, and Uncle Remus speaks only to the narrator within the story's frame. The second-person 'you' appears only inside quoted dialogue aimed at characters (Brer Fox, Brer Rabbit) or at the narrator, and generic phrasing like 'he'd tell you' refers to hypothetical listeners within the tale. Nothing breaks the fiction to address the reader or audience as such, so the value is 'no direct address' rather than 'yes' or 'direct address present'. Note that the format rules call for 'yes' or 'no' for binary features, but the only listed value meaning no is 'no direct address'."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage explicitly draws on the Brer Rabbit folk-tale tradition and the Uncle Remus frame, which shapes the whole piece. Beyond that, it uses a few idiomatic allusions such as 'dead as a doornail' (a Dickens echo), 'thick as thieves,' and 'peaceful as Sunday.' These are several allusions, but the passage is mostly original narration rather than a dense, external-reference-driven texture, so the rating falls at 'several but not dominant' rather than the higher levels."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits two main locales: the frame porch where Uncle Remus and the narrator talk, and the riverside road where the trickster plot unfolds. Mr. Man's smokehouse, the market, and the forest fire are only mentioned or briefly referenced, so they do not add enough distinct inhabited space to justify the 'many within one region' option. Everything stays in one rural region, so the story never reaches the multi-regional or multiworld options."
+    },
+    "TMP_ORD_010": {
+      "value": 1,
+      "reasoning": "The narrative runs almost entirely in linear chronological order. The frame (the narrator's evening with Uncle Remus) moves forward in time, and the embedded Brer Rabbit tale is told in clear sequence: the plan, Friday morning, the wagon, the swap, the feast. The only departures are minor. Brer Rabbit's line 'I smelled it before you did' is a passing retrospective quip, and 'Now Brer Rabbit, he sees all dis from de bank' signals simultaneous action rather than a true jump. Neither disrupts the flow, so the score sits at the lowest end of the scale."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotion is mostly conveyed through physical actions and gestures rather than named feelings. Uncle Remus's amusement shows in a shifting mouth corner, a deep chuckle, and a slow nod; the narrator's anticipation shows in fidgeting and waiting. Brer Fox's frustration is told through action ('stretched out in de road, eyes closed, tongue lolling'), and the rivals' mutual suspicion appears in the watching across the fire. Explicit emotion labels are rare and mostly idiomatic, such as 'drove him to distraction.' Embodied metaphors are present but few. The ambiguous, unnamed look in Uncle Remus's eyes is a single moment, not the dominant mode, so 'consistently_ambiguous_or_suppressed' does not fit."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

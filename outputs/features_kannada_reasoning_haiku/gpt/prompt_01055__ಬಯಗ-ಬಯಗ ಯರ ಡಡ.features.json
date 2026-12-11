@@ -1,0 +1,67 @@
+{
+  "story_title": "ಬ್ಯಾಂಗ್-ಬ್ಯಾಂಗ್ ಯೂರ್ ಡೆಡ್",
+  "prompt_id": 1055,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story's present-day frame is a single room where the film is screened, but the filmed past moves through many sites within one colonial hill station (Makonda Hill): the verandah, tennis court, church, the Westons' house, the club, and the hunting camp by the dry riverbed. These are varied locales, but they stay within one regional setting, so they fit 'many within one region' better than the narrower 'two to four locales' or the broader multi-regional options."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears regularly, in exchanges between Sybil, Elinor, Jude, Harish, Darry, Dejiré and Michael, so it is clearly more than rare. However, long reflective and descriptive passages (the film-frame descriptions, the colonial social commentary, Sybil's interiority) take up a large share of the text, so narration does not give way to dialogue. The best fit is a balanced mix, not dialogue-dominated."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story interweaves several substantial arcs: Dejiree's marriage and her affairs (with the planter, Michael Arden, and others), Barry's escalating resentment and his public exposure of her affairs, Sybil's entanglement with both spouses, and the frame narrative of the four friends watching the film. These arcs run in parallel and feed into the final hunting incident, so they are more than one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Sybil is portrayed as both a detached observer and a participant. The narrative shows her emotional withdrawal as a complicity rather than innocence (\"distance is not innocence\", her 'secret sin'), yet it also treats her with sympathy as someone shaped by a corrupt colonial milieu. It neither affirms her as heroic nor casts her as a purely tragic flaw or antihero, so a morally mixed stance fits best."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in third person, and the characters address only one another within the story's frame: Sybil, Elinor, Jude and Harish watching a film. No passage speaks to an external reader or audience as such. The 'audience' Sybil mentions is the diegetic one, the people in the room. The feature's listed values ('no direct address' / 'yes' / 'direct address present') conflict with the binary yes/no format rule. I used the value list given for this feature, since 'no direct address' is the only option that fits the text."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage has several explicit external references: the Union Jack, the phrase 'Happily Married' as a mock-scripted title, the 'English cover magazine' comparison, gin and tonic, ice buckets, the film-reel framing, and the colonial 'Station' and 'Shooting Affairs' idioms. These are recurrent and contribute to the colonial-social texture. However, they are mostly brief, embedded touches rather than dense, text-shaping allusions to myths, histories, or specific literary works, so the density is 'several but not dominant' rather than 'frequent' or 'very dense'."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is built on a frame of a present-day film screening that repeatedly breaks into the past. Sections move between the reels (a colonial veranda, the engagement party, the wedding, the hunting camp) and Sybil's retrospective commentary. It also uses prolepsis, such as the wedding-day remark and 'later she said' asides, and the hunting-trip climax is reached through shifting perspectives. These jumps are frequent and sharp, but they are anchored by the projector frame and generally follow the films' own sequence, so the disruption is substantial without being fully fragmented. That places it at 4 rather than 5."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often conveys emotion through bodily sensation and metaphor rather than labels or bare action. Sybil's feelings are rendered as a 'gray metal layer' that accumulates, 'cold electricity' running through her, a 'hollow' that is more dangerous than sadness, and the air 'changing' in a room. Other characters' moods are shown through images such as 'perfume on a corpse' and 'smoke seeping into clothes.' Explicit labels appear only occasionally (e.g., 'discomfort,' 'humiliation'), and pure behavioral cues like smiles and glass-setting are present but secondary. Suppression is a theme, but the emotions are still largely made tangible through sensory metaphor, so the ambiguity category fits less well."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

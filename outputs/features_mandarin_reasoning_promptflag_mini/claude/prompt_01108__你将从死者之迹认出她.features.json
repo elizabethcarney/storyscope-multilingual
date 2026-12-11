@@ -1,0 +1,96 @@
+{
+  "story_title": "你将从死者之迹认出她",
+  "prompt_id": 1108,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is predominantly narrated in prose with extensive description and interior reflection, while direct quoted dialogue appears regularly but does not dominate the text. Conversations are important, especially in key scenes, yet narration clearly occupies most of the space.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires a short story about Lei’s mission and her struggle, but it does not specify how much dialogue versus narration the story should use. The dialogue ratio is a stylistic choice by the writer."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration and characters speak to each other extensively, but they do not directly address the reader or audience as such. No second-person reader address appears.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a story about specific characters and events, but it does not instruct the narrator to avoid or include direct address to the reader. Whether the story breaks the fourth wall is not determined by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage relies on its own invented cyberpunk world and internal motifs rather than explicit references to external texts, myths, historical events, brands, or recognizable cultural artifacts. Any allusive feel is atmospheric, not referential in a clear external sense.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. While the prompt sets a cyberpunk rescue premise, it does not require explicit references to outside texts, myths, history, brands, or cultural artifacts. The low allusion density is a writerly choice rather than something directly specified."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of places: New Qidong City’s District 17 (rooftop, alley, data center, bar), the District 3 Ghost Tower, and the VR 'Furnace' space. These are distinct locales, but they remain within one urban region rather than expanding across many regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "必须进入一个危险的虚拟现实系统，去找回她的搭档拉克",
+      "prompt_reasoning": "True. The prompt explicitly supplies a compact set of settings: Lei must enter a dangerous virtual reality system to recover Lac, and the story is centered on that rescue. This naturally constrains the story to a small number of locales."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is driven by one central rescue arc, with only a couple of secondary threads: acquiring support from Yu Laoliu and confronting the protagonist’s internal split in the Furnace. These do not develop into separate major storylines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies one main rescue plot and an internal struggle, but it does not require any secondary arcs or subplots. Having one or two minor subplots is a choice beyond the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately affirms the protagonist. Lei’s choices are portrayed as courageous and meaningful, and the story ends with her successful rescue of Lac and a stable, emotionally constructive resolution rather than condemnation or irony.",
+      "prompt_driven": true,
+      "prompt_basis": "挣扎于自己出人意料的忠诚，以及救回拉克和那些数据所要付出的代价",
+      "prompt_reasoning": "True. The prompt emphasizes that Lei has 'unexpected loyalty' and frames the mission as rescuing Lac, which points toward a sympathetic, affirming treatment of the protagonist. That supports a heroic rather than condemnatory narrative stance."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters’ emotions are conveyed mainly through physical sensations and metaphorical imagery: rain as acid, pain, weight, light, and bodily reactions (e.g., head pain,刺痛, pressure, warmth) are used far more often than direct emotional labeling. Even when feelings are implied, they are typically rendered through somatic description and symbolic metaphors rather than explicit emotion tags.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for Lei’s journey through a twisted digital landscape and her struggle with herself, but it does not prescribe the mode of emotional expression. Using embodied sensations and metaphors is an implementation choice."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly chronological, but it contains several clear temporal jumps: a retrospective backstory to three years earlier, a six-years-ago memory in the VR sequence, and an epilogue that moves forward in time to three weeks later. These shifts are noticeable and episodic, but they do not constantly fragment the story or create a heavily non-linear structure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt implies a rescue mission and some self-confrontation, but it does not require flashbacks, time skips, or a non-linear chronology. The degree of chronological discontinuity is not directly specified."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ಮಂಜು",
+  "prompt_id": 1071,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Dialogue is frequent throughout, especially in the phone calls (Part 5-6, 10), the Lang and Nilsen scenes, and the telepathic exchange in the fjord (Part 8), where short, back-and-forth lines dominate. Narration is still substantial, with atmospheric description of the fog, the town, and the lab, and interior thought. That narration mostly links and frames the speech rather than replacing it, so option 4 fits better than the balanced option 3 or the dialogue-dominated option 5."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and does not speak to a reader or audience. The second-person forms ('ನೀನು', 'ನೀವು') appear only in dialogue between characters (Kurt and Hal, Kurt and Nilsen) or in the mist entity's messages to Kurt. The italicized closing coda is an omniscient narrative summary, not an address to the reader. The story therefore never directly addresses the reader as such, and the listed 'yes' and 'direct address present' options do not apply."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit external references: the name 'Hal' (Maurice Hal, a probable nod to HAL 9000), the Venus/Venerian origin the characters attribute to the entity, the Brussels/Oslo/UN institutional setting, and the 'Belfast' protagonist name, which may echo the Thing-style Antarctic paranoia. These are numerous enough to exceed 'one or two minor' allusions, but they do not form the dense allusive texture that shapes the whole passage. The story is driven mainly by its own invented mythology and by its dialogue, so 'several but not dominant' fits best."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line follows Curt's investigation of the fog and his confrontation with the entity. Secondary threads, namely Hal's complicity and moral reckoning, Dr. Lang's research and reporting, and Nilsen's own suicidal temptation, support the main plot but do not form an ensemble of independent arcs. That makes them a small number of minor subplots rather than multiple interwoven arcs or none at all."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Curt is tempted by the fog's influence and is manipulated by Hal, but he refuses the deal, rejects the entity's claim that its survival justifies human deaths, and chooses to expose the truth so humanity can decide for itself. The narrative closes on a hopeful image of stars and a chance for self-determination, which affirms his stance rather than condemning him or framing him as tragic or antiheroic."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story proceeds almost entirely in chronological order, from the Brussels briefing through the Norway investigation, the night dive, and the morning meeting. Disruptions are minor: Hal's dialogue in Part 5 recounts earlier discoveries in Antarctica, the Pacific, and Africa, and the italicized coda in the final section briefly flash-forwards to the month-long pause. These are brief and do not scramble the sequence, so the jumps are infrequent and mild rather than sharp."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through bodily sensations and figurative images rather than labels or bare actions. Examples include the air clinging to Curt's lungs, hair standing up on Langh's arm, his heart rate rising, trembling, and Hal's voice breaking or sighing. The story does name some feelings explicitly (fear, 'a sense of regret?'), but these are less frequent. The emotional state is not consistently ambiguous, since the story repeatedly grounds feeling in the body."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales (a Brussels agency office, the Oslo road, the town of Himmerfjall with its police station, hotel, research centre, streets and fjord shore, and the underwater site), but most of the action stays within Norway. The other global sites (Antarctica, the Pacific, an African lake) are only reported in dialogue, not inhabited, so the story does not reach the multi-regional level. The Brussels scene is brief and bookends the story rather than forming a second region of action."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

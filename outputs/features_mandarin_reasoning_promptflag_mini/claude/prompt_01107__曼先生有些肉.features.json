@@ -1,0 +1,96 @@
+{
+  "story_title": "曼先生有些肉",
+  "prompt_id": 1107,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration speaks to characters within the story and uses dialogue, but it does not directly address the external reader or audience with second-person appeals.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a first-person child narrator and a story told by Uncle Remus, but it does not require direct address to the external reader. So whether the narration breaks the fourth wall is a choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the narrator's outdoor spot by the uncle's hut and oak tree, the forest/jungle where the animal story takes place, and Man's property with the shed, porch, and wood rack. These are more than one locale but not a large regional or international spread.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者是一个好奇的小男孩，他听雷穆斯叔叔讲述一个关于兔子哥哥又一次狡黠伎俩的故事。这个故事应探讨生存与机智那种奇特的伦理：雷穆斯叔叔讲到兔子哥哥和狐狸哥哥如何合谋，用一根竹线和一块巧妙替换的石头欺骗曼先生，从而弄到他的肉，留下小男孩去思索在野外“偷窃”的定义。",
+      "prompt_reasoning": "The prompt explicitly supplies at least two settings: the storyteller frame with Uncle Remus and the boy, and the animal story in the wild. It also names Mr. Mann's location as part of the required plot, so a small number of locales is directly prompt-based."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story includes several substantial spoken exchanges between the child narrator, Uncle Remus, Rabbit, and Fox, but these are interwoven with extensive narrated action and description. Dialogue is prominent, yet narration still occupies roughly the same overall weight.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "A dialogue-heavy or balanced structure is implied because the prompt requires the narrator to listen to Uncle Remus tell a story, but it does not specify how much quoted speech there should be. The exact dialogue-to-narration proportion is therefore not directly dictated."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and folkloric, with no explicit references to identifiable external texts, myths, historical events, brands, or cultural artifacts beyond generic story elements like a rabbit, fox, and a named but locally framed 'Mr. Mann.'",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt only asks for a specific folk tale scenario with named characters; it does not request external allusions, myths, brands, or other references. A low allusion density is therefore not directly derived from the prompt itself."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has a single main heist plot, with only a small framing conversation between the narrator and Uncle Remus plus a brief moral reflection at the end. These are secondary but not fully developed subplot arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者是一个好奇的小男孩，他听雷穆斯叔叔讲述一个关于兔子哥哥又一次狡黠伎俩的故事。这个故事应探讨生存与机智那种奇特的伦理：雷穆斯叔叔讲到兔子哥哥和狐狸哥哥如何合谋，用一根竹线和一块巧妙替换的石头欺骗曼先生，从而弄到他的肉，留下小男孩去思索在野外“偷窃”的定义。",
+      "prompt_reasoning": "The prompt specifies one main animal-trick plot and a framing situation with the boy and Uncle Remus, which makes a story with at most minor framing material likely. That structure is directly supplied by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not fully condemn or praise the protagonist. It acknowledges the theft as wrong while also framing it as a survival strategy in a harsh world, leaving the protagonist morally mixed rather than clearly heroic or villainous.",
+      "prompt_driven": true,
+      "prompt_basis": "这个故事应探讨生存与机智那种奇特的伦理",
+      "prompt_reasoning": "The prompt explicitly asks the story to explore the unusual ethics of survival and cleverness, and to leave the boy pondering the definition of theft in the wild. That naturally supports a morally mixed or ambivalent stance rather than a simple heroic or condemnatory one."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are mostly shown through actions, posture, and dialogue cues—e.g., smiling, licking lips, ears perking up, speaking low, sighing, and pausing—rather than explicit named emotion labels or strong bodily metaphors.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions should be conveyed; it only specifies the narrating child and the content of the tale. Using action-based emotional expression is a stylistic choice, not something directly required."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological and linear, with only a few small shifts between the frame narrative (the afternoon with Uncle) and the embedded tale plus a brief later jump to that night. These time moves are noticeable but not frequent or sharply disruptive.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者是一个好奇的小男孩，他听雷穆斯叔叔讲述一个关于兔子哥哥又一次狡黠伎俩的故事",
+      "prompt_reasoning": "The prompt requires a frame story of the boy listening to Uncle Remus tell a tale, plus the embedded tale itself. That setup inherently creates a straightforward chronological structure with only a small frame-to-story shift, so the mild discontinuity is prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

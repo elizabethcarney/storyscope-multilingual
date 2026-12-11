@@ -1,0 +1,67 @@
+{
+  "story_title": "Public Hearing",
+  "prompt_id": 1223,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: primarily the Senate hearing room, plus the Capitol steps/outside the building and Custer’s ranch/home. Other locations are referenced in passing (around the world, other countries) but are not directly dramatized as locales within the narrative."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story alternates extensively between narrated exposition and extended blocks of quoted dialogue, especially during the Senate hearing. Dialogue is frequent and substantial, but narration remains equally prominent for scene-setting, reactions, and later aftermath, so it is not dialogue-dominated."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story contains no direct second-person address to the reader or audience; even when it says things like 'you cannot' or 'I want you to answer honestly,' those are within character dialogue addressed to in-story listeners, not the external reader."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit external references—e.g., the Holocaust, the Soviet terror, Mao's campaigns, Cambodia, Rwanda, the UN Security Council, and the BLM—but these are used as supporting context rather than as a dense allusive network. The prose is grounded primarily in its own scenario, so allusion is present and meaningful but not dominant."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The main arc of Custer's hearing and revelation is interwoven with several secondary arcs: the grazing permit dispute, the global policy and military response, Dr. Vasanthan's scientific validation, and the worldwide social/ პოლიტიკური consequences after dissemination."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative presents Custer as both sincerely motivated by justice and knowingly endangering civilization. It neither fully affirms him as heroic nor condemns him as simply villainous; instead it emphasizes the moral ambiguity of his gamble and its mixed outcomes."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story uses a mostly linear present-tense sequence, but it repeatedly jumps across time: six years earlier, four years of permit dispute, three years of device development, morning-to-afternoon hearing shifts, then days/weeks/months after the hearing, plus a brief epilogue scene. These shifts are meaningful and recurring, though not so fragmented that they fully disrupt chronology constantly, so a high but not maximum score fits."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ feelings are often directly named or stated, such as fear, awe, horror, irritation, and surprise, rather than only implied through actions or metaphors."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

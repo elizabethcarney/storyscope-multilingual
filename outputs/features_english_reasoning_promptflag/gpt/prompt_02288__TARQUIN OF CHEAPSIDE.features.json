@@ -1,0 +1,96 @@
+{
+  "story_title": "TARQUIN OF CHEAPSIDE",
+  "prompt_id": 2288,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains many stretches of quoted conversation between Wessel and Soft Shoes, but it also includes extensive descriptive and reflective narration. Dialogue is clearly substantial yet does not outweigh the narrative exposition.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up an encounter between two named characters and includes urgent demands, which makes some dialogue likely, but it does not specify how much of the story must be direct quoted speech versus narration. A balanced mix is a writerly choice rather than a direct requirement."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only a small number of explicit cultural-historical references—mainly biblical language ('by the mercy of Christ') and place/institution references such as Cheapside and St. Paul’s—while the prose does not rely on dense external allusion to operate.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies London/Cheapside and named characters, which may incidentally produce a few historical or place references, but it does not require any broader allusive density. The assigned low-allusion level is not directly determined by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits Wessel’s chamber in Cheapside, but it also meaningfully evokes several other nearby London locales through Soft Shoes’s narrated chase: the Rose tavern, surrounding lanes and alleys, and places like Bucklersbury/Honey Lane within the same urban area. These are multiple distinct locales, but all remain within one city region rather than becoming broadly multi-regional.",
+      "prompt_driven": true,
+      "prompt_basis": "seeks desperate refuge in the cluttered Cheapside dwelling of Wessel Caxter, an indolent scholar. Following the frantic chase through dark London alleys and a narrow escape from two vengeful gallants",
+      "prompt_reasoning": "The prompt explicitly requires action in Wessel Caxter's Cheapside dwelling and also a preceding chase through dark London alleys with escape from two gallants. That setup directly implies more than one meaningful locale, but still within a limited city scope."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and does not directly address the reader or audience with second-person appeals or explicit asides.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt calls for direct address to the reader or any metafictional audience aside. The absence of fourth-wall breaking is simply an unconstrained narrative choice, not a prompt-imposed feature."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Soft Shoes's flight and urgent act of writing, while a secondary arc follows Wessel's internal transformation from contempt and stagnation to artistic awakening. There are not enough distinct parallel storylines to count as multiple interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Soft Shoes, instead of hiding, demands pen and paper to meticulously write a narrative of the night's events, forcing Wessel to confront the unsettling blend of base human urges and high literary creation unfolding under his roof, as dawn approaches.",
+      "prompt_reasoning": "The prompt directly gives a main action and also a secondary internal tension for Wessel: Soft Shoes forces writing, which makes Wessel confront the blend of base urges and literary creation. That naturally yields the main plot plus a minor secondary arc rather than many interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Soft Shoes is repeatedly presented as a rogue, liar, and dubious operator, yet the narrative also treats him as perceptive, vivid, and artistically vital. The ending does not condemn or celebrate him outright, but frames him as morally compromised and creatively compelling.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt presents Soft Shoes as 'a pursued man' and centers an unsettling mixture of low human impulses and high art, which encourages complexity, but it does not explicitly require the narrative's ultimate moral stance toward him to be ambivalent. That evaluative posture is a writerly choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main frame proceeds mostly linearly through a single night into dawn, but it is substantially interrupted by Soft Shoes’s written reconstruction of the earlier tavern conflict and chase. This creates clear time-jumping away from straightforward chronology, though not in a highly fragmented or repeatedly disorienting way.",
+      "prompt_driven": true,
+      "prompt_basis": "Following the frantic chase through dark London alleys and a narrow escape from two vengeful gallants, Soft Shoes, instead of hiding, demands pen and paper to meticulously write a narrative of the night's events",
+      "prompt_reasoning": "The prompt requires a present-time refuge scene after a chase, and specifically says Soft Shoes writes 'a narrative of the night's events.' That directly builds in a frame narrative with retrospective recounting of earlier events during the current scene, creating moderate chronological discontinuity."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed mainly through physical states and figurative description: Wessel’s 'viscous midnight stupor' and 'moral bog,' Soft Shoes’ knife-sharp breaths, hunted posture, scorching lungs, loosened bowels in fear, and the transformation of panic into writing. The story uses some explicit labels, but embodiment and metaphor dominate.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt calls for desperation, frantic chase, vengeful pursuers, and an unsettling confrontation, but it does not dictate the stylistic means by which emotion must be expressed. Using embodied sensations and metaphors is a prose choice beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

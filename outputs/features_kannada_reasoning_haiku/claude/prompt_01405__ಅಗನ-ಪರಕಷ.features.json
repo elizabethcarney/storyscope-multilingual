@@ -1,0 +1,67 @@
+{
+  "story_title": "ಅಗ್ನಿ-ಪರೀಕ್ಷೆ",
+  "prompt_id": 1405,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Most of the story is quoted speech: Uncle Remus's embedded tale of Brer Rabbit and Brer Fox is rendered largely as direct dialogue, and the frame conversation among Tempy, Daddy Jack, and the boy is also dialogue-heavy. Narration appears as brief framing and transitional passages (the opening scene-setting, the pauses between tale segments, and the closing night description). That linking is present throughout but does not dominate, so the story falls short of the 'dialogue dominates with minimal exposition' level, while being far from balanced."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage has several explicit external references: the Brer Rabbit, Brer Fox, and Brer Bear characters and the 'Uncle Remus' framing come from the Harris folktale tradition, and 'ಅಗ್ನಿ-ಪರೀಕ್ಷೆ' (agni-pariksha, the fire ordeal) alludes to the Ramayana episode of Sita. These allusions shape the story, but the passage is not densely allusive. Most of the text consists of the invented domestic scene, dialogue, and the characters' moral reflections, so the allusions are present without dominating the texture, which fits the 'several but not dominant' level."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The narrative frame stays in one place throughout: the front yard of Uncle Remus's cabin, under an old gooseberry tree, with a wooden bench and a mud ledge. The forest, the sunny spot, and the bushes where Brer Rabbit, Brer Fox, and Brer Bear act appear only inside the embedded folktale that Uncle Remus recounts. Those are narrated rather than inhabited, so the story does not meaningfully move among several locales. The alternative, 3_many_within_one_region, would fit only if the embedded forest were counted as a physically inhabited setting."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has one main thread, the Br'er Rabbit, Fox, and Bear dispute, which is nested in a frame. The frame adds one secondary arc, the argument between Aunt Tempie and Daddy Jack over the song's lyrics, which is resolved within the frame. That is one substantive secondary arc, not an ensemble of several interwoven arcs, so 'multiple_interwoven_subplots_or_ensemble_arcs' is too strong and 'no_significant_subplots' is too weak."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrator sides with the Rabbit. Uncle Remus says the Rabbit 'is not clever, he simply did not give up his own song,' and closes with the moral that 'we must sing our own song and move forward.' The Fox's manipulation and need to be right are critiqued, but the Rabbit's integrity and self-possession are affirmed rather than ambivalent, flawed, or subverted."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story's direct address is aimed at characters inside the frame. Uncle Remus calls the child 'ಮಗಾ' (son/child), and his 'ನೋಡಿ' asides ('you see') are spoken to the diegetic boy listener, who is a character, not to the reader as such. Nothing addresses the reader or an external audience outside the fiction. The 'ನೋಡಿ' asides are the closest case, but they stay within the storytelling frame, so 'no' fits better than 'yes'."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story runs mostly in chronological order within the frame: evening gathering, then Uncle Remus's tale, then the night's close. Disruptions are infrequent and mild. Characters recall 'last night's' argument, and Uncle Remus tells an embedded Br'er Rabbit story set in the past ('ಆಗ... ಒಂದ್ ದಿನ'). These are clearly marked shifts that do not sharply break the flow, so the rating sits at the low-middle of the scale rather than at 1."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily signs and figurative comparisons rather than labels or action alone. Examples include Brer Bear's eyes turning red (\"ಕಣ್ಣು ಕೆಂಪಾಯ್ತು\"), Aunt Tempy's face holding the harshness of the previous night's argument, and Uncle Remus's metaphor that anger is like drinking water in gulps. Explicit labels such as \"ಸಿಟ್ಟು ಬಂತು\" appear but are less frequent, and behavioral cues such as nose-lifting or sari-adjusting serve mainly as physical expressions of feeling. The story's pervasive similes and metaphors (memory as a pit, the calm of a tired mind) make embodied and metaphoric rendering the dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

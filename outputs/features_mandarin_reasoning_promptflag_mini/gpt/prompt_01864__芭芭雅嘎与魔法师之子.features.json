@@ -1,0 +1,96 @@
+{
+  "story_title": "芭芭雅嘎与魔法师之子",
+  "prompt_id": 1864,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story includes frequent quoted exchanges between characters, but these are interwoven with extensive descriptive narration, worldbuilding, and explanatory passages. Dialogue is substantial yet does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about Baba Yaga and John and their bizarre journey, but it does not specify how much dialogue versus narration to use. A balanced mix is a stylistic choice made by the writer rather than something directly required by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration and characters speak to each other, but they do not directly address the reader or audience as such. There is no second-person appeal aimed outward to the audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for direct address to the reader or any metafictional framing. It only specifies the story subject and themes, so the absence of fourth-wall breaking is not directly driven by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few recognizable cultural/mythic references, especially Baba Yaga and fairy-tale conventions, but it does not rely heavily on a network of external allusions. The texture is largely original and self-contained rather than densely intertextual.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly centers Baba Yaga, a figure from folklore, and asks for a story in a fairy-tale-like world, so some mythic allusion is directly supplied. However, the density of allusions is not specified, only the character and premise, so the exact level remains a writerly choice."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a few distinct places: the underground world/central area around Baba Yaga’s stuck house, the route through the underworld to the echo-collector, and the world-rift at the ceiling/tower connection. These are more than one but not many enough to count as a broad regional or international sweep.",
+      "prompt_driven": true,
+      "prompt_basis": "芭芭雅嘎发现自己那只长着鸡腿的旋转房子卡在了地下世界，而笨手笨脚的魔法师之子约翰在一场失控的魔法实验之后从世界的屋顶坠落下来。",
+      "prompt_reasoning": "The prompt explicitly includes the underground world and the house stuck there, plus John's fall from the world rooftop. Those elements imply a few distinct locales, but the precise count of meaningful locations is not directly specified."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story has a clear main arc, but it also interweaves several substantive secondary threads: repairing the stuck house, John’s relationship with his father and his worldview, the underground journey to the echo-keeper, and the separate crisis of the裂口/world boundary. These arcs interact rather than remaining isolated.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires an encounter and a journey, and it names several elements that can support secondary arcs, but it does not explicitly require multiple interwoven subplots. The presence of several arcs is therefore an authorial expansion beyond the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Baba Yaga as both feared and wise, and John as reckless but ultimately admirable. It does not fully condemn or glorify either protagonist; instead it presents them as morally mixed figures whose flaws and virtues coexist.",
+      "prompt_driven": true,
+      "prompt_basis": "讲述以智慧和邪恶著称的芭芭雅嘎发现自己那只长着鸡腿的旋转房子卡在了地下世界，而笨手笨脚的魔法师之子约翰在一场失控的魔法实验之后从世界的屋顶坠落下来。",
+      "prompt_reasoning": "The prompt describes Baba Yaga as 'wisdom and evil' and presents John as clumsy, which encourages a morally mixed treatment. The ambiguity in the prompt's characterization directly supports an ambivalent stance toward the protagonist(s)."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story mostly follows a linear quest sequence, but it includes several notable time shifts: long-term backstory about Baba Yaga and John’s future life, reflections on 'many years later,' and repeated temporal ambiguity between dream and reality. These shifts are meaningful but not constant or highly fragmented, so the disruption is fairly frequent rather than extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt suggests a strange, dreamlike world and asks the story to explore what is real and what is a dream, but it does not require temporal jumps or discontinuous chronology. Frequent time shifts are therefore not directly dictated by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ feelings are often named directly in the narration and dialogue, such as '心情很差' (in a bad mood), '敬畏' (awe), '委屈' (aggrieved), '狂喜' (ecstatic joy), and '冷笑' (cold laugh). Although there are some physical cues and metaphors, explicit emotion labels are the most common way emotions are conveyed.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for the characters' unusual meeting and journey, and for questions of reality versus dream, but it does not specify how emotions should be expressed. Direct emotion labels are a stylistic decision, not a necessary consequence of the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

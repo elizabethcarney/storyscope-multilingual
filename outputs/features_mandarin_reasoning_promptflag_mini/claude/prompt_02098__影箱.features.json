@@ -1,0 +1,96 @@
+{
+  "story_title": "《影箱》",
+  "prompt_id": 2098,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story has substantial narrated description and long stretches of exposition, but it also includes repeated quoted exchanges and extended speech from Salter. Dialogue is significant yet not dominant, making the text roughly a balanced mix.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires a short story about Lucas Salter, his reveal, revenge, the automata, and the Shaddowwes Box, but it does not specify how much dialogue versus narration the story should use. That balance is a stylistic choice by the writer."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to the reader or audience directly. It maintains a third-person, story-internal frame throughout, with all dialogue addressed to characters only.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a story about particular events and characters, but it does not require or forbid direct address to the reader. A no-direct-address narration is therefore not directly determined by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of locales: the London townhouse sitting room, the adjoining side room, the Egyptian tomb/mummy chamber, and the village where the protagonist is rescued (mentioned briefly). This is more than one primary location but far fewer than many or multi-regional sustained settings.",
+      "prompt_driven": true,
+      "prompt_basis": "在自己典雅的伦敦起居室里，实施一场经过精心策划的复仇",
+      "prompt_reasoning": "True. The prompt explicitly situates the story in \"自己典雅的伦敦起居室\" and also requires flashback material about an Egyptian tomb, so a small number of distinct locales is directly implied by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit external references, especially to ancient Egypt (mummies, shabti figurines, an Egyptian gorge, papyri, Cairo, Thebes, Luxor-like tomb archaeology) and a few historical/cultural markers such as a Swiss craftsman, Arabic scholars, and London/Buenos Aires/Egyptian commerce. These allusions are meaningful to the atmosphere and plot, but they do not dominate the prose as dense intertextual reference chains would.",
+      "prompt_driven": true,
+      "prompt_basis": "那些木乃伊形自动机械人的可怕用途；随后，他将背叛自己的人置于“Shaddowwes Box”这一恐怖命运之下——那是一只密封的匣子，在里面，纯粹、未经修饰的黑暗会化作一种折磨人的力量，为他昔日在一座埃及墓穴中遭到抛弃的经历，完成一场病态而残酷的正义",
+      "prompt_reasoning": "True. The prompt explicitly invokes Egyptian tomb imagery and the \"Shaddowwes Box,\" so several external historical/mythic/cultural allusions are built into the required content."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by one main revenge/confrontation arc. There are only a couple of secondary threads, such as the exposition about the ancient artifacts/mechanical box and the brief references to the three men’s individual past misconduct, but these function as supports to the central plot rather than independent subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt defines a main revenge plot and required plot elements, but it does not specify the presence of one or two subsidiary arcs. That level of subplot density is a compositional choice."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative presents the protagonist as wronged and understandable in his revenge, but his method is coercive, intimidating, and psychologically punitive. The story neither fully condemns nor fully celebrates him; it frames his retaliation as a kind of justified accounting rather than pure heroism or villainy.",
+      "prompt_driven": true,
+      "prompt_basis": "为他昔日在一座埃及墓穴中遭到抛弃的经历，完成一场病态而残酷的正义",
+      "prompt_reasoning": "True. The prompt frames Salter's revenge as \"一场病态而残酷的正义\" for being abandoned, which directly sets up a morally mixed or ambivalent treatment of the protagonist rather than a purely heroic or purely condemning stance."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters' emotions are often named directly (e.g., fear, anger, shame, resentment, indignation), rather than being conveyed only through bodily sensation or purely indirect cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt does not instruct the story to convey emotion in an explicit-labeled way. That is a prose-level decision, not a direct consequence of the requested premise."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly linear and scene-based, but it includes several notable temporal shifts: a large flashback to 1887, a compressed ten-year recovery/creation period, and retrospective mentions of the past 17 years. These jumps are meaningful but not constant or highly fragmented, so the disruption to chronological flow is moderate.",
+      "prompt_driven": true,
+      "prompt_basis": "随后，他将背叛自己的人置于“Shaddowwes Box”这一恐怖命运之下——那是一只密封的匣子，在里面，纯粹、未经修饰的黑暗会化作一种折磨人的力量，为他昔日在一座埃及墓穴中遭到抛弃的经历，完成一场病态而残酷的正义",
+      "prompt_reasoning": "True. The prompt explicitly requires both the present-day revenge scene and the earlier abandonment in an Egyptian tomb, which necessarily invites at least one major flashback and moderate chronological shifting."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

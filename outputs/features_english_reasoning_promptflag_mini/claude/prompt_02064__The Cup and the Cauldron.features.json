@@ -1,0 +1,96 @@
+{
+  "story_title": "The Cup and the Cauldron",
+  "prompt_id": 2064,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial narration and description, but dialogue is frequent throughout, especially in key scenes between Elfrida and Leonie. Quoted speech appears regularly and drives many transitions, though it does not outweigh narration overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires a short story about Elfrida and Leonie traveling together, but it does not specify how much dialogue versus narration the story should contain. A dialogue-heavy or narration-heavy treatment would both satisfy the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration speaks in third person and none of the characters directly addresses the reader or audience as 'you.' Even when a character uses 'you,' it is within dialogue to another character, not to the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt gives no instruction about direct address to the reader or fourth-wall breaking, only that the story be about particular characters and events."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: Thornmere/the healer's cottage and market square, the Ashwood forest, the three stones clearing, and the hollow hill/chamber. These are more than one primary location, but they all belong to the same region rather than spanning multiple regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "travel together through dangerous forests and evade bandits",
+      "prompt_reasoning": "True. The prompt explicitly constrains the setting to a small journey through specific kinds of places: the pair must \"travel together through dangerous forests and evade bandits\" while seeking the artifact. That naturally supports a limited number of locales rather than a wide regional scope."
+    },
+    "STY_ALL_017": {
+      "value": 5,
+      "reasoning": "The passage is densely allusive throughout, drawing repeatedly on Celtic myth (Cerridwen, cauldron), Christian scripture and liturgy (Holy Grail, Holy Spirit, Last Supper, amen, novitiate/priori language), and folkloric/sacred landscape motifs (standing stones, hollow hill). These references are not incidental; they structure the plot and meaning of the story.",
+      "prompt_driven": true,
+      "prompt_basis": "Elfrida's pagan vision calls for the Cauldron of Cerridwen, while Leonie's Christian revelation points to the Holy Grail.",
+      "prompt_reasoning": "True. The prompt directly names the key mythic and religious references that shape the story, including the Cauldron of Cerridwen and the Holy Grail, and frames the plot around a pagan/Christian conflict over sacred objects. Dense allusion follows from that setup."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story’s main quest is interwoven with several secondary arcs: Elfrida's healing apprenticeship and Maren's illness, Leonie's faith and vocational uncertainty, the shared journey through the forest, and the gradual reconciliation of pagan and Christian interpretations. These arcs meaningfully develop alongside the central plot rather than remaining minor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires the central quest and the ideological conflict, but it does not require multiple interwoven subplots. Those are elaborations chosen by the writer."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats Elfrida as a capable, sincere, and morally constructive protagonist whose actions help restore the land. Although she is cautious and uncertain at times, the story frames her journey and choices positively rather than tragically or critically.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt does not specify that Elfrida must be framed as an affirmative hero, only that she is one of the two protagonists who must seek the artifact to save the land."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story most often states emotions directly or names them explicitly, such as 'terror,' 'doubt,' 'reverence,' 'wariness,' 'longing,' and 'joy,' rather than relying primarily on only actions or bodily sensations.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt mentions the situation and conflict, but it does not require that emotions be expressed explicitly rather than through action, sensation, or ambiguity."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative mostly moves in a straightforward line over a few days, but it includes a few clear temporal shifts: the epilogue jumps ahead three months, and there are occasional back-references to prior nights or past training. These jumps are noticeable but not frequent or highly disruptive, so the structure is moderately non-linear rather than heavily fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a short story and names several required events, but it does not require any temporal jumps or a non-linear structure. Chronological discontinuity is a stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

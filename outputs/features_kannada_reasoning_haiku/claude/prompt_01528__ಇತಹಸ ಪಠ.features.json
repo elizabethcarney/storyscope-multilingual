@@ -1,0 +1,67 @@
+{
+  "story_title": "ಇತಿಹಾಸ ಪಾಠ",
+  "prompt_id": 1528,
+  "author": "claude",
+  "features": {
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single investigative thread: the Venusian scientists decode the human remnants, one artifact at a time. Their internal debates over interpretation are part of the main inquiry, not independent secondary arcs with their own development. No parallel storylines interweave with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Zirra-Kav is presented as a wise, diligent, and humane researcher who pursues understanding and ends by honoring the lost civilization's values of love, learning, and connection. The narrative never critiques his judgment or conduct. It closes on a note of reverence, so its stance toward him is affirmative rather than tragic, subversive, or morally mixed."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is frequent throughout, especially in the exchanges between Zirra-Kav, Flak-Ssi, Ssi-Rra and Kless. However, the story gives substantial space to narration: the opening description of the hall, the hologram and panel descriptions (panels one through nine), and the closing passage with the inscription and the tails touching the floor. Dialogue and narration are roughly comparable in weight, so the text is neither dialogue-dominated (5) nor merely punctuated by speech (2). Option 4 was considered, but the long descriptive panel passages keep narration from being a mere linking device."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is almost entirely self-contained science fiction with invented names, terms, and a constructed alien culture. External references are sparse: 'ಪ್ರಳಯ' (cosmic deluge, a loose cultural/mythic echo) and 'ಮಹಾ-ಹಿಮಯುಗ' (the real scientific concept of an ice age) are the only clear touchpoints. These are minor and do not shape the texture, so the passage fits 'one or two minor allusions' rather than several or dense allusion."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The narrative physically stays in the Venus academy hall and laboratory, but it also meaningfully engages with several distinct locales: the Earth polar ice site three kilometres down where the chamber was found, the ancient city and its plaza, and the small house in the final projection. These are reached through holograms rather than physical travel, but they are distinct places the story dwells on. The count stays within two to four because the story never moves across multiple regions or worlds in a substantive way."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The story's closing inscription, shown in bold, addresses an unspecified 'you' ('ನೀವು ಯಾರೇ ಆಗಿರಿ, ಎಲ್ಲೇ ಇರಿ': 'whoever you are, wherever you are'). This is a message left for a future finder across time, so it functions as direct address to an audience that stands in for the reader. The address is framed within the diegesis as the alien civilization's message, so the case is somewhat ambiguous. The scientists' 'ಸಹೋದ್ಯೋಗಿಗಳೇ' ('colleagues') addresses only in-world listeners and does not count. The narration itself never addresses the reader."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative runs mostly in chronological order within a present-day frame. The main temporal break is a single analepsis, the 'three Venus years ago' flashback to the probe's discovery. The embedded plates are presented in a researchers' chosen order rather than their original sequence: the ninth plate, which sits first in the archive, is saved for last, and the collapse appears in plate eight. These reorderings are deliberate and signposted ('ninth plate, the final one'), so they are mild rather than sharp or disorienting. The score of 2 reflects occasional, clearly marked jumps that do not disrupt the overall flow."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotion is mostly shown through observable physical behavior: the facial arch (mukha-kamana) read as happiness, tail-tapping and floor-touching as respect and grief, hands clasped as intensity, fluid from eyes, and bowing as status acknowledgment. The scientists interpret these actions rather than the narration naming inner states. Explicit labels such as 'ಸಂತೋಷ' (joy) and 'ಆತಂಕ' (anxiety) appear only occasionally, and the story does not dwell on sensations or metaphors for inner feeling. Ambiguity is a recurring theme, but the final reading is stated, so 'consistently ambiguous' does not fit."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "plot": {
+        "features_extracted": 2
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

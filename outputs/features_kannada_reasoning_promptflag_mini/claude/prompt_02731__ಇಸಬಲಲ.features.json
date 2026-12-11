@@ -1,0 +1,96 @@
+{
+  "story_title": "ಇಸಬೆಲ್ಲೆ",
+  "prompt_id": 2731,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of recurring physical places: the neighborhood street, the apartment building/its apartments, the terrace, the hospital, and the village/town area around the funeral. These are more than one locale, but they remain concentrated within one urban community rather than spanning many regions.",
+      "prompt_driven": true,
+      "prompt_basis": "ಕುಸಿಯುತ್ತಿರುವ, ಜಾತಿವಾದಿ ನೆರೆಹೊರೆಯಲ್ಲಿ ಬೆಳೆದ ನೆನಪುಗಳನ್ನು ಹೇಳುತ್ತಾನೆ",
+      "prompt_reasoning": "The prompt explicitly requires a story set in a deteriorating neighborhood and includes locations like the neighborhood, the building/home, the terrace, the hospital, and a funeral area. That makes a small set of recurring locales a direct consequence of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and reflective, but it does not directly address the reader or audience with second-person forms or explicit audience invocation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about the narrator's memories and experiences, but it does not ask the narrator to speak to the reader directly. So the lack of fourth-wall breaking is not specifically imposed by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is primarily narrated in reflective prose with long descriptive and introspective passages. Direct quoted speech appears periodically, but it is sparse relative to narration and does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a reflective short story about memories, moral struggle, and caregiving, which strongly suggests narration-heavy prose. It does not require much dialogue, so the low dialogue proportion is not directly dictated."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely direct and grounded in domestic, social realism. It contains almost no explicit references to outside texts, myths, historical events, brands, or cultural artifacts beyond a few ordinary proper names like Nike, which do not function as strong allusions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives a grounded social-realist premise about poverty, violence, racism, and family care, but it does not ask for outside literary, mythic, historical, or cultural references. A near-absence of allusion is therefore not directly prompt-specified."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The story repeatedly jumps across decades: from childhood to adolescence, then adulthood, with several retrospective digressions and time skips that sharply break straight chronological flow. The narrative is highly non-linear, though still broadly anchored by the narrator’s life progression.",
+      "prompt_driven": true,
+      "prompt_basis": "ನೆನಪುಗಳನ್ನು ಹೇಳುತ್ತಾನೆ",
+      "prompt_reasoning": "The prompt explicitly asks the narrator to tell memories and to explore how he arrives at a final caregiving responsibility, which naturally encourages movement across time. The non-linear chronology is therefore directly supported by the prompt's memory-based structure."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one main reflective arc (the narrator’s moral awakening and decision to care for Isabelle), with a small number of secondary character arcs around Leo, Split Lip, and Norris Crane. These interweave with the main plot, but they are not fully separate major subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "ಕೊನೆಯಲ್ಲಿ ಇಸಬೆಲ್ಲೆಯ ಆರೈಕೆಯ ಜವಾಬ್ದಾರಿಯನ್ನು ವಿವರಣೆಗಾರನು ಹೇಗೆ ತನ್ನದಾಗಿಸಿಕೊಳ್ಳುತ್ತಾನೆ ಎಂಬುದನ್ನು ಅನ್ವೇಷಿಸಿ",
+      "prompt_reasoning": "The prompt centers one main arc: the narrator's movement toward taking responsibility for Isabelle's care, while also naming a few secondary figures and events. That structure directly supports a story with one or two minor side arcs rather than many separate subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative ultimately treats the protagonist as morally complex rather than purely heroic or tragic. He is shaped by trauma and fear, makes difficult choices, and moves toward compassion, but the story keeps his guilt, hesitation, and emotional damage in view instead of presenting him as uncomplicatedly virtuous.",
+      "prompt_driven": true,
+      "prompt_basis": "ಪ್ರಬಲವಾದ ಕಠೋರತೆ ಮತ್ತು ನೈತಿಕ ಸಂಧಾನದ ನಡುವೆಯೂ, ಕೊನೆಯಲ್ಲಿ ಇಸಬೆಲ್ಲೆಯ ಆರೈಕೆಯ ಜವಾಬ್ದಾರಿಯನ್ನು ವಿವರಣೆಗಾರನು ಹೇಗೆ ತನ್ನದಾಗಿಸಿಕೊಳ್ಳುತ್ತಾನೆ ಎಂಬುದನ್ನು ಅನ್ವೇಷಿಸಿ; ನಿರ್ಜೀವತೆ ನಡುವೆ ನಿರೀಕ್ಷಿತವಲ್ಲದ, ಕಷ್ಟಪಟ್ಟು ಗಳಿಸಿದ ಮೃದುತನವನ್ನು ಬಹಿರಂಗಪಡಿಸಿ",
+      "prompt_reasoning": "The prompt explicitly asks for the narrator to move through brutality and moral compromise while still revealing unexpected tenderness. That framing directly implies a morally mixed evaluation of the protagonist rather than a purely heroic or purely condemnatory one."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly (e.g., fear, anger, cruelty, grief, pity, humanity, joy, love). Although there are also physical and behavioral cues, emotions are most often stated explicitly rather than only implied.",
+      "prompt_driven": true,
+      "prompt_basis": "ಮೃದುತನ",
+      "prompt_reasoning": "The prompt explicitly names emotional and moral states such as cruelty, hatred, harshness, tenderness, and despair. That makes direct emotional labeling a prompt-driven stylistic tendency."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

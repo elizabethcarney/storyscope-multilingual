@@ -1,0 +1,67 @@
+{
+  "story_title": "ಮೂರನೇ ಹೃದಯವಂತರಿಗೆ ಏನಾಗುತ್ತದೆ",
+  "prompt_id": 1216,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in several short exchanges (the narrator's self-talk, the woman's replies, the reunion with Shelby and Tara), but most of the text is descriptive narration, world-building, and interior reflection. Dialogue is present but clearly subordinate to narration, so option 2 fits better than the balanced or dialogue-frequent options."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and never turns to a reader or audience as such. The second-person forms ('ನೀನು', 'ನೀನು ತಡವಾಗಿ ಬಂದೆ') are spoken by characters to specific figures in the story: the narrator's inner voice, the woman with the starlit eyes, Shelby and Tara. No passage calls on 'you, the reader' or breaks the fictional frame to speak to an audience."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has only a few explicit allusions to external myth or culture: the phrase 'ಮಹಾಪ್ರಳಯ' (great deluge), which evokes the Hindu cosmic-dissolution motif, and the name Tara and the 'lullaby' tradition. The rest of the imagery (glass desert, coral-like growths, singing walls, the third heart) is original and invented rather than drawn from external texts, so the texture is not allusion-dense. This fits 'one or two minor allusions' better than 'several allusions but not dominant', since the allusions barely register in the passage."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales within a single collapsing world: the city edge, the glass desert and valley, the ring of singing walls, the staircase into the rift, the inverted hanging city, a ruined classroom, and a final hall. These all feel like one continuous ruined landscape rather than separate worlds. Glimpses of other cities, other moons, and snow-filled rooms through sky cracks are only glimpsed and never inhabited, so they do not make the story multiworld."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven mainly by one thread: the narrator's search for Shelby and Tara. Secondary strands include the narrator's strained bond with Tara, the 'third heart' that develops as an interior arc, and the enigmatic woman guide. These are substantive but subordinate, and no ensemble of parallel arcs interweaves with the main plot, so 'multiple_interwoven_subplots_or_ensemble_arcs' is too strong."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is shown as emotionally delayed and at fault for failing to recognise his bond with his family until loss forced him to. Shelby's line 'you came too late' and his past neglect of Tara's needs signal a flaw. The narrative nonetheless rewards him with a reunion and a redemptive emotional resolution, which rules out a purely critical or subversive stance. It is not heroic either, so the stance is mixed."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are mostly rendered through bodily sensations and figurative language. Examples include the 'throbbing' in the chest described as a 'third heart', 'my body turned to ice', 'my throat tightened', 'my knees gave way', and a 'dry voice'. Emotional states are also expressed through metaphors such as the glass desert, stars as broken glass, and grief as a needle turning. Explicit labels like 'ದುಃಖ' (grief) and 'ಭಯ' (fear) appear occasionally, but they are not the dominant mode. Behavioral cues are present but usually paired with bodily description, and the emotions are not consistently ambiguous or suppressed."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main narrative moves forward in a mostly linear sequence (search, journey, reunion). Disruptions are moderate: a flashback to Shelby's farewell 'three weeks ago', memories of Tara and Shelby woven into reflection, and surreal temporal distortions such as the sun rising twice in one day and walls holding voices from many eras at once. These jumps are notable but not so frequent or sharp that they dominate the chronology, so the middle of the scale fits better than 2 or 4."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

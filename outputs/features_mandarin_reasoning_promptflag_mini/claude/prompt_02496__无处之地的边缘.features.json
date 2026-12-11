@@ -1,0 +1,96 @@
+{
+  "story_title": "无处之地的边缘",
+  "prompt_id": 2496,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration does not directly address the reader as 'you'; it stays in third person and only occasionally uses generalized statements about the world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require direct address to the reader, nor does it specify a second-person or fourth-wall-breaking narration style. It only asks for a short story about Lorraine, the dogs, and Will, so whether the narration addresses the audience is a separate stylistic choice."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits the library and its underground Prefiguration Collection, plus the outside eastern edge/road where Will goes and the area around the library entrance. These are distinct but still limited to a small set of locales, not many regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "罗琳·卡拉韦（Lorraine Carraway）是无处之地（Nowhere）的非常纪念图书馆（Very Memorial Library）的图书管理员，她遇到了三只穿着考究、具有感知能力的狗——巴斯克维尔（Baskerville）、斑点（Spot）和罗孚（Rover）——它们正在寻找一部特定的、尚未写成的小说。在她的男友威尔（Will）沿着他们这个被建造出来的世界那真实的边缘爬下去后失踪，而那三只狗又在图书馆里肆意破坏，罗琳必须面对他们共享现实的谜团",
+      "prompt_reasoning": "The prompt explicitly supplies a small fixed set of locales: Lorraine works in the Very Memorial Library in Nowhere, the dogs are in the library, Will climbs down the real edge of the built world, and the plot involves that nearby edge and the library. This strongly points to a story that stays within a limited number of physical places."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story includes several explicit external references and cultural artifacts—e.g., detective fiction conventions, a George-like Basil/Baskerville allusion, a newspaper title, and generic literary/genre echoes—but these references remain supportive rather than dominating the prose, so the allusive texture is moderate rather than dense.",
+      "prompt_driven": true,
+      "prompt_basis": "三只穿着考究、具有感知能力的狗——巴斯克维尔（Baskerville）、斑点（Spot）和罗孚（Rover）——它们正在寻找一部特定的、尚未写成的小说",
+      "prompt_reasoning": "The prompt itself includes a strong external-literary allusion in the name Baskerville, and it also frames the plot around a missing unwritten novel, which naturally invites literary reference and genre echoing. So a moderate level of explicit allusion is a direct consequence of the prompt's wording."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial direct speech in many scenes, with quoted dialogue driving key plot and exposition, but it is still wrapped in continuous narration and description rather than being mostly conversation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, conflict, and setting, but it does not prescribe dialogue-heavy storytelling. A high amount of quoted speech is a writerly choice rather than something required by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly (e.g., fear, excitement, sadness, confusion, surprise), and characters’ inner states are often explicitly labeled rather than left only to action or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a plot about loss, mystery, risk, and decision-making, but it does not require that emotions be stated directly instead of shown indirectly. The use of explicit emotional labels is therefore not dictated by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on the mystery of Will's disappearance and the hidden book that can bring him back. There are a few secondary threads—library rules, the prefigured nonfiction-like strange institutions, and the dogs' investigation—but they all serve the main arc rather than forming multiple independent subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "她遇到了三只穿着考究、具有感知能力的狗——巴斯克维尔（Baskerville）、斑点（Spot）和罗孚（Rover）——它们正在寻找一部特定的、尚未写成的小说。在她的男友威尔（Will）沿着他们这个被建造出来的世界那真实的边缘爬下去后失踪，而那三只狗又在图书馆里肆意破坏，罗琳必须面对他们共享现实的谜团，并决定在这样一个想象力也许是最稀缺的地方，她愿意承担多大的风险",
+      "prompt_reasoning": "The prompt clearly centers one main mystery and a single major decision for Lorraine. It names Will's disappearance, the dogs' search for a specific unwritten novel, and Lorraine's choice about how much risk to take, which suggests a tightly focused plot with at most a minor secondary thread or two."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately validates Rowan/Lorlin as a constructive, compassionate protagonist who learns, acts, and helps restore balance by writing the book and bringing Will back. The ending frames her choice and growth positively, with no sustained moral condemnation or antiheroic treatment.",
+      "prompt_driven": true,
+      "prompt_basis": "罗琳必须面对他们共享现实的谜团，并决定在这样一个想象力也许是最稀缺的地方，她愿意承担多大的风险",
+      "prompt_reasoning": "The prompt positions Lorraine as the protagonist and frames her as someone who must confront a mystery and make a risky but important choice. That setup supports an ultimately affirmative treatment of her, so the narrative's heroic stance is largely prompted."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative moves across multiple explicit time points and frequent retrospections: 'that morning,' 'at 4 p.m.,' '6 o'clock,' 'half an hour later,' 'ten years old,' 'seven years,' and the next morning. These shifts are recurrent and sometimes interrupt the present action, though the story remains mostly coherent rather than heavily fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require any particular amount of time shifting or retrospective structure. It only specifies the core situation and events, so the degree of chronological discontinuity is a narrative construction choice rather than a prompt-imposed feature."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

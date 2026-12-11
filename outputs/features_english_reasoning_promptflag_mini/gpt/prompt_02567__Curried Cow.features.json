@@ -1,0 +1,96 @@
+{
+  "story_title": "Curried Cow",
+  "prompt_id": 2567,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit allusions and culturally loaded references, such as the Old Testament, Leviticus, Jacob and Laban, Satan, spiritualism, and frontier/Michigan-place references, but these serve the narrative lightly rather than creating a heavily allusive texture. The style is more original and descriptive than reference-driven.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require any outside allusions, historical references, or cultural artifacts beyond the named characters and setting. References like the Bible, frontier lore, or other texts would be the writer's own additions rather than something explicitly demanded by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in third person and never directly speaks to the reader or audience with second-person address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for \"a short story\" and specifies the subject matter, but it does not ask for direct address to the reader. A no-direct-address narration choice is not supplied by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial narration and description, but direct dialogue appears regularly throughout key scenes (especially the supper conversation, the barn demonstration, and the closing exchanges). Dialogue is frequent, though it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue the story should contain. It only requires the story to depict the cow, Aunt Patience, Reverend Huggins, and his ingenious method, so the dialogue proportion is a stylistic choice."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is primarily set on one Michigan farm, but meaningfully moves among a few distinct places within that setting: the barn/stall, the house/dining area, the loft/harness area, the granary corner, and briefly the nearby town of Jackson. This is more than one locale but not a broad multi-regional or international range.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly places the story on a farm in Michigan, and the action naturally centers on that farm. However, the exact number of locales visited is not specified; moving among barn, house, and other farm areas is an authorial choice rather than something directly required."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one central plotline: the new husband’s effort to stop Phœbe the cow from kicking during milking. There are a few small side elements—Aunt Patience’s marriage, the farm’s general troubles—but they remain secondary and do not develop into separate substantive arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires one main plot: Reverend Huggins subdues Phœbe. It does not request subplots or secondary arcs, so the presence of one or two minor side threads is not directly prompt-specified."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative clearly approves of Reverend Huggins as a clever, morally constructive problem-solver. He is presented as patient, resourceful, and beneficial to the household, and the ending celebrates his success rather than critiquing him.",
+      "prompt_driven": true,
+      "prompt_basis": "Reverend Huggins, despite his preternaturally long frame and solemn demeanor, devises an unconventional and highly ingenious method to finally subdue the notoriously recalcitrant Phœbe, transforming the chaotic Michigan farm into a place of relative peace, at least for a time",
+      "prompt_reasoning": "The prompt strongly implies a positive portrayal of Reverend Huggins, since it asks for him to devise a \"highly ingenious method to finally subdue\" Phœbe and transform the farm into \"a place of relative peace.\" That supports an affirmative stance toward him."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story conveys emotion mostly through what characters do, how they move, and their physical reactions—e.g., Phœbe's kicking, trembling, and wary stillness; Aunt Patience's looks and tone; and Reverend Huggins's composed actions. Explicit emotion labels are rare and internal feelings are usually inferred from behavior.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives character traits and the central action, but it does not specify the emotional presentation style. Using behavior rather than explicit feeling words is a storytelling choice, not a direct consequence of the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is mostly chronological, but it includes noticeable time jumps and compressions: 'three days this continued,' 'on the fourth afternoon,' 'for a week the dummy attended every milking,' and a later seasonal wrap-up. These shifts are somewhat disruptive, though not extreme or hard to follow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires only a short story about the confrontation and resolution, not any particular time-jumping structure. Chronological compression or discontinuity would be up to the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

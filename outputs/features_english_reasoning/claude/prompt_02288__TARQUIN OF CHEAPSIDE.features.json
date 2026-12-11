@@ -1,0 +1,67 @@
+{
+  "story_title": "TARQUIN OF CHEAPSIDE",
+  "prompt_id": 2288,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains sustained back-and-forth quoted speech between Wessel and Soft Shoes across most scenes, but it is still regularly framed by descriptive narration, action, and summary passages rather than being almost entirely dialogue."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several clear cultural/literary and historical references—Latin, England/Portugal on the globe, London locations like Cornhill and Gracechurch Street, and an explicit reference to Boccaccio—but these allusions enrich the setting rather than dominating the prose."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits Wessel's rooms, but it also meaningfully evokes a few other physical locales within the same city through the chase narrative: the alley below, the tavern in Gracechurch Street, Cornhill, and the Shambles. These are several distinct places, but not enough to suggest a broad many-locales structure or multiple regions."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mainly conveyed through physical states and figurative description: Soft Shoes is introduced as shadow and breathlessness, with a forehead trying to contain a racing heart; his breathing, flushed face, and bright eyes signal feeling. Tension and curiosity are also rendered through bodily behavior and metaphor rather than frequent direct labels."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never speaks to the reader as 'you' in an audience-facing way; all second-person phrasing occurs within character dialogue or free indirect description, not as direct address to the audience."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Soft Shoes taking refuge and writing the night's events while danger passes. Secondary material exists in minor form: Wessel's essay on borrowed virtue and his intellectual/moral shift, plus the offstage pursuit by Sir Edmund, but these do not develop into multiple fully interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist is a thief and liar, so the narrative does not frame him as straightforwardly heroic. Yet it treats him with admiration for his intelligence, observational artistry, and honesty about his own nature, producing a mixed but ultimately sympathetic moral stance rather than a condemnatory or antiheroic one."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The frame action unfolds mostly in continuous chronological order within one night, with only modest temporal disruption caused by Soft Shoes recounting and reading earlier events from the same evening. These are embedded retrospective reconstructions rather than sharp, repeated timeline jumps."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ಭಂಗುರ ಶೆಲ್ ಮೇಲೆ ನಡೆ",
+  "prompt_id": 2707,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears throughout, with extended exchanges in chapters 1, 7, 8 and 9, but the descriptive passages in chapters 2, 3, 4 and 6 (the desert, the shafts, the chambers, the great cavern) are long stretches of narration. Neither form dominates, so a balanced mix fits better than frequent dialogue with linking narration or dialogue-dominated text."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to a 'you' outside the fiction. Second-person forms ('ನೀವು', 'ನೋಡಿ') occur only in dialogue between Charlie and Fosberg, and the story has no 'dear reader' gesture or narrator aside. The value list also conflicts with the binary yes/no rule. I chose 'no direct address' as the closest equivalent to 'no', since no direct address to the reader appears."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story opens and closes in Sydney, but most of its narrative takes place in the Nadir Basin of the central Australian outback and in the successive underground chambers beneath it: the vertical shaft, the crystal hall, the bioluminescent biome, the magnetite layer, the octagonal cavern, and the abyss. These are many distinct locales, but they all lie within one geographic region and one underground system. Sydney serves mainly as a frame, so the story does not roam across multiple regions or worlds."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: real places (Jenolan Caves, Cape Range, Sydney University, Queensland, Western Australia), a real Aboriginal group (Anangu), and brand-like technical terms (MRI). It also echoes cosmic-horror and mythic motifs such as a sleeping ancient being and the 'heaven falls' apocalypse. However, these references are scattered rather than shaping the passage. The mythic and scientific framing is mostly invented, so the allusions do not dominate the texture, which places the score at 'several but not dominant' rather than frequent or very dense."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around a single linear descent-and-return quest. Its secondary threads, Fosberg's backstory of expulsion and his obsession with vindication, and Charlie's internal conflict over whether to reveal or bury the discovery, run alongside the main plot but do not form independent interwoven arcs or an ensemble. That makes them minor subplots rather than none or multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Charlie is the moral center and POV figure. He insists on caution, halts the dangerous scan, and ends by sealing the evidence and the site, sacrificing his career and recognition to protect humanity. The closing reflection endorses the ancestral decision to keep the entity sleeping. The narrative validates his judgment rather than presenting him as flawed, tragic, or antiheroic, though Fosberg's arc is more ambivalent."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in chronological order: the office meeting, the nine-day journey, the descent, the ascent, and the return. Disruptions are few and mild: brief backstory on Foseberg's expulsion four years earlier and on the 1920 Anangu legend, a 'nine days later' time skip, and a closing coda set three months after the events. None of these scrambles the sequence, so the value sits at the low-disruption end of the scale rather than the middle."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story mostly conveys emotion through bodily signs and figurative language rather than naming feelings. Charlie's 'trembling hands' and Fosberg's face turning pale show distress. Breath is used as a motif, as in the 'relieved breath' (ನಿರಾಳ ಉಸಿರು) and the rhythm of breathing. Metaphors carry emotional weight, such as eyes like crystal over burning embers, the earth 'squeezing,' and bones feeling the low tone. Explicit labels appear only occasionally ('fear' in Fosberg's eyes, 'deep satisfaction'), and pure behavioral description without bodily or figurative framing is less frequent."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

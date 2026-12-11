@@ -1,0 +1,96 @@
+{
+  "story_title": "The Fire-Test",
+  "prompt_id": 1405,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never directly addresses the reader or audience as such. Characters speak to each other within the scene, and even Uncle Remus's oral-style phrasing is aimed at in-story listeners like the little boy, not at an external reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, conflict, and story content, but it does not require or forbid direct address to the reader or audience. A lack of fourth-wall breaking is therefore a writerly choice rather than a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted speech throughout, including the frame conversation and the long embedded tale with many spoken lines, but it still relies on descriptive and interpretive narration to set scenes, track reactions, and provide transitions. Dialogue is frequent rather than merely occasional, yet it does not fully dominate the text.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story about Uncle Remus, where he prepares to tell a new Brer Rabbit tale to the little boy, Aunt Tempy, and Daddy Jack. A lingering debate from the previous night, concerning the veracity of a detail like the \"fire-test\" or the exact phrasing of a song, creates a tension that complicates the telling. The new story must subtly address or resolve this unspoken conflict among the listeners, testing Uncle Remus's skill as a storyteller to impart wisdom while navigating the distinct personalities and beliefs of his audience.",
+      "prompt_reasoning": "The prompt strongly implies substantial dialogue because Uncle Remus is 'prepar[ing] to tell' a tale to named listeners, and the story must involve a 'lingering debate' and 'distinct personalities and beliefs' among the audience. Those requirements naturally call for frequent quoted speech, though not a precise proportion."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only limited explicit allusion beyond its own folkloric frame: references to Uncle Remus/Brer Rabbit tradition and a general motif of trial by fire. These shape interpretation somewhat, but the prose does not rely on a dense network of named external texts, myths, history, or cultural artifacts.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story about Uncle Remus, where he prepares to tell a new Brer Rabbit tale",
+      "prompt_reasoning": "The assigned low-but-present allusion density follows directly from the prompt's required use of Uncle Remus and a Brer Rabbit tale, which are culturally specific external references. However, the prompt does not call for many other allusions, so a sparse level is prompt-driven."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The main frame story stays in and around Uncle Remus’s cabin/doorway in the quarter near the big house yard, while the embedded Brer Rabbit tale meaningfully inhabits the woods/clearing threatened by fire. These are a small number of distinct physical settings, not just one single locale and not many regions.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story about Uncle Remus, where he prepares to tell a new Brer Rabbit tale to the little boy, Aunt Tempy, and Daddy Jack.",
+      "prompt_reasoning": "The prompt requires a frame situation with Uncle Remus and listeners plus a 'new Brer Rabbit tale,' which naturally creates at least the telling setting and the embedded tale's setting. That supports a small number of distinct locales rather than just one."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on resolving the dispute about the fire-song through Uncle Remus’s new tale. Around it run a small number of secondary arcs: the prior disagreement among Uncle Remus, Aunt Tempy, and Daddy Jack, and the boy’s movement from confusion to reassurance. These support the main action but do not form a large ensemble structure.",
+      "prompt_driven": true,
+      "prompt_basis": "A lingering debate from the previous night, concerning the veracity of a detail like the \"fire-test\" or the exact phrasing of a song, creates a tension that complicates the telling. The new story must subtly address or resolve this unspoken conflict among the listeners",
+      "prompt_reasoning": "The prompt explicitly builds a main action and secondary material around it: the present-time preparation to tell a tale, the previous night's unresolved debate, and the need for the new story to resolve that tension. That structure directly encourages one or two minor subplots or secondary arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The central protagonist figure, Uncle Remus, is treated with warmth and respect, but not as purely heroic. The narrative shows his wisdom while also acknowledging his role in causing confusion through embellishment and verbal cleverness. He is ultimately affirmed in part, yet presented as morally and interpretively mixed rather than wholly idealized.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires Uncle Remus to demonstrate storytelling skill and impart wisdom, but it does not require that the narrative treat him ambivalently or as morally mixed. That evaluative stance goes beyond the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The frame narrative proceeds mostly in the present evening, but it includes a clear jump back to the previous night’s dispute and then an extended embedded Brer Rabbit tale set in an indefinite past. These shifts are important and non-linear, yet they are well signposted and not highly disorienting.",
+      "prompt_driven": true,
+      "prompt_basis": "where he prepares to tell a new Brer Rabbit tale to the little boy, Aunt Tempy, and Daddy Jack. A lingering debate from the previous night",
+      "prompt_reasoning": "The prompt explicitly introduces at least two temporal layers: the current scene of preparing to tell the story and 'the previous night' debate; it also requires a new Brer Rabbit tale, which is typically an embedded past narrative. So moderate chronological discontinuity is directly motivated by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration repeatedly names emotions and inner states directly: the boy is described as 'anxious,' his expectation as 'eager and bruised,' Aunt Tempy has 'resolve,' Daddy Jack shows 'stern loyalty,' and the boy appears 'relieved.' While there are also behavioral cues, the dominant method is explicit labeling.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires tension, distinct personalities, beliefs, and an unspoken conflict, but it does not dictate that emotions be conveyed mainly through explicit labels rather than action, implication, or metaphor. That is a stylistic choice by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ಅಗ್ನಿ-ಪರೀಕ್ಷೆ",
+  "prompt_id": 1405,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "A substantial portion of the story is made up of quoted speech, including the frame conversation and the embedded tale, but there is still significant narration, scene-setting, and descriptive exposition. Dialogue is frequent rather than merely balanced, yet it does not fully dominate the text."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The main frame story stays around the yard/veranda/adjacent kitchen area of one homestead, while the embedded tale meaningfully inhabits the forest and its sub-places such as the pond edge, marsh, and pine tree area. These amount to a small set of distinct locales rather than a single place or a broad multi-regional setting."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never directly addresses the reader or audience as 'you' outside the scene. Dialogue is addressed only between characters, and the narration remains internally framed rather than breaking outward to the reader."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage is structured around recurring cultural and textual references to Uncle Remus, Brer Rabbit, Brer Fox, Brer Bear, Brer Turtle, and a spiritual song invoking Jordan and trial-by-fire imagery. These allusions are frequent and shape the meaning of the whole passage, though the text remains understandable without requiring a very dense network of external references."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly linear within a single evening, with only limited backward reference to the previous night’s argument and embedded past-oriented folktale framing. These shifts do not strongly disrupt chronology, so temporal jumping is present but mild."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are conveyed mostly through posture, gestures, facial changes, silence, and actions—e.g., the boy sitting quietly, Aunt Tempy folding her arms, Daddy Jack tightening his lips, and their later softening and singing together—rather than frequent direct emotion labels."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main action centers on resolving the Tempi–Daddy Jack dispute through Remus's embedded tale. Secondary material includes the boy's listening/learning arc and the internal Brer Rabbit fable, but these function as minor supporting arcs rather than multiple equally weighted interwoven plots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The effective central agent is Uncle Remus, and the narrative treats his wisdom, timing, and conciliatory storytelling positively. Even within the inset tale, Brer Rabbit is morally improved and used to affirm humility and communal truth-seeking rather than to condemn him tragically or frame him as antiheroic."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    }
+  }
+}

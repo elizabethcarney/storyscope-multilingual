@@ -1,0 +1,67 @@
+{
+  "story_title": "This has no Title",
+  "prompt_id": 1078,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Direct speech appears repeatedly in key moments ('You all right?', 'I don't think I can get up when I need to.', 'Help you up'), but most of the story is still the protagonist's interior narration and descriptive reflection, so dialogue is frequent without dominating."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: primarily the bus, then the street/stop outside the bus, and finally the protagonist’s home flat. These are more than one locale but far fewer than many or regional settings."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or an audience as 'you'; any 'you' is internal dialogue or addressed to another character."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains virtually no explicit references to external texts, myths, historical events, brands, or cultural artifacts. It relies on internal imagery and lived urban detail rather than allusive density."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The character’s emotional state is conveyed mainly through bodily sensation and metaphorical physical description: heaviness, subtraction, dampened circuits, inability to move, and the body giving way before language does. Explicit emotion labels appear, but they are secondary to the embodied depiction."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is structurally centered on one main arc—an exhausted narrator’s struggle to get home and accept help. The only secondary thread is the brief, meaningful interaction with the fellow passenger, which supports the main plot rather than developing into a separate subplot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is portrayed sympathetically and with vulnerability, but the story does not frame them as a traditional hero or a morally flawed antihero. The ending is compassionate and self-aware, emphasizing frailty, dependence, and partial recovery rather than outright affirmation or condemnation."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it includes several noticeable temporal shifts and reorderings: recollections of past exhaustion, projections about the next stop and the terminus, and retrospective generalizations about months or years of burnout. These jumps disrupt chronology repeatedly, though not in a highly fragmented or constant way."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

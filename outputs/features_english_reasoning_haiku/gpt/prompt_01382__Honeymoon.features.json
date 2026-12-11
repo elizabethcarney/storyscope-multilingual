@@ -1,0 +1,67 @@
+{
+  "story_title": "Honeymoon",
+  "prompt_id": 1382,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in short, scattered exchanges, mostly George's brief remarks and a few lines from Fanny (\"Capital place,\" \"He was sorry,\" \"Hush\"). The bulk of the text is free indirect narration, description of the town and sea, and Fanny's interior reflection. Dialogue is present throughout but occupies a small share, so it is rare rather than balanced (3) or frequent (4). It is not almost absent (1), since several exchanges carry key plot turns."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story centers on one seaside town and its hotel, terrace, and beach, which function as a single primary setting. It also meaningfully inhabits a distinct inland village (the red-roofed square with the café and church), the boat trip beyond the headland, and the station road at departure. That gives roughly two to four distinct locales. The story does not range across many separate places within the region, and it does not cover multiple regions or countries, so the options for many locales within one region or multi-regional settings fit less well."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains almost no explicit allusions to external texts, myths, history, brands, or cultural artifacts. Its figurative language is drawn from the immediate setting (sea, lamps, geraniums, driftwood) and from ordinary speech. The few possible references are faint: the old man sings 'as one might tell beads,' which evokes religious devotion, and 'Tomorrow, she thought' faintly echoes the familiar 'tomorrow and tomorrow' cadence. Since these are minor and do not shape the passage, the density is low but not zero, which fits 'one_or_two_minor_allusions' better than 'no_clear_allusions.'"
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close third person, focalized through Fanny, and never addresses a reader or audience as 'you' or 'dear reader.' Characters speak only to one another (George to Fanny, Fanny to George, the waiter and manager to the couple). The one 'you' and the generalizing 'one' phrasings are either free indirect thought or ordinary generic usage inside the fiction, not an address to the reader. This matches 'no direct address' in the feature's value list."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story's main line is Fanny's honeymoon and her gradual awakening. Secondary threads run alongside it: the anxious waiter who recurs at breakfast and dinner, the ill child and the grieving women in black, and the old singer who arrives at the terrace. None of these develops into a full arc with its own rising action and resolution, so they are more than incidental but fall short of multiple interwoven subplots. The waiter thread comes closest to a minor subplot, which is why this value fits better than no_significant_subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathizes with Fanny's growing moral perception and her recognition of others' suffering, but it does not present her as a heroic figure. She is complicit in preferring comfort, she calls her own flight cowardly, and she still loves George and retreats into managing the trip. Her departure is both an ethical gesture and an escape, and the story leaves her perception intact but her agency limited. That combination of insight and evasion points to a morally mixed evaluation rather than affirmation, critique of a fatal flaw, or subversion."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in chronological order, from the third day of the honeymoon through one evening, the next morning, and the departure at dawn. The only backward movements are brief summaries of earlier days ('For the first few days she succeeded admirably') and a short reflective aside, so the disruptions are infrequent and mild. This is not strictly linear, since the summaries step back in time, but the jumps are gentle rather than sharp, which fits a 2 rather than a 3 or higher."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensation and figurative language. Fanny's feelings appear as a 'tiny sinking of the heart,' 'the hair rise along her arms,' a 'faint discomfort,' and a 'fissure' in the surface of things. Her inner state is also rendered through extended metaphor, such as happiness as a 'climate' and a 'sealed vessel' that 'sprung a leak.' Explicit labels do occur ('ashamed,' 'cowardly,' 'restless'), and behavioral cues such as smiling, turning away, and closing her eyes are present, but these are secondary to the embodied and metaphorical rendering. Emotion is not consistently ambiguous or suppressed, since Fanny's inner states are clearly communicated to the reader."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

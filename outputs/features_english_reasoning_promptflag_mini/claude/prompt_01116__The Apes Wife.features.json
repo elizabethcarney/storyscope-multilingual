@@ -1,0 +1,96 @@
+{
+  "story_title": "The Ape's Wife",
+  "prompt_id": 1116,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story remains in third person and interior monologue; it does not directly address the reader or audience as 'you' in an overt narratorial appeal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story in third-person style about Ann's fractured reality, but it does not ask for direct reader address. So the absence of fourth-wall breaking is not specifically dictated by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit external references—Skull Island, King Kong, the Empire State Building, Depression-era New York, Carl Denham, and the Enterprise-like expedition frame—but these allusions serve the story’s own mythic remix rather than dominating the prose as a web of outside references.",
+      "prompt_driven": true,
+      "prompt_basis": "Ann Darrow, the \"Ape's Wife,\" finds her reality fractured, cycling endlessly through traumatic memories and different versions of her life after the ape's death. From her jungle aerie high on Skull Island, to a desolate alcove in a New York City museum, and finally to a squalid sideshow tent",
+      "prompt_reasoning": "The prompt explicitly names several allusive elements from the King Kong story world and related settings, so a moderate density of external references is directly prompted."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story is mostly narrated prose with substantial dialogue scattered through key scenes (museum guard, Jack, Denham, the confrontation), but quoted speech does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the story content and tone, but not how much dialogue versus narration it should contain. The level of dialogue is therefore a writerly choice rather than a direct requirement."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of recurring places: Skull Island/aerie, the museum alcove in New York, the sideshow tent in upstate New York, and briefly the theater/lobby and white doctor’s room. These are more than one location but not a wide regional or international sweep.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt directly supplies the key locations the story must move through, but it only names three main settings and does not itself require the broader count implied by the assigned value. The story's exact locality count is therefore only partly prompt-supplied and not fully determined by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative centers on Ann's fragmented identity and survival, with only a couple of secondary arcs woven in: her relationship with Jack and her ongoing encounters with Denham/the sideshow system. These support the main plot but do not form fully separate, extensive subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers the story on Ann's fractured reality and mentions supporting elements like the ape's death, Jack Driscoll, and the identity forced upon her, but it does not require separate substantive subplots. The presence of only minor secondary arcs is a consequence of the writer's handling of the material."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The story treats Ann sympathetically and recognizes her courage and suffering, but it does not frame her as a simple heroic figure. Her experiences, trauma, uncertain memories, and conflicted feelings toward Kong, Jack, and her own public persona create an ultimately mixed, reflective stance rather than purely affirmative or critical.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for Ann's desperate struggle and traumatic experience, but it does not specify the narrative's evaluative stance toward her beyond sympathy for her suffering. Whether the story becomes affirming, critical, or morally mixed is left to the writer."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across time and states of consciousness—Skull Island, the museum, the sideshow, the white room, and back again—with frequent, abrupt shifts that interrupt linear chronology and are central to the story’s structure.",
+      "prompt_driven": true,
+      "prompt_basis": "finds her reality fractured, cycling endlessly through traumatic memories and different versions of her life after the ape's death",
+      "prompt_reasoning": "The prompt explicitly requires Ann to find her reality fractured and to cycle endlessly through traumatic memories and different versions of her life, which directly calls for abrupt temporal disruption and nonlinearity."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ emotions are frequently named directly—e.g., Ann says she is terrified, grieving, loving, sorry, confused, and recognizes her own feelings explicitly rather than mainly through indirect behavior or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for Ann's struggle and confrontations with loss and identity, but it does not require emotions to be stated explicitly rather than shown indirectly. The choice to use explicit emotion labels is therefore not directly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

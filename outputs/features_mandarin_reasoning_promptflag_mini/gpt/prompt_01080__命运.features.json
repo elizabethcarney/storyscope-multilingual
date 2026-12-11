@@ -1,0 +1,96 @@
+{
+  "story_title": "命运",
+  "prompt_id": 1080,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in first person and addresses other characters, but never directly speaks to the reader or audience as 'you' in a reader-addressing way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt only requires a first-person narrator and a specific conflict; it does not ask for direct reader address, so the absence of fourth-wall breaking is not dictated by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial narration and description, but direct quoted dialogue appears frequently throughout key scenes and often drives the conflict and emotional turns. Dialogue is common enough to make the text feel dialogue-rich, though it does not fully dominate the narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies narration from the narrator's perspective, but it does not require a particular amount of dialogue. The dialogue-heavy balance is a stylistic choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story mainly unfolds around one central place: the family house and its courtyard, especially the modified small shed/‘spaceship’ in the yard. Other locations like the clinic, the immersive care facility tour, and the road are brief and secondary, not meaningfully developing the setting over most of the narrative.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mentions several required settings and objects, including the grandmother's house, the modified children's cabin, a doctor's warning, and an advanced holographic assisted-living facility. That makes a small set of locales likely, though not strictly fixed by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit external references and cultural artifacts, especially to technology and media-adjacent concepts such as VR, full息/AI-style assisted living, allusions to private orbit companies, and generic future-tech branding like '映居.' However, these references do not dominate the prose the way dense mythic or literary allusion would; they mainly support the story’s speculative domestic setting.",
+      "prompt_driven": true,
+      "prompt_basis": "那里的环境与她的家完全一模一样",
+      "prompt_reasoning": "The prompt itself supplies speculative-tech elements like a shuttlecraft, virtual reality, and an advanced holographic assisted living facility, which naturally invite the kind of technology and branded-future allusions reflected in the story."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across time: it moves from the present decision point to recent incidents, then to extensive childhood and ancestral backstory, then back to the present, and later to future-oriented reflection. These shifts are frequent and sometimes sharp, with embedded flashbacks and retrospective explanations disrupting a linear chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires the narrator to weigh present decisions against her grandmother's beliefs and the husband's VR immersion, but it does not explicitly require extensive flashbacks or sharp temporal jumps. The discontinuous chronology is a storytelling choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is centered on one main arc—whether the grandmother should be sent to the replica care facility and how the family responds to her belief in the 'shuttlecraft.' There are two smaller interwoven secondary arcs: the husband's VR escapism and the narrator's marital strain, but they remain subordinate to the central family conflict.",
+      "prompt_driven": true,
+      "prompt_basis": "一边权衡医生对奶奶精神状态的警告，一边面对她的丈夫唐对虚拟现实日益加深的沉迷，同时考虑把奶奶送进一家先进的全息辅助生活设施",
+      "prompt_reasoning": "The prompt clearly centers one main plot: deciding how to respond to the grandmother's belief, while also including the husband's VR issue and the care-facility option as secondary complications. So the presence of one or two minor subplots follows from the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist sympathetically but not as purely heroic. She is torn between medical advice, safety, love, and deception, and the ending validates her caution while also acknowledging the risks of her choices. The story neither fully condemns nor fully glorifies her, instead presenting her as morally mixed and emotionally conflicted.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者必须决定如何应对她的奶奶坚信一座经过改装的儿童小屋——曾经是她祖父的穿梭机——可以带她们前往另一个维度，在那里她已故的丈夫正等着她。叙述者一边权衡医生对奶奶精神状态的警告，一边面对她的丈夫唐对虚拟现实日益加深的沉迷，同时考虑把奶奶送进一家先进的全息辅助生活设施，那里的环境与她的家完全一模一样。",
+      "prompt_reasoning": "The prompt sets up a morally conflicted decision for the narrator, involving a grandmother's delusion, a doctor's warning, a husband's VR addiction, and possible institutionalization. That naturally supports an ambivalent moral stance toward the protagonist."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are often conveyed through bodily and sensory imagery rather than direct labels: e.g., the grandmother is described as 'like a thin piece of paper,' the narrator feels a phrase 'like a small stone' in the throat, and fear is shown through sounds, light, pressure, and physical reactions. This is more dominant than explicit emotion naming or purely behavioral cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions must be expressed. It requires an emotionally fraught situation, but not embodied imagery or metaphorical style, so this feature comes from the writer's execution rather than the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

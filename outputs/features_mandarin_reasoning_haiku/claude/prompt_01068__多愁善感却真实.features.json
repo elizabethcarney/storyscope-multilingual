@@ -1,0 +1,67 @@
+{
+  "story_title": "多愁善感却真实",
+  "prompt_id": 1068,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story names several external texts: Jean Rhys's Wide Sargasso Sea (藻海无边), Stevenson's Treasure Island, a Mary Oliver poem quoted at length, The Times, and the 'Rags' pun on the dog's name. There are also Victorian ivory chess pieces and a Dickens-like street-name texture. These are real and noticeable, but they mostly serve as incidental reading material and setting rather than shaping the passage's texture. That fits 'several allusions, not dominant' better than the denser 4 or 5."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's present action moves between a small set of distinct places: the rented Rafel holiday house and its cliff path and village, the Penzance market and antique shops, the drive and roadside restaurant, and the couple's London home at the end. Flashbacks to London's Battersea and West End, Bristol, and the Scottish Highlands add more places, but they are recalled rather than inhabited. The action stays mostly in Cornwall with one return to London, so it is more than a single location but does not sprawl across many regions or worlds. Two to four locales fits best."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears regularly, but the story is dominated by narration and interior reflection. Exchanges are brief, often a single line or two, and long stretches (the opening, the reflective passages in sections 3, 5, and 7, and the closing diary) contain no dialogue. Dialogue is present throughout but clearly subordinate to narration. It is more than rare, so option 1 fits poorly, but it is far from the balanced or dialogue-driven options 3 through 5."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close third person throughout and never turns to a reader or audience ('dear reader', 'you' as the reader). The closing diary entry is the character writing to herself, and its final line, '谢谢你，拉格斯', addresses the dog, not the reader. The story's 'you' appears only in dialogue between characters, so no direct address to the reader or audience is present."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows one central arc: Margaret's awakening within her marriage, catalysed by the stray dog. The secondary elements (the bookseller's anecdote about roaming dogs, the Mary Oliver poem, the chess set, the Frederick who finally asks 'are you well?') are thematic reinforcements or brief episodes rather than independent arcs with their own development and resolution. No secondary storyline interweaves with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently sympathizes with Margaret and validates her emotional awakening. She moves from passive endurance to naming her loneliness, resolves to seek therapy, and insists on a real conversation with her husband, and the closing diary entry affirms her renewed agency. Some minor ambivalence exists, since she concealed her morning ritual and gave the rehearsed answer 'I'm very well', but the text frames these as understandable responses to a constrained marriage rather than flaws the story judges, so the stance is affirmative rather than critical or ambivalent."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story follows a largely linear sequence, with sections advancing day by day from arrival through the holiday to the return to London. Disruptions are limited and mild: embedded backstory (meeting Freddie at 25, the Scottish lake memory at 20, the seventeen-year marriage history) enters through reflection and is clearly marked, not abrupt. The only notable forward jump is the closing diary entry, written after the return, which is framed as a retrospective coda. These moments add some temporal layering but do not fragment the chronology, so the score sits at the low-disruption end of the scale rather than the midpoint."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story most often conveys emotion through bodily sensations and figurative comparisons. Examples include Margaret's chest 'moving slightly', her eyes 'aching', tears falling 'like rain on a window', a tension that loosens 'like a piano string finally allowed to rest', and a stone held in the hands to suggest weight. Explicit labels appear only occasionally (e.g., 'I have felt very lonely'), and behavioral cues such as her hand staying on the dog or Freddie's hesitant questions supplement rather than replace the embodied imagery. Suppression is present but is usually described through bodily detail, not as the dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

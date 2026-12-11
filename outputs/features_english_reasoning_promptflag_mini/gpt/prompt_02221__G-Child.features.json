@@ -1,0 +1,96 @@
+{
+  "story_title": "G-Child",
+  "prompt_id": 2221,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and the characters speak to one another, but there is no moment where the narrator or a character directly addresses the reader or audience as such.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story about Aieesha and her circumstances, but it does not ask for direct reader address or any fourth-wall break. A story could satisfy the prompt entirely without ever speaking to the audience."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small cluster of places: the ruined South Side Chicago block/74th and Evans, the nearby warming center in a church gym, the aid tent/temporary cleanup area, and the transport van/perimeter. These are distinct locales, but they all remain within one neighborhood and are not many or multi-regional.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly anchors the story in one main neighborhood setting, \"the South Side of Chicago,\" and specifically mentions the aftermath there, but it does not require the particular cluster of multiple locales used in the story. The church gym, aid tent, and transport van are plausible additions, not explicit prompt requirements."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated description and interior reflection, with quoted speech appearing in intermittent clusters during key confrontations. Dialogue is important but not frequent enough to balance the narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify dialogue amount or style. It asks for a short story about Aieesha's experience and themes, but whether the story is mostly narration or includes frequent dialogue is left to the writer."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear cultural references, such as 'Professor X-Girl' and the Institute sigils, but it is not built around dense external allusion. Most of the texture comes from original worldbuilding and internal imagery rather than sustained reference to outside texts, myths, history, brands, or cultural artifacts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt contains no requirement for external allusions, brands, myths, or literary references. Any such references, including the story's comic-book-like names or institutions, are writer choices rather than direct prompt consequences."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily centered on Aieesha’s return to the destroyed neighborhood and her reckoning with guilt, family, and identity. Secondary arcs exist—her relationship with her parents, the community recovery, and her possible future role/training—but they support the main plot rather than interweaving as fully independent subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies several thematic elements and events—Aieesha navigating the aftermath, guilt over Kee-Kee and Ray-Ray, and a fractured relationship with her parents—which can generate minor secondary arcs. But it does not explicitly require a particular subplot structure or number of secondary arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Aieesha as both responsible and sympathetic: she may have contributed to disaster, but she is also grieving, trying to help, and shaped by institutional misuse. The ending is not purely affirming or condemning; it presents her as guilty, unfinished, and capable of growth, making the stance morally mixed rather than heroic or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "wrestling with her own potent psionic abilities, Aieesha must confront the profound guilt and the fractured relationship with her estranged parents. Explore how she attempts to reconcile her immense power with its unintended consequences, seeking a path toward forgiveness and a sense of belonging in a world where her unique capabilities bring both chaos and the potential for a new kind of home.",
+      "prompt_reasoning": "The prompt explicitly asks the story to \"Explore how she attempts to reconcile her immense power with its unintended consequences\" and to emphasize \"profound guilt\" and \"forgiveness.\" That setup naturally invites an ambivalent or morally mixed stance toward Aieesha rather than a purely heroic or purely condemnatory one."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly—e.g., Aieesha is described as grieving, guilty, angry, scared, and her parents explicitly admit fear and regret—rather than relying mainly on indirect bodily cues or only actions.",
+      "prompt_driven": true,
+      "prompt_basis": "wrestling with her own potent psionic abilities, Aieesha must confront the profound guilt and the fractured relationship with her estranged parents. Explore how she attempts to reconcile her immense power with its unintended consequences, seeking a path toward forgiveness and a sense of belonging in a world where her unique capabilities bring both chaos and the potential for a new kind of home.",
+      "prompt_reasoning": "The prompt directly names the emotions and inner struggles the story must explore, including \"profound guilt,\" \"forgiveness,\" and \"a sense of belonging.\" That makes explicit emotional labeling a natural consequence of following the prompt's thematic instructions."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear, following Aieesha's present-day visit and then her aftermath over several days. It does include some backward movement through memory and a few embedded flashbacks, but these are occasional and clearly signposted rather than frequent, sharp chronological disruptions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt itself is temporally oriented around a present-day aftermath and implies some reckoning through memory or reflection, but it does not require flashbacks or any specific degree of chronological discontinuity. The mostly linear structure is therefore a storytelling choice rather than a direct prompt requirement."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

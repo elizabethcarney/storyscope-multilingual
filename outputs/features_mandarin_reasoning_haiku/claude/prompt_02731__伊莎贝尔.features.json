@@ -1,0 +1,67 @@
+{
+  "story_title": "伊莎贝尔",
+  "prompt_id": 2731,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in several scattered exchanges, including Leo's insults, Isabel's lines at the doorstep and over the soup, Spliit's advice to Dan, and a few short lines from Dan and his mother. Still, the text is dominated by first-person retrospective narration, summary, and description of the street, the deaths, and the passage of years. The dialogue is a minority of the text, so it is more than almost none (option 1) but far from frequent or dominant (options 4 and 5)."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is anchored on Perro Street in a Pittsburgh industrial neighborhood, which dominates the narrative. It also touches a small number of other distinct places: the Splitt household, the hospital where Splitt recovers, and the unnamed city where Danny builds his adult life, plus Isabel's apartment near Danny's home. These are only a few locales, not a broad set of districts within one region (option 3), and the story does not span multiple regions or worlds."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator, Danny, tells his story in first person and reflects on memory and moral meaning, but never addresses the reader or audience as 'you' or as a listener. Phrases like '这条街不在任何旅游地图上' describe the setting without turning to the reader. Dialogue is directed at other characters (Leo, Isabelle, Splicit), not at the reader. Under the binary format this is 'no'. It is the closest fit to the 'no direct address' option, since the text has no second-person or audience-directed address."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story makes several explicit references to external history: the late-1970s collapse of the Pittsburgh steel industry, the Vietnam War (which shaped Uncle Leo), and the Latin medical name for Isabel's condition. It has no literary, mythic, or brand allusions, and these references mainly establish setting and backstory rather than shaping the prose's texture. That rules out 1 (no clear allusions) and 2 (only one or two minor ones), and the lack of a literary or mythic layer rules out 4 and 5."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several secondary threads alongside Danny's arc: Marcus Weber's killing and the neighborhood's indifference, Norris Crane's death and the letter nobody reads, Leo's domestic cruelty and his arc from moving in to 'everything here is garbage,' and Isabelle's injury and isolation. These threads are substantive, each has its own events and consequences, and they feed the central theme of rage versus 'something else.' The story is not limited to one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrator, Danny, moves from passive witness to moral agent. He carries Splitt's ethic of care, crosses the street to help Isabelle, returns to her as an adult, and ends by affirming the idea that 'something else' exists beside anger. The narrative endorses his choices without irony. He is not heroic in a grand sense, and his earlier failure to act during Marcus's death is acknowledged, but the story's evaluative stance toward him is positive rather than critical, tragic, or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological and signposted. It moves forward through clearly marked stages: childhood on Perro Street, the teenage years with Leo, Isabel at ten, the narrator's adulthood, Splitz's death, and a closing present-tense coda. Section breaks and phrases like 'three weeks later', 'seven years after I left', and 'now' keep the reader oriented. There are a few modest flash-forwards and retrospective glances, such as Marcus's death being reported before the narrator's later reflections, and the 'present' frame at the end. These are mild and do not sharply scramble the sequence, so the score sits at the low-moderate end, not 3 or higher."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly rendered through bodily detail and figurative language rather than labels. Splint's fatigue is described as a 'deeper' exhaustion, his scar curves with an expression 'more real than a smile', and he carries Isabel 'like a bowl of water.' Leo's hatred is 'gas leaking' through rooms, and his eyes hold 'dead' emptiness. The neighborhood is 'a wrung-out sponge.' Explicit labels appear only occasionally ('我恨他', '我整整一周没有睡好觉'), and behavioral cues such as Denny's visits, Splint's gentle lifting, and the abandoned sneaker also carry emotion, but the dominant mode is sensory and metaphorical embodiment."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

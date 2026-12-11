@@ -1,0 +1,67 @@
+{
+  "story_title": "勇气的红徽章",
+  "prompt_id": 1326,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in only a handful of short exchanges: Jim's lines by the fire, the 'Load!' order, the wounded soldier's question, and Jim's dying plea. Most of the text is interior monologue, description, and summary, so dialogue is clearly subordinate to narration. It is not absent, though, so option 1 (almost no dialogue) fits less well than option 2. Option 3 overstates the share of speech."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct sites (the bivouac camp, the march route, the woodland edge where the line forms, the forest where Henry flees, the path of wounded soldiers, the meadow where Jim dies, the roads back to camp), but all sit within one unnamed battlefield region. No journey crosses into a different region or world, so 4 and 5 do not fit, and the sites are too numerous and varied to be called only two to four locales."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage relies on several allusions: the names Henry Fleming and Jim Conklin and the 'red badge' motif point directly to Crane's The Red Badge of Courage, and religious and mythic touches appear (a 'prophet,' 'saints,' a 'sacrificial procession,' 'God'). It also has a passing reference to newspaper war reports. These are scattered rather than dominant, and the text mostly works through its own imagery, so it fits 'several allusions but not dominant' better than a frequent or dense allusive texture."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The excerpt centers almost entirely on Henry Fleming's inner conflict. Jim Conklin's death and the procession of wounded soldiers form a distinct secondary thread with real emotional weight, but it is brief and serves Henry's arc. The story does not contain multiple interwoven subplots or an ensemble structure, so the answer is not 'no_significant_subplots' and not 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Henry is neither affirmed as a hero nor condemned as a simple coward. The narration gives sympathetic access to his fear, shame, and rationalizations, while also exposing his vanity, self-deception, and opportunistic acceptance of the head wound as a 'red badge.' The ending leaves his moral core unresolved ('he does not know what his core is'), which fits a morally mixed stance better than a clear heroic, tragic-flaw, or antiheroic verdict."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The surrounding frame addresses the reader or requester directly in second person. Its opening ('可以这样帮你', '你要的文学风格') and closing ('如果你愿意…', '你要的46000字长篇') speak to '你' as audience. The fictional body, which follows Henry Fleming's perspective in third person, contains no direct address to the reader, so 'no direct address' fits only that inner narrative. Because the text as presented includes explicit reader address, 'yes' is the better choice."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The condensed story moves almost entirely in chronological order, from the night before the march through the morning advance, the battle, the flight, Jim's death, and the night return. It has only mild disruptions: brief analepses to Henry's pre-enlistment dreams and the newspaper reports he read at home, and a few scene transitions that compress time ('第二天清晨', '傍晚', '夜色降临前'). The closing flash-forward to the next day is a hypothetical rather than a jump in the narrative. The disruption is occasional and gentle rather than frequent or sharp, so 2 fits better than 1 (no disruption) or 3 (noticeable, recurring jumps). The preamble and closing offers are outside the story proper and were not weighed."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensations and figurative images: the heart 'jumping out of the throat', 'lungs burning', 'stomach churning', 'stomach empty', and a question likened to 'a living thing in a pocket' or 'a poisonous snake'. Explicit labels such as 羞耻 (shame), 愤怒 (anger), and 恐惧 (fear) also appear, but they are less frequent than the physical and metaphorical renderings. Behavioral-only conveyance is not dominant, and the emotions are not consistently ambiguous or suppressed; they are often named or made vivid through the body."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

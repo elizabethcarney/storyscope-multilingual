@@ -1,0 +1,67 @@
+{
+  "story_title": "公开听证会",
+  "prompt_id": 1223,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story opens in Washington, D.C., but moves across many U.S. regions (Denver, Kansas, New Jersey, Mississippi, Pittsburgh, Nevada, Toledo, Chicago, New York, Utah) and reaches international sites (Sweden, South Africa's Johannesburg, Prague, Zurich, Buenos Aires, Mexico). Its scope is clearly multi-regional and international, not confined to one region, and it stays within a single world rather than crossing multiverses."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in several scenes: the hearing exchanges between Tibert and Custer, the demonstration, the late-night conversation in the windowless room, and the recorded address. However, these scenes occupy a minority of the text. Most of the story is expository narration: sweeping summaries of global consequences, news bulletins, montage-like vignettes, and reflective commentary. Dialogue is therefore present but clearly subordinate to narration, which rules out the balanced (3) and dialogue-dominant (4/5) options."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and never addresses a reader as 'you' or as a reading public. Characters do speak to 'you' (Castor to the hearing room, '你们', and in the recorded broadcast; Tibbs's closing 'we'), but these are diegetic addresses to fictional listeners within the story world, not direct address of the reader qua reader. The binary is therefore 'no', though the character-to-audience address is the closest case and is a borderline reading."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story names many real external references: CBS and the AP as news outlets, Pittsburgh, Prague, Zurich, Buenos Aires, Johannesburg, Bible-style 'God' references, and the 'crown falling and shattering' image, which echoes Humpty Dumpty. It also gestures at the historical idea of the 'equalizer' weapon. These references are numerous enough to be more than one or two minor allusions. However, they mostly serve as realistic setting and framing rather than shaping the passage's texture as a whole, so the density falls short of 'frequent allusions that shape the passage.'"
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several substantive threads alongside the central Cast/Tibolt confrontation: the hearing's Tibolt-Cast exchanges, the federal agents and government emergency response, and a sequence of ensemble vignettes (the Denver hardware dealer, the Kansas rancher, New Jersey strikers, the Mississippi veteran, the Toledo teachers, the Johannesburg mine, the Chicago accident, New York landlords). Later chapters braid these into the 'mutual vulnerability pacts' and the authoritarian backlash. This is an ensemble structure, not one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Cast is neither celebrated nor condemned. His act produces both liberation (the end of state monopoly on lethal force, the Mississippi veteran's newfound equality, the labor and tenant shifts) and catastrophe (the Chicago deaths, the surveillance state, neighbor-on-neighbor violence). His motives are presented as sincere but rationalized ('the greatest tyranny' argument), and the narrator notes historians still debate whether he is a liberator, a sinner, or a madman. The ending withholds judgment ('Cast gave no answer'), which fits a morally mixed stance rather than a heroic, tragic-flaw, or antiheroic one."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological, moving forward through the hearing and then the afternoon timestamps (1:05, 1:20, 2:00, 3:17). It does jump across time fairly often: the opening prolepsis announces the 10:47 'end of the world,' and later sections leap to 'the next day,' 'the third day,' 'the fifth day,' 'weeks later,' 'a year later,' and 'many years later.' Some of these leaps are flagged with retrospective commentary ('很多人后来都记得'). However, the jumps are forward-moving, clearly signposted, and do not fracture the causal sequence, so they are frequent but not sharp. That places the story at a moderate level rather than the highly disruptive end of the scale."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Character emotions are mostly conveyed through action and gesture: Tibol slams the table and stays silent, Cast raises his hands to show he will not continue, the hardware store owner sits clutching a shotgun, the rancher walks out and looks at his workers, and the Mississippi veteran presses his fingers on the formulas in silence. The few direct labels (疲惫, 愤怒的困惑, 恐慌) are sparse, and the bodily images (a cold sweat, a gasp of cold air) are occasional. Explicit labels, embodied metaphors, and ambiguity are all less dominant than visible behavior."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

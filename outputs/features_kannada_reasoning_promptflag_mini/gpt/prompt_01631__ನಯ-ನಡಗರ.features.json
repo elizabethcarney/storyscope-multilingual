@@ -1,0 +1,96 @@
+{
+  "story_title": "ನಾಯಿ-ನಡಿಗಾರು",
+  "prompt_id": 1631,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience with second-person apostrophe; it remains internally voiced and self-contained, even when it reflects on events and explains them.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story \"ಗೂ ಬಾಯ್‌ನ ದೃಷ್ಟಿಕೋನದಿಂದ\" and does not ask for any direct address to the reader, so the absence of fourth-wall breaking is not specifically forced by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes a few explicit cultural/historical references such as Grinsboro, federal agencies, baseball, passwords, and brand-like institutional names like 'Clean Green,' but it does not rely heavily on external texts, myths, or dense allusive layering. The allusions are present mainly as contextual flavor rather than a dominant stylistic engine.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names several concrete external references and institutions, including Greensboro and the federal agent, which makes some allusive content likely, but it does not require a dense allusive texture or repeated external references."
+    },
+    "PER_DIA_001": {
+      "value": 5,
+      "reasoning": "The story is heavily driven by direct quoted speech, especially in scenes between the narrator and Rena/Hunt. Although there is substantial narration, the volume and frequency of dialogue are high enough that speech dominates much of the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, conflict, and setting, but it does not require the story to be dialogue-heavy. A high dialogue proportion is a stylistic choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully moves through a small set of distinct places: Greensboro/its urban underworld, the old betting parlor, the federal annex/meeting space, and the industrial bio-processing facility, with a later cemetery scene. This is more than one primary location but not a large multi-regional span.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly situates the story in \"ಗ್ರಿನ್ಸ್‌ಬೋರೊದ ಕತ್ತಲು, ಹೊಲಸು ಅಂಡರ್‌ವಲ್ಡಿನಲ್ಲಿ\" and mentions the planned action around obtaining IDs, but it does not enumerate multiple locales. The specific count of two-to-four places is an authorial choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on the narrator helping Rena obtain a clean identity and uncovering Hunt's program. There are a couple of secondary arcs—the narrator's own backstory and the rescue of the child—but they remain tightly integrated into the central investigation rather than forming multiple independent subplot threads.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mandates the main plot elements: the alliance with the dog-walker, the scheme against Jesse H. Hunt, the failed attempt, and the transformation into a \"ಗೂ ಯಂತ್ರ.\" It also includes revenge against the shadowy powers afterward, which supports at least one secondary arc, but the exact subplot structure is not explicitly prescribed."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist as capable and fundamentally driven by empathy and loyalty, but also morally compromised through his criminal information work and violent revenge. He is neither fully heroic nor condemned; the ending frames him as a witness burdened by loss and moral complexity.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt establishes a morally compromised protagonist through his alliance with a \"ಮಾಜಿ ಪಿಂಪ್ ಆಗಿದ್ದ ನಾಯಿ-ನಡಿಗಾರ\" and a criminal scheme in the underworld, while also centering grief and revenge. That strongly points toward a morally mixed framing, though the precise evaluative stance remains a storytelling choice."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly moves in a linear order, but it includes several noticeable time shifts: a retrospective backstory about Rena and Hunt, a later investigation sequence, and then jumps forward through aftermath and reflection. These are not constant flashbacks, but they do recur enough to disrupt straightforward chronology moderately often.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for the backstory and the failed scheme, but it does not require flashbacks, nonlinear chronology, or temporal jumps. The amount of chronological discontinuity is therefore not directly specified."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotions mostly through bodily and figurative language: \"my chest tightened,\" \"ice filled me,\" \"her face went white,\" \"something broke silently,\" and repeated metaphors like city-as-body and memory as rooms. Characters rarely state emotions directly; instead, feelings are inferred from physical reactions and imagery.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions must be rendered; it only specifies plot, perspective, and characters. Using embodied sensations and metaphors is a stylistic decision rather than something explicitly required."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 0,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

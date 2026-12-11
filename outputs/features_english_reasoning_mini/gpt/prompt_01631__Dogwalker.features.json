@@ -1,0 +1,67 @@
+{
+  "story_title": "Dogwalker",
+  "prompt_id": 1631,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 5,
+      "reasoning": "The story is overwhelmingly narration-driven and interior monologue-heavy, but it also contains repeated, extended quoted exchanges throughout. Because direct dialogue appears frequently in multiple substantial scenes, the best fit from the scale is the highest dialogue-heavy option, though narration still clearly remains dominant overall."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration generally speaks in first person and second person rhetorically, but it does not directly address the reader or audience as a participant in the story."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves meaningfully across multiple locales in Greensboro, North Carolina and later to Virginia, including the annex, cemetery, motel, mall, church lot, storage facility, and Hush Arbor. This is more than a few nearby settings, and it crosses state lines, making it multi-regional rather than single-region or single-location."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit cultural and institutional references—Greensboro, federal agencies, a civil liberties attorney, congressional committee, local landmarks, and named places like Waffle House and Virginia—but these references mainly anchor the noir realism rather than dominate the prose. The texture is allusive, but not densely saturated with external literary or mythic references."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The plot weaves together several substantial secondary arcs: the hunt for Greenbook, Dogwalker’s rescue and erasure, Lark’s survival and protection, Hunt’s unraveling, and the exposure campaign against the broader system."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist is morally compromised and violent at times, but the narrative ultimately frames him as sympathetic, driven by loyalty, grief, and justice rather than pure heroism or outright villainy."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The story repeatedly jumps across time—moving from past backstory to present investigation, then into earlier surveillance, then later escalation, then a six-month-later epilogue—using frequent non-linear transitions that strongly disrupt straightforward chronology."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion through physical reactions and figurative language—e.g., 'the taste like pennies,' 'my whole body went cold and hot,' 'my chest nearly split,' and other visceral sensations—more than through direct emotion labels or only actions."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

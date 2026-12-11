@@ -1,0 +1,67 @@
+{
+  "story_title": "女巫的教育",
+  "prompt_id": 1057,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears in several scenes (the kindergarten exchange with Chen Jing, the Dickins conversations, the stairwell talk with the mother, the breakfast with the father), but a large share of the text is interior reflection, description, and summary: the sections on the plant, the goldfish, the cloud, and the closing park passage are almost entirely narrated. Dialogue is neither rare nor dominant, and the narration consistently frames and interprets the exchanges, so a balanced mix fits better than frequent dialogue with linking or a narration-heavy rating."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never addresses a reader or audience as such. Every second-person 你 is spoken within the fiction: by Lizzie's mother, Mrs. Dickins, Father, or the voice of Malinfeisen, who speaks to Lizzie. The narration stays in close third person on Lizzie, and the closing italic passage is an impersonal, third-person description of an unnamed presence. No passage breaks the fictional frame to speak to the reader. The notebook entries and the 'today's words' lines are Lizzie's private writing, not address to an outside audience. Since the binary format requires 'yes' or 'no', the answer is 'no', which corresponds to 'no direct address'."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit or near-explicit allusions: the title 荆棘之冠 evokes the Christian crown of thorns, and the doll's name 玛琳菲森 is a transliteration of Maleficent, the Disney villainess, which is reinforced by the 'horned crown' and 'witch' imagery. Chen Jing's line about 'that movie's witch' names a film directly, and a 'cathedral dome' simile adds a cultural reference. These recur across the text but do not dominate it. The narrative relies mainly on its own symbolism (the thorn metaphor, the soil, the door), so the density sits at 'several allusions, not dominant' rather than a texture built on external references."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of places in one town: the family home (kitchen, bedroom, staircase, living room with the fish tank, backyard plot), the kindergarten (classroom, playground, old locust tree), and briefly a park. The hospital is only a past memory, and the car and street are transitional. Home and school carry most of the narrative weight, and the park is a single closing scene. Nothing moves beyond one local region, so the story sits between a single location and a broader 'many within one region' pattern, with the meaningful locales falling within two to four."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological, moving day by day through one week and into the next. Its disruptions are minor: a brief flashback to Rosemary's birth in the opening section, a short backstory about the doll received at age three, and an atemporal italicized coda. None of these sharply breaks the forward flow, so the rating sits at the low end of the scale rather than at 1, since the opening analepsis and the coda still register as small disruptions."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main arc follows Lizzie's self-acceptance and growing sense of power. Several secondary threads interweave with it: the father's belated reconnection, the mother's gradual softening, the teacher's misunderstanding, and the newborn sister's presence. These are real but underdeveloped and filtered through Lizzie's perspective, so they function as minor subplots rather than multiple substantive, independently developed arcs or an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently sides with Lizzie. Her perceptions, her refusal to be dismissed, and her connection to the doll and the growing 'thorn' imagery are presented as valid and admirable. The adults (teacher, mother) are shown as dismissive or inattentive, and the ending affirms her self-belief and her 'I am here' declaration. The text never frames her traits as tragic flaws, and it avoids the ambivalence or antiheroic irony that would support the other options."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story mostly conveys feeling through bodily sensation and figurative imagery rather than labels. Examples include the stomach dropping at the newborn's arrival, a cold feeling on the back when the teacher approaches, a tightening throat, the 'lock-tooth engagement' sensation during the plant and fish scenes, the warmth of an underground river, and metaphors such as 'like a ballast stone' and 'like tempered iron.' Explicit emotion words do appear (疲惫, 孤单, 开心), but they are sparse and secondary. Behavioral cues carry some weight, but the dominant channel is embodied metaphor. Ambiguity is present, yet the emotions are not consistently suppressed or left unclear."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

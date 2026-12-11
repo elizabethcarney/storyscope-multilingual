@@ -1,0 +1,67 @@
+{
+  "story_title": "保罗和布雷迪与巫毒玩上了灵降",
+  "prompt_id": 1053,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct, meaningfully inhabited locales, all within Wisconsin: the campus (literature building, cafeteria, library, dorms, the North Lake shore), the underground People's Congress headquarters beneath the old boiler room, Minster Cemetery, the closed third floor of the campus hospital wing, the gym storage room, and the rural road back from the cemetery. Milwaukee appears only as a remembered place. Because the count clearly exceeds four and nothing leaves the state, 'many within one region' fits better than 'two to four locales' or 'multi-regional.'"
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is third-person and never addresses the reader as a reader or audience. Second-person forms ('你', '你们记住') occur only inside dialogue, where Karmi or Brady speak to Paul, Brady, or the trainees within the fiction. Nothing breaks the fictional frame to speak to 'you, the reader.' The binary format requires 'yes' or 'no', so 'no' is the correct value, matching the 'no direct address' option."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is abundant in the banter scenes (the cafeteria exchange, the graveyard exorcism, the car ride) and gives the story much of its rhythm. However, long expository and reflective passages carry substantial weight: the opening, the description of the People's Congress, the backstory of Mary and Paul's breakup, the detailed procedure descriptions, and the closing reflections. Dialogue is not dominant and does not merely link narration, so a balanced mix fits better than 'frequent with narrative linking'."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit references to external culture and myth: Milwaukee and Madison, the Italian cashmere mention, the Latin texts, and the folk-narrative course title. Folklore creatures such as werewolves, lake monsters, and zombies, plus holy water and silver, add to this. However, most of these work as genre setting and subject matter rather than pointed allusions to specific external texts, so the allusive texture is present but not dominant. That fits 3 better than 2 (too sparse) or 4 (not the shaping, dense layer the 4 level requires)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Paul's emotional states are most often rendered through bodily sensations and figurative comparisons rather than named feelings. Examples include 'the stomach twisted as if pinched,' 'a needle pushed into his chest,' 'palms beginning to sweat,' a knot 'loosening,' and anxiety that is 'a block of ice that could slowly melt.' Explicit labels such as '焦虑' and '恐惧' do appear, but far less often. Behavioral cues (sarcasm, laughing, turning away) are common but are usually paired with a physical or metaphorical description. The story does not rely on consistent ambiguity or suppression, since emotions are regularly and vividly described."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly chronological. It moves through clearly marked sections (the cafeteria encounter, the evening at the cemetery, the drive home, the following weeks, the November snow) in forward order. Jumps are mild and smoothly signposted: the 'three weeks ago' recollection of the Renmin Dahui recruitment, Mary's childhood memory in Milwaukee told in dialogue, and brief summaries like 'the days after' or 'early November'. None of these disrupt the reader's sense of sequence, so the score is low but not the minimum, since there are a few retrospective and summarizing leaps."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The main monster-hunting plot is braided with several substantial secondary arcs: Paul's attempt to reconcile with Mary (which runs through multiple scenes, including the cafeteria encounter, the library apology, and the friendship agreement), Brady's friendship and running banter with Paul, Paul's shifting anxiety, and Mary's backstory about the laundromat. Karmy also functions as a developed supporting figure. These arcs interweave with the supernatural assignments rather than sitting as minor asides, so the story fits the ensemble option better than one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Paul is shown with flaws (chronic anxiety, catastrophizing, a botched breakup and text drafts), and Mary explicitly names his problems. However, the narrative treats him sympathetically and rewards his growth: he learns to act through fear, apologizes sincerely, rebuilds a friendship with Mary, and ends the story choosing to go into danger with his companions. The closing lines frame him as someone who is 'not alone' and capable of continuing. The stance is warm and affirming rather than condemning (critical_tragic_flaw), ambivalent, or subversive."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    }
+  }
+}

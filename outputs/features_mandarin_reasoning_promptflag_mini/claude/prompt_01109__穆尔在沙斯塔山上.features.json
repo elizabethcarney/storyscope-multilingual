@@ -1,0 +1,96 @@
+{
+  "story_title": "《穆尔在沙斯塔山上》",
+  "prompt_id": 1109,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains frequent quoted exchanges between Muir and Bixby throughout most sections, but it is still interwoven with substantial narration, description, and reflective exposition rather than being mostly dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story about John Muir and Jerome Bixby trapped on Mount Shasta, but it does not specify how much dialogue versus narration should appear. A frequent back-and-forth exchange is therefore a stylistic choice by the writer, not a direct consequence of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is internally directed and reflective, but it never directly addresses the reader or audience with second-person commands or appeals. Even the author note remains expository rather than audience-facing.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives no instruction to break the fourth wall or address the reader directly. It asks for a story about specific events and inner conflict, so the absence of direct address is a result of the writer's narrative choice rather than something required by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains several explicit references to external historical and cultural material: John Muir as a real figure, references to Stanford, Glasgow, Kant, and scientific/geological history, plus authorial notes tying the fiction to real places and ideas. These allusions are frequent enough to shape the texture, though the story is still primarily original rather than citation-driven.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly names John Muir and Jerome Bixby and centers on Mount Shasta, science, geology, and a transcendent vision, which naturally invites historical and scientific allusions. However, references such as Stanford, Glasgow, or Kant are not required by the prompt, so the specific density of allusion is not fully prompt-determined."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by one main ascent-and-revelation arc, with only a small secondary arc involving Bixby’s shift from strict empiricism to a more open, integrated understanding. There are no multiple interwoven plotlines or ensemble arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies one main scenario and one internal struggle: the men are trapped in a storm and the story should explore Muir's conflict between scientific observation and transcendence. That setup may encourage only a minor secondary arc, but the exact number and structure of subplots are not directly dictated."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately presents John Muir as admirable and spiritually perceptive. His intuition, humility, and reverence for nature are validated, and the story ends by affirming his insight rather than criticizing him or framing him as morally compromised.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames John Muir as the central figure and asks for exploration of his inner struggle leading to a revelatory vision, but it does not explicitly require a heroic or affirming moral stance toward him. Presenting him as admirable is a narrative choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct physical places: the east slope/ascent of Mount Shasta, the high campsite, the summit area including the geothermal fumarole/mud pool zone, and the later urban setting in San Francisco. These are more than one single locale, but not a many-region or international itinerary.",
+      "prompt_driven": true,
+      "prompt_basis": "约翰·穆尔和杰罗姆·比克斯比被困在沙斯塔山的山顶，遭遇一场猛烈的暴风雪，被迫躲在一处火山喷气孔里翻滚的泥浆中避难",
+      "prompt_reasoning": "The prompt explicitly fixes the story in a small set of places: Mount Shasta's summit, a volcanic fumarole or mud pool, and the trapped setting within the storm. That naturally produces a limited number of locales, so the location variety is directly grounded in the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is mostly chronological, but it includes several explicit temporal jumps and layered retrospective projections: from 1875 to geological deep time, to remembered past events, to an epilogue set later in San Francisco. These shifts are significant and sometimes sharply disruptive, though not constant enough to merit the highest score.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly asks for a vision of 'deep geological time,' which requires a temporal shift beyond the immediate storm scene. But the broader pattern of multiple jumps, including any retrospective or epilogue movement, is not specified, so the degree of chronological discontinuity is only partly prompt-based and not fully determined by it."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters' emotions are most often conveyed through bodily states, sensory impressions, and metaphorical physical experiences—cold, heat, dizziness, skin, breath, mud, vibration—rather than direct emotion labels or only actions.",
+      "prompt_driven": true,
+      "prompt_basis": "当极寒与酷热交织时，最终引发一场深刻而令人迷失方向的幻视，令他看见深远的地质时间，以及人类在浩瀚自然世界中的位置",
+      "prompt_reasoning": "The prompt specifically emphasizes extremes of cold and heat, the muddy fumarole refuge, and a vision that emerges from sensory and bodily conflict. That strongly points toward emotions being conveyed through embodied sensations and metaphors rather than abstract labels."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

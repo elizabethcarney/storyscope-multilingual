@@ -1,0 +1,67 @@
+{
+  "story_title": "女皇之戒",
+  "prompt_id": 1075,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story contains only a handful of quoted lines: the mother's \"好吧，给你，女皇陛下\", Mimi's \"这个门有时会卡住\", and the mother's consolation \"不过是一枚小玩意儿，将来你会有更好的\". Nearly all of the text is first-person retrospective narration, reflection, and description of objects and memories. Dialogue is therefore well below the 'rare but present' level, and the text is dominated by narration."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains very few explicit allusions to external texts, myths, history, brands, or cultural artifacts. The most notable is the mother's line \"女皇陛下\" (\"Your Majesty\"), which evokes monarchy and gives the ring its name, though it is a playful domestic phrase rather than a reference to a specific external work. The Lambeth family and the \"受洗的婴儿\" (baptized infant) simile are at most faint cultural touches. The passage relies on its own invented symbols (the ring, the sandpit, the dollhouse) rather than on external references, so the texture is not allusive enough to fit higher values."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator is a first-person, reflective voice that speaks about her own life and memories. Second-person 你 appears only in generic statements (e.g., 它让你知道, 没有的那件定义了你所有已有的东西) and never addresses a reader or audience as such. There is no 'dear reader', no invitation to the reader, and no metafictional aside to the audience. The first-person plural 我们 in the closing reflection is a generalizing statement, not an address to readers. Therefore the story does not directly address the reader, and 'yes' or 'direct address present' would overstate the evidence."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales: the summer market stall, the sand pit, the family home and backyard, the train platform, Mimi's living room, the Lambeth family dining room, the narrator's current kitchen and cabinets, and the former sandpit now a parking lot. These are numerous, but they all sit within one broadly defined regional world (a town and its surroundings, plus a city visit). Nothing suggests multi-regional or international movement, and the narrative never leaves a single regional frame, so the count exceeds the 'two to four locales' range without reaching multi-regional scope."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story moves across time often: it opens with a retrospective summary of losses, flashes back to the seven-year-old's purchase of the ring, returns to the sand-pile loss, and then shifts to the Mimi and Lambeth episodes, adult life, and a present-day visit to the site. Still, most transitions are clearly signposted ('我七岁时', '成年以后', '如今', '去年秋天'), and the overall progression stays broadly chronological. The disruption is moderate rather than sharp, so the middle of the scale fits best."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around one central thread (the lost ring and the desire it represents). The other episodes, such as the lost brooch, the lost lover, Mimi's dollhouse, the Lambeth silver glasses, and the narrator's adult possessions, are sustained vignettes that develop the same theme of unattainable completeness. They are more than passing mentions, but none is a separate arc with its own development or resolution, and they do not form an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is treated with considerable sympathy. Her longing is shown as formed by a childhood loss and an adult grief that is never fully resolved. The text also looks at her critically, noting how she turns envy and lack into a performed composure and how she clings to the 'almost enough' state. The closing contrast between the seven-year-old who 'has not learned to give up' and the adult who has 'learned to make giving up look like a quiet life' holds both admiration and self-critique, so the stance is mixed rather than tragic-flaw or heroic."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and figurative imagery rather than labels or bare actions. Examples include the palm 'clenched until it hurts' from dreaming, fingertips reddened from digging, 'a tiredness like a small old woman', shame rendered as 'a near-shameful tremor', and the sand-mound dream image of a half-open eye. Explicit labels such as 'despair' and 'disappointment' appear only occasionally. The narrator's composure does carry some suppression, but it is not the dominant mode, and the story does not stay consistently ambiguous. Behavioral cues alone are too sparse to be the primary channel."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "Desperate Men",
+  "prompt_id": 1809,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by descriptive and expository narration, with intermittent stretches of direct quoted speech. Dialogue appears regularly enough to matter, but it occupies a clearly smaller proportion of the text than narration and description.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the premise, setting, and broad plot arc, but it does not require a low-dialogue style or any particular dialogue-to-narration ratio. That proportion is a stylistic choice by the writer."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story meaningfully spans Yuma Territorial Prison, multiple distinct stretches of the Sonoran Desert, the Sea of Cortez shore, and the boat journey toward Sonora in Mexico. This exceeds one-region movement and functions as a cross-border geographic arc.",
+      "prompt_driven": true,
+      "prompt_basis": "the unforgiving Sonoran Desert becomes the ultimate judge for Otteson, Isager, Rodelo, and Rydberg, four convicts who escape Yuma Prison with stolen gold, forcing them into a desperate, parched journey where thirst, heat, and betrayal prove more deadly than the lawmen on their trail, as their pact to reach the sea crumbles",
+      "prompt_reasoning": "The assigned value follows directly from the prompt's required geography: the story must begin with an escape from Yuma Prison, move through the Sonoran Desert, and involve a pact to reach the sea, which creates multiple meaningful locales and a cross-border trajectory."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains one or two minor external references—mainly real geographic/historical settings like Yuma Territorial Prison, the Sonoran Desert, Prescott, Tucson, Globe, Sonora, and the Sea of Cortez. These ground the story, but the prose does not rely on dense literary, mythic, or cultural allusion.",
+      "prompt_driven": true,
+      "prompt_basis": "the unforgiving Sonoran Desert becomes the ultimate judge for Otteson, Isager, Rodelo, and Rydberg, four convicts who escape Yuma Prison with stolen gold",
+      "prompt_reasoning": "The value is mainly driven by the prompt because the few allusive elements identified are the real historical and geographical references explicitly supplied by the prompt itself, such as Yuma Prison and the Sonoran Desert."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never addresses 'the reader' or 'you' as an audience, and no character speaks outward to an implied audience; the prose remains third-person and internally self-contained.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not call for direct address to the reader or any metafictional frame. The absence of fourth-wall breaking is therefore not a direct consequence of an explicit prompt instruction, just a default narrative choice."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told mostly in linear chronological order: escape, then day-by-day desert crossing, then arrival at sea and epilogue. There are some brief backward references and summary flashbacks about characters, prior crimes, planning the escape, and Rodelo's earlier desert experience, but these do not strongly disrupt the forward timeline.",
+      "prompt_driven": true,
+      "prompt_basis": "four convicts who escape Yuma Prison with stolen gold, forcing them into a desperate, parched journey where thirst, heat, and betrayal prove more deadly than the lawmen on their trail, as their pact to reach the sea crumbles",
+      "prompt_reasoning": "The prompt gives a strongly sequential action arc—escape, desert journey, and collapse of the pact on the way to the sea—which naturally supports mostly linear chronology. This makes the low degree of chronological discontinuity mainly prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the escape and survival trek to the sea. Secondary arcs exist—especially the shifting power struggle over the gold and leadership, plus Otteson’s temporary desertion—but they remain subordinate to the central survival line rather than forming multiple fully independent interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "four convicts who escape Yuma Prison with stolen gold, forcing them into a desperate, parched journey where thirst, heat, and betrayal prove more deadly than the lawmen on their trail, as their pact to reach the sea crumbles",
+      "prompt_reasoning": "The prompt centers one dominant storyline: escaped convicts crossing the desert with stolen gold while their pact deteriorates. It does not ask for multiple independent plotlines, so a main plot with only minor secondary arcs is mainly a result of the prompt's narrow focus."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "No central protagonist is framed as straightforwardly heroic or wholly condemned. Rodelo emerges as the most admirable in practical and moral terms, but he is also a convicted killer/thief; Otteson is competent yet arrogant and self-serving; the ending preserves complexity rather than endorsing a single clean moral judgment.",
+      "prompt_driven": true,
+      "prompt_basis": "Otteson, Isager, Rodelo, and Rydberg, four convicts who escape Yuma Prison with stolen gold",
+      "prompt_reasoning": "The prompt establishes that the main figures are convicts carrying stolen gold and facing betrayal, which directly pushes against a purely heroic treatment and supports moral ambiguity. While the exact stance remains a writerly choice, the assigned morally mixed value is mainly grounded in the prompt's setup."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Character emotions are most often conveyed through physical states, posture, gaze, silence, and metaphorical description rather than direct labels—for example Rydberg's collapse, Otteson's open-eyed calculating, Isager's stillness, and relief shown through bodily release at the sea.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires harsh desert conditions and desperation, but it does not specify how emotions must be rendered on the page. Conveying feeling through embodied sensations and metaphors is a stylistic decision beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

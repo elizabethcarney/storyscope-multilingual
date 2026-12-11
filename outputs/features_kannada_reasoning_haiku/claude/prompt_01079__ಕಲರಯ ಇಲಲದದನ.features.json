@@ -1,0 +1,67 @@
+{
+  "story_title": "ಕಿಲ್ರಾಯ್ ಇಲ್ಲಿದ್ದಾನೆ",
+  "prompt_id": 1079,
+  "author": "claude",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The present-day action is confined to the VA hospital campus. It moves through a small set of distinct spaces: the geriatric ward and corridors, the Nasta breakfast room, the parking lot and back door, and the Victorian garden behind the hospital. Memories of Korea, Vietnam, Italy, Berlin, Basra and Afghanistan are recalled rather than inhabited, so they do not count as meaningful locales. Because the story stays within one campus, it is not 1, but it also does not range across regions, so 2 fits better than 3."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story is built on a dense web of external historical and cultural references: the Mekong Delta, the Brenta River and 1945 Italy, the Chosin Reservoir, Inchon, Basra, Kandahar, Berlin, Ia Drang Valley, the 1918 founding of the VA hospital, the Victorian estate, the 'fox hole' idiom, bridge card games, and the Pacific Cross medals. These references shape the plot, the characters' memories, and the thematic structure rather than appearing as occasional color. The passage does not reach level 5, however, because it is anchored in its own invented narrative and characters rather than relying entirely on external texts."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story is an ensemble piece. Each of the seven to nine veterans has a personal arc that intersects with the main confrontation: Harvey's memory-loss and sacrifice, Burnside's unspoken story about his daughter, Schilling's hidden hand and his Chosin account, Rosenblatt's Sarah memory, Fletcher's son and near-possession, Peralta's and Macbride's stories, and Nurse Johnson's grandfather's tale. These threads are woven into the shared garden climax and resolution, which rules out 'one or two minor subplots' or 'no significant subplots'."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently endorses its central protagonist, the narrator Master Sergeant, and the group's collective defiance. He leads the resistance, chooses to stand guard, and the story frames his stance as an admirable human choice ('that is the soldier's unique human choice'). His limitations (age, a steel knee) are presented as sources of dignity rather than fatal flaws, and the ending affirms his vigil and the memory-based victory. Nothing undermines him as a flawed or morally compromised figure, so critical, ambivalent, or subversive readings do not fit."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is abundant, especially in the council scenes (Parts Two, Five, Six, Nine, Thirteen and Fourteen), where short quoted exchanges and round-robin story-telling dominate. However, many passages are extended narration: interior reflection, the historical digressions about the hospital and the estate, the garden description, and the reflective closing sections. Neither form clearly dominates, so the balanced option fits best."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks in first person and addresses only the characters inside the story (Harvey, Burnside, Nurse Johnson, and others). Second-person 'you' appears only in dialogue between characters, never as an appeal to the reader. The closing italic dedication and the epilogue speak about 'our' memory, not to a reader. No passage breaks the fourth wall to address the reader or audience as such."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and figurative language: a 'small throb in the thumb' and a tightening back signal danger, Rosenblatt's hands tremble around the teacup, Skilling's severed-wrist stump shakes as his nervous habit, and the narrator feels 'dampness' on his skin during the memory of the Mekong. Explicit emotion labels are rare, and behavioral cues appear mainly as physical gestures, not action alone. Ambiguity is not the dominant mode since emotional states are usually clear from the bodily detail."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main line of the story moves almost entirely in forward chronological order: the first night, the breakfast meeting, the coming nights, the garden visit, the final stand, and the aftermath. Disruptions are infrequent and signposted. Embedded recollections (Harvey's Brenta River memories, Rosenblatt's Berlin story, the Mekong memories) are introduced with clear cues and do not scramble sequence. The clearest jumps are the epilogue and the 'after' parts (Parts Fifteen to Twenty), which skip forward months or years. These are clearly marked, so the overall disruption is occasional and mild rather than sharp or frequent, which fits a 2."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

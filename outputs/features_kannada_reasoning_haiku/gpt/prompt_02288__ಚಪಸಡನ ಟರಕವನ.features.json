@@ -1,0 +1,67 @@
+{
+  "story_title": "ಚೀಪ್‌ಸೈಡ್‌ನ ಟಾರ್ಕ್ವಿನ್",
+  "prompt_id": 2288,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story alternates long stretches of direct speech between Vessel Caster and Soft Shoes with substantial narrative passages: the opening descriptions of Cheapside and Vessel's habits, the night sounds, the room's contents, and the closing reflections on the dawn. Neither dialogue nor narration dominates, so a balanced mix fits better than the 'frequent dialogue' or 'almost no dialogue' alternatives."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage names several external texts and figures: Aristotle, Plutarch, Greek grammar, Latin poems, and the surname Marlowe, which echoes the Elizabethan dramatist. It also evokes London place names such as Cheapside and Fleet. These references appear across the story, but they are background texture rather than the structure that drives the narrative. That fits 'several allusions but not dominant' better than the denser 4 or 5, and better than the sparse 2."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person throughout and never speaks to a 'reader' or 'audience' as such. The second-person forms ('ನೀನು', 'ನೋಡಿ', 'ತಿಳಿದಿರುವಂತೆ') are all spoken by Soft Shoes to Vessel Caster within the fiction. The story's self-referential remarks about writing and witness stay inside the diegesis and never break frame to address an outside reader."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The present-tense action stays inside one building in Cheapside, mostly in Wessel Caster's room, with the stairs and street reached only by sound or glimpse from the window. The Fleet ditch, the chase, and the church tower appear only in Soft Shoes' retelling, so they are reported rather than physically inhabited. The story therefore meaningfully occupies a single locale, not several."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around one main line: the pursuit of Soft Shoes and his shelter with Vessel Caster. Secondary threads exist, such as the rescued girl, the pursuers' pride, and Vessel's introspection about his unfinished essay, but they are brief and subordinate to the central night. They do not form multiple interwoven arcs or an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Vessel is first shown as an indolent, self-indulgent scholar, which is critical, but he ends by writing for the first time, which is affirming. Soft Shoes acts courageously against the young lords, yet he is also boastful and sees his own flight as 'foolish courage.' The closing judgment that the work may be 'both sublime and filth' refuses a clean moral verdict on either figure, so the stance is mixed rather than heroic, tragic, or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is almost entirely chronological, unfolding across a single night into dawn. It has only mild disruptions: the opening paragraphs give a summary of the house, its tenants, and Vessel Caster's habits, and Softshoes recounts the chase (the earlier events) in dialogue. There are also brief elisions such as 'Time passed' and 'Past midnight', but no sharp jumps, flashforwards, or fragmented sequencing. The disruption is occasional and gentle rather than frequent or sharp, which fits a 2 rather than a 1 or higher."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters' emotions are mostly rendered through bodily sensations and figurative images rather than bare labels. Vesel feels 'a chill run down his spine' (ಬೆನ್ನೆಲುಬಿನಲ್ಲಿ ಚಳಿ ಓಡಿತು), Soft Shoes's hands tremble and his breath is ragged, his words are 'dragged out by a wound' (ಗಾಯದಿಂದ ಎಳೆದಂತೆ), and the city's night is described as a heartbeat. Some emotions are named outright (ಬೇಸರ, ಅಸಹನೆ, ಭಯ, ಕಸಿವಿಸಿ), but these are fewer than the physical and metaphorical renderings. Behavioral cues alone and consistent suppression do not describe the text, since emotions are frequently externalized through the body."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

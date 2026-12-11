@@ -1,0 +1,96 @@
+{
+  "story_title": "THE FURIES OF ZHAHNOOR",
+  "prompt_id": 1064,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience as 'you'; it remains third-person and observational throughout.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require any direct address to the reader or audience, only a third-person story about Tawmsin and the Tolvians. So the absence of fourth-wall breaking is not specifically mandated by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story contains substantial narration, description, and interior explanation, with dialogue used regularly but not overwhelmingly. Many scenes are driven by narrated action and reported speech rather than extended quoted conversation, so dialogue is present but not dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the story subject and thematic conflict, but not how much dialogue versus narration it should contain. A mostly narrated, lightly dialogic result is a writerly choice rather than a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear external/cultural references, especially 'By God,' 'Earthman,' and broader genre-scientific/Bureau terminology, but it does not rely on sustained allusion to myths, brands, or historical texts. The texture is mostly original speculative worldbuilding rather than densely referential.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names a speculative setting and characters, but it does not require any particular external allusions or references to myths, brands, or historical texts. The low allusion density is therefore not directly prompt-driven."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of recurring physical places: the tundra crash site/basin, the nearby Tolvian shelter station, and the ridge/claim area on Zhahnoor. These are distinct locales, but the narrative remains on one planet and does not spread across many regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "the Earthman Tawmsin, who crash-lands on the chilly, blue planet Zhahnoor ... The Tolvian observers Doolni, Yarlyamah, and Rholpl, tasked with aiding Earthmen",
+      "prompt_reasoning": "The prompt explicitly confines the story to Earthman Tawmsin crash-landing on Zhahnoor and the Tolvians aiding him there, which naturally suggests only a small number of locales. A two-to-four locale scope follows directly from the specified setting and situation."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is mainly a single arc centered on Tawmsin’s crash, obsession, and collapse. There are a couple of secondary threads—Doolni and the others investigating the phenomena, and hints of Tawmsin’s brother/debt history—but they remain subordinate to the main conflict rather than forming multiple interwoven storylines.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story about the Earthman Tawmsin, who crash-lands on the chilly, blue planet Zhahnoor and believes it holds a vast fortune in gold and uranium, visible only to him. The Tolvian observers Doolni, Yarlyamah, and Rholpl, tasked with aiding Earthmen, struggle to understand Tawmsin's increasingly erratic behavior and his interactions with unseen \"furies\"",
+      "prompt_reasoning": "The prompt gives one central plotline—Tawmsin's crash, delusions, and the Tolvians' attempts to handle him—with only minor secondary elements implied. That makes a mostly single-arc story the direct result of the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully condemns nor celebrates Tawmsin. He is shown as greedy, delusional, and dangerous, but also wounded, driven by grief, and perhaps partly right about the planet’s phenomena. The ending leaves his responsibility and the reality of the shadows morally and interpretively unresolved.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the clash between Tawmsin's delusions and the Tolvians' pragmatic efforts to humor him, questioning whether his madness is purely internal or influenced by Zhahnoor's strange, invisible inhabitants.",
+      "prompt_reasoning": "The prompt explicitly asks for a clash between Tawmsin's delusions and the Tolvians' pragmatic efforts, and it also asks the story to question whether his madness is purely internal or influenced by Zhahnoor. That setup naturally supports an ambivalent or morally mixed stance rather than a clearly heroic or purely condemnatory one."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The story repeatedly jumps between present action, past revelations, and retrospective explanations, with several sharp temporal pivots: the crash scene, then later station scenes, then backstory about Tawmsin’s motives, then prior-day developments, and finally a post-crisis aftermath. These shifts are frequent and clearly disruptive to straight chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not explicitly require non-linear chronology or time jumps. It specifies characters, setting, conflict, and length, but not temporal structure, so frequent discontinuity is not directly prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters' emotions are frequently named directly in the narration and dialogue (e.g., fear, triumph, suspicion, guilt, grief, amusement), rather than only inferred from bodily behavior or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about erratic behavior and a clash of perceptions, but it does not specify how emotions should be conveyed. Explicit emotional labeling is a stylistic choice rather than a prompt requirement."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

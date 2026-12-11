@@ -1,0 +1,67 @@
+{
+  "story_title": "战士",
+  "prompt_id": 1083,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in short, scattered exchanges (\"我听说了\", \"你在发抖\", \"我知道\", \"别\"), but most of the text is interior reflection, sensory description, and summary of the characters' emotional states. Dialogue is present and meaningful, yet it occupies a small share of the whole. It is not balanced with narration (3) or frequent enough to dominate (4 or 5), and it is not almost absent (1)."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story moves between a few distinct physical places: the roadside ditch where the armored vehicle overturned, the forward base with its medical station, shower block, and sleeping cabin, and a brief flashback to the ambush route. These are a small number of named locales, not a single location, but the story stays within one military base and its immediate surroundings, so it is not multi-regional or multiworld."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story has no clear allusions to external texts, myths, history, brands, or cultural artifacts. The only candidate is the vehicle name '野犬' ('Wild Dog'), which functions as a proper noun in the fiction rather than a reference to an outside work. The rest of the imagery is original simile and metaphor drawn from the story's own world (a bell over the head, a wounded beast, a horse pulled from a fire, a fuse-like device being defused), with no echoes of named sources. This makes it an allusion-free texture, not one with a few minor allusions."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is written in close third person and never turns to a reader or audience. The only second-person 你 appears in dialogue between Ava and Michael, such as '你在发抖' and '你不是在洗味道', and is never aimed at the reader. The narration describes Ava's inner states and stays inside the fiction, ending on a third-person statement ('她还活着'). Because the value list offers 'no direct address' rather than a plain 'no', I used that label."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows one continuous thread: Ava's trauma after the explosion, her night with Michael, and her quiet affirmation of survival. The dead crew, the reports, and the command decision are backdrop or emotional pressure on that thread, not separate arcs with their own development. No secondary storyline interweaves with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative regards Ava with sympathy and affirms her endurance. Her guilt over giving the order is acknowledged, but Michael absolves her ('那你就不要一个人扛'), and the closing line affirms her survival and capacity to feel. The story does not critique her as having a tragic flaw, and it does not frame her as morally compromised or antiheroic. Its stance is compassionate and affirming rather than conventionally heroic in an action sense, but the 'affirmative' option fits best."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving from the explosion to the medics, the evening return to base, the shower, the night in the sleeping quarters, and dawn. The opening line gives a mild in-medias-res start, and there are brief retrospective returns to the blast (the flashes in the shower, '白天她见过火…'). These are short and do not scramble the sequence, so a low disruption score fits better than a moderate or high one."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed mainly through bodily sensations and figurative comparisons rather than labels. Ava's fear and grief appear as tinnitus \"like a bell over the head,\" clenched teeth, shaking hands, whitened knuckles, and a sob that sounds like \"an internal structure finally snapping.\" Figures such as \"like a dull knife cutting straight in\" and \"like a drowning person lunging at air\" carry her feelings. Explicit labels are rare (\"想哭\" and \"我怕睡着\" appear only occasionally), and behavioral cues dominate less than the somatic and metaphorical register."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

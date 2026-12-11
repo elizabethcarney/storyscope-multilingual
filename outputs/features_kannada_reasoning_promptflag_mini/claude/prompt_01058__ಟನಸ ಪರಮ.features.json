@@ -1,0 +1,96 @@
+{
+  "story_title": "ಟೆನಿಸ್ ಪ್ರೇಮಿ",
+  "prompt_id": 1058,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The story directly addresses the reader/audience in the closing meta-commentary: 'ಕ್ಷಮಿಸಿ' ('excuse me/sorry') and the concluding line 'the match continues,' which speaks outward from the narration rather than only within the fictional world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about a tennis player and her complicated relationship, but it does not request metafiction or direct address to the reader. Any fourth-wall breaking would be an extra stylistic choice by the writer, not something supplied by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few mild external references, mainly to tennis organizations and events like WTA, Grand Slam, and Wimbledon, plus place names such as Madrid, Rome, and Bengaluru. These references help situate the story but do not create a densely allusive texture or rely on mythic/historical/cultural citation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the subject matter and relationship conflict, but it does not ask for references to tennis organizations, tournaments, cities, or other external cultural artifacts. Any allusions in the story would be incidental choices rather than prompt requirements."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story alternates regularly between quoted exchanges and narrated exposition. Dialogue is frequent and drives character conflict, but substantial narration, backstory, and descriptive passages remain present throughout, so neither dialogue nor narration clearly dominates.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt calls for a short story that details their arguments in hotel rooms and explores the relationship dynamics, which naturally encourages a mix of dialogue and narration, but it does not explicitly specify the proportion. The balance of dialogue versus exposition is therefore a writerly choice, not directly mandated."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story meaningfully moves among several locales, but they are concentrated in a sports-tour region centered on Madrid and linked cities: hotel rooms, practice courts, restaurants, stadium/club settings, and references to Bangalore, Rome, and travel home. It is more than a few rooms, but not truly multi-regional over a broad international arc.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires match-related hotel rooms and implies the tour/travel setting around tennis competition, but it does not prescribe a particular number or spread of locales. The broader location variety is a consequence of how the story was written, not a directly specified scope."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around one main relationship conflict, with only a small number of secondary arcs: the coach/partner tension with Aleskey and the ongoing tournament progression. These support the central plot rather than forming multiple independent subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on one main relationship and one major complication involving the coach, Alexey, so one or two secondary arcs are strongly suggested. The specific subplot structure, however, is not directly stated; it is an interpretive consequence of telling the required relationship story."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not frame Meghna as purely heroic or flawed; it portrays her sympathetically while also showing her stubbornness and the friction caused by both her and Vikram. The ending is affirming, but the story remains morally mixed rather than fully celebratory or critical.",
+      "prompt_driven": true,
+      "prompt_basis": "ಅವಳು ತನ್ನಿಗಿಂತ ಹಿರಿಯನಾದ ಸಂಗಾತಿಯೊಂದಿಗೆ, ಅಂದರೆ ಟೆನಿಸ್ ಪ್ರೇಮಿಯೊಂದಿಗೆ, ಇರುವ ಸಂಕೀರ್ಣ ಮತ್ತು ಆಗಾಗ್ಗೆ ತಮಾಷೆಗೊಳಿಸುವ ಸಂಬಂಧವನ್ನು ಹೇಗೆ ನಿಭಾಯಿಸುತ್ತಾಳೆ ಎಂಬುದನ್ನು ಅನ್ವೇಷಿಸಿ.",
+      "prompt_reasoning": "The prompt asks for a complex and often humorous relationship that explores power dynamics, affection, and challenge. That framing encourages a morally mixed treatment of the protagonist rather than a purely heroic or critical one, so the evaluative stance is substantially shaped by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story most often states emotions directly, such as 'fire in her eyes,' 'childlike happiness,' 'care,' 'jealousy,' and 'concern,' rather than relying mainly on hidden cues or only bodily metaphors.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore relationship tension, power dynamics, affection, and challenge, but it does not require that emotions be labeled directly rather than shown through action or metaphor. The way emotions are expressed in the story is therefore not directly determined by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly chronological, but it repeatedly shifts through clear time jumps: a major flashback to 18 months earlier, then forward to the next morning, the next day, a later tournament day, one week later, and an epilogue-like reflective ending. These jumps are noticeable and structural, though not highly disorienting or constant, so a mid-level score fits best.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt only requests a short story about the relationship and match-related conflicts; it does not specify flashbacks, time skips, or a particular chronological structure. Any temporal discontinuity is a storytelling choice beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

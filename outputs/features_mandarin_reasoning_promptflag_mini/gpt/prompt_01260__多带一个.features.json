@@ -1,0 +1,96 @@
+{
+  "story_title": "多带一个",
+  "prompt_id": 1260,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays third-person and never speaks to the reader or audience with direct second-person address or explicit apostrophe.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a short story about Amelia and specifies the plot and themes, but it does not require any direct address to the reader or a fourth-wall-breaking narration style. Whether the story speaks to the audience is a stylistic choice left to the writer."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is predominantly narrated in prose with extensive descriptive and reflective passages. Direct dialogue appears regularly in key scenes, but it is interspersed among long stretches of narration rather than forming a balanced or dialogue-heavy text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requests a short story and describes content, but it does not specify how much dialogue versus narration the story should contain. A mostly narrated, lightly dialogic mode is a writerly choice rather than a direct requirement."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily moves among a small set of meaningful places: Amelia's Brooklyn apartment, Seth and Marcus's home in Crown Heights, medical/clinic spaces, and occasional family/restaurant/public city settings. That is more than one primary locale but not a sprawling multi-regional setting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt names New York and implies several settings such as family encounters, publishing-world interactions, and pregnancy-related spaces, but it does not explicitly require a particular number of distinct locales or limit the story to two-to-four places."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and does not rely on clear references to external texts, myths, historical events, brands, or cultural artifacts. It includes ordinary contemporary institutions and a few generic cultural items, but no dense allusive network.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt does not ask for allusions to external texts, myths, history, brands, or cultural artifacts. Any sparse or dense allusive texture would be a stylistic choice, not something explicitly supplied by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story centers on one main arc—Amelia's decision to have a child with Seth and her transformation as a writer and mother. Secondary strands exist, such as her publishing career, family reactions, and social circle, but they function as supporting pressures rather than fully separate interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "请描写阿米莉亚在怀孕期间的经历，以及她如何应对传统家人和高成就朋友们的惊讶反应，还有那个难以给她的新身份分类的出版界。",
+      "prompt_reasoning": "True. The prompt clearly centers one main arc—Amelia's pregnancy and unconventional decision—while also explicitly requiring supporting material about family reactions and the publishing world. That setup directly encourages only minor secondary strands rather than multiple major subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither fully glorifies nor condemns Amelia. It recognizes the impulsive and self-serving elements in her choices, but also affirms her growth, responsibility, and hard-won honesty. The stance is ultimately mixed, treating her as flawed but sympathetic.",
+      "prompt_driven": true,
+      "prompt_basis": "故事应深入刻画她不断变化的自我认知：她用安静居家、布置育儿空间取代了夜夜外出，同时挣扎于自己这个决定的现实，以及在既定道路之外，“拥有一切”究竟真正意味着什么。",
+      "prompt_reasoning": "True. The prompt explicitly asks for an in-depth portrayal of Amelia's changing self-understanding and her struggle with the reality of her decision, which naturally requires a mixed, neither wholly approving nor condemning stance toward her."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly—e.g., fear, anxiety, joy, shame, sadness, gratitude, and relief—rather than relying mainly on indirect bodily signs or purely behavioral inference.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for emotional and psychological depth, but it does not require that emotions be conveyed through explicit labels rather than through action, metaphor, or ambiguity. That is a narration-level choice not directly specified."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative includes several clear temporal shifts: it starts in the present decision point, then moves back to prior years of stalled writing, then advances through pregnancy, birth, and the child’s first year. These jumps are noticeable and recurrent, but the story remains broadly linear rather than heavily fragmented or constantly analeptic/proleptic.",
+      "prompt_driven": true,
+      "prompt_basis": "请描写阿米莉亚在怀孕期间的经历，以及她如何应对传统家人和高成就朋友们的惊讶反应，还有那个难以给她的新身份分类的出版界。故事应深入刻画她不断变化的自我认知：她用安静居家、布置育儿空间取代了夜夜外出，同时挣扎于自己这个决定的现实，以及在既定道路之外，“拥有一切”究竟真正意味着什么。",
+      "prompt_reasoning": "True. The prompt explicitly requires a story about Amelia's pregnancy and her shifting self-conception, which strongly implies a developmental timeline across pregnancy and beyond. The requested focus on her experiences during pregnancy and her adjustment to a new identity naturally drives a broadly chronological progression with some retrospective movement."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

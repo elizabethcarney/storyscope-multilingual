@@ -1,0 +1,67 @@
+{
+  "story_title": "Cassandra Is Gone",
+  "prompt_id": 1945,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and never directly speaks to the reader or audience with second-person address or explicit apostrophe."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully occupies a small set of places: Eli's village/fairground, Cassandra's circus trailer, the field/rope barrier area between village and circus, and briefly the port city and coastal town mentioned in Cassandra's backstory. This is more than one location but not a broad regional or international sweep in the main action."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains vivid imagery and metaphor, but very few explicit allusions to external texts, myths, history, brands, or cultural artifacts. References like the circus, trapeze, mermaid, and atlas are mostly internal to the story’s own symbolic world rather than outside-source allusions."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story contains multiple stretches of quoted speech, but the dominant mode is narration and descriptive interior reflection from Eli's perspective. Dialogue appears regularly in key scenes, yet it does not outweigh the amount of narrative exposition."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is tightly centered on Eli and Cassandra’s final late-night conversation and the emotional meaning of her departure. There are a few remembered anecdotes about Cassandra’s past, but they function as backstory and thematic texture rather than separate interwoven subplot arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Eli sympathetically, but it does not frame him as a heroic agent with a clear victory. Instead, it emphasizes bittersweet loss, acceptance, and the necessity of carrying stories inward, presenting the protagonist in a reflective, morally neutral-to-mixed light rather than as clearly affirmative, tragic-flawed, or antiheroic."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ emotions are often stated directly through words like 'I don't want you to go,' 'I know,' 'fond sigh,' 'honest and tired and kind,' and 'comfortable but weighted,' rather than only implied through actions or bodily metaphors."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear, anchored in a single evening, with only brief retrospective references (Cassandra’s past tattoos and experiences). These are limited flashbacks rather than frequent or sharply disruptive time jumps, so temporal disruption is low."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

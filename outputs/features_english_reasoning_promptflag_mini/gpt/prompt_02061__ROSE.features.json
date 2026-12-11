@@ -1,0 +1,96 @@
+{
+  "story_title": "ROSE",
+  "prompt_id": 2061,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few external cultural references—e.g., the Misfits shirt, church, and some generalized historical/social references—but it does not rely heavily on allusion. The style is driven more by original imagery and internal worldbuilding than by dense outside references.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about a finder, a wounded pit bull, illegal dogfights, ancient malevolent forces, and a conflict with the Butcher. None of that explicitly requires outside literary, historical, brand, or mythic allusions, so any such references are writerly additions rather than prompt-specified."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of recurring places: the river warehouse district/fight yard, the emergency veterinary clinic, the protagonist's house with Jody, and the abandoned rendering plant. These are distinct locales, but they all remain within one city and region rather than spanning multiple regions or worlds.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt directly supplies the main setting elements: the abandoned warehouses by the river, the illegal dogfights, and the Butcher's threat. That naturally constrains the story to a small cluster of nearby locales, though the exact number of distinct places is still a choice by the writer rather than explicitly fixed."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly speaks to the reader as 'you' in an audience-addressing way; it remains a first-person retrospective account with no explicit reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a 'story from the perspective of the narrator,' which implies first-person narration, but it does not specifically require or forbid direct reader address. The absence of fourth-wall breaking is therefore a stylistic choice, not something explicitly dictated."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated in first-person prose with long descriptive and reflective passages. Direct quoted dialogue appears regularly, but mostly in short exchanges and is much less frequent than narration, so dialogue is present yet clearly secondary.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies only the perspective and broad content, not the amount of dialogue. A mostly narrated story with limited quoted speech is therefore not directly determined by the prompt, even though it is compatible with it."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through physical sensations and metaphorical language, such as pressure behind the eyes, tastes, smells, bodily reactions, and atmospheric descriptions, rather than explicit emotion labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions should be conveyed. The use of bodily sensations and metaphorical language is a stylistic choice beyond the prompt's explicit requirements."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has one main investigative arc centered on Rose and the dogfighting/cult ring, with a couple of secondary threads—Jody's assistance and the ongoing search-finding cases—but they support rather than interweave as major separate plotlines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly requires one main plot: discovering Rose, learning of the sacrifice to ancient forces, and confronting the Butcher to prevent further atrocities. It also names Jody as a required companion, but it does not explicitly demand separate secondary arcs, so the presence of only one or two minor subplots is not directly specified."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately presents the protagonist positively: she rescues Rose, disrupts a violent cult, helps expose abuse, and grows into a protector/finder whose gift is used for good. Any flaws are secondary to the clearly heroic moral framing.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly frames the protagonist as someone who rescues Rose, confronts evil, and prevents atrocities, which supports a heroic moral stance. However, the exact evaluative framing of the narrator as affirmatively heroic is still an interpretive choice rather than an explicit instruction."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is largely linear, but it repeatedly jumps across time through retrospective exposition, embedded memories, and flashbacks (e.g., Rose's trauma vision, the history of the city/Butcher, and later time skips from that night to weeks and months afterward). These shifts are noticeable and somewhat disruptive, though not chaotic enough to merit the highest score.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story and specifies several events that would likely be told in sequence, but it does not require flashbacks, memory insertions, or time jumps. Any notable chronological discontinuity is therefore not directly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 0,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "The Days of Our Lives",
+  "prompt_id": 1818,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is self-reflexive and occasionally speaks to an implied interlocutor, but it does not directly address the reader or audience as 'you' in a way that constitutes direct address to the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a short story about the narrator, Lois, and The Movement, but it does not require any direct address to the reader or audience. A no-direct-address narration is therefore a stylistic choice rather than something explicitly supplied by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few explicit external references—The Movement, Portland, Tempe, Arizona, and a newsletter/ritual framework—but it does not rely heavily on recognizable outside texts, myths, brands, or historical allusions. The allusive texture is present but minor rather than dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies characters, an organization, and a mood, but it does not ask for explicit external allusions to texts, myths, history, brands, or cultural artifacts. Any low level of allusion is incidental to how the writer handled the material."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted dialogue throughout (especially between the narrator and Lois, plus Marcus and Petra), but it is still primarily narrated in reflective prose with long descriptive and introspective passages. Dialogue is frequent, yet narration remains dominant enough to rule out dialogue-dominant categories.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt does not specify how much dialogue the story should contain, only the general premise and themes. The frequent-but-not-dominant dialogue balance is a narrative choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small number of places: Lois's house (including kitchen, bedroom, basement, garage), Marcus's apartment, and brief external locations like the gas station/road. These are distinct locales, but the narrative does not spread across many regions or countries.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt establishes a shared house as the main setting and implies some related places, but it does not require the story to move among exactly two to four locales. The specific scope of locations is a writerly decision."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The story repeatedly jumps across months and even an entire year, using sectioned leaps (March, June, July, August, September, October, November, December, January, then a year later in March) and retrospective framing that disrupts straightforward chronology very strongly.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt does not instruct a heavily fragmented chronology or time jumps across months and a year. The discontinuous timeline is an additional structural choice made to fit the story, not something explicitly required."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on the narrator's entanglement with Lois and The Movement. There are a few secondary arcs—Petra's arrival/departure and Marcus's outside connection—but they remain subordinate and do not develop into multiple major interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt centers on the narrator, Lois, and The Movement, which suggests a main plot, but it does not specify the presence or number of secondary arcs. Any minor subplots are incidental to the writer's execution."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist as a victim of abuse and coercion, but also shows complicity, passivity, and a troubling attraction to Lois's system before eventual escape. This produces a morally mixed, psychologically conflicted stance rather than a simple heroic or tragic-flawed judgment.",
+      "prompt_driven": true,
+      "prompt_basis": "the unnamed narrator's life with Lois, a woman whose erratic rages and violent outbursts are intertwined with strange rituals and a cult-like organization known as The Movement. The narrator, increasingly complicit and detached, must navigate their desolate shared house, Lois's brutal acts, and his own unraveling memories, questioning what is real as the constant ticking of Lois's watch marks their disturbing existence. Explore the creeping horror of a relationship where control and identity are systematically eroded, leading to unthinkable acts.",
+      "prompt_reasoning": "True. The prompt explicitly asks for a story where the unnamed narrator is \"increasingly complicit and detached\" and where the relationship involves \"control and identity\" being eroded. That setup naturally produces a morally mixed treatment of the protagonist."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are most often conveyed through observable behavior, actions, and reactions (silence, rages, withholding, watching, leaving) rather than direct emotion labels or sustained bodily metaphor, though some introspective narration appears.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt calls for erratic rages, violent outbursts, and creeping horror, but it does not require emotions to be conveyed mostly through behavior rather than labels or metaphor. That mode of emotional presentation is a stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

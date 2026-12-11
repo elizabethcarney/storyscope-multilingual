@@ -1,0 +1,67 @@
+{
+  "story_title": "Baba Yaga and the Sorcerer's Son",
+  "prompt_id": 1864,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many stretches of direct quoted speech between Baba Yaga and Johann, plus a few other voiced utterances, but narration and description still occupy a substantial share of the text. Dialogue is frequent and important, yet it does not dominate the story completely."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never addresses 'the reader' or 'audience' directly. Dialogue is between characters, and while the story is self-aware about stories and folklore, it does not break frame to speak to the reader."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a few distinct places rather than just one: primarily the Underearth, specifically the stuck hut site and the Market of Echoes within that realm, and then Johann’s father’s laboratory/tower in the upper world. This is more than a single setting but not broad enough to be many locales across one region or multi-regional travel."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is freeing Baba Yaga’s stuck hut. Secondary arcs include Johann’s accidental arrival and coming-of-age/self-definition struggle, plus the marketplace truth-payment episode, but these support rather than rival the central quest."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Baba Yaga with admiration, humor, and mystery, but also preserves her menace, cruelty, and morally slippery nature. She is neither simply heroic nor condemned as tragic or antiheroic."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage is built around frequent cultural and mythic references, especially the central allusion to Baba Yaga and her chicken-legged hut, plus world-ash and saint imagery. These allusions shape the reader’s framework for the story, though the passage remains intelligible without detailed outside knowledge, so it is not maximally dense."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are most often shown through what characters do and how they physically react—Baba Yaga snapping, spitting, laughing, Johann screaming, hesitating, blushing, staring—rather than through direct emotion labels. While a few labels appear, action and reaction dominate."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly readable in sequence, but it includes a clear flashback ('Three days earlier'), unstable duration markers ('hours or years'), non-linear travel in the Underearth, and a final leap to Johann's later life. These time shifts are frequent and meaningful, though not so fragmented as to make chronology wholly incoherent."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

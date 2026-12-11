@@ -1,0 +1,96 @@
+{
+  "story_title": "To Make a Stand",
+  "prompt_id": 1832,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never directly addresses the reader or audience as 'you' in a rhetorical audience-facing sense; occasional generic 'you' constructions are idiomatic, not direct reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, characters, setting, and conflict, but it does not require or imply direct address to the reader. Whether the story breaks the fourth wall is a stylistic choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story meaningfully inhabits several locales within the same frontier region: Mercy Crossing, Hurley’s farm east of town, the plains/trails between them, Benton’s sod house, and references to nearby places like Red Basin and Dry Tooth. These are multiple distinct settings, but they remain within one regional landscape rather than spanning multiple regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "flees a small Western town after accidentally killing Jake Talbot, one of five notorious brothers. As a relentless snowstorm descends, Hurley seeks refuge in a remote sod house",
+      "prompt_reasoning": "The assigned value follows from the prompt's required movement across several places in the same western region: a small Western town, flight from it, and refuge in a remote sod house, plus the return-oriented conflict over what is his. This directly supports multiple locales within one region rather than a single setting or multiple regions."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage does not rely on explicit references to outside texts, myths, historical events, brands, or well-known cultural artifacts. It is rich in imagery and archetypal western texture, but those are internal stylistic choices rather than clear external allusions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not mention any external texts, myths, historical events, brands, or cultural artifacts to be referenced. The absence of allusion is therefore not directly caused by the prompt but by the writer's stylistic choice."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial direct speech across multiple scenes, especially in the town, sod house, and farmhouse confrontations, but narration and descriptive exposition remain dominant enough that dialogue does not outweigh them. This fits a balanced mix better than rare dialogue or dialogue-dominated narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt sets up situations that could involve conversation, it does not specify the amount of direct dialogue versus narration. A balanced mix is a compositional choice, not a direct requirement."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Hurley’s transformation under pursuit by the Talbots. Secondary material exists—his guilt over Mary’s death and his interactions with Benton—but these function as limited supporting arcs rather than multiple fully interwoven ensemble subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly gives a main plot and an internal conflict, but it does not require additional subplots or limit them to minor ones. The density of subplots is therefore a matter of execution beyond the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative ultimately respects Hurley’s growth and refusal to keep yielding, but it does not frame him as purely heroic: he is an accidental killer, fearful, morally compromised by past cowardice, and headed toward legal and ethical consequences rather than uncomplicated triumph.",
+      "prompt_driven": true,
+      "prompt_basis": "Hurley, a mild-mannered farmer, flees a small Western town after accidentally killing Jake Talbot... Explore Hurley's internal battle against his own cowardice and the looming threat of the vengeful Talbots, culminating in a moment where he must decide whether to make a stand for what is his.",
+      "prompt_reasoning": "The prompt frames Hurley as a mild-mannered farmer who accidentally kills someone, is fearful, and must decide whether to make a stand. That setup strongly builds in moral complexity rather than simple heroism or villainy, so the mixed evaluative stance is mainly prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot mostly proceeds chronologically from the killing in town through flight, shelter, confrontation, and return home, but it is repeatedly interrupted by backward-looking memories and reflective temporal shifts about Hurley’s wife, father, and earlier life. These disruptions are noticeable and meaningful, though not so extreme as to fragment the storyline.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires an internal battle and a philosophy of constant retreat, which may invite backstory, but it does not explicitly require flashbacks or chronological disruption. The degree of temporal shifting is therefore an authorial structuring choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—especially fear, relief, anger, gratitude, and peace—while also supporting them with bodily cues. Because emotion words are repeatedly stated outright, explicit labels are the dominant method.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore Hurley's internal battle, fear, and philosophy, but it does not prescribe how emotions must be expressed at the sentence level. Using explicit emotion labels rather than bodily cues or ambiguity is a stylistic decision."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

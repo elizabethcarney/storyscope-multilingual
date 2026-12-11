@@ -1,0 +1,67 @@
+{
+  "story_title": "打架",
+  "prompt_id": 1066,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story moves through a small number of distinct physical places: the schoolyard where the fight happens, the house called Wormley (with its living room, hallway, and attic), and the street the narrator walks home along. The imagined places (the tunnels, the Arctic and desert teacher-chests, the ocean on the blue curtain) are played out inside the attic and do not add physical locales. Three real locales fit the two-to-four range better than a single location, since the schoolyard and the street are meaningfully visited, and better than a multi-regional or many-within-one-region setting, since the story never leaves one town."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story alternates between dialogue-driven scenes and extended narration. Dialogue is frequent in the Dan and Dr. Percy exchanges, the song-writing sequence, and the Mrs. Bevan confrontation, with lyrics and quoted banter throughout. However, long stretches of descriptive narration (the house's interior, the attic's contents, the imaginative games, and the closing reflection) carry much of the text without speech. This balance fits a mix of dialogue and narration better than the dialogue-frequent (4) or narration-dominant (1-2) options."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator addresses characters (Dan, Dr. Percy, Mrs. Bevan) in dialogue, and the narration uses generic 'you' ('那种你即使从未见过，也能立刻认出来的大人', '一只淤青的眼睛正好能帮助你看清'). None of these is an address to the reader or audience as such. The story keeps the reader at a distance as an overheard memoir, with no 'dear reader' or 'you, the reader' framing."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has few explicit allusions to named external texts, myths, history, or brands. It contains generic cultural touches such as 'ballet,' 'symphony,' 'opera prince,' a 'Guide to Etiquette' (礼仪指南), and Latin lessons, but these are category references rather than specific works or events. The 'Octopus priest' and 'giant library' echo fantasy motifs without naming a source. Because the allusions are minor, sparse, and not structurally important, the value is 2 rather than 3 or higher."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven mainly by one thread: the narrator's friendship with Dan and their rebellion in Wamley. Secondary threads exist, namely the composition of the duet with Dr. Percy and Mrs. Bevan's attempts to impose order on the house. These are real but subordinate, and they do not form a multi-arc ensemble with independent, interwoven storylines, so 'multiple_interwoven_subplots' is too strong."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrator's fight is framed as a gallant, even glorious, act, and his defiance of adult order is celebrated throughout. The retrospective closing affirms his imagination and friendship as worthy and his rebellion as justified ('I am glad I took that beating'). The narrative shows little critical distance toward his flaws, so it does not read as a tragic flaw, moral ambiguity, or antiheroic subversion."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, covering one afternoon from the fight through the arrival at Wamley, the duet, the attic play, and the walk home. It opens in medias res with the bruised eye and then steps back briefly to the fight, and it closes with a multi-year prolepsis ('多年以后'). Retrospective asides such as '后来回想起来' and '那天下午真正开始的时候' add a few sharp temporal shifts, but they are infrequent and do not disrupt the straightforward flow. That places it at the low-disruption end of the scale rather than the middle or high end."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly rendered through bodily sensation and figurative comparison rather than labels. Examples include the narrator's heart 'jumping' as if a lamp were lit in his chest at the word 'friend', Dan's eyes 'beginning to wander' in a 'secret retreat', and the house 'twitching' like a horse being combed by a stranger. Explicit labels appear only sparingly (e.g., 'a disgusted grimace', 'an admiring expression'), and the story is not primarily behavioral-only or ambiguous, since the characters' inner states are openly rendered through sensory and metaphorical language."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

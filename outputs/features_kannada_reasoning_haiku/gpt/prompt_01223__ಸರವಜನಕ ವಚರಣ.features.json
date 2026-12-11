@@ -1,0 +1,67 @@
+{
+  "story_title": "ಸಾರ್ವಜನಿಕ ವಿಚಾರಣೆ",
+  "prompt_id": 1223,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across many countries and continents: Washington's hearing room and the White House situation room, London, Moscow, New Delhi, Tokyo, Paris, Cairo, Buenos Aires, Johannesburg, Spain, and a South American province. It also covers multiple US regions (California, rural Oregon, Kansas, Montana, New Mexico, Nevada/Arizona borders). The scope is multi-regional and international, not a single locale, a few nearby locales, or a multiverse."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue is concentrated in a few scenes: the opening hearing, the second hearing, the private meeting with Tiburough (section 6), and the testimony in section 11. Most sections (3, 4, 5, 7, 9, 10, 12, 14, 15) are expository summaries of global events, with little or no quoted speech. Dialogue is present in several scenes but is far from the dominant mode, so the story reads as mostly narration with occasional dialogue."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs many parallel threads that interlock around the central hearing: Alma Reese's physics class, Sheriff Eli Ward in Oregon, Radha in New Delhi, the Kansas farmer couple, the Montana break-in, the Spanish factory disaster, the 'covenant' and 'autonomous cell' movements, the governor-versus-sheriff exchange, and Jose Mendez's ranch scene. Each has its own stakes and development, and they converge on the shared question of authority. This is an ensemble structure, not one main line with a few minor asides, so the multiple-interwoven option fits best."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Custer releases a weapon design worldwide, and the narrative presents his act as both liberating and catastrophic. He defends it as dissolving centralized monopoly, yet the Spanish disaster and the escalating violence follow from it. His own answer, 'Yes every morning, no every night' on regret, reflects his moral uncertainty. The ending leaves the reader to decide whether humanity has grown up, and no clear verdict is passed on Custer, so neither heroic nor purely tragic or antiheroic framing dominates."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several identifiable allusions: the protagonist's name, William R. Custer, evokes the 19th-century U.S. cavalry commander; the Ministry/Senate setting and the 'Sheriff' and 'Marshal' figures draw on Western frontier myth; the priest's 'gate of hell' and the 'doomsday teeth' image echo religious and apocalyptic traditions; 'PDF' and 'Fairfield Emitter' reference cultural and commercial artifacts; and the 'child-father state' and 'boyhood fences' phrasings evoke political-philosophical traditions. These recur across the text, but they do not dominate it. The passage's main texture is its invented future-political narrative, so the allusive level is 'several but not dominant' rather than 'frequent and shaping' (4) or 'very dense' (5)."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and stays within the fiction. Its one first-person plural, 'ನಾವು' (we), appears in reflective passages and does not address the reader as such. Characters speak to senators, officials, and other characters, not to an audience outside the story. The only direct address to the user, 'ನೀವು ಬಯಸಿದರೆ...' (if you wish...), is an assistant offer after the story ends, not narration or character speech, so it does not count."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. It moves week by week (sections 1–5, 'first week,' 'second week,' 'third week') and then month by month, with each section advancing the timeline. The disruptions are mild: the opening scene is a hearing that the later numbered sections return to, the Tiberough–Custer private meeting in section 6 is a single scene, section 13 includes a brief childhood memory, and section 15 is a retrospective, years-later coda. None of these sharply scrambles the sequence, so the score is low but not the minimum."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily signs and imagery rather than labels or pure action. Examples include 'ಕಣ್ಣಿನೊಳಗೆ ದಣಿವು' (fatigue in the eyes), 'ಕಣ್ಣುಗಳಲ್ಲಿ ಸ್ವಲ್ಪ ಉಷ್ಣತೆ ಮೂಡಿತು' (warmth in the eyes), 'ಭ್ರೂಗಳೊಂದಿಗೆ' (with furrowed brows), 'ಉಸಿರು ಹಿಡಿದಿಟ್ಟ' (held breath), and the glass-shard metaphor for a silence. Explicit labels such as 'ಅಸಮಾಧಾನ' and 'ಶೋಕ' appear occasionally, and some actions carry emotion, but the dominant mode is embodied description and figurative language. The emotions are not consistently suppressed or ambiguous."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

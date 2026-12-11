@@ -1,0 +1,67 @@
+{
+  "story_title": "ಕಾರ್ಟೂನಿಸ್ಟ್",
+  "prompt_id": 1180,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never addresses a 'you' who is the reader or audience. Characters speak only to one another (Fried, Stein, Richard, Allington's letter), and the mirror dialogue is between Blubby and its reflection, not the audience. The closing author's note speaks about the story from outside the fiction, but it does not address the reader within the narrative. This matches 'no direct address.' The binary rule calls for 'yes' or 'no', so I used 'no' rather than the longer label."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The main Stein arc is braided with several substantial secondary threads: Alington's disappearance, diary, and later letter from Boston; the revival of Stein's own Mr. Pickles and his private sketchbook work; Friend's commercial pressure and his eventual gratitude; and the journalist Ricard's outside perspective. These threads recur and affect the central decision, so they are more than one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Stein is neither affirmed as a clean heroic artist nor condemned as a tragic flaw case. He takes on Blubby, accepts commercial compromise, and risks losing his own voice, yet he deliberately preserves a personal practice and ends with a balanced 'two hands' arrangement. The narrative sympathizes with his struggle while leaving his compromises and their costs unresolved, which fits a morally mixed stance."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is anchored in the Chicago office, where most of the action takes place. Stein's apartment is a second locale, visited briefly and later felt as alien. Brooklyn (his childhood home) and Boston (Alington's new address, reached only by letter) appear mainly as background or distant references. The story does not move through many places within one region, and it never ranges across multiple regions, so two to four locales fits best."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in several scenes, mainly the Friday exchanges, the phone calls, and the Ricard interview. However, much of the text is interior reflection, diary excerpts, letters, and expository summary, especially in Parts Two, Four, Five, and Seven through Fourteen. Dialogue is a minority of the text, closer to a quarter than to a balance, so option 2 fits better than the balanced mix in option 3."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story mostly invents its own world (Blobby, Mister Pickles, Alington, Daily Chronicle). Its external references are sparse and minor: real places (Chicago, Brooklyn, Boston), the Chicago Tribune, a Hallmark-style card company (rendered as 'Halo Cards'), and one mythic image, the serpent eating its own tail (ouroboros). These are touches of setting and imagery rather than texture that shapes the passage, so the rating sits at 'one or two minor allusions' instead of 'several' or 'frequent'."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and figurative language rather than labels or action alone. Stein's stomach 'wrings' at the letter, his hands tremble, his fingers ache, and he feels 'hot pressure' behind his eyes. Alington's burden is rendered as a metaphor ('Blabby is heavy on me', 'Blabby devoured Alingtmemoir'), and the narration uses images such as the snake eating its tail and the feeling of 'bending under weight'. Explicit labels such as 'sadness' or 'satisfaction' appear only occasionally, and the story is not consistently ambiguous or suppressed, since its emotional states are usually made visible."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told almost entirely in chronological order, moving forward through the months from November to the following November and into an epilogue. Its disruptions are mild: archival flashbacks into Alingtons's boxes from 1947 to 1953, a brief recollection of Stein's earlier life, a flash-forward to the epilogue 'one year and three months later', and some summary leaps ('a month later', 'in October'). None of these scramble the sequence or force the reader to reconstruct the timeline, so the disruption is occasional and not sharp, which places it at the low end of the scale."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

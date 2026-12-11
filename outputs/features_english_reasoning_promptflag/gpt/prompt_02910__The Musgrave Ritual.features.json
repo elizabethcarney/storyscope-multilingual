@@ -1,0 +1,96 @@
+{
+  "story_title": "The Musgrave Ritual",
+  "prompt_id": 2910,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to 'the reader' or 'audience,' and no character addresses an audience outside the story world. The prose remains third-person and internally framed.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, events, and subject matter, but it does not require or imply any direct address to the reader or audience. Whether the story avoids fourth-wall breaking is a stylistic choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered on Hurlstone Manor and its immediate estate, but meaningfully inhabits a few distinct physical locales within that setting: the manor interiors, the undercroft/cellar chamber, and the mere/park grounds. It does not expand into many separate regional settings or multiple regions.",
+      "prompt_driven": true,
+      "prompt_basis": "following the discovery of Brunton, the butler at Hurlstone Manor, whose disappearance is connected to the ancient Musgrave Ritual. Rachel Howells, a housemaid who once loved Brunton, exhibits strange distress and vanishes after throwing a mysterious linen bag into the mere.",
+      "prompt_reasoning": "The prompt strongly anchors the story at Hurlstone Manor and also explicitly mentions the mere, making a small cluster of estate-related locations part of the required material. That directly supports a story inhabiting a limited number of distinct locales rather than many regions."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by narration, exposition, and description, with only occasional stretches of direct quoted speech, mainly in Rachel’s confession and the embedded Ritual. Dialogue is clearly present but occupies a small minority of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue the story should contain. A mostly narrative treatment versus a dialogue-heavy one is a compositional decision by the writer."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent allusions that materially shape interpretation: the Stuarts, Commonwealth, Worcester, Norman/Tudor/Georgian periods, Civil War regalia, royal arms, feudal loyalty, and the quasi-Sherlockian/Holmes frame implied by 'a friend of singular powers.' These references are not merely decorative; they organize the story’s historical and symbolic texture.",
+      "prompt_driven": true,
+      "prompt_basis": "whose disappearance is connected to the ancient Musgrave Ritual... revealing the dark historical secret protected by the ancient family custom.",
+      "prompt_reasoning": "The prompt explicitly requires a story tied to the ancient Musgrave Ritual and a dark historical secret protected by an ancient family custom. Those requirements naturally drive substantial historical and textual allusiveness, especially to the Musgrave backstory and associated history."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the mystery of Brunton’s disappearance and the hidden ritual chamber. Secondary arcs exist—especially Rachel’s doomed love/revenge history with Brunton and Musgrave’s discovery of his family’s historical trust—but they support the central line rather than forming multiple fully interwoven ensemble subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Rachel Howells, a housemaid who once loved Brunton, exhibits strange distress and vanishes after throwing a mysterious linen bag into the mere. The narrative explores the motives behind Brunton's secret pursuit of the ritual and Rachel Howells' desperate actions",
+      "prompt_reasoning": "The prompt explicitly includes not just the central disappearance mystery but also Rachel Howells' prior love for Brunton, her distress, vanishing, and the exploration of both Brunton's motives and Rachel's actions. That directly builds in one or two secondary arcs around the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats Musgrave as conscientious, perceptive, and morally serious. Though he reflects on his own blindness and uncertainty, the story frames him as the responsible investigator and custodian who restores understanding and acts with discretion and compassion rather than as a tragic or antiheroic figure.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify a protagonist at all, much less require that the narrative treat that protagonist heroically. The affirmative stance toward Musgrave is therefore an interpretive and stylistic choice, not a direct consequence of the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration repeatedly names emotions directly—apprehension, anger, shame, horror, pity, jealousy, love, greed, terror, despair—rather than relying mainly on bodily metaphor, action-only cues, or sustained ambiguity.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt mentions 'strange distress' and 'desperate actions,' it does not require emotions to be conveyed through explicit labels rather than gesture, imagery, or implication. That mode of expression is a writing choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot advances mostly in chronological order from the morning after Brunton vanished through discovery and explanation, but it includes several clear backward movements and retrospective reconstructions: two nights before in the library, Rachel’s earlier illness and courtship history, and Rachel’s long confession recounting the fatal night. These temporal shifts are substantial but generally well signposted and not radically disorienting.",
+      "prompt_driven": true,
+      "prompt_basis": "following the discovery of Brunton... whose disappearance is connected to the ancient Musgrave Ritual... The narrative explores the motives behind Brunton's secret pursuit of the ritual and Rachel Howells' desperate actions, revealing the dark historical secret",
+      "prompt_reasoning": "The prompt asks for present discoveries plus explanation of past motives and actions behind Brunton's disappearance and Rachel's behavior. That setup directly encourages some retrospective reconstruction and moderate time-shifting, rather than a fully linear sequence only."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

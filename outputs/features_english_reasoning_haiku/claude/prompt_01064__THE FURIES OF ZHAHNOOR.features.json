@@ -1,0 +1,67 @@
+{
+  "story_title": "THE FURIES OF ZHAHNOOR",
+  "prompt_id": 1064,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue runs through nearly every scene, especially the consultations, the upper-basin exchanges, and the final conversation with Tawmsin. However, a large share of the text is expository narration: the opening crash description, the explanation of the Tolvian mandate and vethramor, Doolni's interior reflections, and the landscape and light descriptions. Dialogue is neither rare nor dominant, so the balanced option fits better than the frequent-dialogue or dialogue-dominant options."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story is almost entirely self-contained, built on invented Tolvian terminology (vethramor, furies), invented place names (Zhahnoor), and invented cultural practices. It contains no clear allusions to real myths, literary works, history, or brands. The only near-candidate is Tawmsin's exclamation 'God, it's beautiful,' which is an idiomatic expression rather than an allusion. Ship and freighter names (Meridian, Constance) are not culturally referential in the sense this feature measures. Because there are no clear allusions, the lowest value fits best."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "No passage addresses the reader as 'you' or as an audience. The narration stays in third person about Doolni, Tawmsin, and the Tolvians. Characters speak only to one another, such as Tawmsin's 'Send me a copy' to Doolni. The epilogue's reference to 'someone' who will eventually read the documentation is an in-world future reader, not direct address. Because the binary format requires 'yes' or 'no', this corresponds to the 'no direct address' option."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot follows Tawmsin's fortune, the furies, and the upper-basin climax. Secondary threads include the Tolvian internal conflict between Doolni and Yarlyamah over the mandate, the 'uncertain' organism in the old survey note, and Tawmsin's backstory with Mara. These are substantive but minor and do not form multiple interwoven arcs or an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Tawmsin is driven by greed and obsession with a fortune, which cost him his marriage, and he inflates the deposit's value. The story does not condemn him as a tragic figure, since he gains self-recognition and a homeward turn, and it does not present him as heroic. He is treated sympathetically but with clear moral flaws, so the stance is mixed rather than affirmative, critical-tragic, or subversive."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story stays on the single planet Zhahnoor and within its northern region. It moves among several distinct locales: the pod's crash site on the northern flatlands, the hillside station, the frozen river and its banks, and the upper basin with its ice cliffs and central pool. The freighter appears only at the end. These are not multiple regions or worlds, so options 4 and 5 do not fit, and the number of meaningfully inhabited sites is larger than a simple two-to-four count suggests."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves largely in chronological order, marked by explicit day counts ('on the fourth day', 'the eighth day', 'the tenth day', 'the twenty-first day') and clear Part divisions. Disruptions are mild and infrequent: brief backstory about Tawmsin's thirty years of survey work and his marriage to Mara, the Tolvians' sixty-year presence on Zhahnoor, and the Epilogue's leap three weeks forward. The closing frame, a line added to the record 'later' and read by future archivists, is the sharpest prolepsis, but it is a single gesture at the end rather than a pattern of disruptive jumps. That places the story at the low-disruption end of the scale, above pure linearity but well below fragmented or nonlinear narration."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are conveyed mostly through observable behavior: Yarlyamah's folded arms, Rholpl's seated posture, the Tolvians' four-rapid-one-slow blink, Tawmsin reaching toward empty air, pulling his hand back, and the closing bow. Doolni reads faces and gestures, and the narrator rarely enters characters' heads. Explicit labels appear ('ignition,' 'longing and unease,' 'reluctance to appear irrational') but are sparse and framed as Doolni's catalogue of observed expressions. Embodied metaphors occur occasionally (the 'door opening behind his eyes,' 'pressure in the air'), but they are not the dominant mode. Emotions are not consistently suppressed or ambiguous, since the reader can usually tell what characters feel from their actions."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

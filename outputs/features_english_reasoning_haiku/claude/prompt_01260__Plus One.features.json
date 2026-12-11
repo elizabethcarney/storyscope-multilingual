@@ -1,0 +1,67 @@
+{
+  "story_title": "Plus One",
+  "prompt_id": 1260,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is frequent in several scenes, such as the Remy's bar conversation, the Astoria coffee shop talk, the phone calls with Diane and Claire, and the Christmas kitchen exchange. Much of the story, however, is carried by summary narration and reflective exposition, especially in Parts Three, Four, Five, Seven, and the Epilogue, where long passages cover months of events and the characters' inner states with little or no quoted speech. That mix of scene dialogue and extended narrative summary fits 'balanced' better than 'frequent with narrative linking,' which would imply the narration is mainly connective tissue between dialogue."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct NYC neighborhoods and venues: Bushwick, Astoria, Midtown, the West Village, Park Slope, Crown Heights, the East Village, and a Midtown fertility clinic. It also goes to suburban Connecticut. Portland and London appear only as passing mentions, so the story's meaningful world stays within the New York metropolitan region rather than spanning multiple regions or countries."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Narration stays in close third person throughout, and no narrator or character speaks to an implied 'you' as a reader or audience. The 'you' forms that do appear are conversational lines between characters, such as Seth's 'Before you say anything' and Amelia's 'Can I tell you something insane?'. The closing 'Author's Note' is a dedication to N. and S. rather than an address to readers. The story never breaks frame to acknowledge its audience, so the value is 'no direct address' rather than 'yes' or 'direct address present'. The schema calls this binary but lists three options, so I used the listed value that matches the text."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The main arc (Amelia's decision to have a child and her book) is interwoven with several substantive secondary arcs: Jonah's novel struggles, Seth's grief over David and his mother Keiko's resistance, Amelia's strained relationship with her mother Diane, Claire's pregnancy, and the Margaret/publishing-pressure thread. Priya, Marcus, and Jonah also function as an ensemble that reacts to and shapes the central story."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently validates Amelia's choices and growth. She moves from being stuck and performing a 'costume' of a writer to living honestly, and her mother and father come to accept her path. The ending explicitly frames her as having 'gotten the real thing.' Her flaws (over-caution, aestheticizing life, fear of honesty) are presented as obstacles she overcomes rather than as tragic or condemned traits, so the stance is affirmative rather than critical, ambivalent, or subversive."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit references to external texts and cultural artifacts: Fleetwood Mac and Stevie Nicks, Fitzgerald's *The Great Gatsby*, Ibsen's Nora Helmer, Baudrillard's 'simulacrum,' John Grisham, the 'furry Buddha' simile, and the Pulitzer and National Book Award. These recur across the text but serve as texture rather than shaping the narrative or structure. The naming of the baby Nora after Ibsen's heroine is the most structurally meaningful allusion, but it does not make the passage's style rely on external references, so the density sits at 'several, not dominant' rather than 'frequent' or 'very dense.'"
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters and the narrator name their feelings directly and often: Amelia says 'I'm scared,' 'I'm happy,' and 'I'm terrified. I'm both at the same time'; Seth says 'I'm scared... I'm so glad'; the narration states that she 'felt something... somewhere between terror and aliveness' and was 'lonely.' Embodied images ('something loosen in her chest,' 'a physical thing in her chest') and metaphors are frequent but usually sit alongside named emotions rather than replacing them. Behavioral cues are secondary, and the emotions are rarely suppressed or ambiguous."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving forward through clearly marked parts and season-by-season time skips (November decision, February pregnancy, June complications, July move, October completion). Its few disruptions are mild and signposted: brief prolepses such as 'she would later think' and 'she would later describe,' and an eighteen-month flash-forward in the Epilogue. None of these scramble the sequence of events or force the reader to reconstruct the order, so the narrative does not jump sharply or often enough to merit a higher score."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

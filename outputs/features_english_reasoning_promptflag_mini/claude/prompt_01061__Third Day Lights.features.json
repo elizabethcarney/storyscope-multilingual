@@ -1,0 +1,96 @@
+{
+  "story_title": "Third Day Lights",
+  "prompt_id": 1061,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience as 'you'; all second-person references are absent.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a first-person perspective from Naeve, but it does not ask for direct reader address. So the absence of fourth-wall breaking is a choice beyond the prompt rather than something explicitly required."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small cluster of distinct places within one setting: Kor the living castle, the Ashfield desert outside it, the room below the roots, and the east-wing room. These are meaningfully distinct locales, but they are all part of one primary region rather than many regions or worlds.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly constrains the setting to a small set of places: Naeve lives in a sentient castle in a scorched desert, and Israphel arrives there. This makes a limited locale range likely, but it does not explicitly require exactly two to four locales, so the precise scope is not directly dictated by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story has substantial narrated description and interior reflection, but also repeated extended dialogue scenes between Naeve and Israphel. Dialogue is frequent enough to be a major component, yet narration still clearly dominates the overall texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story about Naeve and Israphel, including Israphel presenting tasks and revealing a mission, which naturally invites dialogue, but it does not specify a dialogue-to-narration balance. The proportion is therefore a writing choice rather than a direct prompt effect."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is rich in invented worldbuilding and mythic-sounding concepts, but it contains almost no explicit external allusions to real texts, myths, history, brands, or cultural artifacts. References remain internal to the story's own cosmology, so the allusive density is very low.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt emphasizes original fantasy elements and does not request any explicit external allusions. Low allusive density is therefore not directly supplied by the prompt, even though it is compatible with the described story."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story directly names emotions such as fear, grief, anger, curiosity, satisfaction, and vulnerability, rather than relying mainly on bodily sensation or only on actions. Emotion is often stated explicitly in narration and dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for Naeve's shifting perspectives \"from disdain to a reluctant understanding,\" which supports explicit emotional labeling in the narration. That said, it does not require the author to name emotions directly, so the feature reflects a likely but not strictly compelled stylistic choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is structurally centered on one main arc: Naeve’s encounter with Israphel and her decision to accompany him. There are only a couple of secondary threads—the three tasks and Kor’s inner response/potential—but they function as extensions of the main plot rather than fully separate interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on a single encounter and a sequence of perplexing tasks, with the emotional arc of Naeve's changing view. It does not call for multiple subplots, so having only one or two minor secondary threads is not directly specified."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative ultimately does not endorse Israphel as purely heroic or villainous. It frames his universe-consuming mission as catastrophic and morally troubling, yet also understandable as a desperate preservation effort. Naeve’s final stance is one of informed, uneasy alignment rather than moral approval, making the protagonist’s moral presentation mixed and ambiguous.",
+      "prompt_driven": true,
+      "prompt_basis": "the arrival of a mysterious supplicant named Israphel disrupts her solitary existence. As Israphel presents perplexing tasks and reveals a cosmic mission to retrieve all humanity by consuming other universes, explore Naeve's shifting perspectives—from disdain to a reluctant understanding—as their profound differences in power, purpose, and philosophy converge amidst the glowing maggots and the looming threat to her world.",
+      "prompt_reasoning": "The prompt explicitly frames Israphel's mission as cosmic and morally troubling by describing it as \"retrieve all humanity by consuming other universes\" and asks for Naeve's movement toward \"a reluctant understanding.\" That directly supports an ambivalent or morally mixed stance toward the protagonist-like central figure."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative includes multiple explicit time shifts and retrospections across large spans: Naeve's 412 years in Kor, Kor's memory of the ocean, the three-day walk to the castle, the three-day search for the key, references to universes consumed over a very long past, and a projected future of weeks and longer. These jumps are frequent and sometimes disruptive, though the story still maintains a mostly coherent frame, so it is not the highest level.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes some built-in temporal implications, especially that Naeve is \"ancient\" and that Israphel's mission involves other universes, but it does not require frequent flashbacks, time skips, or disrupted chronology. The degree of chronological discontinuity is therefore not directly driven by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

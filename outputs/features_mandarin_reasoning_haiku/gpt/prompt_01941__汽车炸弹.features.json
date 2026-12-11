@@ -1,0 +1,67 @@
+{
+  "story_title": "汽车炸弹",
+  "prompt_id": 1941,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is almost entirely confined to one car in a dim, nearly empty supermarket car park in Dublin. Other places (the restaurant two weeks earlier, the hypothetical seaside drive, the river smell, the home Alex returns to) appear only as brief memories or possibilities and never become actual settings. The option 2_two_to_four_locales would overstate these passing references, since the narrative never moves the characters anywhere else."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is a major component, especially in the long confrontation between Nell and Alex, where short exchanges with minimal tags dominate. However, the opening third is almost entirely descriptive narration and interior reflection, and the closing section returns to long narrative paragraphs. Taken as a whole, dialogue and narration are roughly evenly weighted, which rules out 'frequent with some narrative linking' (4) and 'dominates' (5)."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The third-person narration stays inside Nell's and Alex's perspective and never turns to a 'you' outside the fiction. Every 'you' is spoken within the dialogue, aimed at the other character (\"别那样叫我\", \"你知道吗\"), and the closing lines describe the scene without acknowledging a reader. The story sets up no audience. The listed options also conflict with the binary yes/no rule. I chose the listed value that fits the text, since the story has no direct address to a reader, and no 'yes' or 'direct address present' applies."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The only external reference is the setting, Dublin (都柏林), which functions as geography rather than an allusion to a text, myth, history, brand, or cultural artifact. Other details (the supermarket, the after-shave, the black sedan) are generic and carry no allusive weight. The passage relies on its own interior and dialogue, so it has no clear allusions."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story runs almost entirely in chronological real time, from the wait in the car through the confrontation to the final 'wait five more minutes.' Its only temporal departures are brief, clearly marked analepses: the message history traced backward ('再往前'), the restaurant wait two weeks earlier, and the list of earlier late arrivals. These are short, signposted, and do not scramble the sequence. That is more than none, but far from the sharp, frequent dislocations that would earn a 4 or 5, so 2 fits best."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is a single, continuous scene: Nell waits in the car, confronts Alex, and they reconcile. Work, the phone calls, and Alex's mother are mentioned only as background excuses for his lateness. None of them develops into a substantive subplot or secondary arc."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathizes with Nell's hurt and validates her grievances about being repeatedly made to wait. It also shows her anger turning cruel and cutting ('施舍', 'Don't call me that', the shrill laugh), and she ends by softening and kissing Alex, with a closing 'wait five more minutes' that repeats the pattern she complained about. She is neither a heroic figure nor condemned for a tragic flaw, so the stance is mixed."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly rendered through bodily sensation and figurative language: Nell's 'chest fire' that 'burns more fiercely,' the 'salt-stain' of anger after the tide recedes, her throat catching, the jaw tightening, fingers curling and uncurling, and the 'punch into a thick wall' image for exhaustion. Explicit labels such as '她讨厌等待' and '她恨自己这样' appear, but they are less frequent and usually supported by a physical or metaphorical image. Behavioral cues are also common, but they tend to carry the emotion through the body rather than standing alone, and the emotions are not suppressed or ambiguous."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

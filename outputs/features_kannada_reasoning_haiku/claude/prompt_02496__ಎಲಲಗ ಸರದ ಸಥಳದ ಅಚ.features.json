@@ -1,0 +1,67 @@
+{
+  "story_title": "ಎಲ್ಲಿಗೂ ಸೇರದ ಸ್ಥಳದ ಅಂಚು",
+  "prompt_id": 2496,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial and recurring, especially in the Will–Lorraine café exchanges, the talking-dog exchanges in the reading room, the rope-signal instructions, and the reunion at the boundary. However, large stretches are narration or interior reflection: the opening description of Navara, the chapter five 'before' passages, the boundary-world descriptions, and the closing appendix. Dialogue is neither rare nor dominant, so the balanced option fits best."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot follows Lorraine's search for Will and her choice to cross the boundary. Secondary threads, including Mrs. Harper's reading, the child's dream of a complete house, and Will's notebook, are present but remain brief and ambient rather than fully developed arcs. They fit 'minor subplots' better than 'multiple interwoven subplots or ensemble arcs.'"
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Lorraine begins as a passive keeper of an empty world and ends as an active creator who retrieves Will, chooses to write, and inspires change in Navara. The narrative frames her courage and creative agency positively, with no tragic flaw, moral ambiguity, or subversive undercutting of her heroism."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "No narrator or character addresses the reader or audience as such. The dialogue is directed at characters within the story: Bascervill and Spot speak to Lorraine, Will speaks to Lorraine, and Rover speaks to the librarian. The closing lines ('ಮುಗಿಯಿತು. ಅಥವಾ ಶುರುವಾಯಿತು.') are an ending formula, not an address to a reader. The story does gesture toward metafiction through characters who discuss being fictional, but that is self-reference, not direct reader address. The allowed values list is inconsistent ('no direct address' vs. 'yes'/'direct address present'), so I used the binary 'no', which corresponds to 'no direct address'."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's meaningful spaces are few: the Very Memorial Library (ground floor, reading room, second and third floors), Will's bookshop across the street, the eastern edge of Navara, and the liminal 'unwritten' realm beyond the edge. Almost all action stays in Navara and its library, and the unwritten zone is a single liminal space rather than a multiworld or multiverse. It is more than one locale, so it is not 1, and it does not spread across multiple regions, so it is not 4 or 5. It sits between 2 and 3; the library-centred, few-locale focus favours 2 over 'many within one region'."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and figurative images rather than labels or action alone. Lorraine's longing is a 'hungry' feeling in her chest that is 'hunger, but not for food', and the chest-pain of Will's absence is an 'ache' that 'bores' into her. Her words 'lay like a stone' in her stomach, her hand trembles, and Will's eyes catch 'a light'. Explicit labels appear only occasionally (e.g., 'fear' is negated, 'pain' is named once), and the story does not rely mainly on behavior alone or on consistent ambiguity."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological, with numbered parts moving forward through a clear sequence of events. Disruptions are present but limited: the flashback to a conversation 'two weeks ago', the abstract 'ಮೊದಲು' (before) cosmogony passage in Part Five, the time-ratio manipulation between worlds, and the coda that jumps forward to a child's dream and the following morning. These are noticeable but do not fragment the main timeline, so a moderate rating fits better than a high one."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story repeatedly draws on external literary references that shape its characters and structure. The three dogs are named Baskerville (The Hound of the Baskervilles), Spot (the Dick and Jane primer), and Rover, and their diction and costumes (tweed coat, bow tie, check trousers) evoke those sources. The Dewey Decimal System, the 'Very Memorial Library' title, and the Borgesian motifs of an unwritten book and a library of infinite possibility also recur. These allusions shape the passage substantially, but the core narrative is original and not reliant on external references throughout, so the density falls short of the 'very dense' level 5."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "Curried Cow",
+  "prompt_id": 2567,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains virtually no explicit allusions to external texts, myths, historical events, brands, or cultural artifacts. Place names like Detroit, Kalamazoo, and Battle Creek function as setting details rather than allusive texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, setting, and a deceptive method involving an inanimate object, but it does not require or strongly prescribe the presence or absence of external cultural, historical, mythic, or textual allusions. A low allusion density is therefore a writer choice rather than a direct consequence of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to 'the reader' or 'audience,' nor do characters address an audience directly.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct address to the reader or audience, nor does it require a metafictional or conversational narrative stance. The absence of fourth-wall breaking is thus not directly determined by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits the Patience Alcott farm, especially the barn, farmhouse, and surrounding land, with a secondary meaningful locale in the village of Millhaven. Other places like Detroit, Kalamazoo, and the upper peninsula are only mentioned in backstory, not inhabited in the story’s present action.",
+      "prompt_driven": true,
+      "prompt_basis": "transforming the chaotic Michigan farm into a place of relative peace",
+      "prompt_reasoning": "The prompt anchors the action to a Michigan farm and mentions its transformation into a place of relative peace, which directly supports a story centered in one main locale with perhaps a few nearby spaces. This makes a limited location scope largely a consequence of the prompt's required farm setting."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the problem of Phœbe's violent kicking and Huggins's effort to solve it. Secondary material exists in the courtship/marriage of Aunt Patience and Reverend Huggins and the turnover of farmhands, but these are minor supporting arcs rather than multiple fully interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where the formidable kicking cow Phœbe, known for driving farmhands to lameness, faces a new challenge when Aunt Patience marries the gaunt Reverend Berosus Huggins. Explore how Reverend Huggins, despite his preternaturally long frame and solemn demeanor, devises an unconventional and highly ingenious method to finally subdue the notoriously recalcitrant Phœbe, transforming the chaotic Michigan farm into a place of relative peace, at least for a time, through a clever act of deception involving an inanimate object.",
+      "prompt_reasoning": "The prompt gives a single central conflict and resolution arc: Phœbe as a challenge, Reverend Huggins devising a method, and the farm becoming peaceful through deception. It does not call for multiple side plots, so a story with only one or two minor subplots follows directly from that focused setup."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats Reverend Huggins's calm observation, ingenuity, and practical wisdom with clear approval. His solution improves life on the farm, and the ending presents him as quietly admirable rather than flawed, compromised, or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore how Reverend Huggins, despite his preternaturally long frame and solemn demeanor, devises an unconventional and highly ingenious method to finally subdue the notoriously recalcitrant Phœbe, transforming the chaotic Michigan farm into a place of relative peace",
+      "prompt_reasoning": "The prompt frames Reverend Huggins as the one who 'devises an unconventional and highly ingenious method' to 'finally subdue' Phœbe and bring 'relative peace,' which strongly cues an approving treatment of him as effective and admirable. That affirmative stance is largely built into the prompt's framing."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated in descriptive prose, with only occasional quoted exchanges between Aunt Patience and Reverend Huggins. Dialogue appears at key moments but occupies a clearly small minority of the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue the story should contain. A mostly narrated story with only occasional direct speech is a stylistic choice, not something directly required by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is mostly chronological from the minister’s arrival through the solution with only mild temporal disruptions: brief background summaries about Phœbe’s seven-year history, Ezra’s death, prior ministry, and a forward-moving summary over subsequent weeks and into spring. These shifts do not strongly disrupt the overall linear flow.",
+      "prompt_driven": true,
+      "prompt_basis": "faces a new challenge when Aunt Patience marries the gaunt Reverend Berosus Huggins. Explore how Reverend Huggins, despite his preternaturally long frame and solemn demeanor, devises an unconventional and highly ingenious method to finally subdue the notoriously recalcitrant Phœbe, transforming the chaotic Michigan farm into a place of relative peace, at least for a time",
+      "prompt_reasoning": "The prompt asks for a short story about a challenge, a devised method, and a resulting period of peace, which naturally suggests a mostly linear sequence of events. While not rigidly requiring low discontinuity, the assigned mildly chronological structure is largely prompted by this event progression."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are conveyed mainly through what they do, how they speak, and observable cues: Phœbe’s kicking, tail switching, and ear movements; Huggins’s stillness, note-taking, and small chuckle; Aunt Patience’s resistance to peeking and her supper remarks. The story rarely uses direct emotion labels, and emotions are not primarily rendered through bodily-feeling metaphors.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not prescribe how emotions must be represented—whether through explicit labels, bodily sensation, action, or ambiguity. The choice to convey emotion mainly through behavior and action is therefore not directly prompt-driven."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

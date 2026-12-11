@@ -1,0 +1,96 @@
+{
+  "story_title": "ಸಾರ್ವಜನಿಕ ವಿಚಾರಣೆ",
+  "prompt_id": 1223,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is omniscient and third-person throughout, and no character or narrator directly addresses the reader or audience as 'you' or equivalent.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story about a Senate hearing and the aftermath of a shocking revelation, but it does not ask for direct reader address. An omniscient third-person narration is a stylistic choice, not something explicitly supplied by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit allusions to external references and cultural artifacts: Washington D.C., Senate, BBC, CNN, Reuters, the CIA, the UN, Weber, Newton, Einstein, Prometheus, and multiple geopolitical entities and institutions. These references are not merely incidental; they help structure the political and ethical framing of the story, though the passage is not entirely dependent on them.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt itself strongly invites dense historical and institutional allusion by specifying a Senate hearing, named politicians, and a world-historical political upheaval. However, it does not explicitly require the many external references listed in the story, so the exact level of allusion density is not directly dictated by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated exposition and summary, with only intermittent quoted exchanges between characters. Dialogue appears at key moments, but narration clearly dominates the text overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story focused on events and their consequences, but it does not specify whether the story should be dialogue-heavy or narration-heavy. The low proportion of dialogue is therefore a writing choice rather than a direct prompt requirement."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across many distinct places worldwide, including Washington D.C., Nevada, Munich, Singapore, Karachi, Moscow, Geneva, Stockholm, Mexico City, Bangkok, Brazil, Malawi, and others, so it is clearly multi-regional/international rather than confined to one locale or one region.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does specify a public hearing before the Senate and then requires the story to explore the immediate global aftermath, which makes multiple locales likely. But it does not explicitly require the many named international locations used in the story, so the exact multi-regional scope is not directly dictated."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across large spans of time—minutes, hours, days, months, a year and a half, and two years—using explicit section headings and ellipses of intervening events. These shifts are frequent and often abrupt, strongly disrupting linear chronological flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks the story to 'explore the immediate aftermath' of the revelation and to show how the world responds, but it does not explicitly require repeated time jumps across months and years. The sharp chronological discontinuity is therefore not directly specified."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ feelings are often named directly with clear labels like fear, anger, hope, relief, suspicion, and laughter, rather than being conveyed only through action or sensory imagery.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotion should be represented, only that the story should show the aftermath of the disclosure. Using explicit emotion labels is a stylistic choice, not a direct consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The narrative is built from several interwoven arcs: Custer’s invention and moral reckoning, Tibero’s political response, the global spread and misuse of QCE, international policy debates, and multiple supporting figures like Raj, Marta, Franz, and others. These threads develop in parallel and converge thematically rather than remaining a single linear plot.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story about a world-changing invention and its global political consequences, which naturally encourages multiple strands of action. But it does not explicitly ask for multiple subplots or ensemble arcs, so this density comes from the writer's expansion of the scenario."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The story ultimately treats Custer as neither purely heroic nor purely villainous. His intentions include justice and democratizing power, but his actions unleash grave harm and instability. The ending recognizes both the benefits and atrocities enabled by QCE, leaving the protagonist morally mixed rather than affirming or condemning him outright.",
+      "prompt_driven": true,
+      "prompt_basis": "ಸ್ಥಾಪಿತ ಶಕ್ತಿಗಳು, ಅಂತಿಮ ಅಧಿಕಾರವು ರಾಜ್ಯಗಳಿಂದ ವ್ಯಕ್ತಿಗಳಿಗೆ ಅಚಾನಕ್ ಮತ್ತು ಮರಳಿ ಬದಲಾಯಿಸಲಾಗದಂತೆ ಸರಿದಿರುವುದರಿಂದ, ಮಾನವಕುಲವನ್ನು ಸಂಪೂರ್ಣ ಸ್ವಯಂ-ಸಂಯಮ ಅಥವಾ ವಿಶ್ವವ್ಯಾಪಿ ಅವ್ಯವಸ್ಥೆಯ ಹೊಸ ಯುಗಕ್ಕೆ ಹತ್ತಿಕ್ಕಿದಾಗ ಹೇಗೆ ಹೋರಾಡುತ್ತವೆ ಎಂಬುದನ್ನು ತೋರಿಸಬೇಕು",
+      "prompt_reasoning": "The prompt explicitly sets up a morally complex situation in which a world-changing laser is revealed and humanity is thrust into either self-restraint or chaos, implying mixed consequences rather than simple heroism or villainy. The ambivalent moral treatment of the central protagonist follows directly from that setup."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

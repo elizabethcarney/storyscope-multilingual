@@ -1,0 +1,96 @@
+{
+  "story_title": "ABOVE THE LAW, BELOW THE BOX SPRINGS",
+  "prompt_id": 2603,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never directly addresses a reader or audience with second-person appeals or explicit asides.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any narrator behavior involving direct address to the reader or audience. A third-person narration without fourth-wall breaking is a writing choice, not something required by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits several recurring places within one town: the Washburn house, the police station, the Sunrise Diner, the Artisan Bakery, and Chief Pugh's home/porch. These are more than a single setting but not so numerous as to create a broad regional journey.",
+      "prompt_driven": true,
+      "prompt_basis": "Comfort Tobias, the Washburns' housekeeper, who discovers that the illegal \"do not remove\" tags have been bizarrely cut from the mattresses in the Washburn home. Detail the subsequent investigation by Chief Homer Pugh, whose pursuit of the culprits, Beau Stubbs and Doxy Nash—a duo with marzipan license plates and a penchant for paying restaurant bills with mattress tags—unravels a world where the law is as absurd as a horse whispering back and a bakery thief is shot for sucking jelly from doughnuts.",
+      "prompt_reasoning": "The prompt explicitly requires multiple plot elements that strongly imply several distinct locales: the Washburn home for the discovery, an investigation by Chief Homer Pugh, restaurant bill-paying with mattress tags, and a bakery theft/shooting incident. That setup directly drives a story with more than one meaningful physical setting, though not necessarily beyond a small regional scope."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains many extended quoted exchanges across multiple scenes—Comfort and Chief Pugh, Pugh with Beau and Doxy, the bakery scene, the porch scene with Principle, and the final phone call—while still maintaining substantial narration and descriptive exposition. Dialogue is frequent, but it does not dominate the text completely.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires characters, investigation, and absurd incidents, but it does not specify how much of the story should be rendered in direct quoted speech versus narration. The dialogue proportion is therefore a stylistic choice beyond the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot concerns the missing mattress tags and Chief Pugh's investigation. Alongside it are a small number of secondary arcs—notably the bakery shooting/doughnut incident and the brief magical conversation with Principle—which enrich the story but do not create a large ensemble structure.",
+      "prompt_driven": true,
+      "prompt_basis": "Detail the subsequent investigation by Chief Homer Pugh, whose pursuit of the culprits, Beau Stubbs and Doxy Nash—a duo with marzipan license plates and a penchant for paying restaurant bills with mattress tags—unravels a world where the law is as absurd as a horse whispering back and a bakery thief is shot for sucking jelly from doughnuts.",
+      "prompt_reasoning": "The prompt itself bundles a main investigation with additional absurd elements: the restaurant-bill habit, the horse whispering back, and the bakery thief shooting. These supplied elements naturally create at least one or two secondary arcs around the central mattress-tag investigation."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Although Chief Pugh operates in an absurd and morally gray legal landscape, the narrative ultimately treats him sympathetically and admiringly. His decision to sew the tags back on reflects conscientiousness and quiet integrity rather than flaw-driven failure or antiheroism.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names Chief Homer Pugh and asks for his investigation, but it does not require that the narrative frame him heroically, critically, or ambivalently. The affirmative stance toward him is an authorial evaluative choice."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological from Thursday onward, but it includes several moderate temporal jumps: summaries of Comfort's eleven years with the Washburns, prior incidents involving Beau and Doxy, Chief Pugh's six-year habit of talking to his horse, and scene-to-scene advances such as 'the following morning,' 'that afternoon,' 'that evening,' and 'the next morning.' These shifts interrupt strict linearity somewhat, but not radically.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets out a sequence—discovery, subsequent investigation, pursuit, and broader unraveling—which encourages a basically chronological story. But the specific degree of temporal jumping, backstory insertion, and discontinuity is not dictated by the prompt; that is a narrative-structuring choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story mainly conveys characters' feelings through actions, expressions, posture, and conduct—e.g., Comfort staring silently, Deputy Fenn folding her arms, Chief Pugh's careful note-taking and porch reflections—rather than direct emotion labels. While there are occasional descriptive metaphors, emotions are most often inferred from behavior.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt specifies how emotions should be conveyed—whether through explicit labels, bodily metaphors, behavior, or suppression. This feature reflects the writer's stylistic execution rather than a prompt requirement."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear, substantive allusions to external texts, myths, historical events, or major cultural artifacts. Mentions like federal law, 1987, or Buick Riviera function as local narrative detail rather than shaping the prose through allusive reference.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for references to external texts, myths, history, or cultural artifacts. The lack of allusions is therefore not a direct consequence of the prompt, just an absence of a stylistic choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

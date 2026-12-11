@@ -1,0 +1,67 @@
+{
+  "story_title": "SECOND LANDING",
+  "prompt_id": 1100,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears throughout and drives many scenes, such as the command-center exchanges, the Priya and Brett carving discussions, and the conference-room debates. However, long stretches are narration or exposition: the opening descriptions of Thalassia, Brett's interior reasoning in Part Two, the summarized history delivered through translation in Part Ten, and the epilogue and author's note. Neither dialogue nor narration dominates, so the balanced option fits better than frequent dialogue with linking narration or dialogue-dominant text."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several substantial threads at once: the Rememberers-versus-Erasers factional conflict on Aspasia, the airship confrontations and hostile fire, Ysolde's biological and DNA investigation, Priya's and Dex's arcs, the linguistic decoding of Kessa's book across four years, and the device subplot. These interweave with Brett's central quest rather than sitting as minor asides, so the ensemble-arc value fits better than one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently frames Brett as a curious, principled, and admirable figure who pursues truth, shows care for his team, and ultimately earns the reconciliation and legacy the story celebrates. His reckless choices, such as overriding the captain and handling the device himself, are presented as justified and successful rather than as tragic or morally compromising. The moral weight is placed on the past's lessons and on Kessa, but the protagonist's stance is affirmed."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: the Greek-derived names Thalassia (from thalassa) and Aspasia (the name of Pericles' companion), the star name Castor-7 (from the Gemini twins), Kepler-442b, the Scotch bottle as a brand-like cultural marker, and Thessaly as a Greek region reused as a personal name. It also alludes to the 'child outside a candy shop' simile and to Neolithic Earth. These references add texture, but they are scattered and do not form a dense allusive fabric. The story's dominant mode is invented science fiction, so the allusions are not what shapes the passage, which rules out levels 4 and 5. There are more than one or two, which rules out level 2."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and never speaks to a 'you' who is the reader. The italicized Author's Note and closing paratext report events in a detached historical register ('He described it as adequate'; 'She was not.') without addressing the reader as such. Brett's 'Thank you' is directed at the carving of Kessa, a character within the fiction, not at the audience. Nothing in the story breaks the frame to address readers directly, so neither 'yes' nor 'direct address present' applies."
+    },
+    "SET_LOC_011": {
+      "value": "5_multiworld_or_multiverse",
+      "reasoning": "The story's physical locales span multiple planets and vessels: the Thalassian ruins (shrine, archive, underground chamber), the Perihelion in orbit, the Mule and later Shuttle One, Aspasia's upper atmosphere and airships, and the Earth-based University of New Meridian at the start and end. Aravan and Castor-7 appear as further worlds. Because the narrative meaningfully moves between worlds and interstellar space rather than staying within one planet's regions, it fits the multiworld category better than multi-regional. The Aspasian surface itself is never visited, so the score is somewhat less than a full multiworld tour, but the scope still exceeds any single-planet option."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is most often conveyed through bodily sensation and figurative language: Brett's breath catches at the carving, his skin crawls pleasantly, his heart does 'something complicated,' his throat tightens at the book's smell, and the weight of eight thousand years presses down on him. Explicit labels appear too ('a pang that surprised him,' 'felt slightly foolish,' 'Guilt. Fear.'), and behavior carries much of the scene, but the dominant mode is embodied sensation and metaphor rather than labels alone, behavior alone, or sustained ambiguity."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The core narrative moves mostly in chronological order, marked by explicit day counts (first day, third day, fifth day, eighth day) and continuous events. Disruption comes mainly at the end. Part Fourteen jumps four years forward, the Epilogue jumps five years, and the closing Author's Note leaps across decades with flash-forwards to the 47th Session, the Aravan Expedition, and the translation's publication seventeen years later. These leaps are sharp and reframe the story, but they are concentrated at the end rather than scattered throughout, so the disruption is moderate rather than pervasive."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

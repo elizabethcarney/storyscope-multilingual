@@ -1,0 +1,67 @@
+{
+  "story_title": "水上的手",
+  "prompt_id": 1346,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story contains virtually no direct quoted speech. Jo is deaf deaf-mute and communicates through gestures, lip-reading attempts, and words traced on his palm, and the italicized lines are written or traced messages rather than spoken dialogue. Speech is mostly reported indirectly (e.g., 'Tyler said something, Jo couldn't read it'), so the text is dominated by narration and description with almost no spoken exchanges."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story centers on the riverside cabin and its grounds, including the riverbank, dock, willow grave site, and west window. It also moves into the town, where Joe visits the bookstore and the library, and the church is mentioned. These are a few distinct locales, but they stay within one small area. The town visits are brief and the cabin dominates, so the story does not span many locales within a region, and it is far from multi-regional."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage relies almost entirely on generic, unnamed references. It mentions a few minor cultural artifacts: a rosary-like string of fishing floats ('像一串彩色的念珠'), a church and a young pastor, a town library's old books, and an old map. It never names a text, myth, historical event, or brand, and no allusion shapes the passage. Its imagery comes from the natural world and the protagonist's sensory experience rather than external references, which rules out the higher scores."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person close on Jo and never addresses a reader or audience as such. The second-person 你 appears only in Lonnie's handwritten messages to Jo (e.g., 你在, 你做得对), which are character-to-character speech and not an address to the reader. The closing section ends on an impersonal image of the river, with no direct reader address. The response uses 'no' because the binary rule requires 'yes' or 'no', even though the value list offers 'no direct address'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the land dispute with Taylor Barnbow. Secondary threads, including Joe's grief after Lonnie's death, Mabel's death, the bookstore woman's help with the documents, and the lawyer, support the central conflict but never develop into independent, substantial arcs. That fits a small number of minor subplots better than multiple interwoven arcs or none."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative validates Joe's refusal to leave, his non-violent resistance (he kneels and holds a stone but does not strike), and his deep attachment to the land. His silence is framed as a strength and a 'tool', and the ending affirms his belonging. The text offers no critique of his choices or flaws and does not undercut him as antiheroic or morally mixed."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told almost entirely in chronological order, moving from Jo's youth with Lonnie through Mabel's death, Lonnie's death, Taylor's arrival, the confrontation, and the coda. Disruptions are minor: brief retrospective summaries ('那些年是怎么过去的'), occasional forward glances ('后来他想，他从来都没有完全同意过', '他后来无法精确地描述'), and a closing coda set in a later winter. These are soft, framed reflections rather than sharp jumps that break the flow, so the score is low but not the minimum."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensation and metaphor. Jo, who is deaf, feels the world through vibration, bone, and skin: the river's pulse 'enters his marrow,' grief is 'like the water beneath the riverbed,' and his resolve is felt as something rising 'from the marrow' and 'anchoring his feet like willow roots.' Explicit labels appear occasionally ('恐惧', '悲痛', '愤怒'), and behavioral cues such as Lonnie's hand positions and nods carry meaning, but these are less frequent than the embodied and figurative rendering. Interiority is not consistently suppressed, since the narrative regularly gives access to Jo's physical and emotional states."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

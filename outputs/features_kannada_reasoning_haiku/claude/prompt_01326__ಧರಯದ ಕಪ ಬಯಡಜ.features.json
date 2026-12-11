@@ -1,0 +1,63 @@
+{
+  "story_title": "ಧೈರ್ಯದ ಕೆಂಪು ಬ್ಯಾಡ್ಜ್",
+  "prompt_id": 1326,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several explicit external references: Homer's Iliad and Achilles (ch. 5), Greek and Roman warriors as models of heroism (ch. 1), a veteran's mention of the Mexican War (ch. 4), and a closing note crediting Stephen Crane's The Red Badge of Courage. Real historical places and events (Potomac River, Ohio, the American Civil War casualty figures) also appear. These references are scattered rather than structuring the text, so the density is more than minor but well short of an allusive texture that the passage depends on, which rules out values 4 and 5. Value 3 fits best."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative moves almost entirely in chronological order, from the camp morning through the march, the first battle, the flight, the return, and the final march. Temporal jumps are limited to brief, embedded memories (the village farewell, the mother's words, the imagined battle scenes in chapter 2) and a few reflective passages. None of these sharply disrupts the forward flow, so the rating sits at the low-disruption end of the scale rather than the middle or high end."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The action moves through many distinct sites: the winter camp on the Potomac, marching roads, a forest, an abandoned village, open prairie fields, a stream, and several battle sites. Nearly all of these lie within one wartime theater in Virginia and Maryland. The Ohio village appears only as memory, so the story does not reach multiple regions or worlds. Because the locales are numerous rather than just two to four, the 'many within one region' option fits better than 'two to four locales'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is almost entirely centered on Henry's internal conflict. Secondary characters (Jim, Wilson, Tettering, Thomson, Mollie) serve as mirrors or catalysts for Henry's arc, but there is no substantial independent subplot with its own arc and resolution. Jim's death and Wilson's letter are minor threads rather than interwoven subplots, so the best fit is one or two minor subplots rather than multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Henry flees, lies about his wound, and tries to rationalize his cowardice, yet he later returns to the fight, carries the flag, and grows into a more honest and steadfast man. The narrative neither glorifies him as a heroic figure nor condemns him as a permanent coward; it presents a morally mixed protagonist whose failings and redemption coexist, with the closing stance emphasizing a complex, incomplete moral growth."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly rendered through bodily sensations and figurative language: Henry's stomach turns, his legs tremble, his mouth dries, his heart races, his face burns, and shame is described as a liquid spreading through his body. Metaphors such as the fear-cloud, the serpent coiled in his mind, and the ember of faith recur throughout. Explicit labels like 'ಭಯ' (fear) and 'ಅವಮಾನ' (shame) appear, but mainly as glosses on these physical and metaphorical renderings rather than as the primary channel."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and stays inside Henry's consciousness. Characters address one another in dialogue (the mother, Thomson, Wilson, Jim), but none speaks to the reader or audience as such. The closing note that the work is a free adaptation inspired by Stephen Crane is authorial paratext, not direct address within the story. The occasional generalized 'ನೀನು' appears in Henry's own reflections or in dialogue, not as an address to the reader."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 7,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "error": "Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': \"This request would exceed your organization's rate limit of 10,000,000 input tokens per minute (org: 1d4e64aa-38ea-4201-8936-9edcbd7fb401, model: claude-haiku-5-5). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Reduce the prompt length or the maximum tokens requested, or try again later. View your current limits at https://console.anthropic.com/settings/limits. You may also contact sales at https://claude.com/contact-sales to discuss your options for a rate limit increase.\"}, 'request_id': 'req_011Chty8g9BX4Ln5qAJMpp1P'}"
+      },
+      "situatedness": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

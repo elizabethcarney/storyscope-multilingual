@@ -1,0 +1,67 @@
+{
+  "story_title": "ಸಿಡಿ",
+  "prompt_id": 1948,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial in the opening chapters, the reunion of chapters 10 to 13, and the Kannada exchanges about the atlas, the station, and the bird. However, chapters 5 to 9 are mostly summary, interior reflection, and historical narration with little or no quoted speech, and the ending is largely descriptive. Dialogue is neither frequent enough to dominate (option 4) nor rare (option 2), so a balanced mix fits best."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across several distinct places: Kraków and Warsaw (childhood homes), the small station town of Vlodz, Lviv and the eastern route during the 1939 flight, Geneva and Switzerland in exile, and Sweden where the father ends up. Abyssinia/Ethiopia is a recurring imagined destination that the characters finally reach at the end. These span multiple countries and regions, which exceeds the single-region option. The Vlodz station is the primary anchor, but the narrative does not confine itself to it."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line follows Sidi's longing to return to Wlodz and reunite with Yan. The parents' bitter custody conflict in chapter six, the war's disruption, and the father's fate run alongside it as secondary threads. They shape the backdrop and motivate her, but they are not developed as full interwoven arcs or an ensemble, so 'one_or_two_minor_subplots' fits better than 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats Sidi sympathetically throughout. It presents her endurance through displacement, war, and loss, her persistent hope, and her eventual homecoming as earned and fulfilling. It offers no critique of her character, no tragic flaw that drives her downfall, and no antiheroic irony. The closing scene affirms her arrival and the connection she has kept alive."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story repeatedly draws on external references: the Nile's source debate, Mount Kilimanjaro, Abyssinia and its rock-hewn churches, the legend of coffee's discovery, Addis Ababa, and the historical backdrop of 1937, 1939 and the German invasion of Poland. The Abyssinia atlas page is a central motif that shapes the emotional structure of the whole passage, which places it above 'several but not dominant' (3). It does not reach level 5, since the story's texture is mainly interior and domestic rather than built on dense external citation."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and close to Cidi, and it never speaks to a reader or audience as such. The second-person 'you' (ನೀನು/ನೀವು) appears only inside dialogue, where characters address each other (Yan to Cidi, Cidi to Yan, the conductor to Cidi). The diary entries and the italicized coda are narrated or quoted material, not an address to the reader. The story does not use a 'dear reader' or similar framing. Because the allowed values here are 'no direct address' and 'yes', and the format rules call for a binary answer, 'no direct address' is the closest match for the absence of audience address."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly chronological, but it makes several clear leaps. Chapter 5 summarizes three years of train travel, chapter 6 jumps to 1937, chapter 7 to 1939, and chapter 8 covers 1942 to 1944 in a compressed way. Chapter 9 then jumps to 1947 for the reunion. Brief analepses (the 'don't read the letter' memory, the nine-hour delay, the Mama and Tat quarrel) add more disruption, and the closing epilogue projects forward a year. These jumps are signposted with explicit dates and are not sharply disorienting, so the disruption is moderate rather than severe."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and figurative language rather than labels. Sisi's heart 'skips a beat' and she 'forgets to breathe' on seeing Yan, her eyes 'fill with hot water' rather than her declaring grief, and the mist, river-water eye color, and candle-wax imagery carry feeling. Explicit labels such as 'ಅಳುತ್ತ' (crying) appear only rarely. Some characters, like Tat, are reticent, but the dominant mode is embodied rather than suppressed or purely behavioral."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

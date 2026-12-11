@@ -1,0 +1,96 @@
+{
+  "story_title": "Curried Cow",
+  "prompt_id": 2567,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks directly to the reader or audience; it remains third-person and observational throughout.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives no instruction about addressing the reader or breaking the fourth wall. A third-person, non-addressive narration is a writerly choice rather than something required by the prompt's content."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is mostly narrated exposition and description, with only a few short quoted exchanges between characters. Dialogue appears intermittently, but it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the subject matter and approximate length, but it does not require a particular dialogue-to-narration balance. Having mostly narration with only a few spoken exchanges is a stylistic choice beyond the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains virtually no explicit references to external texts, myths, brands, or cultural artifacts. Its allusions are mostly internal or generic (e.g., place names like Kalamazoo, Detroit, Battle Creek) rather than literary or cultural references that shape the style.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for allusions to external texts, myths, history, brands, or cultural artifacts. The absence of dense allusion is therefore not driven by the prompt, but by the story's stylistic implementation."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by one central plot—reforming Phœbe—and has only light secondary arcs, mainly the courtship/marriage of Aunt Patience and Reverend Huggins and the hiring/turnover of farmhands. These support the main conflict rather than developing into substantial separate subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "when Aunt Patience marries the gaunt Reverend Berosus Huggins",
+      "prompt_reasoning": "The prompt clearly requires a main plot about subduing Phœbe and also names a secondary circumstance, Aunt Patience's marriage to Reverend Huggins. That supports some minor subplot structure, though the exact number and weight of subplots are still writerly choices."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative treats Reverend Huggins’s ingenuity and calm problem-solving as admirable and successful. The ending is warm and approving, presenting him as resourceful and benevolent rather than flawed, tragic, or morally ambiguous.",
+      "prompt_driven": true,
+      "prompt_basis": "Reverend Huggins, despite his preternaturally long frame and solemn demeanor, devises an unconventional and highly ingenious method to finally subdue the notoriously recalcitrant Phœbe, transforming the chaotic Michigan farm into a place of relative peace, at least for a time",
+      "prompt_reasoning": "The prompt frames Reverend Huggins as the figure who successfully devises the ingenious method to subdue Phœbe, and asks for this transformation to bring peace. That strongly points toward an approving, heroic treatment of him."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly unfolds in a small set of places: the Patience Alcott farm (especially the barn and Phœbe’s stall), the village of Millhaven for the minister’s church and errands, and briefly Detroit and Battle Creek are mentioned as origin/character points but not meaningfully inhabited. This fits a story with a few distinct locales rather than one single setting or many regions.",
+      "prompt_driven": true,
+      "prompt_basis": "transforming the chaotic Michigan farm into a place of relative peace",
+      "prompt_reasoning": "The prompt explicitly places the story on a Michigan farm and implies the farm as the central setting. It also mentions Aunt Patience and Reverend Huggins, but not multiple inhabited locales, so a small set of locations is only partly dictated by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are conveyed mostly through what characters do, say, and how they behave—e.g., the Reverend's calm observations, Aunt Patience's reactions, and Phœbe's kicking and body language—rather than through direct named emotion labels or heavy metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions should be conveyed. Whether the story uses mainly actions and behavioral cues rather than direct emotion labels is a stylistic choice not determined by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear and chronological, moving from past background to the minister’s arrival, marriage, observation, invention, and aftermath. There are a few modest shifts backward in time for exposition ('over the course of seven years', 'the autumn of Aunt Patience's fifty-third year'), but no frequent or sharply disruptive time jumps.",
+      "prompt_driven": true,
+      "prompt_basis": "faces a new challenge when Aunt Patience marries the gaunt Reverend Berosus Huggins. Explore how Reverend Huggins, despite his preternaturally long frame and solemn demeanor, devises an unconventional and highly ingenious method to finally subdue the notoriously recalcitrant Phœbe",
+      "prompt_reasoning": "The prompt supplies a clear event sequence: Phœbe's established reputation, Aunt Patience's marriage, and Reverend Huggins's eventual ingenious solution. That naturally encourages a largely chronological narrative, though the exact degree of discontinuity is still up to the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

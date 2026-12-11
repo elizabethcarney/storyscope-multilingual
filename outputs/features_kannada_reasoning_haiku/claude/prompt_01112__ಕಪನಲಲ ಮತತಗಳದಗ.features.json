@@ -1,0 +1,67 @@
+{
+  "story_title": "ಕೆಂಪಿನಲ್ಲಿ, ಮುತ್ತುಗಳೊಂದಿಗೆ",
+  "prompt_id": 1112,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The Kannada story is saturated with explicit external references: Washington State geography (Kennewick, Richland, Pasco, Tri-Cities), Bess Island Road, Sterling Place, Seattle, Athmor Circle (a playful nod to Arkham-style or occult-lore naming), Nordic runes, Dragons, the Victorian house, 'Hoarfrost Queen' (Snow Queen, Andersen), Hollywood-style comparisons ('cinema actor'), Dracula-like vampire motifs, werewolf and zombie genre conventions, and 'Necro Stake' lore. These references shape the passage's genre identity and framing, but they are mostly genre-convention allusions rather than an overwhelmingly dense allusive texture, so the level sits at frequent and shaping rather than the very dense maximum."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue appears regularly and carries key scenes, such as the phone call, the exchanges between Warren and Kyle in Parts Two and Five, the confrontation with Thorn, and the closing conversation. However, long stretches of action, atmosphere, and interiority are narrated without quotation, including the parking-lot fight, the cemetery approach, and the house infiltration. Dialogue is neither dominant nor rare, so the balanced option fits best."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct sites, including Warren's office overlooking Kennewick, Bess Island Road, Sterling Place apartments and its parking lot, the old Kennewick cemetery, and Thorn House on the Richland riverbank. Nearly all of them sit within the single Tri-Cities region of eastern Washington. Seattle is mentioned only as the distant headquarters of the Athmor Circle and is never visited, so the story does not become multi-regional. That rules out 2 (too few distinct sites for the range covered) and 4 (no meaningful presence outside the region)."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person, close on Warren Smith, and never turns to the reader with 'you' or an explicit audience address. Characters use second-person pronouns only with each other (Warren and Kyle, Marla and Warren), which is interpersonal dialogue, not address to the audience. The italicized closing lines and the 'Tri-Cities' coda are narrative reflections, not direct appeals to a reader. The value list includes 'yes' alongside 'no direct address' and the format rules call for yes/no, so I chose the option that matches the list and the text's meaning."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven mainly by one line: Warren confronting the necromancer and protecting Kyle. Secondary threads exist (Kyle's article and publication hopes, Marla's debt and the Athmor Circle's background, Olsen's rescue, Clara Murphy's role), but they mostly feed the central plot rather than forming several substantial, independently developed arcs. That fits one or two minor subplots better than multiple interwoven arcs or an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative frames Warren as a protector whose violence and restraint are justified. He saves Kyle, stops the necromancer's ritual, and ends with a restored, peaceful city, and the closing passages celebrate his 'hunter and protector' identity. His use of lethal force and self-appointed judgment are presented sympathetically rather than as a critical flaw, so the stance is heroic rather than ambivalent or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely linear. Events move forward in clear sequence, with time markers such as 'the next morning', 'a week later', and 'that evening' guiding the reader. The only departures are brief embedded recollections: Warren recalling Kyle's 'you're my mom' remark, Marla's ten-year-old dragon case, and Kyle's relocation three months earlier. These are short and do not disrupt the forward flow, so the score sits at the low end of the scale rather than at 1, since a few recollections do interrupt the sequence briefly."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotional states directly, using words such as ಭಯ (fear), ಕುತೂಹಲ (curiosity), ಆಶ್ಚರ್ಯ (surprise), ಕೋಪ (anger), ಪಶ್ಚಾತ್ತಾಪ (remorse), ಸಂತೃಪ್ತ (contentment), and ಅಸಮಾಧಾನ (displeasure), often attributed to Warren and Kyle. Embodied sensations (trembling hands, a tightening chest, a warming heart) and behavioral cues (sighs, hesitation, a hand on the shoulder) are also present, but they usually accompany or reinforce a named emotion rather than replacing it. Ambiguity and suppression appear only occasionally, such as Thorn's unclear expression, so they are not the dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -36,6 +36,7 @@ logger = logging.getLogger(__name__)
 TRANSLATIONS_FILE = Path(__file__).parent / "prompt_translations.json"
 SYSTEM_PROMPT_KEY = "system_prompt_story_generation"
 CLAUDE_MODEL = "claude-sonnet-4-6"
+DEEPSEEK_MODEL = "deepseek-ai/DeepSeek-V3.2"  # must match the model served by scripts/modal_deepseek.py
 
 
 def load_system_prompt(language: str, translations_file: Path = TRANSLATIONS_FILE) -> str:
@@ -75,21 +76,43 @@ def main():
     parser.add_argument("--model", default=None, help="Override model name")
     parser.add_argument("--claude-sonnet-4-6", action="store_true",
                         help=f"Generate with {CLAUDE_MODEL} through the Anthropic API (needs ANTHROPIC_API_KEY)")
+    parser.add_argument("--deepseek", action="store_true",
+                        help=f"Generate with {DEEPSEEK_MODEL} served on Modal (needs DEEPSEEK_BASE_URL and DEEPSEEK_API_KEY in .env)")
+    parser.add_argument("--openrouter-model", default=None,
+                        help="Generate with this OpenRouter model id, e.g. nvidia/nemotron-3-ultra-550b-a55b:free")
     parser.add_argument("--parallel", type=int, default=1, help="Number of parallel workers")
     parser.add_argument("--resume", action="store_true", help="Skip already-generated stories")
     parser.add_argument("--max-stories", type=int, default=None, help="Limit number of stories")
     parser.add_argument("--start-from", type=int, default=1, help="Start from prompt ID")
     args = parser.parse_args()
 
-    if args.claude_sonnet_4_6:
+    if args.claude_sonnet_4_6 and args.deepseek:
+        parser.error("--claude-sonnet-4-6 and --deepseek are mutually exclusive")
+    for flag, tag, provider_name, model_name in (
+        (args.claude_sonnet_4_6, "claude", "anthropic", CLAUDE_MODEL),
+        (args.deepseek, "deepseek", "deepseek", DEEPSEEK_MODEL),
+    ):
+        if not flag:
+            continue
         if args.provider or args.model:
-            parser.error("--claude-sonnet-4-6 cannot be combined with --provider or --model")
-        args.provider, args.model = "anthropic", CLAUDE_MODEL
-        # Story folders are named the same for every model, so keep Claude's apart
+            parser.error(f"--{'claude-sonnet-4-6' if tag == 'claude' else tag} cannot be combined with --provider or --model")
+        args.provider, args.model = provider_name, model_name
+        # Story folders are named the same for every model, so keep each model's apart
         out = Path(args.output_dir)
-        if "claude" not in out.resolve().name.lower():
-            args.output_dir = str(out.resolve().with_name(f"{out.resolve().name}_claude"))
-        logger.info(f"Claude stories will be saved to: {args.output_dir}")
+        if tag not in out.resolve().name.lower():
+            args.output_dir = str(out.resolve().with_name(f"{out.resolve().name}_{tag}"))
+        logger.info(f"{tag} stories will be saved to: {args.output_dir}")
+
+    if args.openrouter_model:
+        if args.provider or args.model or args.claude_sonnet_4_6 or args.deepseek:
+            parser.error("--openrouter-model cannot be combined with other model options")
+        args.provider, args.model = "openrouter", args.openrouter_model
+        # e.g. nvidia/nemotron-3-ultra-550b-a55b:free -> <output-dir>_nemotron-3-ultra-550b-a55b
+        tag = args.openrouter_model.split("/")[-1].split(":")[0]
+        out = Path(args.output_dir)
+        if tag not in out.resolve().name:
+            args.output_dir = str(out.resolve().with_name(f"{out.resolve().name}_{tag}"))
+        logger.info(f"{tag} stories will be saved to: {args.output_dir}")
 
     system_prompt = load_system_prompt(args.language, args.translations)
     prompts_path = args.prompts.format(language=args.language)

@@ -1,0 +1,67 @@
+{
+  "story_title": "The Empress's Ring",
+  "prompt_id": 1075,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story is almost entirely reflective first-person narration. Direct quoted speech is virtually absent. The only quoted words are a few single-word or short phrases in a hypothetical outsider's imagined remarks ('comfortable,' 'a little old-fashioned,' 'she has managed very well'). Other speech, such as the mother's reprimand and the brother's teasing, is reported indirectly. This fits 'almost no dialogue, mostly narration' better than 'dialogue is rare but present,' since the handful of quoted fragments are hypothetical and do not constitute actual scenes of dialogue."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct physical sites: the narrator's crooked house and its yard with the sand pile, the Deacons' garden with Mimi's playhouse, the laurel-shaded corner where the narrator's own playhouse stood, the Lambeths' square brick house, and an antique dealer's shop window. Woolworth's and the school fête are also mentioned. These are more than four locales, but they all sit within one town or neighborhood and its immediate surroundings. Nothing crosses into other regions or countries, and no other worlds are involved, so 'many within one region' fits better than a small set of locales or a multi-regional or multiworld setting."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks in first person, in reflective and confessional mode, but never turns to a reader or audience as such. Phrases like \"Let me say that first\" and \"I must confess\" are self-directed asides. Generalized constructions such as \"one does not confess\" and \"one might say\" address no one in particular. The only explicit address is to the seven-year-old self (\"If I could speak now to that child\"), which is a character addressed within the story, not the reader. The story therefore has no direct address to the reader. The schema lists three values for this feature while the format rules say binary features take \"yes\" or \"no\"; I used the in-list value that matches the semantics."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has only a handful of explicit external references: Woolworth's (a brand), the 'Arabia' a child's imagination assigns to the sand pile, and mugs 'advertising tea or soap.' Each appears briefly and none shapes the passage's texture. The prose relies on its own invented imagery (the ring, the silver tumblers, the playhouse) rather than on myth, history, or literary echoes, so the allusive density is low rather than several or frequent."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story moves across time often: it opens in the present ('Even now'), jumps back to the childhood loss of the ring, then to the playhouse, the Lambeths' tumblers, adult marriage and widowhood, a present-day shop window, and an imagined address to the child. These shifts are frequent, but they are signposted ('Then there were...', 'Sometimes I thought...', 'Last winter...') and driven by associative memory. The narrator's present frame stays clear, so the jumps are moderate rather than sharply disruptive, which places the score at the middle of the scale."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is a reflective, episodic memoir organized around one central thread: the lost ring and the longing it reveals. Two secondary strands run alongside it with some independence: Arthur's marriage, which has its own warmth, domestic life, and loss, and the Mimi and Lambeth episodes, which are brief but distinct. These are thematically tied to the main line rather than forming a full ensemble of interwoven arcs, so one or two minor subplots fits better than either no subplots or multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator openly admits to envy, snobbery, and a corrosive desire for perfection, which the text repeatedly calls ridiculous or ungrateful. The narrative does not condemn her, however. It treats her with sympathy and self-awareness, presenting her hunger as both a source of suffering and 'a kind of light.' Because the stance is neither a clear verdict of a fatal flaw, nor heroic affirmation, nor subversive antiheroism, a morally mixed evaluation best matches the text."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are most often rendered through bodily sensation and figurative language rather than labels or action alone. Examples include the 'sensation as if the world had opened a trapdoor beneath me,' the ache that 'rise[s] like an illness,' the 'metallic chill' of the silver rim, desperation that 'clawed through sand till my cuticles bled,' and desire that persists 'like a weed through brick.' Explicit labels appear occasionally ('astonishment,' 'envy,' 'longing'), and behavior is described, but the dominant mode is embodied and metaphorical."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ಮಗಳುಗಳು",
+  "prompt_id": 1077,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is anchored in the family's house (kitchen, upstairs bedroom, back door, hallway) but meaningfully moves to a second locale: Mrs. Worley's house across the street, where the money is returned. Pierce's mention of London is a remote reference, not an inhabited locale. The home dominates, so the story is not a strict single location, but it stays within two or three locales, not many regions."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story alternates between long stretches of direct speech in the kitchen scenes and substantial narrative passages. The opening descriptions of rain, the clock, and the envelope, the backstory about Charlotte's collecting habit, Delle's interior reflections, and the closing summary all carry heavy narration. Dialogue is frequent and dramatically central, but it is not dominant enough to justify 4 or 5, and the narration is too extensive for 2."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays in close third person on Del and never turns to the reader. Characters speak only to one another: Jean's courtroom and 'democracy' jokes are aimed at Del and Charlotte, and Nicholas's museum captions are spoken within the scene. No one addresses an audience as such, so the 'no direct address' value fits better than 'yes' or 'direct address present'."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several external references: the gin, lime and gimlet cocktails, the 'fallen messengers' (a biblical or Miltonic echo) applied to the visitors, the 'Sanskrit' and 'museum' framing, 'democracy' and 'civilization' as jokes, and the 'curator' and 'exhibit' captions. These recur through the dialogue but do not dominate the texture, which relies mainly on domestic realism and the metaphor of objects and grief. That places it at 'several allusions, not dominant' rather than a densely allusive or allusion-shaped passage."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main action runs in near-continuous chronological order across one rainy afternoon into evening. Backstory appears in embedded passages (the divorce, the mother's clock, Charlotte's past collecting, Pierce and Nicholas's histories), but these are signposted and smoothly woven in rather than sharply cutting across the timeline. Disruption is occasional and mild, so 2 fits better than 1 or 3."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Beyond the main thread of Charlotte's theft and restitution, several secondary arcs run alongside it: Delphine's post-divorce upheaval and fraying composure, Pierce and Nicholas's job insecurity and possible relocation, Jean's eccentric but caring role in the household, and the grandfather's clock as a family-memory thread. These arcs are developed and woven into the central action, so the story is not limited to one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Delphine is written sympathetically: she is burdened, trying to be fair, and ends with a modest, earned hope. The narrative also shows her flaws, including her harsh impulses toward Charlotte, her self-doubt, and her wish to hide the situation. She is neither a clear heroine who triumphs nor a figure condemned, so the stance is morally mixed rather than affirmative or critical."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily sensation and figurative language rather than labels or bare action. Delel's strain is rendered as 'her nervous system pulling like a small rope', a weight 'falling into her chest', and a cold like 'milk spread on her face'. The rain is a 'pressure' that 'says not yet, not yet'. Explicit labels such as 'anger', 'weakness', 'fear' and 'sorrow' appear only occasionally, and behavioral cues like tears, hand-holding and tightened grips are present but secondary to the sensory and metaphorical rendering."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

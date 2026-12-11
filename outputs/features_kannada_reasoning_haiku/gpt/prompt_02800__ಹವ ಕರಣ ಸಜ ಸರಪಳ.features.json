@@ -1,0 +1,67 @@
+{
+  "story_title": "ಹೂವು, ಕರುಣೆ, ಸೂಜಿ, ಸರಪಳಿ",
+  "prompt_id": 2800,
+  "author": "gpt",
+  "features": {
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Shiran's mission to eliminate the flower's lineages, told through a sequence of encounters (Leonora, Tam, Mirén). Gareth's role as recorder and the late revelation that Mirén is the root-branch form secondary threads, but none of them is a full independent arc. They are mostly episodic and do not interweave into an ensemble structure, so 'multiple_interwoven_subplots_or_ensemble_arcs' is too strong and 'no_significant_subplots' understates Gareth's and Mirén's contributions."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Shiran kills several people, including a child, and the narrative does not excuse this, but it also does not condemn her outright. It presents her as a burdened figure who keeps the killings as a duty and records the mercies she grants. Her shift toward mercy is partial: she still cannot undo her killings and still expects the mission to continue, and the ending is a 'mild correction' rather than redemption. Heroic affirmation, a tragic flaw leading to downfall, and a deliberately subversive antihero reading all fit less well than this sustained moral tension."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never turns to a reader or audience as such. The second-person forms (\"ನೀನು\", \"ನಿನ್ನ\") appear only in dialogue between characters, such as Shiran and Miren or Shiran and Tamu, and are not aimed at the reader. Lines like \"ದಯೆ ... ನಿರ್ಮೂಲನ ಪಟ್ಟಿಯಲ್ಲಿ ಹಾಕಲು ಅಸಾಧ್ಯವಾದ ಏಕೈಕ ಹೆಸರು\" are character speech or free indirect narration, not an overt appeal to the reader. The alternative, \"yes\", would require the narrator or a character to address the reader or audience directly, and the text does not do this."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is mostly self-contained science fiction with invented worlds, names, and terms (Arigan, Eresin, Well-Ash, Block-wheel). Its clearest external reference is the Greek letter Ω/Omega, which is central to the plot as the fixed end-point and echoes the Alpha-and-Omega apocalyptic tradition. A few other touches, such as the 'dead god's librarians' and the garden-as-paradise motif, are faint and not explicit. Since the allusions are few and minor rather than shaping the texture, the value is 2 rather than 3 or higher."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears in several scenes (Gareth, Liora, Tamu, Mirene), but the story is dominated by reflective, descriptive, and expository narration. Long passages on the Ω ending, the flower's nature, the train worlds, and Shiran's inner state carry most of the text, so dialogue is present but clearly not a balanced share. It falls short of the balanced option, which would need closer to half the text."
+    },
+    "SET_LOC_011": {
+      "value": "5_multiworld_or_multiverse",
+      "reasoning": "The story moves through several distinct worlds (lokas), not just regions of one world: the Blackwheel station hub, the train that crosses many worlds, Erasin (a world of floating cities on a salt-sea), Vel-Ash (a world where shadows walk independently), and Antarvina (a perpetual-dusk 'midnight garden' world). The narrative explicitly frames these as parallel branches of the multiverse, with timelines and worlds accessed by rail. This is a multiworld structure, which outweighs the option of a multi-regional setting on a single planet."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The main mission sequence (station, train, Leorah, Tamm, Mirén, return) moves forward fairly steadily, which keeps the score from reaching 5. However, the narrative repeatedly breaks chronology: it recounts alternate 'branch' pasts (the garden where she failed, the time she burned a world), inserts an abrupt memory of the garden festival with a lover, and reveals mid-story that Mirén is her own mother from a parallel line. Its frequent and sometimes unmarked shifts between branching pasts, memory, and present make the disruption substantial but not constant or wholly fragmented."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and figurative language rather than labels or action alone. Shirান's grief is shown as a pain that 'rose again in her chest' and a 'trembling' hand, and her inner state as a 'silent room' that keeps widening. Lioraa's fear is shown through her eyes, and Miren's tears through 'eyes welling up.' The story does use some explicit labels (e.g., 'fear was present, but no begging') and behavioral cues (closing her eyes, lowering the staff), but these are secondary. The dominant mode is embodied and metaphorical rendering of feeling."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

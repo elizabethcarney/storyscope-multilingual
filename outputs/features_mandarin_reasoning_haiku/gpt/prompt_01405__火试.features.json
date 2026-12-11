@@ -1,0 +1,67 @@
+{
+  "story_title": "《火试》",
+  "prompt_id": 1405,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial throughout. The family argument, the exchanges on the porch, the animals' exchanges within Uncle Remus's tale, and the closing reconciliation all rely on quoted speech. Long stretches of descriptive narration also carry the story: the sensory opening, the framing of the tale's staging of the fire test, and the reflective close about the fireflies and the porch. Neither mode clearly dominates, and the embedded tale is narrated in a storyteller's voice with quoted lines interleaved, so the balance sits in the middle rather than at either extreme."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The frame narrative stays mostly on one farmstead: the courtyard, the porch and its steps, the kitchen where Auntie Tampi works, and the path where Uncle Remus appears. The embedded Br'er Rabbit tale then moves to a separate locale, a dry forest clearing with a ring of fire. That gives two meaningful locales, a domestic yard and a forest, rather than a single location or several regions. Kitchen and path are brief, so they do not count as additional distinct locales."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage is built on the Br'er Rabbit tradition. The narrator is named Uncle Remus (雷穆斯), and the embedded tale uses Br'er Rabbit, Br'er Fox, and Br'er Bear, with a fire-test motif and a call-and-response-style folk song. The story also alludes to the wider oral-tale tradition through the debate over which version of an old tale is authentic. These references shape the whole passage rather than appearing as occasional touches, but the text does not reach the very dense level of a passage that relies on external references throughout, so 4 fits better than 5."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main structure is a frame narrative with an embedded tale of Brer Rabbit's fire trial. The chief secondary arc is the quarrel between Aunt Tempi and Jack's father over the song and the story, which is resolved by the end of the frame. A small thread about the boy's anxiety also runs through it. These are one or two substantive but secondary arcs, not an ensemble of multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Brer Rabbit is the clear protagonist of the embedded tale. The narrative presents him as the clever, perceptive figure who exposes Brer Fox's bluster, reframes the trial around understanding rather than bravado, and opens a safe path for others. The closing moral, voiced through Uncle Remus, affirms his wisdom. The stance is admiring and approving rather than critical, tragic, ambivalent, or subversive."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The third-person narration never addresses the reader with second-person 'you' or a reader-directed aside. The 'you' forms belong to characters speaking within the story world. Uncle Remus says '今儿我给你们讲个新的' and questions the boy directly, but these address his diegetic porch audience, not the reader as such. The closing line ('叫每个人都照见自己该照见的那一处') is a general image, not an address to the reader. Because the only address is internal to the fiction, the answer is 'no', though the storyteller's direct speech to his listeners makes this a close call."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological within its present-evening frame. The main temporal disruptions are one clear analepsis (last night's argument over the fire-test song, recounted as '昨晚'), a nested folk tale told in past tense in linear order, and brief forward-leaps such as '后来' and '过了一会儿'. These jumps are infrequent and gentle rather than sharp or disorienting, so a low-moderate score fits better than 1 (fully linear) or 3 and above (frequent, abrupt disruption)."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through bodily sensation and metaphor rather than labels or bare action. Examples include the anger as 'red charcoal under ash' (灰烬底下埋着的红炭), the unease as sand in porridge that 'catches the throat' (硌喉咙), the flushed-and-pale face (脸上一阵红一阵白), the hardness easing in the eyes (眼里的硬劲松了些), and the twitching of the mouth corners (嘴角抖了抖). Explicit labels such as 不安, 不服气, and 不高兴 appear only occasionally, and purely behavioral cues like tapping the pipe or slamming the lid are frequent but secondary to the sensory and figurative rendering. Emotions are not consistently ambiguous or suppressed, since they are generally legible to the reader."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "疗养院",
+  "prompt_id": 2337,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person or first-person diary-like without directly addressing the reader or audience with 'you' in an explicit apostrophic way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story set in a sanatorium with specific characters and situations, but it does not require or suggest direct reader address. Whether the narration breaks the fourth wall is a stylistic choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is mainly centered on Cloud Ridge Sanatorium, but it also meaningfully inhabits a small set of additional locales: the train/arrival route, the nearby village, and occasional references to London, Edinburgh, Glasgow, South Africa, and other places. However, these external places are mostly referenced rather than fully inhabited in-scene, so the story stays within the two-to-four meaningful locales range rather than becoming multi-regional in a sustained way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly centers the story in one remote sanatorium in northern Scotland and also explicitly mentions medical routine and the surrounding landscape. It implies a primary locale with perhaps some nearby exterior movement, but not a specific multi-location structure. The assigned small spread of locales is mostly an implementation choice, not directly dictated."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story has substantial narrated exposition and description, but direct quoted dialogue appears regularly throughout many scenes. The balance is fairly even rather than dialogue-dominant or mostly narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how much dialogue versus narration the story should use. It asks for a story that includes conflicts and relationships, which makes dialogue likely, but the exact balance is not directly required."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes a few explicit cultural references and works, such as X光, the Scottish Highlands, Bach's 'Goldberg Variations', Beethoven's Op. 109, and 'Loch Lomond', but these references are sparse and support the atmosphere rather than forming a dense allusive texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not request specific literary or historical allusions. The setting and characters can be rendered without explicit references to Bach, Beethoven, or other external cultural artifacts, so the density of allusion is not prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly proceeds in chronological order, but it repeatedly jumps ahead by weeks and months through dated section headings, brief retrospections, and an epilogue spanning years. These shifts are noticeable and frequent enough to disrupt linear flow, though they are not chaotic or constantly disorienting.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt only asks for a short story about this sanatorium and its emotional dynamics; it does not require dated sections, flashbacks, or jumps through time. Chronological discontinuity is therefore a storytelling choice, not a direct consequence of the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The main plot is interwoven with several secondary arcs: the McLeod–Campbell antagonism and partial reconciliation, the developing relationship between Templeton and Bishop, Ashenden’s own reflective writing arc, and the hospital/community life across multiple patients and staff.",
+      "prompt_driven": true,
+      "prompt_basis": "患者们——包括观察者阿申登、愤世嫉俗的麦克劳德先生，以及意志坚定的坦普尔顿少校——在与肺结核搏斗中度过余生。叙事应探讨这种与世隔绝的环境和死亡逼近的阴影，如何加剧诸如麦克劳德先生与坎贝尔先生之间的琐碎争执，以及像坦普尔顿少校与毕晓普小姐之间意想不到的爱情这样深刻的联结",
+      "prompt_reasoning": "This one is strongly driven by the prompt. The prompt explicitly requires multiple relationship threads: the trivial quarrels between McLeod and Campbell, the unexpected love between Templeton and Bishop, and the overall community life in the sanatorium. Those instructions naturally call for multiple interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Ashenden is ultimately portrayed sympathetically and thoughtfully, but the narrative is not simply heroic; it emphasizes his distance, passivity, and partial evasions, while treating him as a morally mixed observer who grows through witnessing others rather than through conventional heroism.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names Ashenden as an observer and makes him part of the sanatorium community, but it does not specify a moral stance toward him. Whether the narrative treats him as heroic, flawed, or ambivalent is left to the writer."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ feelings are often named directly in the narration and dialogue (e.g., fear, anger, joy, sadness, anxiety, gratitude), rather than only implied through gesture or metaphor. Although the story also uses actions and metaphors, explicit labeling is the dominant mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for emotional relationships and conflicts in a sanatorium setting, but it does not require that emotions be stated explicitly rather than implied through action or metaphor. The dominant emotional mode is therefore not directly supplied by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

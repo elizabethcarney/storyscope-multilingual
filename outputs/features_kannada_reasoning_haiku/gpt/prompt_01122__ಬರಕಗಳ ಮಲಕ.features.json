@@ -1,0 +1,67 @@
+{
+  "story_title": "ಬಿರುಕುಗಳ ಮೂಲಕ",
+  "prompt_id": 1122,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue runs throughout the story in short exchanges, especially in the kitchen, the back room, and the final confrontation. However, long stretches of descriptive and interior narration, such as the opening reflections, the description of the house, and the summaries of the past relationship, take up a large share of the text. Neither dialogue nor narration clearly dominates, so a balanced mix fits better than the frequent-dialogue or dialogue-dominant options."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story contains only a few light references to external culture or history: the named cities (Newcastle, York, Edinburgh), the 'Victorian houses' of the street, and British institutions such as A&E and the GP. None of these functions as an allusion to a specific text, myth, or artifact, and none shapes the passage. The texture is almost entirely self-contained, with the Gothic atmosphere carried by its own imagery rather than by external reference, so this sits at the low end of the scale, one or two minor allusions."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's present action centers on one house in Newcastle, with brief movement through a train, the Newcastle station and streets, and a hospital afterward. The Edinburgh reading event and the pubs of the early relationship appear only as remembered past. Across the present-tense story this amounts to roughly two to four meaningful locales, not a single location and not a multi-regional journey."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is built around a single thread: Emma's return to Prentice and the escalating events in the house. The secondary elements (Lisa's phone advice, Emma's gallery job, the doctor's visit, the landlady) serve as backdrop and do not develop as independent arcs with their own movement, so they are not substantive subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Emma is presented with sympathy but also with clear self-awareness and culpability. She returns against her better judgment, is drawn back into his orbit, and at times is cruel or complicit, yet she also acts decisively to protect them both and ends in unresolved moral uncertainty. The narrative neither condemns her as a flawed heroine nor affirms her as heroic, which fits a morally mixed stance."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is a close first-person account by Emma, addressed to no one outside the story. Its only second-person forms are dialogue with Prentice (ನೀನು) and a few generic 'you' constructions in descriptive passages, such as the opening's 'ನಿಮ್ಮಗಾಗಿ ಕಾಯುತ್ತಿದ್ದಾರೆ'. None of these addresses the reader or audience as such. The response uses the feature's listed 'no direct address' value rather than a bare 'no', since the format rule for binary features conflicts with the value list."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and figurative language rather than labels or plain action. Examples include the narrator's 'heart climbing into her throat,' a 'pressure knotting in her stomach,' a 'dry mouth,' and the 'coldness' that 'strikes like frost.' Prentice's distress appears as trembling hands, tea sloshing against the saucer, and a face where 'only the eyes remain.' Metaphors such as the sky 'like grey paper' and the walls 'breathing' carry much of the affect. Explicit labels such as 'fear' or 'shame' appear only occasionally, and the story is not consistently ambiguous or suppressed."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological within its main timeline: the train journey, arrival, the night at Prentice's house, and the morning all unfold in sequence. Disruptions are mild and infrequent: retrospective framing ('looking back, the early months felt like rain'), brief analepses to the Edinburgh meeting and earlier messages, and one flash-forward to the engineer's report and hospital visit three days later. These shifts are signposted and do not fracture the narrative's forward flow, so the scale sits at the low-moderate end rather than the sharply disruptive end."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

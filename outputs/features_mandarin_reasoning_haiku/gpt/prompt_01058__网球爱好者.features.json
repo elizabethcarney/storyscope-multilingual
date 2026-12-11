@@ -1,0 +1,67 @@
+{
+  "story_title": "网球爱好者",
+  "prompt_id": 1058,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has very few explicit allusions to external texts, myths, history, brands, or cultural artifacts. The clearest cultural reference is the offhand comparison of a post-match critique to a 'disaster film' (灾难片), with a lighter echo in the line about Russians turning technical problems into 'declarations of war'. The rest of the texture is tennis terminology and idiomatic figurative language (e.g., 'a needle', 'a borrowed coat'), which is domain vocabulary rather than allusion. This fits 'one or two minor allusions' better than 'several allusions' or a dense allusive texture."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The present-day action is concentrated in one hotel room, but the story also meaningfully uses the sports centre where the quarter-final is played (the match, the rain-roofed stands, the press conference) and, in flashback, a youth tournament stand and a training hall with a vending machine. These are a few distinct locales, not one. They are not spread across multiple regions or countries, so the story does not reach the 'many within one region' level."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is written in close third person, and no narrator or character addresses the reader or an audience as such. The dialogue is between Lin Che and Cheng Yan, and the second-person 你 is always directed at a character within the scene. The closing aphorisms (有些喜爱，本来就是这样的。) are generalizing statements, not direct address to a reader. This matches the 'no direct address' option, which I've recorded as 'no' under the binary format rule."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Most of the scenes are carried by rapid exchanges between Lin Che and Cheng Yan, with short lines and tags throughout. However, the text also has substantial narrative passages: the opening match description, the backstory of their two-year acquaintance, the account of Alexei's coaching, and the interior reflections and closing lyrical paragraphs. Dialogue is therefore frequent but not dominant, which rules out 3 (balanced) and 5 (dialogue dominates with minimal exposition)."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story centers on one main thread: the evening conversation between Lin Che and Cheng Yan after her quarterfinal win. Secondary threads, namely Aleksei's coaching tension, the qualifier-loss memory, and media pressure over the 'new star' label, are brief and serve the central relationship rather than running as independent arcs. They are not an ensemble of interwoven arcs, so 'multiple_interwoven_subplots_or_ensemble_arcs' does not fit, and the story has more than none, so 'no_significant_subplots' does not fit either."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative frames Lin Che sympathetically throughout. It shows her discipline, her self-assertion ('the path of detours is my own path'), and her growth from needing external validation to owning her vulnerability. Her flaws, such as her emotional sensitivity and her over-reliance on others' judgment, are presented as part of growth rather than as a tragic downfall. The closing affirms her endurance and agency, which points to an affirmative rather than critical, tragic, ambivalent, or subversive stance."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told mostly in a linear present, following Lin Ce from the match win through the hotel-room conversation to the closing night. It does contain several embedded flashbacks: how she met Cheng Yan two years ago, Alexei's training methods, the qualifier-loss breakdown, and the late-night voice messages. These are brief and signaled with transitional phrasing ('她认识程砚是在两年前', '他认识的那个林澈，曾经…'), so they do not sharply disrupt chronological flow. A 2 fits better than a 1 because of the repeated analepses, and better than a 3 or higher because no jump is abrupt or disorienting."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensation and figurative language rather than labels or bare action. Examples include the backpack strap numbing her shoulder, a dry throat, her fingers tightening at a turning point, legs going weak after the match, and her heart pounding like a drum. Extended metaphors, such as her as unshaped metal, a borrowed coat, and a verbal jab like a needle, carry the feeling. Explicit labels do appear ('有些意外', '有一点倦意'), and behavioral cues such as turning away or raising an eyebrow are frequent, but these are secondary to the somatic and metaphorical rendering, so behavioral_cues_and_action_only and explicit_emotion_labels fit less well."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

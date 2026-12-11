@@ -1,0 +1,67 @@
+{
+  "story_title": "Isabelle",
+  "prompt_id": 2731,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story contains only about two quoted lines of direct speech: Uncle Leo's \"That girl's a burden,\" and Split Lip's \"So people can see there's somewhere lit up.\" Nearly all of the text is first-person retrospective narration, reflection, and description. Dialogue is not rare enough to be absent, but it is far too sparse to count as balanced or frequent. Speech is reported indirectly, as in the trial testimony and the caseworker's look, which keeps the narration dominant."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has only a few explicit allusions to external texts, history, or cultural artifacts: paperback westerns, the radio programs and pamphlets tied to Leo's ideology, and the 'heritage and replacement' rhetoric, which echoes a real political discourse. None of these is dominant or shapes the passage's structure. The prose relies on its own invented details (Split Lip, the marbles on the porch, the red jacket) rather than external references, so 'one or two minor allusions' fits better than 'several allusions but not dominant'."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator repeatedly addresses the reader as 'you' and speaks to them as an audience: 'I don't know how else to begin except to say that', 'You breathed it in as a child', 'I will not tell you it has been easy', 'What I will tell you is this', and 'I want to say that plainly.' The story is framed as a spoken account to a listener, so the answer is clearly yes. The alternative 'no direct address' does not fit, and I chose the plain 'yes' because the feature is binary."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "Several substantive secondary arcs run alongside the Split Lip and Renata story: Uncle Leo's radicalization and eventual estrangement, the killing of Marcus Teel and its trial, and Norris Crane's suicide. Each carries real narrative weight and connects to the narrator's moral development, so they are more than minor subplots, and the story does not reduce to a single line."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is neither heroized nor condemned. He admits his complicity through silence ('I didn't say anything either. I have thought about that for thirty years') and his abandonment of Leo, and he states that he 'cannot fix any of that.' His later acts of care for Renata are sincere and redemptive, but the narrative frames them as partial atonement under a 'permanent debt,' not as a triumphant resolution. The evaluation therefore holds both his failures and his growth."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story centers on Callahan Street and its houses, yards, and porches, which is the primary locale. It also meaningfully inhabits a second place: the narrator's quiet apartment far from the street, which stands for his self-imposed distance. Other places, such as the rendering plant, the hardware store, Riverside, and Leo's travels in Pennsylvania and Ohio, appear only briefly. Because the narrator's apartment is a distinct, thematically significant setting, the count is more than one but stays within two to four, not many or multi-regional."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving from childhood on Callahan Street through adolescence, Norris Crane's death, Leo's departure, Split Lip's death, and the present-day caregiving. The jumps are signposted ('eight years ago now,' 'I have not spoken to him in sixteen years,' 'I asked him about it once, years later'), and the frame of retrospective narration at the opening and closing is clear. Analepsis and prolepsis occur but are brief and rarely disorient the reader, so the disruption is mild rather than sharp or frequent enough to fragment the timeline. This rules out 1, since there are real anticipatory and retrospective jumps, and 3 or higher, since none of them sharply breaks straightforward chronological flow."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly carried through bodily sensation and figurative language: the neighborhood's 'smell of things giving up,' Split Lip's 'hands that looked borrowed,' the gutters 'hanging like broken arms,' the 'righteous certainty on him like a second skin,' and the 'thirst' of a need the narrator doesn't recognize. Behavioral cues (carrying Renata, sitting on the steps, leaving the porch light on, signing the papers) are also prominent, but the narrator usually interprets them through a sensory or metaphorical lens rather than leaving them as action alone. Explicit labels ('I loved my uncle Leo') are rare and do not dominate, and the text is not consistently ambiguous or suppressed, since the narrator's feelings are often pictured vividly."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

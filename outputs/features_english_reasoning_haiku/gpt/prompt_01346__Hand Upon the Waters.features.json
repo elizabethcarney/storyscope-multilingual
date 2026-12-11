@@ -1,0 +1,67 @@
+{
+  "story_title": "Hand Upon the Waters",
+  "prompt_id": 1346,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story contains no direct quoted speech at all. Joe is deaf-and-mute, and the characters communicate through gesture, lip-shapes, and touch, which the narration describes in indirect form (e.g., \"His mouth shaped tired,\" \"Lonnie's mouth made a narrow line\"). Even the most charged exchanges, such as Lonnie's warning after the teamster incident and Tyler's threats, are rendered as narrated gesture and partial lip-reading rather than dialogue. Nearly the entire text is narration and description, so the dialogue proportion is effectively zero, which fits the lowest value, not the balanced or dialogue-heavy options."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story contains almost no explicit allusions to external texts, myths, history, brands, or cultural artifacts. Its figurative language draws on the natural world and the characters' bodily experience (fish, sycamore, river, tremor, the hook scar). The only cultural markers are generic and everyday, such as the church, a badge, a tavern, a deck of cards, and a Sunday shirt. None of these functions as an allusion that shapes the passage, so the texture is not allusive at all rather than merely lightly allusive."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person, close on Joe, and never addresses the reader as 'you' or as an audience. The few uses of 'you' are generic or free-indirect ('that was the sort of change you did not notice in a day', 'to have your living seen by one other soul'), not direct appeals to a reader. Lonnie's 'Think. Me. Together.' is a sign-language exchange inside the story, not an address to the audience."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story centers on one primary site, the hut above the river bend with its grave on the rise behind it. It also meaningfully inhabits a second locale, the town upstream, which is visited for work and supplies, shapes the teamster episode, and is the source of Tyler's threat. The road above the bend and the upper pasture appear only as edges of that world, so the total stays within two to four distinct locales rather than reaching a larger regional or multi-world scope."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensation and figurative language. Joe's panic 'thudded in his throat,' 'heat flooded Joe's face,' his 'skin tightened,' and 'grief first came to him as labor.' Lonnie's illness is rendered as a 'string connected them' and 'something in Joe tore free.' Explicit emotion labels such as 'panic,' 'fury,' and 'shame' appear only occasionally, and the story does not rely on ambiguity or suppression. Behavioral cues like gestures and actions are also frequent, but the body-based rendering of feeling is the dominant mode."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving from Lonnie's illness and death through the burial, Tyler's confrontation, and a winter coda. Disruptions are mild and infrequent: embedded flashbacks such as the teamster incident, the red scarf gift, and Lonnie's earlier pointing at the grave site are brief and clearly signposted. The opening habitual-summary sections (seasons, daily routines) are non-linear in a sense but do not scramble the sequence of events. This fits a low-to-moderate jump frequency rather than sustained disruption (4-5) or strict linearity (1)."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Joe's grief, the defense of the hut, and the land dispute with Tyler. Secondary threads, such as the church men, the boys who mock Joe, the woman who leaves biscuits, the grocer, and the teamster incident, add pressure and texture, but none develops into a substantial independent arc with its own escalation and resolution. They are minor, episodic strands rather than multiple interwoven arcs or an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently sympathizes with Joe. His loyalty to Lonnie, his endurance through loss, and his defense of the home and the shared language of his life are framed as admirable. His violence against Tyler, including the near-strangling, is presented as a grief-driven, territorial reaction to a real threat rather than as a tragic flaw the story critiques. The ending affirms his steadfastness and his persistence in keeping Lonnie's presence alive. The story does not undercut or condemn him, though the violence gives the portrayal some weight."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    }
+  }
+}

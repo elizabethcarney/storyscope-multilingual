@@ -1,0 +1,96 @@
+{
+  "story_title": "MESSENGER",
+  "prompt_id": 2454,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains a substantial amount of quoted speech, especially among Walt, Henry, and Vic, but it is still heavily supported by narration, description, and interior reflection. Dialogue is frequent and important, though it does not dominate to the extent of minimizing exposition.",
+      "prompt_driven": true,
+      "prompt_basis": "Sheriff Walt Longmire, after a fishing trip in the Bighorn Mountains with his Cheyenne friend Henry and undersheriff Vic Moretti, encounters a peculiar situation involving a trapped great horned owl inside a forest service Porta Potty. Explore the tension between the mundane reality of the situation and Henry's spiritual interpretation of the owl as a \"Messenger\" connected to Walt's unborn granddaughter's name, Lola. The story should follow their efforts to rescue the owl before a septic service truck arrives, highlighting the blend of wry humor, friendship, and unexpected spiritual encounters.",
+      "prompt_reasoning": "True. The prompt explicitly requires a story built around Walt, Henry, and Vic interacting while rescuing the owl, which naturally supports frequent dialogue. It also asks for \"wry humor, friendship, and unexpected spiritual encounters,\" all of which are likely to be carried through conversation rather than pure narration."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story contains multiple explicit external references and cultural allusions, especially to Cheyenne language and tradition, wildlife rehabilitation practices, regional geography, and broader symbolic associations of owls as messengers and transitions. These references repeatedly shape the passage's meaning, though they do not overwhelm it to the point of being densely intertextual throughout.",
+      "prompt_driven": true,
+      "prompt_basis": "Henry's spiritual interpretation of the owl as a \"Messenger\" connected to Walt's unborn granddaughter's name, Lola",
+      "prompt_reasoning": "True. The prompt directly supplies multiple sources of allusion: Henry is specifically a \"Cheyenne friend,\" the owl is framed as a \"Messenger,\" and the story is meant to explore spiritual interpretation connected to a name. Those elements invite cultural, spiritual, and regional references as part of the required setup."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration does not directly address the reader or audience; it remains in third person and only addresses characters within the story.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies the characters and situation but says nothing about direct address to the reader or audience. Whether the narration breaks the fourth wall is a stylistic choice not determined by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the Bighorn Mountains creek/clearing trailhead area, the main road, and the town of Durant is referenced as an off-site destination for the rehabilitator and family life. These are more than one locale but not a broad regional or international sweep.",
+      "prompt_driven": true,
+      "prompt_basis": "after a fishing trip in the Bighorn Mountains ... involving a trapped great horned owl inside a forest service Porta Potty ... before a septic service truck arrives",
+      "prompt_reasoning": "True. The prompt explicitly fixes several locales: the Bighorn Mountains, the forest service Porta Potty site, and the septic truck's arrival context. That naturally leads to a small number of meaningful physical settings rather than a broad geographic scope."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has one main arc about rescuing the owl and linking that event to Walt's family moment, plus a small secondary thread about Cady's imminent childbirth. There are not multiple fully interwoven subplot lines beyond these minor arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the tension between the mundane reality of the situation and Henry's spiritual interpretation of the owl as a \"Messenger\" connected to Walt's unborn granddaughter's name, Lola. The story should follow their efforts to rescue the owl before a septic service truck arrives",
+      "prompt_reasoning": "True. The prompt supplies a clear main plot arc—rescuing the owl—and also adds a secondary thread about the unborn granddaughter named Lola, which is enough to support one minor subplot alongside the main rescue."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Walt is portrayed sympathetically as practical, compassionate, and responsible, and the story ultimately affirms his decency and growth rather than criticizing him or presenting him as morally compromised.",
+      "prompt_driven": true,
+      "prompt_basis": "Sheriff Walt Longmire ... The story should follow their efforts to rescue the owl ... highlighting the blend of wry humor, friendship, and unexpected spiritual encounters.",
+      "prompt_reasoning": "True. The prompt centers Walt as the protagonist in a compassionate, comic rescue scenario and explicitly emphasizes \"friendship\" and \"unexpected spiritual encounters,\" which strongly points toward a sympathetic, affirming treatment of Walt rather than a critical one."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Emotions are often directly named in the narration and dialogue, such as Walt feeling 'radiance,' Vic being 'scared' or 'moved,' the owl being 'irritated' or 'angry,' and Henry describing trust and calm explicitly. The story also occasionally uses body language and metaphors, but explicit labels dominate.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires emotional contrasts and spiritual meaning, but it does not specify that emotions must be named directly in narration. The choice to express emotions explicitly rather than through action or metaphor is a stylistic decision beyond the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly linear and scene-based, but it includes several clear time shifts: a flashback to the earlier discussion of the baby’s name, a forward jump to Cady’s childbirth three weeks later, and another later jump to the owl’s release. These shifts are noticeable but not constant or highly disruptive, so the temporal jumping is moderate rather than extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires a short story about a single rescue event and mentions some related circumstances, but it does not require flashbacks or forward jumps. Any moderate temporal discontinuity would be a writerly choice, not a direct consequence of the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

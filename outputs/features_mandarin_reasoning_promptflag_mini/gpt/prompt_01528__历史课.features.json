@@ -1,0 +1,96 @@
+{
+  "story_title": "历史课",
+  "prompt_id": 1528,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to the reader or audience directly. It stays within the story world and only shows the characters speaking to each other.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about Venusian historians discussing recovered artifacts from Earth, but it does not require or forbid direct address to the reader. A no-fourth-wall narration style is therefore a writerly choice, not a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains frequent quoted exchanges between Al Wu and Selok throughout the discovery and interpretation scenes, but these are interwoven with substantial narration, description, and exposition rather than dominating the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the subject matter and that the story should be a short story, but it does not specify how much dialogue versus narration it should contain. The frequent dialogue proportion is therefore not directly dictated by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is mainly a single discovery-and-interpretation arc about the meaning of the recovered film. A minor secondary arc emerges when the scholars discover the note and revise their understanding, but there are not multiple independent plotlines.",
+      "prompt_driven": true,
+      "prompt_basis": "让金星历史学家向他的爬行动物同事展示他关于“第三行星”的发现，讨论从被冰层覆盖的地球上回收的神秘文物。故事应描写这些科学家试图解读一卷古老透明胶片上描绘的奇异双臂双足生物，努力理解它们的外星生理结构和令人费解的活动，并设法重建这个消失文明的真实本质，直到最后出现出乎意料的揭示。",
+      "prompt_reasoning": "The prompt centers on one main arc: the historians showing discoveries, discussing the artifacts, and trying to reconstruct the civilization before an unexpected reveal. It does not call for multiple subplots, so a mostly single-arc structure is prompt-supported."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately treats the protagonist scholar positively: his curiosity, humility, and interpretive insight are validated. The ending is warm and affirming, framing his conclusion about the lost civilization as meaningful rather than flawed or morally compromised.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames the protagonist as a historian making a discovery and leads toward an unexpected revelation, but it does not explicitly ask for a positive or heroic moral framing. The affirmative treatment is an interpretive choice rather than something the prompt directly requires."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily stays in one main setting, the Venus Archaeology Institute's seventh dome on the Ishtar Plateau, but it also meaningfully invokes at least one other locale: the third planet's South Pole ice sheet / buried ruins through the recovered artifact, plus the imagined world of the film scenes shown in the projection. These are distinct locales, but the narrative does not move through many physically inhabited regions in a broad journey.",
+      "prompt_driven": true,
+      "prompt_basis": "金星历史学家向他的爬行动物同事展示他关于“第三行星”的发现，讨论从被冰层覆盖的地球上回收的神秘文物",
+      "prompt_reasoning": "The prompt directly supplies the main setting in Venus and the source locale of the artifacts on Earth, while also invoking the film-like recovered document as a distinct interpretive space. This supports a small number of meaningful locales rather than a single one."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit allusions and references to external cultural artifacts and genres: archaeology, film reels/胶片, movie-going, a title-like work, and a final note about taking a child to see a film with popcorn. These references are not overwhelming every line, but they strongly shape the story’s core conceit and reveal the alien academics misreading cinema as ritual.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires an ancient transparent film reel, the interpretation of strange beings, and a surprise reveal, but it does not specifically require the kind of explicit cultural allusions noted in the story. The dense allusive texture is therefore not directly driven by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly chronological and scene-based, but it includes a notable temporal shift when the scholars reinterpret the same footage by rewinding, replaying, and inferring different meanings, plus a late reveal of an earlier-lost note and the broader million-year past. These jumps are present but not constant or deeply disorienting, so the disruption is moderate rather than high.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for the scientists to interpret a recovered film and eventually reach an unexpected revelation, which can naturally involve rewatching and reinterpreting the same evidence. However, the specific degree of temporal discontinuity is not explicitly prescribed, so this is only loosely suggested, not directly driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story repeatedly names emotions directly through dialogue and narration, such as '兴奋' (excitement), '困惑' (confusion), '喜悦' (joy), '悲伤' (sadness), '恐惧' (fear), and '大笑/流泪' (laughing/crying). While there are some bodily cues, the dominant mode is explicit labeling.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requests a story about scientists discussing a discovery and trying to understand it, but it does not specify how emotion should be rendered. Explicit emotional labeling is a stylistic choice made by the writer, not something directly supplied by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

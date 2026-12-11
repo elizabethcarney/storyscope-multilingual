@@ -1,0 +1,67 @@
+{
+  "story_title": "The Wine Has Been Left Open Too Long and the Memory Has Gone Flat",
+  "prompt_id": 2694,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears in several sustained exchanges (the emissary of the Noon Pyres, the registrar, Orujen in the corridor, Enhedu's counterpoint, and the final ledge conversation), but these are interspersed among long passages of descriptive world-building, interior reflection, and summary of Stileen's history. Quoted speech makes up a modest share of the text, so narration clearly dominates. Option 3 overstates the dialogue share, and option 1 understates the number of extended exchanges."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narration never addresses the reader. Within the story, however, Stileen directly addresses an audience as such: she opens her performance with \"Delegates,\" speaks to the assembled auditors (\"I offer no cleansing fire...\"), and tells them \"That is how you will know it was sincere.\" This is explicit second-person address to a listening audience, not merely reported speech. The format rules require a yes/no answer, so this is recorded as \"yes\" even though the address is internal to the diegesis."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story's present action stays on one planet, Vindemiatrix Σ, inside the Maelstrom Labyrinth. It moves through several distinct chambers: the docking cleft, the registration chamber, the first spiral amphitheater, the corridors, the rest cell, the fourth-descent performance amphitheater, and an exterior ledge. Other worlds (the Tau reliquaries, Chara, Eos Scar, the child's salt-marsh world) appear only as memory or mention and are not inhabited, so they do not make the story multi-regional or multiworld. Because the locales are numerous but confined to one structure and one region, 'many within one region' fits better than a single location or a handful of locales."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is built almost entirely from invented names and terms (Sonority Gathering, Maelstrom Labyrinth, Hydrogen Hegemonates, Choir-Engine of Mneum). Its explicit external references are sparse and minor: the real star-name Vindemiatrix (with its Latin 'grape-harvester' sense), the mythological Eos in 'Eos Scar,' and possibly Chara. These are scattered tokens rather than references that shape the passage, so the density is low, but more than none. This points to one_or_two_minor_allusions rather than no_clear_allusions."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is centered on Stileen's single pursuit of universal release. Secondary threads exist: Orujen's concern and debate in the corridor, Enhedu's masked counterpoint and later conversation, and the recalled childhood laugh. However, these are brief, mostly serve the main arc, and do not form a full set of interwoven arcs or an ensemble. The delegates and presentations are background texture rather than subplots, so 'one_or_two_minor_subplots' fits better than 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative sympathizes with Stileen's exhaustion but explicitly critiques her central error. The text says she 'mistook the universality of weariness for the universality of consent,' and her 'mercy' is framed as arrogance and self-serving desire ('she wanted this for herself first'). Her hubris nearly enacts catastrophe, and she fails to achieve her aim. She is not framed as heroic, and the story does not treat her as a subversive antihero. Her flaw is identified and shown to undo her plan, so 'critical_tragic_flaw' fits best."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main line of the story moves chronologically through a single day of the Gathering, from arrival to registration, the presentation, the failed silence, and the ledge conversation. Disruptions are moderate and mostly smoothly integrated. The opening sweeps across five thousand suns and seventeen eons, Stileen's past is summarized in passing (the war-time encounter with the child, the two hundred thousand years of building the offering), and the closing looks ahead to 'eleven hundred more years.' These are frequent backstory and forward glances, but they rarely break the narrative's forward momentum. The scale therefore sits at the middle rather than the high end of disruption."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensation and figurative language rather than labels or action alone. Examples include Hope 'pierced Stileen so suddenly she almost lost the measure,' Anger 'flared through her—ancient, hot,' Stileen's 'selfhood had become very light,' and her 'familiar dimming.' Orujen's 'tides darkened' and the 'loosening sweetness' of dying beings follow the same pattern. Explicit labels appear ('She was very tired,' 'Stileen hated them instantly') but are less frequent than sensory metaphors. The story is not consistently ambiguous, since Stileen's exhaustion and desire are stated openly, so the suppressed option does not fit."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

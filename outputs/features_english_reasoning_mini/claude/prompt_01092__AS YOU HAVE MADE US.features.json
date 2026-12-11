@@ -1,0 +1,67 @@
+{
+  "story_title": "AS YOU HAVE MADE US",
+  "prompt_id": 1092,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial narration and description, but direct quoted dialogue is frequent throughout many scenes, especially the central confrontation and closing gathering, so dialogue is prominent without dominating the whole text."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story meaningfully centers on one main locale: the abandoned service station/chapel where the gatherings occur. Other places are only referenced in passing (hospital, factory, roads, home, truck) and do not become active story locales."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear allusions or references, chiefly the ESSO brand and the NHS, but it is not densely allusive and does not rely on external texts, myths, or major cultural artifacts for its effect."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is internally focalized and occasionally uses a generic 'you' in descriptive exposition, but it never directly addresses the actual reader or audience as 'you' in a second-person exhortative or conversational way."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by one main arc: Ben arrives to challenge Ryan's gathering and is धीरे-धीरे brought into it. There are a few secondary personal backstories for Miriam, Thomas, Delia, and Ben, but they function as supporting character revelations rather than separate interwoven plotlines."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately endorses Ryan and the gathering's compassionate, truthful stance. Ben's despair is softened, the community holds, and the final return on the following Wednesday confirms the protagonist's approach as life-giving and morally affirmed rather than flawed or antiheroic."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is mostly chronological, but it includes several clear temporal jumps: the opening establishes the station as dead for eleven years, then later sections move back to Ben's history beginning at age seventeen, then forward again to 'thirty years since then,' and finally to the following Wednesday. These shifts are noticeable and repeated, but they do not fracture the narrative into highly fragmented nonlinearity, so the intensity is high but not maximal."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story usually conveys emotion through what characters do, how they speak, and subtle physical actions (pauses, looks, laughter, silence) rather than by directly labeling feelings. While some emotions are explicitly named at times, the dominant mode is behavioral and action-based."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

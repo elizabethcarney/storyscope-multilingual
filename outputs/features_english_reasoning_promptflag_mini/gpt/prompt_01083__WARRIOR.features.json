@@ -1,0 +1,96 @@
+{
+  "story_title": "WARRIOR",
+  "prompt_id": 1083,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is grounded in original wartime imagery and does not meaningfully invoke external texts, myths, history, brands, or recognizable cultural artifacts beyond ordinary military setting details. References like MRAP, Hesco, and CHU are contextual terms, not allusive literary or cultural references.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a military combat story set around an IED blast, base shower, and sleeping quarters, but it does not ask for any external allusions, myths, brands, or cultural references. So a low allusion density is not directly specified by the prompt; it is just a natural consequence of writing an original war story."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and never speaks directly to the reader or audience with 'you' or similar address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story narrative but does not require direct reader address. A third-person narration without fourth-wall breaking is a writerly choice, not something explicitly demanded by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story is primarily narrated in prose, but there are multiple extended dialogue exchanges between Ava and Mike, especially in the middle and later scenes. Dialogue is frequent and important, though narration and interior description still dominate overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story focusing on Ava and Mike in emotionally intense scenes, which can easily produce dialogue, but it does not explicitly require any particular dialogue-to-narration balance. The high amount of dialogue is therefore not directly prompt-mandated."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: the blast site on an Afghan road/ditch, the aid station/medical area, the base with its barracks/CHU quarters, and the shower trailer. That is more than one primary location but not a large regional or international span.",
+      "prompt_driven": true,
+      "prompt_basis": "the military base's shower and sleeping quarters",
+      "prompt_reasoning": "The prompt explicitly names several settings: the military base's shower and sleeping quarters, plus the aftermath of the IED explosion. That naturally supports a small number of locales, so this value is largely driven by the prompt's setting requirements."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by one main arc—Ava’s survival and emotional processing after the explosion—with a secondary romantic/intimacy arc involving Mike. There are no multiple interwoven plotlines or ensemble threads.",
+      "prompt_driven": true,
+      "prompt_basis": "Lieutenant Ava, having barely survived an IED explosion that incinerated her armored vehicle, seeks a desperate, physical and emotional connection with Captain Mike",
+      "prompt_reasoning": "The prompt centers on one main arc—Ava's survival and her connection with Mike—and does not ask for additional plotlines. A story with one or two minor secondary arcs is therefore directly encouraged by the prompt's single-core premise."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not frame Ava as purely heroic or flawed. It acknowledges her responsibility as a lieutenant and her guilt, while ultimately emphasizing her vulnerability, survival, and humanity. The stance is sympathetic but not triumphalist or critically condemning.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt emphasizes trauma, desperation, intimacy, and survival after combat, but it does not specify whether Ava should be judged heroically, critically, or in a morally mixed way. The ambivalent stance is an interpretive choice rather than an explicit prompt requirement."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The story repeatedly jumps across immediate aftermath, then later that same night, then 'later' in the shower and in Mike's quarters, with frequent temporal markers and shifts in summary versus scene. These disruptions are sharp enough to break straightforward chronology often, though the narrative still stays within a narrow time span rather than spanning many eras.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story about immediate aftermath and later intimate scenes, which may invite some temporal progression, but it does not require frequent sharp time jumps or a highly discontinuous chronology. The discontinuous structure is therefore not directly specified by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotions through physical sensations and sensory metaphors—e.g., Ava’s fear and grief appear as trembling hands, pressure in her chest, ringing ears, smoke smell, and bodily shaking—more than through explicit labels or purely behavioral description.",
+      "prompt_driven": true,
+      "prompt_basis": "the raw aftermath of combat trauma, exploring how the stark intimacy within the military base's shower and sleeping quarters becomes a profound affirmation of life and feeling amidst the ever-present shadow of death and destruction",
+      "prompt_reasoning": "The prompt explicitly calls for the 'raw aftermath of combat trauma' and for intimacy that affirms 'life and feeling,' which strongly supports conveying emotion through bodily sensation, physical aftermath, and sensory detail rather than abstract labels. This mode is closely aligned with the prompt's requested tone and subject matter."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "Mr. Man Has Some Meat",
+  "prompt_id": 1107,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 5,
+      "reasoning": "The story contains repeated extended back-and-forth quoted exchanges between the boy and Uncle Remus, plus quoted portions of the folktale itself. Narration frames and links these speeches, but direct dialogue takes up a large share of the text overall."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage draws on folkloric characters like Brer Rabbit and Uncle Remus, but it does not make explicit allusions to outside texts, myths, history, brands, or widely recognized cultural artifacts beyond its own story world. The references are internal to the narrative tradition rather than densely allusive in an external, intertextual sense."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly moves between a domestic yard with the woodpile and a nearby smokehouse/yard setting, with the tale also invoking the surrounding woods/brush and fence line. These are a few distinct locales, but not enough to count as many or multi-regional."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses the reader/audience through the framing child narrator and especially via the conversational setup with the listener; the text also uses second-person-like address in the direct speech context to engage the audience as a present listener."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story centers on one main anecdote about Brer Rabbit and Brer Fox stealing the meat. There are only minor surrounding elements: the frame narrative of the boy asking Uncle Remus for a story and the brief moral discussion afterward, but no multiple secondary plotlines."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not present the protagonist Brer Rabbit as purely heroic or purely villainous. It acknowledges his cleverness and survival instincts, but also explicitly notes that he cheats and steals, leaving the evaluation morally mixed and unresolved."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story conveys characters' emotions mainly through actions, gestures, and dialogue cues (e.g., chuckling, squinting, licking lips, pausing) rather than explicit emotion labels or sustained metaphorical interiority."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear and scene-based, moving forward from the evening frame into a single embedded Brer Rabbit tale, with only one clear shift into a remembered anecdotal past. It does not repeatedly jump around in time, so the temporal disruption is mild rather than sharp or frequent."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

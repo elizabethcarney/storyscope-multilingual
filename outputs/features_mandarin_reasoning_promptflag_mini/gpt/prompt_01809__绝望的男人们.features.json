@@ -1,0 +1,96 @@
+{
+  "story_title": "绝望的男人们",
+  "prompt_id": 1809,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and narrative-driven, with no clear references to external texts, myths, brands, or specific cultural artifacts shaping the prose. It uses historical Western frontier details as setting, but these function as context rather than explicit allusions.",
+      "prompt_driven": true,
+      "prompt_basis": "让无情的索诺兰沙漠成为奥特松、伊萨格、罗德洛和里德贝里的终极审判者——这四名囚犯从尤马监狱逃出，带着偷来的黄金，被迫踏上一段绝望而干渴的旅程",
+      "prompt_reasoning": "The low allusion density is prompt-driven because the prompt asks for a short realistic survival story in the Sonoran Desert about escaped prisoners, not for a mythic, intertextual, or reference-heavy piece. The required setting and plot encourage a self-contained narrative rather than external allusions."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains third-person and never directly addresses the reader or audience with 'you' or an equivalent explicit audience address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for direct reader address or second-person narration. The story being written as a conventional short story with specified characters and events makes third-person narration likely, but the absence of direct address is not explicitly required."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is built around one main escape-and-survival plot, with only a couple of secondary arc elements, such as the prison gold theft and the interpersonal tension over whether to keep or abandon it. These are important, but they do not develop into fully separate subplot lines.",
+      "prompt_driven": true,
+      "prompt_basis": "这四名囚犯从尤马监狱逃出，带着偷来的黄金，被迫踏上一段绝望而干渴的旅程……而他们约定要抵达大海的誓言，也在太阳无情的注视下逐渐崩溃",
+      "prompt_reasoning": "The plot structure is largely dictated by the prompt: an escape from Yuma prison, the stolen gold, the desert journey, and the collapsing oath to reach the sea. Those elements support one main arc with only minor secondary tensions, so the low subplot density follows directly from the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The story ultimately treats the protagonist's defining drive—greed, stubbornness, and refusal to abandon the gold—as a fatal flaw. Although Otteson is given moments of endurance and resolve, the ending is tragic and critical, showing that his fixation helps lead to the deaths and failure of the escape.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The critical, tragic treatment of the protagonist's flaw is strongly supported by the prompt because it explicitly frames the desert as the ultimate judge and the journey as one where thirst, heat, and betrayal destroy them. However, the prompt does not explicitly single out a protagonist's moral flaw; that evaluative stance is a writerly interpretation of the required events."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story contains some direct dialogue, especially in key conflict scenes, but it is dominated by narration and description of actions, setting, and interior states. Dialogue is present but not frequent enough to be balanced.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify dialogue usage or proportion. It specifies plot, characters, setting, and tone, but not how much speech the story should contain, so the dialogue-to-narration balance is a choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: Yuma Prison, the surrounding desert routes and camps, the dry wash / mountain foothills with the spring, and the final stone rise where the ending occurs. These are more than one locale but not a large regional or international sweep.",
+      "prompt_driven": true,
+      "prompt_basis": "从尤马监狱逃出……让无情的索诺兰沙漠成为奥特松、伊萨格、罗德洛和里德贝里的终极审判者……要抵达大海",
+      "prompt_reasoning": "The limited number of locales is prompt-driven because the prompt names the prison, the desert journey, and the sea as the destination, which naturally constrain the story to a small set of places. The setting is explicitly anchored to Yuma Prison and the Sonoran Desert."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mostly through physical sensations, vivid metaphors, and bodily states—such as dry mouths, shaking legs, blood, heat, exhaustion, and comparisons to animals, metal, and desert imagery—rather than explicit emotion labels or purely action-based cues.",
+      "prompt_driven": true,
+      "prompt_basis": "被迫踏上一段绝望而干渴的旅程，在这段旅程中，口渴、酷热和背叛比追捕他们的执法者更致命；而他们约定要抵达大海的誓言，也在太阳无情的注视下逐渐崩溃",
+      "prompt_reasoning": "The prompt explicitly emphasizes bodily hardship—desperation, thirst, heat, and desert punishment—which naturally pushes emotional expression toward physical sensation and metaphor rather than direct emotional labels. This mode of expression is therefore closely rooted in the prompt's required ordeal."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story is mostly chronological, but it includes several noticeable time jumps and temporal compressions: 'three days ago' for the stolen gold, references to 'half a month ago,' and repeated ellipses across day, night, dawn, and the next day. These shifts disrupt linear flow moderately often, though not in a highly fragmented way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The moderate temporal discontinuity is not directly required by the prompt. While a journey story may naturally span days and allow time compression, the prompt only asks for a short story about an escape and pursuit; it does not ask for flashbacks, temporal jumps, or non-linear structure."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ಹೂವುಗಳನ್ನು ಅತ್ತ ಹುಡುಗಿ",
+  "prompt_id": 1861,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and past-tense throughout, with no authorial voice turning to a 'you' who is the reader. The second-person forms ('ನೀನು', 'ನಿನ್ನ') appear only in dialogue, where characters such as the midwife, the mothers, Panos, and the girl with the dead bird speak to Olivia or to one another. Nothing in the text addresses the reader or audience as such, so the alternative 'yes' does not apply."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in short, scattered bursts: the midwife's blessing, the mothers' and priests' requests, Panos's lines, the old farmer's situation, and the girl's plea. Most of the text is expository narration summarizing Olivia's inner life, her tears, and the village's demands. Dialogue is present throughout but is brief and sparse relative to the narrative exposition, so option 2 fits better than a balanced mix (3)."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit cultural and mythic references: the Athens setting, the goddess Demeter's temple, and the asphodel flowers, which evoke the Greek afterlife. The Greek setting is also reinforced by the Greek-style names and the olive trees. These references are not dominant, though. The passage relies mainly on its own invented tear-into-flower conceit and on emotional narration, so it is neither a sparse text with one or two allusions nor a densely allusive one."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story stays in one region, a small village in the foothills of ancient Athens. Within it, several distinct locales matter: Olivia's house and garden, the marriage hall, the temple of Demeter, the cemetery, and the cliff outside the village. These are multiple places within one region, not separate regions or worlds. The story never travels beyond this area, so 'single primary location' undercounts the varied spaces it uses, and the other options describe multi-regional or multiworld settings the story does not have."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven by Olivia's central arc (her gift, her marriage, and her search for self-determined grief). The petitioners (mothers, priests, lovers, the rich children), the grieving old farmer, and the girl with the dead pigeon are episodic secondary strands that mostly illuminate the main conflict rather than forming substantive, interwoven arcs of their own. This fits 'one or two minor subplots' better than 'multiple interwoven subplots or ensemble arcs.'"
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative clearly sides with Olivia. Her compassion is presented as admirable, her refusal to be controlled, even by well-meaning Panos, is affirmed, and she resolves the conflict by choosing when and why to grieve. The ending, with her laughing and refusing to wipe away her tears, presents her as a triumphant, self-possessed protagonist rather than a flawed, ambivalent, or antiheroic one."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving from Olivia's birth through her youth, marriage, and later years to the closing scene. Its time jumps are mostly smooth summary transitions ('ಆ ನಂತರ', 'ತಿಂಗಳುಗಳ ನಂತರ', 'ನಂತರದ ದಿನಗಳಲ್ಲಿ'). The only real disruption is the brief analeptic recall of her dog's death at age five, which is embedded in a scene and does not break the flow. Because the jumps are infrequent and gentle rather than sharp, the score is 2 rather than 1 or higher."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensation and metaphor rather than labels. Tears become colored flowers (blue iris for deep grief, red anemone for ache, white daisies for loneliness). Feeling is rendered physically: 'something flowed inside,' 'her chest could not hold it,' tears come from her 'marrow,' and her pain is a 'well' that might run dry. The few explicit labels (e.g., 'sorrow,' 'joy,' 'anger mixed with anxiety') are sparse and secondary to the sensory and metaphorical rendering."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

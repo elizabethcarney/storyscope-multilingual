@@ -1,0 +1,96 @@
+{
+  "story_title": "1987，赛马",
+  "prompt_id": 1056,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial narration and description, but dialogue appears regularly throughout most sections and often drives key moments (e.g., the conversations about the mother, the woman, and the carrots/persimmons). It is not dialogue-dominant, yet it is more than rare and feels roughly balanced with the narrative prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story \"从安德鲁的视角\" and asks for a scene focused on Andrew observing David over the course of the racetrack visits, with key conversations and tensions. That setup encourages some dialogue, but it does not specify a dialogue-to-narration ratio, so the exact balance is a writerly choice."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small set of connected places: Andrew and David's car, the Oaklawn racetrack, the parking lot, and brief mentions of home/Evanston. These are more than one single locale, but not enough to count as many or multi-regional settings.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly centers the story on repeated trips to \"奥克隆赛马场\" and on Andrew accompanying David, which naturally supports a small set of locales like the car and racetrack. However, the exact count of two to four locales is not explicitly dictated."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and does not rely on recognizable external texts, myths, historical events, brands, or cultural artifacts beyond ordinary place names and a few generic references (e.g., WBBM, I-90, Oreo). These do not function as substantive allusions shaping the story's meaning, so the allusive density is minimal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt asks for mythic, historical, literary, or brand-heavy allusion. It specifies setting, characters, and themes, but not allusive texture, so the low allusion density is not directly prompt-supplied."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly linear and chronologically ordered, but it includes several small jumps and references to prior visits (five years old, six months ago, two years ago, last month, last weekend) that interrupt strict present-time narration. These shifts are noticeable but not highly disruptive, so a mid-level score fits best.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about recurring visits and includes a specific past frame (1987), which makes a mostly linear structure plausible, but it does not require the later flashbacks and temporal jumps present in the story. The degree of chronological discontinuity is therefore not directly mandated."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story mostly conveys emotion through gestures, posture, pauses, tone shifts, and concrete actions (e.g., silence in the car, changed smiles, tightening grip, looking away), rather than by directly labeling feelings or relying heavily on bodily metaphors.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt emphasizes \"微妙的紧张关系\" and David's hidden anxiety, which invites emotional restraint and indirect expression. Still, it does not require that emotions be conveyed primarily through behavioral cues rather than explicit feeling language, so this is not fully prompt-determined."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narration directly addresses the reader in the closing italicized line, 'they do not know what happened in this car,' which assumes an external audience and comments from outside the story world.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for any direct address to the reader or a fourth-wall break. That feature comes from the story's own stylistic choice, not from the prompt's required content or perspective."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single father-son plot, with only a couple of secondary threads interwoven: David's tentative relationship with Therese and Andrew's observations about his parents. These are important, but they do not develop into multiple independent subplot arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "戴维试图给一位前模特特蕾丝留下深刻印象，同时又拼命寻找柿子，借此揭示他隐藏的焦虑，以及他们这段关系中表演性的本质",
+      "prompt_reasoning": "The prompt explicitly requires the father trying to impress Therese and searching for persimmons, which creates at least one secondary thread beside the central father-son tension. So the presence of one or two minor subplots is directly grounded in the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats David sympathetically, emphasizing his awkward effort and vulnerability rather than condemning him, but it also clearly exposes the performative and slightly deceptive aspects of his behavior. The ending is warm and redemptive, yet not fully heroic or purely affirmative.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a nuanced, tension-filled father-son story in which David's hidden anxiety and performative nature are revealed, but it does not dictate a final moral stance toward David. The ambivalent treatment is a plausible interpretation, not a directly required outcome."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

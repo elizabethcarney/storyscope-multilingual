@@ -1,0 +1,67 @@
+{
+  "story_title": "第二次着陆",
+  "prompt_id": 1100,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is common throughout. The opening, the bridge and command exchanges in Chapters 1, 5, 8, 9 and 10, and the first contact scenes are dialogue-heavy. Much of the text, however, consists of long stretches of narration, description and interior reflection, such as the cave city, the star chart, Chapters 18 to 20, and the afterword. That makes dialogue neither dominant nor rare, so the balanced option fits best."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales: the orbiting ship, Talasia's plateau, the melted ruin and its star chamber, Aspasia's jungle, river, canyon, and underground city, and a final tomb plain. That is well beyond four locales, so option 2 is too narrow. All of them lie within one binary star system (two planets around a shared primary), so option 4 (multi-regional or international) and option 5 (multiworld) overstate the spread. Earth appears only as a point on a star map and is never visited."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person close and never turns to an implied reader with 'you' or 'dear reader' framing. Characters address other characters (Bret to Sariyon, Bret to Tarisia's photograph, and Bret's mentor-like comments), and the photograph is addressed as an object, not as an audience. The epilogue and afterword describe events in a historical register without speaking to the reader, so no direct address to a reader or audience as such is present."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is largely self-contained science fiction with few explicit external references. The clearest is the direct mention of the Rosetta Stone ('罗塞塔石碑'), used as a model for decoding. Classical borrowings appear mainly as names: 'Helios' in the ship's title and 'Aspasia' for the twin planet, plus the title's 'Thalassia'-style naming. Other touches, such as the 'digital dark age' and the Star-Trek-like tropes, are generic rather than specific allusions. Several minor allusions do not dominate or shape the texture, so the best fit is one or two minor allusions rather than several or a dense allusive texture."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Brett's search for the meaning of the photograph, which leads to Tariesia's story. Secondary threads exist: the tension between Brett and Ryon over procedure, Kora's friendship with Brett, the young researchers' arcs, and the revealed trader/intermediary conspiracy. These are real but lightly developed and mostly serve the central plot, so they are not an ensemble of multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Brett is curious, empathetic, and principled. He defies the first-contact protocol to pursue understanding, and the narrative rewards him by letting him build trust with Saryon and deliver Tariesia's message of reconciliation. His overattachment to the photograph is acknowledged but framed as humane rather than as a tragic flaw, and the closing affirms his vision. The stance is approving rather than critical, ambivalent, or subversive."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. Each chapter advances the expedition step by step (landing, ruins, star chamber, Asphezia, the night, the ambush, the flight, the underground city, departure). The main departures from linear flow are a few retrospective reconstructions: Chapter 18 summarizes Talia's life and death after the fact, Chapter 19 presents her letter, and the epilogue and postscript leap forward by decades and centuries. These jumps are clearly signposted and do not scramble the sequence of the main action, so the disruption is occasional and mild rather than frequent or sharp."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions outright: Bret feels 'some kind of happiness' while excavating, 'tension,' 'shock,' 'confusion,' and 'a complex emotion he cannot describe,' and the story repeatedly describes the 'sorrow' and 'pain' of the ruins. Bodily sensations (a shiver along the spine, stomach discomfort, a trembling voice) and behavioral cues (hands tightening on binoculars, raising hands in surrender) also appear, but they usually accompany a named feeling rather than replacing it. Ambiguity and suppression are not the dominant mode, since characters' inner states are mostly stated rather than withheld."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

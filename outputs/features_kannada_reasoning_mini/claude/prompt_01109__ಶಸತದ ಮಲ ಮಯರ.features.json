@@ -1,0 +1,67 @@
+{
+  "story_title": "ಶಾಸ್ತಾದ ಮೇಲೆ ಮ್ಯೂರ್",
+  "prompt_id": 1109,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story includes frequent direct speech throughout, but it is still heavily interwoven with narration, description, and reflective exposition rather than being mostly dialogue."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration and characters speak about nature, science, and experience, but they do not directly address the reader or audience as 'you' in a second-person, audience-facing way."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a small set of places: the ascent route on Mount Shasta, the summit-side fumarole shelter, the stormy mountain environment, and the base camp. These are more than one but far fewer than many distinct locales, so 'two to four locales' fits best."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains frequent explicit references to external texts, figures, and cultural artifacts: John Muir, Charles Lyell, Darwin, Emerson, Thoreau, Agassiz, the Bible, 'On the Origin of Species,' 'Principles of Geology,' and 'Steep Trails.' These allusions are recurrent and help shape the intellectual texture of the story, though they do not completely dominate every paragraph."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly, such as 'fear,' 'relief,' 'wonder,' and 'surprise,' and characters often discuss their feelings in explicit terms rather than only implying them through action or metaphor."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is dominated by a single main arc: Muir and Bixby’s ascent, storm survival, and Muir’s spiritual/intellectual revelation. There are a couple of secondary threads—brief reflections on Muir’s father, his scientific formation, and his evolving theology—but they function as thematic backstory rather than fully interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The story ultimately presents Muir positively: curious, resilient, morally serious, and transformed by the experience into a wiser interpreter of nature. Any flaws or tensions are framed as productive inner struggle, not as condemnation; the ending clearly affirms his outlook and legacy."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative mostly follows a linear overnight ascent, but it repeatedly inserts noticeable temporal shifts: frequent reflections into past childhood, geological deep time, and later years of writing, plus an ending jump to Muir's death and postscript. These jumps disrupt chronology, though they are not constant enough to feel fully fragmented, so a high but not maximal score fits."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

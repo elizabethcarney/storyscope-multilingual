@@ -1,0 +1,96 @@
+{
+  "story_title": "网球爱好者",
+  "prompt_id": 1058,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is character-centered and conversational, but it never directly addresses the reader or audience with second-person address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a short story about a tennis player and her older partner, with dialogue and power dynamics, but it does not ask the narrator to address the reader directly."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story uses a balanced mix of dialogue and narration. There are many extended spoken exchanges between Lin Xia and Shen Heng, but they are interwoven with substantial narrative description, interior reflection, and scene-setting.",
+      "prompt_driven": true,
+      "prompt_basis": "探讨他们在比赛后的酒店房间里如何唇枪舌剑，他会评点她的表现和未来的雄心，而她则努力在球场上证明自己的价值。",
+      "prompt_reasoning": "True. The prompt explicitly requires scenes of verbal sparring in hotel rooms after matches, which strongly implies substantial quoted dialogue mixed with narration."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear external references, mainly to tennis institutions, rankings, and named figures/places like WTA, ATP, Shanghai, Barcelona, and Carla Suarez, but these are sparse and serve the sports setting rather than creating a heavily allusive texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt mentions tennis and named elements like the coach Aleksei, but it does not specify external allusions such as WTA, ATP, Shanghai, Barcelona, or Carla Suarez; those are writer choices."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story mainly moves among a few related locations in the same broader tennis circuit and city context: a hotel room/corridor in Wuhan, the Guangzhou Open in the backstory, and mentions of Shanghai and Barcelona as future or past tennis-related sites. These are more than four locales? No, the narrative meaningfully inhabits several locales but within one professional tennis region, not multiple countries as an ongoing plot-wide spread.",
+      "prompt_driven": true,
+      "prompt_basis": "探讨他们在比赛后的酒店房间里如何唇枪舌剑，他会评点她的表现和未来的雄心，而她则努力在球场上证明自己的价值。尤其是在她的教练阿列克谢成为争执焦点时。",
+      "prompt_reasoning": "True. The prompt explicitly places the story around match rooms and a tennis context, and it also specifies the coach Aleksei as a focus, which naturally supports a small set of related locales rather than a single room."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The narrative is mostly linear over one hotel-night conversation, but it includes a retrospective account of how they met last year, plus references to past seasons, prior matches, and future plans. These temporal shifts are present and meaningful, yet they are limited and do not repeatedly fragment the present-tense scene.",
+      "prompt_driven": true,
+      "prompt_basis": "讲述一位冉冉升起的网球选手如何周旋于她与年长伴侣——网球爱好者——之间复杂而常带戏谑意味的关系。探讨他们在比赛后的酒店房间里如何唇枪舌剑，他会评点她的表现和未来的雄心，而她则努力在球场上证明自己的价值。",
+      "prompt_reasoning": "True. The prompt calls for a short story about an ongoing relationship and conflict, which naturally invites a mostly linear present scene with some backstory and future ambitions, even if it does not explicitly demand time shifts."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on one main interpersonal and professional conflict between Lin Xia and Shen Heng about her training path and career ceiling. There are only a couple of secondary threads, such as the potential Barcelona exchange and mention of another coach, but they function as extensions of the main arc rather than independent subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "讲述一位冉冉升起的网球选手如何周旋于她与年长伴侣——网球爱好者——之间复杂而常带戏谑意味的关系。……尤其是在她的教练阿列克谢成为争执焦点时。",
+      "prompt_reasoning": "True. The prompt centers the story on one main relationship conflict, with the coach Aleksei as a specific point of contention, so a story with at most a couple of minor supporting threads is directly supported by the assignment."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Lin Xia sympathetically as a driven athlete, but it also emphasizes her defensiveness and blind spots. It does not present her as purely heroic or tragic; instead, it portrays a mixed moral stance in which both her ambition and her resistance to change are validated and questioned.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a complex, teasing relationship and power dynamics, but it does not require the narrative to take an ambivalent moral stance toward the protagonist specifically; that evaluative framing is a writerly choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story directly names emotions and affective states through dialogue and narration, such as '愤怒' (anger), '怜悯' (pity), '欣赏' (admiration), '安全感' (security), and '复杂' (complicated), rather than relying mainly on bodily sensations or purely behavioral signs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies emotional tensions and teasing dynamics, but it does not require emotions to be conveyed through explicit labels rather than through behavior, metaphor, or other means."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

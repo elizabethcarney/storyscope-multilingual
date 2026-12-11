@@ -1,0 +1,96 @@
+{
+  "story_title": "《国家驾驶的怪癖》",
+  "prompt_id": 1089,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains virtually no explicit allusions to external texts, myths, historical events, brands, or major cultural artifacts. It mentions a few place names and everyday businesses, but these function as setting rather than allusive references, so the texture is not allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies Pittsburgh's Squirrel Hill, Kansas, and Office Depot, which may lead to a few concrete references, but it does not require any dense network of outside allusions, brands, myths, or cultural artifacts. A low allusion density is therefore not directly mandated by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration remains internal and reflective, describing events and thoughts without directly addressing the reader or an audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story told by an unnamed narrator, but it does not require direct address to the reader. A no-direct-address narration is a normal stylistic choice rather than something explicitly specified."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial narration and description, but also repeated direct dialogue throughout the driving lessons and family discussions. The quoted speech is frequent enough to be a major element, yet narration clearly remains equally important, making it a balanced mix rather than dialogue-dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify dialogue level. Although the driving lessons and family conflict could naturally produce conversation, the exact balance of dialogue and narration is left to the writer."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small set of recurring places: the Squirrel Hill neighborhood streets in Pittsburgh, the family apartment/home, the shopping area around Office Depot, and a few nearby routes/related neighborhoods like Greenfield Bridge and Shadyside. It is not confined to one locale, but it also does not spread across many regions or countries in action.",
+      "prompt_driven": true,
+      "prompt_basis": "在匹兹堡松鼠山熟悉的街道上；他又若隐若现地为可能搬去堪萨斯做准备",
+      "prompt_reasoning": "The prompt explicitly names Squirrel Hill in Pittsburgh, Office Depot, and Kansas, and it centers on driving around familiar streets plus a possible move. That strongly suggests a small set of locales rather than many regions."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main arc is the daughter's driving lessons and the father's plan to move to Kansas. There is a secondary but not fully separate arc about the father's job search and immigration-related anxiety, but no large ensemble of interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "忍受着她那位控制欲极强的移民父亲每天的驾驶课；与此同时，他又若隐若现地为可能搬去堪萨斯做准备……周旋于家庭焦虑、他在 Office Depot 的秘密求职",
+      "prompt_reasoning": "The prompt clearly supplies a main plot about the daily driving lessons and the father's possible move to Kansas, plus a secondary thread about his secret job search at Office Depot. That directly supports one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative presents the father as controlling, stressful, and emotionally oppressive, yet also hardworking, insecure, and motivated by care for the family. The protagonist is sympathetic but also resistant and judgmental. The story ends without condemning or celebrating anyone absolutely, favoring a mixed, nuanced evaluation.",
+      "prompt_driven": true,
+      "prompt_basis": "她那位控制欲极强的移民父亲；家庭焦虑、他在 Office Depot 的秘密求职，以及她自己对独立的复杂渴望",
+      "prompt_reasoning": "The prompt explicitly frames the father as controlling but also an immigrant, anxious, and secretively job-seeking while preparing for a possible move. That combination invites a morally mixed portrayal rather than a purely heroic or purely villainous one."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it repeatedly shifts backward to explain earlier events (the gradual emergence of Kansas, the father's past, the narrator's realization about the driving lessons) and occasionally moves forward in anticipation. These jumps are noticeable and thematically important, though not so frequent or fragmented as to fully disrupt chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires several present-tense strands and background pressures, but it does not specify flashbacks or non-linear chronology. Any noticeable time shifts would be a writerly choice, not something directly required."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story often names emotions directly, such as 'anger,' 'fear,' '怜悯' (pity), '愧疚' (guilt), '羞耻' (shame), and '疲惫' (fatigue), rather than relying mainly on indirect bodily cues or purely behavioral description.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mentions emotional and psychological states like family anxiety, loyalty-testing, and a complex desire for independence, but it does not require that emotions be explicitly labeled in the prose. That is a stylistic choice left to the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 2
+    }
+  }
+}

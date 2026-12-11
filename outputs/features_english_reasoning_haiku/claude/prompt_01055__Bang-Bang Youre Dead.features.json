@@ -1,0 +1,67 @@
+{
+  "story_title": "Bang-Bang You're Dead",
+  "prompt_id": 1055,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Neither the narration nor any character addresses the reader as reader. The narration stays in close third person, and dialogue is directed at the other figures in Harriet's drawing room. The 'audience' references, such as the film 'performing their lives for an audience that had gone to bed' and the 'empty room' in the coda, are diegetic and refer to the film's onscreen figures, not to the reader. Sybil's letter is addressed to Désirée, which is also within the fiction. The prompt's value list ('no direct address' / 'direct address present') conflicts with the binary yes/no format rule; I have used 'no' as the binary equivalent of 'no direct address'."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears throughout, especially in Parts Two through Four, Nine, and Twelve, but it occupies a minority of the text. Most passages are long stretches of free indirect narration, reflection, and description, such as Sybil's interior musings, the descriptions of the film, and the closing coda. Individual speech lines are typically short and often interrupted by narration, so dialogue is present but sparse compared with narration."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized around one central thread: the film triggers Sybil's memory of Désirée, Barry, and her own failure to act. Around it sit a few secondary threads: Barry's affairs, Joseph's dog, Harriet and David's relationship, and Tom and Caroline's brief exchanges. None becomes a fully developed arc with its own climax, and the ensemble mostly serves the central reckoning. That points to a small number of minor subplots rather than multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative explicitly names Sybil's flaw as detachment and cowardice: 'I was performing my detachment,' 'I was at the window, looking in,' and 'a kind of cowardice.' Her failure to respond to Désirée's plea is treated as a moral lapse with real cost. The story stays sympathetic and gives her a partial redemption (the letter, the sense of presence at the end), but it does not excuse the flaw, so it is more critical than ambivalent, and it does not frame her as heroic or antiheroic."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story names several cultural artifacts and historical references: Hockney and Klimt monographs, a Flemish still-life book, the Union Jack, Hampshire, and the historical end of colonial rule. These appear as set dressing and context rather than as texts the passage engages with. The story never builds sustained allusive texture or relies on external works to carry meaning, so it is more than the one or two minor allusions of level 2 but well short of the frequent, shaping allusion of level 4."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story's geography spans several regions and countries. The present-day action is in Harriet's English drawing room, but the central past setting is a British colonial compound and bush in East Africa, which the film and memories make vivid. The story also reaches Hampshire, a Scottish field where Barry dies, and Désirée's house in the south of France. Because these places are inhabited through film, memory, and reported events across continents, the story fits the multi-regional/international category better than a two-to-four-locale story confined to one region."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story moves across time often. It alternates between the present-evening film screening, the colonial past the film shows, and memories embedded within those scenes, such as the shooting of the dog, the bird incident, and the afternoon in Sybil's room. It also includes flash-forwards like Barry's death and Désirée's life in France. However, the jumps are rarely sharp. The projector's images and the characters' remarks usually cue each shift, and the past is recounted in orderly past-tense blocks. The frame stays anchored in the evening, and the final sections run chronologically. This makes the disruption moderate rather than strong, so the middle of the scale fits better than either extreme."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is most often conveyed through bodily detail and figurative language. Désirée's face is described as 'emptied' with 'a smooth, composed blankness.' Sybil's attention shifts 'like a change in air pressure before a storm.' Barry's face becomes 'entirely genuine' when he shoots. Sybil's detachment is rendered as 'through glass' and 'at the window.' Explicit labels appear too ('She was profoundly lonely,' 'I was afraid,' 'Barry was bored'), but they are less frequent than physical or metaphorical rendering. Behavioral cues such as sipping wine and leaning forward are common but usually serve the metaphors rather than replace them. The story does not keep emotion consistently ambiguous or suppressed; it reveals feelings openly through the body and imagery."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

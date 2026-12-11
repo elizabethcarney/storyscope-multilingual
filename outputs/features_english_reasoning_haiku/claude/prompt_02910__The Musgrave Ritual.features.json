@@ -1,0 +1,67 @@
+{
+  "story_title": "The Musgrave Ritual",
+  "prompt_id": 2910,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct quoted speech is limited to a few short exchanges, most notably the pantry confrontation in Part Five, the brief lines with Mr. Musgrave in Part Eight and Part Nine, and the catechism in Part Ten. Across the story as a whole, which is dominated by expository narration, interior reflection, and historical description, dialogue makes up a small fraction of the text. It is not absent, though, so 'almost no dialogue' understates the confrontation scene."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story's action stays in one region, Sussex. It moves among many distinct sites: the manor's library, pantry, back stairs, and hidden cellar chamber, the east lawn, the mere, the village churchyard, and the lane. Wales, Rachel's home, appears mainly as backstory and in a brief final coda, so it is not a meaningfully inhabited locale. That rules out the single-location and two-to-four-locale options, and the story never leaves the region, so the multi-regional option does not apply."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator uses first person only once, in 'the events I am about to describe', which announces the account but does not address a reader or audience. The closing note refers to 'the account' and 'the testimony of those involved' without speaking to the reader. Second-person 'you' appears only in dialogue and generic reflection ('you could tell Mr. Musgrave', 'once you understood'), so it addresses characters rather than the reader. No passage directly addresses the reader or audience as such."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several clear external references: the Stuart and Norman periods, the Latin grammar, the Sabbath, the constitutional stakes of Stuart legitimacy, and the Musgrave Ritual catechism, which echoes a well-known detective story. These recur across the text, but none of them is a dense, text-shaping web of allusions, and the narrative mostly relies on its own invented ritual and characters. That makes the density more than a couple of minor touches but well short of a very dense allusive texture."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several substantive arcs alongside Brunton's discovery plot: Rachel's arc from love to grief to cold fury to a choice that shapes the ending, Mr. Musgrave's movement from dutiful incomprehension to full understanding of the Ritual, and Janet Morrison's brief romantic thread. Rachel's arc in particular has its own development and interweaves with the main plot at every stage, so the story is more than one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Brunton is sympathetic, intelligent, and undervalued, and his ambition is understandable, yet he steals and conceals the crown and papers and is drawn toward keeping them. The narrative does not condemn him outright, nor does it celebrate him as a hero. The ending pairs the ironic epitaph 'Faithful' ('perhaps not entirely accurate but not entirely inaccurate') with Rachel's choice to believe in his better version, leaving his moral standing deliberately unresolved."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narrator repeatedly names characters' emotions outright: Rachel feels 'absolute' grief, 'cold fury,' 'exhausted clarity,' and 'sympathy,' and Brunton's 'rapturous, frightened expression' is labelled directly. Embodied images such as fury 'rising like floodwater' and trembling hands appear, and behavioural cues like glances and silences recur, but these support the explicit labels rather than replacing them. Emotional states are mostly stated, not left ambiguous or conveyed through action alone."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. Part One moves forward from Brunton's discovery of the Ritual, and the main plot (the cellar, the week of waiting, the death, the recovery of the bag, Rachel's departure) follows a clear sequence with explicit day-counts. Disruptions are mild and infrequent: Part Two gives a retrospective summary of Rachel's history with Brunton and Janet, Part Four briefly revisits Rachel's observations, and Part Ten leaps years ahead to Rachel in Wales and the Ritual's continuation. These jumps are signposted and do not scramble the plot, so they fall short of the sharp, frequent disruption a score of 3 or higher would imply."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

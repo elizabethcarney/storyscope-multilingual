@@ -1,0 +1,96 @@
+{
+  "story_title": "Dogwalker",
+  "prompt_id": 1631,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and reflective, but it never directly addresses the reader or audience as 'you' in a rhetorical or conversational way. Any second-person usage refers to characters or general statements, not the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a first-person story from Goo Boy's perspective, but it does not ask for direct reader address. So the absence of fourth-wall breaking is a byproduct of the chosen perspective, not something explicitly required."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few explicit cultural and institutional references (e.g., Greensboro, federal systems, the Greensboro paper, Marcelline's, pho, Vietnamese restaurant), but these are mostly local-world details rather than dense external allusion. The texture is not built around sustained references to myth, literature, or brands, so this fits one or two minor allusions rather than a heavily allusive mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies Greensboro, the underworld, federal agent Jesse H. Hunt, and the clean green ID-card scheme, but it does not require any particular density of external allusions. The low allusion level is therefore a stylistic choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits several distinct places in Greensboro, but not a large regional or international spread: Marcelline's diner, a federal building/parking garage area, a storage facility, Dogwalker's apartment, Celestine's basement apartment, and Goo Boy's apartment. These are more than a single primary location but still within one city/region.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt clearly anchors the story in \"the dark, grimy underworld of Greensboro\" and names the key scenario, but it does not enumerate how many distinct locales must appear. The specific count of two to four locales is a writerly expansion, not directly specified."
+    },
+    "PER_DIA_001": {
+      "value": 5,
+      "reasoning": "The story is overwhelmingly driven by quoted speech and direct conversational exchanges, especially in the core plot scenes with Dogwalker, Hunt, Mr. Cade, Celestine, and the epilogue. Narration remains substantial, but dialogue is frequent enough that it dominates the texture of the story.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require a dialogue-heavy story, only a short story with certain characters and events. A dialogue-dominant texture is a formatting and style choice not directly dictated by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across time: it moves from the present setup to backstory, then through preparatory periods, then further into later consequences, and finally to an epilogue. These shifts are frequent and often marked, creating a strongly non-linear temporal structure rather than a mostly straightforward chronology.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story that includes the scheme and its catastrophic failure, plus the aftermath of Dogwalker becoming a goo machine, which could be told linearly or nonlinearly. Frequent temporal jumps are not explicitly required."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The main plot about the clean green card scheme is interwoven with several substantial secondary arcs: Dogwalker’s attempted legitimate reinvention, Jesse H. Hunt’s moral compromise and rescue, the Meridian Collective’s exposure, and the ongoing effort to reverse the neural disruption. These are more than minor threads and shape the overall narrative architecture.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore his cynical alliance with the ex-pimp Dogwalker, as they navigate a dangerous scheme to procure high-level \"clean green\" ID cards from a paranoid federal agent named Jesse H. Hunt in the dark, grimy underworld of Greensboro. The story should delve into how their venture's catastrophic failure transforms Dogwalker into a brain-wiped \"goo machine,\" leaving Goo Boy consumed by a desperate desire for vengeance against the powerful, shadowy forces that altered his only friend.",
+      "prompt_reasoning": "The prompt explicitly supplies multiple story requirements beyond the main caper: the cynical alliance, the dangerous scheme, the catastrophic failure, Dogwalker's transformation, and Goo Boy's desire for vengeance against shadowy forces. Those demands naturally invite multiple interwoven subplots or secondary arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Goo Boy sympathetically and validates his actions against a predatory system, but it also shows his gift as invasive and morally complicated, and he is not framed as purely heroic. The ending is emotionally affirmative, yet the protagonist remains morally mixed rather than unambiguously heroic or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of Goo Boy, a preternaturally intelligent, vertically-thinking individual whose unique brain allows him to discern anyone's deepest secrets and passwords. Explore his cynical alliance with the ex-pimp Dogwalker, as they navigate a dangerous scheme to procure high-level \"clean green\" ID cards from a paranoid federal agent named Jesse H. Hunt in the dark, grimy underworld of Greensboro. The story should delve into how their venture's catastrophic failure transforms Dogwalker into a brain-wiped \"goo machine,\" leaving Goo Boy consumed by a desperate desire for vengeance against the powerful, shadowy forces that altered his only friend.",
+      "prompt_reasoning": "The prompt frames Goo Boy as cynical, allied with an ex-pimp, and driven by vengeance, while also making the story about a catastrophic failure and morally compromised underworld forces. That setup strongly supports a morally mixed or ambivalent stance toward the protagonist."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story repeatedly names emotions directly (e.g., 'fear,' 'guilt,' 'grief,' 'rage,' 'loneliness,' 'relief'), rather than mainly implying them through only bodily sensations or actions.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not explicitly require emotions to be labeled directly, but it does invite a story centered on intense emotional states like cynicism, paranoia, catastrophe, and vengeance. Still, the choice to express emotions through explicit labels rather than more oblique methods is not directly specified."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

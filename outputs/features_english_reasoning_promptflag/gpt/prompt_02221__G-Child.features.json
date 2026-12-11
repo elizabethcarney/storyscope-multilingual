@@ -1,0 +1,96 @@
+{
+  "story_title": "G-Child",
+  "prompt_id": 2221,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains only one or two minor cultural/institutional allusions, such as 'Professor X-Girl' and the South Side of Chicago setting, but it does not rely on dense references to external texts, myths, brands, or history to shape its style.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The low allusion density is not directly required by the prompt. While the prompt supplies specific named entities and a real-world setting, it does not instruct the writer to use or avoid broader external references; this value reflects the writer's stylistic choice."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never directly addresses the reader or audience with second-person appeals like 'reader' or similar framing; all address stays within the characters' dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any narrator-audience relationship or forbid direct address. Whether the story breaks the fourth wall is a presentation choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by narrated description, memory, and interior reflection, with several short but meaningful stretches of quoted speech. Dialogue is clearly present and important, but it occupies a relatively small proportion of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story exploring guilt, reconciliation, and belonging, but it does not prescribe how much dialogue versus narration should appear. The relatively low dialogue proportion is therefore not directly prompt-driven."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered on a few closely connected physical settings within one Chicago neighborhood: the devastated block at 74th and Evans, nearby aid/cleanup areas, and the church gym warming center. Although the Institute is discussed in memory, the present action meaningfully inhabits only a small set of locales rather than many sites or multiple regions.",
+      "prompt_driven": true,
+      "prompt_basis": "Aieesha, a powerful gamma child from the Institute of Psionics, navigates the desolate aftermath of Rayge’s destructive fury on the South Side of Chicago, where homes are reduced to splintered wood and rubble. Haunted by the loss of Kee-Kee and Ray-Ray, and wrestling with her own potent psionic abilities, Aieesha must confront the profound guilt and the fractured relationship with her estranged parents.",
+      "prompt_reasoning": "The prompt anchors the story in the aftermath of destruction on the South Side of Chicago and in Aieesha's confrontation with family and loss, which naturally constrains the action to a small number of related locations rather than many regions or worlds."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Aieesha’s return to the devastated neighborhood and her moral-emotional reckoning. Secondary arcs include the reconciliation with her parents and the shift from destructive/containment-based power toward restorative community use, but these remain subordinate rather than forming a large ensemble of interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Haunted by the loss of Kee-Kee and Ray-Ray, and wrestling with her own potent psionic abilities, Aieesha must confront the profound guilt and the fractured relationship with her estranged parents. Explore how she attempts to reconcile her immense power with its unintended consequences, seeking a path toward forgiveness and a sense of belonging in a world where her unique capabilities bring both chaos and the potential for a new kind of home.",
+      "prompt_reasoning": "The prompt explicitly builds in a main arc plus a couple of secondary concerns: devastation and guilt, the estranged parents, and seeking forgiveness/belonging. That structure supports one or two minor subplots rather than no subplots or a large ensemble."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Aieesha with sympathy and seriousness, but it does not present her as simply heroic: she may have contributed to Kee-Kee and Ray-Ray’s deaths, and she sees herself as guilty, grieving, and unfinished. The ending affirms her growth without fully absolving or condemning her.",
+      "prompt_driven": true,
+      "prompt_basis": "Haunted by the loss of Kee-Kee and Ray-Ray, and wrestling with her own potent psionic abilities, Aieesha must confront the profound guilt and the fractured relationship with her estranged parents. Explore how she attempts to reconcile her immense power with its unintended consequences, seeking a path toward forgiveness and a sense of belonging",
+      "prompt_reasoning": "The prompt frames Aieesha through guilt, unintended consequences, loss, and a search for forgiveness, which strongly implies a morally mixed treatment rather than a straightforward heroic or villainous one."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The main plot progresses mostly forward from Aieesha’s arrival, but it is repeatedly interrupted by substantial flashbacks, remembered training, childhood recollections, and reconstruction of the disaster scene. These temporal shifts are frequent and important, though not so fragmented or nonlinear as to make chronology wholly unstable.",
+      "prompt_driven": true,
+      "prompt_basis": "navigates the desolate aftermath of Rayge’s destructive fury on the South Side of Chicago, where homes are reduced to splintered wood and rubble. Haunted by the loss of Kee-Kee and Ray-Ray, and wrestling with her own potent psionic abilities, Aieesha must confront the profound guilt and the fractured relationship with her estranged parents. Explore how she attempts to reconcile her immense power with its unintended consequences",
+      "prompt_reasoning": "The prompt requires present-tense aftermath alongside prior losses, destructive events, estrangement, and unintended consequences, making flashback or temporal back-and-forth a natural and fairly direct consequence of covering that material in one story."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Characters’ emotions are most often conveyed through physicalized, sensory language and metaphor—e.g., Aieesha’s 'throat locked,' grief as 'a solvent,' the air going 'tight in her chest,' and power surging with feeling—rather than mainly by simple emotion labels or action-only cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies emotional subject matter—guilt, loss, forgiveness, belonging—but not the mode of expression. Conveying emotion mainly through embodied sensations and metaphors is a stylistic choice by the writer, not something explicitly required."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

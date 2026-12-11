@@ -1,0 +1,96 @@
+{
+  "story_title": "ಸಿಹಿ ತಂತಿಗಳು",
+  "prompt_id": 1054,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration and characters speak to each other throughout, but they never directly address the external reader or audience as 'you'.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt specifies the characters, setting, and conflict, but it does not ask for direct reader address or any fourth-wall breaking. A no-direct-address narration is just a stylistic choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story uses a fairly balanced mix of quoted conversations and narrative exposition. Dialogue is frequent and important to character interaction, but there are also substantial descriptive and explanatory passages.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires a short story about the characters and events, but it does not specify the balance of dialogue and narration. A roughly balanced mix is a writerly choice rather than something explicitly dictated."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and original in its worldbuilding and imagery. It includes only a few mild cultural references such as market, hilly village life, and generic magical terminology, but no clear allusions to external texts, myths, history, brands, or recognizable cultural artifacts.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for an original magical village story and names the invented setting and characters, but it does not require external allusions. The lack of allusions is therefore not directly driven by the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly moves among a few connected physical places: the road into Scoter, Scoter’s market/town, the inn, and the hilltop stone house. These are distinct locales, but they all remain within one village-and-hillside region rather than expanding to multiple regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "ಸ್ಕೋಟರ್‌ನಂತೆ ಕಾಣುವ ಒಂದು ತೋರಿಕೆಯಾಗಿ ಶಾಂತವಾದ ಹಳ್ಳಿಗೆ ಬಂದಾಗಿನ ಒಂದು ಚಿಕ್ಕ ಕಥೆಯನ್ನು ಬರೆಯಿರಿ",
+      "prompt_reasoning": "True. The prompt explicitly centers the story on the characters arriving in a quiet village and then dealing with events there, implying a small set of connected locales within that village region rather than a broad travel scope."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear and chronological, moving from arrival to discovery, confrontation, resolution, and departure. There are a few small time references and brief backstory explanations, but no frequent or sharply disruptive jumps across time.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt describes a sequence of events and a story of roughly 5000 words, but it does not require a specific degree of chronological continuity or any particular time-jump structure. A mostly linear chronology is a choice beyond the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story regularly names emotions directly—'anger,' 'fear,' 'doubt,' 'sadness,' 'relief,' 'pain,' and 'nervous' are explicitly stated, rather than being left only to body language or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt demands a story in which emotions and conflict occur, but it does not require emotions to be conveyed by explicit labels rather than action or metaphor. That mode of expression is not directly specified."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story centers on one main conflict—the town-wide influence of the poisonous purple flowers—and mostly follows that arc. There are a couple of secondary threads, such as the strained relationship with Cell and the tension between Olgrun and Tharbin under the flower’s influence, but they remain minor and directly support the central plot rather than forming separate interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "ಅವರ ವಿಶಿಷ್ಟ, ಪರಸ್ಪರ ಪೂರಕವಾದ ಪ್ರತಿಭೆಗಳು ಈ ವಿಚಿತ್ರ ದುರ್ದಶೆಯ ಮೂಲವನ್ನು—ಹಬ್ಬುತ್ತ ಹೋಗುತ್ತಿರುವ ಮಾಯಾ \"ರೋಗವನ್ನು\"—ಪತ್ತೆಹಚ್ಚಿ ಸೌಹಾರ್ದವನ್ನು ಮರಳಿ ತರಲು ಹೇಗೆ ಪರೀಕ್ಷೆಗೆ ಒಳಗಾಗುತ್ತವೆ ಎಂಬುದನ್ನು ಅನ್ವೇಷಿಸಿ; ಇದನ್ನು ಸಾಧಿಸುವ ಪ್ರಯತ್ನದಲ್ಲೇ ಅವರು ತಡೆಹಿಡಿಯಲು ಯತ್ನಿಸುವ ಅದೇ ಮಾಯೆಯಿಂದ ಅವರದೇ ಸ್ನೇಹವೂ ಒತ್ತಡಕ್ಕೆ ಸಿಲುಕಬೇಕು.",
+      "prompt_reasoning": "True. The prompt explicitly asks for the main arc about uncovering the magical \"disease\" and restoring harmony, while also mentioning the friendship being stressed in the process. That supports a story with one main plot and perhaps a minor supporting thread or two."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately presents Olgrun as a compassionate, effective protagonist who helps identify and resolve the magical harm, bridges misunderstandings, and restores the town’s well-being. Although he is imperfect and briefly affected by the magic, the story’s final stance is clearly supportive and affirmative rather than critical or antiheroic.",
+      "prompt_driven": true,
+      "prompt_basis": "ಒಳ್ಗ್ರುನ್ ಎಂಬ ಜೇನುಕೂಡಗಳ ಜೊತೆ ಮಾತನಾಡುವ ಹರ್ಷಭರಿತ ಹನಿ-ನಡೆಗಾರ ಮತ್ತು ಮಾಯಾ ತಂತಿಗಳ ನಿಪುಣ ನೆಯ್ಗಾರನಾಗಿರುವ ಅವನ ಚೊಕ್ಕಟದ ಸಂಗಾತಿ ಥರ್ಬಿನ್",
+      "prompt_reasoning": "True. The prompt explicitly frames Olgrun as the central character and asks the story to follow how his and Tharbin's talents help solve the problem and restore harmony, which strongly implies a sympathetic, heroic treatment of the protagonist."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

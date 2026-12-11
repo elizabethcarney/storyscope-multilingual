@@ -1,0 +1,67 @@
+{
+  "story_title": "The Education of a Witch",
+  "prompt_id": 1057,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never directly speaks to the reader or audience. It stays within Lizzy’s story world without addressing 'you' or invoking the reader explicitly."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is primarily narrated prose with frequent quoted exchanges, but the quoted speech is brief and intermittent rather than driving the majority of the text. Dialogue appears in key scenes, yet narration and interior description clearly dominate overall."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small set of recurring physical places: Lizzy’s home/bedroom, the nursery school, the hospital, and briefly the grandmother’s house/garden and the local area around home. These are enough to exceed a single location, but the story does not spread across many regions or countries."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear external-culture references, mainly the Maleficent puppet and a mention of London, but it does not rely heavily on allusion. These references enrich characterization rather than forming a dense allusive network."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on Lizzy’s adjustment to her new baby sister and her discovery of power, with only a couple of minor secondary threads such as nursery school conflict and the parents' divided attention. These support the main arc rather than forming multiple independent subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately endorses Lizzy. Her jealousy and harmful act are acknowledged, but the story frames her as learning responsibility, empathy, and control over her power, ending with reconciliation and a hopeful, morally affirming resolution."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly, such as Lizzy feeling 'puzzlement,' 'cold fury,' 'terrible,' 'peace,' and her parents' 'love,' 'guilt,' and 'exhaustion,' rather than mainly implying them through bodily sensation or purely action."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it repeatedly jumps forward in time across clearly marked sections (before Rosemary, Rosemary arrives, weeks later, three weeks after arrival, one Thursday, Monday, that night). These shifts are noticeable and frequent enough to disrupt straightforward chronology, though they are not so rapid or complex as to require the highest score."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ಒಂದು ಜಾದೂಗಿಣಿಯ ಶಿಕ್ಷಣ",
+  "prompt_id": 1057,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of places: the family home (Lizzie's bedroom, kitchen, hall), the nursery where Mrs. Dickens teaches, the hospital where Rosemary is born, and Mrs. Parker's house, where Lizzie spends one night. The car ride appears only as a transition. Imagined countries and islands are fantasy names, not places the story inhabits. Because the locales are few and the focus stays on home and nursery, the count falls in the two-to-four range rather than the single-location or many-locale options."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in many short exchanges with the mother, father, Mrs. Dickens, and Malefficent, but the bulk of the text is interior reflection, description, and summary of routines. Narration and introspection clearly dominate, so dialogue is present but does not reach a balanced share. The closer alternative is 3, but the long unquoted passages make 2 the better fit."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is a first-person, past-tense account with no explicit acknowledgment of an audience, no 'dear reader' or equivalent, and no narrator commentary on the act of telling. The closest candidate is the rhetorical question 'ಅದು ಅರ್ಥ ಆಗುತ್ತದೆಯಾ?' ('Does that make sense?'), but it reads as a generic rhetorical device rather than an address to the reader as such. The 'ನೀನು' and 'ಕಣೇ' forms are spoken by adult characters to Lizzie, not to the reader. The case is borderline, but the story does not directly address its audience."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven mainly by Lizzie's jealousy and her growing magical behavior after Rosemary's birth. Secondary threads, such as the nursery teacher Mrs. Dickens's assessments, the sprouting plant, and the parents' distraction, support that central arc but do not form multiple interwoven arcs or an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narration is intimate and sympathetic toward Lizzie, who is displaced and dismissed by adults, so the story does not condemn her. However, her resentment escalates into apparent magical harm (the cup, the vine, the thrown blocks) and a wish for Rosemary to disappear, and the ending hints at a dangerous fulfillment. Neither heroic vindication nor a clear tragic-flaw verdict fits; the stance holds sympathy and unease together."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story repeatedly invokes external cultural material. Maleficent, the central doll, is a Disney character referenced across the whole text, and the narrator notes the film it came from. The text also names a brand (Play-Doh, rendered as 'plaidoh') and alludes to the 'Captain' and fairy-tale thorns. However, these references cluster around one figure and are not densely layered across the passage, and much of the texture is interior, figurative, and invented (the imagined lands, the sentient clouds). That makes this several allusions that do not dominate, rather than a very dense allusive texture (5) or allusions that fully shape the passage (4)."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves forward in mostly chronological order: pregnancy, hospital, first week home, the nursery, the blocks incident, the seed-planting, and the climactic night. Temporal jumps are gentle and mostly backward glances, such as 'before Rosemary was born' and recalled 'first' moments, rather than sharp disruptions. The occasional summary leaps ('after the first week', 'after that', 'three days later') are smooth and do not fracture the sequence. A score of 2 reflects the low frequency and softness of the disruptions, not a fully linear narrative."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are mostly rendered through bodily sensations and metaphor rather than labels: her hands grow hot when angry ('ಕೋಪ ಬಂದಾಗ ನನ್ನ ಕೈ ಬಿಸಿ ಆಗುತ್ತದೆ'), her stomach turns to ice ('ನನ್ನ ಹೊಟ್ಟೆ ಹಿಮದಂತಾಯಿತು'), her fingers prickle like sparks, and something inside 'breaks like snow.' Emotions are also carried by metaphors such as the door's 'tak' sound, the 'thick' word 'busy,' and the 'thorns' in words. Explicit labels appear only occasionally ('ಅಸೂಯೆ', 'ಕೋಪ'), and the story does not rely on pure behavioral description or sustained ambiguity."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

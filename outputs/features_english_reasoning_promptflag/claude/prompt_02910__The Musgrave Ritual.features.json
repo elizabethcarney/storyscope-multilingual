@@ -1,0 +1,96 @@
+{
+  "story_title": "The Musgrave Ritual",
+  "prompt_id": 2910,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The text uses a framed, retrospective narrative voice ('the events I am about to describe,' 'Here ends the account') but never directly addresses the reader or audience as 'you,' 'reader,' or similar.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, characters, and events, but it does not require any particular narratorial stance toward the audience. Whether the story avoids direct address is a stylistic choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by descriptive and reflective narration, with only a few scenes containing direct quoted speech, mainly in the confrontation between Rachel and Brunton and a brief exchange with Musgrave.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about Brunton, Rachel Howells, and the Musgrave Ritual, but it does not specify how much dialogue versus narration should be used. A low-dialogue telling is therefore not directly dictated by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage repeatedly invokes external historical and cultural reference points—Norman, the first Stuarts, Sabbath, catechism, Latin, constitutional history, kingship, legitimacy, and the Musgrave Ritual’s Sherlockian inheritance—so allusion is frequent and materially shapes interpretation, though the prose does not depend on a very dense web of named references in every paragraph.",
+      "prompt_driven": true,
+      "prompt_basis": "the ancient Musgrave Ritual",
+      "prompt_reasoning": "The prompt explicitly anchors the story in the Musgrave Ritual material, with named characters and Hurlstone Manor, all drawn from a preexisting Sherlock Holmes context. That setup directly encourages frequent historical and literary allusion as part of the story's frame and inherited setting."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered on Hurlstone Manor and its immediate estate, with repeated meaningful use of a few distinct locales: the manor interior (library, cellar, hidden chamber, servants' rooms), the mere on the grounds, and the nearby village/churchyard. Wales appears only briefly at the end and is not meaningfully inhabited on-page, so this fits two to four locales rather than a broader multi-regional structure.",
+      "prompt_driven": true,
+      "prompt_basis": "the discovery of Brunton, the butler at Hurlstone Manor, whose disappearance is connected to the ancient Musgrave Ritual. Rachel Howells, a housemaid who once loved Brunton, exhibits strange distress and vanishes after throwing a mysterious linen bag into the mere.",
+      "prompt_reasoning": "The prompt directly confines the action to Brunton's disappearance at Hurlstone Manor and Rachel Howells throwing a bag into the mere, which strongly sets the story within a small number of estate-related locations rather than a wide geographic range."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—grief, fury, fear, uncertainty, sympathy, tiredness—especially for Rachel, Brunton, and Musgrave, rather than relying mainly on bodily metaphor, action-only cues, or sustained ambiguity.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt emphasizes motives, strange distress, and desperate actions, it does not require emotions to be conveyed through explicit labels rather than behavior, metaphor, or ambiguity. That expressive mode is a writerly choice."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main plot unfolds mostly in chronological order from autumn 1891 onward. There are some backward-looking summaries about family history, Brunton's years at the manor, and Rachel's prior relationship, plus reflective references to later consequences, but these do not sharply disrupt the forward temporal flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt describes a sequence of connected events after Brunton's disappearance and Rachel's subsequent distress and vanishing, which naturally supports mostly chronological storytelling. However, it does not explicitly require low discontinuity, so the assigned value is not mainly prompt-determined."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Brunton's discovery, concealment, and death around the hidden chamber. Interwoven around it are a limited number of secondary arcs, chiefly Rachel's love-betrayal-revenge/preservation arc and Musgrave's growing understanding of the family trust, but the story does not branch into a large ensemble structure.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story following the discovery of Brunton, the butler at Hurlstone Manor, whose disappearance is connected to the ancient Musgrave Ritual. Rachel Howells, a housemaid who once loved Brunton, exhibits strange distress and vanishes after throwing a mysterious linen bag into the mere. The narrative explores the motives behind Brunton's secret pursuit of the ritual and Rachel Howells' desperate actions",
+      "prompt_reasoning": "The prompt lays out one main mystery with a limited secondary line involving Rachel Howells' feelings and actions. That directly supports a central plot with one or two minor subplots rather than a sprawling ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Brunton is portrayed with sympathy and admiration for his intelligence and inner deprivation, yet he is also shown violating trust, considering theft, and helping cause his own downfall. The narrative neither fully celebrates him as heroic nor condemns him solely through tragic flaw; it preserves moral complexity.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks the narrative to explore Brunton's motives and Rachel's desperate actions and to reveal a dark secret, which encourages complexity, but it does not explicitly require an ambivalent moral stance toward Brunton. The mixed evaluation remains a narrative choice."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "The Days of Our Lives",
+  "prompt_id": 1818,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and reflective, but it never directly addresses a reader or audience as 'you' in the sense of speaking to the reader; second-person instances are generic or quoted dialogue, not reader address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, tone, and approximate length, but it does not require or forbid directly addressing the reader. The absence of fourth-wall breaking is therefore a writer choice, not a direct consequence of the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear, sustained allusions to specific external texts, myths, historical events, brands, or named cultural artifacts. References like Jesus, Victorian novels, medical manuals, or commuter trains function as ordinary situational details rather than explicit allusive texture shaping the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not call for references to external texts, myths, brands, history, or other cultural artifacts. A low allusion density is not directly specified by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly retrospective first-person narration, description, and reflection, with many scenes containing quoted exchanges but these occupy a minority of the total text rather than balancing or dominating it.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt dictates how much of the story should be rendered as direct dialogue versus narration. The reported dialogue proportion comes from the author's execution rather than an explicit prompt requirement."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story is centered in one unnamed town/region, but it meaningfully inhabits several locales within it: the discount grocery, the house and many of its rooms (kitchen, cellar, back room, yard), neighboring property, alley, clinic, and a later station concourse/apartments. This is more than a few sites, but not clearly multi-regional in any sustained way.",
+      "prompt_driven": true,
+      "prompt_basis": "must navigate their desolate shared house, Lois's brutal acts, and his own unraveling memories",
+      "prompt_reasoning": "The prompt explicitly anchors the story in several kinds of places: a 'desolate shared house,' the sphere of 'The Movement,' and the narrator's navigation of Lois's acts and unraveling memories. That setup directly implies more than one meaningful locale within a general setting, though not multiple regions."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters’ emotions are conveyed primarily through observable behavior, tone, gestures, facial changes, and actions—e.g., Lois’s stillness, smiles, violence, trembling control, and the narrator’s hesitation, obedience, crying, and bodily reactions—rather than through direct emotion labels. While there are some internal reflections, the dominant presentation of emotion is through cues and conduct.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to 'explore the creeping horror' and erosion of control and identity, but it does not require emotions to be conveyed primarily through behavioral cues rather than explicit labels or other methods. That dominant expressive mode is a stylistic choice."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narration is highly non-linear and repeatedly destabilizes chronology: the speaker moves between the first meeting, later cohabitation, rituals, violence, aftermath, and present-day reflection, while openly stating uncertainty about durations ('three weeks or three months') and sequence. Memory gaps, contradictory versions of events, retrospective insertions, and dreamlike temporal breaks strongly disrupt straightforward chronological flow.",
+      "prompt_driven": true,
+      "prompt_basis": "his own unraveling memories, questioning what is real",
+      "prompt_reasoning": "The prompt explicitly centers 'his own unraveling memories' and 'questioning what is real,' which directly supports a highly disrupted, non-linear, unstable temporal presentation. Strong chronological discontinuity is therefore mainly prompt-driven."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is dominated by one central arc: the narrator's entrapment, coercion, and compromised complicity under Lois and The Movement. Secondary strands exist—such as the mystery of The Movement's wider operations, vanished neighbors/participants, and the possible fate of specific victims like Mrs. Haskell or the child—but these function mainly as extensions of the main descent rather than as multiple fully independent interwoven subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story about the unnamed narrator's life with Lois, a woman whose erratic rages and violent outbursts are intertwined with strange rituals and a cult-like organization known as The Movement.",
+      "prompt_reasoning": "The prompt mainly specifies one central relationship-horror arc involving Lois, The Movement, the house, and the narrator's eroding identity. It does not call for multiple independent subplots, so having only one or two minor subplots follows from that concentrated setup."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The central protagonist is presented sympathetically as abused, manipulated, and psychologically destabilized, but the narrative also insists on their complicity and refusal to absolve them. The ending preserves guilt, self-scrutiny, and moral contamination rather than casting the protagonist as purely heroic or chiefly condemned by a fatal flaw.",
+      "prompt_driven": true,
+      "prompt_basis": "The narrator, increasingly complicit and detached, must navigate their desolate shared house, Lois's brutal acts, and his own unraveling memories, questioning what is real as the constant ticking of Lois's watch marks their disturbing existence. Explore the creeping horror of a relationship where control and identity are systematically eroded, leading to unthinkable acts.",
+      "prompt_reasoning": "The prompt explicitly says the narrator is 'increasingly complicit and detached' and emphasizes a relationship in which identity and control are eroded, leading to 'unthinkable acts.' That directly supports a morally mixed stance toward the protagonist rather than a heroic one."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

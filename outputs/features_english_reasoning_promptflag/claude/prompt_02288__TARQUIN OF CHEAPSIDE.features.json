@@ -1,0 +1,96 @@
+{
+  "story_title": "TARQUIN OF CHEAPSIDE",
+  "prompt_id": 2288,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains sustained back-and-forth quoted speech between Wessel and Soft Shoes across most scenes, but it is still regularly framed by descriptive narration, action, and summary passages rather than being almost entirely dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets up an urgent encounter between two named characters in one room and includes a demand made by Soft Shoes, which makes some dialogue likely, but it does not explicitly require a dialogue-heavy story or any particular dialogue-to-narration ratio. A value of 4 reflects the writer's execution rather than a direct prompt constraint."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several clear cultural/literary and historical references—Latin, England/Portugal on the globe, London locations like Cornhill and Gracechurch Street, and an explicit reference to Boccaccio—but these allusions enrich the setting rather than dominating the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies London/Cheapside, named characters, and a scholar, which can support historical or literary references, but it does not require explicit allusions such as Boccaccio, Latin, or other cultural references. The density of allusion is therefore a writer choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story primarily inhabits Wessel's rooms, but it also meaningfully evokes a few other physical locales within the same city through the chase narrative: the alley below, the tavern in Gracechurch Street, Cornhill, and the Shambles. These are several distinct places, but not enough to suggest a broad many-locales structure or multiple regions.",
+      "prompt_driven": true,
+      "prompt_basis": "seeks desperate refuge in the cluttered Cheapside dwelling of Wessel Caxter, an indolent scholar. Following the frantic chase through dark London alleys and a narrow escape from two vengeful gallants",
+      "prompt_reasoning": "The prompt directly requires at least a few meaningful locations: a frantic chase through dark London alleys, a narrow escape from two gallants, and refuge in Wessel Caxter's Cheapside dwelling. That setup naturally yields more than one locale but remains within a small set of places."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mainly conveyed through physical states and figurative description: Soft Shoes is introduced as shadow and breathlessness, with a forehead trying to contain a racing heart; his breathing, flushed face, and bright eyes signal feeling. Tension and curiosity are also rendered through bodily behavior and metaphor rather than frequent direct labels.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a desperate refuge, frantic chase, vengeful pursuers, and an unsettling blend of impulses and literary creation, which implies emotional intensity, but it does not dictate that emotions be expressed specifically through embodied sensations and metaphors rather than labels or action. That mode is stylistic."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never speaks to the reader as 'you' in an audience-facing way; all second-person phrasing occurs within character dialogue or free indirect description, not as direct address to the audience.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Nothing in the prompt calls for direct address to the reader or metafictional audience-facing narration. The absence of fourth-wall breaking is not a specific consequence of the prompt; it is simply an unconstrained authorial choice."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Soft Shoes taking refuge and writing the night's events while danger passes. Secondary material exists in minor form: Wessel's essay on borrowed virtue and his intellectual/moral shift, plus the offstage pursuit by Sir Edmund, but these do not develop into multiple fully interwoven arcs.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives a strong central action: pursuit, refuge, then writing the night's events as dawn approaches. It does not ask for subplots, secondary arcs, or ensemble threads. Having one or two minor subplots is therefore not directly specified by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist is a thief and liar, so the narrative does not frame him as straightforwardly heroic. Yet it treats him with admiration for his intelligence, observational artistry, and honesty about his own nature, producing a mixed but ultimately sympathetic moral stance rather than a condemnatory or antiheroic one.",
+      "prompt_driven": true,
+      "prompt_basis": "Soft Shoes, a pursued man, seeks desperate refuge in the cluttered Cheapside dwelling of Wessel Caxter, an indolent scholar ... forcing Wessel to confront the unsettling blend of base human urges and high literary creation unfolding under his roof",
+      "prompt_reasoning": "The prompt identifies Soft Shoes as 'a pursued man' and emphasizes the blend of 'base human urges and high literary creation,' which encourages moral complexity rather than simple heroism or villainy. This directly supports an ambivalent or morally mixed stance toward the central figure."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The frame action unfolds mostly in continuous chronological order within one night, with only modest temporal disruption caused by Soft Shoes recounting and reading earlier events from the same evening. These are embedded retrospective reconstructions rather than sharp, repeated timeline jumps.",
+      "prompt_driven": true,
+      "prompt_basis": "Following the frantic chase through dark London alleys and a narrow escape from two vengeful gallants, Soft Shoes, instead of hiding, demands pen and paper to meticulously write a narrative of the night's events ... as dawn approaches",
+      "prompt_reasoning": "The prompt explicitly structures the story as present-time refuge after a chase, with Soft Shoes then writing a narrative of the night's earlier events as dawn approaches. That framing directly motivates a mostly continuous present action with some embedded retrospection, matching a low but nonzero discontinuity."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

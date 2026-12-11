@@ -1,0 +1,67 @@
+{
+  "story_title": "ಗೋಲ್ಡನ್ ಗ್ಲವ್ಸ್",
+  "prompt_id": 1233,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Quoted speech appears in several scenes (Mickey's advice, the doctor's warning, Annemarie's remarks, the bathroom exchange, the final lines), but the text is dominated by first-person reflection, memory, and descriptive interiority. Dialogue is brief and interspersed in long passages of narration, so it is present but sparse overall. Option 3 overstates the dialogue share, and option 1 ignores the many exchanges."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales: the boxing ring and arena (past), a hospital and doctor's offices, a public library, a childbirth class, the apartment's kitchen, hall, bathroom and basement. These all sit within one city or region, with a snowy winter setting. The mother's call from Germany is mentioned but never inhabited. Because the count exceeds four and the locales stay in one region, the value is 3 rather than 2 or 4."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: the 'Golden Gloves' boxing event, the medical eponym 'Braxton Hicks' contractions, the trainer 'Mickey' (which echoes the Rocky films), and the press clippings and 'Bush Jr.' name. These are scattered across the text rather than forming the passage's main texture. The prose relies mostly on internal metaphor (the bone, the door, the ring as a metaphor for life), so the allusions are present but not dominant, which fits level 3 better than level 2 (only one or two) or level 4 (frequent and shaping)."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and addresses only characters. The second-person 'ನೀನು' is aimed at Annemarie, and the closing address is to the unborn child and to the narrator himself. Nothing addresses the reader or an audience as such, so the allowed value is 'no direct address' rather than 'yes' or 'direct address present'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized around a single central arc: the narrator's fear of harm and his struggle to become a present father. Secondary threads, such as his lost boxing career, his parents' reactions, the childbirth class, and the cellar of old clippings, support that arc but do not develop as independent storylines with their own resolutions. That fits one or two minor subplots better than multiple interwoven arcs or an ensemble."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is treated with sympathy: his injury, trauma, and fear are rendered intimately. The text also exposes his flaws, including his rigid bodily defensiveness, his inability to accept helplessness, and his habit of living inside a 'boxer' identity. The ending is neither heroic triumph nor tragic collapse. He chooses to stay and endure rather than flee, but he remains fearful and vulnerable. That mixed evaluation points to ambivalence rather than affirmation, critique, or subversion."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are mostly conveyed through bodily sensations and figurative images rather than emotion labels. Examples include a chill running through the stomach, hands trembling on the bolt, a jaw held tight, a pen pressing through paper into a black stain, and fear described as a 'mirror shard' or a 'closed box lid.' Explicit naming of fear ('ಭಯ') appears occasionally, and some behavior is shown through action, but embodied sensation and metaphor are the dominant mode across the story."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative moves often between timeframes: the present-tense frame of the pregnancy, the fragmentary memories of the fight and its rounds, the aftermath and career-ending diagnosis, the meeting with Annemarie two years later, a dream sequence, and the basement scene. These shifts recur in nearly every section and are sometimes triggered by sensory cues, such as the sound of the heartbeat or a flash of memory. The jumps are not fully chaotic, though. Each is clearly anchored and the present frame stays recognizable, so the disruption is frequent and noticeable but not the sharpest possible (5)."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

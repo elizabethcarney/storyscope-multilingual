@@ -1,0 +1,67 @@
+{
+  "story_title": "The Tennis Lover",
+  "prompt_id": 1058,
+  "author": "gpt",
+  "features": {
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Almost the entire story takes place in one hotel room in Linz, with the bathroom and corridor as minor extensions. The indoor court, Rabat, and Cluj appear only as memories or future plans, not as places the story actually inhabits. The narrative's physical world stays fixed on that single room."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around one continuous hotel-room conversation. Its secondary threads, the strained relationship with coach Alexei, the Cluj scheduling decision, and Mara's wider worry about what winning means next, are real but subordinate to the central Mara–Adrian dynamic. They do not form multiple interwoven arcs or an ensemble, so 'one_or_two_minor_subplots' fits better than 'no_significant_subplots' or 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Mara's flaws are real: she over-defers to coaches, asks permission, and gets tight under pressure. The narrative frames these as obstacles she is moving past rather than fatal faults. It ends on her resolve to stop 'asking permission from every room,' and Adrian's 'There you are' affirms that growth. The story also shows Mara with warmth, dignity, and competence, and it stops short of condemning her. Some ambivalence about Adrian's dominance and the dynamic's imbalance is present, but the evaluative stance toward the protagonist is affirming."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Most of the middle and later story unfolds as rapid, short-line exchanges between Mara and Adrian, often with no tags or only minimal ones. Narration mainly links these exchanges, supplying gestures, setting, and interiority. The opening and closing contain longer narrative-only passages, so dialogue is not the sole mode. That pattern fits frequent dialogue with narrative linking better than a balanced mix (3) or dialogue dominance with minimal exposition (5)."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is a close third-person narration centered on Mara and Adrian. Its only dialogue is between the two characters, and the narration never turns to a 'you' who is the reader or an audience. The closest address is the generalized 'you' in the narrator's free indirect thoughts about Mara's situation, which is not an address to the reader as such. The story's self-consciousness lies in its tennis-and-intimacy framing, not in any acknowledgment of being read. The feature's allowed values include 'no direct address' and the story fits that value, though the binary instruction asks for yes/no, so this is the closest match to the listed options."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story is largely self-contained and does not rely on external texts, myths, history, or brands. Its few allusive touches are faint and idiomatic: 'the altar' (an implicit sacrificial myth), 'witness for the prosecution' (a legal-drama phrase), and the passing 'prophecy' and 'piety' language. The named places (Linz, Rabat, Cluj) are settings rather than allusions. This is more than none, but it is clearly not a dense or shaping allusive texture, so 'one or two minor allusions' fits best, while 'several allusions but not dominant' overstates how many distinct references there are."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told almost entirely in a single continuous present-moment scene, moving forward in real time from the post-match hotel room through the evening. The only notable temporal jumps are one brief flashback to meeting Adrian in Rabat the year before, a short recollection of the bounce count during the earlier serve, and a closing projection to 'tomorrow.' These are infrequent and mild, and they do not disrupt chronological flow, so the score sits at the low end of the scale rather than the middle."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Mara's emotions are most often rendered through bodily sensation and metaphor: the 'pulse in the throat' and 'damp socks' of competition, a 'finer current' that 'remained tuned to impact,' the 'familiar tightening in her chest,' something in her chest that 'eased,' and Adrian's thumb pressing against her pulse. Behavioral cues (glances, tea, folding clothes) are frequent, and some emotions are named outright ('irritation flared,' 'regretted the jab'), but the body is the story's main channel for interior feeling. The text is not consistently ambiguous or suppressed, since interiority is readily accessible, and 'action only' does not fit given the sustained interior sensation."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

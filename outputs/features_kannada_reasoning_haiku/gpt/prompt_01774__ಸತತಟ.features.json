@@ -1,0 +1,67 @@
+{
+  "story_title": "ಸುತ್ತಾಟ",
+  "prompt_id": 1774,
+  "author": "gpt",
+  "features": {
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story names real places (Martha's Vineyard, Oaxaca) and makes a passing gesture toward an unnamed book or cultural source, but it has no myths, named texts, historical events, or brands that shape the passage. The allusive material is light and mostly geographic, so it fits 'one or two minor allusions' rather than the 'several allusions' or denser options."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narrator directly addresses an audience near the end: \"ನೀವು ಯಾವಾಗಲಾದರೂ ನಾನು ಸುಳ್ಳುಗಾರ್ತಿ ಎಂದು ಕೇಳಿದರೆ, ಹೌದು ಎಂದು ಹೇಳಬಹುದು\" (\"If you ever ask whether I am a liar, you may say yes\"). This is an explicit second-person address to a listener or reader, as opposed to the otherwise close first-person narration. The binary format rule requires \"yes\" or \"no\", so \"yes\" corresponds to the 'direct address present' option. The value list itself is ambiguous, since it mixes 'yes' with 'direct address present'."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's meaningful physical locales are few: the rented house on Martha's Vineyard (with its porch, kitchen, and bathrooms), the beach and town, and the mirror-bathroom space that opens onto a dusty, Oaxaca-like elsewhere. Most of the action stays in the house and island, and the mirror space is a liminal extension rather than a sprawling set of regions, so the count sits in the two-to-four range. The 'many within one region' option is weaker because the many rooms belong to a single house rather than a varied regional landscape, and the multiworld option overstates a single liminal portal."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Most of the text is first-person interior reflection, description, and summary (the sea, the house, the bathroom mirror, the narrator's theories about lies and truth). Quoted speech appears in scattered short exchanges with the mother, father, Elisa, and 'the man,' but these are brief and interspersed with long narrative passages. Dialogue is present throughout but does not approach a balanced or dialogue-driven proportion."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven almost entirely by Jenny's perception of the bathroom, the man, and her lying. Secondary threads exist: Elisa's teasing and her one moment of alignment with the adults, the parents' brittle mood and the man's ties to them, and the family's outings. These stay peripheral and never develop into independent arcs, so 'one_or_two_minor_subplots' fits better than 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Jenny lies, and the narrative explicitly treats her lying as a learned defense and a 'crack' that lets dread in. It does not condemn her. It also does not heroize her: she is a child who misreads or distorts the truth, and her closing claim that she lies 'to preserve, not to see' is self-justifying. The narrative holds sympathy for her and unease about her choices together, which makes the stance morally mixed rather than affirmative, critical, or subversive."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are mostly conveyed through bodily sensations and metaphor rather than labels. Lying produces a cold in the tongue and a 'chill from within' like a window opening in the chest. Fear registers as a tightening, a stomach that seems to collapse, and a body that turns to ice. Emotion is also rendered through images such as a glass that must not break and the wave that reaches the shore. Explicit emotion labels are rare, and the story does not rely mainly on action-only cues or deliberate ambiguity."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story repeatedly disrupts chronological flow. It opens with a retrospective frame, uses prolepsis ('the girl already knew his name', the 'ending already known'), and makes three sharp jumps through the bathroom mirror to Oaxaca and a future or parallel self. The closing section explicitly admits that parts may be out of order. The main summer narrative otherwise moves forward fairly steadily, so the disruption is frequent and sharp but not constant enough for the maximum score."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "ಕಳವಾದ ಬೈರ್ನ್ ಮತ್ತು ಸೀಧ್",
+  "prompt_id": 2601,
+  "author": "gpt",
+  "features": {
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single quest: Las gathers the two offerings, wins the bargain, and recovers Ian. The helper episodes (Morag, the island women, Fiakra) serve this main line and do not develop separate arcs that interweave with it."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative consistently sides with Las. Her grief, refusal to accept the Seidh king's terms, and willingness to pay with her own voice are presented as admirable. The closing passage praises her maternal devotion, and the Seidh are framed as amoral. Her costs are real, but the story endorses her rather than critiquing a flaw or presenting her as ambivalent."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told almost entirely in chronological order, moving through the journey stages (the ferry, the eider down, the tree, the crafting of the harp, the return to the hill) in sequence. The only notable disruptions are the brief flash-forward at the opening, where the mountain path is introduced with a general statement about its later avoidance, and the epilogue, which jumps decades ahead to Lass's old age and Ian's adulthood. These jumps are few, separated by long stretches of linear progression, and they do not scramble the sequence of events, so a low-to-moderate score fits better than a high one."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Neither the narration nor any character addresses the reader or an audience as such. Characters speak to one another in dialogue (Lasse to Morag, the Seedh king to Lasse, Morag to Lasse), and the narrator stays in third person. The closing lines attribute a proverb to the townspeople ('ಊರಿನವರು ಹೀಗೆ ಹೇಳುತ್ತಿದ್ದರು'), which is an in-world saying rather than an appeal to the reader. The story therefore has no direct address, and per the binary format the answer is 'no'."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through several distinct places: the coastal cliff path and village, the northern sea islands with the eider colony, a distant forest 'beyond the mountains' with the breath tree, the Glen river bank where the harp is made, and the underground Sidh hall inside the hill. These are many locales, but they all sit within one imagined coastal-and-mountain landscape rather than spanning multiple distinct regions or worlds. The Sidh hall is a separate otherworld, but it is reached through the hill that the cliff path already anchors, so it does not make the story multiworld."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial, not rare. The Morag exchange, the Seedh king's negotiation, and the trial scene carry much of the plot through quoted speech. However, long descriptive and summarizing passages (the opening landscape, the island journey, the feathers and harp crafting, the closing coda) keep narration dominant. Dialogue neither dominates nor is sparse, so the balanced option fits best."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story is built on folklore allusions that shape its structure: the Sidhe/Seelie-style fairy court (ಸೀಧ್, 'Seelie'), the changeling and fairy-theft motif, the fairy bargain with its tests and three-way choice (akin to Rumpelstiltskin and Faerie-bargain tales), the harp of hair and living wood evoking Celtic and Irish harp legends, and named Celtic and Gaelic-sounding figures (Fiacra, Glen river, Iain, Brenan). These references drive the plot and the moral logic, but they are not so saturated that the text relies on them almost entirely, so 4 fits better than 5. No brands or historical events are present."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensation and metaphor rather than labels. Lasa's grief is rendered as 'her chest was empty' (ಎದೆ ಖಾಲಿಯಾಗಿತ್ತು), 'her stomach went cold' (ಹೊಟ್ಟೆ ಚಳಿಗಟ್ಟಿತು), 'her knees gave way', and a cry described as 'a break in the bones' (ಮೂಳೆಗಳೊಳಗಿನ ಒಡೆತ). Her hope and resolve are rendered as a heart set on fire and a body made straighter by grief. Explicit labels such as fear or sorrow appear only rarely, and behavior alone is not the dominant mode."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

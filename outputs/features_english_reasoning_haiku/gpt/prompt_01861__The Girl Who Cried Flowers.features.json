@@ -1,0 +1,67 @@
+{
+  "story_title": "The Girl Who Cried Flowers",
+  "prompt_id": 1861,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by summary and descriptive narration. Dialogue appears in short, scattered exchanges: the villagers' praise, Panos's rebukes and gentle persuasion, the brief confrontation over the flowers, and a few lines at the end. Most of these are one or two lines, and large stretches pass with no quoted speech at all. That makes dialogue present but clearly secondary to narration, which rules out the balanced (3) and dialogue-heavy (4 or 5) options and fits 2 better than 1, since speech does occur regularly enough to matter."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story names several Greek deities and mythic references: Demeter, Aphrodite, Helios, Athena, and Persephone, plus the 'ancient Greece' setting, asphodel, and amphorae. These give the passage a mythic texture. However, most are brief name-checks or attributions rather than retold myths, and the story's emotional core rests on its invented flower-weeping premise rather than on external texts. That makes the allusions several but not dominant, so a 3 fits better than a 4 or 5."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to a 'you' who is the reader or audience. Its generalizations ('sorrow is not a clay jar,' 'kindness is often only another name...') are aphoristic and impersonal, not addressed to a listener. The only second-person forms appear inside quoted dialogue between characters, such as Panos to Olivia or the villagers' remarks, so no character addresses the reader or audience as such. The value is taken from this feature's own option list, since the binary yes/no rule does not match its listed values."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story stays within one region of ancient Greece, but its meaningful physical locales are few: the courtyard and house with the fig tree, the village where petitioners gather, the coast at evening, and the temple. The hills, fields, and the distant city are mentioned only in passing. That makes about four distinct locales, not a larger sprawl of many places within the region, and nothing approaches multi-regional or multiworld scope."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensation and figurative language. Olivia's grief literally becomes flowers from her eyes, sorrow is described as a spring whose water darkens as one digs, and her heart is likened to an overworked field. Physical sensations carry feeling throughout: her eyes throbbing, her chest scraped hollow, her heart lurching with duty. Explicit emotion labels are rare; the few present ('I am afraid', 'Olivia began to feel shame') are outnumbered by embodied and metaphorical rendering. Behavioral cues appear but are secondary to the sensory and metaphorical texture, and the emotions are not suppressed or ambiguous."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is organized around Olivia's exploitation and her eventual refusal. Secondary threads, such as the quarreling lovers, the widow's reproach, the priests' escalating demands, and the child with coins, are brief and episodic. Panos's sustained tenderness and resentment form one meaningful secondary line, but none of these threads develops into a fully independent arc that interweaves with the main plot. That makes one or two minor subplots a better fit than multiple interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative is sympathetic toward Olivia, but it locates the central problem in her compulsive self-sacrifice: her inability to refuse, her secret self-harm through rehearsed grief, and her confusion of need with duty. The closing line, that her kindness at the price of her soul is 'only hunger people learn to call holy,' explicitly judges that flaw. The story does not present her as heroic in her original conduct, and it does not leave her morally unresolved. It frames her recovery as correcting the flaw, so the stance is critical of the flaw rather than affirmative, subversive, or ambivalent."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves mostly in straightforward chronological order: Olivia's gift, the growing demand, the marriage, the escalating conflict, the climactic refusal, and the aftermath. Disruptions are mild. The opening is a timeless frame, the summary phrases ('At first, her gift made her beloved'; 'For a few months after the wedding') compress time without reordering events, and the closing 'in the years that followed' is a brief prolepsis. Nothing is told out of sequence in a way that disrupts the chronological flow, so the score sits at the low-disruption end of the scale rather than the minimum."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

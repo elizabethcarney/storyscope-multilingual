@@ -1,0 +1,67 @@
+{
+  "story_title": "Paul and Brady Get Hoodoo with the Voodoo",
+  "prompt_id": 1053,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is close third person on Paul and never turns to the reader. Characters address only each other: Brady says 'Listen carefully' to Paul, D.D. gives instructions to her recruits, and Mary speaks to Paul. Brady's line 'Don't tell anyone' is spoken within the story world and is not a direct appeal to the audience. The story is also framed as a fiction without a narrator who addresses an audience. The listed values do not match the binary yes/no format, so I used the closest option that fits the text."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Quoted exchanges are frequent throughout, especially in the cemetery scene, the Brady and Mary banter, and the Kessler house fight. However, many passages are extended narration: the backstory of Vicky and the People's Assembly, the descriptions of the barn, the sculpture studio, and the boiler room, and the montage of training. That is more than 'narrative linking' (option 4), but dialogue is not rare either (option 2), so a balanced mix fits best."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct sites, including Muenster Cemetery, the WUSS campus (Hempel Hall, the union, the art annex, the music building boiler room), a Sauk County dairy barn, the Kessler house, and a Polish bakery safe room. All of these sit within Wisconsin and are linked by roads and Assembly operations. The count goes well beyond two to four locales, but the story never leaves the state, so multi-regional or multiworld options don't fit."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: Paradise Lost and Milton (Renaissance Lit scene), Donne, Le Corbusier, Limoges porcelain, a 'Civil War engraving' simile, a Dorothy nickname that echoes The Wizard of Oz, the Buick, and Lucite furniture. Some of these shape character (Brady's aesthetic vocabulary, the Milton scene). However, the passage's allusive texture is not dominant. Its horror and folklore rely mainly on invented Wisconsin entities, places, and rules (Delbert, Gigi, the People's Assembly, Anton Velek), so the references are frequent but do not carry the passage. That fits 'several allusions but not dominant' better than the denser or more reference-dependent levels."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving forward through a single semester in clearly marked sections (Friday, Sunday, Wednesday, 'two nights later'). Its main disruptions are a single backstory block ('Three weeks ago Paul had been...') that explains how the Vicky party led to the Assembly, brief prospective or retrospective flags ('What followed would later become...', 'Paul would later remember...'), and a few embedded past references (Delbert's 1978 burial, Anton's 1931 clipping, Mary on the library steps last October). These are short and do not scramble the sequence, so the disruption is mild rather than sharp or frequent."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story runs several threads at once: the Mary Rockenfeffer romance and its recurring intrusions into Assembly work, Brady's parallel friendship and his own arc, Vicky's escalating campaign, and a sequence of self-contained cases (zombie cremation, hog barn, faceless statue, haunted violin). These interweave, and Mary is eventually drawn in as a secondary participant, so this is more than one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Paul is flawed (he lies to Mary, avoids confrontation, still pines for her), but the narrative affirms his growth. He acts courageously in the set pieces, accepts responsibility, and ends with the line 'now, unwilling or not, he was one of them.' The story frames his commitment to the community's protective work as admirable rather than tragic, subversive, or morally compromised, so the affirmative reading fits better than the ambivalent alternative."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Paul's emotions are most often rendered through bodily sensation and figurative language: his ribs are struck, a stone settles in him, his heart and stomach react to Mary, his pulse hammers in his neck, and the world 'draws up around a pinhead.' Behavioral cues (rubbing his face, sitting down, shoving his hands in his pockets) are also frequent, and explicit labels such as 'Paul felt sick' appear only occasionally. Embodied imagery is the dominant channel, so it is preferred over the behavior-only, explicit-label, and ambiguous/suppressed options."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "ಮೂರನೇ ದಿನದ ದೀಪಗಳು",
+  "prompt_id": 1061,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial quoted dialogue between Nave and Israfael, but it is also heavily interwoven with descriptive narration, internal reflection, and scene-setting. Neither dialogue nor narration clearly dominates.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a story in Nave's point of view and includes significant interactions with Israfael, so dialogue is likely. But it does not specify the amount of quoted speech versus narration, so the exact balance is a writerly choice rather than a direct prompt requirement."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on the desert fortress, its inner chamber/courtyard, and the surrounding desert; these are distinct but closely linked locales. The broader multiversal visions are shown as images within the fortress rather than visited as separate physical settings.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt strongly centers the story in a single main setting: Nave's sentient castle in a desert. It also mentions the surrounding desert and the castle itself, which supports a small set of closely related locales, but not a precise count of two to four."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few explicit external-reference-like elements, but they are mostly invented cosmology rather than recognizable allusions to real texts, history, brands, or myths. Names and concepts such as 'brhmandas' and 'surya' are internal to the story, so allusive density stays low with only minor allusive texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for external allusions, and its cosmology is original to the story. Any actual density of allusion to outside texts, myths, or history is therefore not supplied by the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is self-contained and does not directly address the reader or audience with second-person apostrophe. Any quoted speech is between characters, not to the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story from Nave's point of view, but it does not instruct the narrator or characters to address the reader directly. Whether there is fourth-wall breaking is a separate stylistic decision."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is dominated by one main arc: Nave’s encounter with Israfael and the gradual integration of multiple universes into her living fortress. There are a few secondary threads—her ancient backstory, the ethics of consent, and Israfael’s own identity—but they function as supporting elaborations rather than fully independent subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires a main arc involving Israfael's arrival and cosmological mission, plus a few supporting elements like Nave's changing perspective and the threat to her world. It does not require separate substantial subplots, so the exact subplot density is not directly determined."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Nave sympathetically but not uncritically. She is powerful, wary, and initially resistant, yet the story also frames her as a wounded figure whose past explains her isolation. By the end she is neither fully heroic nor tragic in a condemning sense; instead, the story presents her and the central situation with moral complexity and partial affirmation.",
+      "prompt_driven": true,
+      "prompt_basis": "ನೇವ್‌ನ ಬದಲಾಗುವ ದೃಷ್ಟಿಕೋಣಗಳನ್ನು ಅನ್ವೇಷಿಸಿ—ಅವಮಾನದ ಭಾವದಿಂದ ಇಚ್ಛೆ ಇಲ್ಲದ ಅರಿವಿನವರೆಗೆ—ಅವರ ಅಧಿಕಾರ, ಉದ್ದೇಶ, ಮತ್ತು ತತ್ತ್ವಶಾಸ್ತ್ರದಲ್ಲಿನ ಆಳವಾದ ವ್ಯತ್ಯಾಸಗಳು",
+      "prompt_reasoning": "The prompt specifies that Nave's viewpoints should shift from humiliation to reluctant understanding, and it frames her against a mysterious visitor with deep philosophical differences. That pushes toward an emotionally and morally mixed treatment, though the final evaluative stance still depends on execution."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly leaps across large spans of time: references to 9,000 years ago, 3,000 years ago, 500 years ago, then a compressed sequence over 51 days, with multiple time jumps and retrospective exposition. These shifts are frequent and clearly disrupt linear chronological flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not explicitly require non-linear chronology or large time jumps. It asks for a story about a specific encounter and evolving viewpoints, but the repeated leaps across centuries are not dictated by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters’ emotions are often named directly in the narration and dialogue (e.g., anger, fear, curiosity, shame, relief, grief), rather than being conveyed only through indirect action or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names emotional states only indirectly through Nave's arc from humiliation to reluctant understanding. It does not require emotions to be stated explicitly rather than shown through action or metaphor, so the dominant mode of emotional expression is not prompt-determined."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

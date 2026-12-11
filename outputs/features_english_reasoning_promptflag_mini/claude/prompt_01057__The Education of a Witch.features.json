@@ -1,0 +1,96 @@
+{
+  "story_title": "The Education of a Witch",
+  "prompt_id": 1057,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never directly speaks to the reader or audience. It stays within Lizzy’s story world without addressing 'you' or invoking the reader explicitly.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story from the perspective of Lizzy",
+      "prompt_reasoning": "The prompt specifies that the story should be written \"from the perspective of Lizzy\" and gives no instruction to address the reader directly, so a no-direct-address narration is a natural consequence of the requested perspective."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is primarily narrated prose with frequent quoted exchanges, but the quoted speech is brief and intermittent rather than driving the majority of the text. Dialogue appears in key scenes, yet narration and interior description clearly dominate overall.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story with several required plot and emotional elements, but it does not specify how much dialogue versus narration to use. The dialogue proportion is therefore a stylistic choice beyond the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small set of recurring physical places: Lizzy’s home/bedroom, the nursery school, the hospital, and briefly the grandmother’s house/garden and the local area around home. These are enough to exceed a single location, but the story does not spread across many regions or countries.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt names a few likely settings indirectly through the required plot: Lizzy's home, her baby sister Rosemary, and Mrs. Dickens at nursery school. That makes a small number of locales likely, but it does not explicitly require the particular spread of places or a two-to-four locale structure."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few clear external-culture references, mainly the Maleficent puppet and a mention of London, but it does not rely heavily on allusion. These references enrich characterization rather than forming a dense allusive network.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly requires \"her Maleficent puppet,\" which creates one clear external-culture allusion. The low allusion density, however, is not directly specified and remains a matter of the writer's broader execution."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on Lizzy’s adjustment to her new baby sister and her discovery of power, with only a couple of minor secondary threads such as nursery school conflict and the parents' divided attention. These support the main arc rather than forming multiple independent subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "feels increasingly displaced after the birth of her baby sister, Rosemary. Follow Lizzy as she clings to her Maleficent puppet, finding solace and validation in the witch's \"kind\" voice and powerful image, especially as her parents and nursery school teacher, Mrs. Dickens, seem to dismiss her burgeoning magical identity. Explore the unsettling convergence of Lizzy's vivid fantasy world and her burgeoning, inexplicable powers, culminating in an act that suggests her wishful thinking might be manifesting in reality.",
+      "prompt_reasoning": "The prompt lays out one main arc—Lizzy's displacement after Rosemary's birth and the convergence of fantasy and powers—with some supporting elements like the nursery school conflict and parental dismissal. That structure closely matches the presence of only minor secondary threads."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately endorses Lizzy. Her jealousy and harmful act are acknowledged, but the story frames her as learning responsibility, empathy, and control over her power, ending with reconciliation and a hopeful, morally affirming resolution.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt frames Lizzy as the central perspective character and asks the story to explore her displacement and magical identity in a way that invites sympathy, but it does not explicitly require the final moral stance toward her to be affirming or heroic. That evaluative ending is a writerly choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly, such as Lizzy feeling 'puzzlement,' 'cold fury,' 'terrible,' 'peace,' and her parents' 'love,' 'guilt,' and 'exhaustion,' rather than mainly implying them through bodily sensation or purely action.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for Lizzy's feelings of displacement and validation, but it does not specify that emotions should be named directly rather than shown through sensation or action. The use of explicit emotion labels is therefore not directly prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it repeatedly jumps forward in time across clearly marked sections (before Rosemary, Rosemary arrives, weeks later, three weeks after arrival, one Thursday, Monday, that night). These shifts are noticeable and frequent enough to disrupt straightforward chronology, though they are not so rapid or complex as to require the highest score.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story and several required stages in Lizzy's experience, but it does not instruct any particular time-jumping structure. The chronological discontinuity is a storytelling choice, not something the prompt explicitly demands."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

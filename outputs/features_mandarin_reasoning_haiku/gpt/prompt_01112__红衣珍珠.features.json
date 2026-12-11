@@ -1,0 +1,67 @@
+{
+  "story_title": "《红衣珍珠》",
+  "prompt_id": 1112,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person close throughout, focused on Vaern and Kyle, and never turns to the reader with 'you' or an explicit audience address. The opening generalizations ('人类习惯把这些东西称作…') describe the world without addressing anyone. The second-person 你 appears only inside dialogue between characters (Kyle to Vaern, Matilda to Kyle), which is character-to-character address, not address to the reader or audience as such."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales (the detective office in Gray Fort, the attic apartment, the Saint Bride old church, the abandoned municipal hospital basement, the rail tunnel mouth, and glimpses of Luomi Bay and New Arden). These all sit within one fictional Three-City region, so it is not a single location, not a small handful of locales, and not multi-regional, international, or multiworld."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is a substantial, recurring element throughout the story: the office banter between Varen and Kyle, the church exchanges with Matilda, the car conversation, and the bedside talk all rely on quoted speech. However, long stretches of narration, including atmospheric scene-setting, action sequences, interior perception, and exposition about the city, take up much of the text. Dialogue is therefore clearly more than 'rare,' but it does not dominate the text or stand as the primary mode, so it fits the balanced mix better than the frequent-dialogue or dialogue-dominant options."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story draws on genre conventions (werewolves, necromancy, a church exorcist, a noir detective setting) but rarely makes explicit, named references to external texts, myths, history, or brands. The few clear touches are minor: the 'movie' transformation ('电影里夸张完整的变身'), the opera-goer simile for the killer, and a passing 'Miss Matilda' name with a 'saint' reference. None of these is dominant or shapes the passage's texture, so the allusive density is low, above 'none' but well short of 'several' or 'frequent'."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told almost entirely in straight chronological order, following one night and the following dawn in sequence. Disruptions are minor and infrequent: a brief prologue-style world overview, a few prolepses ('凯尔以后会长久记得的景象', '后来凯尔怎么回忆，都很难把它们按正常时间顺序排列'), and a dream sequence that shifts mental rather than narrative time. Nothing sharply jumps across time or breaks the flow, so the score sits at the low-disruption end of the scale rather than the midpoint."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main case (missing persons, the Night Tailor) is supported by two secondary threads: the developing bond and trust arc between Warren and Kyle, and the corruption thread implicating the church, port authority, and police. Other cases (the smuggling ship, the law-firm death, the fight-club madness) are only mentioned and never developed, so they don't count as substantive subplots. Two threads fit better than an ensemble of interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Warren is sympathetic: he protects Kyle, mourns his own dangerous instincts, and is framed as loyal. But he kills a suspect with his bare hands, executes the Night Tailor after the threat is neutralized, and kills a middleman. The narrative explicitly refuses to offer innocence or redemption ('not clean, not redemption, only direction'), presenting him as a morally compromised protector rather than a heroic or purely antiheroic figure."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily sensations and figurative comparisons. Examples include Bai Wen's 'throat rolling' (喉头滚了一下), knuckles going pale, Kyle's cold sweat and racing heart, and the pain described as 'a white light exploding in the chest.' Emotional states are also rendered as metaphors, such as 'a red-hot nail driven into his mind' and 'a dark river flowing under ice.' Explicit labels like '惊惧' or '恐惧' appear only occasionally, and pure action-only depiction is secondary, so the embodied and metaphorical mode dominates."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

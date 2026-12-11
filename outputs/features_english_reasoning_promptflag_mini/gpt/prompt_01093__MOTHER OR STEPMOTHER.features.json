@@ -1,0 +1,96 @@
+{
+  "story_title": "MOTHER OR STEPMOTHER",
+  "prompt_id": 1093,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience as 'you'; all second-person usage is absent, and the story remains fully third-person without explicit audience address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt never asks for direct address to the reader, and it specifies a short story about the Havildar and the custody dispute, which naturally fits third-person narration. So the absence of fourth-wall breaking is not specifically mandated, only compatible with the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is almost entirely self-contained. It uses no clear external literary, mythic, historical, or brand allusions beyond ordinary cultural details like a station clock, temple tank, and orphanage, which function as scene-setting rather than explicit references.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the subject matter and setting, but it does not require any allusions to external texts, myths, history, brands, or cultural artifacts. The low allusion density is therefore a stylistic choice rather than a direct prompt requirement."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "Dialogue is frequent and central to the conflict, especially during the confrontation and resolution, but it is still framed by substantial narrative exposition and description, so it does not fully dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt emphasizes a tense confrontation and an 'unexpected understanding' between the two women, which encourages dialogue, but it does not explicitly require a particular dialogue-to-narration balance. The frequent dialogue is a storytelling choice beyond the prompt's direct specifications."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story is overwhelmingly centered on one main locale: Platform Number Three at a railway station. Although it briefly mentions the nearby caravan ground, temple tank, bazaar, and the train interior, these are secondary references tied to the central station scene rather than fully developed separate settings.",
+      "prompt_driven": true,
+      "prompt_basis": "a fierce custody dispute on a chaotic train platform",
+      "prompt_reasoning": "The prompt strongly anchors the story in one main place: 'a chaotic train platform.' That makes a single-primary-location story directly prompt-driven, even if the scene can include nearby station features."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is tightly centered on one main dispute—two women contesting motherhood of a single child—with only a few minor supporting threads (the station setting, Bhairon Singh's past experience, the train departure). There are no fully developed secondary arcs interwoven at comparable weight.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story about the Havildar's attempts to resolve a fierce custody dispute on a chaotic train platform between a Banjarin woman, who has nurtured an infant for seven months, and the child's birth mother, who once abandoned it but now demands it back. Focus on the Havildar's struggle to define true motherhood amidst accusations of theft and abandonment, leading to an unexpected understanding of care between the two desperate women as the train departs.",
+      "prompt_reasoning": "The prompt centers the story on one main conflict: the custody dispute between the two women, with the Havildar trying to resolve it. It does not specify additional subplots, so the lack of significant secondary arcs follows directly from the prompt's singular conflict focus."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative does not frame the protagonist as wholly heroic or flawed; instead, Bhairon Singh is shown as limited by legal thinking but ultimately wise and compassionate. The story’s moral stance is mixed and reflective, emphasizing the complexity of truth, motherhood, and mercy rather than a simple celebration or condemnation.",
+      "prompt_driven": true,
+      "prompt_basis": "Focus on the Havildar's struggle to define true motherhood amidst accusations of theft and abandonment, leading to an unexpected understanding of care between the two desperate women as the train departs.",
+      "prompt_reasoning": "The prompt asks for the Havildar's 'struggle to define true motherhood' and an 'unexpected understanding of care' between the two women, which implies a morally complex, non-binary treatment of the protagonist's judgments. That makes an ambivalent or mixed moral stance toward the Havildar directly prompt-based."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly linear, but it includes several temporal shifts: brief backstory recaps for Sita, Rukma, and Bhairon Singh, plus an earlier memory of Bhairon’s own family. These are meaningful but not constantly disruptive; the narrative still returns quickly to the present station scene, so the jumping across time is moderate rather than frequent or sharply fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require flashbacks or any specific handling of time beyond the present dispute and the train's departure. Any moderate chronological discontinuity is therefore a writerly choice rather than something demanded by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story often states emotions directly, e.g. 'red as if she had either not slept or had spent all morning weeping,' 'her voice cracked,' 'Bhairon Singh felt irritation rise,' 'the word orphanage struck them both with visible horror,' and 'For the first time, Rukma’s expression changed...'. These are explicit emotional labels rather than only body-language hints or fully suppressed emotion.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a dramatic conflict about abandonment, care, and motherhood, but it does not specify how emotions must be conveyed. Using explicit emotion labels is an authorial choice rather than a direct consequence of the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

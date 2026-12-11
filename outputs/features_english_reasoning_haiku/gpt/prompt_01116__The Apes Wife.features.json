@@ -1,0 +1,67 @@
+{
+  "story_title": "The Ape's Wife",
+  "prompt_id": 1116,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Dialogue appears in several sustained exchanges (the museum scene with Jack, the sideshow with Mrs. Haskell and the barker, the tent confrontation), but most of the text is interior narration, memory, and descriptive passages. Speech is present throughout but makes up a minority of the text, so it fits 'rare but present' better than a balanced mix."
+    },
+    "STY_ALL_017": {
+      "value": 5,
+      "reasoning": "The story is built on explicit references to King Kong (1933): Skull Island, Denham, Jack Driscoll, Ann Darrow, the ship Venture, the Eighth Wonder of the World showman line, the Megaprimatus Kong placard, and the Midtown Manhattan incident. It also invokes Beauty and the Beast, the 'ape girl' sideshow culture, museum diorama conventions, and the skyscraper and train-car imagery of the film's climax. The narrative depends on readers recognizing these sources to grasp its premise and its critique of how the original story was retold. The density is sustained throughout rather than occasional, so the top value fits better than 'frequent allusions that shape the passage.'"
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around Ann's fractured consciousness, with a few secondary threads running alongside it: Jack's backstory of complicity and betrayal, Denham's promotion, the sideshow manager Haskell, and the villagers' offerings. These are substantive enough to matter to the emotional architecture, but they are subordinate to the protagonist's central struggle rather than forming multiple interwoven arcs or an ensemble plot."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative sympathizes with Ann and affirms her final act of self-definition: refusing the names, scripts, and roles imposed on her ('I am not your bride... I am not your headline'). Although she is shown as wounded, complicit in her own repetition at times, and uncertain, the text frames her endurance and refusal as a moral victory rather than as a tragic flaw, subversion of heroism, or morally mixed portrait."
+    },
+    "SET_LOC_011": {
+      "value": "5_multiworld_or_multiverse",
+      "reasoning": "The story moves among Skull Island, a Manhattan museum, a Newark sideshow tent, a Coney Island boardwalk, and a Pacific ship. It explicitly frames these as separate 'versions' and 'worlds,' and the climax takes place in a 'seam where all the worlds overlapped.' Because the locales are presented as coexisting alternate realities rather than only a sequence of places in one world, the multiworld value fits better than multi-regional, though the physical geography alone would also support the multi-regional option."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The story jumps across time and place constantly and abruptly. Jungle waking, museum alcove, sideshow tent, and memory flashes overlap without transition, often within a single paragraph. Scene transitions happen mid-sentence ('the jungle scene went dark. Not with night. With indoors.'). The narrative explicitly rejects sequence ('The fracture no longer sequential but simultaneous'), and the ending loops back to the opening line through a montage of alternate versions. Disruption is pervasive rather than occasional, so the top of the scale fits."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The story has no narrator address to the reader, but in the sideshow tent Ann directly addresses the spectators as an audience: she tells them, \"I won't tell it that way anymore,\" then delivers a speech beginning \"I was taken. That part is true,\" and calls out the crowd's appetite for her story. The barker Haskell also opens with \"Folks, you are about to hear...\". These are diegetic audiences, but the speech explicitly confronts the act of audiencing and the consumption of her story, so it reads as direct address to the audience as such. The alternative, \"no,\" would hold if the diegetic audience were excluded from the question."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly rendered through bodily sensation and figurative language rather than named feelings. Examples include the name moving through her 'like a hidden hook,' a 'wound opening,' 'relief and terror mingling,' 'her throat tightened,' 'heart leaping,' and 'something in her recoiled.' Explicit labels appear (e.g., 'Fear was there,' 'I'm tired'), and behavioral cues such as her laughter turning into a sob are common, but the dominant mode is embodied and metaphorical. Explicit labels are not dominant, behavior-only description is too sparse, and the emotional states are not consistently ambiguous or suppressed."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

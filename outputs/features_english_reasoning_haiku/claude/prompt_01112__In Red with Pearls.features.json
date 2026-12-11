@@ -1,0 +1,67 @@
+{
+  "story_title": "In Red, with Pearls",
+  "prompt_id": 1112,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial throughout, especially in Parts One, Three, Four, and Seven, with extended exchanges between Warren and Kyle and with Celeste and Vesper. However, large stretches are narration: the descriptive opening, the Hanford reach and combat sequences in Part Two, the Vesper confrontation and its aftermath in Part Five, the closing reflections, and the appendix. Narration is not merely linking dialogue, so the balance sits in the middle of the scale rather than at the dialogue-heavy end."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct sites: the Columbia riverbank, the Jadwin Avenue office, the Hanford reach boulders, Celeste's Court Street shop in Pasco, Kyle's Kennewick apartment, Ben and Mercy's house, and the converted grain building. All of these sit within the Tri-Cities and eastern Washington region. Montana (the Marrok) and Spokane (the gunsmith) appear only as remote mentions, so the story never leaves the region in any meaningful way. That rules out the single-location, few-locale, and multi-regional options."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "Nothing in the story addresses the reader as a reader or audience. Second-person 'you' appears only in dialogue aimed at Warren or Kyle, or in generalizing observations about characters. Kyle's addendum is addressed to Warren, a character, inside the in-world case file. The 'Note on the Tri-Cities' is expository and never speaks to the reader. The narration stays in close third person throughout, so the story does not break its fictional frame to address whoever is reading."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: the Manhattan Project and Cold War history behind Hanford, brand names (Wranglers, the F-250, Thai food from a named restaurant), Hollywood zombie movies, a Latin incantation (\"Aperire sine signo\"), and in-world nods to other fiction (the Marrok, Ben and Mercy). These are spread across the text and add texture, but none is elaborated at length or drives the plot. The Hanford history is the most substantive, yet it functions as setting rather than a shaping allusion. That fits 'several allusions but not dominant' better than the denser 'frequent allusions that shape the passage' level."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is most often rendered through bodily sensation and figurative language rather than labels. Recurring images include the 'cold thing in his stomach,' prickling at the back of the neck, hackles rising, hands shaking after a shift, and the wolf's instincts surfacing. Behavioral cues such as Kyle's crossed arms and set jaw appear too, but they usually accompany a physical or metaphorical description. Explicit labels like 'I was scared' are rare, and the story is not consistently ambiguous or suppressed, since feelings are clearly conveyed."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The Nguyen/Hollow Mage case is the central plot. Secondary threads are present but thin: the Pasco runaway and the fae territorial dispute appear only in the closing section and are not integrated into the main action, and the Collector thread stays open as a hook. The Warren–Kyle relationship develops alongside the case, but it is an emotional arc rather than a separate plot line. Together these amount to one or two minor subplots, not a set of interwoven arcs or an ensemble structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately validates Warren. His choice to go into the stronghold, despite the risk, is framed as right, and his lethal action is described as 'necessary' and as the work of someone who 'had made up his mind.' Kyle's addendum affirms that 'that's who you are,' and the closing chapters present Warren's loyalty and protectiveness as admirable. The story acknowledges the cost, including the shaking hands, the grief, and the 'best available outcome' that still feels like defeat, but that cost is absorbed into a heroic frame rather than presented as a critical flaw or moral failure. The ambivalence is real but secondary to the overall positive evaluation."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told almost entirely in chronological order, with each Part advancing directly from the last. The few disruptions are mild: the time skips between Parts (\"Three Weeks Later\"), the brief foreshadowing in Kyle's \"if something happens to me\" speech, and the Appendix case file and addendum, which step outside the narrative frame. These occur only a handful of times and none sharply breaks the forward flow, so the score sits at the low end of the scale rather than the middle."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

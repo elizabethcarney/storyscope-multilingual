@@ -1,0 +1,67 @@
+{
+  "story_title": "ಮ್ಯಾಗಿ ಮೆರಿವೆದರ್‌ನ ಶ್ರೀಮಂತ ಅನುಭವ",
+  "prompt_id": 1081,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is substantial and recurs across scenes (the car exchange, the Floquet and Preston exchanges, the Sergei conversations, the tea-table debate), but long passages of lyrical description, memory, and interior reflection (the opening city passage, the Magnamont grounds, the Nashville recollections, the closing letter) take up a large share of the text. Neither form clearly dominates, so a balanced mix fits better than frequent dialogue with narrative linking."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct locales: Magnemont, the estate near Chantilly, with its salon, gardens, library and corridors; Paris, where Maggie studies, works and returns at night; and Nashville, which is a recurring remembered setting. The Magnemont estate is the main stage, so the count is more than one but well under many, which points to two to four rather than a single location or a multi-regional spread."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit cultural references: Baudelaire, Debussy, jazz, Sorbonne, a Hungarian rhapsody, a Greek temple ruin, the Nashville 'song city' image, and the Tennessee horsemanship question. These are spread across the text rather than forming a dense allusive fabric. The narrative relies mainly on its own imagery and on the protagonist's language struggle, so the allusions are present but not dominant, which fits the 'several allusions but not dominant' level better than 'frequent' or 'very dense'."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and stays inside Maggie's perception. It never turns to a 'you' who is the reader or audience. The 'you' forms that appear are spoken dialogue between characters (Henry's 'Remember,' Serge's 'Vous allez tomber dedans,' Maggie's 'vous êtes bien silencieuse' exchanges), so they address other characters, not the reader as such. The story also has no authorial asides or direct appeals to a listener. The list gives 'no direct address' and 'yes, direct address present' as labels, but the format rules require 'yes' or 'no', so I used 'no' for the absence of direct address."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot follows Maggie's struggle with language and belonging at Magnemont. Secondary threads exist: Serj's background as a man between cultures, the rumored Italian count and Polish widow engagement, and Henry and Clare's social maneuvering. These are sketched rather than developed into full arcs, so they read as minor subplots rather than an ensemble of substantive interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative sympathetically tracks Maggie's growth. She moves from silence and self-doubt to finding her own voice, and the closing passages affirm that her voice need not imitate others. The story portrays her fears and failures with compassion rather than critique and does not present her as morally compromised or subversive. Its evaluation of her is warm and validating, though it stops short of idealizing her as flawless."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion in the story is mostly rendered through bodily sensation and figurative language rather than labels. Maggie's anxiety appears as a dry tongue 'like a dry wood piece', a trembling hand, an empty stomach, a stiff neck and cold hands. Her inner state is carried by metaphors such as language as 'cats' that escape and the tongue as 'dry wood'. Explicit labels like 'ಭಯಪಟ್ಟಳು' (she feared) occur only occasionally. Behavioral cues such as silence, blushing and tears are present but usually come with a bodily or metaphorical framing. Suppression is not the dominant mode because the narration does reveal feelings."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves mostly in straight chronological order across one Sunday, from the car ride to the estate, through lunch and tea, to the drive home and Maggie's night in Paris. Disruptions are mild and well signposted: brief flashbacks to Nashville kitchens, the Paris language months, and a phone call with her mother are embedded within the present action and return smoothly. Serge's predictions about the afternoon's events are a small temporal twist, but they are framed as forecasts and do not scramble the sequence. The jumps are frequent enough to notice but not sharp enough to disrupt the flow, which fits a 2 on the scale."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

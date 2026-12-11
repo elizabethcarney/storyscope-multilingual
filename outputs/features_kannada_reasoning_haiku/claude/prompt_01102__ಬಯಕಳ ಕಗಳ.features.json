@@ -1,0 +1,67 @@
+{
+  "story_title": "ಬಿಯಾಂಕಾಳ ಕೈಗಳು",
+  "prompt_id": 1102,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by lyrical, interior narration and descriptive passages about Bianca's hands. Quoted speech appears only in brief, scattered exchanges (the price of the lily, the offer of the upper floor, the towel, the question about the hands, the final confession). Dialogue is present but sparse, so option 2 fits better than option 1 (which would require almost no speech at all) or option 3 (balanced mix)."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is consistently third-person and never speaks to a 'you' who is the reader. The second-person 'ನೀನು' appears only in dialogue, where Bianca and Ran address each other, and the closing italicized coda describes the mother from outside the story. Nothing addresses the reader or audience as such, so the answer is 'no' (the feature's allowed values list 'no direct address' and 'yes', but the format rules require yes or no)."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story moves between two meaningful physical settings: the small-town flower shop where Ran works and first meets Bianca, and the secluded old house on the edge of town, with its kitchen, terrace, garden, and back room. The dream temple is brief and imagined rather than a physical locale, so it does not add a third real place. The shop and the house are distinct enough to count as separate locales, so the story is more than a single location but stays within one town and region."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has few explicit allusions to external texts, myths, history, or brands. It draws on general cultural imagery (temple, priestess, incense, mantra, sacred offering, a 'ದೇವತೆ' or goddess framing) and possibly a Shakespearean-sounding name (Bianca), but these are diffuse, implicit, and not developed as allusions that shape the passage. Nothing rises to frequent or dense allusive texture, so the best fit is one or two minor allusions."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story centers almost entirely on Ron's fixation on Bianca's hands. Two secondary threads recur: the mother's watchful presence and her hidden photograph box, and the brief mention of an earlier suitor who failed to understand Bianca. Neither becomes a full arc, so they fit 'one or two minor subplots' better than 'no significant subplots' or 'multiple interwoven arcs.'"
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative lends Ron's devotion a lyrical, sacred tone and ends on a note of calm acceptance. It also frames his surrender as 'adhīnate' (subjugation), notes Bianca's memory lapses, and shows the mother's quiet recognition of a troubling pattern. Ron is neither plainly heroic nor cleanly condemned. He is sympathetic yet unsettling, so the stance is morally mixed rather than affirmative, critical, or subversive."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly conveyed through bodily sensations and figurative language rather than labels. Rano's heart trembles and his chest pounds, tears fall, and his breath slows. Bianca's hands are described through metaphors like a prayer, a goddess, a sacred script, and a priestess lifting incense. Explicit labels such as 'fear,' 'humiliation,' or 'joy' appear only occasionally. Behavioral cues are present but are usually tied to sensory or metaphorical description, and emotions are not consistently ambiguous or suppressed."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story moves almost entirely in chronological order, progressing from an October Tuesday through the fourth month, December, and March, with section headers marking clear time advances. Disruptions are rare and mild: the brief dream in Part 6, the mother's recollection of a previous suitor, and the photographs of Bianca's hands from her past. These are small backward glances that do not fracture the overall linear flow, so the score sits at the low end of the scale."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

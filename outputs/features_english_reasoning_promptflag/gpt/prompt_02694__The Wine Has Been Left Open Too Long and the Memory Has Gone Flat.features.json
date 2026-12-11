@@ -1,0 +1,96 @@
+{
+  "story_title": "The Wine Has Been Left Open Too Long and the Memory Has Gone Flat",
+  "prompt_id": 2694,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to 'you' as the reader or audience, and characters address each other or groups within the story ('Delegates') rather than the external reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify whether the story should address the reader or break the fourth wall. A lack of direct address is a stylistic choice by the writer, not something required by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by narration, description, and internal reflection, with occasional stretches of direct quoted speech between Stileen and attendants, Orujen, Enhedu, and officials. Dialogue is clearly present but occupies a relatively small proportion of the total text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about Stileen attending a gathering and presenting a sound, but it does not require any particular balance between dialogue and narration. The relatively low amount of dialogue is therefore a writerly execution choice."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is centered on Vindemiatrix Σ, especially the Maelstrom Labyrinth, but it meaningfully moves through several distinct spaces there: descent/docking area, registration chamber, amphitheaters/corridors, rest cell, and exterior ledge. Other places are mentioned only in backstory, not inhabited in the present action.",
+      "prompt_driven": true,
+      "prompt_basis": "Stileen attends the Sonority Gathering in the Maelstrom Labyrinth on Vindemiatrix Σ",
+      "prompt_reasoning": "The prompt explicitly fixes a major setting at the Sonority Gathering in the Maelstrom Labyrinth on Vindemiatrix Σ, which strongly constrains the story toward a limited number of locales within that event-space rather than many regions or worlds. The assigned value reflects that prompt-supplied setting frame."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes only one or two clear external/cultural allusions, most notably the star/astronomical name 'Vindemiatrix' and the name 'Enhedu,' which faintly evokes historical/literary naming traditions. Most names and references are internally invented rather than drawing on shared external texts or myths, so allusion is present only in a minor way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt supplies an invented science-fantasy setting and character names but does not ask for allusions to external texts, myths, or history. Any low allusion density comes from the writer's handling, not from an explicit prompt requirement."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Stileen’s attempt to present a universal death-lullaby at the Sonority Gathering. Secondary material exists—her encounter with Orujen and the counterpoint conflict with Enhedu, plus background on the Gathering’s other presentations—but these function as limited supporting arcs rather than multiple fully interwoven ensemble subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story following Stileen, an ancient being seeking the \"sweet sleep\" of final death after eons of existence in a universe plagued by ennui. Stileen attends the Sonority Gathering in the Maelstrom Labyrinth on Vindemiatrix Σ, intending to present a sound that she believes will release everyone from the coil of mortality. Explore Stileen's profound weariness and her mission to bring about the ultimate end, even as other delegates present sounds of both destruction and rebirth.",
+      "prompt_reasoning": "The prompt establishes a central plot: Stileen seeks final death and attends the Gathering to present a sound, while other delegates present destructive and rebirthing sounds. That setup directly encourages a main arc with a small number of supporting counterpoint threads rather than many unrelated subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative grants Stileen deep dignity, sympathy, and philosophical seriousness, but it also shows her plan as overreaching and ethically suspect because she mistakes her own exhaustion for universal consent. The ending neither condemns her as purely villainous nor celebrates her as fully heroic.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story following Stileen, an ancient being seeking the \"sweet sleep\" of final death after eons of existence in a universe plagued by ennui. Stileen attends the Sonority Gathering in the Maelstrom Labyrinth on Vindemiatrix Σ, intending to present a sound that she believes will release everyone from the coil of mortality. Explore Stileen's profound weariness and her mission to bring about the ultimate end, even as other delegates present sounds of both destruction and rebirth.",
+      "prompt_reasoning": "The prompt frames Stileen as profoundly weary and on a mission to end mortality for everyone, while also introducing other delegates associated with destruction and rebirth. This inherently sets up ethical complexity rather than a straightforward heroic stance, so an ambivalent or morally mixed treatment is mainly driven by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration directly names characters’ emotional states and conditions—e.g., Stileen is described as 'exhausted,' 'tired,' feeling 'anger,' 'hope,' and later a 'familiar dimming.' Although there are also metaphors and behavioral cues, direct labeling is the most common mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires the story to explore Stileen's profound weariness, but it does not dictate how emotions must be expressed stylistically—whether by explicit labels, bodily imagery, behavior, or ambiguity. The assigned mode is therefore not prompt-determined."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narration is mostly anchored around Stileen's arrival and presentation at the Gathering, but it repeatedly makes substantial jumps into vast stretches of prior time—forgotten ages, seventeen eons of searching, former identities, old relationships, and a distant memory from fourteen billion years earlier. These shifts are frequent and clearly non-linear, though they remain intelligible rather than maximally fragmented.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story following Stileen, an ancient being seeking the \"sweet sleep\" of final death after eons of existence in a universe plagued by ennui.",
+      "prompt_reasoning": "Because the prompt defines Stileen as 'an ancient being' who has existed for 'eons' and asks the story to explore that weariness, it directly invites substantial reference to vast prior stretches of time. That makes frequent backward temporal movement a prompt-driven feature."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 4,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

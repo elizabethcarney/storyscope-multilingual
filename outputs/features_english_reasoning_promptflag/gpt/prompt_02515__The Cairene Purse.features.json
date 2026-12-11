@@ -1,0 +1,96 @@
+{
+  "story_title": "The Cairene Purse",
+  "prompt_id": 2515,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The frame text directly addresses the audience with phrases like 'If you want, I can continue immediately with Part II,' which explicitly speaks to the reader/user.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies subject matter, setting, narrator, and themes, but it does not require direct address to the reader or any fourth-wall-breaking technique. That is a stylistic choice beyond the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The passage is primarily narrated, but it contains many extended direct-speech exchanges with Hamdi, Um Safiya, Yusuf, and Beatrice’s recorded voice, making dialogue frequent rather than rare or balanced exactly evenly.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about a narrator searching for his sister and exploring certain claims and losses, but it does not specify how much of the prose should be dialogue versus narration. A dialogue-heavy or narration-heavy balance is left to the writer."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains one or two minor explicit cultural-historical references—e.g., Saint George, Ptolemaic Upper Egypt, and a Christ mural—but it is not densely allusive and does not rely on external texts or myths to structure its style.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "Although the prompt includes historically and culturally specific material such as Aswan, Cairo, and an ancient observatory, it does not explicitly require allusions to external texts, myths, or cultural artifacts at any particular density. The assigned allusion level reflects execution rather than a direct prompt requirement."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of connected places: Port Said in recollection, the train journey south, and especially multiple key sites within Aswan/the western quarter including the station, widow’s house, tea stall, survey station, quarry path, and underground stair. These function as a few major locales within one story movement, not a single site and not a broad multi-regional sprawl.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly centers the story in 'a decaying Aswan' and also mentions a 'Cairene purse,' but it does not require the story to meaningfully inhabit exactly two to four locales. The number and spread of distinct locations are narrative choices."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main action proceeds mostly in chronological order from Adel receiving messages to arriving in Aswan and descending the hill, but it includes several clear retrospective movements: family history, five years of separation, his wife's death, the lost child, and Beatrice's earlier arrival in Aswan. These flashbacks interrupt linear flow in a noticeable but not highly fragmented way.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires exploration of personal loss, the sister's claims, and the narrator's struggle to reconcile rationality with fantastical events, which may invite backstory, but it does not explicitly require a moderate level of chronological discontinuity or flashback structure."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Adel's search for Beatrice and the mystery of the hill. Secondary material exists—especially Adel's grief over Nora and their dead child, plus the siblings' estranged history—but these function as supporting arcs rather than multiple fully interwoven ensemble subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt includes a main search plot plus themes of alien encounter, hidden observatory, and personal loss, but it does not mandate a particular subplot density. Having one or two minor subplots is a compositional choice rather than a direct consequence of the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Adel is treated sympathetically as dutiful, grieving, and intellectually serious, but the narrative also highlights his emotional avoidance, lateness, skepticism, and strained family history. The stance is neither fully heroic nor condemnatory, but mixed and psychologically complex.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the narrator's struggle to reconcile his rational understanding with his sister’s harrowing, fantastical claims of an alien encounter, a hidden ancient observatory, and profound personal loss",
+      "prompt_reasoning": "The prompt asks to 'Explore the narrator's struggle to reconcile his rational understanding with his sister’s harrowing, fantastical claims' and mentions 'profound personal loss,' which directly encourages a conflicted, psychologically complex presentation rather than a purely heroic one. This supports an ambivalent or morally mixed stance toward the protagonist."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions and inner states directly—e.g., grief, irritation, fear, unease, resentment, desperation—rather than relying mainly on bodily metaphor, action-only cues, or suppression.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies emotionally weighty material such as 'harrowing' claims and 'profound personal loss,' but it does not require emotions to be conveyed through explicit labels rather than action, metaphor, or suppression. That mode of expression is stylistic."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

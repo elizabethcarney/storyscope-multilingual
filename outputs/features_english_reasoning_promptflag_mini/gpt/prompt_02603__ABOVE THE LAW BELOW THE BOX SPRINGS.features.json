@@ -1,0 +1,96 @@
+{
+  "story_title": "ABOVE THE LAW, BELOW THE BOX SPRINGS",
+  "prompt_id": 2603,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story has a substantial amount of narration and description, but also many quoted exchanges between characters, especially during the investigation and arrest scenes. Dialogue is neither rare nor dominant, making it a balanced mix.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "false The prompt asks for a short story about Comfort Tobias and Chief Homer Pugh investigating the mattress-tag theft, but it does not specify how much dialogue versus narration to use. The balanced mix is a stylistic choice by the writer."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly stays in the Washburn house, but it also meaningfully moves to several other nearby places: the town restaurants, county roads, Stovall farm/Turkey Creek area, Harkness Bakery, and the abandoned tourist cabin. These are multiple locales, but all within one region rather than different regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "\"Detail the subsequent investigation by Chief Homer Pugh, whose pursuit of the culprits, Beau Stubbs and Doxy Nash—a duo with marzipan license plates and a penchant for paying restaurant bills with mattress tags—unravels a world where the law is as absurd as a horse whispering back and a bakery thief is shot for sucking jelly from doughnuts.\"",
+      "prompt_reasoning": "true The prompt explicitly names several places that the story must visit: the Washburn home, restaurants, county roads, Stovall farm/Turkey Creek area, Harkness Bakery, and an abandoned tourist cabin. That makes multiple locales within one region directly prompt-driven."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never speaks to the reader as 'you' or otherwise directly addresses an audience; it stays in third person and only occasionally uses rhetorical asides directed internally to the prose, not to the reader.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "false The prompt never requests direct address to the reader, nor does it indicate a second-person or audience-addressing mode. 'Short story' and the listed events do not require fourth-wall breaking."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage contains several clear cultural/literary echoes and mock-epic touches—'old operetta,' 'judge in church,' 'republic,' 'legal tender,' and comic civic language—but it is not dominated by direct references to specific external texts, myths, or brands. The allusions support the tone without becoming the main texture.",
+      "prompt_driven": true,
+      "prompt_basis": "\"unravels a world where the law is as absurd as a horse whispering back and a bakery thief is shot for sucking jelly from doughnuts\"",
+      "prompt_reasoning": "true The prompt explicitly requires absurd, mock-legal imagery and specific bizarre details, including a whispering horse and a bakery thief shot for sucking jelly from doughnuts. Those unusual elements strongly drive the story's allusive, referential texture."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the mattress-tag theft and its investigation; there are a couple of side developments—the strange horse testimony and the bakery shooting—but they remain secondary and do not form fully interwoven major arcs.",
+      "prompt_driven": true,
+      "prompt_basis": "\"unravels a world where the law is as absurd as a horse whispering back and a bakery thief is shot for sucking jelly from doughnuts\"",
+      "prompt_reasoning": "true The prompt itself builds in secondary material beyond the main mattress-tag theft investigation by including the absurd horse and bakery-thief material, which naturally supports minor side arcs or subplots alongside the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately frames Comfort Tobias and Chief Pugh positively: they uphold order, solve the case, and restore lawful order. The protagonist Comfort is treated as steadfast, sensible, and morally right rather than flawed or subversive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "false The prompt centers Comfort Tobias and Chief Homer Pugh, but it does not explicitly say they should be portrayed as heroic, morally upright, or ultimately affirmed. That evaluative stance is a narrative choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story often states emotions directly with labels like 'frowned,' 'felt a profound weariness,' 'tears,' 'smiled,' and 'almost tender,' rather than leaving them mainly implied through pure action or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "false The prompt does not specify how emotions should be rendered, only that the story should follow certain characters and events. Using explicit emotion labels is a stylistic decision, not something the prompt requires."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story mostly proceeds linearly, but it includes several clear jumps and retrospective moves: opening with a long prior-duration account of Comfort's years in the house, then moving back to 'the night before,' then advancing through investigations over two days, and later summarizing court proceedings and a week-later wrap-up. These shifts are noticeable and interrupt straightforward chronology, but they are not extremely fragmented or heavily non-linear.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "false The prompt requires a short story about the investigation and mentions certain events, but it does not call for flashbacks, time jumps, or any particular chronology. The discontinuous ordering is up to the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 3
+    }
+  }
+}

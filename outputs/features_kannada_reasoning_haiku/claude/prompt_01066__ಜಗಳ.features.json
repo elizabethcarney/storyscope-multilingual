@@ -1,0 +1,67 @@
+{
+  "story_title": "ಜಗಳ",
+  "prompt_id": 1066,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has few explicit allusions to external texts, myths, history, brands, or cultural artifacts. Dragons and demon kingdoms are generic fantasy motifs rather than references to specific works. 'Mr. Puffs' is a stock cat name with a faint echo of a familiar pet-name convention, and 'Warmly' and 'Dr. Percy' are invented names. The one or two possible echoes are minor and do not shape the passage, so the value is 2 rather than higher."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is frequent throughout, especially in the exchanges with Dan, his mother, Mrs. Bevan, and Dr. Persey. However, several passages are substantial narration and description: the opening reflection, the description of the house 'Warmly' and its rooms, the tree-branch scene, and the closing reflection. Dialogue does not dominate, and narration is not minimal, so the balance is best described as mixed rather than frequent-with-linking."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story stays within one town ('ಊರು'). It moves through several distinct spaces: the playground slide, Dan's house 'Warmly' with its book-strewn front room, kitchen, upstairs bedroom, hallway, front garden, and backyard tree, plus the narrator's home and the town road. These are many meaningful locales, but all lie within a single small town, so they are not two to four separate places or multiple regions."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator (Vivarak) speaks only in first person, and his second-person 'ನೀನು' is always addressed to in-story characters such as Dan, Mike, or the plant doctor. Nothing in the text turns to the reader or an audience as such, and there are no framing addresses like 'you, dear reader.' The format rules call for a strict yes/no, but the feature's own value list offers 'no direct address,' which is the closest accurate option, so I used it."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story has several secondary threads: Mike's bullying and its implied cause in his older brother, Dan's dead father and the tree platform they built, Mrs. Bevan and her 'Mr. Puffs' ghost-cat motif, and the narrator's family reactions. None of these is developed into a substantial arc with its own rising and falling action. They work as episodic vignettes that color the main friendship plot, which fits 'minor subplots' rather than a multi-thread interwoven structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrator is presented warmly and admiringly. He stands up to Mike's group, is praised for courage ('ಧೈರ್ಯವಂತ'), and is rewarded with a friendship, a creative partnership, and a sense of belonging. His one questionable act, throwing mud at Mike, is acknowledged only lightly and never weighed as a serious flaw. The closing celebrates his life as 'ಅಪೇಕ್ಷಿಸಿದಷ್ಟು ಅಸ್ತವ್ಯಸ್ತ ಮತ್ತು ಭವ್ಯ', so the narrative's evaluative stance toward him is affirmative rather than critical, tragic, or ambivalent."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. It moves from the playground fight to Dan's house, the afternoon of drawing, the evening on the tree, and the next morning with Dr. Percy. The opening is a brief in-medias-res moment with a small prolepsis ('Dan was not yet my friend'), and the closing section summarizes later weeks and the summer's seventeen poems. These are mild, clearly signposted leaps rather than disruptive, sharp shifts, so the score is low but not minimal."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator renders feeling mostly through physical sensation and figurative language: blood tastes like 'old, rusted copper coins,' Mike is described as 'a thick cloud' that blocks sunlight, and pain arrives as 'a wave' after the black eye is remembered. Characters' inner states are often read from bodily signs such as laughter, a sigh, a soft smile, or a 'neutral, trained' expression. Explicit emotion labels do appear occasionally ('ಅಳುತ್ತ ಓಡಿದ' / crying, 'ಅಚ್ಚರಿ' / surprise), but they are less frequent than the sensory and metaphorical rendering. Behavior-only and suppressed/ambiguous options fit less well because the narration regularly names sensations and uses vivid analogies."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

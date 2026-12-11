@@ -1,0 +1,96 @@
+{
+  "story_title": "汽车炸弹",
+  "prompt_id": 1941,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration stays within the storyworld and never speaks to the reader or audience directly; any second-person forms are absent.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a third-person short story about Nel and Alex; it does not ask for direct address to the reader. So the absence of fourth-wall breaking is not something the prompt explicitly required, even though it is compatible with the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is intensely atmospheric and metaphorical, but it makes no clear references to external texts, myths, historical events, brands, or recognizable cultural artifacts. Its imagery is original and self-contained rather than allusive.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies setting, mood, conflict, and resolution, but it does not require any external allusions to texts, myths, history, brands, or cultural artifacts. The low allusion density is therefore a stylistic choice by the writer, not a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The story mainly unfolds in one primary physical locale: a car parked in a nearly empty supermarket parking lot in Dublin during the rain. There are brief references to past waiting scenes elsewhere, but the current action stays almost entirely inside this single setting.",
+      "prompt_driven": true,
+      "prompt_basis": "在一个寒冷、下着雨的都柏林夜晚，内尔坐在车里等她的情人亚历克斯……在停车场里爆发的激烈对峙……在这辆车的狭小空间里重新确认他们之间的联结",
+      "prompt_reasoning": "The prompt strongly centers the action in a single place: 'in a car' and 'in this car's small space' during 'a cold, rainy Dublin night,' with the confrontation happening 'in the parking lot.' That directly supports a story mostly confined to one primary locale."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial quoted back-and-forth between Nel and Alex, especially in the central conflict and reconciliation, but it is still framed by extensive narration, scene-setting, and interior reflection, so dialogue is frequent rather than dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a confrontation and reconciliation between Nel and Alex, which naturally invites a good deal of dialogue. However, it does not specify the proportion of quoted speech versus narration, so the exact balance is a writerly choice rather than directly mandated."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is driven almost entirely by one central conflict: Nell's frustration over Alex's chronic lateness and the emotional imbalance in their relationship. There are no fully developed secondary plotlines; only brief backstory references to prior missed meetings that support the main arc.",
+      "prompt_driven": true,
+      "prompt_basis": "随着亚历克斯迟迟不来，以及她自己暗自翻腾的怨气不断累积，她变得越来越恼火。描写他们在停车场里爆发的激烈对峙……并最终带来一次原始而热烈的和解",
+      "prompt_reasoning": "The prompt outlines one main conflict—Nel waiting, growing angry, then confronting Alex, followed by reconciliation. It does not ask for any secondary plotlines or subplots, so a story with little or no subplot structure follows directly from the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist's anger as justified but also shows her impulsiveness and emotional volatility, while Alex is negligent yet genuinely remorseful. The ending favors mutual understanding rather than condemning or heroizing either person, so the stance is morally mixed and nuanced.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a confrontation fueled by Nel's anger and Alex's confusion, ending in reconciliation. That sets up a morally mixed situation, but the nuanced evaluative stance toward Nel specifically is not explicitly dictated; it is an interpretive choice made in the telling."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The story frequently names emotions directly, such as anger, resentment, apology, confusion, fatigue, and hurt ('愤怒', '委屈', '困惑', '歉意', '疲惫'), rather than relying mainly on physical metaphor or purely behavioral cues.",
+      "prompt_driven": true,
+      "prompt_basis": "随着亚历克斯迟迟不来，以及她自己暗自翻腾的怨气不断累积，她变得越来越恼火。描写他们在停车场里爆发的激烈对峙，这场冲突被内尔的愤怒和亚历克斯的困惑所点燃，并最终带来一次原始而热烈的和解",
+      "prompt_reasoning": "The prompt explicitly names the emotional states that must drive the story—Nel's growing anger and Alex's confusion, plus the later reconciliation. Using direct emotion labels is therefore strongly supported by the prompt's stated emotional focus."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear and anchored in one continuous evening, but it repeatedly jumps backward to earlier waiting incidents (ten, twenty, forty-three minutes ago; two weeks ago; previous repeated lateness). These flashbacks are clear and meaningful, yet they are limited in scope and do not create a highly fragmented timeline, so the disruption is moderate-to-strong rather than extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt suggests a continuous evening scene with a buildup from waiting to confrontation to reconciliation, but it does not require flashbacks or time jumps. Any chronological discontinuity beyond the basic progression is a storytelling choice, not an explicit prompt demand."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

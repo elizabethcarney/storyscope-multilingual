@@ -1,0 +1,67 @@
+{
+  "story_title": "ಇದಕ್ಕೆ ಯಾವುದೇ ಶೀರ್ಷಿಕೆ ಇಲ್ಲ",
+  "prompt_id": 1078,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct quoted speech is very sparse. It appears only in a few places: the narrator's inner-voice line \"ಮನೆಗೆ ಹೋಗುತ್ತಿದ್ದೇನೆ,\", the mother's remembered sentence, and the stranger's two brief questions (\"ಯಾವ ಸ್ಟಾಪ್?\") and his reply (\"ಮುಂದಿನದಕ್ಕೊಂದು ಬಳಿಕ\"). The rest is overwhelmingly interior reflection and descriptive narration. Dialogue is therefore rare but present, not balanced, frequent, or dominant."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is anchored in the night bus, which dominates the narrative. It also meaningfully inhabits the stop and the empty street outside, where the narrator steps down and stands in the cold air. Home is a recurring, imagined destination that the narrator walks toward at the end. The story spans roughly two to three distinct physical spaces, but it does not range across a region or multiple worlds."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The story has very few explicit allusions to external texts, myths, history, brands, or cultural artifacts. The clearest are the 'blue ticks' on phone messages, a reference to a messaging app's read receipts, and the English phrase 'without it,' which is a borrowed idiom rather than a citation. The 'burnout' term and the 'ancient mountaineering' simile are weak or generic references, not sustained allusions. Its imagery is mostly personal and sensory (the hospital light, the bus engine, the woman's hair). With only one or two minor allusions, the passage fits the 'one_or_two_minor_allusions' level rather than the higher levels where allusion shapes the text."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story is a single interior monologue during one bus ride. The woman ahead and the large man beside the narrator serve as atmospheric foils and prompts for reflection, not as characters with arcs of their own. The only other thread is brief memory (the mother's remark, the earlier months of exhaustion), which supports the main line rather than forming a subplot. The 'one or two minor subplots' option overstates the secondary material, and the ensemble option does not apply."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is treated with sympathy and is not heroized. His withdrawal from others, his habit of postponing ('nantara') and his self-erasure are presented as both understandable responses to burnout and as a form of 'erasure' that deepens his isolation, which is a mixed evaluation. The ending gives him a modest, earned step (he responds to the stranger, gets off, and walks home) without a triumphant resolution, so the narrative neither affirms him as a hero nor condemns him as a tragic flaw-bearer. It also does not adopt a subversive or anti-heroic stance; it stays compassionate toward him throughout."
+    },
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "The narration repeatedly shifts into second-person generic address ('ನೀವು'), speaking to the reader rather than only to the narrator's own experience. Examples include 'ನೀವು ಯಾರೊಂದಿಗೂ ಮಾತನಾಡದೆ... ತಿಳಿಯುತ್ತೀರಿ' ('you come to know without speaking to anyone'), 'ನೀವು ಅತ್ತೇ ಬಿಡುವುದಿಲ್ಲ... ನೀವು ಕೇವಲ ಒಳಗಿನಿಂದ ಹಿಡಿತ ಬಿಡುತ್ತೀರಿ' ('you don't even cry... you simply let go from within'), and 'ನೀವು without it ಇದ್ದಾಗಲೂ ಕೆಲಸಕ್ಕೆ ಹೋಗುತ್ತೀರಿ' ('even when you are without it, you go to work'). These passages invite the reader into the experience. The address is generic rather than an explicit 'dear reader' gesture, so confidence is moderate, but the 'you' is more than incidental."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely a single continuous timeline: one night on a bus, with the stops, the woman's exit, and the narrator's final walk unfolding in order. Temporal disruptions are infrequent and mild. The narrator reflects on how the exhaustion began over weeks or months, recalls his mother's sentence, and speculates on the routines of his daily life. These passages are blended smoothly into the present scene rather than cutting sharply across it. A score of 2 reflects occasional, gentle analepses without any abrupt or disorienting leaps."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are conveyed mainly through bodily sensation and metaphor rather than labels. Fatigue is rendered as sand in the neck, muscles pulled like sticks, lead in the nerves, and a fog gathering at the edges of vision. Emptiness is a 'burnt-out ember' and 'ash-less' heat, and the cold spreads through the body. Explicit emotion words like 'ಭಯ' (fear), 'ನಾಚಿಕೆ' (shame) and 'ಅಸೂಯೆ' (envy) appear only occasionally and briefly, so explicit labels are not the dominant mode. Behavioral cues are present but are often accompanied by bodily description, and the emotions are not consistently suppressed or ambiguous."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

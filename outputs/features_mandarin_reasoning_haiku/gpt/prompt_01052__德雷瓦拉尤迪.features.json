@@ -1,0 +1,67 @@
+{
+  "story_title": "德雷·瓦拉·尤·迪",
+  "prompt_id": 1052,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly first-person reflection, summary, and description. Direct quoted speech appears only in a few brief exchanges: the confrontation with Dawud (\"达乌德·沙阿\", \"是你\", \"你以为我死了吗？\", \"不要叫我兄弟\", \"她死的时候，比你现在勇敢\"), the trial word \"巴达勒\" and \"复仇\", and the warder's question. Most of the judge's and other characters' speech is reported indirectly or paraphrased. Dialogue is therefore rare but clearly present, which fits option 2 better than option 1 (almost none) or option 3 (balanced)."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks only in first person as a confession, and his second-person address goes to characters inside the story: the wife (\"你就这样吗？\"), Dawud (\"兄弟\"), and God in the closing prayer. Nowhere does he address the reader or an audience as such, such as with \"dear reader\" or \"you who listen.\" The closing \"我把名字丢在风里\" is a self-directed statement, not an appeal to a listener."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several cultural and historical references: the Pashtunwali concepts of namus (honor) and badal (revenge), the Afridi and Abazai tribal names, the colonial border posts, Sikh soldiers, the British courtroom and gallows, and the cities of Peshawar, Kohat, Lahore, and Rawalpindi. It does not draw on myths, literary texts, or brands, and it has no sustained intertextual web. These references add historical and ethnographic texture, but they do not dominate the passage, so 'several allusions but not dominant' fits better than frequent or very dense allusive texture."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many named places: the Sulaiman mountain village, the border checkpoint near Nowshera, Peshawar, Kohat, Bannu, Rohat's prison, Rawalpindi, and the court. Nearly all of them sit within one broad northwest frontier and Punjab region of British India. The crossing from tribal highlands into British India is a meaningful shift, but it stays inside a single regional geography, so it does not reach the multi-regional or international scale of option 4."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is told mainly in chronological order from the narrator's youth through the murder, the betrayal, the years of pursuit, and the final confrontation. The opening is a present-tense frame that sits outside the main sequence, and the narrator occasionally looks ahead with brief prolepses (e.g., 'the one who truly pushed me into the abyss had not yet acted'). Still, these jumps are signposted and do not fragment the flow. The sequence stays easy to follow, so the disruption is mild rather than sharp or frequent."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly rendered through bodily sensation and figurative imagery rather than labels or bare action. The narrator's rage is a 'fire' in the chest and later 'charcoal under ash.' Fear and shock appear as 'blood ringing in the ears' and 'a heart with cracks.' The wife's reaction is 'eyelashes trembling like a startled horse.' Grief and emptiness come as 'a barren wasteland' and 'cold ash.' Explicit labels do occur ('I felt no joy,' 'exhaustion'), but they are less frequent than these embodied and metaphorical renderings. Pure behavioral description and consistent suppression do not describe the text, since the narrator's inner states are frequently and vividly externalized through the body and metaphor."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The narrative is tightly focused on one line: the protagonist's revenge against Dawud after the wife's killing. Secondary elements such as the elders' advice, the prison episode, the boy, and the guard appear briefly and serve the main arc rather than developing as independent, substantive threads, so no significant interwoven subplots are present."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The story frames the protagonist's rigid adherence to honor (namus) and vengeance (badal) as the root of his ruin. He kills his wife on unverified suspicion, is betrayed, and kills Dawud out of the same code. In the closing reflections he admits his first true crime was killing the innocent wife and concludes that devotion to honor and revenge leaves only barren ground. The text evaluates him through his own tragic error, though his grief and his sense of having been wronged keep the judgment from being purely condemnatory."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      }
+    }
+  }
+}

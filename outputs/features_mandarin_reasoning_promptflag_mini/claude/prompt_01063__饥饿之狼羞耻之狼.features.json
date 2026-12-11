@@ -1,0 +1,96 @@
+{
+  "story_title": "饥饿之狼，羞耻之狼",
+  "prompt_id": 1063,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a few external-reference-like elements in the form of quasi-cultural and genre signals (e.g., 'mechanical/cog city,' 'clock wolf,' 'factory-like machinery'), but it does not rely on many explicit allusions to named texts, myths, historical events, brands, or recognizable cultural artifacts. Its worldbuilding is mostly original and self-contained.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly supplies a highly specific invented setting and required elements like \"钟狼卢珀·基夫里安\" and \"闪闪发光的维克斯·特拉西利亚城,\" plus unusual customs such as eating oil instead of prey and the hidden place where clock-people rewind their mainspring. That strongly encourages original worldbuilding, but it does not require or name outside texts, myths, history, brands, or cultural artifacts, so the low allusion density is not directly prompt-imposed."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story is mostly narrated prose with several substantial quoted exchanges between the wolf and Luper, but dialogue does not dominate the text. The narration clearly carries most of the scene-setting, interior reflection, and plot progression, while dialogue appears at key moments.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about the wolf's journey and experiences, but it does not specify how much dialogue versus narration to use. A balanced mix is therefore a stylistic choice by the writer rather than a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits at least three distinct locales: the snowy forest where the wolf begins and ends, the city of Vix Trasilia where most of the middle action occurs, and the hidden door/chamber where the wind-up maintenance happens. These are more than one but clearly fewer than many or regional/world-spanning settings.",
+      "prompt_driven": true,
+      "prompt_basis": "一只孤狼在他那覆盖着冰雪的森林中因饥饿而虚弱，跟随钟狼卢珀·基夫里安前往闪闪发光的维克斯·特拉西利亚城。探索这只狼如何与这座城市奇特的习俗周旋，从以油代替猎物进食，到钟族必须秘密给自己的主发条倒回的隐秘羞耻之屋",
+      "prompt_reasoning": "This is directly tied to the places named in the prompt: the wolf's snowy forest, the city of Vix Trasilia, and the hidden shame house where the clock beings rewind themselves. Those explicit locations naturally yield a story with two-to-four meaningful locales."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story never speaks to the reader or audience in the second person; all address is between characters within the narrative.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt only specifies the story content and does not ask for direct address to the reader. The absence of fourth-wall breaking is therefore not something the prompt explicitly determines."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is structurally centered on one main arc—his rescue, adaptation to the clockwork city, discovery of its hidden maintenance system, and decision to leave. There are no substantial secondary plotlines interwoven beyond small supporting threads about the city's rules and his observations.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires one main arc: a weak, hungry wolf goes to the city, confronts its customs, discovers the hidden shame house, and questions the cost of artificial perfection and his own identity. It does not require any separate secondary plotlines, so the low subplot density is not directly prompt-driven."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist sympathetically but not as a conventional hero; he is a hungry wolf whose self-preservation and rejection of the city's hypocritical perfection are affirmed, yet the ending is more reflective than triumphal. The story offers a morally mixed stance rather than a purely heroic or antiheroic judgment.",
+      "prompt_driven": true,
+      "prompt_basis": "讲述一只孤狼在他那覆盖着冰雪的森林中因饥饿而虚弱，跟随钟狼卢珀·基夫里安前往闪闪发光的维克斯·特拉西利亚城。探索这只狼如何与这座城市奇特的习俗周旋，从以油代替猎物进食，到钟族必须秘密给自己的主发条倒回的隐秘羞耻之屋，这一切都促使他质疑他们人工完美的真正代价，以及他自身的身份。",
+      "prompt_reasoning": "The prompt frames the wolf as a suffering, hungry protagonist who must \"质疑他们人工完美的真正代价，以及他自身的身份,\" which supports a reflective, morally mixed ending rather than a simple heroic or villainous stance. This evaluative ambiguity follows from the prompt's thematic setup."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly linear, following the wolf from the forest into the city and then back out again, with only small time markers like 'the ninth day,' 'every seven days,' and 'the next morning.' These are temporal shifts, but they are limited and do not strongly disrupt chronological flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt describes a single short story arc moving from the snowy forest to the city and then into the hidden chamber. It implies a mostly linear sequence of events, but it does not specifically require only minor time jumps, so the exact degree of chronological discontinuity is a writerly choice."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story mostly conveys characters’ inner states through their actions, pauses, posture, and physical details (e.g., silent pauses, precise steps, yellow-brass eyes, bodily decline) rather than through direct emotion labels. Emotions are implied by behavior and imagery more than explicitly named.",
+      "prompt_driven": true,
+      "prompt_basis": "一只孤狼在他那覆盖着冰雪的森林中因饥饿而虚弱，跟随钟狼卢珀·基夫里安前往闪闪发光的维克斯·特拉西利亚城。探索这只狼如何与这座城市奇特的习俗周旋，从以油代替猎物进食，到钟族必须秘密给自己的主发条倒回的隐秘羞耻之屋，这一切都促使他质疑他们人工完美的真正代价，以及他自身的身份。",
+      "prompt_reasoning": "The prompt focuses on the wolf's physical weakness, his navigation of strange customs, and his questioning of identity and perfection. It suggests emotion communicated through actions, bodily states, and observation rather than through explicit emotion labels, so this mode of expression is substantially prompted."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

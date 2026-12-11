@@ -1,0 +1,67 @@
+{
+  "story_title": "ಚಾರ್ಲ್ಸ್ ಎಮಿಲ್ ಜಾಕ್ ಮರಗಳ ನಡುವೆ ಕೋಳಿಪಾಲನೆ",
+  "prompt_id": 1800,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is dominated by first-person reflective narration and description. Direct speech appears only in a handful of brief quoted lines: the narrator's soothing words to the hen, the father's single remark about stitching, and a few short phrases such as 'ಅದು ಹೌದು' and 'ಬದುಕು'. Dialogue is therefore present but rare, which fits better than 'almost no dialogue' because these quoted utterances are meaningful and recur at key moments. It falls short of the balanced, frequent, or dominant levels."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator reflects on his father, his past self as Ovid, and the hen Slash-Throat, but never addresses the reader as 'you' or acknowledges an audience. The one close address, 'ಬದುಕು' (live), is spoken to the hen, not to the reader. The closing remark that 'no one may have written down this scene' is a general reflection, not a direct appeal to a reader. The binary format requires 'no' because no direct address to the reader occurs."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story is anchored mainly in the narrator's present-day backyard coop and kitchen on a single evening, but it also meaningfully evokes a second physical place: England, the father's homeland, recalled through a childhood memory of his care for an injured hen. The imagined 'Jangiri Mahal' coop and the Ovid-inspired fantasy are mental constructions rather than inhabited locales. Because the story moves between a small number of distinct places (village/home, kitchen, and remembered England), it fits 'two to four locales' better than a single primary location, though it stays well short of a multi-regional or multiworld scope."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story repeatedly uses external references that shape its meaning. The protagonist names the rooster Sherlock, the narrator imagines himself as Ovid (the poet of transformations) in a dedicated passage, and the text invokes Roman poets, Mughal palaces, Puranic gods, and a 'mythic' father figure. The Ovid thread structures the narrator's self-reflection, so the allusions are more than occasional decoration. However, they do not overwhelm the passage the way a very dense allusive texture would, since the story's core is the everyday act of caring for an injured hen. That makes 4 a better fit than 5."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main thread follows the narrator's care for the injured hen Slash-Throat. Two secondary strands run alongside it: Sherlock the rooster's territorial posturing and the fight that caused the injury, and the memory of the narrator's father stitching a hen in childhood. Both are brief and serve the central theme rather than developing as full interwoven arcs, so this fits better than multiple interwoven subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrator first imagines himself as a grand poet-king figure (Ovid, a palace-court creator) but the story sets that self-image aside and affirms a humbler, caregiving heroism modeled on his father. The narrative does not criticize him for a flaw or undercut him ironically. It ends by endorsing his choice of quiet, nurturing labor as a worthy and honorable form of masculine virtue, so the stance is affirmative rather than subversive, tragic, or morally mixed."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is mostly anchored in a linear present (the evening's treatment of Slash-throat), but it makes several clear shifts backward: the naming origin, the childhood memory of the father stitching a hen, and the past phase of imagining himself as Ovid. Each jump is signaled and returns to the present, so the flow is disrupted, but not fragmented. That places it at a moderate level, above the mostly linear 1-2 range but well below the sharp, repeated dislocations of a 4-5."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are mostly conveyed through bodily detail and figurative language rather than explicit labels. The narrator's fear is shown through the hen's body ('ಭಯದಿಂದ ಮರದಂತೆ ಗಟ್ಟಿಯಾದ ಚಂಚು', 'ವೇಗದ ಉಸಿರು'), and the narrator's inner state is rendered as 'ಭಯ ಮತ್ತು ಭಕ್ತಿಯ ಮಧ್ಯೆ ಅಲುಗಾಡುತ್ತ' and 'ಅರ್ಧ ಆರೈಕೆ, ಅರ್ಧ ಒಪ್ಪಿಗೆ'. The father's composure is shown through his hands, breathing rhythm, and facial concentration, with sorrow and alarm negated rather than named. Behavioral cues are present but are usually wrapped in sensory or metaphorical framing, and explicit emotion labels are rare."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

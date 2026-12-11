@@ -1,0 +1,67 @@
+{
+  "story_title": "ಸೂಚನೆಗಳು",
+  "prompt_id": 1374,
+  "author": "claude",
+  "features": {
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several external references: brands (MacBook, Apple, Rode Caster microphone), places (Seattle, Oregon, New Mexico), a drug (mescaline), and cultural artifacts like ring lights, live streams, and social-media stories. However, these are mostly incidental props and setting details rather than literary, mythic, or historical allusions that shape the passage. Their density is noticeable but not dominant, and the texture relies on interiority and figurative language rather than external references, so 'several allusions but not dominant' fits better than 'frequent allusions that shape the passage'."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in only a few places: a brief quoted work instruction and a memory of Mindal's invitation in section one, a short introduction and Arlo's quoted remark in section two, Elo's instruction in section six, and the phone exchange in section eight. Most sections (three, four, five, seven, nine, ten, eleven) are almost entirely interior reflection and description. Dialogue is present but clearly subordinate to narration, so it is not balanced (3) or frequent (4)."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of sites: the narrator's office (where she retypes legal documents), Mindal's apartment with its ring lights and streaming setup, the narrator's own home with its kitchen window, and a park bench near the office. The Seattle bar, Arlo's Oregon cabin, and New Mexico are mentioned as past or offstage places rather than inhabited locales. Because the story stays within a few close, repeated spaces and does not travel across regions, the count sits in the two-to-four range rather than the broader 'many within one region' category."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator speaks only to herself and to characters in the story: Mindal, Arlo, and Mr. L. No passage addresses 'you' the reader or an audience as such. The live-stream audiences (the thirty-seven viewers, the user 'Nyantl') appear only as diegetic viewers, not as an address to the reader. The closing 'ಮುಗಿಯಿತು' is a plain end marker, not an address. The value 'no direct address' fits. Because the binary format allows only 'yes' or 'no', I used 'no'."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main line is the narrator's internal choice between returning to Mindal's influence and staying in her office job. Two secondary threads run alongside it: Arlo's disappearance into Oregon, which is reported second-hand and never resolved, and Mindal's pattern of restarting her life and her new project. Both are real but underdeveloped, and neither has its own scenes or turning points. Since the story has only a couple of minor threads rather than multiple developed arcs or an ensemble, 'one_or_two_minor_subplots' fits better than 'multiple_interwoven_subplots_or_ensemble_arcs'."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is neither framed as a heroic figure nor condemned for a tragic flaw. She is candid about her own motives, including boredom, loneliness, and the pull of freedom, and she recognizes both the appeal and the fragility of Mindal's lifestyle. The ending withholds a verdict, closing on a small, unresolved sense of consolation rather than a clear choice. This evaluative openness points to moral ambivalence rather than affirmation, condemnation, or an antiheroic subversion."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotions are mostly conveyed through bodily sensations and figurative images rather than labels or pure action. Examples include fingers 'stopping' while the mind runs, a 'shift' felt at the chest or mind when Arlo's words are heard, a 'dropping' sensation, the tone of a laugh compared to light under fatigue, and the metaphors of breaking the water surface and a branch snapping. Explicit labels such as 'ಅಳು ಬಂದಿತ್ತು' and 'ತಲ್ಲಣಿಸಿತ್ತು' appear, but less often. Behavioral cues like the phone being turned face-down are present but serve mainly as vehicles for the embodied and metaphorical feeling. Ambiguity is also present, but the dominant mode is embodied and figurative."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story is largely chronological at the chapter level, moving from the present-day office to the Ayro and Mindal past, then back to the present. Memory interjections recur often: the 'last Tuesday' livestream call in chapter one, the Ayro introduction and three-month stretch in chapters two and three, the mescaline night in chapter seven, and the rain-night recollection in chapter six. The transitions are mostly smooth and signposted by memory cues rather than abrupt jumps, so the disruption is frequent but not sharp. That places it at the middle of the scale."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

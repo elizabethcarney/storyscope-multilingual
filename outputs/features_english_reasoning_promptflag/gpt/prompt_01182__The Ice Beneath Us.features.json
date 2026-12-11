@@ -1,0 +1,96 @@
+{
+  "story_title": "The Ice Beneath Us",
+  "prompt_id": 1182,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The first-person narrator recounts events to an unspecified audience but never explicitly addresses 'the reader' or an audience directly with second-person appeals or asides.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify any direct address to the reader or any metafictional framing. A first-person narrator is implied by 'the narrator,' but whether the story breaks the fourth wall is a separate stylistic choice not required by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains no clear explicit allusions to outside texts, myths, brands, or major cultural artifacts. References are largely generic and local (priests, Montana, courthouse, hardware store), so the style does not rely on external allusive texture.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt sets a situation, characters, setting, and tone, but it does not require or forbid references to external texts, myths, brands, or cultural artifacts. Having no clear allusions is therefore not directly caused by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains substantial direct quoted speech across many scenes, especially between Nate and Claude, but narration, description, reflection, and retrospective exposition clearly occupy at least as much space. Dialogue is prominent without dominating the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires two characters in a tense shared situation and mentions 'bitter accusations,' which makes some dialogue likely, but it does not determine the specific dialogue-to-narration ratio. A balanced mix is a writing choice beyond the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—fear, anger, guilt, regret, panic, hatred, misery, and softened recognition—rather than relying mainly on implication alone. While there are also bodily and behavioral cues, explicit labeling is the most common mode.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks the story to explore guilt, dissolving camaraderie, accusations, paranoia, and whether their guilt will push them, but it does not prescribe the mode of emotional expression. Using explicit emotion labels rather than bodily cues or ambiguity is a stylistic decision."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the return to Bent Iron Lake and the unraveling of guilt over Jimbo’s death. Secondary material exists—Claude’s growing paranoia about the crow, the immediate survival crisis with the shifting lake/cabin/blizzard, and Nate’s later confession—but these function as limited supporting arcs rather than a broad ensemble or many interwoven subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt mainly provides one central plot situation: the narrator and Claude ice fishing a year after murdering Jimbo, with tension in the cabin and the crow outside. It does not require additional subplots, so the presence of one or two minor subplots reflects how the writer developed the material rather than a direct prompt mandate."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "The narrative centers Nate sympathetically, but ultimately judges him through guilt, cowardice, complicity, and delayed confession. He is not framed as heroic; his moral failure helps drive the tragedy, even though the story allows remorse and self-awareness.",
+      "prompt_driven": true,
+      "prompt_basis": "a year after they murdered Jimbo and sank his body into the frozen water. Explore how far their shared guilt will push them",
+      "prompt_reasoning": "Because the prompt explicitly says the narrator and Claude 'murdered Jimbo and sank his body into the frozen water' and asks to 'Explore how far their shared guilt will push them,' it directly sets up a morally compromised protagonist whose arc is tied to guilt and wrongdoing. That strongly drives a critical tragic-flaw stance rather than a heroic one."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narration repeatedly shifts between the present trip to Bent Iron Lake, the prior year’s fatal incident, the year after Jimbo vanished, and the later aftermath/confession. These temporal jumps are substantial and frequent enough to disrupt simple chronology, though the transitions remain intelligible rather than maximally fragmented.",
+      "prompt_driven": true,
+      "prompt_basis": "a year after they murdered Jimbo and sank his body into the frozen water",
+      "prompt_reasoning": "The prompt explicitly places the main action 'a year after' the murder while also requiring the story to engage that past crime and its guilt, which naturally necessitates movement between present and past. This directly motivates substantial chronological shifting."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits Bent Iron Lake and its immediate sublocations (road in, cabin, shore, lake surface), but it also meaningfully includes the nearby road/ditch where Claude dies and the later town/courthouse/sheriff contexts in the aftermath. This is more than a single primary location, but not many locales across a broad region.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly anchors the story at Bent Iron Lake, ice fishing, in a cabin, with the crow at the window and the frozen water beneath them. Those details strongly specify a primary setting, but they do not require the additional locales that produced the assigned 'two to four locales' value. That broader location scope comes from the writer's expansion."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

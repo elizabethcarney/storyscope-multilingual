@@ -1,0 +1,67 @@
+{
+  "story_title": "The Edge of Nowhere",
+  "prompt_id": 2496,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains extensive direct quoted speech across nearly every section, especially in interactions between Lorraine, the dogs, and Will. However, it still includes substantial narration, description, and exposition, so dialogue is frequent but does not fully dominate."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and metafictional, but it never directly addresses the reader as 'reader' or 'audience,' nor do characters speak outward to the audience."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage includes one clear cultural/literary allusion in the name 'Baskerville,' echoing Sherlock Holmes/The Hound of the Baskervilles, and some mild genre-aware references to manuscripts, drafts, and narrative theory. But explicit outside-text allusions are sparse and do not dominate the prose."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is Lorraine discovering the unfinished nature of her world and becoming the one to continue the story. Secondary arcs include Will's edge-crossing journey and the dogs' investigation/collection mission, but these remain tightly subordinate to the central narrative rather than forming a large ensemble of equally weighted interwoven plots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately endorses Lorraine as a constructive, responsible protagonist who preserves and renews her world. Her actions are treated as wise and necessary, and the ending frames her authorship as a positive fulfillment rather than a moral failing or mixed judgment."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "The narration frequently names emotions directly—e.g., Lorraine feels suspicious, Will shows recognition and hunger, Rover conveys wonder or relief, and characters are described as waiting, relieved, or careful. While there are also behavioral cues and metaphors, explicit labeling is the dominant mode."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story inhabits multiple distinct locales within the same town-region: the Very Memorial Library (desk, stacks, restricted alcove), the streets and visible town center, the fields beyond town, and the edge east of Nowhere. It expands spatially, but stays within one local geographic area rather than shifting to multiple regions or worlds as primary settings."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main plot proceeds mostly linearly, but chronology is disrupted at a moderate level by retrospective exposition, references to long suspension across years, repeated past visits to the edge, and metafictional layering between present action and the unwritten/ongoing story. These shifts matter conceptually, but they do not fragment the timeline so sharply that chronology becomes hard to follow."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

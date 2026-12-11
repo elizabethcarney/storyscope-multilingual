@@ -1,0 +1,67 @@
+{
+  "story_title": "伊莎贝尔",
+  "prompt_id": 2731,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is a first-person retrospective narrated by an unnamed speaker who recounts events about the neighborhood, Splitter, Daniel, Norris Crane, Leo, and Isabelle. Narration and dialogue never turn to a 'you' that stands for the reader or audience, and no character addresses readers as such. The only second-person-like phrasing is in generalized community speech ('我们那儿的人都懂一个道理'), which speaks about 'we' inside the story world rather than to the reader. The closing lines are reflective and self-directed, not an appeal to the reader."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many sites (the street, the corner grocery, the abandoned factory, Splitt's house, the old warehouse, the bridge underpass, the auto shop, the school, the social services office, the landlord's), but all are part of one declining industrial neighborhood in one city. Mentions of 'south of the city' and a steel mill that closed reinforce a single regional setting, so it is not a few distinct locales (option 2) or multi-regional (option 4)."
+    },
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story is almost entirely first-person retrospective narration and description. Quoted speech is limited to a few scare-quoted words or short phrases (“他们” and “我们”, “形迹可疑”, “拒绝配合”, “尽快”). Other speech is reported indirectly, as in Leo's arguments and the narrator's shouted reply, which are summarized rather than quoted. No extended exchange of direct dialogue occurs, so the text fits the mostly-narration category rather than the rare-dialogue category."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story has no clear allusions to named external texts, myths, religious or literary works, historical events, or brands. Its references are generic: 'the church preaches forgiveness,' 'cheap whiskey,' 'the steel mill closed,' 'hot dogs,' and 'cornflakes' are everyday details rather than allusions that carry meaning from outside the text. The figurative language (the 'clock pendulum' of violence, 'the moral of cheap coats,' the 'porcelain' simile) is drawn from ordinary experience and not from other works. Because no explicit external reference shapes the passage, the lowest value fits, with 'one_or_two_minor_allusions' as the nearest alternative."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story interweaves several substantive arcs: Splitt's violent-tender duality and his daughter Bone-less's care, Daniel's killing by police, Norris Crane's economic collapse and suicide, Leo's slide into hate and his complicity in a racial assault, and Isabelle's rescue and the narrator's moral transformation. These arcs are linked through the narrator and the shared neighborhood, so the answer is not one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator-protagonist is not presented as a heroic figure. He admits his silence after Leo's violence, calls that silence his deepest shame, and acknowledges that he once planned to leave and protect himself. The ending does affirm his choice to care for Isabelle, which keeps the stance from being purely critical or subversive. Because his moral failure and his redemption are both central and held in tension, the best fit is ambivalent or morally mixed rather than affirmative_heroic."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological: childhood, the adolescent years with Dániel's death, Norris's suicide, Leo's turn, Splitter's death, and Isabel's arrival. Temporal disruption is limited to a dream-frame opening, a few mild prolepses ('多年以后', 'years later'), and a closing 'many years on' frame. These shifts are signposted and never scramble the sequence of events, so the narrative does not jump sharply or often enough to warrant a higher score."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The story conveys emotion mainly through bodily sensations and figurative comparisons rather than labels. Fear and shame are rendered as physical states, such as '心里发慌' (heart pounding with dread), '那种若无其事，比枪声更让我发冷' (indifference that chills the body), and '脸被仇恨吹得像石头' (a face weathered into stone by hatred). Spiritual states are cast as images, like Splitter's grief as '身上压了一整栋房子' (a whole house pressing on his body) and his tenderness as a body that 'softened as if its bones were removed.' Explicit labels such as '害怕' and '羞愧' appear only occasionally, and behavioral cues like washing the hands or combing hair are present but usually serve the physical-metaphor register rather than replacing it."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "story_title": "Through the Cracks",
+  "prompt_id": 1122,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "Dialogue is frequent, especially in the Newcastle concourse, car, kitchen, and bedroom scenes, where short exchanges drive the action. However, the story also contains long unbroken passages of narration: the opening train journey, the extended backstory of Emma and Prentiss in Durham and Leeds, and the detailed descriptions of the house and the cracks. Because neither mode clearly dominates, a balanced mix fits better than frequent dialogue with narrative linking or dialogue-dominant text."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several identifiable allusions: Piranesi's prisons, medieval anchorites, the Celtic 'thin places' tradition, folklore about thresholds, and the Latin chanting quip. These are used to characterize Prentiss's intellectual world, but they are scattered across the text and do not shape its overall texture. The narrative's main reliance is on its own invented mythology and domestic realism, so the allusive density is more than the 'one or two minor' level but well short of 'frequent allusions that shape the passage.'"
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is a first-person past-tense narration by Emma that never turns to a reader or audience as such. The generic 'you' appears only inside dialogue (Prentiss, Lydia) or as a general observation ('Any woman with a functioning memory would have'), not as an address to the reader. The closing lines are third-person-leaning reflection on Emma's own understanding, with no meta-level acknowledgement of a reader. The value 'yes' would require an explicit acknowledgement of the reader, and 'direct address present' would require the narration to speak to the reader directly, neither of which occurs."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct sites: a London flat, the King's Cross train, Newcastle station, the Jesmond house with its rooms, and recalled places such as Durham, Leeds, Hexham, Gateshead, North Shields, and Heaton. Most of the narrative's weight, however, falls in the North East of England, centred on Jesmond and its surrounding towns. That concentration makes 'many within one region' a better fit than the two-to-four-locale option, which undercounts the sites, or the multi-regional option, since London and Leeds are peripheral to the main action."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story stays centred on Emma and Prentiss and the haunted house. Secondary material, such as Lydia's brief exchange, the notebook accounts of other sites (Heaton, North Shields, Gateshead, Hexham), and the Leeds period, appears as context or episodic anecdote. None develops an independent arc that interweaves with the main plot."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Prentiss is shown as both sympathetic and harmful. He is manipulative and self-deceiving, and his obsession endangers Emma, yet he is also ill, frightened, sincere in his remorse, and genuinely tormented. The narrative neither condemns him as a tragic flaw case nor redeems him as heroic. It keeps Emma's own complicity and longing in view, so the moral stance stays mixed."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is most often conveyed through bodily sensation and figurative language: 'my chest tightened,' 'my stomach sank,' 'my scalp tightened,' 'something final and icy lower itself through me,' 'my whole body flooded cold,' and 'the worst part of loving Prentiss... memory is not a knife; it is a tide.' Explicit labels appear occasionally ('I was furious,' 'I hated myself'), and behavioral cues are present, but the dominant mode is physical sensation and metaphor. Emotion is not consistently suppressed or ambiguous, since the narrator's feelings are rendered vividly."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The main present-day timeline (the train to Newcastle, the evening at the house, the night of notebooks, and dawn) runs in straight chronological order. Backstory arrives in signposted, smoothly introduced blocks: the Durham and Leeds history, and the chimney and 3:17 account. These are long but orderly, and the story rarely disrupts its own sequence. Only brief prolepses ('a sound I have never made before or since') and summary leaps ('Then silence. Once, a year later...') appear. That makes jumps occasional and unsharp rather than frequent or disorienting, so 2 fits better than 3."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

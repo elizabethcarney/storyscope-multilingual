@@ -1,0 +1,96 @@
+{
+  "story_title": "库尔-阿-伦",
+  "prompt_id": 1096,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains frequent direct speech throughout key investigative and confrontational scenes, but it is still substantially supported by narration, description, and interior reflection. Dialogue is prominent without fully dominating the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt only requires a short story in Gorel's voice and specifies the protagonist, setting, and plot elements. It does not say how much dialogue versus narration to use, so a frequent-dialogue balance is a stylistic choice rather than a direct consequence of the prompt."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader or audience with second-person phrasing. The text is presented as third-person narrative and embedded dialogue only.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requests a first-person perspective through Gorel's viewpoint, but it does not ask for direct address to the reader. A lack of fourth-wall breaking is therefore not explicitly supplied by the prompt, only made likely by the viewpoint choice."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story mainly inhabits a small set of recurring physical locales: the hotel/room, the city’s sculpture garden/ancient district, the council/administrative buildings, and the factory/diagnostic spaces. These are distinct places, but they remain within one city-region rather than expanding to many regions or countries.",
+      "prompt_driven": true,
+      "prompt_basis": "库尔-阿-伦——那座广袤无垠的雕像花园——的“警长”\n\n揭开了一个错综复杂、古老悠久的冲突：塞拉夫·加达什蒂尔，这位让死者复起的亡灵法王；一位被困在“诸神之尘”工厂里的无名神祇；以及一位神秘的公主。",
+      "prompt_reasoning": "The prompt clearly fixes the main setting as Kur-A-Len, the vast statue garden, and also includes the god-dust factory and other parts of the same city-region through the investigation. That naturally supports a small cluster of locales rather than wide regional travel."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The passage includes several explicit cultural and mythic references—such as gods, a named city, religious terminology, and historical-political structures—but these references support the setting rather than dominate the prose. The texture is allusive, yet the story mainly builds its own internal world instead of relying heavily on external texts or recognizable brands/history.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt explicitly supplies a fantasy world with named entities like Gorel, Kur-A-Len, Seraph Gadash'tir, a god-dust factory, and a mysterious princess. Those are setting/worldbuilding elements, but the prompt does not specifically require the story to be especially allusive in the sense of referencing outside texts, myths, or cultural artifacts. The allusive density is therefore mostly a matter of execution."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The plot has several substantial interwoven arcs: the murder investigation, the conspiracy around the 'god dust' factory, Seraph's long-term plan, Emma's historical/political mission, Gorel's addiction and personal recovery, and the imprisoned entity's slow liberation. These are not minor side threads; they continuously intersect and drive the narrative.",
+      "prompt_driven": true,
+      "prompt_basis": "戈雷尔调查这座巨大死城中的一桩谋杀案，揭开了一个错综复杂、古老悠久的冲突：塞拉夫·加达什蒂尔，这位让死者复起的亡灵法王；一位被困在“诸神之尘”工厂里的无名神祇；以及一位神秘的公主。在戈雷尔周旋于这片亡者不安与政治阴谋交织的世界时，他还必须面对自己对这种强效尘埃日益加深的成瘾。",
+      "prompt_reasoning": "The prompt explicitly packs in several narrative threads: Gorel investigates a murder, uncovers a long conflict involving Seraph Gadash'tir, an imprisoned god in a dust factory, and a mysterious princess, while also dealing with his own addiction. That makes multiple interwoven subplots a direct result of the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist is neither purely heroic nor morally condemned. Gorel is principled and ultimately acts against exploitation, but he is also compromised by addiction, cynicism, violence, and his own history of complicity. The story treats him with sympathy while acknowledging his flaws, making the moral stance mixed rather than fully affirmative or critical.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt characterizes Gorel as a weathered exile and gunslinger who struggles with addiction and navigates political intrigue, but it does not prescribe an evaluative stance toward him. The mixed moral treatment is a likely interpretation, not something explicitly required by the prompt."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Characters' emotions are mostly shown through actions, posture, pauses, and minimal dialogue cues (e.g., drinking, silence, hesitation, tightening expressions), rather than explicit labels or consistent metaphors.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives no instruction about how emotions should be conveyed, only the protagonist, setting, conflict, and addiction element. Whether emotions appear mainly through behavior and action is therefore a stylistic choice beyond the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative does include several clear jumps in time—'three weeks later,' 'that night,' 'the next day,' 'two days later,' 'three months later,' and a brief epilogue spanning months and seasons—but it remains mostly linear. The jumps are noticeable and sometimes sizable, yet they do not repeatedly shatter chronology or use highly fragmented temporal ordering, so the disruption is fairly strong but not maximal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a short story about a murder investigation and related ancient conflict, but it does not require flashbacks, time skips, or any particular chronology. Temporal discontinuity is a compositional choice rather than something directly specified."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 2,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

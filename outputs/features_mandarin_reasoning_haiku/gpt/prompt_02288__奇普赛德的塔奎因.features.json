@@ -1,0 +1,67 @@
+{
+  "story_title": "《奇普赛德的塔奎因》",
+  "prompt_id": 2288,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story alternates between quoted exchanges (the opening \"关门\" and the back-and-forth between Weissel and the fugitive, the exchanges with Felix and Julian through the door) and extended narration. The opening scene-setting and the long passages summarizing the written account, plus the reflective closing, are substantial narrative blocks. Dialogue is frequent and dramatically central, but it is interleaved with considerable narrative exposition and interiority rather than dominating, so a balanced mix fits better than frequent dialogue with narrative linking or dialogue-dominated text."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to a reader or audience as such. Characters address one another directly: Softshoe calls Wesel 'learned sir' (学者), and Wesel and Fellix address each other by name or title, but these are intra-diegetic exchanges, not appeals to the reader. The story's closing lines ('韦塞尔忽然明白……') remain within the narrated world. The binary format allows only yes or no, so 'no' is given, which matches the 'no direct address' option in the label list."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "The characters physically occupy only Wessel Caxton's cramped attic in Cheapside for the whole story. The other London sites (St Paul's shadow, the fish market, the washing yard, the brothel box, Bishopsgate) appear only in the written account Softshoes dictates, so they are recounted rather than inhabited. Choosing 3_many_within_one_region would weigh the narrated London sites more heavily than the story's actual physical movement supports."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage repeatedly draws on external literary and cultural references that shape its meaning: Tacitus (named three times, including the joke about 'the black-hearted friend' and the sustained meditation on historical writing), Greek tragedy, Italian erotic verse, sonnets, Greek lexicons, and London landmarks such as Cheapside and St Paul's. The historical printer Caxton is evoked through the setting and the 'bookseller' work. These allusions are not mere decoration; they frame the theme of how literature shapes truth and power. They are frequent and structurally important, but the passage stops short of a very dense, reference-dependent texture, since the narrative remains legible without catching every allusion. That places it at level 4 rather than 5."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around a single night and one main line: the fugitive's flight and his written account. Some secondary threads exist, such as the lady's compromised situation, the rivalry between the two dandies, and Wessel's growing unease with the power of rhetoric. These are substantive enough to register beyond background, but they stay subordinate to the main line and do not form an ensemble of interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist, Softshoe, is neither heroized nor condemned. He admits he seduced the lady, ghost-wrote her letters, and overreached in his games with the aristocrats, which marks real culpability. The narrative also shows him as a calculating stylist who treats truth as 'construction' and whose account is itself a weapon. Wessel's closing reflection that literature is 'more durable and therefore more terrifying' keeps the moral judgment open rather than settling on heroism, tragic flaw, or outright antiheroism."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological. It moves steadily from the pre-dawn arrival of the fugitive, through the locked door, the writing of the account, the threatened intrusion, and the approaching dawn. The main temporal disruption is the embedded summary of the night's events as recorded in Softshoe's pages, which recounts earlier actions (the letter, the chase through the fish market and sewers) out of sequence. These jumps are brief and clearly signposted by the writing act, so they do not seriously disturb the forward flow. The scale therefore sits at the low-mild end rather than the sharply disruptive end."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through bodily sensations and figurative language rather than labels or action alone. Examples include Wessel's '心头一紧', '喉头发紧', 'palms full of sweat' and 'heart pounding', and the sweating forehead of the fugitive. The narration also leans on metaphor, such as the candlelit profile 'like a thin medal' and the paper stack 'like a newly sharpened blade'. Explicit labels appear occasionally ('恼怒', '困惑', '疲倦'), and behavioral cues such as closing the book, bolting the door, and snuffing the candle are common. However, the bodily-sensation and metaphor mode dominates the emotional rendering."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

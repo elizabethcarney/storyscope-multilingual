@@ -1,0 +1,96 @@
+{
+  "story_title": "Desperate Men",
+  "prompt_id": 1809,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is impersonal and does not speak to the reader as 'you' or otherwise directly address an audience; it remains third-person and reflective throughout.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a third-person short story about the convicts' escape and desert journey, but it does not ask for any direct address to the reader. So the absence of fourth-wall breaking is a writerly choice rather than something supplied by the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 4,
+      "reasoning": "The story contains substantial narration and description, but quoted dialogue appears regularly throughout key scenes and drives much of the conflict, so dialogue is frequent though not dominant.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies the subject matter and approximate length, not how much of the story should be dialogue versus narration. A frequent but not dominant amount of dialogue is therefore not directly dictated by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot is the desert escape and survival trek. There are only a few secondary arcs interwoven with it, chiefly the gold-sharing tension and Otteson/Isager’s power struggle, but no large ensemble of separate subplots.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt gives one main plot: the four convicts escaping with stolen gold and struggling through the desert as their pact crumbles. It does not require separate subplot arcs, so the presence of one or two minor subplots is not directly prompt-driven."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats Otteson as capable and determined but morally compromised, and the other men are likewise mixed figures rather than clean heroes or villains. The ending is not a moral vindication of the protagonist so much as a hard-won, qualified survival shaped by greed, violence, and endurance.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt centers on convicts, betrayal, greed, thirst, and survival, which can support a morally mixed or tragic treatment, but it does not explicitly prescribe the narrative's moral stance toward Otteson or any protagonist."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of distinct places: Yuma Territorial Prison and the surrounding Sonoran Desert route, plus the Sea of Cortez shore/boat. These are more than one locale but not many separate regions.",
+      "prompt_driven": true,
+      "prompt_basis": "escape from Yuma Prison with stolen gold, forcing them into a desperate, parched journey ... reach the sea",
+      "prompt_reasoning": "The prompt explicitly names the key settings: Yuma Prison, the Sonoran Desert journey, and reaching the sea. That naturally constrains the story to a small number of meaningful locales, matching the assigned limited location scope."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is dominated by original descriptive and thematic writing rather than references to outside texts, myths, history, brands, or recognizable cultural artifacts. It contains a few place names and historical prison/region specifics, but these function as setting details, not explicit allusions shaping the prose.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt supplies a setting and named places but does not ask for explicit allusions to outside texts, myths, history, brands, or cultural artifacts. The low allusion density is therefore not directly required by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The story moves in a mostly chronological sequence day by day, but it includes several noticeable time shifts and retrospective insertions: eleven months of planning, earlier prison arrangements, Rodelo's past in the desert, and an epilogue and coda looking forward/backward. These jumps disrupt straightforward flow, though the main narrative remains linear, so the disruption is moderate rather than extreme.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt indicates a straightforward survival journey and an approximate length, but it does not require flashbacks, time jumps, or epilogues/codas. Any chronological discontinuity would come from the writer's structural choices, not the prompt itself."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "Emotions are mostly shown through what characters do, how they move, and brief dialogue or physical signs—such as cracked lips, silence, hesitation, pacing, and taking water—rather than through explicit emotion labels or extended metaphorical inner description.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a harsh desert ordeal and betrayal among convicts, but it does not specify how emotions must be rendered. Showing emotion through action and physical behavior is a stylistic choice, not something directly provided by the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 1,
+      "unverified_prompt_basis": 1
+    }
+  }
+}

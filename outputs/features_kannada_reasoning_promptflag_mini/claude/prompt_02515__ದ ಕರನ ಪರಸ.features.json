@@ -1,0 +1,96 @@
+{
+  "story_title": "ದಿ ಕೈರೀನ್ ಪರ್ಸ್",
+  "prompt_id": 2515,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains frequent quoted conversations between characters, but it is also heavily narrated with descriptive passages, internal reflections, diary excerpts, and explanatory exposition. Dialogue is substantial yet does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt requires a story about an engineer searching for his sister in Aswan and includes an alien encounter, a hidden ancient observatory, and his struggle to reconcile rationality with supernatural claims, but it does not specify how much dialogue versus narration the story should contain."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration never directly addresses the reader/audience with a 'you' that functions as direct address; the story remains in third-person narration and character dialogue. The author’s note at the end is not direct address to the reader within the story’s narration.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a short story with a particular plot and atmosphere, but it does not require direct address to the reader or any fourth-wall breaking."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The passage contains repeated explicit allusions to external texts, histories, and cultural artifacts: Strabo, Eratosthenes, Ptolemaic and Greek-Egyptian references, hieroglyphs, Sirius/Canopus, London Museum, and the invented-yet-formally presented diary of 'Kairin Purse.' These allusions are frequent and help shape the story’s epistemic and historical texture, though they do not overwhelm the plot entirely.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt mentions specific named elements like Beatrice Pappenheim, Kairin Purse, Aswan, and black magic, but it does not explicitly require dense external allusions to history, myths, or cultural artifacts."
+    },
+    "SET_LOC_011": {
+      "value": "4_multi_regional_or_international",
+      "reasoning": "The story moves across multiple significant locales beyond a single city: Aswan is the main setting, but there are also Cairo airport/transit, Berlin, and references to London and Heidelberg. These are meaningful to the plot and not just passing mentions, so the story is multi-regional/international rather than confined to one region.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "True. The prompt explicitly places the story in Aswan and also includes an alien encounter and a hidden ancient observatory, which can support multiple locales; however, the broader international spread is not directly required. Since the setting is tied to the named Aswan backdrop and additional locations are implied by the prompt's setup, this is only partly prompt-driven, but not enough for a strict true under these instructions."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is primarily one central search-and-discovery arc about Beatrice's disappearance and the hidden hexagonal chamber. A few secondary threads exist—Aswan's water crisis, the local community's suspicion, and the scientific investigation—but they all feed into the main plot rather than forming separate interwoven subplot lines.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt centers on one main search narrative involving the sister, the alien encounter, and the hidden observatory. It does not require separate substantive subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The story ultimately presents Stefan in a positive light: he grows from skeptical engineer to a more humane, ethically aware figure who helps protect his sister, bridges communities, and uses his expertise to aid Aswan. The ending endorses his transformation and actions rather than condemning him.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt frames the protagonist as an engineer struggling with rationality and loss, but it does not specify that he must be ultimately affirmative, heroic, or morally validated."
+    },
+    "TMP_ORD_010": {
+      "value": 5,
+      "reasoning": "The narrative repeatedly jumps across large time spans: from 1889 to 2037 and then to epilogue material in 2038, with multiple diary entries, flashbacks, and forward leaps. These shifts are frequent and clearly disruptive to a straightforward chronological flow.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a short story about a search in Aswan and specific thematic elements, but it does not specify repeated time jumps, flashbacks, or a non-linear chronology."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters' emotions are frequently named directly in the narration and dialogue, such as fear, relief, hope, anxiety, and surprise, rather than being only implied through actions or bodily sensations.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "False. The prompt asks for a story about grief, rationality, and supernatural claims, but it does not specify that emotions be stated explicitly rather than shown through behavior or metaphor."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 0,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "story_title": "1987，赛马",
+  "prompt_id": 1056,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is retrospective and self-reflexive, but it never directly addresses the reader or audience with a second-person 'you' in a direct address sense.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a story from Andrew's perspective but does not require direct address to the reader or any fourth-wall breaking. The assigned 'no direct address' value could result from the writer's choice of narration style rather than anything explicitly demanded by the prompt."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage contains almost no explicit references to external texts, myths, historical events, brands, or cultural artifacts beyond a few ordinary named places and products. The setting and imagery are internally generated rather than allusive, so the allusive texture is minimal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies characters, setting, and thematic concerns, but it does not ask for allusions to outside texts, myths, history, brands, or cultural artifacts. A low allusion density is therefore not directly caused by the prompt, only made possible by it."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of places: Oaklawn racetrack (parking lot, stands, concourse, betting areas), the family car, the home/kitchen, and briefly local shops/fruit stalls. These are distinct locales but stay within one region, not many separate regions or worlds.",
+      "prompt_driven": true,
+      "prompt_basis": "1987年，他陪同父亲戴维每两个月前往一次奥克隆赛马场",
+      "prompt_reasoning": "The prompt explicitly requires Oaklawn Racetrack and implies accompanying travel and home life through repeated visits with his father. That naturally supports a small number of locales such as the racetrack and the father-son domestic setting, so the limited location scope is a direct consequence of the prompt."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains frequent quoted exchanges between the narrator, his father, and Therese, but these are interwoven with substantial narration, description, and reflective commentary. Dialogue is important, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a character-driven father-son story with tension, impression-making, and a climactic act, but it does not specify how much dialogue versus narration should appear. A balanced mix is a writing choice rather than something directly dictated by the prompt."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is primarily a single coming-of-age / father-son plot. The only notable secondary arc is the father's recurring search for persimmons, which interweaves with and illuminates the main emotional conflict, but there are not multiple substantial subplots.",
+      "prompt_driven": true,
+      "prompt_basis": "探讨他们之间微妙的紧张关系：戴维试图给一位前模特特蕾丝留下深刻印象，同时又拼命寻找柿子，借此揭示他隐藏的焦虑，以及他们这段关系中表演性的本质。故事应以安德鲁一次安静的反抗行为达到高潮",
+      "prompt_reasoning": "The prompt clearly centers one main plot: Andrew observing his father at Oaklawn, with the persimmon search and Therese serving as supporting elements to that central emotional arc. This directly encourages at most one or two minor subplots rather than multiple independent arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The protagonist is presented sympathetically, but the narrative is not purely affirmative. It highlights his vanity, deception, and need for control, while also showing vulnerability, disappointment, and partial self-awareness. The ending softens into understanding rather than a fully heroic or fully condemnatory judgment.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a nuanced exploration of the relationship's tension, hidden anxiety, and performative nature, which strongly points toward an ambivalent moral stance rather than a purely approving or condemning one. Still, the exact evaluative balance remains a narrative choice, not an explicitly prescribed value."
+    },
+    "AGENT_EMO_009": {
+      "value": "behavioral_cues_and_action_only",
+      "reasoning": "The story mostly conveys emotion through what characters do, how they speak, and small physical actions (e.g., arranging clothes, forcing smiles, tightening shoulders, pausing, looking away), rather than through direct emotion labels. Some emotions are named, but they are less central than the behavioral presentation.",
+      "prompt_driven": true,
+      "prompt_basis": "观察父亲的一举一动。探讨他们之间微妙的紧张关系：戴维试图给一位前模特特蕾丝留下深刻印象，同时又拼命寻找柿子，借此揭示他隐藏的焦虑，以及他们这段关系中表演性的本质。故事应以安德鲁一次安静的反抗行为达到高潮",
+      "prompt_reasoning": "The prompt emphasizes Andrew observing David's 'every move,' David's attempts to impress Therese, and the quiet rebellion climax. That setup naturally lends itself to emotion being shown through actions, posture, and behavior rather than direct emotional labels, making this feature substantially prompt-driven."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly chronological, but it repeatedly jumps to past background (the father's childhood, the mother's past, later years when the narrator grows up and the father finally buys persimmons). These shifts are noticeable and occur several times, but they do not fully fragment the timeline or create extreme nonlinearity, so the disruption is strong but not maximal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies a short story from Andrew's perspective about repeated visits in 1987, but it does not require flashbacks, later-life jumps, or any discontinuous chronology. The temporal disruptions in the story are therefore a writerly choice beyond the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

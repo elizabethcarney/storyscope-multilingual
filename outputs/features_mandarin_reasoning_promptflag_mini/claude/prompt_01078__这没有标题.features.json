@@ -1,0 +1,96 @@
+{
+  "story_title": "这没有标题",
+  "prompt_id": 1078,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "The story is overwhelmingly narrated in first-person prose with no extended conversation. There are only a few brief quoted lines or imagined utterances, so direct dialogue is present but clearly rare compared with narration and description.",
+      "prompt_driven": true,
+      "prompt_basis": "从叙述者的视角写一篇短篇故事：在一次深夜乘公交回家的旅程中，叙述者经历了一场深刻而使人虚脱的倦怠，身体上竟无法从座位上起身。描写叙述者支离破碎的内心独白",
+      "prompt_reasoning": "The prompt requires a short story in the narrator's perspective about a late-night bus ride home, with emphasis on internal monologue and bodily exhaustion. That setup strongly favors narration over dialogue, so a low dialogue proportion is directly prompted."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is internally generated and largely self-contained. It contains no clear references to specific myths, historical events, brands, or external literary texts, so allusion density is minimal.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for myths, history, brands, or other outside references. A lack of allusion is therefore not specifically caused by the prompt, only made likely by it."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narrator speaks internally to themselves and reflects on others, but never directly addresses the reader or audience as 'you'.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for narration from the narrator's point of view and inner monologue, but it does not ask the narrator to address the reader directly. So the absence of fourth-wall breaking is not a direct prompt requirement."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully centers on a nighttime bus interior and the destination/home area (the bus stop, the narrator's building, and the corridor/doorway at home). These are a small number of distinct locales, not many separate settings or multiple regions.",
+      "prompt_driven": true,
+      "prompt_basis": "在一次深夜乘公交回家的旅程中",
+      "prompt_reasoning": "The prompt explicitly centers a late-night bus journey home, and mentions the journey home as the core event. That naturally limits the story to a small number of locales like the bus and home-related spaces."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The plot is overwhelmingly centered on the narrator's internal journey and the bus ride home. There are only a couple of secondary threads—the older memory of childhood travel and the fleeting observation of the woman with the black hair—but neither develops into a separate substantial subplot.",
+      "prompt_driven": true,
+      "prompt_basis": "在一次深夜乘公交回家的旅程中，叙述者经历了一场深刻而使人虚脱的倦怠，身体上竟无法从座位上起身。描写叙述者支离破碎的内心独白……故事应深入探讨“回家”这一难以捉摸的本质，以及当一个人感到自己彻底被困住、而且“失去它”时，为了人类之间的联结所作的挣扎。",
+      "prompt_reasoning": "The prompt specifies one main situation—the bus ride home—and asks for internal struggle and thematic reflection, not multiple plot threads. So a story with at most minor secondary threads is directly encouraged by the prompt."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative treats the protagonist with sympathy and does not condemn or glorify them. The ending is restorative, but it remains emotionally uncertain and psychologically mixed rather than purely heroic or tragically flawed.",
+      "prompt_driven": true,
+      "prompt_basis": "故事应深入探讨“回家”这一难以捉摸的本质，以及当一个人感到自己彻底被困住、而且“失去它”时，为了人类之间的联结所作的挣扎。",
+      "prompt_reasoning": "The prompt asks for a story about being trapped, exhausted, and struggling for human connection, which suggests sympathy and emotional complexity rather than a clearly heroic or condemnatory stance. That mixed moral treatment follows directly from the prompt's thematic frame."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative stays mostly linear, but it repeatedly interrupts the present bus ride with recalled childhood memories and repeated uncertainty about whether it is ten or twenty minutes earlier. These shifts are noticeable and affect pacing, though they do not become constant or highly fragmented.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not require flashbacks or nonlinear time jumps. It asks for a story of a nighttime bus ride and inner monologue, but the temporal discontinuity described is a stylistic choice rather than a prompt requirement."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are conveyed mainly through bodily sensations and metaphorical descriptions: the narrator’s heavy legs, dry eyes, a loosening screw, dissolving, weight on the shoulder, and a leaking container. Direct emotion labels are rare compared with these physical and figurative cues.",
+      "prompt_driven": true,
+      "prompt_basis": "叙述者经历了一场深刻而使人虚脱的倦怠，身体上竟无法从座位上起身。描写叙述者支离破碎的内心独白……同时与一种无处不在的疲惫搏斗，这种疲惫让人连把头抬起来都成了一项艰巨的任务。",
+      "prompt_reasoning": "The prompt explicitly calls for physical exhaustion, inability to rise from the seat, and fragmented inner monologue, which naturally invite emotion to be shown through bodily sensation and metaphor rather than direct labels."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 5,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

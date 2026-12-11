@@ -1,0 +1,96 @@
+{
+  "story_title": "WOLF OF HUNGER, WOLF OF SHAME",
+  "prompt_id": 1063,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The story is narrated in third person and does not directly address the reader or audience with any 'you' or equivalent aside from dialogue between characters.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for reader address or any fourth-wall breaking. It specifies a short story about a wolf and Luper in Vex Trassilia, but nothing about speaking to the audience, so this value comes from the writer's choice."
+    },
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains regular quoted exchanges between Kael and Luper, but these are interwoven with substantial narration and descriptive passages. Dialogue is present throughout, yet it does not dominate the text.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for a 'short story' with a 1000-word length, but it does not specify how much dialogue versus narration it should contain. The balanced mix is therefore a stylistic choice, not a direct requirement."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The passage is largely self-contained and original in its imagery; it does not rely on explicit references to external texts, myths, history, brands, or recognizable cultural artifacts. Any allusive flavor is created internally through invented terms like Vex Trassilia and the House of Shame rather than outside references.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt supplies original invented names and concepts like Vex Trassilia and the Houses of Shame, but it does not require outside allusions, myths, brands, or historical references. A low allusion density is therefore not directly prompted."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully moves through a small set of distinct places: the forest/treeline, the city of Vex Trassilia, Kael's room above a watchmaker's shop, the market, and the underground House of Shame. These are enough to count as several locales, but not many regions or a broader travel narrative.",
+      "prompt_driven": true,
+      "prompt_basis": "a lone wolf, faint with hunger in his ice-covered forest, ventures into the glittering city of Vex Trassilia with the clock-wolf Luper Kyphrian",
+      "prompt_reasoning": "The prompt explicitly requires at least two main settings: the 'ice-covered forest' and the 'glittering city of Vex Trassilia,' and also includes the 'hidden Houses of Shame' inside the city. That supports a small set of distinct locales rather than a single location or a broad travel narrative."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story stays tightly centered on Kael's encounter with Vex Trassilia and his discovery of the House of Shame. There are no major independent subplots; only a couple of secondary arc elements, such as Kael adapting to the city and learning about Luper's hidden vulnerability.",
+      "prompt_driven": true,
+      "prompt_basis": "ventures into the glittering city of Vex Trassilia with the clock-wolf Luper Kyphrian. Explore how the wolf grapples with the city's strange customs, from consuming oil instead of prey, to the hidden Houses of Shame where clock-folk must secretly rewind their mainsprings, leading him to question the true cost of their artificial perfection and his own identity",
+      "prompt_reasoning": "The prompt mainly directs one central plot: the wolf entering Vex Trassilia, grappling with its customs, and questioning his identity. It also includes the Houses of Shame as an additional story element, but not a separate substantial subplot, so the presence of one or two minor secondary arcs is prompt-supported."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "The narrative ultimately presents Kael's perspective and growth favorably. Although he is hungry and vulnerable, the ending frames his self-knowledge and acceptance as the beginning of 'enough,' suggesting an affirmative moral stance rather than condemnation or antiheroic critique.",
+      "prompt_driven": true,
+      "prompt_basis": "leading him to question the true cost of their artificial perfection and his own identity",
+      "prompt_reasoning": "The prompt explicitly asks for the wolf to 'question the true cost of their artificial perfection and his own identity,' which encourages an ultimately sympathetic or affirmative treatment of his perspective and growth. That makes the favorable stance toward the protagonist largely prompt-driven."
+    },
+    "AGENT_EMO_009": {
+      "value": "explicit_emotion_labels",
+      "reasoning": "Characters' emotions are directly named or clearly stated, such as 'disturbed,' 'mild expression,' 'exhausted relief,' and 'shameful,' rather than being mainly inferred from body language or metaphor.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not specify how emotions should be conveyed, only the story situation and themes. The use of explicit emotion labels is therefore not directly dictated by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 4,
+      "reasoning": "The narrative is mostly linear, but it includes noticeable time shifts and temporal markers—'the morning,' 'the third night,' and brief retrospective references to the forest and earlier observations. These jumps are not constant or highly fragmented, but they do disrupt a straightforward present-tense flow often enough to be clearly noticeable.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt requires a short story, but it does not specify any nonlinear chronology, time jumps, or temporal structure. Any noticeable discontinuity would come from the writer's arrangement rather than the prompt."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

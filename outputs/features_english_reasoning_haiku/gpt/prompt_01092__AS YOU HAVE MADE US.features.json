@@ -1,0 +1,67 @@
+{
+  "story_title": "AS YOU HAVE MADE US",
+  "prompt_id": 1092,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story alternates between long descriptive and expository passages (the opening description of the chapel, the catalogue of the Discards, Ryan's physical description, the closing summary) and extended dialogue scenes, especially the Ben and Ryan confrontation. Dialogue is substantial and central but does not dominate, and much of the text is narrated description or reflection. That places it between 'dialogue is frequent with some narrative linking' and a true balance, so the balanced option fits best."
+    },
+    "SET_LOC_011": {
+      "value": "1_single_primary_location",
+      "reasoning": "Nearly all of the action takes place in the gutted service-station chapel and its immediate forecourt beside the bypass. The town (market quarter, Merrow Street, the canal, the underpass) appears only in talk and rumor, and Ben's journey is mentioned but never shown. The story meaningfully inhabits one place, so it does not fit the multi-locale options."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and never speaks to a 'you' who is the reader or audience. The 'you' forms appear only within dialogue, addressed to specific characters: Ryan to Ben ('Listen to me, Ben'), Ben to Ryan, and June's 'You coming, hole-face?' aimed at Ben. Ryan's 'you' in the parable and his sermon is directed at the Discards in the room, not at the reader. No character addresses the reader or an audience as such, so 'yes' and 'direct address present' do not apply. Note that the format rules specify yes/no for binary features, but this feature's allowed values are the three listed, so I used the listed value that matches the evidence."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The story is built around an ensemble of Discards, each given individual sketches (Nessa, Calder, the twins, Tomas, June, Elsie). Several threads run alongside the main plot: Gabriel's unexplained absence, Ben's arc from antagonist to tentative member of the group, and the council's and town's hostility. These threads interweave and affect one another, so the option of one or two minor subplots underrates the structure."
+    },
+    "PLT_MOR_002": {
+      "value": "affirmative_heroic",
+      "reasoning": "Ryan is the story's central moral figure. The narrative consistently validates his wisdom, patience, and refusal of both self-pity and cruelty, and it presents his responses to Ben as correct. Ben's attacks on him are framed as the product of wound and manipulation rather than as valid critique. The narrative does not undercut Ryan with a tragic flaw, and it does not make him morally compromised or antiheroic. Its closing affirms his approach to suffering and community."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story has several explicit or near-explicit allusions: Ryan quotes scripture and 'bus-station pamphlets' and 'children's rhymes,' Ben's greeting 'Peace to this house' echoes a liturgical formula, the angel name Gabriel is used for the absent member, Ben's catechism-like speech and the 'wheelchair' figure evoke religious and resurrection imagery, and the 'slaughterhouse waiting room' and 'Master' language draw on established cultural and theological vocabulary. However, these allusions are scattered rather than dominant. The passage mainly relies on its own invented world and vernacular imagery, so 'several allusions but not dominant' fits better than a densely allusive texture."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative is largely chronological, moving forward from midnight through the meeting to dawn and then to the following night. It has only mild temporal disruptions: the opening daylight description of the ruin before returning to midnight, the embedded parable of the cracked mirror, Ben's backstory told in dialogue (the foundry accident, his mother's hands), and the ellipsis to 'the others return the next night.' These jumps are brief, signposted, and do not scramble the sequence of events, so the score sits above the minimum but well below sharp disruption."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotion is mostly rendered through bodily sensation and figurative language. Ben's left hand shakes and he tucks it under the blanket, his breath whistles through his damaged face, and tears leak into the hollows of his cheeks. The room 'tightens,' the air between the two men 'tightens like wire,' and a line lands 'like a dropped bolt.' Explicit labels are rare ('the fear returned,' 'Ben's mouth twitched'), and behavioral cues are present but usually paired with physical sensation. Because the bodily and metaphorical rendering dominates, it fits better than explicit labels, pure behavior, or consistent ambiguity."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

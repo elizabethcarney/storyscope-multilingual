@@ -1,0 +1,96 @@
+{
+  "story_title": "The Flowering Ape",
+  "prompt_id": 2621,
+  "author": "claude",
+  "features": {
+    "PER_DIA_001": {
+      "value": 3,
+      "reasoning": "The story contains frequent stretches of direct quoted speech across scenes, but narration, reflection, description, and interior analysis are at least equally substantial and often dominant. It is not dialogue-heavy enough for 4 or 5, yet clearly more than rare incidental dialogue.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt specifies several social scenes involving a date, a joyride, and a clique dynamic, which makes some dialogue likely, but it does not require any particular dialogue-to-narration ratio. A balanced mix is therefore a writerly execution choice rather than a direct consequence of the prompt."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story inhabits several distinct locales—the Flowering Ape restaurant, the abandoned waterfront and the Gray Freighter, the wherespace adjacency, the Chartering District streets, the School residential wing, and Master Elenne's office—but all are concentrated within the same local setting centered on the Chartering District rather than spanning multiple regions.",
+      "prompt_driven": true,
+      "prompt_basis": "the narrator, a telepath-in-training from the Chartering School, attends a desultory date with Kathy at the Flowering Ape, only to be drawn into a reckless joyride aboard the Gray Freighter with Kathy and his clique of shepherd-bonded students. Explore the narrator's growing sense of alienation and observation of the group's superficiality, their intersex identity, and the underlying tension that leads to a sudden act of defiance against a toxic friend, ultimately setting the narrator on a path to self-discovery amidst the strange realities of wherespace and telepathic bonds.",
+      "prompt_reasoning": "The prompt directly names multiple story locations and situations: the Flowering Ape, the Gray Freighter, the Chartering School, and 'wherespace.' That strongly drives the story to inhabit several distinct locales within the same general setting, rather than a single location."
+    },
+    "STY_ALL_017": {
+      "value": 2,
+      "reasoning": "The passage contains a small number of minor cultural/literary references—e.g., 'hypnagogia,' the fairy-tale wardrobe comparison, and a brief simile invoking 'moons around a complicated planet'—but it does not rely on dense external references, named myths, brands, or canonical texts to structure its style.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt does not ask for references to external texts, myths, brands, or cultural artifacts. Any low allusion density comes from the author's style, not from explicit prompt requirements."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is first-person and introspective, but neither narrator nor characters directly address a reader or audience as 'you' in the sense of speaking to the audience. Second-person appears only generically within description, not as reader-address.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks for 'the narrator' and thus implies a narrated story, but it does not call for direct address to the reader or forbid it. The absence of fourth-wall breaking is not directly specified by the prompt."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is mostly told in a straightforward chronological sequence over one evening, night, and following morning. It includes some brief backward references and explanatory history, but these do not strongly disrupt the timeline or create sharp temporal dislocation.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt lays out a fairly linear sequence of events—date, joyride, tension, defiance, path to self-discovery—which tends to support mostly chronological narration. However, it does not explicitly require low chronological discontinuity, so this value is not mainly prompt-determined."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The main plot centers on Maren’s illicit wherespace excursion and ensuing self-discovery. Secondary arcs include the awkward Kathy/Sable/Cassia social triangle and Maren’s date with Kathy evolving into a more genuine connection, but these remain subordinate rather than forming a large ensemble structure.",
+      "prompt_driven": true,
+      "prompt_basis": "Write a short story where the narrator, a telepath-in-training from the Chartering School, attends a desultory date with Kathy at the Flowering Ape, only to be drawn into a reckless joyride aboard the Gray Freighter with Kathy and his clique of shepherd-bonded students. Explore the narrator's growing sense of alienation and observation of the group's superficiality, their intersex identity, and the underlying tension that leads to a sudden act of defiance against a toxic friend, ultimately setting the narrator on a path to self-discovery amidst the strange realities of wherespace and telepathic bonds.",
+      "prompt_reasoning": "The prompt chiefly specifies one central arc: the narrator goes from awkward date to reckless joyride to alienation, defiance, and self-discovery. It mentions relationship tensions and group dynamics, which naturally support a small number of secondary threads, but not a heavily subplotted structure."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "Maren is treated sympathetically and grows meaningfully, but the narrative does not frame her as straightforwardly heroic: she breaks serious rules, acts from mixed motives, and is still unstable and unfinished. The ending affirms her potential while preserving ethical ambiguity around her choices.",
+      "prompt_driven": true,
+      "prompt_basis": "Explore the narrator's growing sense of alienation and observation of the group's superficiality, their intersex identity, and the underlying tension that leads to a sudden act of defiance against a toxic friend, ultimately setting the narrator on a path to self-discovery",
+      "prompt_reasoning": "The prompt frames the protagonist through alienation, superficial social circles, toxic friendship, defiance, and self-discovery rather than straightforward heroism. That setup directly encourages a morally mixed treatment instead of an unambiguously affirmative heroic one."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often rendered through synesthetic colors, textures, spatial metaphors, bodily warmth, vibrations, and threshold sensations—e.g., Kathy as 'yellow-green,' emotional shifts felt as warmth, souring, pressure, tides, and musical qualities—rather than mainly direct labels or action-only cues.",
+      "prompt_driven": false,
+      "prompt_basis": "",
+      "prompt_reasoning": "The prompt asks to explore alienation, superficiality, intersex identity, and telepathic bonds in a strange setting, which may invite rich emotional rendering, but it does not specify that emotions must be conveyed primarily through embodied sensations and metaphors. That is a stylistic choice by the writer."
+    }
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      }
+    },
+    "prompt_flag": {
+      "model": "gpt-5.4-2026-03-05",
+      "features_flagged": 3,
+      "unverified_prompt_basis": 0
+    }
+  }
+}

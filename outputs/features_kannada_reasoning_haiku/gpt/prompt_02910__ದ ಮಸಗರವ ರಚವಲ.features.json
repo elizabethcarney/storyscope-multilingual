@@ -1,0 +1,67 @@
+{
+  "story_title": "ದಿ ಮಸ್ಗ್ರೇವ್ ರಿಚುವಲ್",
+  "prompt_id": 2910,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears only in brief, scattered exchanges: Masgrave's 'Brunton!', Brunton's apology and plea, the parchment's question-and-answer lines, the exchange at the cellar door, and a few lines from Rachel and Brunton. Most of the text is expository narration, reflection, and summary of events and inner states, so dialogue is present but rare rather than balanced or dominant."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story stays in Sussex, but moves through several distinct spaces: the manor's library, the corridors and hall, the garden with its oak and elm, the cellar chamber under the flagstone, and the mere where the bag is thrown. Wales appears only as Rachel's origin and in speculative endings, so it does not count as an inhabited locale. Because the spaces are many but all within one region, this is stronger than 'single primary location' and more fitting than 'two to four locales' or multi-regional."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person throughout and never addresses a reader as 'you' or refers to the act of reading or the audience. Generic constructions such as 'ಯಾರಾದರೂ ಆ ನೆರಳಿನ ದಿಕ್ಕನ್ನು ಗಮನಿಸಿದರೆ' and 'ಕೆಲವು ಕುಟುಂಬಗಳು' are impersonal. The only 'ನೀವು' appears in the closing offer ('ನೀವು ಬಯಸಿದರೆ... ಬರೆಯಬಹುದು'), which is a note from the writer to the user about possible rewrites, not part of the story's narration or a character's speech. The binary format requires 'no' for this case, so 'no direct address' is the applicable value."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The narrative is tightly focused on the Brunton-Rachel-treasure arc. Secondary threads, such as Reginald's growing suspicion, the household's failed investigation, Rachel's illness and erratic behavior, and the gardener's boy witnessing the bag being thrown, support the main plot without forming an ensemble of substantive interwoven arcs. That fits one or two minor subplots better than multiple interwoven ones or none."
+    },
+    "PLT_MOR_002": {
+      "value": "critical_tragic_flaw",
+      "reasoning": "Brunton is the story's central figure, and the narrative explicitly names his defining flaw in section 15 as an 'appetite for entitlement' and a willingness to exploit Rachel's love and betray his master's trust. His downfall is presented as the consequence of that flaw, so the stance is critical. The story does not treat him as heroic, and it does not make him fully sympathetic or ambivalent in the way it treats Rachel."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The story is largely chronological, moving from background (the butler, Rachel) through the night of the confrontation, the search for the door, the underground discovery, Rachel's decision, and the aftermath. Disruptions are mild and occasional: brief prolepses such as 'ಈ ಚೀಲವನ್ನು ರೇಚೆಲ್ ನಂತರ ನೋಡುತ್ತಾಳೆ' and the body being found after the fact, plus a multi-year coda in sections 18-19. These sharp jumps are few and do not scramble the main sequence, so the disruption is low rather than high."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Emotions are most often conveyed through bodily sensations and metaphor: Rachel 'felt cold flow through her' (ಚಳಿ ಹರಿಯುವುದನ್ನು), her 'broken heart' (ಒಡೆದ ಹೃದಯ), Brunton's 'heart pounded' (ಹೃದಯ ಬಡಿದುಕೊಂಡಿತು), Masgrave's voice 'like cold-gripped steel', and fire/burning imagery for love and resentment. Explicit labels such as 'mixed fear and eagerness' appear occasionally, and the climax is deliberately ambiguous with 'perhaps' (ಬಹುಶಃ), but the dominant mode is embodied imagery. Behavioral cues are present but secondary to the bodily and metaphorical rendering."
+    },
+    "STY_ALL_017": {
+      "value": 4,
+      "reasoning": "The story repeatedly draws on external history and literary sources: the English Civil War, Charles I, Parliament, and royal insignia, plus Welsh folk songs and the Sussex setting. The Musgrave Ritual and the names Brunton and Rachel Howells come from a canonical Conan Doyle story, and the piece reads as an adaptation of it. These references shape the plot and themes, but the passage is not so saturated with allusion that it reaches the density of a fully intertextual piece, so 4 fits better than 5."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

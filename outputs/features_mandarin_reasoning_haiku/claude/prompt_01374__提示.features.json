@@ -1,0 +1,67 @@
+{
+  "story_title": "提示",
+  "prompt_id": 1374,
+  "author": "claude",
+  "features": {
+    "SIT_MET_002": {
+      "value": "yes, direct address present",
+      "reasoning": "Within the story, Mingda addresses her livestream audience directly: \"你们知道吗，真正的自由是什么感觉？\" ('You all know, what does real freedom feel like?'). This is a character speaking to an audience as an audience. The narrator's generic second-person \"你\" (\"你坐在那个小方框里\") is a general 'you' rather than an address to the reader, so it does not by itself justify a yes. The character-level address to the audience is enough to meet the criterion."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Direct speech appears in short, scattered bursts: L's dictated contract clauses, a few lines from Mingdaer and Alo, and brief text messages at the end. Most of the text is first-person narration, reflection, and summary of past events, so dialogue is clearly present but not the main mode. It is more than the near-absence of option 1, since the quoted speech is regular and carries plot points, but it falls well short of the balanced or dialogue-driven options."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story contains several explicit external references: the peyote tradition (佩奥特仙人掌), mescaline, the philosophical concept of 自我异化 (self-alienation) from university philosophy coursework, and cultural or lifestyle concepts such as 数字游民, 离网生活, and 社区支持农业. It also has a legal-contract register and a 'bowl of salad' detail. These references are real but scattered and not dominant. The texture is mainly driven by sensory description, metaphor, and interiority rather than dense allusion, so the value is above 'one or two minor allusions' but below 'frequent allusions that shape the passage'."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story's meaningful physical locales are few and mostly in Beijing: the narrator's and L's office (the dominant present-tense setting), the shared apartment and Alo's 'creative space' (past-tense scenes), and the subway. The Yunnan village is only proposed and never inhabited, and the Gobi appears only as a photo Alo posts. No multi-regional or multiworld scope exists. Because the story stays in one city and its places are few and clearly bounded, 'two to four locales' fits better than 'many within one region', though the Beijing settings could also be read as more numerous."
+    },
+    "PLT_STR_003": {
+      "value": "multiple_interwoven_subplots_or_ensemble_arcs",
+      "reasoning": "The narrator's arc is braided with at least two substantive secondary threads: Mingdaer's gradual drift toward leaving society for Yunnan, and Ayo's mescaline-linked disappearance and later Gobi post. L's employment and domestic life (the wife, the mistletoe-like flowers, the 'freedom' clause) provides a third, lighter parallel strand. These threads recur and affect the narrator's decisions, so they are more than one or two minor subplots."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrator is neither framed as heroic nor condemned as a tragic flaw. She admits the livestream work gave her real power and a 'real' self-construction, yet also feels self-alienation and guilt for not asking Mingdaer what she truly wanted. The ending ('Still me... not all of me, but the me of now') and the unresolved reply ('Tell me what the kale looks like there') leave her moral standing open and mixed."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "The narrator's emotional states are conveyed mainly through bodily sensation and figurative imagery rather than labels. Examples include the sense of 'wearing her skin back' after streaming, the nail polish peeling 'like a receding tide,' the 'self-alienation' felt as a body sensation, and the amber light 'sinking and about to go out.' Explicit emotion words are rare and sparse ('困惑地看着'). Behavioral cues are present but serve mainly as carriers of sensory and metaphorical meaning. The emotions are not consistently ambiguous or suppressed, since the narrator's uncertainty is articulated through imagery rather than withheld."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The story uses a moderate level of temporal disruption. It opens in a present-tense frame (L's dictation, the fading nail polish), then moves back to the past (Mingdaer's visit, the two weeks of livestreaming, Ah Luo's disappearance). It returns to the present (Monday, the dictation), and a few sections later it jumps again. Each jump is signposted by section breaks and time markers such as '事情开始的时候' and '阿洛消失是在一个星期四', and the flashback segments run mostly in chronological order. The opening also hints at a retrospective stance ('我曾经以为我再也不会回到这里'). The disruption is clear but gentle rather than fragmented, so it falls in the middle of the scale rather than at the high end."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

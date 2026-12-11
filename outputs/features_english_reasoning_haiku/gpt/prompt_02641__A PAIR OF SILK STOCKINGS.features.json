@@ -1,0 +1,67 @@
+{
+  "story_title": "A PAIR OF SILK STOCKINGS",
+  "prompt_id": 2641,
+  "author": "gpt",
+  "features": {
+    "PER_DIA_001": {
+      "value": 1,
+      "reasoning": "The story contains only two brief instances of direct speech: 'What is the price of these?' and 'I'll take this pair,' both spoken by Mrs. Sommers. The clerk's words are reported indirectly ('The clerk named the sum'), and the remaining several thousand words are continuous interior and descriptive narration. Dialogue is nearly absent, so the value is the lowest option rather than 'rare but present,' which would suggest more exchanges."
+    },
+    "SET_LOC_011": {
+      "value": "3_many_within_one_region",
+      "reasoning": "The story moves through many distinct locales (the narrow home, downtown streets, a department store and its dressing room, a restaurant, a theatre, a tea room, and a cable car), but all of them lie within a single city. Nothing takes the characters beyond that urban region. The count exceeds the two-to-four range, so the 'many within one region' option fits best."
+    },
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person and stays inside Mrs. Sommers's perception. It makes generalizing observations ('There is a fatigue beyond bodily weariness,' 'hardship has a way of sanding away remembrance') but never addresses a 'you' or an audience as such. No character speaks to the reader, and the story contains no apostrophe, frame, or explicit appeal to a listener. The alternative 'yes' would require a directed address to the reader or audience, which is absent."
+    },
+    "PLT_STR_003": {
+      "value": "no_significant_subplots",
+      "reasoning": "The story follows a single continuous thread: Mrs. Sommers's day of spending the found money. Her children, household, and past life appear only as background pressures and memories, not as independent arcs that interweave with the main plot. No secondary storyline develops or resolves on its own, so the 'no significant subplots' option fits better than 'one or two minor subplots'."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative sympathizes with Mrs. Sommers's hunger for dignity and pleasure, presenting her indulgence as 'restoration' and recovery of a suppressed self. It also frames her choices as 'dangerous,' 'contraband,' and 'consequences unrolled,' and it ends with her return to necessity and a 'queer sadness.' Because the story neither condemns her as having a clear tragic flaw nor celebrates her as an unambiguous heroine, the morally mixed stance fits best."
+    },
+    "STY_ALL_017": {
+      "value": 1,
+      "reasoning": "The story has almost no explicit allusions to external texts, myths, history, brands, or named cultural works. Its concrete details (silk stockings, bonbons, opera glasses, a cable car, a matinée, magazines) are generic period setting rather than references that invite the reader to recall a specific outside source. Phrases like 'civilizing sacrament' and 'the tyranny of necessity' are figurative language, not allusions. Vague mentions such as 'certain names' on the bill of fare are unspecified. Because nothing clearly points outward to a identifiable external text or event, the passage fits 'no_clear_allusions' better than 'one_or_two_minor_allusions'."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Mrs. Sommers's emotions are mostly rendered through bodily sensation and figurative language: the money is 'a warm secret against the skin,' the stockings bring 'a warm little current' through her blood, her throat tightens at the play, her hands tremble, and her feet are 'trembling.' The narration also names feelings explicitly at times ('a queer sadness,' 'she felt that fatigue'), but these labels are sparse and usually anchored to physical or sensory detail. Behavioral cues appear too, such as her lingering at the glass case or the restaurant meal, but they serve mainly as vehicles for the body-based emotional texture rather than standing alone. Emotions are not consistently ambiguous or suppressed, since the narration renders them vividly."
+    },
+    "TMP_ORD_010": {
+      "value": 2,
+      "reasoning": "The narrative moves almost entirely in chronological order, following Mrs. Sommers from the morning shopping trip through noon, the restaurant, the afternoon matinée, and the evening cable car. The only real temporal departures are brief: a recollection of the previous evening's budgeting, a passing reference to 'former years' of leisure, and a summary of the household's routine. These are short and smoothly embedded rather than sharp disruptions, so the score sits at the low end of the scale without reaching 1, since the backstory and summary moments do briefly step outside the linear flow."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}

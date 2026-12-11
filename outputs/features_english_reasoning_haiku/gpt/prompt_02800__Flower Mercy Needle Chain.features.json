@@ -1,0 +1,67 @@
+{
+  "story_title": "Flower, Mercy, Needle, Chain",
+  "prompt_id": 2800,
+  "author": "gpt",
+  "features": {
+    "SIT_MET_002": {
+      "value": "no direct address",
+      "reasoning": "The narration is third-person close throughout, focused on Shiron's perception and interiority. No passage turns to a reader with 'you' or 'dear reader' or addresses an audience. The second-person 'you' appears only in dialogue between characters, such as Sen's 'You know as well as I do' and his 'You have always been late,' which are character-to-character speech rather than address to the reader. The story's self-positioning is therefore indirect. Note: the instruction's binary format asks for 'yes' or 'no,' but the feature's listed values are 'no direct address,' 'yes,' and 'direct address present.' I used the listed value that matches the content."
+    },
+    "PER_DIA_001": {
+      "value": 2,
+      "reasoning": "Narration and description dominate the story, covering the station, the ship's interior, Shiron's memories, and the cosmology of Ω. Direct speech appears in two substantial exchanges, with Sen on Blackwheel and with Eren in his apartment, plus a few short lines such as 'Guardian.' and 'Departure request.' Because the two conversations are extended, dialogue is more than trace, but it remains a small fraction of the text. That places it above 'almost no dialogue' and below 'balanced' or 'frequent'."
+    },
+    "SET_LOC_011": {
+      "value": "2_two_to_four_locales",
+      "reasoning": "The story meaningfully inhabits a small set of locales: Blackwheel Station (the dock, the departure, and the farewell with Sen), the Patient Vow in transit, and Drosswake on Ilex Minor (the school, the canal road, Eren's apartment, and the freight dock). The hinge-gate corridor is a brief transitional space. Many other worlds (Talar-Venn, Sere, the Garden, the methane shallows) appear only in memory or as codex entries, so they are background rather than inhabited locales. The multiverse framing could support a higher value, but the narrative's actual on-page settings fall within two to four distinct locales."
+    },
+    "PLT_STR_003": {
+      "value": "one_or_two_minor_subplots",
+      "reasoning": "The story is built around Shiron's single mission, but two secondary threads run alongside it: Sen's warning about the Ω convergentist reading and his personal request, and the self-contained Eren Vale episode with its own rise, intimacy, and killing. These are substantive enough to register as subplots but remain subordinate to the main quest, so they do not form an ensemble of interwoven arcs."
+    },
+    "PLT_MOR_002": {
+      "value": "ambivalent_or_morally_mixed",
+      "reasoning": "The narrative neither glorifies Shiron as a heroic guardian nor condemns her outright. It gives her a sympathetic interiority (grief, self-awareness, the insistence on seeing her victims clearly, the 'cowardly honesty' of using her real name) while showing her committing the murder of an innocent schoolteacher and framing her as someone who 'could not choose a universe' otherwise. The stance holds the cosmic necessity and the personal cruelty in tension without resolving them into a verdict."
+    },
+    "STY_ALL_017": {
+      "value": 3,
+      "reasoning": "The story is mostly a self-contained invented world, with invented names (Arighan, Blackwheel, Ilex Minor, Talar-Venn) and no brands or real history. It does contain several recognizable external echoes: the Greek letter Omega as an eschatological endpoint, the Biblical 'leviathan,' the 'Garden' and the fall-like 'orchard' of glass fruit, 'saints' and 'monastery,' the 'prayer wheel,' and 'Martyrs.' These are spread lightly across the text rather than forming a dense allusive fabric, so they are several but not dominant, which fits the middle of the scale better than either the sparse or the frequent-and-shaping options."
+    },
+    "AGENT_EMO_009": {
+      "value": "embodied_sensations_and_metaphors",
+      "reasoning": "Shiron's emotional states are mostly rendered through bodily sensation and figurative language rather than labels. Grief appears as something that 'resembled amusement in the muscles before the mind could intervene.' Pain is 'not physical exactly, but ontological.' Age 'descend[s] on her like armor,' and her history is 'sedimented' into 'geological pressure.' The Flower's pulse carries her inner state throughout. Explicit labels do occur ('She hated that voice'), but they are sparse. Behavioral cues appear too, but they are usually framed through physical metaphor, so embodied sensation and metaphor is the dominant mode."
+    },
+    "TMP_ORD_010": {
+      "value": 3,
+      "reasoning": "The main narrative moves forward in clear chronological order: departure from Blackwheel, the hinge-gate transit, arrival at Drosswake, the stalking of Eren Vale, and the killing. Disruptions are frequent but mostly brief and embedded in the protagonist's thoughts: remembered deaths during transit, 'in another age' flashbacks to the Garden, and prolepses of possible futures during the Flower's pulses. These jumps are numerous and sometimes abrupt, but they rarely displace the story's present timeline, so the disruption is moderate rather than sharp or pervasive."
+    }
+  },
+  "metadata": {
+    "model": "claude-haiku-5-5",
+    "total_features": 8,
+    "features_extracted": 8,
+    "dimension_details": {
+      "situatedness": {
+        "features_extracted": 1
+      },
+      "perspective": {
+        "features_extracted": 1
+      },
+      "setting": {
+        "features_extracted": 1
+      },
+      "plot": {
+        "features_extracted": 2
+      },
+      "style": {
+        "features_extracted": 1
+      },
+      "agents": {
+        "features_extracted": 1
+      },
+      "temporal_structure": {
+        "features_extracted": 1
+      }
+    }
+  }
+}
