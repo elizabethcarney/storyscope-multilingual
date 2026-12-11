@@ -8,7 +8,8 @@ prompt, so they are swapped at random, prompt by prompt. The statistic is the di
 score (ordered features) or the total variation distance between the category shares
 (categorical features). P-values are Holm-corrected over all feature x language-pair tests.
 
-Prompts removed by the annotator's prompt-level filter are left out, per feature.
+Prompts removed by the annotator's prompt-level filter are left out, per feature. Results are printed
+and saved to outputs/results/language_significance_<annotator>[_all_stories].csv.
 
 Usage:
     python -m storyscope.analysis.language_significance                    # per-feature chosen annotator
@@ -24,8 +25,8 @@ import itertools
 import numpy as np
 
 from storyscope.analysis.common import (
-    ANNOTATORS, FEATURES, LANGUAGES, ORDERED, SOURCES,
-    load_choice, load_dropped, load_ids, load_labels, load_taxonomy, value_index,
+    ANNOTATORS, FEATURES, LANGUAGES, ORDERED, RESULTS_DIR, SOURCES,
+    load_choice, load_dropped, load_ids, load_labels, load_taxonomy, value_index, write_csv,
 )
 
 N_PERM = 100_000
@@ -109,11 +110,19 @@ def main():
     parser.add_argument("--annotator", choices=["best", *ANNOTATORS], default="best",
                         help="'best' uses the per-feature choice from annotator_agreement")
     parser.add_argument("--all-stories", action="store_true", help="Do not apply the prompt-level filter")
+    parser.add_argument("--output", default=None, help="CSV path (default: in outputs/results/, named after the options)")
     args = parser.parse_args()
 
     print(f"{'feature':28s}{'languages':12s}{'prompts':>8s}  {'values':34s}{'p':>9s}{'p (Holm)':>10s}")
-    for name, pair, n, effect, p, adj in run(args.annotator, args.all_stories):
+    rows = run(args.annotator, args.all_stories)
+    for name, pair, n, effect, p, adj in rows:
         print(f"{name:28s}{pair:12s}{n:>8d}  {effect:34s}{p:9.4f}{adj:10.4f}{'  *' if adj < 0.05 else ''}")
+
+    output = args.output or f"{RESULTS_DIR}/language_significance_{args.annotator}{'_all_stories' if args.all_stories else ''}.csv"
+    write_csv(output, ["feature", "languages", "prompts", "values", "p", "p_holm", "significant"],
+              [[name, pair, n, effect, f"{p:.6f}", f"{adj:.6f}", "yes" if adj < 0.05 else "no"]
+               for name, pair, n, effect, p, adj in rows])
+    print("written", output)
 
 
 if __name__ == "__main__":

@@ -133,7 +133,7 @@ python -m storyscope.feature_application.prompt_level_filter decide \
 python -m storyscope.analysis.annotator_agreement
 ```
 
-Compares both annotators with StoryScope's released labels on the 200 English AI stories. For each feature, the one with the higher exact agreement is used for all three languages. Writes `data/annotator_choice.json`, which steps 6 and 7 read. The reference labels are themselves model output, so this measures consistency with StoryScope, not accuracy.
+Compares both annotators with StoryScope's released labels on the 200 English AI stories. For each feature, the one with the higher exact agreement is used for all three languages. Writes `data/annotator_choice.json`, which steps 6 and 7 read, and saves the exact agreement and Cohen's κ of both annotators to `outputs/results/annotator_agreement.csv`. The reference labels are themselves model output, so this measures consistency with StoryScope, not accuracy.
 
 | Chosen annotator | Features |
 |---|---|
@@ -146,7 +146,7 @@ Compares both annotators with StoryScope's released labels on the 200 English AI
 python -m storyscope.analysis.language_significance
 ```
 
-Paired permutation tests between each pair of languages, on the prompts that survive the filter for each feature, with Holm correction over all 24 tests.
+Paired permutation tests between each pair of languages, on the prompts that survive the filter for each feature, with Holm correction over all 24 tests. Results are saved to `outputs/results/language_significance_<annotator>[_all_stories].csv` (the main result is `language_significance_best.csv`).
 
 - `--all-stories` skips the filter.
 - `--annotator haiku` or `--annotator mini` uses one annotator for every feature, as a robustness check.
@@ -189,7 +189,7 @@ storyscope/
   viewer/                human annotation page
 config/                  which model each stage uses
 data/                    prompts, stories, taxonomy, filter results used in the final results
-outputs/                 final results: feature labels and figures
+outputs/                 final results: feature labels, figures, and result tables (results/)
 experimental/            earlier and exploratory work, not used in the final results
   data/                  other prompt and story sets
   outputs/               other runs and figures

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import csv
 import glob
 import json
 import re
@@ -29,6 +30,7 @@ ANNOTATORS = {
 }
 CHOICE_FILE = "data/annotator_choice.json"
 IDS_FILE = "data/selected_ids_100.json"
+RESULTS_DIR = "outputs/results"
 TAXONOMY_FILE = "data/taxonomy.json"
 
 
@@ -53,6 +55,14 @@ def value_index(allowed: list, value) -> int | None:
     m = re.match(r"\d+", s)
     return next((i for i, a in enumerate(allowed)
                  if m and re.match(r"\d+", a) and re.match(r"\d+", a).group() == m.group()), None)
+
+
+def write_csv(path, header: list, rows: list) -> None:
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        writer = csv.writer(f)
+        writer.writerow(header)
+        writer.writerows(rows)
 
 
 def load_ids(path: str = IDS_FILE) -> list:

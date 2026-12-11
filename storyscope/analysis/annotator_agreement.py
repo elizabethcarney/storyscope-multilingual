@@ -8,6 +8,8 @@ the higher exact agreement is chosen; its labels are then used for every languag
 kappa is reported alongside but does not decide. The reference labels are model output, so
 this measures consistency with the original pipeline, not accuracy.
 
+The scores are also saved to outputs/results/annotator_agreement.csv.
+
 Usage:
     python -m storyscope.analysis.annotator_agreement
 """
@@ -21,7 +23,8 @@ import json
 import pandas as pd
 
 from storyscope.analysis.common import (
-    ANNOTATORS, CHOICE_FILE, FEATURES, IDS_FILE, SOURCES, load_ids, load_labels, load_taxonomy, value_index,
+    ANNOTATORS, CHOICE_FILE, FEATURES, IDS_FILE, RESULTS_DIR, SOURCES,
+    load_ids, load_labels, load_taxonomy, value_index, write_csv,
 )
 
 REFERENCE = "../storyscope/data/storyscope_features.parquet"
@@ -58,6 +61,7 @@ def main():
     parser.add_argument("--reference", default=REFERENCE, help="StoryScope feature table (parquet)")
     parser.add_argument("--ids", default=IDS_FILE, help="JSON file whose 'all' list gives the prompt IDs")
     parser.add_argument("--output", default=CHOICE_FILE, help="Where to write the per-feature choice")
+    parser.add_argument("--results", default=f"{RESULTS_DIR}/annotator_agreement.csv", help="CSV of the scores")
     args = parser.parse_args()
 
     taxonomy = load_taxonomy()
@@ -78,7 +82,11 @@ def main():
     with open(args.output, "w", encoding="utf-8") as f:
         json.dump({"rule": "higher exact agreement with StoryScope labels on the English AI stories",
                    "choice": choice, "agreement": scores}, f, indent=2)
-    print("written", args.output)
+    write_csv(args.results,
+              ["feature_id", "feature", *[f"{a}_{m}" for a in ANNOTATORS for m in ("exact_agreement", "cohens_kappa", "n")], "chosen"],
+              [[fid, name, *[scores[fid][a][m] for a in ANNOTATORS for m in ("exact", "kappa", "n")], choice[fid]]
+               for fid, name in FEATURES.items()])
+    print("written", args.output, "and", args.results)
 
 
 if __name__ == "__main__":
