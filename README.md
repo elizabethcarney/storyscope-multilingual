@@ -14,9 +14,10 @@ The story generation stage was extracted from StoryScope (commit `b82d935`, `sto
 | 4 | Find features that the prompt itself determines | `feature_application.prompt_level_filter` | yes (`sample`) |
 | 5 | Choose an annotator for each feature | `analysis.annotator_agreement` | no |
 | 6 | Test for differences between languages | `analysis.language_significance` | no |
-| 7 | Draw the figures | `analysis.export_human_features`, `analysis.stacked_figures` | no |
+| 7 | Test for differences between GPT and Claude | `analysis.model_significance` | no |
+| 8 | Draw the figures | `analysis.export_human_features`, `analysis.stacked_figures` | no |
 
-Run every command from the repository root. The stories, labels and filter results are saved in `data/` and `outputs/`, so **steps 5-7 reproduce the results without any API calls**.
+Run every command from the repository root. The stories, labels and filter results are saved in `data/` and `outputs/`, so **steps 5-8 reproduce the results without any API calls**.
 
 ## Setup
 
@@ -27,7 +28,7 @@ echo "ANTHROPIC_API_KEY=sk-ant-..." >> .env
 set -a; source .env; set +a
 ```
 
-Steps 5 and 7 also need StoryScope's released feature table at `../storyscope/data/storyscope_features.parquet`.
+Steps 5 and 8 also need StoryScope's released feature table at `../storyscope/data/storyscope_features.parquet`.
 
 ## 1. Translate prompts
 
@@ -133,7 +134,7 @@ python -m storyscope.feature_application.prompt_level_filter decide \
 python -m storyscope.analysis.annotator_agreement
 ```
 
-Compares both annotators with StoryScope's released labels on the 200 English AI stories. For each feature, the one with the higher exact agreement is used for all three languages. Writes `data/annotator_choice.json`, which steps 6 and 7 read, and saves the exact agreement and Cohen's κ of both annotators to `outputs/results/annotator_agreement.csv`. The reference labels are themselves model output, so this measures consistency with StoryScope, not accuracy.
+Compares both annotators with StoryScope's released labels on the 200 English AI stories. For each feature, the one with the higher exact agreement is used for all three languages. Writes `data/annotator_choice.json`, which steps 6-8 read, and saves the exact agreement and Cohen's κ of both annotators to `outputs/results/annotator_agreement.csv`. The reference labels are themselves model output, so this measures consistency with StoryScope, not accuracy.
 
 | Chosen annotator | Features |
 |---|---|
@@ -151,7 +152,15 @@ Paired permutation tests between each pair of languages, on the prompts that sur
 - `--all-stories` skips the filter.
 - `--annotator haiku` or `--annotator mini` uses one annotator for every feature, as a robustness check.
 
-## 7. Figures
+## 7. Test for differences between GPT and Claude
+
+```bash
+python -m storyscope.analysis.model_significance
+```
+
+The same paired permutation test, comparing the two story models on the same prompts. Each model's value is averaged over its English, Mandarin and Kannada stories, with Holm correction over the 8 features. The per-language gaps are reported too, to show whether a difference points the same way in every language. `--all-stories` and `--annotator` work as in step 6, and results are saved to `outputs/results/model_significance_<annotator>[_all_stories].csv`.
+
+## 8. Figures
 
 ```bash
 python -m storyscope.analysis.export_human_features \
@@ -184,7 +193,7 @@ python -m storyscope.viewer.build_viewer \
 storyscope/
   story_generation/      translate prompts, generate stories
   feature_application/   label features, prompt-level filter, token estimate
-  analysis/              annotator choice, significance tests, figures
+  analysis/              annotator choice, language and model significance tests, figures
   providers/             model APIs
   viewer/                human annotation page
 config/                  which model each stage uses
