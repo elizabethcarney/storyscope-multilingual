@@ -190,10 +190,14 @@ Builds a standalone HTML page that highlights each feature's evidence in the sto
 ```bash
 python -m storyscope.viewer.build_viewer \
     --stories-dir experimental/data/stories_kannada_selected --features-dir experimental/outputs/features_kannada_selected_evidence/gpt \
-    --taxonomy data/taxonomy.json --output viewer.html
+    --taxonomy data/taxonomy.json --output viewers/viewer_kannada_selected.html
 ```
 
-`--features-dir` should come from an `--evidence` run, since `--reasoning` output has no quotes to highlight. If it holds both `gpt/` and `claude/` results, point it at one of them. Open `viewer.html` in a browser, pick a feature, and choose your own value (Blind mode hides the model's answer until you do). Export gives JSON or CSV.
+`--features-dir` should come from an `--evidence` run, since `--reasoning` output has no quotes to highlight. If it holds both `gpt/` and `claude/` results, point it at one of them. Open the page in a browser, pick a feature, and choose your own value (Blind mode hides the model's answer until you do). Export gives JSON or CSV.
+
+Built pages are kept in `viewers/` (the default `--output` is `viewers/viewer.html`):
+- `viewers/viewer_kannada_selected.html`: the two Kannada stories (1081 and 1107) used for the human check
+- `viewers/viewer.html`: an earlier test page built from an English story
 
 ## Layout
 
@@ -207,6 +211,7 @@ storyscope/
 config/                  which model each stage uses
 data/                    prompts, stories, taxonomy, filter results used in the final results
 outputs/                 final results: feature labels, figures, and result tables (results/)
+viewers/                 built annotation viewer pages
 experimental/            earlier and exploratory work, not used in the final results
   data/                  other prompt and story sets
   outputs/               other runs and figures

@@ -14,7 +14,7 @@ Usage:
     python -m storyscope.viewer.build_viewer \
         --stories-dir data/stories_kannada \
         --features-dir outputs/features_kannada_evidence \
-        --taxonomy data/taxonomy.json --output viewer.html
+        --taxonomy data/taxonomy.json --output viewers/viewer.html
 """
 
 from __future__ import annotations
@@ -66,7 +66,7 @@ def main():
     ap.add_argument("--stories-dir", required=True)
     ap.add_argument("--features-dir", required=True)
     ap.add_argument("--taxonomy", default="data/taxonomy.json")
-    ap.add_argument("--output", default="viewer.html")
+    ap.add_argument("--output", default="viewers/viewer.html")
     args = ap.parse_args()
 
     features = index_features(Path(args.features_dir))
@@ -98,6 +98,7 @@ def main():
     html = ('<!doctype html>\n<html lang="en"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1">\n'
             + head + "</head><body><header>" + body + "</body></html>")
+    Path(args.output).parent.mkdir(parents=True, exist_ok=True)
     Path(args.output).write_text(html, encoding="utf-8")
     print(f"Wrote {args.output}: {len(data)} stories ({skipped} without features skipped)")
 
