@@ -2,6 +2,11 @@ pandas>=2.0
 pyarrow>=14.0
 pyyaml>=6.0
 
+# Analysis (storyscope.analysis)
+numpy>=1.24
+matplotlib>=3.7
+tiktoken>=0.7  # only for estimate_feature_tokens
+
 # LLM Providers (install the ones you need)
 openai>=1.30
 anthropic>=0.30

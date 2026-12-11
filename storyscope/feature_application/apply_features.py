@@ -371,6 +371,7 @@ def main():
     parser.add_argument("--stories-dir", default=None,
                         help="Directory of <id>_<title>/{story.txt,metadata.json} (alternative to --csv)")
     parser.add_argument("--source", default="gpt", help="Source label for --stories-dir stories")
+    parser.add_argument("--ids", default=None, help="JSON file whose 'all' list restricts the prompt IDs")
     parser.add_argument("--feature-ids", nargs="+", default=None,
                         help="Only extract these feature IDs")
     detail = parser.add_mutually_exclusive_group()
@@ -422,6 +423,10 @@ def main():
         df = pd.read_parquet(args.csv)
     else:
         df = pd.read_csv(args.csv, low_memory=False)
+
+    if args.ids:
+        keep = set(json.loads(Path(args.ids).read_text(encoding="utf-8"))["all"])
+        df = df[df["prompt_id"].astype(int).isin(keep)]
 
     if args.limit:
         df = df.head(args.limit)

@@ -1,0 +1,111 @@
+{
+  "rule": "higher exact agreement with StoryScope labels on the English AI stories",
+  "choice": {
+    "PER_DIA_001": "haiku",
+    "SET_LOC_011": "mini",
+    "STY_ALL_017": "mini",
+    "TMP_ORD_010": "haiku",
+    "PLT_STR_003": "haiku",
+    "PLT_MOR_002": "haiku",
+    "AGENT_EMO_009": "haiku",
+    "SIT_MET_002": "mini"
+  },
+  "agreement": {
+    "PER_DIA_001": {
+      "haiku": {
+        "exact": 0.695,
+        "kappa": 0.4447,
+        "n": 200
+      },
+      "mini": {
+        "exact": 0.315,
+        "kappa": 0.0877,
+        "n": 200
+      }
+    },
+    "SET_LOC_011": {
+      "haiku": {
+        "exact": 0.445,
+        "kappa": 0.1958,
+        "n": 200
+      },
+      "mini": {
+        "exact": 0.695,
+        "kappa": 0.3034,
+        "n": 200
+      }
+    },
+    "STY_ALL_017": {
+      "haiku": {
+        "exact": 0.4,
+        "kappa": 0.1606,
+        "n": 200
+      },
+      "mini": {
+        "exact": 0.495,
+        "kappa": 0.2785,
+        "n": 200
+      }
+    },
+    "TMP_ORD_010": {
+      "haiku": {
+        "exact": 0.715,
+        "kappa": 0.3106,
+        "n": 200
+      },
+      "mini": {
+        "exact": 0.1,
+        "kappa": -0.0203,
+        "n": 200
+      }
+    },
+    "PLT_STR_003": {
+      "haiku": {
+        "exact": 0.24,
+        "kappa": -0.01,
+        "n": 200
+      },
+      "mini": {
+        "exact": 0.2,
+        "kappa": -0.0195,
+        "n": 200
+      }
+    },
+    "PLT_MOR_002": {
+      "haiku": {
+        "exact": 0.73,
+        "kappa": 0.5077,
+        "n": 200
+      },
+      "mini": {
+        "exact": 0.603,
+        "kappa": 0.2964,
+        "n": 199
+      }
+    },
+    "AGENT_EMO_009": {
+      "haiku": {
+        "exact": 0.84,
+        "kappa": 0.4313,
+        "n": 200
+      },
+      "mini": {
+        "exact": 0.4,
+        "kappa": 0.1037,
+        "n": 200
+      }
+    },
+    "SIT_MET_002": {
+      "haiku": {
+        "exact": 0.875,
+        "kappa": 0.2148,
+        "n": 200
+      },
+      "mini": {
+        "exact": 0.925,
+        "kappa": 0.1848,
+        "n": 200
+      }
+    }
+  }
+}

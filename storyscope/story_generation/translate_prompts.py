@@ -19,10 +19,10 @@ Two modes:
 
 Usage:
     # put OPENAI_API_KEY=sk-... in <repo>/.env
-    python scripts/translate_prompts.py --input data/prompts_train.json \
+    python -m storyscope.story_generation.translate_prompts --input data/prompts_train.json \
         --output data/prompts_train_kannada.json --language Kannada --limit 20
 
-    python scripts/translate_prompts.py --mode text --input my_strings.json \
+    python -m storyscope.story_generation.translate_prompts --mode text --input my_strings.json \
         --output my_strings_zh.json --language "Mandarin Chinese"
 
 Re-running on a list input resumes: items already present in --output are skipped.
@@ -38,7 +38,7 @@ from threading import Lock
 
 from openai import OpenAI
 
-REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 
 def load_env(path):

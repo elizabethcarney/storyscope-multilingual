@@ -127,12 +127,12 @@ def get_provider(
             **{**stage_config, **overrides},
         )
     elif pname == "deepseek":
-        # DeepSeek served behind an OpenAI-compatible endpoint (see scripts/modal_deepseek.py)
+        # DeepSeek served behind an OpenAI-compatible endpoint
         from storyscope.providers.openai_provider import OpenAIProvider
 
         base_url = os.environ.get(provider_config.get("base_url_env", "DEEPSEEK_BASE_URL"), "")
         if not base_url:
-            raise ValueError("DEEPSEEK_BASE_URL not set. Deploy scripts/modal_deepseek.py and put its URL (ending in /v1) in .env.")
+            raise ValueError("DEEPSEEK_BASE_URL not set. Put the URL of your OpenAI-compatible endpoint (ending in /v1) in .env.")
         api_key = os.environ.get(provider_config.get("api_key_env", "DEEPSEEK_API_KEY"), "")
         return OpenAIProvider(
             model=mname,

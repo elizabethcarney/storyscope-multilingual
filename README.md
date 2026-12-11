@@ -1,121 +1,193 @@
 # storyscope-multilingual
-Story generation stage extracted from [storyscope](https://github.com/jenna-russell/storyscope) (commit `b82d935`, `storyscope/1_story_generation`), renamed to `story_generation` so it is importable.
+
+Do narrative features of AI-written fiction differ by language? This repo extends [StoryScope](https://github.com/jenna-russell/storyscope) to **English, Mandarin Chinese and Kannada**, using 100 matched writing prompts, stories from GPT and Claude, and eight StoryScope features.
+
+The story generation stage was extracted from StoryScope (commit `b82d935`, `storyscope/1_story_generation`) and renamed to `story_generation` so it is importable.
+
+## Pipeline
+
+| Step | What it does | Module | Calls a model? |
+|---|---|---|---|
+| 1 | Translate the writing prompts | `story_generation.translate_prompts` | yes |
+| 2 | Generate stories | `story_generation.generate_stories` | yes |
+| 3 | Label features with two annotators | `feature_application.apply_features` | yes |
+| 4 | Find features that the prompt itself determines | `feature_application.prompt_level_filter` | yes (`sample`) |
+| 5 | Choose an annotator for each feature | `analysis.annotator_agreement` | no |
+| 6 | Test for differences between languages | `analysis.language_significance` | no |
+| 7 | Draw the figures | `analysis.export_human_features`, `analysis.stacked_figures` | no |
+
+Run every command from the repository root. The stories, labels and filter results are saved in `data/` and `outputs/`, so **steps 5-7 reproduce the results without any API calls**.
 
 ## Setup
 
 ```bash
 pip install -r requirements.txt
 echo "OPENAI_API_KEY=sk-..." >> .env          # gitignored
-echo "ANTHROPIC_API_KEY=sk-ant-..." >> .env   # only needed for Claude generation
+echo "ANTHROPIC_API_KEY=sk-ant-..." >> .env
 set -a; source .env; set +a
 ```
 
-## Generate stories
+Steps 5 and 7 also need StoryScope's released feature table at `../storyscope/data/storyscope_features.parquet`.
+
+## 1. Translate prompts
 
 ```bash
-python -m storyscope.story_generation.generate_stories \
-    --prompts prompts.json --output-dir outputs/stories --config config/models.yaml --parallel 4
-```
-
-### In another language
-
-1. Translate the prompts (see below) to `data/prompts_train_<language>.json`.
-2. Check the language has a system prompt in `storyscope/story_generation/prompt_translations.json` (`english`, `mandarin_chinese`, `kannada`).
-3. Run with `--language` (`{language}` in `--prompts` is replaced by it):
-
-```bash
-python -m storyscope.story_generation.generate_stories \
-    --prompts 'data/prompts_train_{language}.json' --language kannada \
-    --output-dir data/stories_kannada --max-stories 3 --parallel 3
-```
-
-Drop `--max-stories` for the full set; `--resume` skips finished stories.
-
-### With Claude Sonnet 4.6
-
-Stories are generated with GPT by default (set in `config/models.yaml`). To generate with `claude-sonnet-4-6` through the Anthropic API instead, set `ANTHROPIC_API_KEY` in `.env` and pass `--claude-sonnet-4-6`:
-
-```bash
-python -m storyscope.story_generation.generate_stories \
-    --prompts 'data/prompts_train_{language}.json' --language kannada \
-    --output-dir data/stories_kannada --claude-sonnet-4-6 --max-stories 3 --parallel 3
-```
-
-- **Output folder:** Claude stories are saved separately. Unless the folder's name already contains `claude`, `_claude` is appended (the command above writes to `data/stories_kannada_claude`). The final path is logged at startup, and `--resume` checks that folder.
-- **Flags:** `--claude-sonnet-4-6` cannot be combined with `--provider` or `--model`. Selecting Claude with `--provider anthropic --model ...` instead does not rename the output folder.
-- **Settings:** `max_tokens` comes from the `story_generation` stage in the config. Extended thinking is not enabled, and `reasoning_effort` applies only to OpenAI.
-- **Incomplete stories:** a response that hits the token limit or is refused is logged as failed and not saved as `story.txt`.
-- **Speed:** in a test of 3 Kannada stories run in parallel, they finished after about 9-19 minutes. Use `--resume` to continue an interrupted run.
-
-To extract features from these stories (still with GPT), see `--source claude` under [Feature application](#feature-application).
-
-## Translate prompts
-
-```bash
-python scripts/translate_prompts.py \
+python -m storyscope.story_generation.translate_prompts \
     --input data/prompts_train.json --output data/prompts_train_kannada.json --language Kannada
 ```
 
-Use `--mode text` for system prompts / other JSON strings, `--limit N` to test on a few.
+Use `--limit N` to test on a few, and `--mode text` for system prompts or other JSON strings. Re-running resumes where it stopped.
 
-## Feature application
+## 2. Generate stories
 
-```bash
-python -m storyscope.feature_application.apply_features \
-    --csv <stories.parquet> --taxonomy data/taxonomy.json --output-dir outputs/features --config config/models.yaml
-```
-
-To run on a directory of generated stories (`<id>_<title>/story.txt`) and only some features, use `--stories-dir` and `--feature-ids` (`--source` labels the stories, default `gpt`):
+The 100 prompts used here are listed in `data/selected_ids_100.json`, and their translations are in `data/prompts_100_<language>.json`.
 
 ```bash
-python -m storyscope.feature_application.apply_features \
-    --stories-dir data/stories_kannada --taxonomy data/taxonomy.json \
-    --output-dir outputs/features_kannada --config config/models.yaml \
-    --feature-ids STY_ALL_017 PLT_STR_003 TMP_ORD_010 AGENT_EMO_009 SIT_MET_002 PLT_MOR_002 SET_LOC_011 PER_DIA_001
+# GPT (the default, set in config/models.yaml)
+python -m storyscope.story_generation.generate_stories \
+    --prompts 'data/prompts_100_{language}.json' --language kannada \
+    --output-dir data/stories_kannada --parallel 4 --resume
+
+# Claude Sonnet 4.6, with a higher output limit for long stories
+python -m storyscope.story_generation.generate_stories \
+    --prompts 'data/prompts_100_{language}.json' --language kannada \
+    --output-dir data/stories_kannada_claude --claude-sonnet-4-6 \
+    --config config/models_claude_long.yaml --parallel 4 --resume
 ```
 
-Add `--evidence` to also get verbatim supporting quotes and reasoning for each feature (each feature becomes `{"value", "evidence", "reasoning"}`), or `--reasoning` to get reasoning without quotes (`{"value", "reasoning"}`). The two flags are mutually exclusive. Use a separate `--output-dir` for each mode.
+- **Languages:** `--language` picks the system prompt from `storyscope/story_generation/prompt_translations.json` (`english`, `mandarin_chinese`, `kannada`) and fills in `{language}` in `--prompts`.
+- **English:** the English stories were not generated here. They are the GPT and Claude stories from the StoryScope release.
+- **Claude output folder:** if the folder name doesn't contain `claude`, `_claude` is appended. `--claude-sonnet-4-6` cannot be combined with `--provider` or `--model`.
+- **Incomplete stories:** a response that hits the token limit or is refused is logged as failed and not saved. Very long requests fail most often in Kannada.
+- **Testing:** `--max-stories 3` generates only a few.
 
-Feature application uses the `feature_application` model in the config (GPT), whichever model wrote the stories. For Claude-written stories, pass `--source claude`:
+Each story is saved as `<id>_<title>/story.txt` with a `metadata.json`. The folders used for the results are:
+
+| Language | GPT | Claude |
+|---|---|---|
+| English | `data/stories_english` | `data/stories_english_claude` |
+| Mandarin | `data/stories_mandarin` | `data/stories_mandarin_claude` |
+| Kannada | `data/stories_kannada` | `data/stories_kannada_claude` |
+
+## 3. Label features
+
+Every story is labeled twice: by Claude Haiku 5.5 (`config/models_haiku.yaml`) and by GPT-5.4-mini (`config/models_mini.yaml`).
 
 ```bash
-python -m storyscope.feature_application.apply_features \
-    --stories-dir data/stories_kannada_claude --source claude \
-    --taxonomy data/taxonomy.json --config config/models.yaml \
-    --output-dir outputs/features_kannada_reasoning --reasoning
+FEATURES=(STY_ALL_017 PLT_STR_003 TMP_ORD_010 AGENT_EMO_009 SIT_MET_002 PLT_MOR_002 SET_LOC_011 PER_DIA_001)
+
+for annotator in haiku mini; do
+  for spec in "english stories_english gpt" "english stories_english_claude claude" \
+              "mandarin stories_mandarin gpt" "mandarin stories_mandarin_claude claude" \
+              "kannada stories_kannada gpt" "kannada stories_kannada_claude claude"; do
+    read -r language folder source <<< "$spec"
+    python -m storyscope.feature_application.apply_features \
+        --stories-dir data/$folder --source $source --ids data/selected_ids_100.json \
+        --taxonomy data/taxonomy.json --config config/models_$annotator.yaml \
+        --output-dir outputs/features_${language}_reasoning_$annotator \
+        --feature-ids "${FEATURES[@]}" --reasoning --resume --parallel 8
+  done
+done
 ```
 
-Results are written to `<output-dir>/<source>/`, so GPT and Claude stories can share an output folder. Omitting `--source claude` writes to `gpt/` and can overwrite GPT results.
+Results go to `<output-dir>/<source>/prompt_<id>__<title>.features.json`. Always pass `--source claude` for Claude stories, or they can overwrite the GPT results.
 
-### Flag prompt-driven features (post-hoc)
+Other options:
+- `--reasoning` returns `{"value", "reasoning"}` for each feature. `--evidence` also returns verbatim supporting quotes (use a separate `--output-dir`).
+- `--csv <stories.parquet>` labels stories from a table instead of a folder.
+- `--dry-run` shows what would be processed.
 
-Some feature values come from the writing prompt rather than the writer's choices, for example an allusion to Brer Rabbit in a story whose prompt asks for a Brer Rabbit tale. After a feature application run (best with `--reasoning`), create a second set of feature JSONs with these flagged:
+To estimate token usage before a run:
 
 ```bash
-python -m storyscope.feature_application.flag_prompt_driven \
-    --features-dir outputs/features_english_reasoning --stories-dir data/stories_english \
-    --taxonomy data/taxonomy.json --output-dir outputs/features_english_reasoning_promptflag \
-    --config config/models.yaml
+python -m storyscope.feature_application.estimate_feature_tokens <stories.parquet>
 ```
 
-Run it once per language, pointing `--features-dir` at that run's output and `--stories-dir` at the stories it was run on (e.g. `outputs/features_kannada_reasoning` with `data/stories_kannada`). `--output-dir` must differ from `--features-dir`.
+## 4. Prompt-level filter
 
-For each story, the model gets the writing prompt and, for all of the story's features at once, the feature's definition (name, question, allowed values), the assigned value and its reasoning. It does not see the story. Every feature in the new files keeps its existing fields and gains:
+Some features are decided by the writing prompt: a story set entirely in one room has no choice about location variety. For each prompt, the model sees only the prompt and the feature definitions (never a story) and says which values the prompt *requires*. It is asked 5 times, and the prompt is dropped for a feature if at least 3 answers require a value. It is then left out for that feature in every language.
 
-- `prompt_driven`: true if the value is mainly a direct consequence of something the prompt explicitly specifies, false if it reflects the writer's own choices
-- `prompt_basis`: the prompt's own words behind the value (empty when false)
-- `prompt_reasoning`: a short explanation of the decision
+```bash
+# Haiku
+python -m storyscope.feature_application.prompt_level_filter sample \
+    --ids data/selected_ids_100.json --samples 5 \
+    --config config/models_haiku.yaml --out data/prompt_level_votes_english_haiku.json
+python -m storyscope.feature_application.prompt_level_filter decide \
+    --votes data/prompt_level_votes_english_haiku.json \
+    --out data/prompt_level_filter_5vote_haiku.json
 
-The input files are not changed: results go to `--output-dir` with the same layout (`<source>/prompt_<id>__<title>.features.json`), and `metadata.prompt_flag` records how many features were flagged. Writing prompts are read from `metadata.json` in `--stories-dir`, or from a `prompt` column via `--csv`. The model is the `feature_application` one in the config. Use `--resume` to skip stories already done. The annotation viewer does not display these fields yet.
+# GPT-5.4-mini
+python -m storyscope.feature_application.prompt_level_filter sample \
+    --ids data/selected_ids_100.json --samples 5 \
+    --config config/models_mini.yaml --out data/prompt_level_votes_english.json
+python -m storyscope.feature_application.prompt_level_filter decide \
+    --votes data/prompt_level_votes_english.json \
+    --out data/prompt_level_filter_5vote.json
+```
+
+`sample` overwrites its `--out` file, so skip it if you only want to reuse the saved votes.
+
+## 5. Choose an annotator per feature
+
+```bash
+python -m storyscope.analysis.annotator_agreement
+```
+
+Compares both annotators with StoryScope's released labels on the 200 English AI stories. For each feature, the one with the higher exact agreement is used for all three languages. Writes `data/annotator_choice.json`, which steps 6 and 7 read. The reference labels are themselves model output, so this measures consistency with StoryScope, not accuracy.
+
+| Chosen annotator | Features |
+|---|---|
+| Claude Haiku 5.5 | dialogue proportion, emotion expression, moral stance, chronological discontinuity, subplot density |
+| GPT-5.4-mini | location variety, allusion density, direct address |
+
+## 6. Test for language differences
+
+```bash
+python -m storyscope.analysis.language_significance
+```
+
+Paired permutation tests between each pair of languages, on the prompts that survive the filter for each feature, with Holm correction over all 24 tests.
+
+- `--all-stories` skips the filter.
+- `--annotator haiku` or `--annotator mini` uses one annotator for every feature, as a robustness check.
+
+## 7. Figures
+
+```bash
+python -m storyscope.analysis.export_human_features \
+    --output-dir outputs/features_english_human_100/human
+
+for mode in gpt claude aggregate; do
+  python -m storyscope.analysis.stacked_figures $mode \
+      outputs/figures/prompt_driven_stacked_best_labeler/$mode \
+      --ids data/selected_ids_100.json --human-dir outputs/features_english_human_100/human
+done
+```
+
+One figure per feature: all stories on the left, and prompt-determined stories left out on the right. The human column uses StoryScope's labels, so it is not directly comparable with the model columns.
 
 ## Annotation viewer
 
-Build a standalone HTML page that highlights each feature's evidence in the story, shows the model's value and reasoning, and lets humans record their own values:
+Builds a standalone HTML page that highlights each feature's evidence in the story, shows the model's value and reasoning, and lets people record their own values.
 
 ```bash
 python -m storyscope.viewer.build_viewer \
-    --stories-dir data/stories_kannada --features-dir outputs/features_kannada_evidence \
+    --stories-dir data/stories_kannada_selected --features-dir outputs/features_kannada_selected_evidence/gpt \
     --taxonomy data/taxonomy.json --output viewer.html
 ```
 
-Stories are paired with `prompt_<id>__*.features.json` by the first number in the story's file or folder name, so `--features-dir` should come from an `--evidence` run (`--reasoning` output has no quotes to highlight). If it holds both `gpt/` and `claude/` results, point `--features-dir` at one of those subfolders, because both use the same prompt numbers. Open `viewer.html` in a browser: pick a feature to see its evidence highlighted, choose your own value (Blind mode hides the model's answer until you do), and use Export for JSON/CSV. Annotations are saved in the browser as you work.
+`--features-dir` should come from an `--evidence` run, since `--reasoning` output has no quotes to highlight. If it holds both `gpt/` and `claude/` results, point it at one of them. Open `viewer.html` in a browser, pick a feature, and choose your own value (Blind mode hides the model's answer until you do). Export gives JSON or CSV.
+
+## Layout
+
+```
+storyscope/
+  story_generation/      translate prompts, generate stories
+  feature_application/   label features, prompt-level filter, token estimate
+  analysis/              annotator choice, significance tests, figures
+  providers/             model APIs
+  viewer/                human annotation page
+config/                  which model each stage uses
+data/                    prompts, stories, taxonomy, filter results
+outputs/                 feature labels and figures
+```
